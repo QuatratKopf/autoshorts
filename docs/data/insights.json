@@ -1,5 +1,5 @@
 {
- "updated": 1795908339.7506998,
+ "updated": 1795910136.4516895,
  "enough": true,
  "counted": 51,
  "total": 54,
@@ -54,10 +54,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 9,
-   "avg_views": 1611,
+   "avg_views": 1608,
    "avg_likes": 43.6,
-   "like_rate": 2.7,
-   "avg_score": 2285
+   "like_rate": 2.71,
+   "avg_score": 2282
   },
   {
    "slug": "tiere",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 2108 Aufrufe, 2.19 % Likes).",
   "Schwächste Kategorie: 👻 Grusel (Ø 452 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2176 zu 1158 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2175 zu 1158 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -137,10 +137,10 @@
  ],
  "words_bad": [
   "remix",
-  "scheibe",
-  "eines",
   "klassikers",
   "jede",
+  "eines",
+  "scheibe",
   "spiegel"
  ],
  "top": [
@@ -178,11 +178,11 @@
    "id": 124,
    "title": "5 Dinge, die dein Gehirn tut, während du schläfst",
    "category": "fakten",
-   "views": 2064,
+   "views": 2063,
    "likes": 69,
    "comments": 0,
    "shares": 0,
-   "score": 3099
+   "score": 3098
   },
   {
    "id": 139,
