@@ -9354,5 +9354,48 @@
   "slot": "2026-11-28 21:00",
   "review_at": 1795889888.5497706,
   "error": "Bei der Prüfung verworfen: Nachricht nie im Bild, Bildschirme zeigen kein Gesicht, Router blau statt rot, Beschreibung falsch"
+ },
+ {
+  "id": 241,
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Smart-Home-Geräte im Haus auszuschalten – bis um drei Uhr nachts jedes Display im Wohnzimmer von alleine angeht und dein eigenes Gesicht aus der Zukunft zeigt.",
+  "status": "rendered",
+  "created": 1795891676.541444,
+  "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
+  "description": "Mitten in der Nacht schreibt dir eine unbekannte Nummer – und sie weiß, was in deinem Kühlschrank liegt.\nDu ziehst jeden Stecker, doch um drei Uhr gehen alle Bildschirme von allein an.\nWürdest du alle Geräte sofort vom Strom trennen?\n\nErfundene Geschichte.",
+  "hashtags": [
+   "#shorts",
+   "#mystery",
+   "#smarthome",
+   "#countdown",
+   "#creepypasta",
+   "#unbekannt",
+   "#foryou",
+   "#viral"
+  ],
+  "tags": [
+   "unbekannte nummer",
+   "Smart-Home",
+   "countdown",
+   "mystery",
+   "gruselig",
+   "handy",
+   "zukunft",
+   "wohnzimmer",
+   "thriller",
+   "nachricht"
+  ],
+  "thumb_text": "ZIEH DEN STECKER",
+  "missing": null,
+  "cover_ms": 83630,
+  "duration": 83.5,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "noir",
+  "mp4": true
  }
 ]
