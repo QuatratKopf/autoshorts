@@ -1,5 +1,5 @@
 {
- "updated": 1795902933.0682046,
+ "updated": 1795904741.4065595,
  "enough": true,
  "counted": 51,
  "total": 54,
@@ -46,9 +46,9 @@
    "name": "🤯 What If",
    "n": 13,
    "avg_views": 1626,
-   "avg_likes": 45.3,
+   "avg_likes": 45.4,
    "like_rate": 2.79,
-   "avg_score": 2308
+   "avg_score": 2309
   },
   {
    "slug": "fakten",
@@ -57,7 +57,7 @@
    "avg_views": 1608,
    "avg_likes": 43.6,
    "like_rate": 2.71,
-   "avg_score": 2282
+   "avg_score": 2281
   },
   {
    "slug": "tiere",
@@ -110,8 +110,8 @@
    "n": 2,
    "avg_views": 452,
    "avg_likes": 21.0,
-   "like_rate": 4.64,
-   "avg_score": 798
+   "like_rate": 4.65,
+   "avg_score": 796
   }
  ],
  "weights": {
@@ -137,10 +137,10 @@
  ],
  "words_bad": [
   "remix",
-  "scheibe",
-  "klassikers",
-  "jede",
   "eines",
+  "scheibe",
+  "jede",
+  "klassikers",
   "spiegel"
  ],
  "top": [
