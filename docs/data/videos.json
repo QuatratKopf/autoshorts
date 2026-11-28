@@ -9308,5 +9308,50 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7713259019833527585?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 240,
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Smart-Home-Geräte im Haus auszuschalten – bis um drei Uhr nachts jedes Display im Wohnzimmer von alleine angeht und dein eigenes Gesicht aus der Zukunft zeigt.",
+  "status": "review",
+  "created": 1795889352.4999857,
+  "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
+  "description": "Dein Handy vibriert nachts mit einer unheimlichen Warnung\nPlötzlich schaltet sich im ganzen Haus die Technik von allein aus\nWürdest du alle Geräte sofort vom Strom trennen?",
+  "hashtags": [
+   "#shorts",
+   "#mystery",
+   "#smarthome",
+   "#countdown",
+   "#creepypasta",
+   "#unbekannt",
+   "#foryou",
+   "#viral"
+  ],
+  "tags": [
+   "unbekannte nummer",
+   "Smart-Home",
+   "countdown",
+   "mystery",
+   "gruselig",
+   "handy",
+   "zukunft",
+   "schlafzimmer",
+   "thriller",
+   "nachricht"
+  ],
+  "thumb_text": "SCHALTER UMLEGEN",
+  "missing": null,
+  "cover_ms": 73750,
+  "duration": 73.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "noir",
+  "mp4": true,
+  "slot": "2026-11-28 21:00",
+  "review_at": 1795889888.5497706
  }
 ]

@@ -1,0 +1,511 @@
+{
+ "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
+ "scenes": [
+  {
+   "text": "Eine unbekannte Nummer schickt dir plötzlich einen unheimlichen Countdown.",
+   "see": "Eine unbekannte Nummer schickt dir plötzlich einen unheimlichen Countdown auf dem Handy.",
+   "place": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "fridge"
+    },
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "tense",
+   "graphic": {
+    "type": "message",
+    "kicker": "UNBEKANNT",
+    "dark": false,
+    "lines": [
+     "Drei Uhr zwölf.",
+     "Schalte alles aus.",
+     "Niemand hilft dir.",
+     "!Öffne niemals die",
+     "!Tür."
+    ]
+   }
+  },
+  {
+   "text": "Du hältst es für einen schlechten Scherz und löschst die Nachricht sofort.",
+   "see": "Du hältst es für einen schlechten Scherz und löschst die Nachricht sofort.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Doch dann kommt der Beweis. Der Absender weiß genau, was du gestern getan hast.",
+   "see": "Doch dann kommt der Beweis. Der Absender weiß genau, was du gestern getan hast.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "?",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "ALLES BEKANNT"
+   }
+  },
+  {
+   "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
+   "see": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
+   "place": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "fridge"
+    },
+    {
+     "type": "pizza"
+    }
+   ],
+   "shot": "insert",
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "DER BEWEIS"
+   }
+  },
+  {
+   "text": "Du rennst in die Küche, öffnest die Tür und traust deinen Augen kaum.",
+   "see": "Du rennst in die Küche, öffnest die Tür und traust deinen Augen kaum.",
+   "place": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "fridge"
+    },
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Genau diese Dinge liegen drinnen. Jemand beobachtet jede Sekunde dein Leben.",
+   "see": "Genau diese Dinge liegen drinnen. Jemand beobachtet jede Sekunde dein Leben.",
+   "place": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "fridge"
+    },
+    {
+     "type": "cctv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Auf dem Display erscheint ein neuer Countdown mit einer strengen Anweisung.",
+   "see": "Auf dem Display erscheint ein neuer Countdown mit einer strengen Anweisung.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "display"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Trenne alle Smart Home Geräte sofort vom Strom, bevor die Zeit abläuft.",
+   "see": "Trenne alle Smart Home Geräte sofort vom Strom, bevor die Zeit abläuft.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Du ziehst die Stecker von Fernseher, Lautsprechern und der Heizung heraus.",
+   "see": "Du ziehst die Stecker von Fernseher, Lautsprechern und der Heizung heraus.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv"
+    },
+    {
+     "type": "lib_bassbox"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "checklist",
+    "title": "LISTE",
+    "items": [
+     [
+      "Fernseher",
+      true
+     ],
+     [
+      "Lautsprecher",
+      true
+     ],
+     [
+      "Heizung",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Doch der Router blinkt weiter rot und sendet ein unbekanntes Signal.",
+   "see": "Doch der Router blinkt weiter rot und sendet ein unbekanntes Signal.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "router"
+    }
+   ],
+   "shot": "insert",
+   "mood": "scary"
+  },
+  {
+   "text": "Im Fernsehen läuft plötzlich eine seltsame Eilmeldung ohne Ton.",
+   "see": "Im Fernsehen läuft plötzlich eine seltsame Eilmeldung ohne Ton.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "shocked",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "phone",
+    "mode": "alert",
+    "kicker": "EILMELDUNG",
+    "text": "SIGNAL GEORTET",
+    "value": "00:01",
+    "label": "ACHTUNG"
+   }
+  },
+  {
+   "text": "Die Nachricht war keine Drohung, sondern eine Warnung vor dir selbst.",
+   "see": "Die Nachricht war keine Drohung, sondern eine Warnung vor dir selbst.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Um Punkt drei Uhr nachts gehen alle Displays im Wohnzimmer von alleine an.",
+   "see": "Um Punkt drei Uhr nachts gehen alle Displays im Wohnzimmer von alleine an.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv"
+    },
+    {
+     "type": "display"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "point",
+     "pos": 330,
+     "emotion": "worried"
+    }
+   ],
+   "mood": "tense",
+   "hud": "3:00 UHR"
+  },
+  {
+   "text": "Jeder Bildschirm flackert in kaltem blauem Licht und zeigt ein Gesicht.",
+   "see": "Jeder Bildschirm flackert in kaltem blauem Licht und zeigt ein Gesicht.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "scared",
+     "pos": "center",
+     "speaks": true
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Du starrst fassungslos auf den Monitor und erkennst die grausame Wahrheit.",
+   "see": "Du starrst fassungslos auf den Monitor und erkennst die grausame Wahrheit.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Auf dem Hauptbildschirm lächelt dich dein eigenes Gesicht aus der Zukunft an.",
+   "see": "Auf dem Hauptbildschirm lächelt dich dein eigenes Gesicht aus der Zukunft an.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "scared",
+     "pos": "center",
+     "speaks": true
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "DU BIST ES"
+   }
+  },
+  {
+   "text": "Der Absender der Nachricht warst die ganze Zeit du selbst.",
+   "see": "Der Absender der Nachricht warst die ganze Zeit du selbst.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Und das Handy in deiner Hand fängt plötzlich an extrem heiß zu werden.",
+   "see": "Und das Handy in deiner Hand fängt plötzlich an extrem heiß zu werden.",
+   "place": "livingroom",
+   "time": "night",
+   "weather": "heat",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Weil du den letzten Stecker nicht rechtzeitig gezogen hast.",
+   "see": "Weil du den letzten Stecker nicht rechtzeitig gezogen hast.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    },
+    {
+     "type": "lib_stecker"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}
