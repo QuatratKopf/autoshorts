@@ -1,5 +1,5 @@
 {
- "updated": 1795890027.0751317,
+ "updated": 1795892088.02684,
  "enough": true,
  "counted": 51,
  "total": 53,
@@ -45,10 +45,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 13,
-   "avg_views": 1619,
+   "avg_views": 1624,
    "avg_likes": 45.2,
-   "like_rate": 2.79,
-   "avg_score": 2298
+   "like_rate": 2.78,
+   "avg_score": 2303
   },
   {
    "slug": "fakten",
@@ -57,16 +57,16 @@
    "avg_views": 1594,
    "avg_likes": 43.6,
    "like_rate": 2.73,
-   "avg_score": 2268
+   "avg_score": 2267
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 4,
-   "avg_views": 1458,
+   "avg_views": 1460,
    "avg_likes": 37.0,
    "like_rate": 2.54,
-   "avg_score": 2038
+   "avg_score": 2040
   },
   {
    "slug": "storys",
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 2,
-   "avg_views": 1070,
+   "avg_views": 1071,
    "avg_likes": 36.0,
    "like_rate": 3.36,
-   "avg_score": 1630
+   "avg_score": 1631
   },
   {
    "slug": "musik",
@@ -99,10 +99,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 1,
-   "avg_views": 661,
+   "avg_views": 665,
    "avg_likes": 11.0,
-   "like_rate": 1.66,
-   "avg_score": 826
+   "like_rate": 1.65,
+   "avg_score": 830
   },
   {
    "slug": "grusel",
@@ -115,7 +115,7 @@
   }
  ],
  "weights": {
-  "fakten": 1.08,
+  "fakten": 1.07,
   "grusel": 0.5,
   "tiere": 0.97,
   "whatif": 1.09,
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 2107 Aufrufe, 2.19 % Likes).",
   "Schwächste Kategorie: 👻 Grusel (Ø 452 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2169 zu 1157 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2170 zu 1157 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -138,9 +138,9 @@
  "words_bad": [
   "remix",
   "klassikers",
-  "scheibe",
   "jede",
   "eines",
+  "scheibe",
   "spiegel"
  ],
  "top": [
@@ -200,11 +200,11 @@
    "id": 224,
    "title": "Tiefsee-Anglerfisch: Die Falle aus Licht",
    "category": "tiere",
-   "views": 415,
+   "views": 419,
    "likes": 14,
    "comments": 0,
    "shares": 0,
-   "score": 625
+   "score": 629
   },
   {
    "id": 196,
