@@ -1,5 +1,5 @@
 {
- "updated": 1795904741.4065595,
+ "updated": 1795906531.1869197,
  "enough": true,
  "counted": 51,
  "total": 54,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 6,
-   "avg_views": 2108,
+   "avg_views": 2107,
    "avg_likes": 46.2,
    "like_rate": 2.19,
-   "avg_score": 2822
+   "avg_score": 2821
   },
   {
    "slug": "liebe",
@@ -54,10 +54,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 9,
-   "avg_views": 1608,
+   "avg_views": 1611,
    "avg_likes": 43.6,
-   "like_rate": 2.71,
-   "avg_score": 2281
+   "like_rate": 2.7,
+   "avg_score": 2284
   },
   {
    "slug": "tiere",
@@ -65,7 +65,7 @@
    "n": 4,
    "avg_views": 1460,
    "avg_likes": 37.0,
-   "like_rate": 2.53,
+   "like_rate": 2.54,
    "avg_score": 2040
   },
   {
@@ -82,9 +82,9 @@
    "name": "🔥 Motivation",
    "n": 2,
    "avg_views": 1074,
-   "avg_likes": 36.5,
-   "like_rate": 3.4,
-   "avg_score": 1642
+   "avg_likes": 36.0,
+   "like_rate": 3.35,
+   "avg_score": 1634
   },
   {
    "slug": "musik",
@@ -121,13 +121,13 @@
   "whatif": 1.09,
   "comedy": 1.33,
   "vergleich": 1.09,
-  "motivation": 0.78,
+  "motivation": 0.77,
   "nachricht": 1.2
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 2108 Aufrufe, 2.19 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 2107 Aufrufe, 2.19 % Likes).",
   "Schwächste Kategorie: 👻 Grusel (Ø 452 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2175 zu 1158 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2175 zu 1157 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -137,10 +137,10 @@
  ],
  "words_bad": [
   "remix",
-  "eines",
-  "scheibe",
   "jede",
   "klassikers",
+  "eines",
+  "scheibe",
   "spiegel"
  ],
  "top": [
@@ -200,11 +200,11 @@
    "id": 224,
    "title": "Tiefsee-Anglerfisch: Die Falle aus Licht",
    "category": "tiere",
-   "views": 423,
+   "views": 419,
    "likes": 14,
    "comments": 0,
    "shares": 0,
-   "score": 633
+   "score": 629
   },
   {
    "id": 196,
