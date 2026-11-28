@@ -1,5 +1,5 @@
 {
- "updated": 1795895677.8249857,
+ "updated": 1795897494.0165927,
  "enough": true,
  "counted": 51,
  "total": 54,
@@ -48,16 +48,16 @@
    "avg_views": 1625,
    "avg_likes": 45.2,
    "like_rate": 2.78,
-   "avg_score": 2304
+   "avg_score": 2306
   },
   {
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 9,
-   "avg_views": 1595,
-   "avg_likes": 43.6,
-   "like_rate": 2.73,
-   "avg_score": 2268
+   "avg_views": 1604,
+   "avg_likes": 43.7,
+   "like_rate": 2.72,
+   "avg_score": 2279
   },
   {
    "slug": "tiere",
@@ -65,7 +65,7 @@
    "n": 4,
    "avg_views": 1460,
    "avg_likes": 37.0,
-   "like_rate": 2.54,
+   "like_rate": 2.53,
    "avg_score": 2040
   },
   {
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 2,
-   "avg_views": 1070,
+   "avg_views": 1072,
    "avg_likes": 36.0,
-   "like_rate": 3.37,
-   "avg_score": 1630
+   "like_rate": 3.36,
+   "avg_score": 1632
   },
   {
    "slug": "musik",
@@ -110,24 +110,24 @@
    "n": 2,
    "avg_views": 452,
    "avg_likes": 21.0,
-   "like_rate": 4.65,
-   "avg_score": 796
+   "like_rate": 4.64,
+   "avg_score": 798
   }
  ],
  "weights": {
-  "fakten": 1.07,
+  "fakten": 1.08,
   "grusel": 0.5,
   "tiere": 0.97,
   "whatif": 1.09,
-  "comedy": 1.34,
-  "vergleich": 1.1,
+  "comedy": 1.33,
+  "vergleich": 1.09,
   "motivation": 0.77,
   "nachricht": 1.2
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 2107 Aufrufe, 2.19 % Likes).",
   "Schwächste Kategorie: 👻 Grusel (Ø 452 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2171 zu 1157 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2173 zu 1158 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -137,9 +137,9 @@
  ],
  "words_bad": [
   "remix",
-  "klassikers",
-  "scheibe",
   "jede",
+  "scheibe",
+  "klassikers",
   "eines",
   "spiegel"
  ],
@@ -200,11 +200,11 @@
    "id": 224,
    "title": "Tiefsee-Anglerfisch: Die Falle aus Licht",
    "category": "tiere",
-   "views": 419,
+   "views": 423,
    "likes": 14,
    "comments": 0,
    "shares": 0,
-   "score": 629
+   "score": 633
   },
   {
    "id": 196,
