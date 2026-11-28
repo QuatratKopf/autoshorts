@@ -1,560 +1,4 @@
 {
- "2026-11-27 21:00": {
-  "category": "fakten",
-  "topic": "Der Tetris-Effekt: Warum dein Gehirn nach dem Zocken einfach weiterspielt – Vorgaben als Stichpunkte, nicht wörtlich abschreiben, in Du-Form erzählen, jeder Satz mit neuem Inhalt, in jeder Szene tut die Figur etwas. Nur diese geprüften Fakten in dieser Reihenfolge: 1) Einstieg: Du schließt nach Stunden Tetris die Augen, und vor deinem inneren Auge fallen weiter bunte Blöcke. 2) Das hat einen Namen: Tetris-Effekt. 3) Am Tag danach überlegst du im Supermarkt, wie die Kartons lückenlos ins Regal passen. 4) Der früheste bekannte Beleg für den Namen ist ein Artikel im Magazin Wired vom Mai 1994. 5) Im Jahr 2000 berichteten Schlafforscher im Fachblatt Science: Wer tagsüber Tetris gespielt hatte, sah beim Einschlafen fallende Steine. 6) Das Verblüffende daran: Sogar Menschen mit schwerem Gedächtnisverlust sahen die Steine, obwohl sie sich gar nicht erinnern konnten, das Spiel gespielt zu haben. 7) Erklärung der Forscher: Dein Gehirn übt Gelerntes beim Einschlafen weiter, vermutlich über das Gedächtnis für Abläufe und Können, nicht über bewusste Erinnerung. 8) Eine weitere Studie: Nach drei Monaten Tetris war die Hirnrinde der Testpersonen an einer Stelle messbar dicker. 9) Das gibt es auch bei anderen Spielen, Forscher nennen es Game Transfer Phenomena: Spieler berichten, dass sie die Musik des Spiels noch im Kopf hören und auf der Straße kurz Symbole aus dem Spiel in der Luft schweben sehen. 10) Der Effekt lässt sich sogar nutzen: In einer Studie des Karolinska-Instituts und der Universität Oxford mit einundsiebzig Unfallopfern spielte die Hälfte in der Notaufnahme innerhalb von sechs Stunden nach dem Unfall Tetris. 11) Ergebnis: Wer gespielt hatte, hatte in der Woche danach weniger belastende Erinnerungsbilder an den Unfall als die Vergleichsgruppe. 12) Fazit: Die fallenden Blöcke sind kein Schaden, sondern ein Zeichen dafür, dass dein Gehirn lernt. Schlussfrage an die Zuschauer: Welches Spiel hat dich schon mal bis in den Schlaf verfolgt? Keine anderen Zahlen und keine Prozentangaben. Jahreszahlen nur 1994 und 2000, keine anderen Jahreszahlen. Verboten: achtzig Prozent, Zwei-Stunden-Regel, Pausenregel, Blick ins Grüne, Dauerfeuer, Denkorgan, Lebensbalken, Minimap, Personennamen, Sätze ohne Inhalt wie „genau deshalb schaust du wieder hin“. Das Gehirn als eigene Figur höchstens in zwei Szenen. Titel: Tetris-Effekt: Warum dein Gehirn weiterspielt. Titelbild-Text: GEHIRN SPIELT WEITER",
-  "trend": null,
-  "script": {
-   "title": "Tetris-Effekt: Warum dein Gehirn weiterspielt",
-   "description": "Zockst du abends so lange, bis du die Steine im Schlaf siehst?\nDas Phänomen ist wissenschaftlich erforscht und verändert dein Gehirn messbar.\nWelches Spiel hat dich schon mal bis in den Schlaf verfolgt?",
-   "hashtags": [
-    "#shorts",
-    "#gaming",
-    "#tetris",
-    "#fakten",
-    "#wissenschaft",
-    "#gehirn",
-    "#psychologie",
-    "#viral"
-   ],
-   "tags": [
-    "tetris effekt",
-    "gaming fakten",
-    "gehirn spiel",
-    "schlafforschung",
-    "game transfer phenomena",
-    "tetris",
-    "traum gaming"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a gamer staring with wide open eyes into thin air, illuminated by screen light, overlaid with glowing colorful falling puzzle blocks grid, dramatic lighting, upper third clear",
-    "text": "GEHIRN SPIELT WEITER"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "lila",
-     "hat": "headphones",
-     "hair": "curly",
-     "hair_color": "dunkelbraun",
-     "gender": "w",
-     "skin": "weiß"
-    },
-    "gehirn": {
-     "kind": "brain"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Du schließt nach Stunden Tetris die Augen und siehst weiter fallende Blöcke.",
-     "see": "Du liegst im Bett und siehst fallende Blöcke",
-     "place": "bedroom",
-     "time": "night",
-     "props": [
-      {
-       "type": "konsole"
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "sleep",
-       "emotion": "",
-       "emote": "?",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "tense",
-     "overlay": {
-      "type": "card",
-      "text": "TETRIS IM KOPF"
-     }
-    },
-    {
-     "text": "Dieses schräge Phänomen hat sogar einen wissenschaftlichen Namen: Der Tetris-Effekt.",
-     "see": "Grafik zeigt den Namen des Phänomens",
-     "place": "zimmer",
-     "time": "night",
-     "props": [
-      {
-       "type": "lib_tetrisblock"
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "pos": "offleft",
-       "to": "center",
-       "emotion": "",
-       "speaks": true
-      }
-     ],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "badge",
-      "kicker": "PHÄNOMEN",
-      "text": "TETRIS-EFFEKT",
-      "dark": false
-     }
-    },
-    {
-     "text": "Am Tag danach räumst du Kartons ein und fragst dich sofort, wie sie ins Supermarktregal passen.",
-     "see": "Du ordnest Kartons im Supermarkt gedanklich ein",
-     "place": "supermarket",
-     "time": "day",
-     "props": [
-      {
-       "type": "shelf"
-      },
-      {
-       "type": "box"
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "think",
-       "emotion": "",
-       "emote": "idea",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "calm",
-     "crowd": "walk"
-    },
-    {
-     "text": "Der früheste bekannte Beleg für diesen Namen ist ein Artikel im Magazin Wired vom Mai 1994.",
-     "see": "Zeitungsausschnitt aus dem Jahr 1994",
-     "place": "office",
-     "time": "day",
-     "props": [
-      {
-       "type": "lib_magazin"
-      }
-     ],
-     "shot": "graphic",
-     "mood": "calm",
-     "crowd": "walk",
-     "graphic": {
-      "type": "news",
-      "kicker": "WIRED-MAGAZIN",
-      "sub": "Erste Erwähnung des Phänomens",
-      "text": "MAI 1994",
-      "dark": false
-     }
-    },
-    {
-     "text": "Im Jahr 2000 berichteten Schlafforscher im Fachblatt Science über dieses Thema.",
-     "see": "Fachjournal Science mit der Forschungsarbeit",
-     "place": "labor",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "pos": "offleft",
-       "to": "center",
-       "emotion": "",
-       "speaks": true
-      }
-     ],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "badge",
-      "kicker": "WIßENSCHAFT 2000",
-      "text": "SCHLAFFORSCHUNG",
-      "dark": false
-     }
-    },
-    {
-     "text": "Wer tagsüber Tetris gespielt hatte, sah beim Einschlafen wieder fallende Steine.",
-     "see": "Du schläfst und siehst Steine vor Augen",
-     "place": "bedroom",
-     "time": "day",
-     "props": [
-      {
-       "type": "lib_tetrisblock"
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "sleep",
-       "emotion": "",
-       "emote": "music",
-       "kind": "",
-       "hold": "phone",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "calm"
-    },
-    {
-     "text": "Sogar Menschen mit schwerem Gedächtnisverlust sahen die Steine.",
-     "see": "Erstaunter Patient mit Gedächtnisverlust",
-     "place": "labor",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "?",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "close",
-     "mood": "tense"
-    },
-    {
-     "text": "Obwohl sie sich gar nicht erinnern konnten, das Spiel jemals gespielt zu haben.",
-     "see": "Du schüttelst ratlos den Kopf vor der Konsole",
-     "place": "lab",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "think",
-       "emotion": "",
-       "emote": "?",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "calm"
-    },
-    {
-     "text": "Dein Gehirn übt Gelerntes beim Einschlafen einfach unbewusst weiter.",
-     "see": "Das Gehirn trainiert fleißig im Schlaf",
-     "place": "bedroom",
-     "time": "night",
-     "props": [
-      {
-       "type": "lib_tetrisblock"
-      }
-     ],
-     "actors": [
-      {
-       "id": "gehirn",
-       "speaks": true,
-       "action": "run",
-       "emotion": "happy",
-       "emote": "!",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "happy",
-     "overlay": {
-      "type": "note",
-      "title": "GEHIRN-UPDATE",
-      "text": "Übt automatisch im Schlaf"
-     }
-    },
-    {
-     "text": "Es nutzt dafür das Gedächtnis für Abläufe, nicht die bewusste Erinnerung.",
-     "see": "Das Gehirn verarbeitet Abläufe",
-     "place": "lab",
-     "time": "day",
-     "actors": [
-      {
-       "id": "gehirn",
-       "speaks": true,
-       "action": "point",
-       "emotion": "",
-       "emote": "idea",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "calm"
-    },
-    {
-     "text": "Nach drei Monaten Tetris war die Hirnrinde der Testpersonen messbar dicker.",
-     "see": "Zähler zeigt drei Monate Training",
-     "place": "labor",
-     "time": "day",
-     "props": [
-      {
-       "type": "lib_tetrisblock"
-      }
-     ],
-     "actors": [
-      {
-       "id": "gehirn",
-       "action": "walk",
-       "pos": "offleft",
-       "to": "center",
-       "emotion": "",
-       "speaks": true
-      }
-     ],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "number",
-      "kicker": "STUDIEN-ERGEBNIS",
-      "value": "3 MONATE",
-      "label": "HIRNRINDE MESSBAR DICKER",
-      "dark": false
-     }
-    },
-    {
-     "text": "Forscher nennen solche Effekte heute ganz offiziell Game Transfer Phenomena.",
-     "see": "Einblenden des Fachbegriffs",
-     "place": "lab",
-     "time": "day",
-     "props": [
-      {
-       "type": "computer"
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "",
-     "mood": "calm",
-     "graphic": null,
-     "overlay": {
-      "type": "card",
-      "text": "GAME TRANSFER"
-     }
-    },
-    {
-     "text": "Spieler hören plötzlich Musik im Kopf oder sehen Symbole in der Luft schweben.",
-     "see": "Du gehst auf der Straße und siehst schwebende Spiel-Symbole",
-     "place": "street",
-     "backdrop": {
-      "ground": "road",
-      "elements": [
-       "city"
-      ]
-     },
-     "time": "day",
-     "props": [
-      {
-       "type": "markers"
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "point",
-       "emotion": "shocked",
-       "emote": "music",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "tense",
-     "crowd": "worried"
-    },
-    {
-     "text": "Du denkst, das ist nur eine Spielerei? Falsch, man kann es medizinisch nutzen.",
-     "see": "Du schüttelst den Kopf zur Überraschung",
-     "place": "labor",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "wave",
-       "emotion": "worried",
-       "emote": "!",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "overlay": {
-      "type": "stamp",
-      "text": "FALSCH",
-      "color": "red"
-     }
-    },
-    {
-     "text": "In einer Studie mit einundsiebzig Unfallopfern spielte die Hälfte direkt in der Notaufnahme Tetris.",
-     "see": "Du sitzt in der Notaufnahme und spielst auf der Konsole",
-     "place": "hospital",
-     "time": "day",
-     "props": [
-      {
-       "type": "konsole"
-      },
-      {
-       "type": "lib_tetrisblock"
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "sit",
-       "emotion": "",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "calm",
-     "crowd": "worried",
-     "overlay": {
-      "type": "card",
-      "text": "71 UNFALLOPFER"
-     }
-    },
-    {
-     "text": "Das Spiel musste innerhalb von sechs Stunden nach dem Unfall gestartet werden.",
-     "see": "Ein Countdown zeigt sechs Stunden",
-     "place": "hospital",
-     "time": "day",
-     "props": [
-      {
-       "type": "clock"
-      }
-     ],
-     "mood": "tense",
-     "crowd": "worried",
-     "overlay": {
-      "type": "counter",
-      "label": "ZEITFENSTER",
-      "value": 6,
-      "unit": "STUNDEN"
-     }
-    },
-    {
-     "text": "Wer spielte, hatte danach messbar weniger belastende Erinnerungsbilder an das Ereignis.",
-     "see": "Vergleichsdiagramm zeigt weniger belastende Erinnerungen",
-     "place": "hospital",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "calm"
-    },
-    {
-     "text": "Die fallenden Blöcke sind also kein Schaden, sondern ein klares Zeichen für ein lernendes Gehirn.",
-     "see": "Das Gehirn freut sich über den Lernerfolg",
-     "place": "bedroom",
-     "time": "day",
-     "actors": [
-      {
-       "id": "gehirn",
-       "speaks": true,
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "happy",
-     "overlay": {
-      "type": "stamp",
-      "text": "GEHIRN LERNT",
-      "color": "green"
-     }
-    },
-    {
-     "text": "Welches Spiel hat dich schon mal bis in den Schlaf verfolgt?",
-     "see": "Du sitzt zufrieden im Bett und zockst weiter",
-     "place": "bedroom",
-     "time": "night",
-     "props": [
-      {
-       "type": "konsole"
-      },
-      {
-       "type": "computer"
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "heart",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "happy"
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Tetris-Effekt: Warum dein Gehirn weiterspielt",
-  "created": 1795793321.5915947
- },
  "2026-11-28 13:00": {
   "category": "vergleich",
   "topic": "Barbershop gegen Friseursalon – wer verdient mehr?",
@@ -2666,5 +2110,732 @@
   ],
   "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
   "created": 1795879077.9650474
+ },
+ "2026-11-29 13:00": {
+  "category": "comedy",
+  "topic": "Die lustigsten Ausreden, um sich vor Hausarbeit zu drücken",
+  "trend": null,
+  "script": {
+   "title": "Die besten Ausreden für Hausarbeit, die wirklich funktionieren",
+   "description": "Willst du nie wieder freiwillig staubsaugen?\nHier sind drei kreative Ausreden für faule Tage.\nWelche davon probierst du heute aus?",
+   "hashtags": [
+    "#shorts",
+    "#comedy",
+    "#hausarbeit",
+    "#relatable",
+    "#genz",
+    "#fyp",
+    "#viral",
+    "#humor"
+   ],
+   "tags": [
+    "hausarbeit ausreden",
+    "kein bock auf putzen",
+    "comedy skit",
+    "alltagsgeschichten",
+    "humor"
+   ],
+   "thumbnail": {
+    "place": "livingroom",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "vacuum_broken"
+    ],
+    "weather": "",
+    "image": "Close-up of a young person staring in panic at a giant monster made of dust bunnies holding a vacuum cleaner, vibrant cartoon style, empty space in the upper third",
+    "text": "KEIN BOCK AUF PUTZEN"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grün",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "w",
+     "skin": "hell"
+    },
+    "staubsauger": {
+     "kind": "robot"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Drei völlig absurd ehrliche Ausreden, um nie wieder Hausarbeit zu machen.",
+     "image": "Young woman standing in living room looking down at her sticky floor with worried expression",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Boden",
+      "archäologischen Fundort"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "TAG 4 OHNE PUTZEN"
+     },
+     "see": "Du stehst im Wohnzimmer und denkst über Ausreden nach.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb habe ich ernsthaft behauptet, mein Staubsauger leidet an schwerer Existenzangst.",
+     "image": "Vacuum cleaner robot staring dramatically at a wall",
+     "who": [
+      "staubsauger"
+     ],
+     "place": "hallway",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Staubsauger",
+      "Existenzangst"
+     ],
+     "overlay": null,
+     "see": "Du stehst im Flur neben dem Staubsauger und zeigst darauf.",
+     "time": "day",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Er braucht erst eine Therapie, sonst streikt das ganze Wohnzimmer.",
+     "image": "Vacuum cleaner with tiny arms crossed, looking stubborn",
+     "who": [
+      "staubsauger"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Therapie",
+      "streikt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "STREIK IN SICHT"
+     },
+     "see": "Der Staubsauger steht einsam im Wohnzimmer.",
+     "time": "day",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber mein Staubsauger ließ sich nicht erweichen und drohte mit sofortiger Kündigung.",
+     "image": "Vacuum cleaner holding a tiny resignation letter",
+     "who": [
+      "staubsauger"
+     ],
+     "place": "livingroom",
+     "camera": "pan_left",
+     "sfx": "ding",
+     "highlight": [
+      "Kündigung"
+     ],
+     "overlay": null,
+     "see": "Der Staubsauger hat einen aufgesprungenen Deckel und eine Staubwolke.",
+     "time": "day",
+     "props": [
+      "vacuum_broken"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Also musste Plan B her, denn Hausarbeit ist eindeutig ein Fall für die Genfer Konvention.",
+     "image": "Young woman reading a massive heavy law book with serious face",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Plan B",
+      "Genfer Konvention"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "REGEL #1",
+      "text": "Kein Putzen nach Gesetz"
+     },
+     "see": "Du sitzt ratlos auf dem Sofa im Wohnzimmer.",
+     "time": "day",
+     "props": [
+      "sofa"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ich erklärte meiner Familie hochheilig, dass Staubflocken ab jetzt geschützte Haustiere sind.",
+     "image": "Young woman pointing at a small dust bunny on the floor like it is a puppy",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Staubflocken",
+      "geschützte Haustiere"
+     ],
+     "overlay": null,
+     "see": "Du kniest auf dem Boden im Wohnzimmer und betrachtest Staubflocken.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wer jetzt saugt, begeht Tierquälerei, aber wie reagierten meine Eltern darauf?",
+     "image": "Vacuum cleaner looking shocked and dropping its plug",
+     "who": [
+      "staubsauger"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Tierquälerei",
+      "Wollmäusen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "VERBOTEN",
+      "color": "red"
+     },
+     "see": "Du schaust erschrocken zur Seite, weil jemand kommt.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mama kam rein, sah den Boden und fragte nur, ob ich eigentlich noch alle Tassen im Schrank habe.",
+     "image": "Mother character standing at the door looking very disappointed",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Mama",
+      "Tassen im Schrank"
+     ],
+     "overlay": null,
+     "see": "Mama kommt ins Wohnzimmer und schaut streng.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "mama",
+       "action": "talk",
+       "emotion": "angry",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Antwort war nein, denn die Tassen standen alle in der Spüle und hatten längst gestreikt.",
+     "image": "Kitchen sink overflowing with dirty plates and mugs with angry faces",
+     "who": [],
+     "place": "kitchen",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Spüle",
+      "streikte"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "TASSEN IM STREIK",
+      "value": 14,
+      "unit": "STÜCK"
+     },
+     "see": "In der Küche steht die Spüle voller Tassen.",
+     "time": "day",
+     "props": [
+      "kaffeetasse"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie forderten bessere Arbeitsbedingungen, doch wer bezahlt diesen teuren Streik?",
+     "image": "Coffee maker glaring at the dirty mugs",
+     "who": [],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Arbeitsbedingungen",
+      "Kaffeemaschine"
+     ],
+     "overlay": null,
+     "see": "Du stehst in der Küche vor der Spüle und zuckst mit den Schultern.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nur wer soll das bezahlen, wenn mein Erspartes komplett für Lieferdienst draufgeht.",
+     "image": "Young woman looking at an empty wallet with sad face",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "tick",
+     "highlight": [
+      "Erspartes",
+      "Lieferdienst"
+     ],
+     "overlay": {
+      "type": "bar",
+      "label": "GELD",
+      "value": 2
+     },
+     "see": "Du sitzt am Tisch und zählst Geld.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb blieb mir nur die allerletzte und absolut todsichere Ausrede.",
+     "image": "Young woman whispering with dramatic suspicious look",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "todsichere Ausrede"
+     ],
+     "overlay": null,
+     "see": "Du stehst entschlossen im Zimmer und ballst die Fuste.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ich tat einfach so, als wäre ich von Aliens entführt und sofort wieder zurückgebracht worden.",
+     "image": "Young woman looking up at the ceiling with green glowing light effect",
+     "who": [
+      "du"
+     ],
+     "place": "space",
+     "camera": "pan_up",
+     "sfx": "boom",
+     "highlight": [
+      "Aliens",
+      "entführt"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "UFO ALARM"
+     },
+     "see": "Ein UFO schwebt draußen vor dem Fenster.",
+     "backdrop": {
+      "sky": "night",
+      "ground": "rock",
+      "elements": [
+       "city"
+      ]
+     },
+     "time": "night",
+     "props": [
+      "ufo"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Aliens haben mich komplett durchgecheckt und meinten, mein Zimmer strahlt pure Chaostheorie aus.",
+     "image": "A small cute alien looking at a messy room through a scanner",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Chaostheorie"
+     ],
+     "overlay": null,
+     "see": "Du stehst im Zimmer und schaust nachdenklich an die Decke.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jeder Versuch aufzuräumen würde das Raum-Zeit-Gefüge sofort komplett zerstören.",
+     "image": "Clocks melting and floating in the messy room",
+     "who": [],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "Raum-Zeit-Gefüge",
+      "zerstören"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "GEFAHR"
+     },
+     "see": "Ein Riss im Raum-Zeit-Gefüge erscheint als Grafik.",
+     "time": "day",
+     "props": [
+      "crack"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mama nickte langsam, musterte das Chaos und schloss leise die Zimmertür.",
+     "image": "Mother backing out of the room and gently closing the door in defeat",
+     "who": [],
+     "place": "hallway",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "nickte langsam",
+      "schloss die Tür"
+     ],
+     "overlay": null,
+     "see": "Mama schließt leise die Zimmertür von außen.",
+     "time": "day",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "mama",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Perfekt, dachte ich, bis mein Staubsauger plötzlich anfing, fließend Latein zu sprechen.",
+     "image": "Vacuum cleaner's LED screen glowing with ancient text and glowing eyes",
+     "who": [
+      "staubsauger"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "Staubsauger",
+      "Latein sprechen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "FEHLER 404"
+     },
+     "see": "Du schaust erschrocken auf den Staubsauger in der Ecke.",
+     "time": "day",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Er verlangte ab sofort die Weltherrschaft oder zumindest einen neuen HEPA-Filter.",
+     "image": "Vacuum cleaner looking heroic with a small crown drawn on it",
+     "who": [
+      "staubsauger"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Weltherrschaft",
+      "HEPA-Filter"
+     ],
+     "overlay": null,
+     "see": "Der Staubsauger steht bedrohlich im Raum.",
+     "time": "day",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Boden klebt so stark, dass ich offiziell zum archäologischen Fundort erklärt wurde.",
+     "image": "Young woman staring blankly at the floor as the vacuum cleaner rolls away laughing",
+     "who": [
+      "du",
+      "staubsauger"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Boden",
+      "archäologischen Fundort"
+     ],
+     "overlay": {
+      "type": "choice",
+      "a": "Sofort aufräumen",
+      "b": "Staubsauger adoptieren"
+     },
+     "see": "Du stehst im Flur und klebst mit den Schuhen am Boden fest.",
+     "time": "day",
+     "props": [
+      "schuh"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Die besten Ausreden für Hausarbeit, die wirklich funktionieren",
+  "created": 1795890003.8131475
  }
 }

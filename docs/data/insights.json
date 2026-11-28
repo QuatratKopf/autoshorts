@@ -1,5 +1,5 @@
 {
- "updated": 1795887697.598327,
+ "updated": 1795890027.0751317,
  "enough": true,
  "counted": 51,
  "total": 53,
@@ -45,10 +45,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 13,
-   "avg_views": 1622,
+   "avg_views": 1619,
    "avg_likes": 45.2,
-   "like_rate": 2.78,
-   "avg_score": 2302
+   "like_rate": 2.79,
+   "avg_score": 2298
   },
   {
    "slug": "fakten",
@@ -99,10 +99,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 1,
-   "avg_views": 660,
+   "avg_views": 661,
    "avg_likes": 11.0,
-   "like_rate": 1.67,
-   "avg_score": 825
+   "like_rate": 1.66,
+   "avg_score": 826
   },
   {
    "slug": "grusel",
@@ -115,7 +115,7 @@
   }
  ],
  "weights": {
-  "fakten": 1.07,
+  "fakten": 1.08,
   "grusel": 0.5,
   "tiere": 0.97,
   "whatif": 1.09,
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 2107 Aufrufe, 2.19 % Likes).",
   "Schwächste Kategorie: 👻 Grusel (Ø 452 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2170 zu 1157 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2169 zu 1157 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -137,10 +137,10 @@
  ],
  "words_bad": [
   "remix",
-  "jede",
-  "scheibe",
-  "eines",
   "klassikers",
+  "scheibe",
+  "jede",
+  "eines",
   "spiegel"
  ],
  "top": [
@@ -200,11 +200,11 @@
    "id": 224,
    "title": "Tiefsee-Anglerfisch: Die Falle aus Licht",
    "category": "tiere",
-   "views": 416,
+   "views": 415,
    "likes": 14,
    "comments": 0,
    "shares": 0,
-   "score": 626
+   "score": 625
   },
   {
    "id": 196,
