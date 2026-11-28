@@ -9313,7 +9313,7 @@
   "id": 240,
   "category": "nachricht",
   "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Smart-Home-Geräte im Haus auszuschalten – bis um drei Uhr nachts jedes Display im Wohnzimmer von alleine angeht und dein eigenes Gesicht aus der Zukunft zeigt.",
-  "status": "review",
+  "status": "discarded",
   "created": 1795889352.4999857,
   "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
   "description": "Dein Handy vibriert nachts mit einer unheimlichen Warnung\nPlötzlich schaltet sich im ganzen Haus die Technik von allein aus\nWürdest du alle Geräte sofort vom Strom trennen?",
@@ -9352,6 +9352,7 @@
   "look": "noir",
   "mp4": true,
   "slot": "2026-11-28 21:00",
-  "review_at": 1795889888.5497706
+  "review_at": 1795889888.5497706,
+  "error": "Bei der Prüfung verworfen: Nachricht nie im Bild, Bildschirme zeigen kein Gesicht, Router blau statt rot, Beschreibung falsch"
  }
 ]
