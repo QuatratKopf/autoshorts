@@ -4926,3 +4926,27 @@ def fallblocks(img, t, floor=1240, cell=70):
         img.alpha_composite(layer)
     else:
         img.paste(layer, (0, 0), layer)
+
+
+# ------------------------------------------------------------------ Router mit roter Störungs-Leuchte (Prüfung 28.11.2026, Video 240)
+def p_router_red(d, x, t, s=1.0):
+    """WLAN-Router auf einem kleinen Regalbrett: drei Antennen, vier Lämpchen – das erste blinkt groß und rot (Störung). „Doch der Router blinkt
+    weiter rot“ zeigte den gelernten Router mit ruhigen blauen Funkwellen: das Gegenteil des Satzes."""
+    on = (t * 1.7) % 1.0 < 0.62
+    _r(d, (x - 230, GROUND - 40, x + 230, GROUND), (150, 104, 70), 8)                                # Regalbrett
+    for ax, tilt in ((-150, -22), (0, 0), (150, 22)):                                                # Antennen
+        d.line((x + ax, GROUND - 190, x + ax + tilt, GROUND - 420), fill=INK, width=26)
+        d.line((x + ax, GROUND - 190, x + ax + tilt, GROUND - 414), fill=(52, 56, 68), width=14)
+    _r(d, (x - 210, GROUND - 200, x + 210, GROUND - 40), (226, 230, 238), 26)                        # Gehäuse
+    d.rounded_rectangle((x - 180, GROUND - 176, x + 180, GROUND - 150), 10, fill=(190, 196, 208))
+    if on:                                                                                           # roter Schein um das Störungs-Lämpchen
+        for r_, a_ in ((74, 40), (56, 70), (40, 110)):
+            d.ellipse((x - 140 - r_, GROUND - 96 - r_, x - 140 + r_, GROUND - 96 + r_), fill=(240, 50, 44, a_))
+    d.ellipse((x - 166, GROUND - 122, x - 114, GROUND - 70), fill=(244, 56, 48) if on else (96, 30, 30), outline=INK, width=6)
+    for i in range(3):                                                                               # die anderen Lämpchen sind aus
+        d.ellipse((x - 70 + i * 62, GROUND - 112, x - 38 + i * 62, GROUND - 80), fill=(70, 74, 86), outline=INK, width=5)
+    d.rounded_rectangle((x + 130, GROUND - 106, x + 180, GROUND - 86), 6, fill=(120, 126, 140), outline=INK, width=4)
+
+
+PROPS["router_red"] = p_router_red                        # setzt die Regie (stage._screen_msg), wenn der Router rot blinkt oder leuchtet
+SIZES["router_red"] = (0.42, 1262)

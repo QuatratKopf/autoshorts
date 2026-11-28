@@ -1381,7 +1381,7 @@
   "trend": null,
   "script": {
    "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
-   "description": "Dein Handy vibriert nachts mit einer unheimlichen Warnung\nPlötzlich schaltet sich im ganzen Haus die Technik von allein aus\nWürdest du alle Geräte sofort vom Strom trennen?",
+   "description": "Mitten in der Nacht schreibt dir eine unbekannte Nummer – und sie weiß, was in deinem Kühlschrank liegt. 📱\nDu ziehst jeden Stecker, doch um drei Uhr gehen alle Bildschirme von allein an.\nWürdest du alle Geräte sofort vom Strom trennen?\n\nErfundene Geschichte.",
    "hashtags": [
     "#shorts",
     "#mystery",
@@ -1400,7 +1400,7 @@
     "gruselig",
     "handy",
     "zukunft",
-    "schlafzimmer",
+    "wohnzimmer",
     "thriller",
     "nachricht"
    ],
@@ -1415,8 +1415,8 @@
      "tv"
     ],
     "weather": "dark",
-    "image": "Close-up of a terrified person in a dark bedroom staring at glowing smartphone screens",
-    "text": "SCHALTER UMLEGEN"
+    "image": "Close-up of a terrified person in a dark living room, a glowing TV behind them",
+    "text": "ZIEH DEN STECKER"
    },
    "wishes": [
     "pizza",
@@ -1438,31 +1438,22 @@
    "scenes": [
     {
      "text": "Eine unbekannte Nummer schickt dir plötzlich einen unheimlichen Countdown.",
-     "image": "du liesst nachts im bett auf dem handy",
+     "image": "Auf dem Handy steht die Nachricht einer unbekannten Nummer.",
+     "see": "Auf dem Handy steht die Nachricht einer unbekannten Nummer.",
      "who": [
       "du"
      ],
      "place": "livingroom",
      "time": "night",
-     "weather": "dark",
-     "camera": "zoom_in",
+     "weather": "",
+     "camera": "still",
      "sfx": "ding",
      "highlight": [
-      "Handy"
+      "Countdown"
      ],
-     "hud": "3:12 UHR",
+     "hud": "",
      "status": "",
-     "overlay": {
-      "type": "message",
-      "kicker": "UNBEKANNT",
-      "lines": [
-       "Drei Uhr zwölf.",
-       "Schalte alles aus.",
-       "Niemand hilft dir.",
-       "!Öffne niemals die Tür."
-      ]
-     },
-     "see": "Eine unbekannte Nummer schickt dir plötzlich einen unheimlichen Countdown auf dem Handy.",
+     "overlay": null,
      "props": [
       "phone"
      ],
@@ -1477,20 +1468,30 @@
        "hold": "phone"
       }
      ],
-     "shot": "wide",
+     "shot": "graphic",
      "mood": "tense",
      "who_desc": "",
-     "place_desc": ""
+     "place_desc": "",
+     "graphic": {
+      "type": "message",
+      "kicker": "UNBEKANNT",
+      "lines": [
+       "Um drei Uhr",
+       "passiert es.",
+       "!Schalte alles aus."
+      ]
+     }
     },
     {
      "text": "Du hältst es für einen schlechten Scherz und löschst die Nachricht sofort.",
-     "image": "du tippt genervt auf das smartphone",
+     "image": "Du tippst nachts im Wohnzimmer genervt auf dein Handy.",
+     "see": "Du tippst nachts im Wohnzimmer genervt auf dein Handy.",
      "who": [
       "du"
      ],
      "place": "livingroom",
      "time": "night",
-     "weather": "dark",
+     "weather": "",
      "camera": "still",
      "sfx": "none",
      "highlight": [
@@ -1499,7 +1500,6 @@
      "hud": "",
      "status": "",
      "overlay": null,
-     "see": "Du hältst es für einen schlechten Scherz und löschst die Nachricht sofort.",
      "props": [
       "phone"
      ],
@@ -1521,13 +1521,14 @@
     },
     {
      "text": "Doch dann kommt der Beweis. Der Absender weiß genau, was du gestern getan hast.",
-     "image": "du blickt erschrocken auf den bildschirm",
+     "image": "Du blickst im Wohnzimmer erschrocken auf dein Handy.",
+     "see": "Du blickst im Wohnzimmer erschrocken auf dein Handy.",
      "who": [
       "du"
      ],
      "place": "livingroom",
      "time": "night",
-     "weather": "dark",
+     "weather": "",
      "camera": "shake",
      "sfx": "boom",
      "highlight": [
@@ -1539,7 +1540,6 @@
       "type": "card",
       "text": "ALLES BEKANNT"
      },
-     "see": "Doch dann kommt der Beweis. Der Absender weiß genau, was du gestern getan hast.",
      "props": [
       "phone"
      ],
@@ -1561,37 +1561,40 @@
     },
     {
      "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
-     "image": "offener kühlschrank mit pizza und schirm",
+     "image": "Die zweite Nachricht der unbekannten Nummer auf dem Handy.",
+     "see": "Die zweite Nachricht der unbekannten Nummer auf dem Handy.",
      "who": [],
-     "place": "kitchen",
+     "place": "livingroom",
      "time": "night",
      "weather": "",
      "camera": "still",
-     "sfx": "none",
+     "sfx": "ding",
      "highlight": [
       "Kühlschrank"
      ],
      "hud": "",
      "status": "",
-     "overlay": {
-      "type": "tag",
-      "text": "DER BEWEIS"
-     },
-     "see": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
-     "props": [
-      "fridge",
-      "pizza",
-      "umbrella"
-     ],
+     "overlay": null,
+     "props": [],
      "actors": [],
-     "shot": "insert",
+     "shot": "graphic",
      "mood": "tense",
      "who_desc": "",
-     "place_desc": ""
+     "place_desc": "",
+     "graphic": {
+      "type": "message",
+      "kicker": "UNBEKANNT",
+      "lines": [
+       "In deinem Kühlschrank:",
+       "eine halbe Pizza",
+       "!und ein kaputter Regenschirm."
+      ]
+     }
     },
     {
-     "text": "Du rennst in die Küche, öffnest die Tür und traust deinen Augen kaum.",
-     "image": "du steht fassungslos vor dem kühlschrank",
+     "text": "Du rennst in die Küche, reißt den Kühlschrank auf und traust deinen Augen kaum.",
+     "image": "Du stehst nachts fassungslos vor dem offenen, leuchtenden Kühlschrank in der Küche.",
+     "see": "Du stehst nachts fassungslos vor dem offenen, leuchtenden Kühlschrank in der Küche.",
      "who": [
       "du"
      ],
@@ -1606,31 +1609,32 @@
      "hud": "",
      "status": "",
      "overlay": null,
-     "see": "Du rennst in die Küche, öffnest die Tür und traust deinen Augen kaum.",
      "props": [
-      "fridge",
-      "door"
+      "fridge"
      ],
      "actors": [
       {
        "id": "du",
-       "action": "run",
+       "action": "shocked",
        "emotion": "shocked",
        "emote": "!",
-       "pos": "offleft",
-       "to": "center",
-       "speaks": true
+       "pos": "center",
+       "speaks": true,
+       "hold": ""
       }
      ],
      "shot": "wide",
-     "mood": "panic",
+     "mood": "tense",
      "who_desc": "",
      "place_desc": ""
     },
     {
      "text": "Genau diese Dinge liegen drinnen. Jemand beobachtet jede Sekunde dein Leben.",
-     "image": "nahaufnahme der halben pizza im kühlschrank",
-     "who": [],
+     "image": "Du siehst dich in der dunklen Küche ängstlich um, über dir hängt eine Kamera.",
+     "see": "Du siehst dich in der dunklen Küche ängstlich um, über dir hängt eine Kamera.",
+     "who": [
+      "du"
+     ],
      "place": "kitchen",
      "time": "night",
      "weather": "",
@@ -1642,19 +1646,18 @@
      "hud": "",
      "status": "",
      "overlay": null,
-     "see": "Genau diese Dinge liegen drinnen. Jemand beobachtet jede Sekunde dein Leben.",
      "props": [
-      "fridge",
       "cctv"
      ],
      "actors": [
       {
        "id": "du",
-       "action": "shocked",
+       "action": "look_around",
        "emotion": "scared",
-       "emote": "",
+       "emote": "?",
        "pos": "center",
-       "speaks": true
+       "speaks": true,
+       "hold": ""
       }
      ],
      "shot": "wide",
@@ -1663,11 +1666,10 @@
      "place_desc": ""
     },
     {
-     "text": "Auf dem Display erscheint ein neuer Countdown mit einer strengen Anweisung.",
-     "image": "smartphone zeigt roten timer",
-     "who": [
-      "du"
-     ],
+     "text": "Auf dem Handy erscheint ein neuer Countdown: fünfzehn Minuten.",
+     "image": "Roter Countdown auf dem Handy.",
+     "see": "Roter Countdown auf dem Handy.",
+     "who": [],
      "place": "livingroom",
      "time": "night",
      "weather": "",
@@ -1678,63 +1680,60 @@
      ],
      "hud": "",
      "status": "",
-     "overlay": {
-      "type": "timer",
-      "value": "00:15:00"
-     },
-     "see": "Auf dem Display erscheint ein neuer Countdown mit einer strengen Anweisung.",
-     "props": [
-      "display"
-     ],
+     "overlay": null,
+     "props": [],
      "actors": [],
      "shot": "graphic",
      "mood": "tense",
      "who_desc": "",
-     "place_desc": ""
+     "place_desc": "",
+     "graphic": {
+      "type": "timer",
+      "value": "00:15:00",
+      "kicker": "NEUER COUNTDOWN"
+     }
     },
     {
-     "text": "Trenne alle Smart Home Geräte sofort vom Strom, bevor die Zeit abläuft.",
-     "image": "du zieht stecker aus der steckdose",
+     "text": "Trenne alle Smart-Home-Geräte sofort vom Strom, bevor die Zeit abläuft.",
+     "image": "Du liest im Wohnzimmer erschrocken die Anweisung auf dem Handy.",
+     "see": "Du liest im Wohnzimmer erschrocken die Anweisung auf dem Handy.",
      "who": [
       "du"
      ],
      "place": "livingroom",
      "time": "night",
      "weather": "",
-     "camera": "pan_left",
+     "camera": "still",
      "sfx": "none",
      "highlight": [
       "Strom"
      ],
      "hud": "",
      "status": "",
-     "overlay": {
-      "type": "note",
-      "title": "REGEL #1",
-      "text": "ALLES AUS"
-     },
-     "see": "Trenne alle Smart Home Geräte sofort vom Strom, bevor die Zeit abläuft.",
+     "overlay": null,
      "props": [
       "phone"
      ],
      "actors": [
       {
        "id": "du",
-       "action": "talk",
+       "action": "shocked",
        "emotion": "scared",
        "emote": "!",
        "pos": "center",
-       "speaks": true
+       "speaks": true,
+       "hold": "phone"
       }
      ],
-     "shot": "wide",
+     "shot": "close",
      "mood": "tense",
      "who_desc": "",
      "place_desc": ""
     },
     {
      "text": "Du ziehst die Stecker von Fernseher, Lautsprechern und der Heizung heraus.",
-     "image": "router und kabel liegen auf dem boden",
+     "image": "Du stehst im Wohnzimmer neben dem Fernseher und ziehst die Stecker.",
+     "see": "Du stehst im Wohnzimmer neben dem Fernseher und ziehst die Stecker.",
      "who": [
       "du"
      ],
@@ -1748,20 +1747,36 @@
      ],
      "hud": "",
      "status": "",
-     "overlay": null,
-     "see": "Du ziehst die Stecker von Fernseher, Lautsprechern und der Heizung heraus.",
+     "overlay": {
+      "type": "checklist",
+      "title": "STECKER RAUS",
+      "items": [
+       [
+        "Fernseher",
+        true
+       ],
+       [
+        "Lautsprecher",
+        true
+       ],
+       [
+        "Heizung",
+        true
+       ]
+      ]
+     },
      "props": [
-      "tv",
-      "cable"
+      "tv"
      ],
      "actors": [
       {
        "id": "du",
-       "action": "shake",
+       "action": "point",
        "emotion": "worried",
        "emote": "",
-       "pos": "center",
-       "speaks": true
+       "pos": "left",
+       "speaks": true,
+       "hold": ""
       }
      ],
      "shot": "wide",
@@ -1771,7 +1786,8 @@
     },
     {
      "text": "Doch der Router blinkt weiter rot und sendet ein unbekanntes Signal.",
-     "image": "router blinkt rot im dunkeln",
+     "image": "Der Router blinkt rot im Dunkeln.",
+     "see": "Der Router blinkt rot im Dunkeln.",
      "who": [],
      "place": "livingroom",
      "time": "night",
@@ -1783,11 +1799,7 @@
      ],
      "hud": "",
      "status": "",
-     "overlay": {
-      "type": "tag",
-      "text": "KEIN INTERNET"
-     },
-     "see": "Doch der Router blinkt weiter rot und sendet ein unbekanntes Signal.",
+     "overlay": null,
      "props": [
       "router"
      ],
@@ -1799,8 +1811,11 @@
     },
     {
      "text": "Im Fernsehen läuft plötzlich eine seltsame Eilmeldung ohne Ton.",
-     "image": "fernseher flimmert mit warnmeldung",
-     "who": [],
+     "image": "Du siehst im Wohnzimmer verwirrt zum flimmernden Fernseher.",
+     "see": "Du siehst im Wohnzimmer verwirrt zum flimmernden Fernseher.",
+     "who": [
+      "du"
+     ],
      "place": "livingroom",
      "time": "night",
      "weather": "",
@@ -1812,14 +1827,9 @@
      "hud": "",
      "status": "",
      "overlay": {
-      "type": "phone",
-      "mode": "alert",
-      "kicker": "EILMELDUNG",
-      "text": "SIGNAL GEORTET",
-      "value": "00:01",
-      "label": "ACHTUNG"
+      "type": "tag",
+      "text": "EILMELDUNG"
      },
-     "see": "Im Fernsehen läuft plötzlich eine seltsame Eilmeldung ohne Ton.",
      "props": [
       "tv"
      ],
@@ -1829,8 +1839,9 @@
        "action": "look_around",
        "emotion": "shocked",
        "emote": "?",
-       "pos": "center",
-       "speaks": true
+       "pos": "left",
+       "speaks": true,
+       "hold": ""
       }
      ],
      "shot": "wide",
@@ -1840,7 +1851,8 @@
     },
     {
      "text": "Die Nachricht war keine Drohung, sondern eine Warnung vor dir selbst.",
-     "image": "du schaut verwirrt auf den bildschirm",
+     "image": "Du starrst im Wohnzimmer ängstlich auf dein Handy.",
+     "see": "Du starrst im Wohnzimmer ängstlich auf dein Handy.",
      "who": [
       "du"
      ],
@@ -1855,8 +1867,9 @@
      "hud": "",
      "status": "",
      "overlay": null,
-     "see": "Die Nachricht war keine Drohung, sondern eine Warnung vor dir selbst.",
-     "props": [],
+     "props": [
+      "phone"
+     ],
      "actors": [
       {
        "id": "du",
@@ -1864,7 +1877,8 @@
        "emotion": "scared",
        "emote": "",
        "pos": "center",
-       "speaks": true
+       "speaks": true,
+       "hold": "phone"
       }
      ],
      "shot": "close",
@@ -1874,42 +1888,87 @@
     },
     {
      "text": "Um Punkt drei Uhr nachts gehen alle Displays im Wohnzimmer von alleine an.",
-     "image": "alle fernseher und displays leuchten auf",
-     "who": [],
+     "image": "Fernseher, Laptop und Tablet springen im dunklen Wohnzimmer nacheinander an.",
+     "see": "Fernseher, Laptop und Tablet springen im dunklen Wohnzimmer nacheinander an.",
+     "who": [
+      "du"
+     ],
      "place": "livingroom",
      "time": "night",
      "weather": "",
-     "camera": "shake",
-     "sfx": "boom",
+     "camera": "still",
+     "sfx": "none",
      "highlight": [
-      "Displays"
+      "drei"
      ],
      "hud": "3:00 UHR",
      "status": "",
-     "overlay": {
-      "type": "pulse",
-      "value": "3",
-      "label": "UHR"
-     },
-     "see": "Um Punkt drei Uhr nachts gehen alle Displays im Wohnzimmer von alleine an.",
+     "overlay": null,
      "props": [
-      "tv",
-      "display"
+      "tv"
      ],
-     "actors": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
      "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Du weichst zurück und stolperst fast über das Kabel am Boden.",
+     "image": "Du weichst im dunklen Wohnzimmer erschrocken zurück.",
+     "see": "Du weichst im dunklen Wohnzimmer erschrocken zurück.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "time": "night",
+     "weather": "",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zurück"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "shot": "wide",
      "mood": "panic",
      "who_desc": "",
      "place_desc": ""
     },
     {
      "text": "Jeder Bildschirm flackert in kaltem blauem Licht und zeigt ein Gesicht.",
-     "image": "blaue bildschirme zeigen gesichter",
-     "who": [],
+     "image": "Auf allen Bildschirmen flackert dasselbe Gesicht.",
+     "see": "Auf allen Bildschirmen flackert dasselbe Gesicht.",
+     "who": [
+      "du"
+     ],
      "place": "livingroom",
      "time": "night",
      "weather": "",
-     "camera": "zoom_out",
+     "camera": "still",
      "sfx": "none",
      "highlight": [
       "Gesicht"
@@ -1917,19 +1976,29 @@
      "hud": "",
      "status": "",
      "overlay": null,
-     "see": "Jeder Bildschirm flackert in kaltem blauem Licht und zeigt ein Gesicht.",
      "props": [
       "tv"
      ],
-     "actors": [],
-     "shot": "insert",
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "shot": "event",
      "mood": "scary",
      "who_desc": "",
      "place_desc": ""
     },
     {
      "text": "Du starrst fassungslos auf den Monitor und erkennst die grausame Wahrheit.",
-     "image": "du blickt ängstlich auf den monitor",
+     "image": "Du stehst wie erstarrt vor dem Monitor im Wohnzimmer.",
+     "see": "Du stehst wie erstarrt vor dem Monitor im Wohnzimmer.",
      "who": [
       "du"
      ],
@@ -1944,7 +2013,6 @@
      "hud": "",
      "status": "",
      "overlay": null,
-     "see": "Du starrst fassungslos auf den Monitor und erkennst die grausame Wahrheit.",
      "props": [
       "computer"
      ],
@@ -1954,8 +2022,9 @@
        "action": "freeze",
        "emotion": "shocked",
        "emote": "!",
-       "pos": "center",
-       "speaks": true
+       "pos": "left",
+       "speaks": true,
+       "hold": ""
       }
      ],
      "shot": "wide",
@@ -1965,35 +2034,8 @@
     },
     {
      "text": "Auf dem Hauptbildschirm lächelt dich dein eigenes Gesicht aus der Zukunft an.",
-     "image": "bildschirm zeigt alterndes gesicht",
-     "who": [],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Zukunft"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "card",
-      "text": "DU BIST ES"
-     },
-     "see": "Auf dem Hauptbildschirm lächelt dich dein eigenes Gesicht aus der Zukunft an.",
-     "props": [
-      "tv"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Der Absender der Nachricht warst die ganze Zeit du selbst.",
-     "image": "du greift an den kopf vor schreck",
+     "image": "Auf dem großen Fernseher lächelt dein eigenes, älteres Gesicht mit grauen Haaren.",
+     "see": "Auf dem großen Fernseher lächelt dein eigenes, älteres Gesicht mit grauen Haaren.",
      "who": [
       "du"
      ],
@@ -2003,21 +2045,60 @@
      "camera": "still",
      "sfx": "none",
      "highlight": [
+      "Zukunft"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "props": [
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Der Absender der Nachricht warst die ganze Zeit du selbst.",
+     "image": "Du hältst das Handy und greifst dir vor Schreck an den Kopf.",
+     "see": "Du hältst das Handy und greifst dir vor Schreck an den Kopf.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "time": "night",
+     "weather": "",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
       "selbst"
      ],
      "hud": "",
      "status": "",
      "overlay": null,
-     "see": "Der Absender der Nachricht warst die ganze Zeit du selbst.",
-     "props": [],
+     "props": [
+      "phone"
+     ],
      "actors": [
       {
        "id": "du",
        "action": "shocked",
        "emotion": "scared",
-       "emote": "",
+       "emote": "!",
        "pos": "center",
-       "speaks": true
+       "speaks": true,
+       "hold": "phone"
       }
      ],
      "shot": "wide",
@@ -2026,26 +2107,23 @@
      "place_desc": ""
     },
     {
-     "text": "Und das Handy in deiner Hand fängt plötzlich an extrem heiß zu werden.",
-     "image": "smartphone funkt funken in der hand",
+     "text": "Und das Handy in deiner Hand fängt plötzlich an, extrem heiß zu werden.",
+     "image": "Das Handy in deiner Hand glüht und raucht.",
+     "see": "Das Handy in deiner Hand glüht und raucht.",
      "who": [
       "du"
      ],
      "place": "livingroom",
      "time": "night",
-     "weather": "heat",
-     "camera": "shake",
-     "sfx": "boom",
+     "weather": "",
+     "camera": "still",
+     "sfx": "none",
      "highlight": [
-      "brennen"
+      "heiß"
      ],
      "hud": "",
      "status": "",
-     "overlay": {
-      "type": "tag",
-      "text": "AKKU ÜBERLÄDT"
-     },
-     "see": "Und das Handy in deiner Hand fängt plötzlich an extrem heiß zu werden.",
+     "overlay": null,
      "props": [
       "phone"
      ],
@@ -2066,41 +2144,32 @@
      "place_desc": ""
     },
     {
-     "text": "Weil du den letzten Stecker nicht rechtzeitig gezogen hast.",
-     "image": "steckdose funkt im dunklen zimmer",
+     "text": "Weil du den letzten Stecker nicht rechtzeitig gezogen hast: Der Router blinkt immer noch rot.",
+     "image": "Der Router blinkt rot im Dunkeln.",
+     "see": "Der Router blinkt rot im Dunkeln.",
      "who": [],
      "place": "livingroom",
      "time": "night",
      "weather": "",
      "camera": "still",
-     "sfx": "ding",
+     "sfx": "none",
      "highlight": [
       "Stecker"
      ],
-     "hud": "3:12 UHR",
+     "hud": "",
      "status": "",
      "overlay": null,
-     "see": "Weil du den letzten Stecker nicht rechtzeitig gezogen hast.",
      "props": [
-      "phone"
+      "router"
      ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
+     "actors": [],
+     "shot": "insert",
+     "mood": "scary",
      "who_desc": "",
      "place_desc": ""
     }
    ],
-   "hud": "3:12 UHR",
+   "hud": "",
    "countdown": null
   },
   "provider": "gemini",

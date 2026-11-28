@@ -1,7 +1,9 @@
 """Bühne: setzt Figuren, Tiere und Requisiten auf einen Ort und rendert die Szene Bild für Bild (30 fps) als Video.
 Figuren bewegen sich (gehen, rennen, springen …), blinzeln und bewegen den Mund passend zur Sprecherstimme;
 dazu Wetter, Gefühls-Symbole und kleine Bewegungen im Hintergrund."""
+import dataclasses
 import math
+import random
 import re
 import subprocess
 from pathlib import Path
@@ -2663,6 +2665,7 @@ def direct(scenes, times, topic="", style="", look=""):
     _plates_apart(scenes, main_id)
     _mirror_story(scenes, topic, main_id)
     _mirror_msg(scenes, topic, style, main_id)
+    _screen_msg(scenes, topic, style, main_id)
     _fridge_open(scenes)
     _studio_money(scenes)
     _speech_final(scenes, style, main_id)
@@ -6386,7 +6389,7 @@ def _cold_open(scenes):
                              and any(isinstance(a, dict) and str(a.get("action") or "") == "sleep" for a in scenes[0].get("actors") or [])):
         return                                            # „Drei Uhr zwölf. Dein Handy vibriert auf dem Nachttisch.“: der Satz beschreibt genau diesen Augenblick – kein Vorgriff auf die Küche (Prüfung Video 192)
     g_first = graphics.clean(scenes[0].get("graphic")) if scenes[0].get("shot") == "graphic" else None
-    if g_first and g_first.get("type") in ("radar", "news", "radio", "phone", "chart", "pulse"):
+    if g_first and g_first.get("type") in ("radar", "news", "radio", "phone", "chart", "pulse", "message"):   # message: die Nachricht der unbekannten Nummer IST der Einstieg (Video 240: stattdessen rannte die Figur schon in die Küche)
         return                                            # das erste Bild ist schon ein bewegtes Schaubild zum Satz (Radarschirm, Eilmeldung): kein fremdes Bild davor
     pool = [(i, _scene_punch(sc)) for i, sc in enumerate(scenes[2:max(3, len(scenes) * 2 // 3)], start=2)]
     pool = [x for x in pool if x[1] >= 4 and (x[1] >= 5 or scenes[x[0]].get("float") or scenes[x[0]].get("shot") == "event" or scenes[x[0]].get("weather")
@@ -7064,7 +7067,7 @@ def _insert_frame(kinds, t, dur, mood, low=False, neon=False):
 # verzerrtes Gesicht. Einstellung „mirror“: Blick über die Schulter in den Badezimmerspiegel; im Glas das Spiegelbild der Figur im Zustand, den der
 # Satz beschreibt (`scene["mirror"]`): normal | stare (starrt reglos) | fade (der Rand versinkt im Dunkeln) | void (Augen riesig und schwarz) |
 # monster (Fratze mit starrem Grinsen) | snap (Fratze, dann schlagartig wieder das echte Gesicht) | clear (erleichtert, hell).
-MIRROR_STATES = ("normal", "stare", "fade", "void", "monster", "snap", "clear", "day")   # day: helles Bad am Morgen, ernster Blick (Motivationsrede, Video 237)
+MIRROR_STATES = ("normal", "stare", "fade", "void", "monster", "snap", "clear", "day", "screen_on", "screen_face", "screen_smile")   # day: helles Bad am Morgen, ernster Blick (Motivationsrede, Video 237)
 MIRROR_BOX = (118, 250, 962, 1300)       # Glas im Bild; darunter Ablage und Waschbecken, unten angeschnitten der Hinterkopf der Figur
 _mir_cache = {}
 
@@ -7176,6 +7179,189 @@ def mirror_sticker(look, state="monster", w=620):
     return out
 
 
+# Bildschirme, die von allein angehen und ein Gesicht zeigen (Prüfung 28.11.2026, Video 240 „Unbekannte Nummer schickt Countdown“): Der Höhepunkt –
+# „um drei Uhr gehen alle Displays von alleine an“, „jeder Bildschirm zeigt ein Gesicht“, „auf dem Hauptbildschirm lächelt dich dein eigenes Gesicht
+# aus der Zukunft an“ – zeigte ein Anrufbild auf einem Handy, das gleich wieder ausging, und danach dreimal nur die erschrockene Figur im Wohnzimmer.
+# Jetzt gibt es dafür den Blick über die Schulter auf die Bildschirmwand (Einstellung „mirror“ mit den Zuständen screen_on | screen_face |
+# screen_smile): großer Fernseher, daneben Laptop und Tablet auf dem Sideboard; screen_on: die Schirme springen nacheinander an und rauschen blau;
+# screen_face: auf jedem flackert das Gesicht der Hauptfigur; screen_smile: das Gesicht lächelt, die Haare sind grau (das Ich aus der Zukunft).
+SCREEN_ON_RE = (r"(?:displays?|bildschirme?n?|monitore?n?|fernseher|geräte|screens?)\b.{0,60}\b(?:von (?:ganz )?allein\w*|von selbst|plötzlich|gleichzeitig|auf einmal)\b.{0,30}\b(?:an|ein)\b"
+                r"|(?:gehen|springen|schalten sich|leuchten|flammen)\b.{0,50}(?:displays?|bildschirme?|monitore?|fernseher)\b.{0,40}\b(?:an|ein|auf)\b")
+SCREEN_FACE_RE = (r"(?:displays?|bildschirm\w*|monitor\w*|fernseher\w*|mattscheibe)\b.{0,90}\bgesicht|\bgesicht\w*\b.{0,70}(?:auf|aus|von) (?:\w+ ){0,3}(?:display|bildschirm|monitor|fernseher)")
+SCREEN_SMILE_RE = r"lächel|grins|eigenes gesicht|dein gesicht|du selbst|zukunft"
+
+
+def _screen_glass(look, state, t, dur, size, seed=0):
+    """Bild auf einem Schirm: aus (schwarz), blaues Rauschen oder das Gesicht der Figur in kaltem, flackerndem Blau."""
+    gw, gh = size
+    key = ("scr", size, state, look.hair, look.hair_color, look.shirt, look.skin, int(t * 12), seed)
+    if key in _mir_cache:
+        return _mir_cache[key]
+    step = int(t * 12) + seed * 5
+    flick = 0.62 if (step * 7 + step // 3) % 6 == 0 else 0.86 if step % 5 == 2 else 1.0
+    g = Image.new("RGB", size, (16, 40, 92))
+    d = ImageDraw.Draw(g, "RGBA")
+    for y in range(0, gh, 6):
+        f = y / gh
+        d.rectangle((0, y, gw, y + 6), fill=(int(40 - 22 * f), int(104 - 50 * f), int(214 - 80 * f)))
+    if state != "screen_on":
+        fut = state == "screen_smile"
+        lk = dataclasses.replace(look, hair_color=rig.HAIRS["grau"]) if fut else look
+        pose, _ = rig.pose_at("idle", t, dur, "happy" if fut else "", 0.0, 3)
+        pose.look, pose.lift = 0.02, 0
+        pose.arm_l, pose.fore_l, pose.arm_r, pose.fore_r = -10, -6, 10, 6
+        pose.eyes = "happy" if fut and t > dur * 0.25 else "normal"
+        pose.smile = 0.9 * _ease(min(1.0, t / max(0.5, dur * 0.35))) if fut else -0.25
+        pose.mouth = 0.0
+        if not fut:
+            pose.extra["pupil"] = 0.8
+        im, _fx, _fy = rig.draw(lk, pose, 1, (gh / 1050.0) * 4.3 / max(0.6, lk.size), ss=1)
+        hc = pose.extra.get("hc") or (im.width / 2, im.height * 0.3, 200)
+        g.paste(im, (int(gw / 2 - hc[0]), int(gh * 0.56 - hc[1])), im)
+        g = Image.blend(g, Image.new("RGB", size, (40, 110, 230)), 0.24)              # kaltes blaues Licht über dem ganzen Bild
+        d = ImageDraw.Draw(g, "RGBA")
+    else:
+        rnd = random.Random(step * 31 + seed)
+        for _ in range(int(gw * gh / 900)):                                             # Rauschen
+            x_, y_ = rnd.randrange(gw), rnd.randrange(gh)
+            w_ = rnd.randrange(6, 26)
+            d.rectangle((x_, y_, x_ + w_, y_ + 4), fill=(200, 226, 255, rnd.randrange(60, 170)))
+    for y in range(0, gh, 8):                                                         # Zeilen
+        d.line((0, y, gw, y), fill=(0, 10, 40, 46), width=2)
+    for k in range(2):                                                                # Störstreifen wandern
+        gy = (step * 37 + k * 211 + seed * 53) % max(1, gh - 30)
+        d.rectangle((0, gy, gw, gy + max(8, gh // 34)), fill=(220, 240, 255, 60))
+    if flick < 1.0:
+        g = Image.blend(g, Image.new("RGB", size, (4, 8, 20)), 1 - flick)
+    if len(_mir_cache) > 400:
+        for k_ in [k_ for k_ in _mir_cache if isinstance(k_, tuple) and k_ and k_[0] == "scr"]:
+            _mir_cache.pop(k_, None)
+    _mir_cache[key] = g
+    return g
+
+
+SCREEN_BOXES = (((90, 330, 990, 900), 0.25), ((110, 1010, 470, 1240), 0.6), ((640, 990, 960, 1240), 0.9))   # Fernseher, Laptop, Tablet: (Glas, Einschalt-Zeitpunkt bei screen_on)
+
+
+def _screen_frame(look, state, t, dur):
+    """Blick über die Schulter auf die Bildschirme im dunklen Wohnzimmer."""
+    key = ("scrwall",)
+    if key not in _mir_cache:
+        c0, c1 = (26, 32, 52), (10, 12, 22)
+        fr = Image.new("RGB", (W, H), c1)
+        d = ImageDraw.Draw(fr)
+        for y in range(H):
+            f = y / H
+            d.line((0, y, W, y), fill=tuple(int(c0[i] + (c1[i] - c0[i]) * f) for i in range(3)))
+        d.rounded_rectangle((30, 1250, W - 30, 1420), 16, fill=INK)                                  # Sideboard
+        d.rounded_rectangle((40, 1260, W - 40, 1410), 12, fill=(74, 58, 52))
+        for x_ in (300, 560, 820):
+            d.line((x_, 1268, x_, 1404), fill=INK, width=6)
+        d.rectangle((0, 1420, W, H), fill=(14, 16, 26))
+        (x0, y0, x1, y1) = SCREEN_BOXES[0][0]
+        d.rounded_rectangle((x0 - 30, y0 - 30, x1 + 30, y1 + 34), 30, fill=INK)                      # Fernseher an der Wand
+        d.rounded_rectangle((x0 - 20, y0 - 20, x1 + 20, y1 + 24), 22, fill=(44, 48, 60))
+        (x0, y0, x1, y1) = SCREEN_BOXES[1][0]
+        d.rounded_rectangle((x0 - 18, y0 - 18, x1 + 18, y1 + 6), 16, fill=INK)                       # Laptop
+        d.rounded_rectangle((x0 - 10, y0 - 10, x1 + 10, y1 + 2), 10, fill=(96, 100, 116))
+        d.polygon([(x0 - 44, 1262), (x1 + 44, 1262), (x1 + 18, y1 + 4), (x0 - 18, y1 + 4)], fill=INK)
+        d.polygon([(x0 - 30, 1256), (x1 + 30, 1256), (x1 + 12, y1 + 8), (x0 - 12, y1 + 8)], fill=(120, 124, 140))
+        (x0, y0, x1, y1) = SCREEN_BOXES[2][0]
+        d.rounded_rectangle((x0 - 20, y0 - 20, x1 + 20, y1 + 20), 26, fill=INK)                      # Tablet im Ständer
+        d.rounded_rectangle((x0 - 12, y0 - 12, x1 + 12, y1 + 12), 20, fill=(52, 56, 70))
+        _mir_cache[key] = fr
+    frame = _mir_cache[key].copy()
+    lit_n = 0
+    for n_, (box, t_on) in enumerate(SCREEN_BOXES):
+        x0, y0, x1, y1 = box
+        on = state != "screen_on" or t >= t_on
+        if not on:
+            ImageDraw.Draw(frame).rounded_rectangle(box, 12, fill=(6, 8, 14))
+            continue
+        lit_n += 1
+        fresh = state == "screen_on" and t - t_on < 0.12                                             # Einschalt-Blitz
+        gl = _screen_glass(look, state, t, dur, (x1 - x0, y1 - y0), n_)
+        if fresh:
+            gl = Image.blend(gl, Image.new("RGB", gl.size, (255, 255, 255)), 0.7)
+        mk = Image.new("L", gl.size, 0)
+        ImageDraw.Draw(mk).rounded_rectangle((0, 0, gl.width - 1, gl.height - 1), 12, fill=255)
+        frame.paste(gl, (x0, y0), mk)
+    if lit_n:                                                                                        # blauer Schein der Schirme im Zimmer
+        glow = _mir_cache.get("scrglow")
+        if glow is None:
+            gm = Image.new("L", (W // 8, H // 8), 0)
+            ImageDraw.Draw(gm).ellipse((-10, 10, W // 8 + 10, 190), fill=150)
+            glow = _mir_cache["scrglow"] = gm.filter(ImageFilter.GaussianBlur(16)).resize((W, H), Image.BILINEAR)
+        fl = (0.7 + 0.3 * math.sin(t * 17) * math.sin(t * 6.1 + 1)) * lit_n / len(SCREEN_BOXES)
+        frame = Image.composite(Image.blend(frame, Image.new("RGB", (W, H), (70, 140, 255)), 0.16 * fl), frame, glow)
+    back = _back_head(look, False)
+    bob = int(4 * math.sin(t * 1.4))
+    frame.paste(back, (0, bob), back)
+    return frame
+
+
+def _screen_msg(scenes, topic="", style="", main_id="du"):
+    """Erzählte Geschichte: Sätze über Bildschirme, die von allein angehen oder ein Gesicht zeigen, bekommen den Blick auf die Bildschirmwand –
+    höchstens drei Mal und nie zweimal hintereinander im selben Zustand. „Der Router blinkt rot“: der Router mit roter Leuchte groß im Bild."""
+    if str(style or "").lower() not in STORY_STYLES:
+        return scenes
+    n_scr, last = 0, ""
+    for sc in scenes:
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        if re.search(r"router", low) and re.search(r"\brot\w*\b", low) and re.search(r"blink|leucht|licht|lämpchen|lampe|\bled\b", low) and not denied(r"router", low):
+            sc["props"], sc["shot"], sc["actors"], sc["crowd"], sc["weather"] = [{"type": "router_red"}], "insert", [], "", ""
+            sc["graphic"] = None
+            last = ""
+            continue
+        if sc.get("shot") in ("graphic", "mirror"):
+            last = ""
+            continue
+        state = "screen_face" if re.search(SCREEN_FACE_RE, low) else "screen_on" if re.search(SCREEN_ON_RE, low) else ""
+        if state == "screen_face" and re.search(SCREEN_SMILE_RE, low):
+            state = "screen_smile"
+        if not state or n_scr >= 3 or state == last or re.search(r"\b(?:kein|keine|keinen|nicht|nie|niemals)\b", low):
+            last = ""
+            continue
+        sc["shot"], sc["mirror"] = "mirror", state
+        sc["actors"] = [{"id": main_id, "action": "idle", "emotion": "", "emote": "", "pos": "center", "speaks": False, "say": "", "hold": "", "facing": "", "kind": ""}]
+        sc["props"], sc["crowd"], sc["graphic"], sc["overlay"], sc["weather"] = [], "", None, None, ""
+        sc["time"] = "night" if str(sc.get("time") or "") in ("", "night", "evening") else sc.get("time")
+        sc["_no_cut"] = True
+        n_scr, last = n_scr + 1, state
+    return scenes
+
+
+def _back_head(look, lit):
+    """Hinterkopf und Schultern der Figur, unscharf im Vordergrund (Blick über die Schulter)."""
+    hk = ("back", look.hair, look.hair_color, look.shirt, lit)
+    if hk not in _mir_cache:                               # Hinterkopf und Schultern der Figur, unscharf im Vordergrund
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        dim = 0.9 if lit else 0.42
+        hair = tuple(int(c * dim) for c in rig.hair_color(look))
+        shirt = tuple(int(c * dim) for c in look.shirt)
+        d.rounded_rectangle((60, 1790, W - 60, 2100), 150, fill=INK)
+        d.rounded_rectangle((72, 1802, W - 72, 2100), 140, fill=shirt)
+        d.ellipse((540 - 300, 1470, 540 + 300, 1990), fill=INK)
+        d.ellipse((540 - 288, 1482, 540 + 288, 1978), fill=hair)
+        if look.hair == "curly":
+            for i in range(11):
+                a = math.radians(-190 + i * 20)
+                bx, by = 540 + math.cos(a) * 280, 1730 + math.sin(a) * 250
+                d.ellipse((bx - 92, by - 92, bx + 92, by + 92), fill=INK)
+            for i in range(11):
+                a = math.radians(-190 + i * 20)
+                bx, by = 540 + math.cos(a) * 280, 1730 + math.sin(a) * 250
+                d.ellipse((bx - 80, by - 80, bx + 80, by + 80), fill=hair)
+        elif look.hair in ("long", "bob", "ponytail", "bun"):
+            d.rounded_rectangle((540 - 300, 1720, 540 + 300, 2100), 120, fill=INK)
+            d.rounded_rectangle((540 - 288, 1720, 540 + 288, 2100), 110, fill=hair)
+        _mir_cache[hk] = lay.filter(ImageFilter.GaussianBlur(7))
+    return _mir_cache[hk]
+
+
 def _mirror_frame(scene, cast, t, dur):
     """Blick über die Schulter in den Badezimmerspiegel."""
     state = str(scene.get("mirror") or "normal")
@@ -7183,6 +7369,8 @@ def _mirror_frame(scene, cast, t, dur):
     aid = next((str(a.get("id")) for a in acts if isinstance((cast or {}).get(str(a.get("id"))), dict) and not cast[str(a.get("id"))].get("kind")), None) \
         or next((k for k, v in (cast or {}).items() if isinstance(v, dict) and not v.get("kind")), None)
     look = rig.Look.from_spec((cast or {}).get(aid) if aid else {}, aid or "", list(cast).index(aid) if aid and aid in (cast or {}) else None)
+    if state.startswith("screen_"):
+        return _screen_frame(look, state, t, dur)
     lit = state in ("clear", "day")
     x0, y0, x1, y1 = MIRROR_BOX
     key = ("wall", lit)
@@ -7235,32 +7423,9 @@ def _mirror_frame(scene, cast, t, dur):
         d.polygon([(880, 1262 - fh - 8), (862, 1250), (880, 1272), (898, 1250)], fill=INK)
         d.polygon([(880, 1262 - fh), (868, 1250), (880, 1266), (892, 1250)], fill=(255, 190, 70))
         d.polygon([(880, 1262 - fh * 0.5), (874, 1252), (880, 1262), (886, 1252)], fill=(255, 244, 190))
-    hk = ("back", look.hair, look.hair_color, look.shirt, lit)
-    if hk not in _mir_cache:                               # Hinterkopf und Schultern der Figur, unscharf im Vordergrund
-        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        d = ImageDraw.Draw(lay)
-        dim = 0.9 if lit else 0.42
-        hair = tuple(int(c * dim) for c in rig.hair_color(look))
-        shirt = tuple(int(c * dim) for c in look.shirt)
-        d.rounded_rectangle((60, 1790, W - 60, 2100), 150, fill=INK)
-        d.rounded_rectangle((72, 1802, W - 72, 2100), 140, fill=shirt)
-        d.ellipse((540 - 300, 1470, 540 + 300, 1990), fill=INK)
-        d.ellipse((540 - 288, 1482, 540 + 288, 1978), fill=hair)
-        if look.hair == "curly":
-            for i in range(11):
-                a = math.radians(-190 + i * 20)
-                bx, by = 540 + math.cos(a) * 280, 1730 + math.sin(a) * 250
-                d.ellipse((bx - 92, by - 92, bx + 92, by + 92), fill=INK)
-            for i in range(11):
-                a = math.radians(-190 + i * 20)
-                bx, by = 540 + math.cos(a) * 280, 1730 + math.sin(a) * 250
-                d.ellipse((bx - 80, by - 80, bx + 80, by + 80), fill=hair)
-        elif look.hair in ("long", "bob", "ponytail", "bun"):
-            d.rounded_rectangle((540 - 300, 1720, 540 + 300, 2100), 120, fill=INK)
-            d.rounded_rectangle((540 - 288, 1720, 540 + 288, 2100), 110, fill=hair)
-        _mir_cache[hk] = lay.filter(ImageFilter.GaussianBlur(7))
+    back = _back_head(look, lit)
     bob = int(4 * math.sin(t * 1.4))
-    frame.paste(_mir_cache[hk], (0, bob), _mir_cache[hk])
+    frame.paste(back, (0, bob), back)
     return frame
 
 
@@ -7460,6 +7625,10 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
             sfx.append((0.1, "hit"))
         elif mir == "snap":
             sfx.append((min(1.1, dur * 0.35), "swish"))
+        elif mir == "screen_on":
+            sfx += [(t_on, "pop") for _, t_on in SCREEN_BOXES]
+        elif mir.startswith("screen_"):
+            sfx.append((0.1, "hit"))
     elif not (gfx or ins):
         for pi, (k_p, _) in enumerate([p for p in props if extras.PROP_ALIASES.get(p[0], p[0]) not in extras.FRONT][:3]):
             sfx.append((0.06 + 0.12 * pi, "pop"))           # Dinge springen ins Bild

@@ -672,6 +672,40 @@ def main():
         assert [stage._pkey(q) for q in fo[0]["props"]] == ["fridge_open"] and "fridge_open" not in [stage._pkey(q) for q in fo[1].get("props") or []], "Kühlschrank steht nur offen, wenn der Satz ihn öffnet"
         frame(dict(fo[0], look="noir"), {"du": {"shirt": "schwarz"}}, 1.6)
     check("Video 219: Spiegel-Geschichte (Spiegelbild, verhängter Spiegel, Nacht, kein Acker bei „flackern“)", _msg219)
+
+    def _msg240():                                               # Prüfung 28.11.2026, Video 240 „Unbekannte Nummer schickt Countdown“: Bildschirme zeigen das Gesicht, Router blinkt rot, Nachricht bleibt der Einstieg
+        du = lambda act, **kw: [{"id": "du", "action": act, "emotion": "scared", "pos": "center", **kw}]      # noqa: E731
+        T = [{"text": "Eine unbekannte Nummer schickt dir plötzlich einen unheimlichen Countdown.", "place": "livingroom", "time": "night", "shot": "graphic", "actors": du("shocked", hold="phone"),
+              "graphic": {"type": "message", "kicker": "UNBEKANNT", "lines": ["Um drei Uhr", "passiert es."]}},
+             {"text": "Du hältst es für einen schlechten Scherz.", "place": "livingroom", "time": "night", "actors": du("idle", hold="phone")},
+             {"text": "Du rennst in die Küche und traust deinen Augen kaum.", "place": "kitchen", "time": "night", "props": ["fridge"], "actors": du("run", pos="offleft", to="center")},
+             {"text": "Doch der Router blinkt weiter rot und sendet ein unbekanntes Signal.", "place": "livingroom", "time": "night", "props": ["router"], "actors": du("talk")},
+             {"text": "Um Punkt drei Uhr nachts gehen alle Displays im Wohnzimmer von alleine an.", "place": "livingroom", "time": "night", "props": ["tv", "display"], "actors": du("point")},
+             {"text": "Du weichst erschrocken zurück.", "place": "livingroom", "time": "night", "actors": du("cower")},
+             {"text": "Jeder Bildschirm flackert in kaltem blauem Licht und zeigt ein Gesicht.", "place": "livingroom", "time": "night", "props": ["tv"], "actors": du("talk")},
+             {"text": "Auf dem Hauptbildschirm lächelt dich dein eigenes Gesicht aus der Zukunft an.", "place": "livingroom", "time": "night", "props": ["tv"], "actors": du("talk")},
+             {"text": "Der Bildschirm zeigt kein Gesicht mehr.", "place": "livingroom", "time": "night", "props": ["tv"], "actors": du("talk")}]
+        scs = stage.direct(T, [(n_ * 3.5, n_ * 3.5 + 3.5) for n_ in range(len(T))], "Eine unbekannte Nummer schickt dir einen Countdown Smart-Home", "nachricht", "noir") or T
+        assert scs[0].get("shot") == "graphic" and (scs[0].get("graphic") or {}).get("type") == "message" and not scs[0].get("_cold_open"), "die Nachricht bleibt das erste Bild (kein Vorgriff auf die Küche)"
+        assert scs[3].get("shot") == "insert" and [stage._pkey(q) for q in scs[3]["props"]] == ["router_red"] and not scs[3].get("actors"), "„Router blinkt rot“: Router mit roter Leuchte groß im Bild"
+        assert [(scs[n_].get("shot"), scs[n_].get("mirror")) for n_ in (4, 6, 7)] == [("mirror", "screen_on"), ("mirror", "screen_face"), ("mirror", "screen_smile")], \
+            [(scs[n_].get("shot"), scs[n_].get("mirror")) for n_ in (4, 6, 7)]
+        assert scs[8].get("shot") != "mirror", "„zeigt kein Gesicht mehr“ ist keine Bildschirmwand"
+        fk = stage.direct([{"text": "Alle Bildschirme gehen plötzlich von alleine an.", "place": "office", "actors": du("idle")}], [(0, 3)], "Stromnetz", "fakten")
+        assert fk[0].get("shot") != "mirror", "nur in erzählten Geschichten"
+        cast_s = {"du": {"shirt": "schwarz", "gender": "w", "hair": "curly"}}
+        off = frame(dict(scs[4], look="noir"), cast_s, 0.1).convert("RGB").crop(stage.SCREEN_BOXES[0][0])
+        on = frame(dict(scs[4], look="noir"), cast_s, 2.0).convert("RGB").crop(stage.SCREEN_BOXES[0][0])
+        face = frame(dict(scs[6], look="noir"), cast_s, 1.5).convert("RGB").crop(stage.SCREEN_BOXES[0][0])
+        old = frame(dict(scs[7], look="noir"), cast_s, 2.5).convert("RGB").crop(stage.SCREEN_BOXES[0][0])
+        lum = lambda im_: sum(im_.convert("L").resize((40, 24)).getdata()) / 960.0      # noqa: E731
+        assert lum(off) < 20 < lum(on), ("Schirme sind erst aus und gehen dann an", lum(off), lum(on))
+        diff = lambda a_, b_: sum(abs(x_ - y_) for x_, y_ in zip(a_.convert("L").resize((60, 38)).getdata(), b_.convert("L").resize((60, 38)).getdata())) / 2280.0      # noqa: E731
+        assert diff(face, on) > 6 and diff(face, old) > 2, ("Gesicht auf dem Schirm, in der Zukunft mit grauen Haaren", diff(face, on), diff(face, old))
+        r0 = frame(dict(scs[3], look="noir"), cast_s, 0.2).convert("RGB")
+        r1 = frame(dict(scs[3], look="noir"), cast_s, 0.45).convert("RGB")
+        assert r0.tobytes() != r1.tobytes() and extras.prop_fit("router_red"), "die rote Leuchte blinkt"
+    check("Video 240: Bildschirmwand mit Gesicht, Router blinkt rot, Nachricht als erstes Bild", _msg240)
     check("Musik-Video (Kopfhörer, Gänsehaut-Schaubild, Lautsprecher) und Hafen", _music)
 
     def _sleep():                                                # Schlaf-Video (Prüfung 16.11.2026, Video 121): keine Regie-Wörter im Bild, Nacht bleibt Nacht, keine Passanten im Büro, Schlafende zugedeckt im Bett

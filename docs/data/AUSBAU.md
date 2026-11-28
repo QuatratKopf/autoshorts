@@ -961,3 +961,23 @@ Sätze um, übernommen wird nur, was die Information des alten Satzes behält (�
 - Selbsttest: `_speech237`.
 - Noch offen: Die Figur „sitzt“ am Schreibtisch auf einem Hocker VOR dem Tisch (kein Stuhl am Tisch, kein Schreiben); eine Wanduhr als Requisite
   steht im Zimmer auf dem Boden.
+
+## Prüfung 28.11.2026, 21-Uhr-Termin (Video 240 „Unbekannte Nummer schickt Countdown und Smart-Home spinnt“, Kategorie `nachricht`)
+Gefunden: Das erste Bild zeigte nicht die Nachricht, sondern die Figur, die schon in die Küche rennt (Vorgriff) – die Nachricht der unbekannten
+Nummer war im ganzen Video nie zu sehen. „Alle Displays gehen von alleine an“ zeigte ein Handy mit Anrufbild, das wieder ausging; „jeder Bildschirm
+zeigt ein Gesicht“ und „dein eigenes Gesicht aus der Zukunft“ zeigten nur die Figur im Wohnzimmer. „Der Router blinkt rot“: gelernter Router mit
+blauen Funkwellen. Uhr in der Ecke sprang 3:12 → 3:00 → 3:12; Titelbild-Text „SCHALTER UMLEGEN“ und Beschreibung („Technik schaltet sich aus“)
+passten nicht zur Geschichte; Timer, Eilmeldungs-Karte und Puls-Grafik des Plans fielen weg (Zahlen, die niemand spricht).
+- `stage._cold_open`: Ist das erste Bild die Nachricht selbst (`shot: graphic`, Grafik `message`), gibt es keinen Vorgriff.
+- Neue Zustände der Einstellung `mirror`: `screen_on` | `screen_face` | `screen_smile` (`stage._screen_frame`, `_screen_glass`): Blick über die
+  Schulter auf Fernseher, Laptop und Tablet im dunklen Wohnzimmer. `screen_on`: die Schirme springen nacheinander an (blaues Rauschen);
+  `screen_face`: auf jedem flackert das Gesicht der Hauptfigur; `screen_smile`: das Gesicht lächelt mit grauen Haaren (Ich aus der Zukunft).
+  Die Regie `stage._screen_msg` (nur erzählte Geschichten, nach `_mirror_msg`) setzt sie aus dem Satz (`SCREEN_ON_RE`, `SCREEN_FACE_RE`,
+  `SCREEN_SMILE_RE`), höchstens drei Mal, nie zweimal derselbe Zustand hintereinander, nicht bei Verneinung.
+- Neue Requisite `router_red` (`extras.p_router_red`): Router mit groß blinkender roter Leuchte; `_screen_msg` setzt ihn als Einschub, wenn der
+  Satz Router + rot + blinken/leuchten nennt.
+- Selbsttest: `_msg240`.
+- Plan `2026-11-28 21:00` von Hand überarbeitet (Bildplan aller Szenen, Nachrichten als Handy-Grafik, „reißt den Kühlschrank auf“, Countdown
+  „fünfzehn Minuten“ gesprochen, Schluss mit dem Router, Beschreibung, Titelbild-Text).
+- Noch offen: Die Uhr in der Ecke (`script.hud`) wird nicht gegen Uhrzeiten in den Sätzen geprüft; „Display“ im Satz stellt weiter ein übergroßes
+  Handy auf den Boden; „Stecker ziehen“ gibt es nicht als Handlung (die Figur zeigt nur auf das Gerät).
