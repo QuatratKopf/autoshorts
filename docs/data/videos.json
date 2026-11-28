@@ -9359,7 +9359,7 @@
   "id": 241,
   "category": "nachricht",
   "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Smart-Home-Geräte im Haus auszuschalten – bis um drei Uhr nachts jedes Display im Wohnzimmer von alleine angeht und dein eigenes Gesicht aus der Zukunft zeigt.",
-  "status": "rendered",
+  "status": "published",
   "created": 1795891676.541444,
   "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
   "description": "Mitten in der Nacht schreibt dir eine unbekannte Nummer – und sie weiß, was in deinem Kühlschrank liegt.\nDu ziehst jeden Stecker, doch um drei Uhr gehen alle Bildschirme von allein an.\nWürdest du alle Geräte sofort vom Strom trennen?\n\nErfundene Geschichte.",
@@ -9396,6 +9396,12 @@
   },
   "thumb": true,
   "look": "noir",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b0b240be2b14132fb493125",
+  "yt_status": "Zernio: published",
+  "yt_id": "GUHBGQVwMSI",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b0b240be2b14132fb493125",
+  "error": null
  }
 ]
