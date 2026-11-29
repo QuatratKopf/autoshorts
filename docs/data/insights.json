@@ -1,5 +1,5 @@
 {
- "updated": 1795961858.1374822,
+ "updated": 1795963670.4983156,
  "enough": true,
  "counted": 53,
  "total": 55,
@@ -39,7 +39,7 @@
    "avg_views": 1631,
    "avg_likes": 45.4,
    "like_rate": 2.78,
-   "avg_score": 2314
+   "avg_score": 2316
   },
   {
    "slug": "fakten",
@@ -99,10 +99,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 1,
-   "avg_views": 668,
+   "avg_views": 666,
    "avg_likes": 11.0,
    "like_rate": 1.65,
-   "avg_score": 833
+   "avg_score": 831
   },
   {
    "slug": "grusel",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 2113 Aufrufe, 2.19 % Likes).",
   "Schwächste Kategorie: 👻 Grusel (Ø 453 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2142 zu 1159 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2143 zu 1159 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -139,8 +139,8 @@
   "spiegel",
   "remix",
   "dich",
-  "klassikers",
   "jede",
+  "klassikers",
   "scheibe",
   "eines"
  ],
@@ -161,9 +161,9 @@
    "category": "whatif",
    "views": 2610,
    "likes": 57,
-   "comments": 0,
+   "comments": 1,
    "shares": 0,
-   "score": 3465
+   "score": 3495
   },
   {
    "id": 77,
@@ -211,11 +211,11 @@
    "id": 196,
    "title": "Jede Scheibe ein Ton: Lo-Fi-Remix eines Klassikers",
    "category": "musik",
-   "views": 360,
+   "views": 359,
    "likes": 3,
    "comments": 0,
    "shares": 0,
-   "score": 405
+   "score": 404
   },
   {
    "id": 44,
