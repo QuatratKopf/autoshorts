@@ -1,5 +1,5 @@
 {
- "updated": 1795944397.5557346,
+ "updated": 1795946194.724198,
  "enough": true,
  "counted": 52,
  "total": 54,
@@ -72,10 +72,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 3,
-   "avg_views": 1419,
+   "avg_views": 1416,
    "avg_likes": 29.3,
    "like_rate": 2.07,
-   "avg_score": 1869
+   "avg_score": 1866
   },
   {
    "slug": "motivation",
@@ -137,10 +137,10 @@
  ],
  "words_bad": [
   "remix",
-  "scheibe",
   "jede",
-  "klassikers",
+  "scheibe",
   "eines",
+  "klassikers",
   "spiegel"
  ],
  "top": [
@@ -158,11 +158,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2609,
+   "views": 2610,
    "likes": 57,
    "comments": 0,
    "shares": 0,
-   "score": 3464
+   "score": 3465
   },
   {
    "id": 77,
