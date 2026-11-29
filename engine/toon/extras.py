@@ -3448,17 +3448,59 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
                 d.ellipse(B(bx_ - 12, by_ - 12, bx_ + 12, by_ + 12), fill=(255, 244, 170, int(255 * (1 - g))))
     elif kind in ("jelly", "qualle"):
         # Qualle: durchscheinender Schirm, der pulsiert, Fransen und wehende Tentakel; freundliches Gesicht auf dem Schirm
+        # Unsterbliche Qualle (Prüfung 29.11.2026, Video 245): action „sink“ – Tentakel eingezogen, liegt müde auf dem Grund; „morph“ – dort als Klumpen,
+        # ringsum frische Zellen und Funkeln; „polyp“ – der Polyp, der daraus wächst (Stiel mit Fangarm-Kranz); „bud“ – am Polypen lösen sich kleine Quallen.
         fly = True
         col = (236, 150, 206)
         pul = math.sin(t * 3.2)
-        by = -350 + bob * 2 - pul * 8
-        w, h = 128 * (1 - 0.07 * pul), 136 * (1 + 0.06 * pul)
-        for i, tx in enumerate((-84, -44, 0, 44, 84)):                           # Tentakel (hinter dem Schirm)
-            pts = [(tx * (1 - 0.07 * pul) + math.sin(t * 2.6 + i * 1.3 + j * 0.45) * (5 + j * 1.6), by + 30 + j * 17) for j in range(14)]
-            stroke(pts, 9, _dark(col, 0.12) if i % 2 else _light(col, 0.25))
-        for s_ in (-1, 1):                                                       # Mundarme: kurz und kraus
-            pts = [(s_ * 22 + math.sin(t * 3 + j * 0.5 + s_) * 9, by + 36 + j * 12) for j in range(10)]
-            stroke(pts, 20, _light(col, 0.45))
+
+        def mini(jx, jy, r):
+            for n_, tx in enumerate((-0.6, 0.0, 0.6)):
+                stroke([(jx + tx * r, jy + r * 0.2), (jx + tx * r + math.sin(t * 4 + n_ + jx) * r * 0.2, jy + r * 0.9), (jx + tx * r, jy + r * 1.5)], max(3, r * 0.14), _light(col, 0.3))
+            d.chord(B(jx - r, jy - r, jx + r, jy + r * 0.9), 180, 360, fill=(*col, 240), outline=INK, width=max(2, int(4 * k)))
+            d.ellipse(B(jx - r * 0.5, jy - r * 0.78, jx - r * 0.05, jy - r * 0.5), fill=(*_light(col, 0.55), 255))
+            for ex_ in (-0.36, 0.36):
+                d.ellipse(B(jx + ex_ * r - r * 0.12, jy - r * 0.42, jx + ex_ * r + r * 0.12, jy - r * 0.18), fill=INK)
+
+        if action in ("polyp", "bud"):
+            fly = False
+            pc = (242, 178, 204)
+            sway = math.sin(t * 1.8) * 12
+            ell(-78, -26, 78, 16, _dark(pc, 0.12))                                # Fußscheibe auf dem Grund
+            stroke([(0, -8), (sway * 0.3, -70), (sway * 0.7, -126), (sway, -170)], 46, pc)   # Stiel
+            hx, hy = sway, -196
+            for i in range(7):                                                   # Kranz aus Fangarmen
+                an = math.radians(198 + i * 24)
+                wob = math.sin(t * 3 + i * 1.1) * 9
+                stroke([(hx + math.cos(an) * 40, hy + math.sin(an) * 30), (hx + math.cos(an) * 80 + wob, hy + math.sin(an) * 76),
+                        (hx + math.cos(an) * 100 + wob * 1.7, hy + math.sin(an) * 112)], 12, _light(pc, 0.35))
+            ell(hx - 60, hy - 50, hx + 60, hy + 46, pc)                          # Köpfchen mit Gesicht
+            ell(hx - 40, hy - 40, hx - 8, hy - 20, _light(pc, 0.55), shade=0, line=False)
+            eye(hx - 22, hy - 4, 15)
+            eye(hx + 24, hy - 4, 15)
+            cheek(hx - 44, hy + 16, 10)
+            cheek(hx + 46, hy + 16, 10)
+            mouthf(hx + 1, hy + 18, 10)
+            if action == "bud":                                                  # winzige Quallen lösen sich und steigen auf – immer neue
+                for n_ in range(7):
+                    ph = (t * 0.3 + n_ / 7) % 1.0
+                    mini(hx + (-204 + ((n_ * 3) % 7) * 68) * (0.3 + ph * 0.7) + math.sin(t * 2 + n_) * 10, hy - 120 - ph * 230, 24 + 16 * ph)
+            out = im.resize((im.width // S, im.height // S), Image.LANCZOS)
+            return out, ax / S, gy / S, fly
+        rest = action in ("sink", "morph")
+        by = (-74 - pul * 3) if rest else (-350 + bob * 2 - pul * 8)
+        w, h = (138 * (1 - 0.03 * pul), 104 * (1 + 0.03 * pul)) if rest else (128 * (1 - 0.07 * pul), 136 * (1 + 0.06 * pul))
+        if rest:
+            fly = False
+            for i, tx in enumerate((-92, -48, 0, 48, 92)):                       # Tentakel eingezogen: nur kurze, eingerollte Stummel
+                stroke([(tx, by + 30), (tx + 6, by + 52), (tx - 4 + math.sin(t * 2 + i) * 3, by + 64)], 10, _dark(col, 0.12) if i % 2 else _light(col, 0.25))
+        else:
+            for i, tx in enumerate((-84, -44, 0, 44, 84)):                       # Tentakel (hinter dem Schirm)
+                pts = [(tx * (1 - 0.07 * pul) + math.sin(t * 2.6 + i * 1.3 + j * 0.45) * (5 + j * 1.6), by + 30 + j * 17) for j in range(14)]
+                stroke(pts, 9, _dark(col, 0.12) if i % 2 else _light(col, 0.25))
+            for s_ in (-1, 1):                                                   # Mundarme: kurz und kraus
+                pts = [(s_ * 22 + math.sin(t * 3 + j * 0.5 + s_) * 9, by + 36 + j * 12) for j in range(10)]
+                stroke(pts, 20, _light(col, 0.45))
         dome = [(math.cos(math.radians(a)) * w, by + math.sin(math.radians(a)) * h) for a in range(180, 361, 10)]
         n = 6
         low = []
@@ -3471,13 +3513,28 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
         ell(-70, by - 112, -6, by - 78, _light(col, 0.55), shade=0, line=False)                   # Glanz
         ell(-4, by - 104, 40, by - 66, (226, 104, 110), shade=0, line=False)                        # roter Magen schimmert durch (typisch für die „unsterbliche Qualle“)
         ell(8, by - 96, 28, by - 78, (244, 150, 150), shade=0, line=False)
-        eye(-40, by - 12, 21)
-        eye(44, by - 12, 21)
+        eye(-40, by - 12, 21, "closed" if rest else None)
+        eye(44, by - 12, 21, "closed" if rest else None)
         brow(-40, by - 44, 18, 1)
         brow(44, by - 44, 18, -1)
         cheek(-78, by + 12, 14)
         cheek(84, by + 12, 14)
-        mouthf(2, by + 14, 13)
+        if rest:
+            d.arc(B(2 - 13, by + 14, 2 + 13, by + 36), 205, 335, fill=INK, width=max(2, int(6 * k)))   # müde, kein Lächeln
+        else:
+            mouthf(2, by + 14, 13)
+        if action == "morph":                                                    # frische Zellen kreisen um den Klumpen, es funkelt
+            for n_ in range(8):
+                an = t * 1.1 + n_ * math.pi / 4
+                zx, zy = math.cos(an) * 230, by - 60 + math.sin(an) * 120
+                r_ = 20 + 5 * math.sin(t * 3 + n_)
+                d.ellipse(B(zx - r_, zy - r_, zx + r_, zy + r_), fill=(170, 240, 226, 235), outline=INK, width=max(2, int(4 * k)))
+                d.ellipse(B(zx - r_ * 0.4, zy - r_ * 0.4, zx + r_ * 0.3, zy + r_ * 0.3), fill=(96, 196, 190, 255))
+            for n_, (sx_, sy_) in enumerate(((-150, by - 190), (130, by - 210), (0, by - 250), (-230, by - 40), (236, by - 60))):
+                r_ = 16 + 10 * math.sin(t * 4 + n_ * 1.9)
+                for an_ in (0, 90):
+                    dx_, dy_ = math.cos(math.radians(an_)) * r_, math.sin(math.radians(an_)) * r_
+                    d.line((*P(sx_ - dx_, sy_ - dy_), *P(sx_ + dx_, sy_ + dy_)), fill=(255, 250, 200, 240), width=max(2, int(5 * k)))
     elif kind == "axolotl":
         # Axolotl: rosa Schwanzlurch mit breitem Lächeln und je drei gefiederten Kiemenästen; schwimmt
         fly = True

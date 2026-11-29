@@ -862,7 +862,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
             facing = 1 if x < 600 else -1
         gy = ((H - 70 if a["kind"] else CLOSE_FOOT) if close else places.GROUND) + (18 if a["speaks"] and not close else 0)   # Tiere sind niedrig: ganz im Bild
         a_lift, a_hit = _float_lift(flo, t, a["seed"], 190.0, aloft) if flo else (0.0, None)
-        if a["kind"] in SEA_KINDS + ("angler",) and a.get("hero") and not close and not props:
+        if a["kind"] in SEA_KINDS + ("angler",) and a.get("hero") and not close and not props and not (a["kind"] == "jelly" and a["action"] in JELLY_GROUND):
             a_lift += (70 if a["kind"] == "jelly" else 150) * scale                          # Schwimmer treiben über dem Grund – frei von der Untertitel-Zeile
         if a["kind"] == "diver" and not close:
             a_lift += 150 * scale                                                             # der Taucher schwebt über Kisten und Stämmen, nicht darin
@@ -2663,6 +2663,7 @@ def direct(scenes, times, topic="", style="", look=""):
                 and not _re0.search(r"\blabor|experiment|chemi|reagenz|mikroskop|versuch", str(sc.get("text") or "").lower()):
             sc["place"] = "mathroom"                      # Mathe-Thema: der Forscher steht vor der Tafel, nicht zwischen Kolben und Reagenzgläsern (Video 198)
     _frost_frog(scenes, topic, main_id)
+    _jelly_reborn(scenes, topic)
     _angler_story(scenes, topic)
     _door_people(scenes, main_id)
     _wecker_story(scenes, topic, main_id)
@@ -4489,7 +4490,7 @@ ICE_ARMY_RE = r"armee|soldaten|truppen|\bheer\b|marschier|regiment"
 FROSTFROG_RE = r"waldfr[oö]sch"
 FF_FREEZE_RE = r"fr[oö]sch\w* (?:\w+ ){0,4}(?:friert|gefriert|erstarrt)|friert (?:\w+ ){0,5}ein\b|einfrier|eingefror|gefrier|gefror|eis(?:block|klotz|klumpen|würfel)"
 FF_COLD_RE = (r"friert|frier|gefror|gefrier|eingefror|erstarr|\bstarr\b|\bsteif|\beis\b|eiskristall|\bminus\b|\bfrost\b|winter|\btot\b|atemzug|atmet nicht|"
-              r"hört auf zu schlagen|steht (?:\w+ )?still|bleibt (?:\w+ )?stehen|\bwartet\b|kälte|\bkalt")
+              r"hört auf zu schlagen|steht (?:\w+ )?still|bleibt (?:\w+ )?stehen|\bwartet\b|kälte|\bkalt|herz stoppt|stoppt (?:\w+ ){0,3}(?:herz|atmung)")
 FF_THAW_RE = r"\btaut\b|auftau|aufgetaut|schmilz|schmelz|wärmer|\bwarm\b"
 FF_LIVE_RE = r"hüpf|\bspring|wacht (?:\w+ ){0,5}auf\b|aufwach|aufgewacht|lebendig|quak|schlägt wieder|wieder (?:\w+ ){0,4}schlagen|\bmeister\b|als wäre nichts"
 FF_YOU_RE = r"\b(du|dein\w*|dir|dich|ich|mein\w*|mir|mich|forscher\w*|wissenschaftler\w*|ärzt\w*|arzt|mensch\w*)\b"
@@ -4506,19 +4507,108 @@ def frost_frog(scenes, topic=""):
         bool(re.search(r"fr[oö]sch", low_t) and re.search(FF_FREEZE_RE, low_t))
 
 
+FF_OTHER_RE = (r"qualle|bärtierchen|axolotl|\bkrebs|garnele|\bfisch|\bhai\b|\bwal\b|vogel|adler|katze|\bhund|spinne|biene|käfer|schlange|echse|schildkröte|"
+               r"\bbär\b|\bbären\b|eichhörnchen|\bmaus\b|ameise|schnecke|\bwurm|pinguin|robbe|molch|salamander|\bkröte|schmetterling|raupe")
+FF_KEEP_RE = r"\b(?:er|ihn|ihm|sein|seine[rsnm]?)\b|fr[oö]sch"
+
+
+def frog_scope(scenes, topic=""):
+    """In welchen Szenen geht es um den Waldfrosch? Nennt ihn das Thema, in allen (None). Sonst – Aufzählung mehrerer Tiere, der Frosch ist nur ein Punkt
+    (Prüfung 29.11.2026, Video 245 „Unsterbliche Qualle“: 70 von 80 Sekunden stand der gefrorene Frosch im Schneewald, während der Sprecher von der
+    Qualle erzählte) – nur im Satz, der ihn nennt, und in den Folgesätzen, die mit „er/sein“ bei ihm bleiben, bis ein neuer Punkt oder ein anderes Tier kommt."""
+    if re.search(r"fr[oö]sch", topic_head(str(topic or "")).lower()):
+        return None
+    idx, on = set(), False
+    for i, sc in enumerate(scenes):
+        low = str(sc.get("text") or "").lower() if isinstance(sc, dict) else ""
+        named = bool(re.search(r"fr[oö]sch", low))
+        if named:
+            on = True
+        elif on and (re.search(NUM_LABEL_RE, low) or re.search(FF_OTHER_RE, low) or re.search(r"\b(?:du|dein\w*|dir|dich)\b", low) or not re.search(FF_KEEP_RE, low)):
+            on = False
+        if on:
+            idx.add(i)
+    return None if scenes and len(idx) * 2 > len(scenes) else idx   # über die Hälfte der Sätze beim Frosch: Es ist sein Video, auch wenn das Thema ihn nicht nennt
+
+
+# Unsterbliche Qualle (Prüfung 29.11.2026, Video 245 „Unsterbliche Qualle: Wie dieses Tier niemals stirbt“): In jedem Satz schwebte dieselbe lächelnde Qualle –
+# auch wenn sie „die Tentakeln einzieht und auf den Meeresboden sinkt“, „ihre Zellen zurückverwandelt“, „ein Polyp entsteht“ und „Hunderte Kopien wachsen“.
+# Die Regie zeigt den Zustand, den der Satz beschreibt (`extras.creature("jelly", action=sink|morph|polyp|bud)`), stellt die Qualle in leere Sätze über Tod und
+# Unsterblichkeit (statt Passanten auf der Straße) und neben den Fisch, der sie frisst.
+JELLY_IMMORTAL_RE = r"turritopsis|unsterblich\w* qualle|qualle\w* (?:\w+ ){0,8}(?:unsterblich|stirbt (?:\w+ ){0,2}(?:nie|nicht))"
+JELLY_GROUND = ("sink", "morph", "polyp", "bud")
+JELLY_BUD_RE = r"polyp\w* (?:\w+ ){0,8}(?:wachs|wächst|kopie|klon|hundert|knosp|schnür|entsteh\w* (?:\w+ ){0,3}quallen|neue quallen)|(?:kopien|klone|neue quallen) (?:\w+ ){0,6}polyp"
+JELLY_MORPH_RE = r"stammzell|zellen (?:\w+ ){0,8}(?:zurück|verwandel|neu|um)|verwandelt (?:\w+ ){0,6}zellen|verjüng|transdifferenz"
+JELLY_SINK_RE = r"tentakel\w* (?:\w+ ){0,3}ein\b|\bsinkt|sinken|meeresboden|meeresgrund|zieht sich (?:\w+ ){0,2}zusammen|\bklumpen"
+JELLY_OLD_RE = r"\balt\b|\bkrank|verletzt|\bschwach|verhungert|hunger|stress"
+JELLY_EMPTY_RE = r"\btod\w*|unsterblich|\bstirbt|\bsterben|ewig|für immer"
+JELLY_EATEN_RE = r"gefressen|\bfrisst|\bfressen|verschluck|schnappt"
+
+
+def _jelly_reborn(scenes, topic=""):
+    texts = " ".join(str(sc.get("text") or "").lower() for sc in scenes if isinstance(sc, dict))
+    if not re.search(JELLY_IMMORTAL_RE, str(topic or "").lower() + " " + texts):
+        return scenes
+    run = 0
+    for sc in scenes:
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        if str(sc.get("shot") or "") == "graphic" and graphics.clean(sc.get("graphic")):
+            continue
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        jel = next((a for a in acts if str(a.get("kind") or "").lower() == "jelly"), None)
+        fish = next((a for a in acts if str(a.get("kind") or "").lower() in ("fish", "shark")), None)
+        want = "bud" if re.search(JELLY_BUD_RE, low) else "polyp" if re.search(r"polyp", low) else "morph" if re.search(JELLY_MORPH_RE, low) \
+            else "sink" if re.search(JELLY_SINK_RE, low) else ""
+        if jel is None and fish is not None and re.search(JELLY_EATEN_RE, low):   # „wird von Fischen gefressen“: der Fisch schwimmt auf die Qualle zu – nicht allein durchs Bild
+            fish.update(pos="offleft", to=380, facing="right", emotion="")
+            acts.append({"id": "_qualle", "kind": "jelly", "action": "idle", "speaks": False, "emote": "", "say": "", "hold": "", "facing": "left", "emotion": "scared",
+                         "pos": 780, "_ksz": 0.62})
+            sc["actors"] = acts
+            continue
+        if jel is None and (want or (not acts and re.search(JELLY_EMPTY_RE, low))) and not re.search(r"\b(?:du|dein\w*|dir|dich)\b", low):
+            jel = {"id": "_meer", "kind": "jelly", "action": "idle", "speaks": False, "emote": "", "say": "", "hold": "", "facing": "right", "emotion": "", "hero": True, "pos": "center"}
+            sc.update(actors=[jel], place="underwater", backdrop=None, time="day", weather="", crowd="", float="", props=[], _sea=True, _deep=False)
+            if str(sc.get("shot") or "") in ("event", "insert", "close"):
+                sc["shot"] = ""
+        if jel is None:
+            continue
+        if want:
+            jel.update(action=want, emotion="happy" if want in ("polyp", "bud") else "", pos="center", hero=True)
+            jel["_ksz"] = {"polyp": 0.95, "bud": 1.5, "sink": 1.25, "morph": 1.25}[want]
+            jel.pop("to", None)
+            sc["actors"] = [a for a in acts if a is jel or not a.get("kind")] if jel in acts else sc.get("actors")
+            sc["props"] = []
+            if str(sc.get("shot") or "") in ("event", "insert", "close"):
+                sc["shot"] = ""
+            if isinstance(sc.get("_keep"), dict):
+                sc["_keep"] = dict(jel)
+            run = 0
+        elif re.search(JELLY_OLD_RE, low) and re.search(r"qualle|\bsie\b", low):
+            jel.update(emotion="worried")
+        else:
+            run += 1
+    return scenes
+
+
 def _frost_frog(scenes, topic="", main_id="du"):
     if not frost_frog(scenes, topic):
         return scenes
+    scope = frog_scope(scenes, topic)
     state, run, last_i = "frozen", 0, len(scenes) - 1
     for i, sc in enumerate(scenes):
         if not isinstance(sc, dict):
             continue
+        if scope is not None and i not in scope:
+            state, run = "frozen", 0
+            continue
         low = str(sc.get("text") or "").lower()
-        if re.search(FF_THAW_RE, low):
-            state = "thaw"
+        if re.search(FF_THAW_RE, low) and not (scope is not None and re.search(FF_FREEZE_RE, low)):
+            state = "thaw"                                # in der Aufzählung fasst ein Satz alles zusammen („friert ein und taut wieder auf“): gezeigt wird das Erstaunliche, der Frosch im Eis
         elif re.search(FF_LIVE_RE, low):
             state = "live"
-        elif re.search(FF_COLD_RE, low) or i == last_i:   # der Schlusssatz führt als Schleife zurück zum ersten Bild
+        elif re.search(FF_COLD_RE, low) or (i == last_i and scope is None):   # der Schlusssatz führt als Schleife zurück zum ersten Bild
             state = "frozen"
         elif state == "thaw":
             state = "live"

@@ -1013,3 +1013,18 @@ Schuh lag auf einem Tischchen im Flur; „die Tassen standen alle in der Spüle�
   Prüfung von Hand geändert (Plan, Neubau mit `plan:<Termin>`): „Ausrede Nummer eins/zwei/drei“, doppelte Frage „wer bezahlt“ gestrichen, neuer Schluss
   mit Frage an die Zuschauer.
 - Selbsttest: `_pruef2911`.
+
+## Prüfung 29.11.2026, 18-Uhr-Termin (Video 245 „Unsterbliche Qualle: Wie dieses Tier niemals stirbt“, Kategorie `tiere`)
+Gefunden: Das Video zählt drei Tiere auf (Waldfrosch, Bärtierchen, Qualle). Weil ein Satz den Waldfrosch nennt, hat `stage._frost_frog` das ganze
+Video übernommen – 70 von 80 Sekunden stand der gefrorene Frosch im Schneewald, während der Sprecher von Weltall, Meeresboden und Polypen erzählte.
+- `stage.frog_scope(scenes, topic)`: Der Frosch gehört dem ganzen Video nur, wenn der Kern des Themas ihn nennt (oder mehr als die Hälfte der Sätze
+  bei ihm bleibt). Sonst gilt die Frosch-Regie nur im Satz, der ihn nennt, und in direkten Folgesätzen mit „er/sein“ – bis ein neuer Punkt
+  („Nummer zwei“), ein anderes Tier (`FF_OTHER_RE`) oder „du“ kommt. In der Aufzählung zeigt ein Satz mit Einfrieren und Auftauen den Frosch im Eis;
+  „Herz stoppt“ zählt als kalt (Schild „KEIN HERZSCHLAG“). Die Schleife im Schlusssatz gibt es nur im Frosch-Video.
+- Unsterbliche Qualle, Regie `stage._jelly_reborn` (nach `_frost_frog`; greift bei `JELLY_IMMORTAL_RE`: Turritopsis, „unsterbliche Qualle“):
+  `extras.creature("jelly", action=…)` kennt `sink` (Tentakel eingezogen, liegt müde auf dem Grund), `morph` (dort, frische Zellen kreisen, Funkeln),
+  `polyp` (Stiel mit Fangarm-Kranz und Gesicht) und `bud` (am Polypen lösen sich laufend kleine Quallen). Diese vier stehen auf dem Grund
+  (`stage.JELLY_GROUND`, kein Schwebe-Abstand). Die Regie wählt den Zustand aus dem Satz (`JELLY_BUD_RE`, „polyp“, `JELLY_MORPH_RE`, `JELLY_SINK_RE`),
+  macht die Qualle bei „alt, krank, verletzt“ besorgt, stellt sie in leere Sätze über Tod/Unsterblichkeit (vorher: Passanten auf der Straße) und
+  klein und erschrocken neben den Fisch, wenn sie „gefressen“ wird (vorher: Fisch allein). Eine gewöhnliche Qualle bleibt unverändert.
+- Selbsttest: `_pruef2911b`.

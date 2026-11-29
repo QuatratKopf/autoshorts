@@ -161,6 +161,47 @@ def _frostfrog():
     assert all(a.get("kind") == "frog" for sc_ in sd2 for a in sc_.get("actors") or [] if a.get("kind")), "der Pfeilgiftfrosch bleibt gelb"
 
 
+def _pruef2911b():
+    """Prüfung 29.11.2026 (Video 245 „Unsterbliche Qualle“): Aufzählung dreier Tiere – der Waldfrosch steht nur in seinen eigenen Sätzen im Bild, die Qualle
+    zeigt den Zustand, den der Satz beschreibt (sinkt, verwandelt sich, Polyp, Knospung), und steht neben dem Fisch, der sie frisst."""
+    T = [("Drei Tier-Superkräfte, die eigentlich völlig unmöglich sind.", "lab", [{"id": "du", "action": "point"}], ""),
+         ("Und die letzte hebt das Gesetz des Todes einfach auf.", "space", [], "event"),
+         ("Nummer eins: Der Waldfrosch friert im Winter komplett ein und taut im Frühling wieder auf.", "snow", [], "event"),
+         ("Sein Herz stoppt für Monate, aber seine Zellen schützen sich mit reinem Traubenzucker.", "snow", [], ""),
+         ("Nummer zwei: Das Bärtierchen überlebt im eisigen Weltall ohne Luft und Nahrung.", "space", [], "event"),
+         ("Aber das ist gar nichts gegen die kleine Qualle Turritopsis dohrnii.", "underwater", [], "event"),
+         ("Du denkst, jedes Lebewesen wird alt, schwach und stirbt irgendwann.", "beach", [{"id": "du", "action": "think"}], ""),
+         ("Sie zieht einfach ihre Tentakeln ein und sinkt auf den Meeresboden.", "underwater", [], "event"),
+         ("Dort verwandelt sie all ihre ausgewachsenen Zellen wieder in frische Stammzellen zurück.", "underwater", [], "event"),
+         ("Aus der alten Qualle entsteht so am Boden ein winziger neuer Polyp.", "underwater", [], "event"),
+         ("Aus diesem Polypen wachsen kurze Zeit später Hunderte genaue Kopien von ihr heraus.", "underwater", [], "event"),
+         ("Praktisch wird sie vorher meistens von Fischen gefressen.", "underwater", [], "event"),
+         ("Aber solange sie niemand frisst, besiegt sie den Tod für immer.", "underwater", [], "event")]
+    cast_q = {"du": {"shirt": "blau"}, "qualle": {"kind": "jelly"}}
+    sd = stage.direct([{"text": t_, "place": p_, "actors": [dict(a_) for a_ in ac_], "props": [], "shot": sh_, "overlay": None} for t_, p_, ac_, sh_ in T],
+                      [(k * 4.0, k * 4.0 + 4.0) for k in range(len(T))], "Der Unsterbliche Quallen-Trick Unsterbliche Qualle: Wie dieses Tier niemals stirbt", "tiere")
+    kinds = [[str(a.get("kind") or "") for a in sc_.get("actors") or []] for sc_ in sd]
+    frogs = [n_ for n_, ks_ in enumerate(kinds) if "woodfrog" in ks_]
+    assert frogs == [2, 3], f"Waldfrosch nur in seinen zwei Sätzen: {frogs}"
+    assert all(a.get("action") == "frozen" for n_ in (2, 3) for a in sd[n_]["actors"]), "Frosch im Eis, solange vom Einfrieren und vom stehenden Herzen die Rede ist"
+    assert stage.frog_scope([{"text": t_} for t_, _, _, _ in T], "Der Waldfrosch: Zombie der Tierwelt") is None, "Thema Waldfrosch: der Frosch im ganzen Video"
+    assert kinds[1] == ["jelly"] and not sd[1].get("crowd"), f"Satz über den Tod: die Qualle, keine Passanten: {kinds[1]} {sd[1].get('place')}"
+    jact = [next((str(a.get("action")) for a in sc_.get("actors") or [] if a.get("kind") == "jelly"), None) for sc_ in sd]
+    assert jact[7] == "sink" and jact[8] == "morph" and jact[9] == "polyp" and jact[10] == "bud", f"Zustände der Qualle: {jact}"
+    assert sorted(kinds[11]) == ["fish", "jelly"], f"Fisch und Qualle im selben Bild: {kinds[11]}"
+    assert jact[5] == "idle" and jact[12] == "idle", f"sonst schwebt sie: {jact}"
+    for sc_ in sd:
+        for t_ in (0.4, 2.2):
+            frame(sc_, cast_q, t_)
+    for a_ in ("", "sink", "morph", "polyp", "bud"):
+        im_, _, _, fly_ = extras.creature("jelly", 0.7, 1, 0.0, "", 1.0, a_)
+        assert im_.getbbox() and fly_ == (a_ == ""), f"Qualle {a_}"
+    sd2 = stage.direct([{"text": "Die Feuerqualle brennt auf der Haut.", "place": "underwater", "actors": [], "props": []},
+                        {"text": "Sie sinkt nachts in die Tiefe.", "place": "underwater", "actors": [{"id": "qualle", "kind": "jelly", "action": "idle"}], "props": []}],
+                       [(0, 4), (4, 8)], "Feuerquallen an der Ostsee", "tiere")
+    assert all(a.get("action") not in ("sink", "morph", "polyp", "bud") for sc_ in sd2 for a in sc_.get("actors") or []), "gewöhnliche Qualle: keine Verwandlung"
+
+
 def _math():
     """Prüfung 24.11.2026 (Video 197 „Riemann-Vermutung“): Mathe-Schaubilder, Mathe-Tafel, Stift in der Hand, kein Namensschild einer echten Person."""
     T = [("Ein einziges Mathe-Rätsel bringt dir eine Million Dollar.", "livingroom", [{"id": "du"}], None),
@@ -220,6 +261,7 @@ def main():
         errors.append(f"Bibliothek laden: {e}")
     check("Mathe-Schaubilder", _math)
     check("Waldfrosch: gefroren, auftauend, lebendig", _frostfrog)
+    check("Prüfung 29.11. (2): Aufzählung mit Waldfrosch, unsterbliche Qualle", _pruef2911b)
     check("Anglerfisch: Angel, Beute, Maul, Magen, Männchen", _angler)
     check("Spiegel-Video: Blick in den Spiegel", _mirror)
     all_places = sorted(set(places.PLACES) | set(places.OUTDOOR_SPECS))
