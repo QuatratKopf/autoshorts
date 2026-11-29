@@ -9722,7 +9722,7 @@
   "id": 249,
   "category": "whatif",
   "topic": "Was wäre, wenn Videospiel-Geld plötzlich in der echten Welt akzeptiert würde?",
-  "status": "rendered",
+  "status": "discarded",
   "created": 1795977808.571147,
   "trend": {
    "title": "gta 6 taschen glitch",
@@ -9758,6 +9758,7 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "error": "Bei der Prüfung verworfen: Tauschhandel ohne Handlung, Preis-Grafik ohne Brot, Hook-Titel auf dem Geldstapel"
  }
 ]
