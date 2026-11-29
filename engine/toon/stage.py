@@ -2682,6 +2682,7 @@ def direct(scenes, times, topic="", style="", look=""):
                 acts_s[0]["pos"] = 800
                 acts_s[0].pop("to", None)
                 acts_s[0]["facing"] = "left"
+                sc["_no_cut"] = True                       # kein Gegenschnitt: gespiegelt und nah stünde die Figur halb abgeschnitten am Bildrand (Video 243)
         if isinstance(sc, dict) and str(sc.get("shot") or "") == "insert" and isinstance(sc.get("props"), list) and len(sc["props"]) == 1 \
                 and _pkey(sc["props"][0]).startswith(("lib_", "kaffeetasse")) and _re0.search(r"\b(?:alle|viele|lauter|dutzende|hunderte|stapelweise|sämtliche)\b", str(sc.get("text") or "").lower()):
             sc["props"] = [sc["props"][0], dict(sc["props"][0]) if isinstance(sc["props"][0], dict) else sc["props"][0]]   # „die Tassen standen alle in der Spüle“: nicht eine einzelne Tasse (Video 242)

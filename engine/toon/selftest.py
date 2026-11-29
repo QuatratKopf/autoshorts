@@ -3145,6 +3145,7 @@ def main():
         assert len(scs[2]["actors"]) == 1 and len(scs[3]["actors"]) == 2 and len(scs[7]["actors"]) == 1, "„Er …“ allein und groß, danach wieder mit der Hauptfigur"
         assert not vac(scs[0]) and not vac(scs[4]), "ohne Staubsauger im Satz steht er nicht im Bild"
         assert stage.SOFA_SEAT[0] <= scs[4]["actors"][0]["pos"] <= stage.SOFA_SEAT[1], ("Sitzen im Wohnzimmer: auf dem Sofa", scs[4]["actors"])
+        assert scs[4].get("_no_cut"), "Sitzen auf dem Sofa: kein Gegenschnitt (Figur stünde halb abgeschnitten am Bildrand)"
         assert not any("schuh" in stage._pkey(q) for q in scs[5].get("props") or []), "Schuh auf dem Tischchen, von dem der Satz nicht spricht"
         one = stage.direct([{"text": "Mein Staubsauger steht im Flur.", "place": "hallway", "props": ["vacuum"], "actors": du("point")}], [(0, 4)], "Putzen", "fakten", "")
         assert not vac(one[0]) and any(stage._pkey(q) == "vacuum" for q in one[0].get("props") or []), "ein gewöhnlicher Staubsauger bleibt ein Gerät"
