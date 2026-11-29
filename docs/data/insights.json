@@ -1,5 +1,5 @@
 {
- "updated": 1795915540.314971,
+ "updated": 1795917397.0515378,
  "enough": true,
  "counted": 51,
  "total": 54,
@@ -45,10 +45,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 13,
-   "avg_views": 1627,
+   "avg_views": 1626,
    "avg_likes": 45.4,
    "like_rate": 2.79,
-   "avg_score": 2310
+   "avg_score": 2309
   },
   {
    "slug": "fakten",
@@ -57,7 +57,7 @@
    "avg_views": 1612,
    "avg_likes": 43.6,
    "like_rate": 2.7,
-   "avg_score": 2285
+   "avg_score": 2286
   },
   {
    "slug": "tiere",
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 2,
-   "avg_views": 1074,
+   "avg_views": 1078,
    "avg_likes": 36.0,
-   "like_rate": 3.35,
-   "avg_score": 1634
+   "like_rate": 3.34,
+   "avg_score": 1638
   },
   {
    "slug": "musik",
@@ -137,10 +137,10 @@
  ],
  "words_bad": [
   "remix",
-  "scheibe",
   "klassikers",
-  "eines",
   "jede",
+  "eines",
+  "scheibe",
   "spiegel"
  ],
  "top": [
