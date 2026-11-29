@@ -1,5 +1,5 @@
 {
- "last_category": "nachricht",
+ "last_category": "comedy",
  "done_slots": [
   "2026-11-08 18:00",
   "2026-11-11 18:00",
@@ -54,7 +54,8 @@
   "2026-11-27 21:00",
   "2026-11-28 13:00",
   "2026-11-28 18:00",
-  "2026-11-28 21:00"
+  "2026-11-28 21:00",
+  "2026-11-29 13:00"
  ],
  "used_queue": [
   "qkv0cbgez",
@@ -72,20 +73,20 @@
   "qa5v1ywsb"
  ],
  "last_stats": 1795946194.7213311,
- "next_id": 242,
+ "next_id": 243,
  "connected": {
   "youtube": {
    "name": "Wissens Wert 💬",
    "since": "2026-11-10"
   }
  },
- "voice_wps": 2.789,
+ "voice_wps": 2.738,
  "last_trends": 1795937194.257458,
  "tiktok_handle": "wissens..wert",
  "last_poster": {
   "hero": "",
-  "palette": 4,
-  "video": 241
+  "palette": 0,
+  "video": 242
  },
  "cat_credit": {
   "fakten": -0.899999999999997,

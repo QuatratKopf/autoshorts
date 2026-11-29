@@ -9407,5 +9407,45 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7713298500208905505?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 242,
+  "category": "comedy",
+  "topic": "Die lustigsten Ausreden, um sich vor Hausarbeit zu drücken",
+  "status": "review",
+  "created": 1795946953.2575235,
+  "title": "Die besten Ausreden für Hausarbeit, die wirklich funktionieren",
+  "description": "Willst du nie wieder freiwillig staubsaugen?\nHier sind drei kreative Ausreden für faule Tage.\nWelche davon probierst du heute aus?",
+  "hashtags": [
+   "#shorts",
+   "#comedy",
+   "#hausarbeit",
+   "#relatable",
+   "#genz",
+   "#fyp",
+   "#viral",
+   "#humor"
+  ],
+  "tags": [
+   "hausarbeit ausreden",
+   "kein bock auf putzen",
+   "comedy skit",
+   "alltagsgeschichten",
+   "humor"
+  ],
+  "thumb_text": "KEIN BOCK AUF PUTZEN",
+  "missing": null,
+  "cover_ms": 87169,
+  "duration": 87.1,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-11-29 13:00",
+  "review_at": 1795947435.7038598
  }
 ]
