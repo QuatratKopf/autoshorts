@@ -1044,4 +1044,6 @@ Video übernommen – 70 von 80 Sekunden stand der gefrorene Frosch im Schneewal
 - „Tauschhandel“ auf der Straße: Einkaufswagen/Regal des Bildplans entfallen (sie zogen die Szene in einen vollen Supermarkt, der im Satz davor
   geschlossen war), dafür Kiste und Dosen; die Figur hält eine Flasche.
 - Ort `supermarkt_empty` (deutsch geschrieben) ist der leere Supermarkt (vorher: volle Regale).
+- Nach Video 249 (erster Neubau): Beim Tauschhandel liefen nur Passanten an einer Kiste vorbei. Jetzt stehen sich zwei Figuren gegenüber und reichen
+  sich Flasche und Tüte. Preis-Grafik: Sagt der Satz „ein einziges Brot kostet …“, steht über der Zahl „1 BROT KOSTET“ (vorher nur „1 MIO. EURO“).
 - Selbsttest: `_pruef2911c`.

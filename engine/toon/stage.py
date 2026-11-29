@@ -1941,9 +1941,14 @@ def direct(scenes, times, topic="", style="", look=""):
             sc["props"] = [q for q in (sc.get("props") or []) if extras.PROP_ALIASES.get(str(q.get("type")).lower(), str(q.get("type")).lower()) not in ("cart", "shelf", "money")]
             if not any(str(q.get("type")).lower() in ("cans", "crate") for q in sc["props"]):
                 sc["props"] += [{"type": "crate"}, {"type": "cans"}]
-            for a_t in [a for a in (sc.get("actors") or []) if isinstance(a, dict) and not a.get("kind")][:1]:
-                if not a_t.get("hold"):
-                    a_t["hold"] = "bottle"
+            hum_t = [a for a in (sc.get("actors") or []) if isinstance(a, dict) and not a.get("kind")]
+            if len(hum_t) <= 1 and str((sc.get("overlay") or {}).get("type") or "") not in TALL_OV:   # zwei stehen sich gegenüber und reichen sich Flasche und Tüte – die Handlung des Satzes, nicht bloß Passanten neben einer Kiste
+                me_t = hum_t[0] if hum_t else {"id": last_id or "du", "speaks": True, "emote": ""}
+                me_t.pop("to", None)
+                me_t.update(action="point", pos=330, facing="right", hold=me_t.get("hold") or "bottle", emotion="happy")
+                sc["actors"] = acts = [me_t, {"id": "_team1", "action": "point", "emotion": "happy", "emote": "", "speaks": False, "look": GROUP_LOOKS[i % len(GROUP_LOOKS)],
+                                              "pos": 750, "facing": "left", "kind": "", "hold": "bag", "say": ""}]
+                sc["crowd"], sc["shot"] = "", ""
         home = {"shelf": "supermarket", "cart": "supermarket", "fridge": "kitchen", "tv": "livingroom", "computer": "office"}
         for q in (sc.get("props") or []):
             k = str(q.get("type") if isinstance(q, dict) else q).lower().strip()
@@ -2169,6 +2174,10 @@ def direct(scenes, times, topic="", style="", look=""):
             prev_g = scenes[i - 1].get("graphic") if scenes[i - 1].get("shot") == "graphic" else None
             if g_auto and prev_g and (prev_g.get("type") == g_auto["type"] or (i > 1 and scenes[i - 2].get("shot") == "graphic")):
                 g_auto = None                            # nie dieselbe Grafik-Art zweimal hintereinander, nie drei Grafiken am Stück
+        if g_auto and g_auto.get("type") == "number" and not g_auto.get("kicker"):
+            m_k = _re0.search(r"\b[Ee]in(?:e|en)? (?:einzige[srn]? )?([A-ZÄÖÜ][a-zäöüß]{2,13}) kostet\b", str(sc.get("text") or ""))
+            if m_k:                                      # „ein einziges Brot kostet eine Million Euro“: über der Zahl steht, was so viel kostet (Video 249: nur „1 MIO. EURO“)
+                g_auto["kicker"] = f"1 {m_k.group(1).upper()} KOSTET"
         if g_auto:                                       # Zahl, Frist oder Warum-Frage als bewegte Grafik statt redender Figur
             sc["shot"], sc["graphic"], gfx = "graphic", g_auto, gfx + 1
             sc["overlay"] = None

@@ -183,6 +183,13 @@ def _pruef2911c():
     assert rp[1] == "garage" and rp[2] == "supermarket" and rp[3] == "supermarket_empty", f"Orte des Bildplans bleiben: {rp}"
     assert sd[2].get("shot") != "graphic" and sd[2].get("crowd") == "panic", f"die Menge rennt in die Läden: {sd[2].get('shot')} {sd[2].get('crowd')}"
     assert rp[5] in places.OUTDOOR and not any(q.get("type") == "cart" for q in sd[5].get("props") or []), f"Tauschhandel auf der Straße, ohne Einkaufswagen: {rp[5]}"
+    assert len(sd[5].get("actors") or []) == 2 and all(a.get("hold") for a in sd[5]["actors"]), f"zwei tauschen Dinge: {sd[5].get('actors')}"
+    sb = stage.direct([{"text": "Du gehst einkaufen.", "place": "supermarkt", "actors": [{"id": "du", "action": "walk"}], "props": [], "shot": ""},
+                       {"text": "Die Preise steigen auf zwei Millionen Euro.", "place": "", "actors": [], "props": [], "shot": "graphic", "graphic": {"type": "number", "value": "2 MIO.", "label": "EURO"}},
+                       {"text": "Supermärkte bleiben geschlossen und ein einziges Brot kostet eine Million Euro.", "place": "supermarket_empty", "actors": [], "props": [], "shot": ""},
+                       {"text": "Das war es.", "place": "zimmer", "actors": [{"id": "du", "action": "talk"}], "props": [], "shot": ""}], [(0, 4), (4, 8), (8, 12), (12, 16)], topic, "whatif")
+    g_b = sb[2].get("graphic") or {}
+    assert sb[2].get("shot") != "graphic" or g_b.get("type") != "number" or g_b.get("kicker") == "1 BROT KOSTET", f"über dem Preis steht das Brot: {g_b}"
     for sc_ in sd:
         for t_ in (0.4, 2.2):
             frame(sc_, {"du": {"shirt": "lila"}}, t_)

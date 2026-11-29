@@ -467,6 +467,7 @@ def make(category_slug=None, topic=None, upload=True, trend_id=None, plan=None, 
             kick_ok = bool(kick) and str(cat.get("caption_style") or "") != "word" and bool(scenes) and isinstance(scenes[0], dict) and scenes[0].get("shot") != "graphic"
             if kick_ok and str((scenes[0].get("overlay") or {}).get("type") or "tag") == "tag":
                 scenes[0]["overlay"] = None                # erstes Bild: das Thema steht groß als Hook-Titel oben (Untertitel-Ebene, schon im allerersten Bild)
+                scenes[0]["_no_insert"] = True             # kein Schnitt auf den Gegenstand groß: er füllt das Bild bis unter den Hook-Titel („ECHT?“ stand auf dem Geldstapel, Video 249)
             elif kick_ok:
                 kick_ok = False                            # erstes Bild hat schon eine andere Einblendung (Karte, Zähler) – kein zweiter Text darüber
             try:                                          # Bildplan aufheben: so lässt sich später nachsehen, warum eine Szene so aussah
