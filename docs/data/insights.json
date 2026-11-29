@@ -1,5 +1,5 @@
 {
- "updated": 1795977101.1794567,
+ "updated": 1795978400.1404247,
  "enough": true,
  "counted": 54,
  "total": 56,
@@ -18,10 +18,10 @@
    "slug": "liebe",
    "name": "💕 Liebe",
    "n": 1,
-   "avg_views": 1528,
+   "avg_views": 1527,
    "avg_likes": 65.0,
-   "like_rate": 4.25,
-   "avg_score": 2503
+   "like_rate": 4.26,
+   "avg_score": 2502
   },
   {
    "slug": "mysterien",
@@ -36,10 +36,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 13,
-   "avg_views": 1631,
+   "avg_views": 1632,
    "avg_likes": 45.4,
    "like_rate": 2.78,
-   "avg_score": 2317
+   "avg_score": 2318
   },
   {
    "slug": "fakten",
@@ -72,19 +72,19 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 3,
-   "avg_views": 1443,
+   "avg_views": 1441,
    "avg_likes": 30.0,
    "like_rate": 2.08,
-   "avg_score": 1913
+   "avg_score": 1911
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
    "avg_views": 1092,
-   "avg_likes": 31.7,
-   "like_rate": 2.9,
-   "avg_score": 1580
+   "avg_likes": 32.0,
+   "like_rate": 2.93,
+   "avg_score": 1585
   },
   {
    "slug": "musik",
@@ -108,7 +108,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 2,
-   "avg_views": 526,
+   "avg_views": 525,
    "avg_likes": 7.5,
    "like_rate": 1.43,
    "avg_score": 638
@@ -126,8 +126,8 @@
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 2113 Aufrufe, 2.19 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 526 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2111 zu 1159 Punkte).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 525 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2112 zu 1159 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -140,9 +140,9 @@
   "remix",
   "nummer",
   "unbekannte",
-  "klassikers",
   "jede",
   "eines",
+  "klassikers",
   "scheibe"
  ],
  "top": [
@@ -160,11 +160,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2612,
+   "views": 2610,
    "likes": 57,
    "comments": 1,
    "shares": 0,
-   "score": 3497
+   "score": 3495
   },
   {
    "id": 77,
@@ -202,11 +202,11 @@
    "id": 241,
    "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
    "category": "nachricht",
-   "views": 376,
+   "views": 373,
    "likes": 4,
    "comments": 0,
    "shares": 0,
-   "score": 436
+   "score": 433
   },
   {
    "id": 196,
