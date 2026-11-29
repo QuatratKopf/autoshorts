@@ -1,5 +1,5 @@
 {
- "updated": 1795929996.4668963,
+ "updated": 1795931794.9340544,
  "enough": true,
  "counted": 51,
  "total": 54,
@@ -10,9 +10,9 @@
    "name": "🤪 Comedy",
    "n": 6,
    "avg_views": 2108,
-   "avg_likes": 46.2,
-   "like_rate": 2.19,
-   "avg_score": 2822
+   "avg_likes": 46.3,
+   "like_rate": 2.2,
+   "avg_score": 2825
   },
   {
    "slug": "liebe",
@@ -125,7 +125,7 @@
   "nachricht": 1.2
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 2108 Aufrufe, 2.19 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 2108 Aufrufe, 2.2 % Likes).",
   "Schwächste Kategorie: 👻 Grusel (Ø 452 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2177 zu 1158 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
@@ -137,9 +137,9 @@
  ],
  "words_bad": [
   "remix",
-  "jede",
   "scheibe",
   "klassikers",
+  "jede",
   "eines",
   "spiegel"
  ],
