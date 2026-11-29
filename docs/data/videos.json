@@ -9448,5 +9448,43 @@
   "slot": "2026-11-29 13:00",
   "review_at": 1795947435.7038598,
   "error": "Bei der Prüfung verworfen: Prüfung: Staubsauger stumm oder gar nicht im Bild, Hocker vor dem Sofa, Schuh auf dem Tisch, Aufzählung ohne Zählung"
+ },
+ {
+  "id": 243,
+  "category": "comedy",
+  "topic": "Die lustigsten Ausreden, um sich vor Hausarbeit zu drücken",
+  "status": "rendered",
+  "created": 1795949202.6773024,
+  "title": "Die besten Ausreden für Hausarbeit, die wirklich funktionieren",
+  "description": "Willst du nie wieder freiwillig staubsaugen?\nHier sind drei kreative Ausreden für faule Tage.\nWelche davon probierst du heute aus?",
+  "hashtags": [
+   "#shorts",
+   "#comedy",
+   "#hausarbeit",
+   "#relatable",
+   "#genz",
+   "#fyp",
+   "#viral",
+   "#humor"
+  ],
+  "tags": [
+   "hausarbeit ausreden",
+   "kein bock auf putzen",
+   "comedy skit",
+   "alltagsgeschichten",
+   "humor"
+  ],
+  "thumb_text": "KEIN BOCK AUF PUTZEN",
+  "missing": null,
+  "cover_ms": 90037,
+  "duration": 89.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
