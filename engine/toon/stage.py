@@ -4582,6 +4582,7 @@ def _jelly_reborn(scenes, topic=""):
             jel.pop("to", None)
             sc["actors"] = [a for a in acts if a is jel or not a.get("kind")] if jel in acts else sc.get("actors")
             sc["props"] = []
+            sc["_no_cut"] = True                          # kein näherer Gegenschnitt: nah rutschte die liegende Qualle unter die Untertitel-Zeile (Video 247)
             if str(sc.get("shot") or "") in ("event", "insert", "close"):
                 sc["shot"] = ""
             if isinstance(sc.get("_keep"), dict):

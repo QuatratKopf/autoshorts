@@ -1031,3 +1031,5 @@ Video übernommen – 70 von 80 Sekunden stand der gefrorene Frosch im Schneewal
 - Video 246 (erster Neubau): Die Untertitel-Zeile lief quer über die liegende Qualle und den Polypen, der Zettel „FACHBEGRIFF Transdifferenzierung“ war
   links und rechts abgeschnitten. Qualle am Grund und Polyp stehen jetzt oben auf der Kuppe des Meeresgrunds (Abstand 84 px, Schatten wandert mit);
   `overlays.note` verkleinert die Schrift, bis das längste Wort auf den Zettel passt.
+- Video 247 (zweiter Neubau, veröffentlicht): Im näheren Gegenschnitt lag die Untertitel-Zeile noch rund drei Sekunden über dem Mund der liegenden
+  Qualle. Für die nächsten Videos: Szenen mit Qualle am Grund/Polyp bekommen `_no_cut` (kein Gegenschnitt).
