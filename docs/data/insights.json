@@ -1,5 +1,5 @@
 {
- "updated": 1795987367.9868321,
+ "updated": 1795989158.5278943,
  "enough": true,
  "counted": 54,
  "total": 57,
@@ -72,10 +72,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 3,
-   "avg_views": 1450,
+   "avg_views": 1447,
    "avg_likes": 30.0,
    "like_rate": 2.07,
-   "avg_score": 1920
+   "avg_score": 1917
   },
   {
    "slug": "motivation",
@@ -140,31 +140,31 @@
   "remix",
   "nummer",
   "unbekannte",
-  "eines",
-  "scheibe",
   "klassikers",
-  "jede"
+  "jede",
+  "eines",
+  "scheibe"
  ],
  "top": [
   {
    "id": 168,
    "title": "Warum du ausgerechnet auf Beerdigungen lachen musst",
    "category": "comedy",
-   "views": 3952,
+   "views": 3953,
    "likes": 55,
    "comments": 1,
    "shares": 0,
-   "score": 4807
+   "score": 4808
   },
   {
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2612,
+   "views": 2613,
    "likes": 57,
    "comments": 1,
    "shares": 0,
-   "score": 3497
+   "score": 3498
   },
   {
    "id": 77,
