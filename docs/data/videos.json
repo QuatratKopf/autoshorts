@@ -9412,7 +9412,7 @@
   "id": 242,
   "category": "comedy",
   "topic": "Die lustigsten Ausreden, um sich vor Hausarbeit zu drücken",
-  "status": "review",
+  "status": "discarded",
   "created": 1795946953.2575235,
   "title": "Die besten Ausreden für Hausarbeit, die wirklich funktionieren",
   "description": "Willst du nie wieder freiwillig staubsaugen?\nHier sind drei kreative Ausreden für faule Tage.\nWelche davon probierst du heute aus?",
@@ -9446,6 +9446,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-11-29 13:00",
-  "review_at": 1795947435.7038598
+  "review_at": 1795947435.7038598,
+  "error": "Bei der Prüfung verworfen: Prüfung: Staubsauger stumm oder gar nicht im Bild, Hocker vor dem Sofa, Schuh auf dem Tisch, Aufzählung ohne Zählung"
  }
 ]
