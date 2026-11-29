@@ -862,7 +862,9 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
             facing = 1 if x < 600 else -1
         gy = ((H - 70 if a["kind"] else CLOSE_FOOT) if close else places.GROUND) + (18 if a["speaks"] and not close else 0)   # Tiere sind niedrig: ganz im Bild
         a_lift, a_hit = _float_lift(flo, t, a["seed"], 190.0, aloft) if flo else (0.0, None)
-        if a["kind"] in SEA_KINDS + ("angler",) and a.get("hero") and not close and not props and not (a["kind"] == "jelly" and a["action"] in JELLY_GROUND):
+        if a["kind"] == "jelly" and a["action"] in JELLY_GROUND and not close:
+            a_lift += 84 * scale                                                              # liegt/steht oben auf der Kuppe des Meeresgrunds – über der Untertitel-Zeile (Video 246: Schrift quer über der liegenden Qualle)
+        elif a["kind"] in SEA_KINDS + ("angler",) and a.get("hero") and not close and not props:
             a_lift += (70 if a["kind"] == "jelly" else 150) * scale                          # Schwimmer treiben über dem Grund – frei von der Untertitel-Zeile
         if a["kind"] == "diver" and not close:
             a_lift += 150 * scale                                                             # der Taucher schwebt über Kisten und Stämmen, nicht darin
@@ -888,7 +890,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                         lo, hi = 30 + fx - bb_[0], W - 30 - (bb_[2] - fx)
                     x = (lo + hi) / 2 if lo > hi else min(max(x, lo), hi)
                 if not fly:
-                    _shadow(frame, int(x), gy, int(120 * scale * ksz))
+                    _shadow(frame, int(x), int(gy - a_lift) if a["kind"] == "jelly" else gy, int(120 * scale * ksz))
                 frame.paste(im, (int(x - fx), int(gy - fy - hop * ksz - a_lift)), im)
                 head_y = gy - 430 * scale * ksz - a_lift
                 if a["kind"] == "angler":                  # der Köder ist die einzige Lichtquelle: Er beleuchtet das Maul; in der Finsternis bleibt nur der Lichtpunkt

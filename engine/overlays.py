@@ -169,7 +169,11 @@ def _slam(final, n=7):
 
 def note(title, text):
     ft, fb = font(44, "Bold"), font(64)
-    lines = _wrap(text.upper(), fb, 600)[:4]
+    d0, size = ImageDraw.Draw(Image.new("L", (1, 1))), 64
+    while size > 34 and max((d0.textlength(w_, font=fb) for w_ in text.upper().split()), default=0) > 640:
+        size -= 4                                         # ein langes Wort („TRANSDIFFERENZIERUNG“, Video 246) ragte links und rechts über den Zettel: Schrift verkleinern, bis es passt
+        fb = font(size)
+    lines = _wrap(text.upper(), fb, 640 if size < 64 else 600)[:4]
     w, h = 720, 150 + 82 * len(lines) + 40
     im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     dr = ImageDraw.Draw(im)

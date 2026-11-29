@@ -1028,3 +1028,6 @@ Video übernommen – 70 von 80 Sekunden stand der gefrorene Frosch im Schneewal
   macht die Qualle bei „alt, krank, verletzt“ besorgt, stellt sie in leere Sätze über Tod/Unsterblichkeit (vorher: Passanten auf der Straße) und
   klein und erschrocken neben den Fisch, wenn sie „gefressen“ wird (vorher: Fisch allein). Eine gewöhnliche Qualle bleibt unverändert.
 - Selbsttest: `_pruef2911b`.
+- Video 246 (erster Neubau): Die Untertitel-Zeile lief quer über die liegende Qualle und den Polypen, der Zettel „FACHBEGRIFF Transdifferenzierung“ war
+  links und rechts abgeschnitten. Qualle am Grund und Polyp stehen jetzt oben auf der Kuppe des Meeresgrunds (Abstand 84 px, Schatten wandert mit);
+  `overlays.note` verkleinert die Schrift, bis das längste Wort auf den Zettel passt.
