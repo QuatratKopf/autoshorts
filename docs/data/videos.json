@@ -9492,7 +9492,7 @@
   "id": 244,
   "category": "comedy",
   "topic": "Die lustigsten Ausreden, um sich vor Hausarbeit zu drücken",
-  "status": "rendered",
+  "status": "published",
   "created": 1795951211.760458,
   "title": "Die besten Ausreden für Hausarbeit, die wirklich funktionieren",
   "description": "Willst du nie wieder freiwillig staubsaugen?\nHier sind drei kreative Ausreden für faule Tage.\nWelche davon probierst du heute aus?",
@@ -9524,6 +9524,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b0c0d132945ee652c4d1b17",
+  "yt_status": "Zernio: pending",
+  "yt_id": "zernio:6b0c0d132945ee652c4d1b17",
+  "tt_status": "Zernio: uploading",
+  "tt_publish_id": "zernio:6b0c0d132945ee652c4d1b17",
+  "error": null
  }
 ]
