@@ -161,6 +161,33 @@ def _frostfrog():
     assert all(a.get("kind") == "frog" for sc_ in sd2 for a in sc_.get("actors") or [] if a.get("kind")), "der Pfeilgiftfrosch bleibt gelb"
 
 
+def _pruef2911c():
+    """Prüfung 29.11.2026 (Video 248 „Videospiel-Geld in der echten Welt“): Das Thema nennt „Videospiel“ und „Welt“, spielt aber in der Wirklichkeit –
+    keine Pixel-Spielwelt, nicht jede Szene am Rechner im Wohnzimmer. Die Menge rennt in die Läden (kein Kalenderblatt), getauscht wird auf der Straße."""
+    topic = "Was wäre, wenn Videospiel-Geld plötzlich in der echten Welt akzeptiert würde? Was wäre wenn VIDEOSPIEL-GELD echt wäre?"
+    assert not stage.game_story([], topic), "Videospiel-Geld in der echten Welt ist kein Video über Spielwelten"
+    assert stage.game_story([], "Drei geheime Orte in Videospielen"), "geheime Orte in Videospielen bleiben ein Spielwelt-Video"
+    assert places.resolve("supermarkt_empty") == "supermarket_empty", "deutsch geschriebener leerer Supermarkt"
+    T = [("Videospiel-Geld ist ab heute in der echten Welt gültig.", "zimmer", [{"id": "du", "action": "shocked", "hold": "phone"}], ["phone"], "", ""),
+         ("Du kaufst dir sofort ein neues Auto und den besten Gaming-PC.", "garage", [{"id": "du", "action": "dance"}], ["car", "computer"], "", ""),
+         ("Doch schon nach drei Tagen rennen alle Menschen gleichzeitig in die Läden.", "supermarkt", [], ["cart"], "panic", "panic"),
+         ("Da plötzlich jeder Milliardär ist, will niemand mehr arbeiten gehen.", "supermarkt_empty", [{"id": "du", "action": "look_around"}], ["shelf"], "", "tense"),
+         ("Du sitzt mit Milliarden auf dem Konto im Dunkeln und frierst.", "zimmer", [{"id": "du", "action": "shiver", "hold": "candle"}], ["candle"], "", "sad"),
+         ("Die Menschheit kehrt nach einem Monat zum reinen Tauschhandel zurück.", "street", [{"id": "du", "action": "talk"}], ["cart"], "walk", "calm"),
+         ("Dein gesamtes Vermögen löst sich wieder in Luft auf.", "zimmer", [{"id": "du", "action": "talk"}], [], "", "sad")]
+    sd = stage.direct([{"text": t_, "place": p_, "actors": [dict(a_) for a_ in ac_], "props": list(pr_), "shot": "", "overlay": None, "crowd": cr_, "mood": mo_,
+                        "time": "night" if "Dunkeln" in t_ else "day"} for t_, p_, ac_, pr_, cr_, mo_ in T],
+                      [(k * 4.0, k * 4.0 + 4.0) for k in range(len(T))], topic, "whatif")
+    assert not any((sc_.get("graphic") or {}).get("type") == "game" for sc_ in sd), "keine Pixel-Spielwelt"
+    rp = [places.resolve(stage.backdrop(sc_)) for sc_ in sd]
+    assert rp[1] == "garage" and rp[2] == "supermarket" and rp[3] == "supermarket_empty", f"Orte des Bildplans bleiben: {rp}"
+    assert sd[2].get("shot") != "graphic" and sd[2].get("crowd") == "panic", f"die Menge rennt in die Läden: {sd[2].get('shot')} {sd[2].get('crowd')}"
+    assert rp[5] in places.OUTDOOR and not any(q.get("type") == "cart" for q in sd[5].get("props") or []), f"Tauschhandel auf der Straße, ohne Einkaufswagen: {rp[5]}"
+    for sc_ in sd:
+        for t_ in (0.4, 2.2):
+            frame(sc_, {"du": {"shirt": "lila"}}, t_)
+
+
 def _pruef2911b():
     """Prüfung 29.11.2026 (Video 245 „Unsterbliche Qualle“): Aufzählung dreier Tiere – der Waldfrosch steht nur in seinen eigenen Sätzen im Bild, die Qualle
     zeigt den Zustand, den der Satz beschreibt (sinkt, verwandelt sich, Polyp, Knospung), und steht neben dem Fisch, der sie frisst."""
@@ -262,6 +289,7 @@ def main():
     check("Mathe-Schaubilder", _math)
     check("Waldfrosch: gefroren, auftauend, lebendig", _frostfrog)
     check("Prüfung 29.11. (2): Aufzählung mit Waldfrosch, unsterbliche Qualle", _pruef2911b)
+    check("Prüfung 29.11. (3): Videospiel-Geld in der echten Welt", _pruef2911c)
     check("Anglerfisch: Angel, Beute, Maul, Magen, Männchen", _angler)
     check("Spiegel-Video: Blick in den Spiegel", _mirror)
     all_places = sorted(set(places.PLACES) | set(places.OUTDOOR_SPECS))

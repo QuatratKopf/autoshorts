@@ -1033,3 +1033,15 @@ Video übernommen – 70 von 80 Sekunden stand der gefrorene Frosch im Schneewal
   `overlays.note` verkleinert die Schrift, bis das längste Wort auf den Zettel passt.
 - Video 247 (zweiter Neubau, veröffentlicht): Im näheren Gegenschnitt lag die Untertitel-Zeile noch rund drei Sekunden über dem Mund der liegenden
   Qualle. Für die nächsten Videos: Szenen mit Qualle am Grund/Polyp bekommen `_no_cut` (kein Gegenschnitt).
+
+### Prüfung 29.11.2026 (3) – Video 248 „Was wäre wenn VIDEOSPIEL-GELD echt wäre?“
+- Grober Fehler: Das Thema nennt „Videospiel“ und „echte Welt“ – die Regie für Spielwelt-Videos (`stage._game_story`) hielt es für ein Video über Orte
+  in Spielen. Dreimal lief die Pixel-Spielwelt, alle anderen Szenen standen am Rechner im Wohnzimmer: kein Geld, kein Auto, kein Supermarkt, kein
+  Stromausfall, kein Tauschhandel. Jetzt: `stage.GAME_REALWORLD_RE` („echte/reale Welt“, „echt wäre“, „Videospiel-Geld“, „im Alltag“) schließt solche
+  Themen in `game_story` aus – das Video spielt in der Wirklichkeit, der Bildplan gilt.
+- „Nach drei Tagen rennen alle Menschen gleichzeitig in die Läden“ wurde zum Kalenderblatt „3 TAGE“. Rennt im Satz eine Menge (`CROWD_RUSH_RE`) und
+  hat die Szene eine rennende Menge, bleibt sie Szene (keine Zahlen-Grafik); „rennen … in die Läden“ zählt als Panik (`PANIC_RE`).
+- „Tauschhandel“ auf der Straße: Einkaufswagen/Regal des Bildplans entfallen (sie zogen die Szene in einen vollen Supermarkt, der im Satz davor
+  geschlossen war), dafür Kiste und Dosen; die Figur hält eine Flasche.
+- Ort `supermarkt_empty` (deutsch geschrieben) ist der leere Supermarkt (vorher: volle Regale).
+- Selbsttest: `_pruef2911c`.

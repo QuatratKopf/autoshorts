@@ -1936,6 +1936,14 @@ def direct(scenes, times, topic="", style="", look=""):
                 sc["shot"] = ""
             if sc.get("shot") == "event":
                 sc["shot"] = ""
+        if _re0.search(r"tauschhandel|tauschgesch|tausch\w* .{0,40}\bgegen\b", str(sc.get("text") or "").lower()) and not has_bd \
+                and places.resolve(sc.get("place")) in places.OUTDOOR:   # „Die Menschheit kehrt zum Tauschhandel zurück“ (Video 248): getauscht wird auf der Straße – der Einkaufswagen des Bildplans zog die Szene in einen vollen Supermarkt, der im Satz davor geschlossen war
+            sc["props"] = [q for q in (sc.get("props") or []) if extras.PROP_ALIASES.get(str(q.get("type")).lower(), str(q.get("type")).lower()) not in ("cart", "shelf", "money")]
+            if not any(str(q.get("type")).lower() in ("cans", "crate") for q in sc["props"]):
+                sc["props"] += [{"type": "crate"}, {"type": "cans"}]
+            for a_t in [a for a in (sc.get("actors") or []) if isinstance(a, dict) and not a.get("kind")][:1]:
+                if not a_t.get("hold"):
+                    a_t["hold"] = "bottle"
         home = {"shelf": "supermarket", "cart": "supermarket", "fridge": "kitchen", "tv": "livingroom", "computer": "office"}
         for q in (sc.get("props") or []):
             k = str(q.get("type") if isinstance(q, dict) else q).lower().strip()
@@ -2151,7 +2159,8 @@ def direct(scenes, times, topic="", style="", look=""):
             gfx += 1
         elif (lone or not acts) and (fig_prev or neon or (i and scenes[i - 1].get("shot") == "graphic")) and sc.get("shot") in ("", "close", "event") \
                 and ov_t in ("", "card", "counter", "bar") and not last and i > 0 and gfx < (6 if neon else 4) and not window_scene and rp2 not in MAPS \
-                and not sc.get("_deep"):                  # Blackbox, Wrack, Tauchboot am Meeresgrund: das Ding zeigen, keine Zahlen-Tafel
+                and not sc.get("_deep") \
+                and not (str(sc.get("crowd") or "") in ("panic", "run") and _re0.search(CROWD_RUSH_RE, str(sc.get("text") or "").lower())):   # Blackbox, Wrack, Tauchboot am Meeresgrund: das Ding zeigen, keine Zahlen-Tafel. „Nach drei Tagen rennen alle in die Läden“ (Video 248): die Menge rennt, kein Kalenderblatt
             ov0 = sc.get("overlay") or {}                 # Zahl aus der Einblendung („72 STUNDEN“) oder aus dem Satz
             ov_txt = " ".join(str(ov0.get(k) or "") for k in ("text", "value", "unit", "label")) if ov_t in ("card", "counter") else ""
             g_auto = graphics.clean(auto_graphic((ov_txt + ". " if ov_txt.strip() else "") + str(sc.get("text") or ""), cur_hud)) if ov_t != "bar" else None
@@ -5459,6 +5468,7 @@ def lake_story(scenes, topic=""):
 # Prüfung 18.11.2026 (Video 140, „geheime Orte in Videospielen“): Die Engine kannte keine Spielwelt – zu sehen waren eine Straße voller Passanten,
 # ein rotes Auto in der Höhle, ein Goldfisch und ein leerer Tisch im Gebirge. Jetzt zeigt die Grafik „game“ (graphics._g_game) die Spielwelt als
 # eigenes Pixel-Bild; Sätze über Menschen (Programmierer, Firma, der Junge, der es fand) spielen am Rechner bzw. vor dem Fernseher.
+CROWD_RUSH_RE = r"\b(?:rennen|stürmen|strömen|drängen|fliehen|flüchten|hetzen|plündern)\b.{0,60}\b(?:alle|menschen|leute|massen|tausende|millionen|kunden|käufer)\b|\b(?:alle|menschen|leute|massen|tausende|millionen|kunden|käufer)\b.{0,60}\b(?:rennen|stürmen|strömen|drängen|fliehen|flüchten|hetzen|plündern)\b"
 GAME_TOPIC_RE = r"videospiel|computerspiel|konsolenspiel|\bgames?\b|gaming|spielwelt|easter ?eggs?"
 GAME_WORLD_RE = r"\borte?\b|\borten\b|\bwelt|level|\bräume|\braum\b|geheim|versteck|easter ?egg|rand der|spielwelt|\bkarte"
 GAME_ROOM_RE = r"\b1980\b|geheim\w* (?:raum|zimmer|kammer)|versteckt\w* (?:raum|zimmer|kammer)|grau\w* punkt|abenteuerspiel"
@@ -5468,6 +5478,7 @@ GAME_IN_RE = (r"\braum\b|zimmer|kammer|\bwand\b|wände|mauer|level|\bwelt\b|spie
               r"löcher|zerreißt|zerbricht|zerfällt|endlos|schleife|läufst|schwimmst|trägst|\brand\b|labyrinth|\bkarte\b|\bort\w*\b|bereich|\btür")
 GAME_REAL_RE = (r"programmierer|entwickler|\bfirma|hersteller|erfinder|schöpfer|\bchefs?\b|jährig|\bjunge\b|schüler|\bbrief|streamer|\bfans?\b|absicht|geplant|gewollt|"
                 r"\bcode\b|rechenfehler|ostereier|osterei\b|kommentar|gelöscht|entfernt|update|jahrelang|jahre lang")
+GAME_REALWORLD_RE = r"(?:echt|real|wirklich)\w* (?:welt|leben)|\becht w[äa]re|(?:videospiel|spiel|game|gaming)-?(?:geld|währung|münzen)|im alltag|in echt\b|im echten|wirklichkeit"
 GAME_DEV_RE = r"programmierer|entwickler|\bfirma|hersteller|erfinder|schöpfer|\bchefs?\b|\bcode\b|rechenfehler|update|gelöscht|entfernt"
 
 
@@ -5492,6 +5503,8 @@ def _game_step(sub, low, seen):
 def game_story(scenes, topic=""):
     import re as _re
     head = topic_head(topic).lower()                      # nur Videos über Orte und Welten IN Spielen – nicht „Videospiel-Regeln im Alltag“ oder die Firmengeschichte einer „Gaming-Bude“
+    if _re.search(GAME_REALWORLD_RE, head):                # „Videospiel-Geld in der echten Welt“ (Video 248): das Video spielt in der Wirklichkeit – Supermarkt, Inflation, Stromausfall –, nicht in einer Spielwelt
+        return False
     return bool(_re.search(GAME_TOPIC_RE, head) and _re.search(GAME_WORLD_RE, head) and not _re.search(r"im alltag|in echt|im echten|wirklichkeit|\bbude|firma|konzern", head))
 
 
@@ -7075,7 +7088,7 @@ DISASTER_RE = (r"zerstör|vernicht|verwüst|reiß\w* .{0,40}\b(ab|auf|ein|mit|we
                r"tsunami|flutwelle|explodier|explosion|verglüh|tödlich|albtraum|weltuntergang|trümmer|kracht|krachen|aufprall|schleuder|druckwelle")
 WEATHER_HINTS = [(r"erdbeben|\bbebt\b|erschütter", "quake"), (r"orkan|hurrikan|sturmböe|\bsturm\b|stürmt|windböe|luftmassen|druckwelle", "wind"),
                  (r"\bkocht|zu kochen|brodel|verdampf|verdunste", "steam"), (r"ascheregen|\basche\b", "ash")]
-PANIC_RE = r"panik|flieh|flücht|rennen (weg|davon|los|um)|rennt (weg|davon|los)|schrei(?!b)|stürmen|plünder|todesangst|rette sich"
+PANIC_RE = r"panik|flieh|flücht|rennen (weg|davon|los|um)|rennen .{0,50}(?:läden|geschäfte|supermärkte|supermarkt)|rennt (weg|davon|los)|schrei(?!b)|stürmen|plünder|todesangst|rette sich"
 CALM_RE = r"\bruhig|friedlich|entspannt|gemütlich|ganz normal|wie immer|alltag|idyll|\bstille\b"
 MOOD_HINTS = [
     (PANIC_RE, ("panic", "panic")),
