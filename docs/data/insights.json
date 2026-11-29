@@ -1,5 +1,5 @@
 {
- "updated": 1795954601.1536927,
+ "updated": 1795956463.7656202,
  "enough": true,
  "counted": 53,
  "total": 55,
@@ -9,7 +9,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 6,
-   "avg_views": 2113,
+   "avg_views": 2112,
    "avg_likes": 46.3,
    "like_rate": 2.19,
    "avg_score": 2829
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 9,
-   "avg_views": 1615,
+   "avg_views": 1617,
    "avg_likes": 43.7,
    "like_rate": 2.7,
-   "avg_score": 2290
+   "avg_score": 2292
   },
   {
    "slug": "tiere",
@@ -72,10 +72,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 3,
-   "avg_views": 1424,
+   "avg_views": 1427,
    "avg_likes": 29.3,
    "like_rate": 2.06,
-   "avg_score": 1874
+   "avg_score": 1877
   },
   {
    "slug": "motivation",
@@ -125,7 +125,7 @@
   "nachricht": 1.2
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 2113 Aufrufe, 2.19 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 2112 Aufrufe, 2.19 % Likes).",
   "Schwächste Kategorie: 👻 Grusel (Ø 453 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2141 zu 1159 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
@@ -141,8 +141,8 @@
   "dich",
   "scheibe",
   "klassikers",
-  "jede",
-  "eines"
+  "eines",
+  "jede"
  ],
  "top": [
   {
