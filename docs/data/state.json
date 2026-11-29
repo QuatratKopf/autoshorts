@@ -1,5 +1,5 @@
 {
- "last_category": "grusel",
+ "last_category": "whatif",
  "done_slots": [
   "2026-11-08 18:00",
   "2026-11-11 18:00",
@@ -75,20 +75,20 @@
   "qa5v1ywsb"
  ],
  "last_stats": 1795977101.177085,
- "next_id": 249,
+ "next_id": 250,
  "connected": {
   "youtube": {
    "name": "Wissens Wert 💬",
    "since": "2026-11-10"
   }
  },
- "voice_wps": 2.743,
+ "voice_wps": 2.804,
  "last_trends": 1795971402.5323238,
  "tiktok_handle": "wissens..wert",
  "last_poster": {
   "hero": "",
-  "palette": 4,
-  "video": 248
+  "palette": 1,
+  "video": 249
  },
  "cat_credit": {
   "fakten": 2.400000000000003,
