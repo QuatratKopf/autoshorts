@@ -1,5 +1,5 @@
 {
- "updated": 1795983702.574921,
+ "updated": 1795985556.017685,
  "enough": true,
  "counted": 54,
  "total": 57,
@@ -72,16 +72,16 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 3,
-   "avg_views": 1440,
+   "avg_views": 1441,
    "avg_likes": 30.0,
    "like_rate": 2.08,
-   "avg_score": 1910
+   "avg_score": 1911
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
-   "avg_views": 1093,
+   "avg_views": 1092,
    "avg_likes": 32.0,
    "like_rate": 2.93,
    "avg_score": 1586
@@ -108,7 +108,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 2,
-   "avg_views": 525,
+   "avg_views": 526,
    "avg_likes": 7.5,
    "like_rate": 1.43,
    "avg_score": 638
@@ -119,14 +119,14 @@
   "grusel": 0.5,
   "tiere": 0.99,
   "whatif": 1.13,
-  "comedy": 1.38,
+  "comedy": 1.37,
   "vergleich": 0.93,
   "motivation": 0.77,
   "nachricht": 0.5
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 2114 Aufrufe, 2.19 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 525 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 526 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2112 zu 1159 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
@@ -140,10 +140,10 @@
   "remix",
   "unbekannte",
   "nummer",
+  "klassikers",
   "jede",
   "eines",
-  "scheibe",
-  "klassikers"
+  "scheibe"
  ],
  "top": [
   {
