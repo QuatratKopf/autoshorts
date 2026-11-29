@@ -1,7 +1,7 @@
 {
- "updated": 1795935399.8514068,
+ "updated": 1795937194.2558706,
  "enough": true,
- "counted": 51,
+ "counted": 52,
  "total": 54,
  "needed": 6,
  "categories": [
@@ -33,15 +33,6 @@
    "avg_score": 2452
   },
   {
-   "slug": "vergleich",
-   "name": "💰 Wer verdient mehr?",
-   "n": 2,
-   "avg_views": 1737,
-   "avg_likes": 37.5,
-   "like_rate": 2.16,
-   "avg_score": 2314
-  },
-  {
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 13,
@@ -54,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 9,
-   "avg_views": 1614,
+   "avg_views": 1613,
    "avg_likes": 43.7,
    "like_rate": 2.71,
-   "avg_score": 2289
+   "avg_score": 2288
   },
   {
    "slug": "tiere",
@@ -76,6 +67,15 @@
    "avg_likes": 39.7,
    "like_rate": 2.93,
    "avg_score": 1951
+  },
+  {
+   "slug": "vergleich",
+   "name": "💰 Wer verdient mehr?",
+   "n": 3,
+   "avg_views": 1416,
+   "avg_likes": 29.0,
+   "like_rate": 2.05,
+   "avg_score": 1861
   },
   {
    "slug": "motivation",
@@ -115,19 +115,19 @@
   }
  ],
  "weights": {
-  "fakten": 1.08,
+  "fakten": 1.09,
   "grusel": 0.5,
-  "tiere": 0.96,
-  "whatif": 1.09,
-  "comedy": 1.33,
-  "vergleich": 1.09,
-  "motivation": 0.77,
+  "tiere": 0.97,
+  "whatif": 1.1,
+  "comedy": 1.35,
+  "vergleich": 0.89,
+  "motivation": 0.78,
   "nachricht": 1.2
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 2108 Aufrufe, 2.2 % Likes).",
   "Schwächste Kategorie: 👻 Grusel (Ø 452 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2177 zu 1158 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2152 zu 1158 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -137,10 +137,10 @@
  ],
  "words_bad": [
   "remix",
-  "eines",
-  "scheibe",
-  "klassikers",
   "jede",
+  "eines",
+  "klassikers",
+  "scheibe",
   "spiegel"
  ],
  "top": [
