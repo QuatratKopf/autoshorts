@@ -9677,7 +9677,7 @@
   "id": 248,
   "category": "whatif",
   "topic": "Was wäre, wenn Videospiel-Geld plötzlich in der echten Welt akzeptiert würde?",
-  "status": "review",
+  "status": "discarded",
   "created": 1795975718.0232754,
   "trend": {
    "title": "gta 6 taschen glitch",
@@ -9715,6 +9715,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-11-29 21:00",
-  "review_at": 1795976129.655277
+  "review_at": 1795976129.655277,
+  "error": "Bei der Prüfung verworfen: Spielwelt-Regie hat das ganze Video übernommen (Pixelwelt und Wohnzimmer statt Supermarkt, Stromausfall, Tauschhandel)"
  }
 ]
