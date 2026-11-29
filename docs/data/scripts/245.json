@@ -1,0 +1,537 @@
+{
+ "title": "Unsterbliche Qualle: Wie dieses Tier niemals stirbt",
+ "scenes": [
+  {
+   "text": "Drei Tier-Superkräfte, die eigentlich völlig unmöglich sind.",
+   "see": "Drei Tier-Superkräfte werden im Labor auf einer Infotafel gezeigt.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": "center",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "frozen",
+     "facing": "right",
+     "speaks": false
+    }
+   ]
+  },
+  {
+   "text": "Und die letzte hebt das Gesetz des Todes einfach auf.",
+   "see": "Ein magischer Vorhang bricht durch das Gesetz des Todes.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": 420,
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "frozen",
+     "facing": "left",
+     "speaks": false,
+     "_ksz": 0.82
+    }
+   ]
+  },
+  {
+   "text": "Nummer eins: Der Waldfrosch friert im Winter komplett ein und taut im Frühling wieder auf.",
+   "see": "Ein Waldfrosch friert im winterlichen Schnee komplett ein.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "sun"
+    }
+   ],
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": 640,
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "thaw",
+     "facing": "right",
+     "speaks": false,
+     "_ksz": 0.92
+    }
+   ]
+  },
+  {
+   "text": "Sein Herz stoppt für Monate, aber seine Zellen schützen sich mit reinem Traubenzucker.",
+   "see": "Der Frosch zeigt im Eis sein Herz mit Traubenzucker.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": "center",
+     "emotion": "happy",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "idle",
+     "facing": "left",
+     "speaks": false
+    }
+   ]
+  },
+  {
+   "text": "Nummer zwei: Das Bärtierchen überlebt im eisigen Weltall ohne Luft und Nahrung.",
+   "see": "Ein Bärtierchen überlebt im eisigen Weltall.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": 420,
+     "emotion": "happy",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "idle",
+     "facing": "right",
+     "speaks": false,
+     "_ksz": 0.82
+    }
+   ]
+  },
+  {
+   "text": "Es trocknet einfach aus, wartet zehn Jahre und erwacht bei Wasser sofort wieder.",
+   "see": "Das Bärtierchen trocknet im Moos aus und wartet jahrelang.",
+   "place": "forest",
+   "time": "day",
+   "props": [
+    {
+     "type": "kalender"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "calendar",
+    "kicker": "SCHLAFZEIT",
+    "value": "10",
+    "label": "JAHRE",
+    "dark": false
+   }
+  },
+  {
+   "text": "Aber das ist gar nichts gegen die kleine Qualle Turritopsis dohrnii.",
+   "see": "Eine kleine Qualle schwebt im blauen Ozean.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": "center",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "frozen",
+     "facing": "right",
+     "speaks": false
+    }
+   ]
+  },
+  {
+   "text": "Du denkst, jedes Lebewesen wird alt, schwach und stirbt irgendwann.",
+   "see": "Du stehst nachdenklich am Strand und blickst aufs Wasser.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "sad",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 300
+    }
+   ]
+  },
+  {
+   "text": "Falsch: Wenn diese Qualle alt, krank oder verletzt ist, stirbt sie nicht.",
+   "see": "Die alte Qualle sinkt erschöpft und verletzt im Meer nach unten.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": "center",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "frozen",
+     "facing": "right",
+     "speaks": false
+    }
+   ],
+   "overlay": {
+    "type": "stamp",
+    "text": "FALSCH",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Sie zieht einfach ihre Tentakeln ein und sinkt auf den Meeresboden.",
+   "see": "Die Qualle zieht ihre Tentakeln ein und sinkt auf den Meeresboden.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": 420,
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "frozen",
+     "facing": "left",
+     "speaks": false,
+     "_ksz": 0.82
+    }
+   ]
+  },
+  {
+   "text": "Dort verwandelt sie all ihre ausgewachsenen Zellen wieder in frische Stammzellen zurück.",
+   "see": "Auf dem Meeresboden verwandeln sich Zellen in frische Stammzellen.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": 640,
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "frozen",
+     "facing": "right",
+     "speaks": false,
+     "_ksz": 0.92
+    }
+   ],
+   "overlay": {
+    "type": "card",
+    "text": "CELL RESET"
+   }
+  },
+  {
+   "text": "Diesen Prozess nennen Forscher in der Biologie Transdifferenzierung.",
+   "see": "Im Labor zeigt eine Schautafel den Prozess der Transdifferenzierung.",
+   "place": "lab",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "note",
+    "title": "FACHBEGRIFF",
+    "text": "Transdifferenzierung"
+   }
+  },
+  {
+   "text": "Aus der alten Qualle entsteht so am Boden ein winziger neuer Polyp.",
+   "see": "Aus der alten Qualle entsteht am Boden ein winziger Polyp.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": "center",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "frozen",
+     "facing": "right",
+     "speaks": false
+    }
+   ]
+  },
+  {
+   "text": "Aus diesem Polypen wachsen kurze Zeit später Hunderte genaue Kopien von ihr heraus.",
+   "see": "Aus dem Polypen wachsen kurze Zeit später Hunderte genaue Kopien heraus.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": 420,
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "frozen",
+     "facing": "left",
+     "speaks": false,
+     "_ksz": 0.82
+    }
+   ]
+  },
+  {
+   "text": "Das ist genau so, als würdest du als Greis einfach wieder ein Baby werden.",
+   "see": "Du wirst im Zimmer plötzlich wieder ein winziges Baby.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 300
+    }
+   ]
+  },
+  {
+   "text": "Theoretisch kann die Qualle diesen Trick unendlich oft wiederholen.",
+   "see": "Eine Qualle wiederholt den Trick unendlich oft im Kreis.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": "center",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "frozen",
+     "facing": "right",
+     "speaks": false
+    }
+   ]
+  },
+  {
+   "text": "Praktisch wird sie vorher meistens von Fischen gefressen.",
+   "see": "Ein großer Fisch schnappt im Ozean nach der kleinen Qualle.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": 420,
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "frozen",
+     "facing": "left",
+     "speaks": false,
+     "_ksz": 0.82
+    }
+   ],
+   "overlay": {
+    "type": "stamp",
+    "text": "GEFRESSEN",
+    "color": "orange"
+   }
+  },
+  {
+   "text": "Aber solange sie niemand frisst, besiegt sie den Tod für immer.",
+   "see": "Eine unsterbliche Qualle gleitet friedlich durch das tiefe blaue Meer.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": 640,
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "frozen",
+     "facing": "right",
+     "speaks": false,
+     "_ksz": 0.92
+    }
+   ]
+  }
+ ]
+}
