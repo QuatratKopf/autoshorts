@@ -9540,7 +9540,7 @@
   "id": 245,
   "category": "tiere",
   "topic": "Der Unsterbliche Quallen-Trick: Wie die Turritopsis dohrnii ihr Alter einfach auf Null zurücksetzt, wenn sie stirbt",
-  "status": "review",
+  "status": "discarded",
   "created": 1795964916.3614292,
   "title": "Unsterbliche Qualle: Wie dieses Tier niemals stirbt",
   "description": "Dieses Tier setzt sein Alter einfach auf Null zurück!\nWie die Turritopsis dohrnii dem Tod entkommt und was wir von ihr lernen können.\nWürdest du auch gerne ewig leben?",
@@ -9577,6 +9577,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-11-29 18:00",
-  "review_at": 1795965370.628541
+  "review_at": 1795965370.628541,
+  "error": "Bei der Prüfung verworfen: Prüfung: fast das ganze Quallen-Video zeigte den gefrorenen Waldfrosch im Schneewald"
  }
 ]
