@@ -1,809 +1,4 @@
 {
- "2026-11-28 21:00": {
-  "category": "nachricht",
-  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Smart-Home-Geräte im Haus auszuschalten – bis um drei Uhr nachts jedes Display im Wohnzimmer von alleine angeht und dein eigenes Gesicht aus der Zukunft zeigt.",
-  "trend": null,
-  "script": {
-   "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
-   "description": "Mitten in der Nacht schreibt dir eine unbekannte Nummer – und sie weiß, was in deinem Kühlschrank liegt. 📱\nDu ziehst jeden Stecker, doch um drei Uhr gehen alle Bildschirme von allein an.\nWürdest du alle Geräte sofort vom Strom trennen?\n\nErfundene Geschichte.",
-   "hashtags": [
-    "#shorts",
-    "#mystery",
-    "#smarthome",
-    "#countdown",
-    "#creepypasta",
-    "#unbekannt",
-    "#foryou",
-    "#viral"
-   ],
-   "tags": [
-    "unbekannte nummer",
-    "Smart-Home",
-    "countdown",
-    "mystery",
-    "gruselig",
-    "handy",
-    "zukunft",
-    "wohnzimmer",
-    "thriller",
-    "nachricht"
-   ],
-   "thumbnail": {
-    "place": "livingroom",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "phone",
-     "tv"
-    ],
-    "weather": "dark",
-    "image": "Close-up of a terrified person in a dark living room, a glowing TV behind them",
-    "text": "ZIEH DEN STECKER"
-   },
-   "wishes": [
-    "pizza",
-    "schirm",
-    "router",
-    "stecker"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "schwarz",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "schwarz",
-     "gender": "w",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Eine unbekannte Nummer schickt dir plötzlich einen unheimlichen Countdown.",
-     "image": "Auf dem Handy steht die Nachricht einer unbekannten Nummer.",
-     "see": "Auf dem Handy steht die Nachricht einer unbekannten Nummer.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Countdown"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "graphic": {
-      "type": "message",
-      "kicker": "UNBEKANNT",
-      "lines": [
-       "Um drei Uhr",
-       "passiert es.",
-       "!Schalte alles aus."
-      ]
-     }
-    },
-    {
-     "text": "Du hältst es für einen schlechten Scherz und löschst die Nachricht sofort.",
-     "image": "Du tippst nachts im Wohnzimmer genervt auf dein Handy.",
-     "see": "Du tippst nachts im Wohnzimmer genervt auf dein Handy.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Scherz"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Doch dann kommt der Beweis. Der Absender weiß genau, was du gestern getan hast.",
-     "image": "Du blickst im Wohnzimmer erschrocken auf dein Handy.",
-     "see": "Du blickst im Wohnzimmer erschrocken auf dein Handy.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Beweis"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "card",
-      "text": "ALLES BEKANNT"
-     },
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
-     "image": "Die zweite Nachricht der unbekannten Nummer auf dem Handy.",
-     "see": "Die zweite Nachricht der unbekannten Nummer auf dem Handy.",
-     "who": [],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Kühlschrank"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "graphic": {
-      "type": "message",
-      "kicker": "UNBEKANNT",
-      "lines": [
-       "In deinem Kühlschrank:",
-       "eine halbe Pizza",
-       "!und ein kaputter Regenschirm."
-      ]
-     }
-    },
-    {
-     "text": "Du rennst in die Küche, reißt den Kühlschrank auf und traust deinen Augen kaum.",
-     "image": "Du stehst nachts fassungslos vor dem offenen, leuchtenden Kühlschrank in der Küche.",
-     "see": "Du stehst nachts fassungslos vor dem offenen, leuchtenden Kühlschrank in der Küche.",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "time": "night",
-     "weather": "",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Küche"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "fridge"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Genau diese Dinge liegen drinnen. Jemand beobachtet jede Sekunde dein Leben.",
-     "image": "Du siehst dich in der dunklen Küche ängstlich um, über dir hängt eine Kamera.",
-     "see": "Du siehst dich in der dunklen Küche ängstlich um, über dir hängt eine Kamera.",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "beobachtet"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "cctv"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Auf dem Handy erscheint ein neuer Countdown: fünfzehn Minuten.",
-     "image": "Roter Countdown auf dem Handy.",
-     "see": "Roter Countdown auf dem Handy.",
-     "who": [],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Countdown"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "graphic": {
-      "type": "timer",
-      "value": "00:15:00",
-      "kicker": "NEUER COUNTDOWN"
-     }
-    },
-    {
-     "text": "Trenne alle Smart-Home-Geräte sofort vom Strom, bevor die Zeit abläuft.",
-     "image": "Du liest im Wohnzimmer erschrocken die Anweisung auf dem Handy.",
-     "see": "Du liest im Wohnzimmer erschrocken die Anweisung auf dem Handy.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Strom"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Du ziehst die Stecker von Fernseher, Lautsprechern und der Heizung heraus.",
-     "image": "Du stehst im Wohnzimmer neben dem Fernseher und ziehst die Stecker.",
-     "see": "Du stehst im Wohnzimmer neben dem Fernseher und ziehst die Stecker.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Fernseher"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "checklist",
-      "title": "STECKER RAUS",
-      "items": [
-       [
-        "Fernseher",
-        true
-       ],
-       [
-        "Lautsprecher",
-        true
-       ],
-       [
-        "Heizung",
-        true
-       ]
-      ]
-     },
-     "props": [
-      "tv"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "left",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Doch der Router blinkt weiter rot und sendet ein unbekanntes Signal.",
-     "image": "Der Router blinkt rot im Dunkeln.",
-     "see": "Der Router blinkt rot im Dunkeln.",
-     "who": [],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Router"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "router"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Im Fernsehen läuft plötzlich eine seltsame Eilmeldung ohne Ton.",
-     "image": "Du siehst im Wohnzimmer verwirrt zum flimmernden Fernseher.",
-     "see": "Du siehst im Wohnzimmer verwirrt zum flimmernden Fernseher.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Eilmeldung"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "tag",
-      "text": "EILMELDUNG"
-     },
-     "props": [
-      "tv"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Die Nachricht war keine Drohung, sondern eine Warnung vor dir selbst.",
-     "image": "Du starrst im Wohnzimmer ängstlich auf dein Handy.",
-     "see": "Du starrst im Wohnzimmer ängstlich auf dein Handy.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Warnung"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "close",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Um Punkt drei Uhr nachts gehen alle Displays im Wohnzimmer von alleine an.",
-     "image": "Fernseher, Laptop und Tablet springen im dunklen Wohnzimmer nacheinander an.",
-     "see": "Fernseher, Laptop und Tablet springen im dunklen Wohnzimmer nacheinander an.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "drei"
-     ],
-     "hud": "3:00 UHR",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "tv"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Du weichst zurück und stolperst fast über das Kabel am Boden.",
-     "image": "Du weichst im dunklen Wohnzimmer erschrocken zurück.",
-     "see": "Du weichst im dunklen Wohnzimmer erschrocken zurück.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zurück"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Jeder Bildschirm flackert in kaltem blauem Licht und zeigt ein Gesicht.",
-     "image": "Auf allen Bildschirmen flackert dasselbe Gesicht.",
-     "see": "Auf allen Bildschirmen flackert dasselbe Gesicht.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Gesicht"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "tv"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Du starrst fassungslos auf den Monitor und erkennst die grausame Wahrheit.",
-     "image": "Du stehst wie erstarrt vor dem Monitor im Wohnzimmer.",
-     "see": "Du stehst wie erstarrt vor dem Monitor im Wohnzimmer.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Wahrheit"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Auf dem Hauptbildschirm lächelt dich dein eigenes Gesicht aus der Zukunft an.",
-     "image": "Auf dem großen Fernseher lächelt dein eigenes, älteres Gesicht mit grauen Haaren.",
-     "see": "Auf dem großen Fernseher lächelt dein eigenes, älteres Gesicht mit grauen Haaren.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Zukunft"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "tv"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Der Absender der Nachricht warst die ganze Zeit du selbst.",
-     "image": "Du hältst das Handy und greifst dir vor Schreck an den Kopf.",
-     "see": "Du hältst das Handy und greifst dir vor Schreck an den Kopf.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "selbst"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Und das Handy in deiner Hand fängt plötzlich an, extrem heiß zu werden.",
-     "image": "Das Handy in deiner Hand glüht und raucht.",
-     "see": "Das Handy in deiner Hand glüht und raucht.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "heiß"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "close",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Weil du den letzten Stecker nicht rechtzeitig gezogen hast: Der Router blinkt immer noch rot.",
-     "image": "Der Router blinkt rot im Dunkeln.",
-     "see": "Der Router blinkt rot im Dunkeln.",
-     "who": [],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Stecker"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "props": [
-      "router"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "stecker"
-  ],
-  "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
-  "created": 1795879077.9650474
- },
  "2026-11-29 13:00": {
   "category": "comedy",
   "topic": "Die lustigsten Ausreden, um sich vor Hausarbeit zu drücken",
@@ -2888,5 +2083,742 @@
   ],
   "title": "Was wäre wenn VIDEOSPIEL-GELD echt wäre?",
   "created": 1795965472.0685613
+ },
+ "2026-11-30 13:00": {
+  "category": "grusel",
+  "topic": "Was dein Gehirn tut, wenn du nachts im dunklen Zimmer ein Gesicht im Spiegel siehst",
+  "trend": null,
+  "script": {
+   "title": "Das passiert nachts vor dem Spiegel im Dunkeln",
+   "description": "Starre nachts nie zu lange in den Spiegel!\nDer Troxler-Effekt lässt dein eigenes Gesicht im Dunkeln verschwinden und Monster erschaffen.\nSiehst du im Dunkeln auch manchmal Fratzen?",
+   "hashtags": [
+    "#shorts",
+    "#grusel",
+    "#troxlereffekt",
+    "#psychologie",
+    "#fakten",
+    "#creepy",
+    "#viral",
+    "#wissen"
+   ],
+   "tags": [
+    "spiegel im dunkeln",
+    "Troxler-Effekt",
+    "gruselige fakten",
+    "gehirn illusion",
+    "gesicht im spiegel",
+    "optische täuschung",
+    "psychologie fakten",
+    "nachts im zimmer"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a terrified young man staring into a dark bathroom mirror at night, the reflection starting to warp into a shadowy creature, high contrast, dramatic cinematic lighting, space at the top",
+    "text": "NIE NACHTS HINSEHEN"
+   },
+   "wishes": [
+    "spiegel"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "skin": "weiß",
+     "gender": "m"
+    },
+    "gehirn": {
+     "kind": "brain"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein Junge steht nachts im dunklen Badezimmer vor dem Spiegel.",
+     "text": "Ein Blick nachts im Dunkeln in den Spiegel verändert dein Gesicht.",
+     "image": "A young man standing in front of a bathroom mirror at night in low light, looking intently.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "niemals",
+      "Spiegel"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEFÄHRLICH",
+      "color": "red"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "candle"
+     ],
+     "mood": "scary",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gesicht der Figur fängt an zu verschwimmen.",
+     "text": "Dein eigenes Gesicht wird sich nämlich verändern und die schlimmste Fratze deines Lebens werden.",
+     "image": "Close-up of the young man looking at his blurred, ominous reflection.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "verändern",
+      "Fratze"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "TROXLER-EFFEKT"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "scary",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik mit einem Timer, der von einer Minute herunterzählt.",
+     "text": "Wissenschaftler nennen dieses Phänomen im Gehirn den Troxler-Effekt.",
+     "image": "Motion graphic showing a timer counting down from 60 seconds.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Troxler Effekt"
+     ],
+     "overlay": null,
+     "actors": [],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "mood": "tense",
+     "shot": "graphic",
+     "graphic": {
+      "type": "timer",
+      "value": "00:60:00",
+      "kicker": "TROXLER-EFFEKT"
+     },
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn als Figur schaltet die Augen des Jungen scheinbar aus.",
+     "text": "Wenn du deine Augen starr auf einen Punkt richtest, wird dein Blick müde.",
+     "image": "The brain character turning down a glowing dial next to the boy's eyes.",
+     "who": [
+      "gehirn"
+     ],
+     "place": "zimmer",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "starr",
+      "müde"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "AUGEN MÜDE"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "worried",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "calm",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Ränder im Blickfeld verschwinden langsam in der Dunkelheit.",
+     "text": "Das Gehirn löscht nach wenigen Sekunden alle unwichtigen Details am Rand deines Sichtfelds.",
+     "image": "Visual demonstration of peripheral vision fading into pitch black.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "löscht",
+      "Details"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "pupils",
+       "emotion": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "tense",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Wangen und Haare der Figur lösen sich im Spiegel auf.",
+     "text": "Deine Ohren, Wangen und Haare verblassen im dunklen Spiegelbild plötzlich komplett.",
+     "image": "The mirror image loses details like ears and hair, fading into grey contours.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "verblassen",
+      "Spiegelbild"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "DETAILS WEG"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "scary",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik über die Verteilung von Lichtsignalen im Kopf.",
+     "text": "Aber dein Kopf verträgt keine Lücken im Bild und gerät sofort in Panik.",
+     "image": "Graphic displaying neural signals with question marks filling gaps.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "verträgt keine Lücken"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "mood": "panic",
+     "shot": "close",
+     "graphic": {
+      "type": "question",
+      "text": "LÜCKE IM BILD?"
+     },
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn als kleine Figur bastelt hektisch an einem Monster gesicht.",
+     "text": "Also fängt das Gehirn an, die fehlenden Stellen mit eigenen Erinnerungen auszufüllen.",
+     "image": "The brain character holding a brush and rapidly painting dark shadows onto a face outline.",
+     "who": [
+      "gehirn"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "auszufüllen"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "GEHIRN-TRICK",
+      "text": "Fehlende Teile werden erfunden"
+     },
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "think",
+       "emotion": "angry",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Nahaufnahme der Augen der Figur, die sich weiten.",
+     "text": "Du denkst jetzt vielleicht, dass du nur Schatten siehst.",
+     "image": "Close-up of the boy's pupils expanding as he peers into darkness.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Schatten"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "pupils",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "tense",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein leeres verzerrendes Schattenwesen erscheint anstelle des Gesichts.",
+     "text": "Viele Menschen sehen nach kurzer Zeit ein verzerrtes Gesicht oder Fratzen.",
+     "image": "A dark demonic shadowy silhouette replacing the boy's reflection in the glass.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Achtzig Prozent",
+      "Monster"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "OP TISCHE TÄUSCHUNG",
+      "value": 80,
+      "unit": "FRATZEN SEHEN",
+      "sub": "GESICHT VERZERRT SEIN"
+     },
+     "actors": [],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "panic",
+     "shot": "event",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn hält ein Schild mit Urzeit-Kreaturen.",
+     "text": "Das ist ein alter Überlebens-Instinkt aus der Steinzeit gegen wilde Raubtiere.",
+     "image": "Brain character showing an ancient instinct sign with wild beasts.",
+     "who": [
+      "gehirn"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Überlebens-Instinkt"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "STEINZEIT-GEN"
+     },
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "point",
+       "emotion": "",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Herzschlag-Puls flackert als Grafik auf.",
+     "text": "Sobald Gefahr droht, schüttet dein Körper innerhalb einer Sekunde Adrenalin aus.",
+     "image": "Graphic pulse line beating rapidly across the screen.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Adrenalin"
+     ],
+     "overlay": null,
+     "actors": [],
+     "time": "night",
+     "weather": "",
+     "props": [
+      "adrenaline"
+     ],
+     "mood": "tense",
+     "shot": "graphic",
+     "graphic": {
+      "type": "pulse",
+      "value": "1",
+      "label": "SEKUNDE BIS PANIK"
+     },
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Junge im Bad zuckt erschrocken zurück.",
+     "text": "Dein Herz schlägt rasend schnell und du bekommst am ganzen Körper extrem harte Gänsehaut.",
+     "image": "The boy recoils in horror with wide eyes and shivering posture.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "Gänsehaut"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "PANIK-REAKTION"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "goosebumps"
+     ],
+     "mood": "panic",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Nur noch die Augen der Fratze leuchten tiefschwarz.",
+     "text": "Bleibt die Frage, ob diese unheimlichen Gestalten wirklich nur Einbildung sind.",
+     "image": "Eerie dark reflection showing only hollow black eyes staring out.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Einbildung"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "scary",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Junge starrt verunsichert weiter in den Spiegel.",
+     "text": "Vermutlich verstärkt dein Gehirn in der Dunkelheit nur unklare Schattierungen.",
+     "image": "The boy looking uncertainly at his dimly lit reflection.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "verstärkt"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "ERKLÄRUNG"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Schatten bewegt sich ganz leicht hinter dem Jungen im Spiegel.",
+     "text": "Wer weiß also genau, was nachts hinter dir im dunklen Flur steht.",
+     "image": "A dark looming shadow subtly moving behind the reflection in the doorway.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "hinter dir"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "scary",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Junge blinzelt kurz.",
+     "text": "Ein kurzes Blinzeln reicht schon aus und der Spuk ist wieder vorbei.",
+     "image": "The boy blinks, briefly breaking the trance.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Blinzeln",
+      "vorbei"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "NEUSTART",
+      "color": "green"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "blink",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "calm",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das normale Spiegelbild ist wieder da, aber die Tür hinten steht offen.",
+     "text": "Das Gespenst verschwindet augenblicklich wieder komplett aus deinem Blickfeld.",
+     "image": "The normal face returns in the mirror reflection instantly.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "verschwindet"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Junge dreht sich wieder langsam zum Spiegel um.",
+     "text": "Deshalb starre nachts im dunklen Zimmer niemals länger als eine Minute in den Spiegel.",
+     "image": "The boy turns back towards the mirror, starting the loop again.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "niemals",
+      "Spiegel"
+     ],
+     "overlay": {
+      "type": "choice",
+      "a": "Licht anlassen",
+      "b": "In den Spiegel schauen"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "candle"
+     ],
+     "mood": "scary",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "03:12 UHR · DUNKELHEIT",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "fratze",
+   "raubtier"
+  ],
+  "title": "Das passiert nachts vor dem Spiegel im Dunkeln",
+  "created": 1795976367.9538674
  }
 }
