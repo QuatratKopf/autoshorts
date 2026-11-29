@@ -1,5 +1,5 @@
 {
- "updated": 1795940794.407615,
+ "updated": 1795942600.6346903,
  "enough": true,
  "counted": 52,
  "total": 54,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 6,
-   "avg_views": 2111,
+   "avg_views": 2112,
    "avg_likes": 46.3,
-   "like_rate": 2.2,
-   "avg_score": 2827
+   "like_rate": 2.19,
+   "avg_score": 2829
   },
   {
    "slug": "liebe",
@@ -36,7 +36,7 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 13,
-   "avg_views": 1628,
+   "avg_views": 1629,
    "avg_likes": 45.4,
    "like_rate": 2.79,
    "avg_score": 2312
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 9,
-   "avg_views": 1613,
+   "avg_views": 1615,
    "avg_likes": 43.7,
-   "like_rate": 2.71,
-   "avg_score": 2288
+   "like_rate": 2.7,
+   "avg_score": 2290
   },
   {
    "slug": "tiere",
@@ -73,9 +73,9 @@
    "name": "💰 Wer verdient mehr?",
    "n": 3,
    "avg_views": 1416,
-   "avg_likes": 29.0,
-   "like_rate": 2.05,
-   "avg_score": 1861
+   "avg_likes": 29.3,
+   "like_rate": 2.07,
+   "avg_score": 1866
   },
   {
    "slug": "motivation",
@@ -90,7 +90,7 @@
    "slug": "musik",
    "name": "🎵 Musik-Kugel",
    "n": 6,
-   "avg_views": 1233,
+   "avg_views": 1234,
    "avg_likes": 11.5,
    "like_rate": 0.93,
    "avg_score": 1441
@@ -125,9 +125,9 @@
   "nachricht": 1.2
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 2111 Aufrufe, 2.2 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 2112 Aufrufe, 2.19 % Likes).",
   "Schwächste Kategorie: 👻 Grusel (Ø 452 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2153 zu 1158 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2154 zu 1158 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -137,10 +137,10 @@
  ],
  "words_bad": [
   "remix",
-  "scheibe",
   "klassikers",
-  "eines",
   "jede",
+  "scheibe",
+  "eines",
   "spiegel"
  ],
  "top": [
