@@ -1,0 +1,452 @@
+{
+ "title": "Unsterbliche Qualle: Wie dieses Tier niemals stirbt",
+ "scenes": [
+  {
+   "text": "Drei Tier-Superkräfte, die eigentlich völlig unmöglich sind.",
+   "see": "Drei Tier-Superkräfte werden im Labor auf einer Infotafel gezeigt.",
+   "place": "underwater",
+   "time": "night",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "jelly",
+     "action": "idle",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "",
+     "hero": true,
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Und die letzte hebt das Gesetz des Todes einfach auf.",
+   "see": "Ein magischer Vorhang bricht durch das Gesetz des Todes.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "jelly",
+     "action": "idle",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "",
+     "hero": true,
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer eins: Der Waldfrosch friert im Winter komplett ein und taut im Frühling wieder auf.",
+   "see": "Ein Waldfrosch friert im winterlichen Schnee komplett ein.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": "center",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "frozen",
+     "facing": "right",
+     "speaks": false
+    }
+   ]
+  },
+  {
+   "text": "Sein Herz stoppt für Monate, aber seine Zellen schützen sich mit reinem Traubenzucker.",
+   "see": "Der Frosch zeigt im Eis sein Herz mit Traubenzucker.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "snow",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "woodfrog",
+     "hero": true,
+     "pos": 420,
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "action": "frozen",
+     "facing": "left",
+     "speaks": false,
+     "_ksz": 0.82
+    }
+   ],
+   "overlay": {
+    "type": "tag",
+    "text": "KEIN HERZSCHLAG"
+   }
+  },
+  {
+   "text": "Nummer zwei: Das Bärtierchen überlebt im eisigen Weltall ohne Luft und Nahrung.",
+   "see": "Ein Bärtierchen überlebt im eisigen Weltall.",
+   "place": "space",
+   "time": "night",
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "tardigrade",
+     "hero": true,
+     "action": "idle",
+     "speaks": false,
+     "pos": "right",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": ""
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Es trocknet einfach aus, wartet zehn Jahre und erwacht bei Wasser sofort wieder.",
+   "see": "Das Bärtierchen trocknet im Moos aus und wartet jahrelang.",
+   "place": "forest",
+   "time": "day",
+   "props": [
+    {
+     "type": "kalender"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "calendar",
+    "kicker": "SCHLAFZEIT",
+    "value": "10",
+    "label": "JAHRE",
+    "dark": false
+   }
+  },
+  {
+   "text": "Aber das ist gar nichts gegen die kleine Qualle Turritopsis dohrnii.",
+   "see": "Eine kleine Qualle schwebt im blauen Ozean.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "jelly",
+     "action": "idle",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "",
+     "hero": true,
+     "pos": 400
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du denkst, jedes Lebewesen wird alt, schwach und stirbt irgendwann.",
+   "see": "Du stehst nachdenklich am Strand und blickst aufs Wasser.",
+   "place": "beach",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "sad",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Falsch: Wenn diese Qualle alt, krank oder verletzt ist, stirbt sie nicht.",
+   "see": "Die alte Qualle sinkt erschöpft und verletzt im Meer nach unten.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "jelly",
+     "action": "idle",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "emotion": "worried",
+     "hero": true,
+     "pos": 680
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "stamp",
+    "text": "FALSCH",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Sie zieht einfach ihre Tentakeln ein und sinkt auf den Meeresboden.",
+   "see": "Die Qualle zieht ihre Tentakeln ein und sinkt auf den Meeresboden.",
+   "place": "underwater",
+   "time": "night",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "jelly",
+     "action": "sink",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "",
+     "hero": true,
+     "pos": "center",
+     "_ksz": 1.25
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Dort verwandelt sie all ihre ausgewachsenen Zellen wieder in frische Stammzellen zurück.",
+   "see": "Auf dem Meeresboden verwandeln sich Zellen in frische Stammzellen.",
+   "place": "underwater",
+   "time": "night",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "jelly",
+     "action": "morph",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "",
+     "hero": true,
+     "pos": "center",
+     "_ksz": 1.25
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "CELL RESET"
+   }
+  },
+  {
+   "text": "Diesen Prozess nennen Forscher in der Biologie Transdifferenzierung.",
+   "see": "Im Labor zeigt eine Schautafel den Prozess der Transdifferenzierung.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "jelly",
+     "action": "morph",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "",
+     "hero": true,
+     "pos": "center",
+     "_ksz": 1.25
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "note",
+    "title": "FACHBEGRIFF",
+    "text": "Transdifferenzierung"
+   }
+  },
+  {
+   "text": "Aus der alten Qualle entsteht so am Boden ein winziger neuer Polyp.",
+   "see": "Aus der alten Qualle entsteht am Boden ein winziger Polyp.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "jelly",
+     "action": "polyp",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "emotion": "happy",
+     "hero": true,
+     "pos": "center",
+     "_ksz": 0.95
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Aus diesem Polypen wachsen kurze Zeit später Hunderte genaue Kopien von ihr heraus.",
+   "see": "Aus dem Polypen wachsen kurze Zeit später Hunderte genaue Kopien heraus.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "jelly",
+     "action": "bud",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "happy",
+     "hero": true,
+     "pos": "center",
+     "_ksz": 1.5
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Das ist genau so, als würdest du als Greis einfach wieder ein Baby werden.",
+   "see": "Du wirst im Zimmer plötzlich wieder ein winziges Baby.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Theoretisch kann die Qualle diesen Trick unendlich oft wiederholen.",
+   "see": "Eine Qualle wiederholt den Trick unendlich oft im Kreis.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "jelly",
+     "action": "idle",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "happy",
+     "hero": true,
+     "pos": 400
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Praktisch wird sie vorher meistens von Fischen gefressen.",
+   "see": "Ein großer Fisch schnappt im Ozean nach der kleinen Qualle.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "action": "idle",
+     "pos": "offleft",
+     "to": 380,
+     "emotion": "",
+     "kind": "fish",
+     "hold": "",
+     "emote": "",
+     "facing": "right"
+    },
+    {
+     "id": "_qualle",
+     "kind": "jelly",
+     "action": "idle",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "emotion": "scared",
+     "pos": 780,
+     "_ksz": 0.62
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "stamp",
+    "text": "GEFRESSEN",
+    "color": "orange"
+   }
+  },
+  {
+   "text": "Aber solange sie niemand frisst, besiegt sie den Tod für immer.",
+   "see": "Eine unsterbliche Qualle gleitet friedlich durch das tiefe blaue Meer.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "jelly",
+     "action": "idle",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "emotion": "happy",
+     "hero": true,
+     "pos": 680
+    }
+   ],
+   "mood": "happy"
+  }
+ ]
+}
