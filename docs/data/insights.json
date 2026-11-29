@@ -1,5 +1,5 @@
 {
- "updated": 1795958261.9724462,
+ "updated": 1795960056.8757553,
  "enough": true,
  "counted": 53,
  "total": 55,
@@ -12,7 +12,7 @@
    "avg_views": 2113,
    "avg_likes": 46.3,
    "like_rate": 2.19,
-   "avg_score": 2829
+   "avg_score": 2830
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 13,
-   "avg_views": 1630,
+   "avg_views": 1631,
    "avg_likes": 45.4,
    "like_rate": 2.78,
-   "avg_score": 2313
+   "avg_score": 2314
   },
   {
    "slug": "fakten",
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
-   "avg_views": 1091,
+   "avg_views": 1092,
    "avg_likes": 31.7,
    "like_rate": 2.9,
-   "avg_score": 1579
+   "avg_score": 1581
   },
   {
    "slug": "musik",
@@ -99,10 +99,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 1,
-   "avg_views": 666,
+   "avg_views": 668,
    "avg_likes": 11.0,
    "like_rate": 1.65,
-   "avg_score": 831
+   "avg_score": 833
   },
   {
    "slug": "grusel",
@@ -139,9 +139,9 @@
   "spiegel",
   "remix",
   "dich",
-  "eines",
-  "jede",
   "scheibe",
+  "jede",
+  "eines",
   "klassikers"
  ],
  "top": [
@@ -211,11 +211,11 @@
    "id": 196,
    "title": "Jede Scheibe ein Ton: Lo-Fi-Remix eines Klassikers",
    "category": "musik",
-   "views": 359,
+   "views": 360,
    "likes": 3,
    "comments": 0,
    "shares": 0,
-   "score": 404
+   "score": 405
   },
   {
    "id": 44,
