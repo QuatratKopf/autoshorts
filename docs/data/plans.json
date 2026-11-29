@@ -1,772 +1,4 @@
 {
- "2026-11-28 13:00": {
-  "category": "vergleich",
-  "topic": "Barbershop gegen Friseursalon – wer verdient mehr?",
-  "trend": null,
-  "script": {
-   "title": "Barbershop gegen Friseursalon: Wer verdient mehr?",
-   "description": "Barbershop oder Friseursalon – wer verdient wirklich mehr? 💈\nEine Beispielrechnung mit Preisen, Kunden pro Tag und Arbeitszeit – der Stundenlohn dreht das Ergebnis.\nZu wem würdest du gehen: Barbershop oder Friseursalon?\n\nBeispielrechnung mit angenommenen Werten. Durchschnittspreise laut Umfrage des Friseur- und Kosmetikverbands NRW (2025).",
-   "hashtags": [
-    "#shorts",
-    "#barbershop",
-    "#friseur",
-    "#vergleich",
-    "#geld",
-    "#business",
-    "#viral",
-    "#fyp"
-   ],
-   "tags": [
-    "barbershop",
-    "friseur",
-    "friseursalon",
-    "wer verdient mehr",
-    "stundenlohn",
-    "umsatz",
-    "gewinn",
-    "haare schneiden",
-    "beispielrechnung"
-   ],
-   "thumbnail": {
-    "place": "barbershop",
-    "time": "day",
-    "actor": "leo",
-    "action": "point",
-    "emotion": "happy",
-    "props": [
-     "money"
-    ],
-    "weather": "",
-    "image": "",
-    "text": "WER VERDIENT MEHR?"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "leo": {
-     "shirt": "grau",
-     "hat": "cap",
-     "hair": "",
-     "hair_color": "schwarz",
-     "skin": "hell",
-     "gender": "m"
-    },
-    "mia": {
-     "shirt": "türkis",
-     "hat": "",
-     "hair": "bob",
-     "hair_color": "blond",
-     "skin": "hell",
-     "gender": "w"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Barbershop gegen Friseursalon: Wer verdient am Ende wirklich mehr?",
-     "image": "",
-     "who": [],
-     "place": "barbershop",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Barbershop",
-      "Friseursalon"
-     ],
-     "overlay": null,
-     "see": "Duell-Bild Barbershop gegen Friseursalon",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "versus",
-      "left": "BARBERSHOP",
-      "right": "FRISEURSALON",
-      "kicker": "DAS DUELL"
-     }
-    },
-    {
-     "text": "Die Antwort hängt an einer Zahl, die fast niemand nachrechnet.",
-     "image": "",
-     "who": [
-      "leo"
-     ],
-     "place": "barbershop",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Zahl"
-     ],
-     "overlay": null,
-     "see": "Leo steht im Barbershop mit der Schere in der Hand und grübelt",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "think",
-       "emotion": "worried",
-       "pos": "center",
-       "speaks": true,
-       "emote": "?",
-       "hold": "scissors"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense"
-    },
-    {
-     "text": "Laut einer Umfrage des Friseurverbands in Nordrhein-Westfalen zahlen Männer im Schnitt dreiunddreißig Euro.",
-     "image": "",
-     "who": [],
-     "place": "barbershop",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "dreiunddreißig Euro"
-     ],
-     "overlay": null,
-     "see": "Große Zahl: 33 Euro kostet ein Herrenhaarschnitt im Schnitt",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "number",
-      "kicker": "HERRENSCHNITT IM SCHNITT",
-      "value": "33 €",
-      "label": "UMFRAGE IN NRW"
-     }
-    },
-    {
-     "text": "Frauen zahlen für Waschen, Schneiden und Föhnen gut vierundfünfzig Euro.",
-     "image": "",
-     "who": [
-      "mia"
-     ],
-     "place": "hairsalon",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "vierundfünfzig Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "54 EURO"
-     },
-     "see": "Mia föhnt im Friseursalon, der Föhn bläst",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "mia",
-       "action": "point",
-       "emotion": "happy",
-       "pos": "center",
-       "speaks": true,
-       "hold": "hairdryer"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm"
-    },
-    {
-     "text": "Rechnen wir ein Beispiel: Leo nimmt im Barbershop dreißig Euro für Schnitt und Bart.",
-     "image": "",
-     "who": [
-      "leo"
-     ],
-     "place": "barbershop",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "dreißig Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "30 EURO"
-     },
-     "see": "Leo hält im Barbershop das Rasiermesser hoch",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "point",
-       "emotion": "happy",
-       "pos": "left",
-       "speaks": true,
-       "hold": "razor"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm"
-    },
-    {
-     "text": "Nach zwanzig Minuten ist schon der nächste Kunde dran.",
-     "image": "",
-     "who": [
-      "leo"
-     ],
-     "place": "barbershop",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "zwanzig Minuten"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "20 MINUTEN"
-     },
-     "see": "Leo winkt im Barbershop mit der Haarschneidemaschine den nächsten Kunden heran",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "point",
-       "emotion": "happy",
-       "pos": "center",
-       "speaks": true,
-       "hold": "clippers"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm"
-    },
-    {
-     "text": "Zwölf Kunden am Tag bringen ihm dreihundertsechzig Euro Umsatz.",
-     "image": "",
-     "who": [
-      "leo"
-     ],
-     "place": "barbershop",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dreihundertsechzig Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "TAGESUMSATZ LEO",
-      "value": 360,
-      "unit": "EURO"
-     },
-     "see": "Leo freut sich im Barbershop über den Geldstapel des Tages",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "jump",
-       "emotion": "happy",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy"
-    },
-    {
-     "text": "Mia nimmt im Friseursalon fünfundfünfzig Euro für Waschen, Schneiden, Föhnen.",
-     "image": "",
-     "who": [
-      "mia"
-     ],
-     "place": "hairsalon",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "fünfundfünfzig Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "55 EURO"
-     },
-     "see": "Mia steht im Friseursalon mit der Schere in der Hand",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "mia",
-       "action": "wave",
-       "emotion": "happy",
-       "pos": "right",
-       "speaks": true,
-       "hold": "scissors"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm"
-    },
-    {
-     "text": "Dafür braucht sie pro Kundin fünfundvierzig Minuten.",
-     "image": "",
-     "who": [
-      "mia"
-     ],
-     "place": "hairsalon",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "fünfundvierzig Minuten"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "45 MINUTEN"
-     },
-     "see": "Mia föhnt im Friseursalon geduldig und schaut dabei nachdenklich",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "mia",
-       "action": "think",
-       "emotion": "worried",
-       "pos": "left",
-       "speaks": true,
-       "hold": "hairdryer"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm"
-    },
-    {
-     "text": "Acht Kundinnen am Tag ergeben vierhundertvierzig Euro Umsatz.",
-     "image": "",
-     "who": [
-      "mia"
-     ],
-     "place": "hairsalon",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "vierhundertvierzig Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "TAGESUMSATZ MIA",
-      "value": 440,
-      "unit": "EURO"
-     },
-     "see": "Mia freut sich im Friseursalon über den Geldstapel des Tages",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "mia",
-       "action": "jump",
-       "emotion": "happy",
-       "pos": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy"
-    },
-    {
-     "text": "Dreihundertsechzig gegen vierhundertvierzig Euro: Beim Tagesumsatz liegt der Salon vorn.",
-     "image": "",
-     "who": [],
-     "place": "hairsalon",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Salon"
-     ],
-     "overlay": null,
-     "see": "Zwei Balken wachsen um die Wette: 360 Euro gegen 440 Euro",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "compare",
-      "left": "BARBER",
-      "right": "SALON",
-      "value": "360 €",
-      "sub": "440 €"
-     }
-    },
-    {
-     "text": "Aber Leo hat sechs Tage die Woche geöffnet, Mia nur fünf.",
-     "image": "",
-     "who": [
-      "leo"
-     ],
-     "place": "barbershop",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "sechs Tage"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "6 TAGE GEGEN 5"
-     },
-     "see": "Leo kommt gut gelaunt in seinen Barbershop gelaufen",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "walk",
-       "emotion": "happy",
-       "pos": "offleft",
-       "speaks": true,
-       "to": "center"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm"
-    },
-    {
-     "text": "Im Monat macht Leo so rund neuntausendvierhundert Euro Umsatz, Mia neuntausendsiebenhundert.",
-     "image": "",
-     "who": [],
-     "place": "barbershop",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Monat"
-     ],
-     "overlay": null,
-     "see": "Zwei Balken: 9.400 Euro gegen 9.700 Euro Monatsumsatz",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "compare",
-      "left": "LEO",
-      "right": "MIA",
-      "value": "9.400 €",
-      "sub": "9.700 €"
-     }
-    },
-    {
-     "text": "Davon gehen Miete, Material, Versicherungen und Steuern ab.",
-     "image": "",
-     "who": [
-      "mia"
-     ],
-     "place": "hairsalon",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Miete",
-      "Steuern"
-     ],
-     "overlay": {
-      "type": "checklist",
-      "title": "ABZÜGE",
-      "items": [
-       [
-        "Miete",
-        true
-       ],
-       [
-        "Material",
-        true
-       ],
-       [
-        "Versicherungen",
-        true
-       ],
-       [
-        "Steuern",
-        true
-       ]
-      ]
-     },
-     "see": "Mia schaut im Friseursalon besorgt auf die Liste der Abzüge",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "mia",
-       "action": "sad",
-       "emotion": "worried",
-       "pos": "left",
-       "speaks": true,
-       "emote": "sweat"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense"
-    },
-    {
-     "text": "Angenommen, Leo bleibt die Hälfte: viertausendsiebenhundert Euro Gewinn.",
-     "image": "",
-     "who": [
-      "leo"
-     ],
-     "place": "barbershop",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "viertausendsiebenhundert Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "LEO GEWINN IM MONAT",
-      "value": 4700,
-      "unit": "EURO"
-     },
-     "see": "Leo tanzt im Barbershop neben seinem Geldstapel",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "dance",
-       "emotion": "happy",
-       "pos": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy"
-    },
-    {
-     "text": "Mia zahlt mehr für Farbe, Pflege und den größeren Laden: viertausendvierhundert Euro.",
-     "image": "",
-     "who": [
-      "mia"
-     ],
-     "place": "hairsalon",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "viertausendvierhundert Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "MIA GEWINN IM MONAT",
-      "value": 4400,
-      "unit": "EURO"
-     },
-     "see": "Mia zeigt im Friseursalon auf ihren etwas kleineren Geldstapel",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "mia",
-       "action": "point",
-       "emotion": "worried",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm"
-    },
-    {
-     "text": "Du denkst, Leo gewinnt. Falsch, denn jetzt kommt der Haken.",
-     "image": "",
-     "who": [
-      "leo"
-     ],
-     "place": "barbershop",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Haken"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "DER HAKEN"
-     },
-     "see": "Leo erschrickt im Barbershop",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "shocked",
-       "emotion": "shocked",
-       "pos": "center",
-       "speaks": true,
-       "emote": "!"
-      }
-     ],
-     "shot": "close",
-     "mood": "tense"
-    },
-    {
-     "text": "Leo steht dafür sechzig Stunden pro Woche im Laden.",
-     "image": "",
-     "who": [
-      "leo"
-     ],
-     "place": "barbershop",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "sechzig Stunden"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "60 STUNDEN"
-     },
-     "see": "Leo steht spät abends müde im Barbershop, die Haarschneidemaschine noch in der Hand",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "pant",
-       "emotion": "sad",
-       "pos": "left",
-       "speaks": true,
-       "emote": "sweat",
-       "hold": "clippers"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense"
-    },
-    {
-     "text": "Mia schließt nach vierzig Stunden ab und geht nach Hause.",
-     "image": "",
-     "who": [
-      "mia"
-     ],
-     "place": "hairsalon",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "vierzig Stunden"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "40 STUNDEN"
-     },
-     "see": "Mia winkt und verlässt gut gelaunt den Friseursalon",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "mia",
-       "action": "walk",
-       "emotion": "happy",
-       "pos": "center",
-       "speaks": true,
-       "to": "offright"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm"
-    },
-    {
-     "text": "Pro Arbeitsstunde bleiben Leo grob gerechnet achtzehn Euro, Mia fünfundzwanzig.",
-     "image": "",
-     "who": [],
-     "place": "hairsalon",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "achtzehn Euro",
-      "fünfundzwanzig"
-     ],
-     "overlay": null,
-     "see": "Zwei Balken: 18 Euro gegen 25 Euro pro Stunde",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "compare",
-      "left": "LEO",
-      "right": "MIA",
-      "value": "18 €",
-      "sub": "25 €"
-     }
-    },
-    {
-     "text": "Leo hat am Monatsende mehr auf dem Konto, Mia mehr Feierabend.",
-     "image": "",
-     "who": [
-      "leo",
-      "mia"
-     ],
-     "place": "barbershop",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Konto",
-      "Feierabend"
-     ],
-     "overlay": null,
-     "see": "Leo hält im Barbershop sein Geld, Mia winkt entspannt daneben",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "talk",
-       "emotion": "happy",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "mia",
-       "action": "wave",
-       "emotion": "happy",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy"
-    },
-    {
-     "text": "Zu wem würdest du gehen: Barbershop oder Friseursalon?",
-     "image": "",
-     "who": [],
-     "place": "barbershop",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Barbershop",
-      "Friseursalon"
-     ],
-     "overlay": null,
-     "see": "Duell-Bild Barbershop gegen Friseursalon",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "versus",
-      "left": "BARBERSHOP",
-      "right": "FRISEURSALON",
-      "kicker": "DEINE WAHL"
-     }
-    }
-   ]
-  },
-  "provider": "Plan (Prüfung)",
-  "remake": false,
-  "needs": [],
-  "title": "Barbershop gegen Friseursalon: Wer verdient mehr?",
-  "created": 1795803587.5270746
- },
  "2026-11-28 18:00": {
   "category": "motivation",
   "topic": "Dein größter Gegner schaut dich jeden Morgen im Spiegel an.",
@@ -2906,5 +2138,604 @@
   "needs": [],
   "title": "Die besten Ausreden für Hausarbeit, die wirklich funktionieren",
   "created": 1795890003.8131475
+ },
+ "2026-11-29 18:00": {
+  "category": "tiere",
+  "topic": "Der Unsterbliche Quallen-Trick: Wie die Turritopsis dohrnii ihr Alter einfach auf Null zurücksetzt, wenn sie stirbt",
+  "trend": null,
+  "script": {
+   "title": "Unsterbliche Qualle: Wie dieses Tier niemals stirbt",
+   "description": "Dieses Tier setzt sein Alter einfach auf Null zurück!\nWie die Turritopsis dohrnii dem Tod entkommt und was wir von ihr lernen können.\nWürdest du auch gerne ewig leben?",
+   "hashtags": [
+    "#shorts",
+    "#tierfakten",
+    "#biologie",
+    "#wissen",
+    "#qualle",
+    "#science",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "unsterbliche qualle",
+    "turritopsis dohrnii",
+    "ewiges leben",
+    "tierwelt",
+    "biologie fakten",
+    "wissenschaft einfach erklärt",
+    "tiere superkräfte",
+    "meeresbiologie"
+   ],
+   "thumbnail": {
+    "place": "underwater",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "jelly"
+    ],
+    "weather": "",
+    "image": "Close-up of a glowing translucent jellyfish in deep blue water, surrounded by dramatic light, side profile showing glowing core, cartoon style",
+    "text": "NIE MEHR STERBEN?"
+   },
+   "wishes": [
+    "polyp"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "m",
+     "skin": "weiß"
+    },
+    "qualle": {
+     "kind": "jelly",
+     "speaks": true
+    }
+   },
+   "scenes": [
+    {
+     "see": "Drei Tier-Superkräfte werden im Labor auf einer Infotafel gezeigt.",
+     "text": "Drei Tier-Superkräfte, die eigentlich völlig unmöglich sind.",
+     "image": "A small translucent jellyfish floating gracefully in dark blue ocean water, central view",
+     "who": [
+      "qualle"
+     ],
+     "place": "lab",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Tier-Superkräfte"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "TOP 3 SUPERKRÄFTE"
+     },
+     "time": "day",
+     "props": [
+      "display"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Modern scientific laboratory with blue digital screens and microscope",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein magischer Vorhang bricht durch das Gesetz des Todes.",
+     "text": "Und die letzte hebt das Gesetz des Todes einfach auf.",
+     "image": "Jellyfish glowing brightly from its core in deep water, pulsing light effects",
+     "who": [
+      "qualle"
+     ],
+     "place": "space",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Gesetz des Todes"
+     ],
+     "overlay": null,
+     "time": "night",
+     "props": [
+      "earth"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer eins: Der Waldfrosch friert im Winter komplett ein und taut im Frühling wieder auf.",
+     "image": "A brown frog sitting in a snow-covered forest with icy frost visible on its body",
+     "who": [],
+     "place": "snow",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Waldfrosch"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "-20 °C ÜBERLEBT"
+     },
+     "see": "Ein Waldfrosch friert im winterlichen Schnee komplett ein.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "woodfrog"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sein Herz stoppt für Monate, aber seine Zellen schützen sich mit reinem Traubenzucker.",
+     "image": "Graphic animation of a frog cell absorbing sugar particles, floating in ice",
+     "who": [],
+     "place": "snow",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Traubenzucker"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "HERZSCHLAG",
+      "value": 0,
+      "unit": "BPM"
+     },
+     "see": "Der Frosch zeigt im Eis sein Herz mit Traubenzucker.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "woodfrog",
+      "herz"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer zwei: Das Bärtierchen überlebt im eisigen Weltall ohne Luft und Nahrung.",
+     "image": "A tiny micro-animal floating in outer space against a backdrop of distant stars",
+     "who": [],
+     "place": "space",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "Bärtierchen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "VAKUUM FEST"
+     },
+     "see": "Ein Bärtierchen überlebt im eisigen Weltall.",
+     "time": "night",
+     "props": [
+      "tardigrade"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es trocknet einfach aus, wartet zehn Jahre und erwacht bei Wasser sofort wieder.",
+     "image": "Microscope view of a tiny dried organism reviving upon contact with a water drop",
+     "who": [],
+     "place": "forest",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "zehn Jahre"
+     ],
+     "overlay": {
+      "type": "calendar",
+      "kicker": "SCHLAFZEIT",
+      "value": "10",
+      "label": "JAHRE"
+     },
+     "see": "Das Bärtierchen trocknet im Moos aus und wartet jahrelang.",
+     "time": "day",
+     "props": [
+      "tardigrade",
+      "kalender"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber das ist gar nichts gegen die kleine Qualle Turritopsis dohrnii.",
+     "image": "A tiny translucent jellyfish swimming up close to the camera in ocean water",
+     "who": [
+      "qualle"
+     ],
+     "place": "underwater",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Turritopsis dohrnii"
+     ],
+     "overlay": null,
+     "see": "Eine kleine Qualle schwebt im blauen Ozean.",
+     "time": "day",
+     "props": [
+      "jelly"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, jedes Lebewesen wird alt, schwach und stirbt irgendwann.",
+     "image": "The main character looking thoughtful and slightly sad at a desk with an old clock",
+     "who": [
+      "du"
+     ],
+     "place": "beach",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "alt und schwach"
+     ],
+     "overlay": null,
+     "see": "Du stehst nachdenklich am Strand und blickst aufs Wasser.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "sad",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Falsch: Wenn diese Qualle alt, krank oder verletzt ist, stirbt sie nicht.",
+     "image": "The jellyfish sinks slowly toward the ocean floor, glowing faintly",
+     "who": [
+      "qualle"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "stirbt sie nicht"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FALSCH",
+      "color": "red"
+     },
+     "see": "Die alte Qualle sinkt erschöpft und verletzt im Meer nach unten.",
+     "time": "day",
+     "props": [
+      "jelly"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie zieht einfach ihre Tentakeln ein und sinkt auf den Meeresboden.",
+     "image": "The jellyfish pulling its tentacles inward into a compact round ball shape on the seabed",
+     "who": [
+      "qualle"
+     ],
+     "place": "underwater",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Tentakeln ein"
+     ],
+     "overlay": null,
+     "see": "Die Qualle zieht ihre Tentakeln ein und sinkt auf den Meeresboden.",
+     "time": "night",
+     "props": [
+      "jelly"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dort verwandelt sie all ihre ausgewachsenen Zellen wieder in frische Stammzellen zurück.",
+     "image": "Close-up animation of colorful cells transforming into simple young stem cells",
+     "who": [],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Stammzellen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "CELL RESET"
+     },
+     "see": "Auf dem Meeresboden verwandeln sich Zellen in frische Stammzellen.",
+     "time": "night",
+     "props": [
+      "jelly",
+      "synapse"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Diesen Prozess nennen Forscher in der Biologie Transdifferenzierung.",
+     "image": "A scientist in a lab coat pointing at a digital glowing diagram of cell transformation",
+     "who": [],
+     "place": "lab",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Transdifferenzierung"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "FACHBEGRIFF",
+      "text": "Transdifferenzierung"
+     },
+     "see": "Im Labor zeigt eine Schautafel den Prozess der Transdifferenzierung.",
+     "time": "day",
+     "props": [
+      "display"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Modern scientific laboratory with blue digital screens and microscope",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aus der alten Qualle entsteht so am Boden ein winziger neuer Polyp.",
+     "image": "A tiny plant-like polyp structure growing out of a small blob on the ocean floor",
+     "who": [],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "neuer Polyp"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NEUSTART"
+     },
+     "see": "Aus der alten Qualle entsteht am Boden ein winziger Polyp.",
+     "time": "day",
+     "props": [
+      "polyp"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aus diesem Polypen wachsen kurze Zeit später Hunderte genaue Kopien von ihr heraus.",
+     "image": "Multiple miniature jellies detaching from the polyp and swimming upward",
+     "who": [],
+     "place": "underwater",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "genaue Kopien"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "NEUE QUALLE",
+      "value": 100,
+      "unit": "STÜCK"
+     },
+     "see": "Aus dem Polypen wachsen kurze Zeit später Hunderte genaue Kopien heraus.",
+     "time": "day",
+     "props": [
+      "polyp",
+      "jelly"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das ist genau so, als würdest du als Greis einfach wieder ein Baby werden.",
+     "image": "The main character as an old man suddenly shrinking into a baby sitting on the floor",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "pop",
+     "highlight": [
+      "wieder ein Baby"
+     ],
+     "overlay": null,
+     "see": "Du wirst im Zimmer plötzlich wieder ein winziges Baby.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Theoretisch kann die Qualle diesen Trick unendlich oft wiederholen.",
+     "image": "An infinite loop graphic of a jellyfish turning into a polyp and growing back into a jellyfish",
+     "who": [],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "unendlich oft"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "EWIGE SCHLEIFE"
+     },
+     "see": "Eine Qualle wiederholt den Trick unendlich oft im Kreis.",
+     "time": "day",
+     "props": [
+      "jelly"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Praktisch wird sie vorher meistens von Fischen gefressen.",
+     "image": "A larger fish swimming by and eating a small jellyfish in one bite",
+     "who": [],
+     "place": "underwater",
+     "camera": "pan_right",
+     "sfx": "boom",
+     "highlight": [
+      "gefressen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEFRESSEN",
+      "color": "orange"
+     },
+     "see": "Ein großer Fisch schnappt im Ozean nach der kleinen Qualle.",
+     "time": "day",
+     "props": [
+      "jelly"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber solange sie niemand frisst, besiegt sie den Tod für immer.",
+     "image": "The glowing jellyfish swimming heroically upward into bright light",
+     "who": [
+      "qualle"
+     ],
+     "place": "underwater",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "besiegt den Tod"
+     ],
+     "overlay": null,
+     "see": "Eine unsterbliche Qualle gleitet friedlich durch das tiefe blaue Meer.",
+     "time": "day",
+     "props": [
+      "jelly"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Unsterbliche Qualle: Wie dieses Tier niemals stirbt",
+  "created": 1795947542.3775444
  }
 }
