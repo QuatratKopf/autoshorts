@@ -1475,8 +1475,8 @@
      "camera": "still",
      "sfx": "none",
      "highlight": [
-      "Boden",
-      "archäologischen Fundort"
+      "Ausreden",
+      "Hausarbeit"
      ],
      "overlay": {
       "type": "tag",
@@ -1503,7 +1503,7 @@
      "status": ""
     },
     {
-     "text": "Deshalb habe ich ernsthaft behauptet, mein Staubsauger leidet an schwerer Existenzangst.",
+     "text": "Ausrede Nummer eins: Ich habe ernsthaft behauptet, mein Staubsauger leidet an schwerer Existenzangst.",
      "image": "Vacuum cleaner robot staring dramatically at a wall",
      "who": [
       "staubsauger"
@@ -1604,7 +1604,7 @@
      "status": ""
     },
     {
-     "text": "Also musste Plan B her, denn Hausarbeit ist eindeutig ein Fall für die Genfer Konvention.",
+     "text": "Also musste Ausrede Nummer zwei her, denn Hausarbeit ist eindeutig ein Fall für die Genfer Konvention.",
      "image": "Young woman reading a massive heavy law book with serious face",
      "who": [
       "du"
@@ -1613,7 +1613,7 @@
      "camera": "zoom_out",
      "sfx": "none",
      "highlight": [
-      "Plan B",
+      "Nummer zwei",
       "Genfer Konvention"
      ],
      "overlay": {
@@ -1688,7 +1688,7 @@
      "sfx": "boom",
      "highlight": [
       "Tierquälerei",
-      "Wollmäusen"
+      "Eltern"
      ],
      "overlay": {
       "type": "stamp",
@@ -1765,8 +1765,8 @@
      "camera": "zoom_in",
      "sfx": "pop",
      "highlight": [
-      "Spüle",
-      "streikte"
+      "Tassen",
+      "Spüle"
      ],
      "overlay": {
       "type": "counter",
@@ -1796,7 +1796,7 @@
      "sfx": "none",
      "highlight": [
       "Arbeitsbedingungen",
-      "Kaffeemaschine"
+      "Streik"
      ],
      "overlay": null,
      "see": "Du stehst in der Küche vor der Spüle und zuckst mit den Schultern.",
@@ -1820,7 +1820,7 @@
      "status": ""
     },
     {
-     "text": "Nur wer soll das bezahlen, wenn mein Erspartes komplett für Lieferdienst draufgeht.",
+     "text": "Ich jedenfalls nicht, denn mein Erspartes geht komplett für den Lieferdienst drauf.",
      "image": "Young woman looking at an empty wallet with sad face",
      "who": [
       "du"
@@ -1832,12 +1832,8 @@
       "Erspartes",
       "Lieferdienst"
      ],
-     "overlay": {
-      "type": "bar",
-      "label": "GELD",
-      "value": 2
-     },
-     "see": "Du sitzt am Tisch und zählst Geld.",
+     "overlay": null,
+     "see": "Du sitzt auf dem Sofa und zählst Geld.",
      "time": "day",
      "props": [
       "money"
@@ -1860,7 +1856,7 @@
      "status": ""
     },
     {
-     "text": "Deshalb blieb mir nur die allerletzte und absolut todsichere Ausrede.",
+     "text": "Deshalb blieb mir nur Ausrede Nummer drei, die allerletzte und absolut todsichere.",
      "image": "Young woman whispering with dramatic suspicious look",
      "who": [
       "du"
@@ -1869,7 +1865,8 @@
      "camera": "zoom_in",
      "sfx": "none",
      "highlight": [
-      "todsichere Ausrede"
+      "Nummer drei",
+      "todsichere"
      ],
      "overlay": null,
      "see": "Du stehst entschlossen im Zimmer und ballst die Fuste.",
@@ -2089,43 +2086,37 @@
      "status": ""
     },
     {
-     "text": "Der Boden klebt so stark, dass ich offiziell zum archäologischen Fundort erklärt wurde.",
-     "image": "Young woman staring blankly at the floor as the vacuum cleaner rolls away laughing",
+     "text": "Seitdem putze ich freiwillig, denn mit einem Staubsauger verhandelt man nicht – und welche Ausrede probierst du heute aus?",
+     "image": "Young woman vacuuming next to a smug vacuum cleaner",
      "who": [
       "du",
       "staubsauger"
      ],
-     "place": "hallway",
+     "place": "livingroom",
      "camera": "still",
      "sfx": "none",
      "highlight": [
-      "Boden",
-      "archäologischen Fundort"
+      "freiwillig",
+      "Ausrede"
      ],
-     "overlay": {
-      "type": "choice",
-      "a": "Sofort aufräumen",
-      "b": "Staubsauger adoptieren"
-     },
-     "see": "Du stehst im Flur und klebst mit den Schuhen am Boden fest.",
+     "overlay": null,
+     "see": "Du stehst kleinlaut neben dem zufriedenen Staubsauger im Wohnzimmer.",
      "time": "day",
-     "props": [
-      "schuh"
-     ],
+     "props": [],
      "actors": [
       {
        "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "!",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
        "pos": "center",
        "speaks": true
       }
      ],
      "shot": "wide",
      "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "",
+     "who_desc": "",
+     "place_desc": "English description of living room with sofa and rug",
      "hud": "",
      "status": ""
     }
