@@ -9487,5 +9487,43 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Bei der Prüfung verworfen: Prüfung: Figur auf dem Sofa nach dem Gegenschnitt halb abgeschnitten am Bildrand"
+ },
+ {
+  "id": 244,
+  "category": "comedy",
+  "topic": "Die lustigsten Ausreden, um sich vor Hausarbeit zu drücken",
+  "status": "rendered",
+  "created": 1795951211.760458,
+  "title": "Die besten Ausreden für Hausarbeit, die wirklich funktionieren",
+  "description": "Willst du nie wieder freiwillig staubsaugen?\nHier sind drei kreative Ausreden für faule Tage.\nWelche davon probierst du heute aus?",
+  "hashtags": [
+   "#shorts",
+   "#comedy",
+   "#hausarbeit",
+   "#relatable",
+   "#genz",
+   "#fyp",
+   "#viral",
+   "#humor"
+  ],
+  "tags": [
+   "hausarbeit ausreden",
+   "kein bock auf putzen",
+   "comedy skit",
+   "alltagsgeschichten",
+   "humor"
+  ],
+  "thumb_text": "KEIN BOCK AUF PUTZEN",
+  "missing": null,
+  "cover_ms": 93167,
+  "duration": 93.1,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
