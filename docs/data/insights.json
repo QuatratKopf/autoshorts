@@ -1,7 +1,7 @@
 {
- "updated": 1795952179.4758592,
+ "updated": 1795954601.1536927,
  "enough": true,
- "counted": 52,
+ "counted": 53,
  "total": 55,
  "needed": 6,
  "categories": [
@@ -9,7 +9,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 6,
-   "avg_views": 2112,
+   "avg_views": 2113,
    "avg_likes": 46.3,
    "like_rate": 2.19,
    "avg_score": 2829
@@ -80,11 +80,11 @@
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
-   "n": 2,
-   "avg_views": 1078,
-   "avg_likes": 36.5,
-   "like_rate": 3.38,
-   "avg_score": 1646
+   "n": 3,
+   "avg_views": 1091,
+   "avg_likes": 31.7,
+   "like_rate": 2.9,
+   "avg_score": 1579
   },
   {
    "slug": "musik",
@@ -115,19 +115,19 @@
   }
  ],
  "weights": {
-  "fakten": 1.09,
+  "fakten": 1.1,
   "grusel": 0.5,
-  "tiere": 0.97,
-  "whatif": 1.1,
-  "comedy": 1.35,
-  "vergleich": 0.89,
-  "motivation": 0.78,
+  "tiere": 0.98,
+  "whatif": 1.11,
+  "comedy": 1.36,
+  "vergleich": 0.9,
+  "motivation": 0.76,
   "nachricht": 1.2
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 2112 Aufrufe, 2.19 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 2113 Aufrufe, 2.19 % Likes).",
   "Schwächste Kategorie: 👻 Grusel (Ø 453 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2155 zu 1159 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2141 zu 1159 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -136,12 +136,13 @@
   "gänsehaut"
  ],
  "words_bad": [
+  "spiegel",
   "remix",
-  "klassikers",
+  "dich",
   "scheibe",
+  "klassikers",
   "jede",
-  "eines",
-  "spiegel"
+  "eines"
  ],
  "top": [
   {
