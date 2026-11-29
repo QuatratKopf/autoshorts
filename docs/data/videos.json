@@ -9526,10 +9526,13 @@
   "look": "cartoon",
   "mp4": true,
   "zernio_id": "6b0c0d132945ee652c4d1b17",
-  "yt_status": "Zernio: pending",
-  "yt_id": "zernio:6b0c0d132945ee652c4d1b17",
+  "yt_status": "public",
+  "yt_id": "W8Oi4C9mxOA",
   "tt_status": "Zernio: uploading",
   "tt_publish_id": "zernio:6b0c0d132945ee652c4d1b17",
-  "error": null
+  "error": null,
+  "yt_thumb_at": 1795952176.6087837,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]
