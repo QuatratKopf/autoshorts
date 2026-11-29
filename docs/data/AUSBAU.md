@@ -993,3 +993,23 @@ passten nicht zur Geschichte; Timer, Eilmeldungs-Karte und Puls-Grafik des Plans
 - Selbsttest: `_ausbau2911`.
 - Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. „Leg den Schalter um“ als Redewendung zeigt außerhalb der Motivationsreden
   (`SPEECH_IDIOM_RE`) weiter den Lichtschalter; „am Schalter“ (Bank, Post) ebenso. Das Lenkrad liegt als Ding im Bild – eine Figur am Steuer gibt es nicht.
+
+## Prüfung 29.11.2026, 13-Uhr-Termin (Video 242 „Die besten Ausreden für Hausarbeit, die wirklich funktionieren“, Kategorie `comedy`)
+Der Staubsauger ist die zweite Hauptfigur der Geschichte („leidet an Existenzangst“, „braucht eine Therapie“, „drohte mit Kündigung“, „fing an, Latein zu
+sprechen“, „verlangte die Weltherrschaft“) – im Bild stand er als stummes Gerät viereinhalb Sekunden allein vor braunem Grund, und in den „Er …“-Sätzen
+war er gar nicht zu sehen (nur die Hauptfigur im Wohnzimmer). Dazu: Sitzen „auf dem Sofa“ zeigte die Figur auf einem Hocker vor dem Sofa; ein einzelner
+Schuh lag auf einem Tischchen im Flur; „die Tassen standen alle in der Spüle“ zeigte eine einzige Tasse.
+- Wesen `vacuum` (`extras.creature`): der rote Bodenstaubsauger mit Gesicht – Saugrohr hängt (besorgt, Schweißtropfen), liegt am Boden (ruhig) oder ist
+  wie eine Faust erhoben (wütend, zeigt); Mund bewegt sich beim Sprechen. Besetzungs-Namen mit „staubsauger“ werden dieses Wesen statt eines Roboters.
+- Regie `stage._vacuum_story` (nach `_wecker_story`): greift, wenn der Staubsauger in mindestens zwei Sätzen selbst etwas tut (`VAC_REF_RE` + `VAC_ACT_RE`).
+  Sätze mit „Staubsauger“ und direkte Folgesätze mit „Er …“ zeigen die Figur – neben der Hauptfigur (Seiten wechseln ab) oder allein und groß
+  (`_ksz` 1,5) bei „Er …“/Wut, nie zweimal hintereinander allein. Gefühl aus dem Satz (`VAC_ANGRY_RE`, `VAC_LOW_RE`, `VAC_SPEAK_RE`); das Gerät als
+  Requisite und in der Hand entfällt, kein Einschub. Ein gewöhnlicher Staubsauger (ein Satz, keine Handlung) bleibt ein Gerät; `vacuum_broken` bleibt.
+- Sitzen im Wohnzimmer (Schluss von `direct`, `stage.SOFA_SEAT`): eine einzelne sitzende Figur sitzt auf dem Sofa der Kulisse, ohne Hocker –
+  außer der Satz nennt Boden, Teppich, Tisch, Stuhl, Hocker oder Sessel.
+- Ein Schuh als Requisite neben einem Menschen entfällt, wenn der Satz keinen Schuh nennt. Einschub mit einem Bibliotheks-Ding und „alle/viele/lauter“
+  im Satz zeigt das Ding zweimal nebeneinander.
+- Drehbuch: Der Einstieg kündigte „drei Ausreden“ an, gezählt wurde nie, und der Schlusssatz („archäologischer Fundort“) hing in der Luft. Bei der
+  Prüfung von Hand geändert (Plan, Neubau mit `plan:<Termin>`): „Ausrede Nummer eins/zwei/drei“, doppelte Frage „wer bezahlt“ gestrichen, neuer Schluss
+  mit Frage an die Zuschauer.
+- Selbsttest: `_pruef2911`.

@@ -3126,6 +3126,41 @@ def main():
             frame(sc_, cast)
     check("Prüfung 28.11.: Rubrik-Gerüst ist kein doppeltes Thema, Geldtisch im Barbershop/Friseursalon steht frei", _pruef2811)
 
+    def _pruef2911():                                            # Prüfung 29.11.2026 (Video 242 „Die besten Ausreden für Hausarbeit“): Staubsauger als Figur mit Gesicht, Sitzen auf dem Sofa, kein Schuh auf dem Tisch
+        du = lambda act, **kw: [{"id": "du", "action": act, "emotion": "", "pos": "center", **kw}]      # noqa: E731
+        T = [{"text": "Drei absurde Ausreden, um nie wieder Hausarbeit zu machen.", "place": "livingroom", "actors": du("think")},
+             {"text": "Ich habe ernsthaft behauptet, mein Staubsauger leidet an schwerer Existenzangst.", "place": "hallway", "props": ["vacuum"], "actors": du("point")},
+             {"text": "Er braucht erst eine Therapie, sonst streikt das ganze Wohnzimmer.", "place": "livingroom", "props": ["vacuum"], "shot": "insert", "actors": []},
+             {"text": "Aber mein Staubsauger ließ sich nicht erweichen und drohte mit sofortiger Kündigung.", "place": "livingroom", "props": ["vacuum"], "shot": "insert", "actors": du("shocked")},
+             {"text": "Also musste Plan B her.", "place": "livingroom", "props": ["sofa"], "actors": du("sit")},
+             {"text": "Der Boden klebt so stark, dass ich festhänge.", "place": "hallway", "props": ["schuh"], "actors": du("freeze")},
+             {"text": "Perfekt, dachte ich, bis mein Staubsauger plötzlich anfing, fließend Latein zu sprechen.", "place": "livingroom", "props": ["vacuum"], "actors": du("shocked")},
+             {"text": "Er verlangte ab sofort die Weltherrschaft.", "place": "livingroom", "props": ["vacuum"], "shot": "insert", "actors": []}]
+        scs = stage.direct(T, [(n_ * 4.0, n_ * 4.0 + 4.0) for n_ in range(len(T))], "Die lustigsten Ausreden, um sich vor Hausarbeit zu drücken", "comedy", "cartoon") or T
+        vac = lambda sc_: [a_ for a_ in sc_.get("actors") or [] if a_.get("kind") == "vacuum"]      # noqa: E731
+        for n_ in (1, 2, 3, 6, 7):
+            assert len(vac(scs[n_])) == 1 and scs[n_].get("shot") != "insert" and not any(stage._pkey(q) == "vacuum" for q in scs[n_].get("props") or []), \
+                (n_, "Staubsauger ist die Figur mit Gesicht – kein stummes Gerät, kein leeres Bild", scs[n_].get("actors"), scs[n_].get("props"))
+        assert vac(scs[1])[0]["emotion"] == "worried" and vac(scs[3])[0]["emotion"] == "angry" and vac(scs[7])[0]["emotion"] == "angry" and vac(scs[6])[0]["speaks"], "Gefühl aus dem Satz"
+        assert len(scs[2]["actors"]) == 1 and len(scs[3]["actors"]) == 2 and len(scs[7]["actors"]) == 1, "„Er …“ allein und groß, danach wieder mit der Hauptfigur"
+        assert not vac(scs[0]) and not vac(scs[4]), "ohne Staubsauger im Satz steht er nicht im Bild"
+        assert stage.SOFA_SEAT[0] <= scs[4]["actors"][0]["pos"] <= stage.SOFA_SEAT[1], ("Sitzen im Wohnzimmer: auf dem Sofa", scs[4]["actors"])
+        assert not any("schuh" in stage._pkey(q) for q in scs[5].get("props") or []), "Schuh auf dem Tischchen, von dem der Satz nicht spricht"
+        one = stage.direct([{"text": "Mein Staubsauger steht im Flur.", "place": "hallway", "props": ["vacuum"], "actors": du("point")}], [(0, 4)], "Putzen", "fakten", "")
+        assert not vac(one[0]) and any(stage._pkey(q) == "vacuum" for q in one[0].get("props") or []), "ein gewöhnlicher Staubsauger bleibt ein Gerät"
+        cast_s = {"du": {"shirt": "grün", "gender": "w", "hair": "curly"}}
+        for sc_ in (scs[1], scs[2], scs[3], scs[4], scs[6], scs[7]):
+            for t_ in (0.05, 0.4, 1.7, 3.2):
+                frame(dict(sc_, actors=[dict(a_) for a_ in sc_["actors"]], look="cartoon"), cast_s, t_)
+        for mood_, act_ in (("", "idle"), ("angry", "point"), ("worried", "idle"), ("shocked", "idle"), ("", "talk")):
+            for f_ in (1, -1):
+                im_ = extras.creature("vacuum", 1.1, f_, 0.6 if act_ == "talk" else 0.0, mood_, 1.0, act_)[0]
+                assert im_.getbbox() and im_.getbbox()[2] - im_.getbbox()[0] > 300, "Staubsauger-Figur wird gezeichnet"
+        seat = frame(dict(scs[4], actors=[dict(a_) for a_ in scs[4]["actors"]], look="cartoon"), cast_s, 2.0).convert("RGB")
+        px = seat.getpixel((800, places.GROUND - 12))
+        assert not (abs(px[0] - 150) < 12 and abs(px[1] - 104) < 12 and abs(px[2] - 70) < 12), ("kein Hocker vor dem Sofa", px)
+    check("Video 242: Staubsauger als Figur, Sitzen auf dem Sofa, kein Schuh ohne Anlass", _pruef2911)
+
     def _speech237():                                            # Prüfung 28.11.2026, Video 237 („Dein größter Gegner schaut dich jeden Morgen im Spiegel an“)
         def T(text, see, place, **kw):
             return {"text": text, "see": see, "place": place, "actors": [{"id": "du", "action": "talk", "emotion": "", "emote": "", "speaks": True, "pos": "center"}], **kw}

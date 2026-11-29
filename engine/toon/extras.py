@@ -2975,6 +2975,55 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
         else:
             stroke([(128, y0 - 215), (174, y0 - 170 - av * 0.5), (166, y0 - 120)], 16, (120, 128, 142))
             ell(150, y0 - 132, 182, y0 - 100, (250, 250, 250), shade=0)
+    elif kind in ("vacuum", "staubsauger"):                                          # Staubsauger als Figur (Prüfung 29.11.2026, Video 242: der Staubsauger „leidet“, „droht mit Kündigung“, „spricht Latein“ – im Bild stand ein stummes Gerät oder gar nichts)
+        col, dark_ = (214, 64, 58), (58, 60, 70)
+        mad = mood == "angry" or action in ("point", "shake", "ring")
+        low_ = mood in ("sad", "worried", "scared", "shocked") and not mad
+        jit = math.sin(t * 40) * (5 if mad else 0)
+        hop = abs(math.sin(t * 6)) * (12 if mad else 3)
+        y0 = -hop
+        av = math.sin(t * (10 if mad else 3)) * 12
+        if mad:                                                                      # Saugrohr wie eine Faust erhoben
+            hose = [(-70 + jit, y0 - 190), (-126 + jit, y0 - 300), (-40, y0 - 372 - av), (70, y0 - 344 - av)]
+        elif low_:                                                                   # lässt den Schlauch hängen
+            hose = [(-70, y0 - 190), (-150, y0 - 236), (-196, y0 - 130), (-204, -30)]
+        else:
+            hose = [(-70, y0 - 190), (-132, y0 - 270 + av * 0.4), (-188, y0 - 150), (-200, -34)]
+        stroke(hose[:3], 22, (96, 100, 112))
+        stroke(hose[2:], 14, (176, 184, 198))
+        if mad:
+            rr(56, y0 - 372 - av, 150, y0 - 318 - av, 10, dark_, shade=0.15)         # Bodendüse in der Luft
+        else:
+            rr(-262, -34, -150, -4, 10, dark_, shade=0.15)                           # Bodendüse am Boden
+        ell(-112 + jit, y0 - 88, -24 + jit, y0, dark_)                               # Rad hinten
+        ell(-82 + jit, y0 - 58, -54 + jit, y0 - 30, (176, 184, 198), shade=0, line=False)
+        rr(-122 + jit, y0 - 212, 132 + jit, y0 - 44, 60, col)                        # Gehäuse
+        rr(-50 + jit, y0 - 246, 60 + jit, y0 - 208, 14, dark_, shade=0.15)           # Tragegriff
+        ell(-96 + jit, y0 - 180, -56 + jit, y0 - 140, (250, 206, 60), shade=0.2)     # Schalter
+        ell(58 + jit, y0 - 60, 118 + jit, y0, dark_)                                 # Rad vorn
+        fy_ = y0 - 146
+        for s_ in (-1, 1):
+            eye(34 + s_ * 40 + jit, fy_, 22)
+            if mad:
+                d.line((*P(34 + s_ * 40 - 24 + jit, fy_ - 40 + 11 * s_), *P(34 + s_ * 40 + 24 + jit, fy_ - 40 - 11 * s_)), fill=INK, width=max(2, int(8 * k)))
+            else:
+                brow(34 + s_ * 40 + jit, fy_ - 36, 20, -s_)
+            cheek(34 + s_ * 74 + jit, fy_ + 34, 12)
+        my_ = y0 - 96
+        if mouth > 0.1 or mad:                                                       # spricht / schimpft: offener Mund
+            mh_ = (20 + 6 * math.sin(t * 18)) if (mad and mouth <= 0.1) else 8 + mouth * 20
+            d.ellipse(B(34 - 26 + jit, my_ - mh_ * 0.3, 34 + 26 + jit, my_ + mh_), fill=(110, 36, 46), outline=INK, width=max(2, int(5 * k)))
+            d.chord(B(34 - 14 + jit, my_ + mh_ * 0.4, 34 + 14 + jit, my_ + mh_ * 1.02), 180, 360, fill=(240, 120, 130))
+        elif wide:
+            d.ellipse(B(34 - 15, my_ - 6, 34 + 15, my_ + 22), fill=(110, 36, 46), outline=INK, width=max(2, int(5 * k)))
+        elif low_:
+            d.arc(B(34 - 26, my_ + 2, 34 + 26, my_ + 24), 205, 335, fill=INK, width=max(2, int(7 * k)))
+        else:
+            d.arc(B(34 - 30, my_ - 22, 34 + 30, my_ + 10), 25, 155, fill=INK, width=max(2, int(7 * k)))
+        if low_:                                                                     # Schweißtropfen: ihm geht es gar nicht gut
+            q_ = (t * 0.9) % 1
+            poly([(120, y0 - 226 + q_ * 30), (108, y0 - 196 + q_ * 30), (132, y0 - 196 + q_ * 30)], (120, 190, 250), shade=0)
+            ell(106, y0 - 204 + q_ * 30, 134, y0 - 178 + q_ * 30, (120, 190, 250), shade=0)
     elif kind in ("robot", "roboter"):
         col = (176, 186, 202)
         for lx in (-52, 22):
@@ -4211,7 +4260,7 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
     return out, ax / S, gy / S, fly
 
 
-CREATURES = ("woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker")
+CREATURES = ("woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum")
 
 
 # ------------------------------------------------------------------ Werkstatt & Technik (Motor, Kran, Reifen, Getriebe …)
