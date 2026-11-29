@@ -1,0 +1,493 @@
+{
+ "title": "Was wäre wenn VIDEOSPIEL-GELD echt wäre?",
+ "scenes": [
+  {
+   "text": "Videospiel-Geld ist ab heute in der echten Welt gültig.",
+   "see": "Ein Mann starrt schockiert auf sein Handy, auf dem Milliarden verbucht werden.",
+   "place": "zimmer",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "game",
+    "sub": "world",
+    "label": "0"
+   }
+  },
+  {
+   "text": "Doch die Auswirkungen zerstören unser Finanzsystem schneller als gedacht.",
+   "see": "Ein gigantischer Berg voller Scheine ploppt im Zimmer auf.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "look_around",
+     "emotion": "shocked",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "In den ersten Sekunden überweisen sich Millionen Spieler ihre Kontostände aufs Girokonto.",
+   "see": "Eine Grafik zeigt das Konto, das in Sekundenschnelle auf Millionen wächst.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "pos": "right",
+     "emotion": "happy",
+     "emote": ""
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du kaufst dir sofort ein neues Auto und den besten Gaming-PC.",
+   "see": "Eine Figur jubelt mit Geldstaplern in den Händen.",
+   "place": "garage",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    },
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "dance",
+     "emotion": "happy",
+     "emote": "music",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "happy",
+   "graphic": {
+    "type": "game",
+    "sub": "world",
+    "label": "0"
+   }
+  },
+  {
+   "text": "Doch schon nach drei Tagen rennen alle Menschen gleichzeitig in die Läden.",
+   "see": "Menschen stürmen einen Supermarkt und kaufen alles leer.",
+   "place": "supermarkt",
+   "time": "day",
+   "props": [
+    {
+     "type": "cart"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "crowd": "worried",
+   "graphic": {
+    "type": "calendar",
+    "value": "3",
+    "label": "TAGE",
+    "dark": false
+   }
+  },
+  {
+   "text": "Da plötzlich jeder Milliardär ist, will niemand mehr arbeiten gehen.",
+   "see": "Das Regal im Supermarkt ist komplett leer gefegt.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Supermärkte bleiben geschlossen und ein einziges Brot kostet eine Million Euro.",
+   "see": "Ein Schild zeigt den unbezahlbaren Preis für ein Brot.",
+   "place": "supermarket_empty",
+   "time": "day",
+   "props": [
+    {
+     "type": "shelf"
+    },
+    {
+     "type": "lib_brot"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "crowd": "worried",
+   "graphic": {
+    "type": "number",
+    "value": "1 MIO.",
+    "label": "EURO",
+    "dark": false
+   }
+  },
+  {
+   "text": "Wenn die Geldmenge unendlich steigt, verliert Geld jeden Wert, doch wie trifft das die Versorgung?",
+   "see": "Grafik zeigt abstürzenden Finanzchart.",
+   "place": "supermarket_empty",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chart",
+    "kicker": "KURS",
+    "dark": true
+   }
+  },
+  {
+   "text": "Nach zwei Wochen kollabiert die Stromversorgung, weil Kraftwerke keine Arbeiter mehr haben.",
+   "see": "Eine Weltkarte mit ausgehenden Lichter-Netzen.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "shocked",
+     "emotion": "surprised",
+     "emote": "",
+     "pos": "right",
+     "speaks": false
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "STROM AUS"
+   }
+  },
+  {
+   "text": "Du sitzt mit Milliarden auf dem Konto im Dunkeln und frierst.",
+   "see": "Die Hauptfigur sitzt im Dunkeln mit einer kleinen Kerze.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shiver",
+     "emotion": "sad",
+     "emote": "",
+     "kind": "",
+     "hold": "candle",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Aber wie überleben die Menschen jetzt eigentlich?",
+   "see": "Eine Figur tauscht eine Dose Bohnen gegen eine andere Sache.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Die Menschheit kehrt nach einem Monat zum reinen Tauschhandel zurück.",
+   "see": "Zwei Menschen tauschen Apfel gegen Batterien.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right",
+     "to": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "MONAT 1"
+   }
+  },
+  {
+   "text": "Dosenessen und sauberes Wasser werden wertvoller als alle Scheine der Welt.",
+   "see": "Dosenfutter steht groß als neue Währung im Mittelpunkt.",
+   "place": "zimmer",
+   "time": "day",
+   "props": [
+    {
+     "type": "cans"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "game",
+    "sub": "world",
+    "label": "0"
+   }
+  },
+  {
+   "text": "Du denkst, Gold wäre jetzt die rettende Lösung gewesen?",
+   "see": "Ein Papiergeld-Haufen liegt verstreut als Müll auf der Straße.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Falsch: Niemand gibt dir ein Stück Brot für Metall, das man nicht essen kann.",
+   "see": "Ein schwerer Goldbarren wird abgelehnt.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "angry",
+     "emote": "",
+     "kind": "",
+     "hold": "goldbars",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Am Ende sind echte Werte immer nur das, was wirklich zum Überleben dient.",
+   "see": "Eine Grafik vergleicht Rohstoffe mit Geld.",
+   "place": "zimmer",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "versus",
+    "kicker": "WERT-VERGLEICH",
+    "left": "PAPIERGELD",
+    "right": "WASSER",
+    "dark": false
+   }
+  },
+  {
+   "text": "Am Ende schalten die Entwickler die Server einfach komplett ab.",
+   "see": "Die Figur blickt verärgert auf den Spielbildschirm.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "angry",
+     "emote": "anger",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Dein gesamtes Vermögen löst sich wieder in Luft auf.",
+   "see": "Die Spielfigur steht wieder im Startbereich.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "sad",
+     "pos": "right",
+     "speaks": true
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Und plötzlich meldet das Netz den nächsten Treffer.",
+   "see": "Der Mann sitzt wieder am Handy und entdeckt dieselbe Eilmeldung.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "phone",
+    "title": "NEUIGKEITEN",
+    "items": [
+     "Neuer Glitch entdeckt!"
+    ]
+   }
+  }
+ ]
+}

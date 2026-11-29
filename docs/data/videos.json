@@ -9672,5 +9672,49 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7713634714615139617?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 248,
+  "category": "whatif",
+  "topic": "Was wäre, wenn Videospiel-Geld plötzlich in der echten Welt akzeptiert würde?",
+  "status": "review",
+  "created": 1795975718.0232754,
+  "trend": {
+   "title": "gta 6 taschen glitch",
+   "source": "Google Trends"
+  },
+  "title": "Was wäre wenn VIDEOSPIEL-GELD echt wäre?",
+  "description": "Was wäre, wenn GTA-Millionen plötzlich auf deinem echten Konto landen?\nErfahre, wie ein neuer Money-Glitch das gesamte Weltfinanzsystem zerstört.\nWürdest du dir sofort ein Haus kaufen oder alles sparen?",
+  "hashtags": [
+   "#shorts",
+   "#gaming",
+   "#gta6",
+   "#whatif",
+   "#wissen",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "gta 6 money glitch",
+   "gta 6 geld",
+   "was wäre wenn",
+   "videospiel geld echt",
+   "inflation erklärung",
+   "gaming fakten"
+  ],
+  "thumb_text": "GELD GLITCH ECHT?",
+  "missing": null,
+  "cover_ms": 71809,
+  "duration": 71.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-11-29 21:00",
+  "review_at": 1795976129.655277
  }
 ]
