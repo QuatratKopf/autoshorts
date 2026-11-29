@@ -9579,5 +9579,46 @@
   "slot": "2026-11-29 18:00",
   "review_at": 1795965370.628541,
   "error": "Bei der Prüfung verworfen: Prüfung: fast das ganze Quallen-Video zeigte den gefrorenen Waldfrosch im Schneewald"
+ },
+ {
+  "id": 246,
+  "category": "tiere",
+  "topic": "Der Unsterbliche Quallen-Trick: Wie die Turritopsis dohrnii ihr Alter einfach auf Null zurücksetzt, wenn sie stirbt",
+  "status": "rendered",
+  "created": 1795967320.857839,
+  "title": "Unsterbliche Qualle: Wie dieses Tier niemals stirbt",
+  "description": "Dieses Tier setzt sein Alter einfach auf Null zurück!\nWie die Turritopsis dohrnii dem Tod entkommt und was wir von ihr lernen können.\nWürdest du auch gerne ewig leben?",
+  "hashtags": [
+   "#shorts",
+   "#tierfakten",
+   "#biologie",
+   "#wissen",
+   "#qualle",
+   "#science",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "unsterbliche qualle",
+   "turritopsis dohrnii",
+   "ewiges leben",
+   "tierwelt",
+   "biologie fakten",
+   "wissenschaft einfach erklärt",
+   "tiere superkräfte",
+   "meeresbiologie"
+  ],
+  "thumb_text": "NIE MEHR STERBEN?",
+  "missing": null,
+  "cover_ms": 77909,
+  "duration": 77.8,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
