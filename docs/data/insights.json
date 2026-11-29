@@ -1,5 +1,5 @@
 {
- "updated": 1795948427.8405328,
+ "updated": 1795950819.2449706,
  "enough": true,
  "counted": 52,
  "total": 54,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 6,
-   "avg_views": 2108,
+   "avg_views": 2113,
    "avg_likes": 46.3,
-   "like_rate": 2.2,
-   "avg_score": 2825
+   "like_rate": 2.19,
+   "avg_score": 2829
   },
   {
    "slug": "liebe",
@@ -36,7 +36,7 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 13,
-   "avg_views": 1628,
+   "avg_views": 1629,
    "avg_likes": 45.4,
    "like_rate": 2.79,
    "avg_score": 2312
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 9,
-   "avg_views": 1615,
+   "avg_views": 1617,
    "avg_likes": 43.7,
    "like_rate": 2.7,
-   "avg_score": 2290
+   "avg_score": 2292
   },
   {
    "slug": "tiere",
@@ -72,10 +72,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 3,
-   "avg_views": 1424,
+   "avg_views": 1427,
    "avg_likes": 29.3,
    "like_rate": 2.06,
-   "avg_score": 1874
+   "avg_score": 1877
   },
   {
    "slug": "motivation",
@@ -121,13 +121,13 @@
   "whatif": 1.1,
   "comedy": 1.35,
   "vergleich": 0.89,
-  "motivation": 0.79,
+  "motivation": 0.78,
   "nachricht": 1.2
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 2108 Aufrufe, 2.2 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 2113 Aufrufe, 2.19 % Likes).",
   "Schwächste Kategorie: 👻 Grusel (Ø 452 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2154 zu 1158 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2155 zu 1158 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -138,9 +138,9 @@
  "words_bad": [
   "remix",
   "jede",
-  "klassikers",
-  "scheibe",
   "eines",
+  "scheibe",
+  "klassikers",
   "spiegel"
  ],
  "top": [
@@ -158,11 +158,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2609,
+   "views": 2610,
    "likes": 57,
    "comments": 0,
    "shares": 0,
-   "score": 3464
+   "score": 3465
   },
   {
    "id": 77,
