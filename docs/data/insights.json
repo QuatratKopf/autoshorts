@@ -1,5 +1,5 @@
 {
- "updated": 1795939003.5655754,
+ "updated": 1795940794.407615,
  "enough": true,
  "counted": 52,
  "total": 54,
@@ -82,9 +82,9 @@
    "name": "🔥 Motivation",
    "n": 2,
    "avg_views": 1078,
-   "avg_likes": 36.0,
-   "like_rate": 3.34,
-   "avg_score": 1638
+   "avg_likes": 36.5,
+   "like_rate": 3.39,
+   "avg_score": 1646
   },
   {
    "slug": "musik",
@@ -121,7 +121,7 @@
   "whatif": 1.1,
   "comedy": 1.35,
   "vergleich": 0.89,
-  "motivation": 0.78,
+  "motivation": 0.79,
   "nachricht": 1.2
  },
  "advice": [
@@ -139,8 +139,8 @@
   "remix",
   "scheibe",
   "klassikers",
-  "jede",
   "eines",
+  "jede",
   "spiegel"
  ],
  "top": [
