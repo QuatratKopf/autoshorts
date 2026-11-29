@@ -1,5 +1,5 @@
 {
- "updated": 1795960056.8757553,
+ "updated": 1795961858.1374822,
  "enough": true,
  "counted": 53,
  "total": 55,
@@ -84,7 +84,7 @@
    "avg_views": 1092,
    "avg_likes": 31.7,
    "like_rate": 2.9,
-   "avg_score": 1581
+   "avg_score": 1580
   },
   {
    "slug": "musik",
@@ -139,10 +139,10 @@
   "spiegel",
   "remix",
   "dich",
-  "scheibe",
+  "klassikers",
   "jede",
-  "eines",
-  "klassikers"
+  "scheibe",
+  "eines"
  ],
  "top": [
   {
