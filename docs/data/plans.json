@@ -1,612 +1,4 @@
 {
- "2026-11-28 18:00": {
-  "category": "motivation",
-  "topic": "Dein größter Gegner schaut dich jeden Morgen im Spiegel an.",
-  "trend": null,
-  "script": {
-   "title": "Dein größter Gegner schaut dich jeden Morgen im Spiegel an",
-   "description": "Warum du täglich wertvolle Zeit verlierst und wie du deinen Fokus zurückholst.\nWas ist dein größter Zeitfresser im Alltag?",
-   "hashtags": [
-    "#shorts",
-    "#motivation",
-    "#fokus",
-    "#mindset",
-    "#erfolg",
-    "#tiktokgermany",
-    "#viral"
-   ],
-   "tags": [
-    "motivation deutsch",
-    "fokus halten",
-    "disziplin lernen",
-    "ausreden stoppen",
-    "handysucht besiegen",
-    "mindset deutsch",
-    "produktivität",
-    "spiegelbild"
-   ],
-   "thumbnail": {
-    "image": "",
-    "text": "BESIEGE DICH SELBST",
-    "place": "bathroom",
-    "time": "day",
-    "actor": "du",
-    "action": "point",
-    "emotion": "happy",
-    "props": []
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "schwarz",
-     "hat": "",
-     "hair": "curly",
-     "gender": "w",
-     "hair_color": "dunkelbraun",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Du bist nicht faul. Du bist einfach nur extrem abgelenkt.",
-     "see": "Du sitzt am Schreibtisch vor dem aufgeschlagenen Buch und schaust aufs Handy.",
-     "place": "office",
-     "time": "day",
-     "props": [
-      "book"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": "phone"
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Dein größter Gegner schaut dich jeden Morgen im Spiegel an.",
-     "see": "Du stehst morgens im Bad vor dem Spiegel, dein Spiegelbild schaut dich an.",
-     "place": "bathroom",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "tense",
-     "shot": "mirror",
-     "mirror": "day",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Es ist drei Uhr nachts. Warum scrollst du schon wieder stundenlang durch wertlose Clips?",
-     "see": "Du liegst nachts wach im Bett und scrollst am leuchtenden Handy.",
-     "place": "bedroom",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sleep",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": "phone"
-      }
-     ],
-     "mood": "tense",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Stunde um Stunde verschwindet einfach im digitalen Nichts.",
-     "see": "Du stehst im Wohnzimmer und starrst aufs Handy.",
-     "place": "livingroom",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": "phone"
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Jedes Mal, wenn es schwer wird, flüchtest du in schnelle Belohnung.",
-     "see": "Du stehst vom Schreibtisch auf und gehst mit dem Handy in der Hand weg.",
-     "place": "office",
-     "time": "day",
-     "props": [
-      "book"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "to": "offright",
-       "hold": "phone"
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Morgen fange ich an. Das ist deine gefährlichste Ausrede überhaupt.",
-     "see": "Du liegst am hellen Tag faul im Bett.",
-     "place": "bedroom",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sleep",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Du wartest auf Motivation. Aber Motivation kommt erst nach dem Handeln.",
-     "see": "Du stehst zögernd vor einer geschlossenen Tür im Flur.",
-     "place": "hallway",
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Du denkst, dir fehlt Talent. Falsch. Dir fehlt lediglich glasklarer Fokus.",
-     "see": "Du sitzt im Park und lässt traurig den Kopf hängen.",
-     "place": "park",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "sad",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Dein Gehirn passt sich jeden Tag an das an, was du tust.",
-     "see": "Dein Gehirn steht als kleine Figur neben dir und macht jede deiner Bewegungen nach.",
-     "place": "park",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": false
-      },
-      {
-       "id": "gehirn",
-       "kind": "brain",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false,
-       "small": true,
-       "hero": false
-      }
-     ],
-     "mood": "happy",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Also leg den Schalter um. Nicht morgen. Nicht nächste Woche. Jetzt.",
-     "see": "Du springst entschlossen auf.",
-     "place": "livingroom",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "happy",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Schritt eins: Mach den Schreibtisch leer. Nur eine einzige Aufgabe bleibt liegen.",
-     "see": "Du stehst am aufgeräumten Schreibtisch, darauf liegt nur noch ein Buch.",
-     "place": "office",
-     "time": "day",
-     "props": [
-      "book"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Schritt zwei: Fünf Minuten arbeiten ohne Ablenkung. Mehr verlangst du nicht von dir.",
-     "see": "Du sitzt am Schreibtisch und arbeitest konzentriert, das Handy ist weg.",
-     "place": "office",
-     "time": "day",
-     "props": [
-      "book"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Nach fünf Minuten bist du mittendrin. Und du willst gar nicht mehr aufhören.",
-     "see": "Du sitzt am Schreibtisch und arbeitest fröhlich weiter.",
-     "place": "office",
-     "time": "day",
-     "props": [
-      "laptop"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "happy",
-     "shot": "close",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Disziplin ist kein Schicksal, sondern eine Entscheidung, die du täglich triffst.",
-     "see": "Du stehst im Wohnzimmer und stemmst eine Hantel.",
-     "place": "livingroom",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": "hantel"
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Niemand kommt, um dich zu retten. Du musst es selbst tun.",
-     "see": "Du rennst kraftvoll durch die Straße.",
-     "place": "street",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "offleft",
-       "speaks": false,
-       "to": "offright"
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Der Schmerz der Disziplin wiegt Gramm. Der Schmerz der Reue wiegt Tonnen.",
-     "see": "Du stehst am Berg neben einer Waage, die zu einer Seite kippt.",
-     "place": "mountain",
-     "time": "day",
-     "props": [
-      "scale"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "",
-       "emote": "",
-       "pos": "left",
-       "speaks": false
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Entscheide dich heute für den Schmerz, der dich stark macht.",
-     "see": "Du stehst oben auf dem Berg und reißt jubelnd die Arme hoch.",
-     "place": "mountain",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "happy",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Erinnere dich daran: Der Mensch im Spiegel wartet auf deine Entscheidung.",
-     "see": "Du schaust im hellen Bad in den Spiegel, dein Spiegelbild lächelt.",
-     "place": "bathroom",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "happy",
-     "shot": "mirror",
-     "mirror": "clear",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    },
-    {
-     "text": "Speicher dir das für die harten Tage. Du bist nicht faul.",
-     "see": "Du stehst im hellen Bad und winkst lächelnd.",
-     "place": "bathroom",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "happy",
-     "shot": "wide",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "Plan (Prüfung)",
-  "remake": false,
-  "needs": [],
-  "title": "Dein größter Gegner schaut dich jeden Morgen im Spiegel an",
-  "created": 1795861328.120646
- },
  "2026-11-28 21:00": {
   "category": "nachricht",
   "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Smart-Home-Geräte im Haus auszuschalten – bis um drei Uhr nachts jedes Display im Wohnzimmer von alleine angeht und dein eigenes Gesicht aus der Zukunft zeigt.",
@@ -2728,5 +2120,773 @@
   "needs": [],
   "title": "Unsterbliche Qualle: Wie dieses Tier niemals stirbt",
   "created": 1795947542.3775444
+ },
+ "2026-11-29 21:00": {
+  "category": "whatif",
+  "topic": "Was wäre, wenn Videospiel-Geld plötzlich in der echten Welt akzeptiert würde?",
+  "trend": {
+   "title": "gta 6 taschen glitch",
+   "source": "Google Trends",
+   "news": [
+    {
+     "title": "GTA 6: Neuer Geld-Glitch macht Spieler in wenigen Minuten zu Millionären",
+     "url": "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Neuer-Geld-Glitch-Millionen-in-Minuten-1561366/",
+     "source": "PC Games Hardware"
+    },
+    {
+     "title": "GTA 6: 5.000 Dollar auf die Kralle – Ich habe in einem speziellen Kerker ordentlich abgeräumt",
+     "url": "https://www.gamestar.de/artikel/gta-6-5000-dollar-auf-die-kralle,3464048.html",
+     "source": "GameStar"
+    },
+    {
+     "title": "Rosa Flamingos in GTA 6: So findet ihr sie und die ersten bekannten Fundorte",
+     "url": "https://www.sortiraparis.com/de/was-zu-tun-in-paris/gaming/articles/359158-rosa-flamingos-in-gta-6-so-findest-du-sie-und-die-ersten-bekannten-fundorte",
+     "source": "Sortir à Paris"
+    }
+   ],
+   "summary": ""
+  },
+  "script": {
+   "title": "Was wäre wenn VIDEOSPIEL-GELD echt wäre?",
+   "description": "Was wäre, wenn GTA-Millionen plötzlich auf deinem echten Konto landen?\nErfahre, wie ein neuer Money-Glitch das gesamte Weltfinanzsystem zerstört.\nWürdest du dir sofort ein Haus kaufen oder alles sparen?",
+   "hashtags": [
+    "#shorts",
+    "#gaming",
+    "#gta6",
+    "#whatif",
+    "#wissen",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "gta 6 money glitch",
+    "gta 6 geld",
+    "was wäre wenn",
+    "videospiel geld echt",
+    "inflation erklärung",
+    "gaming fakten"
+   ],
+   "thumbnail": {
+    "image": "A character looking in absolute shock at a smartphone showing billions of dollars in a bank app, background with floating gold coins",
+    "text": "GELD GLITCH ECHT?",
+    "place": "livingroom",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "money"
+    ],
+    "weather": ""
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "lila",
+     "hat": "",
+     "hair": "short",
+     "hair_color": "schwarz",
+     "gender": "m",
+     "skin": "weiß"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein Mann starrt schockiert auf sein Handy, auf dem Milliarden verbucht werden.",
+     "text": "Videospiel-Geld ist ab heute in der echten Welt gültig.",
+     "image": "Character staring intensely at a glowing phone screen in shock",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Money-Glitch"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "livingroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein gigantischer Berg voller Scheine ploppt im Zimmer auf.",
+     "text": "Doch die Auswirkungen zerstören unser Finanzsystem schneller als gedacht.",
+     "image": "Massive pile of dollar bills appearing in the middle of a living room",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "echten Welt"
+     ],
+     "overlay": null,
+     "shot": "event",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "left",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "livingroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Grafik zeigt das Konto, das in Sekundenschnelle auf Millionen wächst.",
+     "text": "In den ersten Sekunden überweisen sich Millionen Spieler ihre Kontostände aufs Girokonto.",
+     "image": "Digital counter jumping rapidly into high numbers",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Millionen Spieler"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "KONTOSTAND",
+      "value": 5000000,
+      "unit": "€"
+     },
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "SEKUNDE 1",
+      "value": "+5 Mio.",
+      "label": "AUF DEM KONTO"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "livingroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Figur jubelt mit Geldstaplern in den Händen.",
+     "text": "Du kaufst dir sofort ein neues Auto und den besten Gaming-PC.",
+     "image": "Character dancing happily with stack of cash in hands",
+     "who": [
+      "du"
+     ],
+     "place": "garage",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Gaming-PC"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car",
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "dance",
+       "emotion": "happy",
+       "emote": "music",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Menschen stürmen einen Supermarkt und kaufen alles leer.",
+     "text": "Doch schon nach drei Tagen rennen alle Menschen gleichzeitig in die Läden.",
+     "image": "Crowd rushing into a store to buy everything off the shelves",
+     "who": [],
+     "place": "supermarkt",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "drei Tagen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "TAG 3"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "cart"
+     ],
+     "actors": [],
+     "crowd": "panic",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "supermarket",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Regal im Supermarkt ist komplett leer gefegt.",
+     "text": "Da plötzlich jeder Milliardär ist, will niemand mehr arbeiten gehen.",
+     "image": "Empty supermarket shelf with single item left",
+     "who": [
+      "du"
+     ],
+     "place": "supermarkt_empty",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "niemals arbeiten"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "shelf"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Schild zeigt den unbezahlbaren Preis für ein Brot.",
+     "text": "Supermärkte bleiben geschlossen und ein einziges Brot kostet eine Million Euro.",
+     "image": "Price tag showing astronomical cost for basic food item",
+     "who": [],
+     "place": "supermarket_empty",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "eine Million"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "INFLATION",
+      "color": "red"
+     },
+     "shot": "graphic",
+     "graphic": {
+      "type": "compare",
+      "left": "BROT GESTERN",
+      "right": "BROT HEUTE",
+      "value": "3 €",
+      "sub": "1 MIO. €"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "shelf"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik zeigt abstürzenden Finanzchart.",
+     "text": "Wenn die Geldmenge unendlich steigt, verliert Geld jeden Wert, doch wie trifft das die Versorgung?",
+     "image": "Stock chart crashing down rapidly into red zone",
+     "who": [],
+     "place": "bank",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Hyperinflation"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "chart",
+      "kicker": "GELDWERT",
+      "value": "0",
+      "label": "EUROS",
+      "dark": true
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Weltkarte mit ausgehenden Lichter-Netzen.",
+     "text": "Nach zwei Wochen kollabiert die Stromversorgung, weil Kraftwerke keine Arbeiter mehr haben.",
+     "image": "Map showing electric grid failing city by city",
+     "who": [],
+     "place": "powerplant",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "zwei Wochen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "STROM AUS"
+     },
+     "shot": "event",
+     "graphic": {
+      "type": "city",
+      "kicker": "GLOBALER BLACKOUT",
+      "text": "KEIN STROM MEHR",
+      "dark": true
+     },
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "generator"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur sitzt im Dunkeln mit einer kleinen Kerze.",
+     "text": "Du sitzt mit Milliarden auf dem Konto im Dunkeln und frierst.",
+     "image": "Character sitting in a dark room holding a single lit candle",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "im Dunkeln"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "time": "night",
+     "weather": "cold",
+     "props": [
+      "candle"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "candle"
+      }
+     ],
+     "crowd": "",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "livingroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Figur tauscht eine Dose Bohnen gegen eine andere Sache.",
+     "text": "Aber wie überleben die Menschen jetzt eigentlich?",
+     "image": "Two people trading a can of food on a dark street",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "überleben"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "cans"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Zwei Menschen tauschen Apfel gegen Batterien.",
+     "text": "Die Menschheit kehrt nach einem Monat zum reinen Tauschhandel zurück.",
+     "image": "People exchanging apples for batteries outdoor",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Tauschhandel"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "MONAT 1"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "cart"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "walk",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Dosenfutter steht groß als neue Währung im Mittelpunkt.",
+     "text": "Dosenessen und sauberes Wasser werden wertvoller als alle Scheine der Welt.",
+     "image": "Close up of food cans glowing like treasure",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Dosenessen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "NEUE WÄHRUNG",
+      "color": "green"
+     },
+     "shot": "insert",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "cans"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "livingroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Papiergeld-Haufen liegt verstreut als Müll auf der Straße.",
+     "text": "Du denkst, Gold wäre jetzt die rettende Lösung gewesen?",
+     "image": "Scattered money notes lying useless on the asphalt",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Gold"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "trash"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein schwerer Goldbarren wird abgelehnt.",
+     "text": "Falsch: Niemand gibt dir ein Stück Brot für Metall, das man nicht essen kann.",
+     "image": "Hand pushing away a gold bar in refusal",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "shake",
+     "highlight": [
+      "Falsch"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "FINTE"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "goldbars"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "angry",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "goldbars"
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Grafik vergleicht Rohstoffe mit Geld.",
+     "text": "Am Ende sind echte Werte immer nur das, was wirklich zum Überleben dient.",
+     "image": "Diagram comparing paper money vs water bottle value",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Echte Werte"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "versus",
+      "left": "PAPIERGELD",
+      "right": "WASSER",
+      "kicker": "WERT-VERGLEICH"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "livingroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Figur blickt verärgert auf den Spielbildschirm.",
+     "text": "Am Ende schalten die Entwickler die Server einfach komplett ab.",
+     "image": "Gaming console screen flashing error message and turning off",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Server"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "OFFLINE",
+      "color": "purple"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "angry",
+       "emote": "anger",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "livingroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Spielfigur steht wieder im Startbereich.",
+     "text": "Dein gesamtes Vermögen löst sich wieder in Luft auf.",
+     "image": "Pixelated character standing in a basic room",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Luft auf"
+     ],
+     "overlay": null,
+     "shot": "insert",
+     "graphic": {
+      "type": "game",
+      "sub": "0 €"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "tv"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "livingroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann sitzt wieder am Handy und entdeckt dieselbe Eilmeldung.",
+     "text": "Und plötzlich meldet das Netz den nächsten Treffer.",
+     "image": "Character looking at phone screen with a fresh notification popping up",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "nächsten Treffer"
+     ],
+     "overlay": {
+      "type": "phone",
+      "title": "NEUIGKEITEN",
+      "items": [
+       "Neuer Glitch entdeckt!"
+      ]
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "livingroom",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "TAG 1 · 12:00 UHR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "brot"
+  ],
+  "title": "Was wäre wenn VIDEOSPIEL-GELD echt wäre?",
+  "created": 1795965472.0685613
  }
 }
