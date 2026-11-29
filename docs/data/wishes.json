@@ -1001,18 +1001,22 @@
  },
  "lenkrad": {
   "n": 1,
-  "last": "Personal Trainer vs. Fahrlehrer: Wer verdient wirklich mehr?"
+  "last": "Personal Trainer vs. Fahrlehrer: Wer verdient wirklich mehr?",
+  "done": true
  },
  "armbanduhr": {
   "n": 1,
-  "last": "Personal Trainer vs. Fahrlehrer: Wer verdient wirklich mehr?"
+  "last": "Personal Trainer vs. Fahrlehrer: Wer verdient wirklich mehr?",
+  "done": true
  },
  "schalter": {
   "n": 1,
-  "last": "Dein größter Gegner schaut dich jeden Morgen im Spiegel an"
+  "last": "Dein größter Gegner schaut dich jeden Morgen im Spiegel an",
+  "done": true
  },
  "stecker": {
   "n": 1,
-  "last": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt"
+  "last": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
+  "done": true
  }
 }

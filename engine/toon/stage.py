@@ -1722,9 +1722,10 @@ def direct(scenes, times, topic="", style="", look=""):
         if ("ambulance" in kinds_now or "police" in kinds_now) and "car" in kinds_now and not _re0.search(r"\bautos?\b|autofahrer|\bstau", txt0):
             sc["props"] = [p for p in sc["props"] if not (isinstance(p, dict) and extras.PROP_ALIASES.get(str(p.get("type")).lower(), str(p.get("type")).lower()) == "car")]
         surprise_g = bool(_re0.search(SURPRISE_RE, txt0)) and len([a for a in acts if not a.get("kind")]) >= 2 and bool(extras.held_key("lib_geschenk"))
-        if (_re0.search(GIVE_RE + "|" + TAKE_RE, txt0) or surprise_g) and str(sc.get("shot") or "") not in ("insert", "event", "graphic"):   # „teilt sein Stück Kuchen“: jemand hält es in der Hand
+        unplug_g = bool(_re0.search(UNPLUG_RE, txt0)) and bool(extras.held_key("lib_stecker"))   # „Du ziehst die Stecker … heraus“: die Figur hält den gezogenen Stecker (Ausbau 29.11.2026)
+        if (_re0.search(GIVE_RE + "|" + TAKE_RE, txt0) or surprise_g or unplug_g) and str(sc.get("shot") or "") not in ("insert", "event", "graphic"):   # „teilt sein Stück Kuchen“: jemand hält es in der Hand
             things_g = [k for pat, k in _lib_props() + TEXT_PROPS if _re0.search(pat, txt0)]
-            thing_g = next((str(x) for x in things_g if extras.held_key(x).startswith("prop:")), "")
+            thing_g = "lib_stecker" if unplug_g else next((str(x) for x in things_g if extras.held_key(x).startswith("prop:")), "")
             humans_g = [a for a in acts if not a.get("kind")]
             if surprise_g and not thing_g:                # „Er überrascht dich mit etwas, das du vor Wochen erwähnt hast“: er hält ein Päckchen hin, statt nur zu zeigen (Video 191)
                 thing_g = "lib_geschenk"
@@ -5636,6 +5637,7 @@ def _topic_creature(scenes, topic):
 
 PARTY_RE = r"feier|\bparty|jubel|hurra|gewinn|gewonnen|\bsieg|glückwunsch|gratul|geburtstag|silvester|konfetti|geschafft|rekord|weltmeister|applaus"
 SURPRISE_RE = r"überrasch\w* (?:dich|mich|dir|sie|ihn|euch) (?:\w+ ){0,2}mit (?:etwas|was\b|einer kleinigkeit|einem kleinen)|mitbringsel|(?:bringt|schenkt) (?:dir|mir|ihr|ihm) (?:\w+ ){0,2}(?:etwas|eine kleinigkeit) mit"
+UNPLUG_RE = r"\bzieh\w*\b[^.!?]{0,40}\bstecker|\bstecker\w*\b[^.!?]{0,40}\b(?:zieh\w*|raus|heraus)\b"   # Stecker ziehen – nicht „nicht gezogen“ (Vergangenheit bleibt beim Ding)
 GIVE_RE = r"\bteil\w*\b|schenk|überreich|\breicht\b|\bgibt\b.{0,40}\b(ab|weiter|her)\b|bringt .{0,40}\bmit\b|bietet .{0,40}\ban\b|spendier"
 TAKE_RE = r"\bschnapp\w* dir\b|\bnimm dir\b|\bgreif (?:dir|zu|nach)\b|\bhol dir\b|\bisst\b|\bisse?t\b|\besse\b|bei(ß|ss)t|\bnasch|\bhältst\b|\bhält\b|\bnimmst\b|\bnimmt\b|\bgreifst\b|\bgreift\b|\bhebst\b|in der hand|\bträgst\b"
 LYING_RE = r"\b(liegst|liegt|liegen)\b.{0,40}\b(platt|flach|am boden|auf dem boden|auf der straße|auf dem asphalt|auf dem gehweg)\b"

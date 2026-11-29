@@ -2689,6 +2689,33 @@ def main():
             assert not shp[k_].get("auto") and library.clean(shp[k_]) and len(shp[k_]["shapes"]) >= 8, k_
     check("Barbershop und Friseursalon: Orte, Schere, Haarschneider, Rasiermesser, Föhn; Akku, Magazin (Ausbau 28.11.)", _ausbau2811)
 
+    def _ausbau2911():                                           # Ausbau 29.11.2026: Lenkrad, Armbanduhr, Lichtschalter, Stecker von Hand gezeichnet (Plan „Unbekannte Nummer … Smart-Home spinnt“: stecker)
+        import re
+        from .library import LIB
+        from .. import main
+        tp = stage._lib_props()
+        hit = lambda txt: [k_ for pat_, k_ in tp if re.search(pat_, txt)]  # noqa: E731
+        for txt_, k_ in (("du ziehst die stecker von fernseher, lautsprechern und der heizung heraus", "lib_stecker"), ("den letzten stecker nicht rechtzeitig gezogen", "lib_stecker"),
+                         ("der netzstecker hängt lose", "lib_stecker"), ("beide hände am lenkrad", "lib_lenkrad"), ("zwei lenkräder im fahrschulauto", "lib_lenkrad"),
+                         ("eine teure armbanduhr", "lib_armbanduhr"), ("drei armbanduhren", "lib_armbanduhr"), ("du drückst den lichtschalter", "lib_schalter"),
+                         ("ein schalter an der wand", "lib_schalter")):
+            assert k_ in hit(txt_), f"{txt_}: {hit(txt_)}"
+        for txt_ in ("es ist drei uhr nachts", "um welche uhrzeit", "die uhr tickt", "er will switchen", "im versteck", "der bankschalterraum", "lenkt ab"):
+            assert not [k_ for k_ in hit(txt_) if k_ in ("lib_armbanduhr", "lib_schalter", "lib_stecker", "lib_lenkrad")], f"zu weiter Alias: {txt_}: {hit(txt_)}"
+        for n_ in ("lenkrad", "armbanduhr", "schalter", "stecker"):
+            assert not LIB[n_].get("auto") and main.known_thing(n_), f"{n_}: von Hand gezeichnet und bekannt"
+            k_ = LIB[n_]["key"]
+            assert extras.prop_fit(k_), f"{k_} fehlt in der Bibliothek"
+            frame({"place": "street", "actors": [{"id": "du"}], "props": [{"type": k_}]})
+            frame({"shot": "insert", "props": [{"type": k_}]})
+        sd = stage.direct([{"text": "Du ziehst die Stecker von Fernseher, Lautsprechern und der Heizung heraus.", "place": "livingroom", "props": ["tv"], "actors": [{"id": "du", "action": "point"}]}],
+                          [(0, 5)], "Unbekannte Nummer schickt Countdown und Smart-Home spinnt", "nachricht", "")
+        ks = [stage._pkey(p_) for p_ in sd[0].get("props") or []] + [extras.held_key(str(a_.get("hold") or "")) for a_ in sd[0].get("actors") or []]
+        assert "prop:lib_stecker" in ks, f"Stecker ziehen: die Figur hält den Stecker in der Hand: {ks}"
+        assert not re.search(stage.UNPLUG_RE, "weil du den letzten stecker nicht rechtzeitig gezogen hast"), "„nicht gezogen“ ist kein Stecker-Ziehen"
+        frame(sd[0])
+    check("Ausbau 29.11.: Lenkrad, Armbanduhr, Lichtschalter, Stecker", _ausbau2911)
+
     def _ausbau2211():                                           # Ausbau 22.11.2026: Handy-Display, Kontrollraum, aufgeräumte Bibliothek
         import re
         from engine import main as _main

@@ -981,3 +981,15 @@ passten nicht zur Geschichte; Timer, Eilmeldungs-Karte und Puls-Grafik des Plans
   „fünfzehn Minuten“ gesprochen, Schluss mit dem Router, Beschreibung, Titelbild-Text).
 - Noch offen: Die Uhr in der Ecke (`script.hud`) wird nicht gegen Uhrzeiten in den Sätzen geprüft; „Display“ im Satz stellt weiter ein übergroßes
   Handy auf den Boden; „Stecker ziehen“ gibt es nicht als Handlung (die Figur zeigt nur auf das Gerät).
+
+## Ausbau 29.11.2026 (Plan „Unbekannte Nummer schickt Countdown und Smart-Home spinnt“: stecker; dazu die vorläufigen Zeichnungen lenkrad, armbanduhr, schalter)
+- Bibliothek von Hand neu gezeichnet statt der vorläufigen Fassung: `stecker` (weißer Schutzkontakt-Stecker schräg mit zwei Stiften, Knickschutz und Kabel am
+  Boden; auch Netzstecker, Stromstecker – ohne den englischen Alias „plug“), `lenkrad` (dunkler Kranz mit offener Mitte, drei Speichen, Nabe, Griffleder und
+  Mittelmarke, ohne Emblem; auch Lenkräder, Steuerrad), `armbanduhr` (Uhr mit Lederband, Schließe, Krone und Zeigern – ohne die Aliasse „uhr“ und „uhrzeit“:
+  „Es ist drei Uhr nachts“ stellte fünf Sekunden eine Armbanduhr ins Bild, Video 237; eine bloße „Uhr“ bleibt die eingebaute Wanduhr), `schalter`
+  (Lichtschalter: Wandplatte mit Wippe und Kontroll-Lämpchen; auch Lichtschalter, Kippschalter – ohne „switch“, das ist auch der Name einer Spielkonsole).
+- Regie (`stage.direct`, `UNPLUG_RE`): „Du ziehst die Stecker … heraus“, „zieh den Stecker“ → die Figur hält den gezogenen Stecker in der Hand (vorher zeigte
+  sie nur auf das Gerät; neben Fernseher und Lautsprecher war für den Stecker am Boden kein Platz). „… den Stecker nicht rechtzeitig gezogen“ zählt nicht.
+- Selbsttest: `_ausbau2911`.
+- Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. „Leg den Schalter um“ als Redewendung zeigt außerhalb der Motivationsreden
+  (`SPEECH_IDIOM_RE`) weiter den Lichtschalter; „am Schalter“ (Bank, Post) ebenso. Das Lenkrad liegt als Ding im Bild – eine Figur am Steuer gibt es nicht.
