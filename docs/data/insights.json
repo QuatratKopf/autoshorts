@@ -1,5 +1,5 @@
 {
- "updated": 1795931794.9340544,
+ "updated": 1795933595.3815894,
  "enough": true,
  "counted": 51,
  "total": 54,
@@ -55,9 +55,9 @@
    "name": "💡 Fakten",
    "n": 9,
    "avg_views": 1613,
-   "avg_likes": 43.6,
-   "like_rate": 2.7,
-   "avg_score": 2286
+   "avg_likes": 43.7,
+   "like_rate": 2.71,
+   "avg_score": 2288
   },
   {
    "slug": "tiere",
@@ -137,10 +137,10 @@
  ],
  "words_bad": [
   "remix",
-  "scheibe",
-  "klassikers",
-  "jede",
   "eines",
+  "jede",
+  "klassikers",
+  "scheibe",
   "spiegel"
  ],
  "top": [
