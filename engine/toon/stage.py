@@ -6430,6 +6430,7 @@ DRIVE_DO_RE = r"schulungsauto|fahrschulauto|fahrschulwagen|fahrschüler|fahrstun
 DRIVE_BRAKE_RE = r"in die eisen|vollbremsung|\bbrems|notbrems|schreit|panisch|abgewürgt|würgt"
 JOB_WORDS = {"pilot": r"\bpilot(?:en|in|innen)?\b|\bco-?pilot|kapitän|cockpit", "fahrlehrer": r"fahrlehrer|fahrschul"}
 JOB_BOTH_RE = r"\bbeiden?\b|wer von|zu wem|\bduell\b|\bpunkt\b|\brunde\b|\bwer\b.{0,40}\?"
+JOB_ELSEWHERE_RE = r"fliegerarzt|\barzt\b|ärztin|tauglichkeit|\bhotels?\b|hotelzimmer"       # der Satz spielt beim Arzt oder im Hotel: kein Einschub auf Flugzeug oder Geld
 JOB_INSIDE = ("bedroom", "kitchen", "bathroom", "restaurant", "supermarket", "hospital", "classroom", "highsky", "cockpit")
 
 
@@ -6502,7 +6503,7 @@ def _job_story(scenes, topic=""):
                 sc["overlay"] = {"type": "counter", "label": str(g.get("kicker") or ("" if euro else g.get("label")) or "IM MONAT")[:16], "value": int(digits), "unit": "EURO" if euro else ""}
                 sc["graphic"], sc["shot"] = None, "wide"
         pk_ = lambda q: extras.PROP_ALIASES.get(str(q.get("type") if isinstance(q, dict) else q).lower(), str(q.get("type") if isinstance(q, dict) else q).lower())   # noqa: E731
-        if sc.get("shot") == "insert" and len(named) == 1 and all(pk_(q) == "money" for q in sc.get("props") or []):
+        if sc.get("shot") == "insert" and len(named) == 1 and (_re.search(JOB_ELSEWHERE_RE, low) or all(pk_(q) == "money" or not _said_prop(pk_(q), low) for q in sc.get("props") or [])):   # auch ein Ding, von dem der Satz nicht spricht (Video 260: Flugzeug vor braunem Grund bei „muss jedes Jahr zum Fliegerarzt“)
             sc["shot"] = "wide"                           # fünf Sekunden nur ein Geldstapel (Video 259): die Person an ihrem Arbeitsplatz, die Zahl steht als Einblendung darüber
         if sc.get("shot") in ("graphic", "insert", "mirror") or isinstance(backdrop(sc), dict):
             continue

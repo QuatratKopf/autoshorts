@@ -228,7 +228,7 @@ def _jobs():
             {"text": T2[2][0], "place": "office", "actors": [], "props": [{"type": "money"}], "crowd": "walk"},
             {"text": T2[3][0], "place": "cockpit", "shot": "graphic", "actors": [{"id": "max", "action": "talk"}], "graphic": {"type": "number", "value": "10.000", "label": "EURO"}},
             {"text": T2[4][0], "place": "controlroom", "actors": [{"id": "max", "action": "sit", "speaks": True}]},
-            {"text": T2[5][0], "place": "controlroom", "actors": [{"id": "max", "action": "sit", "speaks": True}]},
+            {"text": T2[5][0], "place": "hospital", "shot": "insert", "actors": [{"id": "max", "action": "talk", "speaks": True}], "props": [{"type": "plane"}]},
             {"text": T2[6][0], "place": "classroom", "shot": "insert", "actors": [{"id": "max", "action": "talk"}], "props": [{"type": "money"}], "overlay": {"type": "counter", "label": "LIZENZ", "value": 100000, "unit": "€"}},
             {"text": T2[7][0], "place": "office", "actors": [{"id": "du", "action": "talk", "speaks": True}]}]
     s2 = stage.direct(raw2, [(k * 4.0, k * 4.0 + 4.0) for k in range(len(raw2))], "Fahrlehrer gegen Pilot: Wer verdient mehr?", "vergleich")

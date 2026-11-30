@@ -1150,3 +1150,7 @@ Im Drehbuch: 50 Euro je Doppelstunde, „zahlt für seinen Schein fast gar nicht
   nennt der Satz beide oder ist er Runden-Ankündigung bzw. Frage (`JOB_BOTH_RE`), stehen beide nebeneinander auf der Straße (`both`), die Runde als Karte darüber.
   Pilot: Hotel → Hotelzimmer bei Nacht, er schläft; Fliegerarzt/Tauglichkeit → beim Arzt (`hospital`) in Uniform. Geldstapel-Einschub mit genannter Person → Szene.
   Der schnelle Zoom mit einem unscharfen Zwischenbild zwischen zwei Szenen ist der gewollte Übergang `zoomin` (`render.TOON_TRANSITIONS`), kein Fehler.
+- Nach Video 260 (dritter Neubau, veröffentlicht): „Zudem muss Max jedes Jahr zum Fliegerarzt“ zeigte 4,5 Sekunden ein Flugzeug vor braunem Grund (Einschub des
+  Drehbuchs mit `plane`). Ein Einschub auf ein Ding, von dem der Satz nicht spricht, wird in `_job_story` zur Szene mit der genannten Person (hier: beim Arzt).
+  Offen: Karten der Text-KI über dem Fahrschulwagen können das Dachschild berühren; eine Karte („12 MONATE“) bleibt den ganzen Satz stehen, auch wenn er
+  danach die Kosten nennt.
