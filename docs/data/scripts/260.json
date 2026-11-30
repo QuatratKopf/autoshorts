@@ -1,0 +1,554 @@
+{
+ "title": "Fahrlehrer gegen Pilot: Wer verdient mehr?",
+ "scenes": [
+  {
+   "text": "Fahrlehrer Ben gegen Pilot Max im großen Gehalts-Duell.",
+   "see": "Fahrlehrer Ben und Pilot Max stehen sich im Duell gegenüber.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ben",
+     "pos": 330,
+     "action": "talk",
+     "emotion": "happy",
+     "speaks": true,
+     "facing": "right"
+    },
+    {
+     "id": "max",
+     "pos": 750,
+     "action": "idle",
+     "emotion": "happy",
+     "speaks": false,
+     "facing": "left",
+     "_outfit": "pilot"
+    }
+   ],
+   "shot": "wide",
+   "mood": "calm",
+   "graphic": {
+    "type": "versus",
+    "kicker": "DUELL",
+    "left": "BEN",
+    "right": "MAX",
+    "dark": false
+   }
+  },
+  {
+   "text": "Runde eins. Beim Gehalt gibt es einen riesigen Unterschied zwischen den beiden.",
+   "see": "Runde eins kündigt sich an.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ben",
+     "pos": 330,
+     "action": "talk",
+     "emotion": "happy",
+     "speaks": true,
+     "facing": "right"
+    },
+    {
+     "id": "max",
+     "pos": 750,
+     "action": "idle",
+     "emotion": "happy",
+     "speaks": false,
+     "facing": "left",
+     "_outfit": "pilot"
+    }
+   ],
+   "shot": "wide",
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "RUNDE 1 · GEHALT"
+   }
+  },
+  {
+   "text": "Ein angestellter Fahrlehrer verdient in Deutschland im Mittel rund dreitausendzweihundert Euro brutto im Monat.",
+   "see": "Fahrlehrer Ben sitzt im Schulungsauto.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "schoolcar_parked",
+     "pos": 720
+    }
+   ],
+   "actors": [
+    {
+     "id": "ben",
+     "action": "walk",
+     "pos": "offleft",
+     "to": 250,
+     "emotion": "",
+     "facing": "right"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "BRUTTO MONAT",
+    "value": 3200,
+    "unit": "EUR"
+   }
+  },
+  {
+   "text": "Ein Pilot verdient im Mittel rund zehntausend Euro brutto, während Co-Piloten zum Einstieg etwa viertausendfünfhundert Euro bekommen.",
+   "see": "Pilot Max sitzt im Cockpit eines Flugzeugs.",
+   "place": "cockpit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "max",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_outfit": "pilot"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "PILOT BRUTTO",
+    "value": 10000,
+    "unit": "EUR"
+   }
+  },
+  {
+   "text": "Damit geht die erste Runde klar an Max.",
+   "see": "Der Punktestand nach Runde eins.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "score",
+    "kicker": "RUNDE 1",
+    "value": "0:1",
+    "left": "BEN",
+    "right": "MAX",
+    "dark": false
+   }
+  },
+  {
+   "text": "Runde zwei. Wie sieht es mit der Ausbildung aus?",
+   "see": "Runde zwei kündigt sich an.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ben",
+     "pos": 330,
+     "action": "talk",
+     "emotion": "happy",
+     "speaks": true,
+     "facing": "right"
+    },
+    {
+     "id": "max",
+     "pos": 750,
+     "action": "idle",
+     "emotion": "happy",
+     "speaks": false,
+     "facing": "left",
+     "_outfit": "pilot"
+    }
+   ],
+   "shot": "wide",
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "RUNDE 2 · AUSBILDUNG"
+   }
+  },
+  {
+   "text": "Die Fahrlehrerausbildung dauert etwa zwölf Monate und kostet rund achttausend Euro.",
+   "see": "Fahrlehrer Ben lernt in der Fahrschule.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "schoolcar_parked",
+     "pos": 720
+    }
+   ],
+   "actors": [
+    {
+     "id": "ben",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 250
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "12 MONATE"
+   }
+  },
+  {
+   "text": "Die Pilotenausbildung dauert etwa zwei Jahre und kostet bis zu einhunderttausend Euro.",
+   "see": "Pilot Max lernt in der Flugschule.",
+   "place": "cockpit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "max",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_outfit": "pilot"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "100.000 EUR"
+   }
+  },
+  {
+   "text": "Gehalt gibt es währenddessen bei beiden nicht.",
+   "see": "Geldkarte zeigt fehlendes Gehalt während der Ausbildung.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "schoolcar_parked",
+     "pos": 720
+    }
+   ],
+   "actors": [
+    {
+     "id": "ben",
+     "action": "talk",
+     "emotion": "",
+     "pos": 250,
+     "speaks": true,
+     "facing": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Das gleicht den Punktestand wieder aus.",
+   "see": "Der Punktestand gleicht sich wieder aus.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "score",
+    "kicker": "RUNDE 2",
+    "value": "1:1",
+    "left": "BEN",
+    "right": "MAX",
+    "dark": false
+   }
+  },
+  {
+   "text": "Runde drei. Wer hat den stressigeren Alltag?",
+   "see": "Runde drei kündigt sich an.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ben",
+     "pos": 330,
+     "action": "talk",
+     "emotion": "happy",
+     "speaks": true,
+     "facing": "right"
+    },
+    {
+     "id": "max",
+     "pos": 750,
+     "action": "idle",
+     "emotion": "happy",
+     "speaks": false,
+     "facing": "left",
+     "_outfit": "pilot"
+    }
+   ],
+   "shot": "wide",
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "RUNDE 3 · ALLTAG"
+   }
+  },
+  {
+   "text": "Fahrlehrer Ben sitzt den ganzen Tag im Schulungsauto neben nervösen Fahrschülern.",
+   "see": "Fahrlehrer Ben sitzt im Auto neben einem Fahrschüler.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "schoolcar",
+     "pos": 560
+    }
+   ],
+   "actors": [
+    {
+     "id": "_schueler",
+     "look": {
+      "shirt": "gelb",
+      "hair_color": "braun",
+      "gender": "m",
+      "hair": ""
+     },
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "speaks": false,
+     "pos": 324,
+     "facing": "left",
+     "_incar": -236
+    },
+    {
+     "id": "ben",
+     "action": "talk",
+     "emotion": "happy",
+     "speaks": true,
+     "pos": 476,
+     "hold": "",
+     "facing": "left",
+     "emote": "",
+     "_incar": -84
+    }
+   ],
+   "shot": "wide",
+   "mood": "tense"
+  },
+  {
+   "text": "Er muss mit seinem eigenen Bremspedal ständig in die Eisen gehen, oft auch abends und samstags.",
+   "see": "Ben tritt voll auf das Bremspedal.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "schoolcar_brake",
+     "pos": 560
+    }
+   ],
+   "actors": [
+    {
+     "id": "_schueler",
+     "look": {
+      "shirt": "gelb",
+      "hair_color": "braun",
+      "gender": "w",
+      "hair": "ponytail"
+     },
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "speaks": false,
+     "pos": 324,
+     "facing": "left",
+     "_incar": -236
+    },
+    {
+     "id": "ben",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "left",
+     "say": "",
+     "pos": 476,
+     "_incar": -84
+    }
+   ],
+   "shot": "wide",
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "SAMSTAGS ARBEIT"
+   }
+  },
+  {
+   "text": "Pilot Max sitzt im Cockpit, trinkt Kaffee und kämpft mit dem Jetlag.",
+   "see": "Pilot Max sitzt im Cockpit und trinkt Kaffee.",
+   "place": "cockpit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "max",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "cup",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_outfit": "pilot"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Er schläft oft im Hotel statt zu Hause.",
+   "see": "Max schläft im Hotelzimmer.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "max",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Zudem muss Max jedes Jahr zum Fliegerarzt, ohne Tauglichkeit ist der Job sofort weg.",
+   "see": "Max beim Fliegerarzt zur Untersuchung.",
+   "place": "hospital",
+   "time": "day",
+   "props": [
+    {
+     "type": "plane",
+     "count": 5
+    }
+   ],
+   "actors": [
+    {
+     "id": "max",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "tense"
+  },
+  {
+   "text": "Das entscheidet das Duell am Ende.",
+   "see": "Das Duell entscheidet sich im Finale.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "score",
+    "kicker": "FINALE",
+    "value": "1:2",
+    "left": "BEN",
+    "right": "MAX",
+    "dark": false
+   }
+  },
+  {
+   "text": "Pilot Max verdient etwa dreimal so viel, dafür schläft Fahrlehrer Ben jede Nacht im eigenen Bett.",
+   "see": "Max verdient mehr, aber Ben schläft zu Hause im Bett.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "ben",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Zu wem ins Cockpit oder ins Fahrschulauto würdest du dich setzen?",
+   "see": "Frage an den Zuschauer am Ende.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "schoolcar",
+     "pos": 560
+    }
+   ],
+   "actors": [
+    {
+     "id": "_schueler",
+     "look": {
+      "shirt": "gelb",
+      "hair_color": "braun",
+      "gender": "m",
+      "hair": ""
+     },
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "speaks": false,
+     "pos": 324,
+     "facing": "left",
+     "_incar": -236
+    },
+    {
+     "id": "ben",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "left",
+     "say": "",
+     "pos": 476,
+     "_incar": -84
+    }
+   ],
+   "shot": "wide",
+   "mood": "calm",
+   "overlay": {
+    "type": "choice",
+    "a": "Fahrlehrer Ben",
+    "b": "Pilot Max"
+   }
+  }
+ ]
+}
