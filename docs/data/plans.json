@@ -1,603 +1,4 @@
 {
- "2026-11-29 18:00": {
-  "category": "tiere",
-  "topic": "Der Unsterbliche Quallen-Trick: Wie die Turritopsis dohrnii ihr Alter einfach auf Null zurücksetzt, wenn sie stirbt",
-  "trend": null,
-  "script": {
-   "title": "Unsterbliche Qualle: Wie dieses Tier niemals stirbt",
-   "description": "Dieses Tier setzt sein Alter einfach auf Null zurück!\nWie die Turritopsis dohrnii dem Tod entkommt und was wir von ihr lernen können.\nWürdest du auch gerne ewig leben?",
-   "hashtags": [
-    "#shorts",
-    "#tierfakten",
-    "#biologie",
-    "#wissen",
-    "#qualle",
-    "#science",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "unsterbliche qualle",
-    "turritopsis dohrnii",
-    "ewiges leben",
-    "tierwelt",
-    "biologie fakten",
-    "wissenschaft einfach erklärt",
-    "tiere superkräfte",
-    "meeresbiologie"
-   ],
-   "thumbnail": {
-    "place": "underwater",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "jelly"
-    ],
-    "weather": "",
-    "image": "Close-up of a glowing translucent jellyfish in deep blue water, surrounded by dramatic light, side profile showing glowing core, cartoon style",
-    "text": "NIE MEHR STERBEN?"
-   },
-   "wishes": [
-    "polyp"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hair": "curly",
-     "hair_color": "braun",
-     "gender": "m",
-     "skin": "weiß"
-    },
-    "qualle": {
-     "kind": "jelly",
-     "speaks": true
-    }
-   },
-   "scenes": [
-    {
-     "see": "Drei Tier-Superkräfte werden im Labor auf einer Infotafel gezeigt.",
-     "text": "Drei Tier-Superkräfte, die eigentlich völlig unmöglich sind.",
-     "image": "A small translucent jellyfish floating gracefully in dark blue ocean water, central view",
-     "who": [
-      "qualle"
-     ],
-     "place": "lab",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Tier-Superkräfte"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "TOP 3 SUPERKRÄFTE"
-     },
-     "time": "day",
-     "props": [
-      "display"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Modern scientific laboratory with blue digital screens and microscope",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein magischer Vorhang bricht durch das Gesetz des Todes.",
-     "text": "Und die letzte hebt das Gesetz des Todes einfach auf.",
-     "image": "Jellyfish glowing brightly from its core in deep water, pulsing light effects",
-     "who": [
-      "qualle"
-     ],
-     "place": "space",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Gesetz des Todes"
-     ],
-     "overlay": null,
-     "time": "night",
-     "props": [
-      "earth"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer eins: Der Waldfrosch friert im Winter komplett ein und taut im Frühling wieder auf.",
-     "image": "A brown frog sitting in a snow-covered forest with icy frost visible on its body",
-     "who": [],
-     "place": "snow",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Waldfrosch"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "-20 °C ÜBERLEBT"
-     },
-     "see": "Ein Waldfrosch friert im winterlichen Schnee komplett ein.",
-     "time": "day",
-     "weather": "cold",
-     "props": [
-      "woodfrog"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sein Herz stoppt für Monate, aber seine Zellen schützen sich mit reinem Traubenzucker.",
-     "image": "Graphic animation of a frog cell absorbing sugar particles, floating in ice",
-     "who": [],
-     "place": "snow",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Traubenzucker"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "HERZSCHLAG",
-      "value": 0,
-      "unit": "BPM"
-     },
-     "see": "Der Frosch zeigt im Eis sein Herz mit Traubenzucker.",
-     "time": "day",
-     "weather": "cold",
-     "props": [
-      "woodfrog",
-      "herz"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer zwei: Das Bärtierchen überlebt im eisigen Weltall ohne Luft und Nahrung.",
-     "image": "A tiny micro-animal floating in outer space against a backdrop of distant stars",
-     "who": [],
-     "place": "space",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "Bärtierchen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "VAKUUM FEST"
-     },
-     "see": "Ein Bärtierchen überlebt im eisigen Weltall.",
-     "time": "night",
-     "props": [
-      "tardigrade"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Es trocknet einfach aus, wartet zehn Jahre und erwacht bei Wasser sofort wieder.",
-     "image": "Microscope view of a tiny dried organism reviving upon contact with a water drop",
-     "who": [],
-     "place": "forest",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "zehn Jahre"
-     ],
-     "overlay": {
-      "type": "calendar",
-      "kicker": "SCHLAFZEIT",
-      "value": "10",
-      "label": "JAHRE"
-     },
-     "see": "Das Bärtierchen trocknet im Moos aus und wartet jahrelang.",
-     "time": "day",
-     "props": [
-      "tardigrade",
-      "kalender"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber das ist gar nichts gegen die kleine Qualle Turritopsis dohrnii.",
-     "image": "A tiny translucent jellyfish swimming up close to the camera in ocean water",
-     "who": [
-      "qualle"
-     ],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Turritopsis dohrnii"
-     ],
-     "overlay": null,
-     "see": "Eine kleine Qualle schwebt im blauen Ozean.",
-     "time": "day",
-     "props": [
-      "jelly"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, jedes Lebewesen wird alt, schwach und stirbt irgendwann.",
-     "image": "The main character looking thoughtful and slightly sad at a desk with an old clock",
-     "who": [
-      "du"
-     ],
-     "place": "beach",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "alt und schwach"
-     ],
-     "overlay": null,
-     "see": "Du stehst nachdenklich am Strand und blickst aufs Wasser.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "sad",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Falsch: Wenn diese Qualle alt, krank oder verletzt ist, stirbt sie nicht.",
-     "image": "The jellyfish sinks slowly toward the ocean floor, glowing faintly",
-     "who": [
-      "qualle"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "stirbt sie nicht"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "FALSCH",
-      "color": "red"
-     },
-     "see": "Die alte Qualle sinkt erschöpft und verletzt im Meer nach unten.",
-     "time": "day",
-     "props": [
-      "jelly"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie zieht einfach ihre Tentakeln ein und sinkt auf den Meeresboden.",
-     "image": "The jellyfish pulling its tentacles inward into a compact round ball shape on the seabed",
-     "who": [
-      "qualle"
-     ],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Tentakeln ein"
-     ],
-     "overlay": null,
-     "see": "Die Qualle zieht ihre Tentakeln ein und sinkt auf den Meeresboden.",
-     "time": "night",
-     "props": [
-      "jelly"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dort verwandelt sie all ihre ausgewachsenen Zellen wieder in frische Stammzellen zurück.",
-     "image": "Close-up animation of colorful cells transforming into simple young stem cells",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Stammzellen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "CELL RESET"
-     },
-     "see": "Auf dem Meeresboden verwandeln sich Zellen in frische Stammzellen.",
-     "time": "night",
-     "props": [
-      "jelly",
-      "synapse"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Diesen Prozess nennen Forscher in der Biologie Transdifferenzierung.",
-     "image": "A scientist in a lab coat pointing at a digital glowing diagram of cell transformation",
-     "who": [],
-     "place": "lab",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Transdifferenzierung"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "FACHBEGRIFF",
-      "text": "Transdifferenzierung"
-     },
-     "see": "Im Labor zeigt eine Schautafel den Prozess der Transdifferenzierung.",
-     "time": "day",
-     "props": [
-      "display"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Modern scientific laboratory with blue digital screens and microscope",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aus der alten Qualle entsteht so am Boden ein winziger neuer Polyp.",
-     "image": "A tiny plant-like polyp structure growing out of a small blob on the ocean floor",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "neuer Polyp"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NEUSTART"
-     },
-     "see": "Aus der alten Qualle entsteht am Boden ein winziger Polyp.",
-     "time": "day",
-     "props": [
-      "polyp"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aus diesem Polypen wachsen kurze Zeit später Hunderte genaue Kopien von ihr heraus.",
-     "image": "Multiple miniature jellies detaching from the polyp and swimming upward",
-     "who": [],
-     "place": "underwater",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "genaue Kopien"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "NEUE QUALLE",
-      "value": 100,
-      "unit": "STÜCK"
-     },
-     "see": "Aus dem Polypen wachsen kurze Zeit später Hunderte genaue Kopien heraus.",
-     "time": "day",
-     "props": [
-      "polyp",
-      "jelly"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das ist genau so, als würdest du als Greis einfach wieder ein Baby werden.",
-     "image": "The main character as an old man suddenly shrinking into a baby sitting on the floor",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "pop",
-     "highlight": [
-      "wieder ein Baby"
-     ],
-     "overlay": null,
-     "see": "Du wirst im Zimmer plötzlich wieder ein winziges Baby.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Theoretisch kann die Qualle diesen Trick unendlich oft wiederholen.",
-     "image": "An infinite loop graphic of a jellyfish turning into a polyp and growing back into a jellyfish",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "unendlich oft"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "EWIGE SCHLEIFE"
-     },
-     "see": "Eine Qualle wiederholt den Trick unendlich oft im Kreis.",
-     "time": "day",
-     "props": [
-      "jelly"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Praktisch wird sie vorher meistens von Fischen gefressen.",
-     "image": "A larger fish swimming by and eating a small jellyfish in one bite",
-     "who": [],
-     "place": "underwater",
-     "camera": "pan_right",
-     "sfx": "boom",
-     "highlight": [
-      "gefressen"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEFRESSEN",
-      "color": "orange"
-     },
-     "see": "Ein großer Fisch schnappt im Ozean nach der kleinen Qualle.",
-     "time": "day",
-     "props": [
-      "jelly"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber solange sie niemand frisst, besiegt sie den Tod für immer.",
-     "image": "The glowing jellyfish swimming heroically upward into bright light",
-     "who": [
-      "qualle"
-     ],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "besiegt den Tod"
-     ],
-     "overlay": null,
-     "see": "Eine unsterbliche Qualle gleitet friedlich durch das tiefe blaue Meer.",
-     "time": "day",
-     "props": [
-      "jelly"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "Deep blue ocean with tiny glowing particles and dark water background",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Unsterbliche Qualle: Wie dieses Tier niemals stirbt",
-  "created": 1795947542.3775444
- },
  "2026-11-29 21:00": {
   "category": "whatif",
   "topic": "Was wäre, wenn Videospiel-Geld plötzlich in der echten Welt akzeptiert würde?",
@@ -2997,5 +2398,842 @@
   ],
   "title": "Der Honigdachs: Warum das furchtloseste Tier der Welt unsterblich wirkt",
   "created": 1796034006.5758493
+ },
+ "2026-11-30 21:00": {
+  "category": "vergleich",
+  "topic": "Fahrlehrer gegen Pilot – wer verdient mehr?",
+  "trend": null,
+  "script": {
+   "title": "Fahrlehrer gegen Pilot – wer verdient mehr?",
+   "description": "Fahrlehrer oder Pilot – wer hat am Ende des Monats mehr auf dem Konto?\nHier siehst du die Einnahmen, Fixkosten und die harte Realität im Beruf.\nZu wem würdest du ins Cockpit steigen?",
+   "hashtags": [
+    "#shorts",
+    "#pilot",
+    "#fahrschule",
+    "#gehalt",
+    "#vergleich",
+    "#beruf",
+    "#geld",
+    "#fyp"
+   ],
+   "tags": [
+    "fahrlehrer",
+    "pilot",
+    "gehalt vergleich",
+    "wer verdient mehr",
+    "berufe",
+    "einnahmen",
+    "kosten",
+    "stundenlohn",
+    "ausbildung",
+    "karriere"
+   ],
+   "thumbnail": {
+    "place": "street",
+    "time": "day",
+    "actor": "ben",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "car"
+    ],
+    "weather": "",
+    "image": "Close up of a surprised pilot in a cockpit and a driving instructor in a car, split screen, high contrast, studio lighting",
+    "text": "WER GEWINNT"
+   },
+   "wishes": [
+    "steuererklärung",
+    "armbanduhr"
+   ],
+   "toon": true,
+   "cast": {
+    "ben": {
+     "shirt": "blau",
+     "hat": "cap",
+     "hair": "",
+     "hair_color": "braun",
+     "skin": "hell",
+     "gender": "m"
+    },
+    "max": {
+     "shirt": "weiss",
+     "hat": "",
+     "hair": "",
+     "hair_color": "schwarz",
+     "skin": "hell",
+     "gender": "m"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Fahrlehrer gegen Pilot: Wer verdient wirklich mehr Geld?",
+     "image": "Fahrlehrer gegen Pilot: Wer verdient wirklich mehr Geld?",
+     "who": [
+      "ben",
+      "max"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Fahrlehrer Ben",
+      "Pilot Max"
+     ],
+     "overlay": {
+      "type": "versus",
+      "left": "FAHRLEHRER",
+      "right": "PILOT",
+      "kicker": "DUELL"
+     },
+     "see": "Ein Duell-Bild zeigt Fahrlehrer gegen Pilot.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "versus",
+      "left": "FAHRLEHRER",
+      "right": "PILOT",
+      "kicker": "DUELL"
+     },
+     "who_desc": "; ",
+     "place_desc": "City street with cars and buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Runde eins. Fahrlehrer Ben nimmt pro Doppelstunde stolze fünfzig Euro ein.",
+     "image": "Runde eins. Fahrlehrer Ben nimmt pro Doppelstunde stolze fünfzig Euro ein.",
+     "who": [
+      "ben"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "fünfzig Euro"
+     ],
+     "overlay": {
+      "type": "round",
+      "kicker": "RUNDE 1",
+      "text": "HONORAR"
+     },
+     "see": "Fahrlehrer Ben sitzt im Auto und nimmt Geld entgegen.",
+     "time": "day",
+     "props": [
+      "car",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "ben",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "City street with cars and buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Angenommen acht Fahrten am Tag, sind das brutto vierhundert Euro täglich.",
+     "image": "Angenommen acht Fahrten am Tag, sind das brutto vierhundert Euro täglich.",
+     "who": [
+      "ben"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "vierhundert Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "TAGESUMSATZ",
+      "value": 400,
+      "unit": "EURO",
+      "sub": "brutto"
+     },
+     "see": "Eine Grafik zeigt das tägliche Bruttoeinkommen.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "ben",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "graphic": {
+      "type": "number",
+      "kicker": "TÄGLICH",
+      "value": "400 €",
+      "label": "BRUTTO"
+     },
+     "who_desc": "",
+     "place_desc": "City street with cars and buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber bleiben nach allen Abzügen wirklich nur zweitausend Euro netto im Monat übrig?",
+     "image": "Aber bleiben nach allen Abzügen wirklich nur zweitausend Euro netto im Monat übrig?",
+     "who": [
+      "ben"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zweitausend Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "2000 € NETTO"
+     },
+     "see": "Eine Karte zeigt das monatliche Nettoergebnis.",
+     "time": "day",
+     "props": [
+      "car",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "ben",
+       "action": "shocked",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "graphic": {
+      "type": "number",
+      "kicker": "MONAT",
+      "value": "2.000 €",
+      "label": "NETTO"
+     },
+     "who_desc": "",
+     "place_desc": "City street with cars and buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dazu schreit dauernd jemand panisch, wenn Ben in die Eisen gehen muss.",
+     "image": "Dazu schreit dauernd jemand panisch, wenn Ben in die Eisen gehen muss.",
+     "who": [
+      "ben"
+     ],
+     "place": "street",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "in die Eisen"
+     ],
+     "overlay": null,
+     "see": "Fahrlehrer Ben tritt panisch auf die Bremse, während ein Fahrschüler schreit.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "ben",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "City street with cars and buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Runde zwei. Pilot Max fliegt große Maschinen und kassiert pro Flugauftrag richtig ab.",
+     "image": "Runde zwei. Pilot Max fliegt große Maschinen und kassiert pro Flugauftrag richtig ab.",
+     "who": [
+      "max"
+     ],
+     "place": "headquarters",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Pilot Max"
+     ],
+     "overlay": {
+      "type": "round",
+      "kicker": "RUNDE 2",
+      "text": "GEHALT"
+     },
+     "see": "Pilot Max steht vor einer großen Maschine.",
+     "time": "day",
+     "props": [
+      "plane"
+     ],
+     "actors": [
+      {
+       "id": "max",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sein monatlicher Bruttoumsatz liegt bei saftigen zehntausend Euro auf dem Papier.",
+     "image": "Sein monatlicher Bruttoumsatz liegt bei saftigen zehntausend Euro auf dem Papier.",
+     "who": [
+      "max"
+     ],
+     "place": "controlroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "zehntausend Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "BRUTTO",
+      "value": 10000,
+      "unit": "EURO",
+      "sub": "monatlich"
+     },
+     "see": "Eine Grafik zeigt den monatlichen Bruttoumsatz des Piloten.",
+     "time": "day",
+     "props": [
+      "plane"
+     ],
+     "actors": [
+      {
+       "id": "max",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "graphic": {
+      "type": "number",
+      "kicker": "MONAT",
+      "value": "10.000 €",
+      "label": "BRUTTO"
+     },
+     "who_desc": "",
+     "place_desc": "Cockpit simulator room with monitors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach extremen Abgaben und teuren Lizenzen bleiben ihm noch etwa fünftausend Euro netto.",
+     "image": "Nach extremen Abgaben und teuren Lizenzen bleiben ihm noch etwa fünftausend Euro netto.",
+     "who": [
+      "max"
+     ],
+     "place": "controlroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "fünftausend Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "5000 € NETTO"
+     },
+     "see": "Eine Karte zeigt das Nettoeinkommen nach Abzügen.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "max",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "graphic": {
+      "type": "number",
+      "kicker": "MONAT",
+      "value": "5.000 €",
+      "label": "NETTO"
+     },
+     "who_desc": "",
+     "place_desc": "Cockpit simulator room with monitors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Max trinkt dabei nur schwarzen Kaffee und redet ständig über den Autopiloten.",
+     "image": "Max trinkt dabei nur schwarzen Kaffee und redet ständig über den Autopiloten.",
+     "who": [
+      "max"
+     ],
+     "place": "controlroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Autopiloten"
+     ],
+     "overlay": null,
+     "see": "Max trinkt im Cockpit Kaffee.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "max",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "bottle"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Cockpit simulator room with monitors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zwischenstand im Duell. Max führt klar nach Punkten.",
+     "image": "Zwischenstand im Duell. Max führt klar nach Punkten.",
+     "who": [
+      "ben",
+      "max"
+     ],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "Max führt"
+     ],
+     "overlay": {
+      "type": "score",
+      "left": "BEN",
+      "right": "MAX",
+      "value": "1:2",
+      "kicker": "ZWISCHENSTAND"
+     },
+     "see": "Ein Punktestand zeigt den Zwischenstand im Duell.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "score",
+      "left": "BEN",
+      "right": "MAX",
+      "value": "0:1",
+      "kicker": "ZWISCHENSTAND"
+     },
+     "who_desc": "; ",
+     "place_desc": "Modern office with desk and charts on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fixkosten und Arbeitszeit. Ben arbeitet sechzig Stunden pro Woche im Schulungsauto.",
+     "image": "Fixkosten und Arbeitszeit. Ben arbeitet sechzig Stunden pro Woche im Schulungsauto.",
+     "who": [
+      "ben"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "sechzig Stunden"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "60 STD / WOCHE"
+     },
+     "see": "Ben arbeitet erschöpft im Schulungsauto.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "ben",
+       "action": "talk",
+       "emotion": "tired",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "City street with cars and buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Max kommt im Cockpit auf vereinbarte vierzig Stunden plus Jetlag inklusive.",
+     "image": "Max kommt im Cockpit auf vereinbarte vierzig Stunden plus Jetlag inklusive.",
+     "who": [
+      "max"
+     ],
+     "place": "controlroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "vierzig Stunden"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "40 STD / WOCHE"
+     },
+     "see": "Max sitzt im Cockpit und blickt auf die Instrumente.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "max",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Cockpit simulator room with monitors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Kunden pro Tag. Ben betreut bis zu acht nervöse Fahrschüler nacheinander.",
+     "image": "Kunden pro Tag. Ben betreut bis zu acht nervöse Fahrschüler nacheinander.",
+     "who": [
+      "ben"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "acht Fahrschüler"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "KUNDEN",
+      "value": 8,
+      "unit": "TÄGLICH",
+      "sub": "Fahrschüler"
+     },
+     "see": "Ben betreut nacheinander Fahrschüler im Wagen.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "ben",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "City street with cars and buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Max transportiert hunderte Passagiere, sieht sie aber niemals aus der Nähe.",
+     "image": "Max transportiert hunderte Passagiere, sieht sie aber niemals aus der Nähe.",
+     "who": [
+      "max"
+     ],
+     "place": "headquarters",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "hunderte Passagiere"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "PASSAGIERE",
+      "value": 300,
+      "unit": "PRO FLUG",
+      "sub": "anonym"
+     },
+     "see": "Ein Passagierflugzeug fliegt hoch am Himmel.",
+     "time": "day",
+     "props": [
+      "plane"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Haken bei der Sache. Die Ausbildung zum Piloten kostet hunderttausend Euro.",
+     "image": "Der Haken bei der Sache. Die Ausbildung zum Piloten kostet hunderttausend Euro.",
+     "who": [
+      "max"
+     ],
+     "place": "headquarters",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "hunderttausend Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "100.000 € SCHULDEN"
+     },
+     "see": "Eine Karte zeigt die hohen Ausbildungskosten für Piloten.",
+     "time": "day",
+     "props": [
+      "plane",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "max",
+       "action": "shocked",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "graphic": {
+      "type": "number",
+      "kicker": "AUSBILDUNG",
+      "value": "100.000 €",
+      "label": "KOSTEN"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ben zahlt für seinen Schein fast gar nichts und startet direkt ohne Schulden.",
+     "image": "Ben zahlt für seinen Schein fast gar nichts und startet direkt ohne Schulden.",
+     "who": [
+      "ben"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "ohne Schulden"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "KEINE SCHULDEN",
+      "color": "green"
+     },
+     "see": "Ben startet direkt ohne Schulden in den Beruf.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "ben",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "City street with cars and buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Rechnet man die Kredite ab, schmilzt der Vorsprung von Max gewaltig zusammen.",
+     "image": "Rechnet man die Kredite ab, schmilzt der Vorsprung von Max gewaltig zusammen.",
+     "who": [
+      "max"
+     ],
+     "place": "controlroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Vorsprung schmilzt"
+     ],
+     "overlay": null,
+     "see": "Eine Grafik zeigt das schrumpfende finanzielle Polster.",
+     "time": "day",
+     "props": [
+      "plane"
+     ],
+     "actors": [
+      {
+       "id": "max",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "graphic": {
+      "type": "chart",
+      "kicker": "KREDITE",
+      "value": "0",
+      "label": "VORSPRUNG",
+      "dark": true
+     },
+     "who_desc": "",
+     "place_desc": "Cockpit simulator room with monitors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fazit. Max verdient zwar mehr, aber Ben schläft jede Nacht im eigenen Bett.",
+     "image": "Fazit. Max verdient zwar mehr, aber Ben schläft jede Nacht im eigenen Bett.",
+     "who": [
+      "ben",
+      "max"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "Max verdient mehr"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "SIEGER: PILOT",
+      "color": "green"
+     },
+     "see": "Ben schläft friedlich im eigenen Bett.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "ben",
+       "action": "sleep",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fahrlehrer Ben gegen Pilot Max – wer ist eigentlich erfolgreicher?",
+     "image": "Fahrlehrer Ben gegen Pilot Max – wer ist eigentlich erfolgreicher?",
+     "who": [
+      "ben",
+      "max"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "wer ist eigentlich"
+     ],
+     "overlay": null,
+     "see": "Ben und Max stehen nebeneinander und schauen in die Kamera.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "ben",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "?",
+       "pos": "left",
+       "to": "center",
+       "speaks": true
+      },
+      {
+       "id": "max",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "to": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "City street with cars and buildings",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Fahrlehrer gegen Pilot – wer verdient mehr?",
+  "created": 1796052378.7470024
  }
 }
