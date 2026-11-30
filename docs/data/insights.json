@@ -1,5 +1,5 @@
 {
- "updated": 1796000975.3275223,
+ "updated": 1796002844.1933122,
  "enough": true,
  "counted": 54,
  "total": 57,
@@ -72,10 +72,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 3,
-   "avg_views": 1450,
+   "avg_views": 1457,
    "avg_likes": 30.0,
-   "like_rate": 2.07,
-   "avg_score": 1920
+   "like_rate": 2.06,
+   "avg_score": 1927
   },
   {
    "slug": "motivation",
@@ -118,16 +118,16 @@
   "fakten": 1.11,
   "grusel": 0.5,
   "tiere": 0.99,
-  "whatif": 1.13,
+  "whatif": 1.12,
   "comedy": 1.37,
-  "vergleich": 0.93,
+  "vergleich": 0.94,
   "motivation": 0.77,
   "nachricht": 0.5
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 2115 Aufrufe, 2.19 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 532 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2113 zu 1159 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2114 zu 1159 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -140,10 +140,10 @@
   "remix",
   "nummer",
   "unbekannte",
-  "eines",
-  "klassikers",
   "jede",
-  "scheibe"
+  "scheibe",
+  "eines",
+  "klassikers"
  ],
  "top": [
   {
