@@ -172,6 +172,10 @@ def _badger():
          ("Er schläft die Vergiftung zwei Stunden lang aus.", ["badger"], "sleep"),
          ("Danach steht er auf und frisst die Schlange fertig.", ["badger"], "eat"),
          ("Ein einziger Dachs vertreibt mehrere Löwen von ihrer Beute.", ["badger", "lion", "lion"], "roar"),
+         ("Er plündert Bienenstöcke, die Stiche stören ihn nicht.", ["badger", "bee", "bee"], None),
+         ("Er bricht ohnmächtig zusammen.", ["badger"], "out"),
+         ("Jeder hält ihn jetzt für erledigt.", ["badger"], "out"),
+         ("Doch dann steht er einfach wieder auf.", ["badger"], None),
          ("Würdest du dich das trauen?", ["", "badger"], None)]
     sd = stage.direct([{"text": t_, "place": "savanne", "actors": [{"id": "dachs", "action": "talk"}, {"id": "kobra", "action": "talk"}][:1 + (n_ % 2)], "props": [{"type": "lib_dach"}], "overlay": None}
                        for n_, (t_, _, _) in enumerate(T)], [(k * 4.0, k * 4.0 + 4.0) for k in range(len(T))], "Der Honigdachs: das furchtloseste Tier der Welt", "fakten")
@@ -194,6 +198,9 @@ def _badger():
                 bb_ = im_.getbbox()
                 assert bb_ and bb_[0] > 0 and bb_[2] < im_.width, f"{k_} {a_}: leer oder am Rand angeschnitten {bb_}"
     assert stage.poster_hero("Der Honigdachs: das furchtloseste Tier der Welt", sd, cast_b) == "badger", "Titelbild: der Honigdachs"
+    assert sd[-2]["actors"][0].get("action") != "out", "steht wieder auf"
+    xs_ = [a_["x0"] for a_ in stage._prepare(dict(sd[9]), cast_b)[3]]
+    assert len(xs_) == 3 and min(xs_[1:]) > 600, f"Bienen schweben rechts neben dem Dachs, nicht auf ihm: {xs_}"
     from . import library as lib_
     old_ = dict(lib_.LIB)
     lib_.LIB["dach"] = {"name": "dach", "aliases": ["dächer"], "key": "lib_dach"}

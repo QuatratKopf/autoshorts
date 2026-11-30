@@ -1105,3 +1105,9 @@ neben einem Gehirn, das Auto fuhr durch eine Stadtstraße, auf dem Titelbild sta
   `königskobra` (Alias „schlage“) ist aus `shapes.json` entfernt, das Wesen `cobra` ersetzt sie.
 - Drehbuch-Anleitung (`writer`): badger, cobra, snake eingetragen. Selftest: `_badger`.
 - Offen: andere Gegner des Dachses (Hyäne, Leopard, Schakal), der Bienenstock und Werkzeuge haben kein eigenes Bild; der Löwe „beißt“ nicht sichtbar zu.
+- Nach Video 255 (erster Neubau): Die Bienen saßen auf dem Dachs und trugen rote Wut-Kreuze (`_prepare` rückt Figuren mit weniger als 200 px Abstand um 300 px
+  weiter und setzt bei „angry“ das Zeichen) – jetzt zwei Bienen mit Abstand rechts von ihm, ohne Zeichen. Nach „bricht ohnmächtig zusammen“ stand er im
+  nächsten Satz wieder munter da – die Regie merkt sich, dass er liegt (`down`), bis ein Satz ihn aufstehen lässt (`BG_WAKE_RE`) oder etwas anderes zeigt.
+  Ein bloßes Text-Schild als Schaubild (`badge`, sieben Sekunden „REZEPTOREN BLOCKEN“) wird zur Karte über dem Tier. Nach dem Schlaf ist Abend (Himmel `sunset`).
+  „Angreifer/Raubtier/Gegner“ kurz nach einem Löwen-Satz meint den Löwen (`BG_FOE_RE`); fliehende Löwen laufen wirklich aus dem Bild (`to`); „stellt sich …
+  entgegen“ bleibt das Gegenüber. Der Dachs allein ist etwas kleiner (der gespiegelte Gegenschnitt schnitt Schwanz oder Kopf an) und trabt jedes zweite Mal ins Bild.

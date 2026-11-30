@@ -4804,11 +4804,13 @@ BG_OUT_RE = r"ohnmächtig|ohnmacht|bricht (?:\w+ ){0,6}zusammen|zusammenbr|kippt
 BG_SLEEP_RE = r"schläft|schlaf\b|schlafen|verschl[aä]f|nickerchen|\bdöst|ausgeschlafen|\bschlummer"
 BG_WAKE_RE = r"steht (?:\w+ ){0,4}auf\b|wacht (?:\w+ ){0,3}auf\b|erwacht|aufwach|rappelt|schüttelt sich|wieder (?:auf den beinen|fit|wach)"
 BG_LION_RE = r"\blöwen?\b|löwin|raubkatze|löwenrudel"
-BG_FLEE_RE = (r"vertreib|verjag|verscheuch|in die flucht|flieh|flücht|weich\w* (?:\w+ ){0,2}zurück|zurückweich|reißaus|rückzug|ziehen (?:\w+ ){0,3}ab\b|"
-              r"lassen (?:\w+ ){0,4}(?:in ruhe|liegen)|geben (?:\w+ ){0,3}auf\b|nehmen (?:\w+ ){0,2}abstand|machen (?:\w+ ){0,3}bogen")
+BG_FLEE_RE = (r"vertreib|verjag|verscheuch|in die flucht|flieh|flücht|weich\w* (?:\w+ ){0,2}zurück|zurückweich|reißaus|rückzug|zieh(?:en|t) (?:\w+ ){0,3}ab\b|abziehen|"
+              r"lassen (?:\w+ ){0,4}(?:in ruhe|liegen)|g[ei]bt (?:\w+ ){0,3}auf\b|geben (?:\w+ ){0,3}auf\b|aufgibt|aufgeben|nehmen (?:\w+ ){0,2}abstand|machen (?:\w+ ){0,3}bogen|"
+              r"verschwind|lässt (?:\w+ ){0,3}los\b|loslässt|sucht (?:\w+ ){0,2}das weite")
+BG_FOE_RE = r"angreifer|gegner|raubtier|raubkatze|\bfeind"       # meint kurz nach einem Löwen-Satz den Löwen
 BG_TWIST_RE = r"dreht (?:\w+ ){0,8}(?:haut|um)\b|windet|in seiner (?:\w+ )?haut|in ihrer (?:\w+ )?haut|umdrehen|herumdrehen"
 BG_FIERCE_RE = (r"greift|angriff|attack|kämpf|kampf|furchtlos|mutig|aggressiv|wütend|legt sich (?:\w+ ){0,3}an\b|faucht|knurrt|droht|keine angst|kennt (?:\w+ ){0,2}angst|"
-                r"angstfrei|stellt sich|gibt (?:\w+ ){0,2}auf\b|rückwärtsgang|zähne")
+                r"angstfrei|stellt sich|rückwärtsgang|zähne|beißt|respekt")
 BG_WALK_RE = r"läuft|wandert|streift|trabt|unterwegs|\bsucht\b|\bgräbt|marschiert|zieht (?:\w+ ){0,3}(?:los|weiter)"
 BG_BEE_RE = r"biene|bienenstock|bienennest|bienenstöck|\bwaben?\b|\bstiche?n?\b|stachel"
 BG_CAR_RE = r"\bautos?\b|geländewagen|\bjeeps?\b|fahrzeug"
@@ -4824,7 +4826,7 @@ def badger_story(scenes, topic=""):
 def _badger_story(scenes, topic="", main_id="du"):
     if not badger_story(scenes, topic):
         return scenes
-    run, lion_ago = 0, 9
+    run, lion_ago, down, late = 0, 9, "", False        # down: liegt ohnmächtig/schlafend, bis ein Satz ihn aufstehen lässt; late: nach dem Schlaf ist es Abend
 
     def beast(kind, **kw):
         a = {"id": "_" + kind + str(kw.pop("n", "")), "kind": kind, "action": "idle", "emotion": "", "emote": "", "say": "", "hold": "", "facing": "right", "speaks": False, "pos": "center"}
@@ -4837,25 +4839,35 @@ def _badger_story(scenes, topic="", main_id="du"):
         shot = str(sc.get("shot") or "")
         lion_ago += 1
         if shot == "graphic" and graphics.clean(sc.get("graphic")):
-            run = 0
-            continue
+            g_b = graphics.clean(sc.get("graphic"))
+            if str(g_b.get("type") or "") != "badge":
+                run = 0
+                continue
+            # ein bloßes Text-Schild („REZEPTOREN BLOCKEN“) stand sieben Sekunden allein im Bild (Video 255): der Dachs bleibt zu sehen, der Text steht als Karte darüber
+            sc["shot"], sc["graphic"], shot = "", None, ""
+            if not isinstance(sc.get("overlay"), dict) and str(g_b.get("text") or "").strip():
+                sc["overlay"] = {"type": "card", "text": str(g_b.get("text")).strip()[:28]}
         acts_in = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
         snake = bool(re.search(BG_SNAKE_RE + r"|\bgift\w*|nervengift|" + BG_BITE_RE, low))
         skind = "snake" if re.search(BG_PUFF_RE, low) and not re.search(r"kobra", low) else "cobra"
-        lion = bool(re.search(BG_LION_RE, low))
+        lion = bool(re.search(BG_LION_RE, low)) or (lion_ago <= 3 and bool(re.search(BG_FOE_RE, low)))
         twist = bool(re.search(BG_TWIST_RE, low))
         sleep = bool(re.search(BG_SLEEP_RE, low))
         out = bool(re.search(BG_OUT_RE, low)) and not sleep
+        if re.search(BG_WAKE_RE, low) and not (sleep or out):
+            down = ""
+        if down and not (sleep or out) and not lion and not twist and not (snake and re.search(BG_EAT_RE, low)) and not re.search(BG_BEE_RE + "|" + BG_CAR_RE, low):
+            sleep, out = down == "sleep", down == "out"   # „Du denkst, das war sein Ende“: er liegt weiter da, bis er aufsteht (Video 255: stand munter im Bild)
         fierce = bool(re.search(BG_FIERCE_RE, low))
         props, lying = [], False
         if lion or (twist and lion_ago <= 2):
             lion_ago = 0 if lion else lion_ago
             if twist:                                     # gepackt: der Löwe steht hinter ihm, der Dachs dreht den Kopf in seiner losen Haut nach hinten und beißt zurück
                 acts = [beast("lion", pos=290, facing="right", action="roar", _ksz=0.95), beast("badger", pos=700, facing="right", action="twist", hero=True, _ksz=0.66)]
-            elif re.search(BG_FLEE_RE, low):              # die Löwen weichen: sie laufen nach rechts aus dem Bild, der kleine Dachs faucht hinterher
+            elif re.search(BG_FLEE_RE, low) and not re.search(r"entgegen|stellt sich|legt sich (?:\w+ ){0,3}an\b", low):   # die Löwen weichen: sie laufen nach rechts aus dem Bild, der kleine Dachs faucht hinterher
                 acts = [beast("badger", pos=190, facing="right", action="roar", hero=True, _ksz=0.5),
-                        beast("lion", n=1, pos=540, facing="right", action="run", emotion="scared", _ksz=0.62),
-                        beast("lion", n=2, pos=860, facing="right", action="run", emotion="scared", _ksz=0.62)]
+                        beast("lion", n=1, pos=540, to=1330, facing="right", action="run", emotion="scared", _ksz=0.62),
+                        beast("lion", n=2, pos=860, to=1650, facing="right", action="run", emotion="scared", _ksz=0.62)]
             else:
                 acts = [beast("badger", pos=270, facing="right", action="roar" if fierce else "idle", hero=True, _ksz=0.62),
                         beast("lion", pos=760, facing="left", action="roar", _ksz=1.0)]
@@ -4865,6 +4877,8 @@ def _badger_story(scenes, topic="", main_id="du"):
             run = 0
         elif sleep or out:
             lying = True
+            down = "sleep" if sleep else "out"
+            late = late or sleep
             acts = [beast("badger", pos=430 if snake and out else "center", facing="right", action="sleep" if sleep else "out", hero=True, _ksz=1.0 if snake and out else 1.25)]
             if snake and out:                             # „wird gebissen und bricht zusammen“: die Schlange steht noch daneben
                 acts.append(beast(skind, pos=860, facing="left", _ksz=0.72))
@@ -4873,14 +4887,14 @@ def _badger_story(scenes, topic="", main_id="du"):
             acts = [beast("badger", pos=300, facing="right", action="roar", hero=True, _ksz=0.95), beast(skind, pos=740, facing="left", action="strike", _ksz=0.9)]
             run = 0
         elif snake and re.search(BG_EAT_RE, low) and not re.search(r"\bwie\b[^.!?]*\?", low):
-            acts = [beast("badger", pos=500, facing="right", action="eat", hero=True, _ksz=1.3)]
+            acts = [beast("badger", pos=500, facing="right", action="eat", hero=True, _ksz=1.15)]
             run = 0
         elif snake:
             acts = [beast("badger", pos=290, facing="right", action="roar" if fierce else "idle", hero=True, _ksz=0.95), beast(skind, pos=790, facing="left", _ksz=0.9)]
             run = 0
         elif re.search(BG_BEE_RE, low):                   # Bienenstock: ein zorniger Schwarm, der Dachs bleibt ungerührt
-            acts = [beast("badger", pos=330, facing="right", action="walk" if re.search(BG_WALK_RE, low) else "idle", hero=True, _ksz=1.05)] + \
-                [beast("bee", n=j, pos=x, facing="left", emotion="angry", _ksz=0.5) for j, x in enumerate((690, 850, 980))]
+            acts = [beast("badger", pos=260, facing="right", hero=True, _ksz=0.9)] + \
+                [beast("bee", n=j, pos=x, facing="left", _ksz=0.6) for j, x in enumerate((700, 930))]   # höchstens drei Figuren, über 200 px Abstand (sonst rückt _prepare sie auf den Dachs)
             run = 0
         elif re.search(BG_CAR_RE, low):
             acts = [beast("badger", pos=300, facing="right", action="roar", hero=True, _ksz=0.8)]
@@ -4896,11 +4910,14 @@ def _badger_story(scenes, topic="", main_id="du"):
             acts = [human, beast("badger", pos=770, facing="left", hero=True, _ksz=0.62)]
             run = 0
         else:
-            x_, ksz_ = ((540, 1.3), (410, 1.12), (660, 1.2))[run % 3]   # nie dreimal dasselbe Bild: mal mittig groß, mal seitlich, gespiegelt
+            x_, ksz_ = ((540, 1.2), (410, 1.05), (660, 1.12))[run % 3]   # nie dreimal dasselbe Bild: mal mittig groß, mal seitlich, gespiegelt
             acts = [beast("badger", pos=x_, facing="left" if run % 2 else "right", hero=True, _ksz=ksz_,
-                          action="roar" if fierce else "walk" if re.search(BG_WALK_RE, low) else "idle")]
+                          action="roar" if fierce else "walk" if re.search(BG_WALK_RE, low) or run % 2 else "idle")]   # jedes zweite Mal trabt er ins Bild
             run += 1
-        sc.update(actors=acts, crowd="", float="", place="savannah", backdrop=None, time="night" if re.search(BG_NIGHT_RE, low) else "day", weather="", props=props, mood="")
+        if not (sleep or out):
+            down = ""
+        sc.update(actors=acts, crowd="", float="", place="savannah", time="night" if re.search(BG_NIGHT_RE, low) else "day", weather="", props=props, mood="",
+                  backdrop={"sky": "sunset", "ground": "dry", "elements": ["savannah", "acacia"]} if late and not re.search(BG_NIGHT_RE, low) else None)
         if shot in ("event", "insert", "close", "mirror"):
             sc["shot"] = ""
         if lying or len(acts) > 1:
