@@ -6428,6 +6428,8 @@ JOBS = {"pilot": JOB_PILOT_RE, "fahrlehrer": JOB_DRIVE_RE}
 PILOT_AIR_RE = r"passagier|fluggäst|\bmaschinen?\b|hebt ab|\bstartet\b|\blandet\b|über den wolken|langstrecke|kurzstrecke|\bfliegt\b"
 DRIVE_DO_RE = r"schulungsauto|fahrschulauto|fahrschulwagen|fahrschüler|fahrstunde|doppelstunde|\bfahrten\b|in die eisen|\bbrems|vollbremsung|am steuer|lenkrad|beifahrersitz|betreut|unterricht|abgewürgt|würgt|einparken|sitzt"
 DRIVE_BRAKE_RE = r"in die eisen|vollbremsung|\bbrems|notbrems|schreit|panisch|abgewürgt|würgt"
+JOB_WORDS = {"pilot": r"\bpilot(?:en|in|innen)?\b|\bco-?pilot|kapitän|cockpit", "fahrlehrer": r"fahrlehrer|fahrschul"}
+JOB_BOTH_RE = r"\bbeiden?\b|wer von|zu wem|\bduell\b|\bpunkt\b|\brunde\b|\bwer\b.{0,40}\?"
 JOB_INSIDE = ("bedroom", "kitchen", "bathroom", "restaurant", "supermarket", "hospital", "classroom", "highsky", "cockpit")
 
 
@@ -6466,29 +6468,58 @@ def _job_story(scenes, topic=""):
     for i, sc in enumerate(sc_l):
         low = str(sc.get("text") or "").lower()
         g = sc.get("graphic") if isinstance(sc.get("graphic"), dict) else None
+        named = [k for k in owner if _re.search(r"\b" + _re.escape(k) + r"s?\b", low)]
+        if not named:                                     # kein Name, aber der Beruf: „geht der Punkt an den Piloten“, „ein erfahrener Kapitän verdient …“
+            named = [by_job[j] for j, rx in JOB_WORDS.items() if j in by_job and _re.search(rx, low)]
+
+        def both():                                       # beide nebeneinander auf der Straße (Ankündigung einer Runde, Frage an die Zuschauer)
+            sc.update(place="street", time="day", crowd="", weather="", props=[], shot="wide")
+            sc["no_traffic"] = True
+            pair = [by_job.get("fahrlehrer"), by_job.get("pilot")]
+            pair = [k for k in pair if k] + [k for k in owner if k not in pair]
+            sc["actors"] = [dict({"id": k, "pos": (330, 750)[n], "action": "talk" if n == 0 else "idle", "emotion": "happy", "speaks": n == 0, "facing": ("right", "left")[n]},
+                                 **({"_outfit": "pilot"} if owner[k] == "pilot" else {})) for n, k in enumerate(pair[:2])]
+            sc["_no_cut"] = True
+
         if sc.get("shot") == "graphic" and g and g.get("type") == "round" and len(low.split()) > 6:
             # „Runde zwei. Pilot Max fliegt große Maschinen und kassiert …“: fünf Sekunden nur das Banner – die Runde steht als Karte über der Szene
-            named = [k for k in owner if _re.search(r"\b" + _re.escape(k) + r"s?\b", low)]
-            if named:
-                sc["overlay"] = {"type": "card", "text": (str(g.get("kicker") or "") + " · " + str(g.get("text") or "")).strip(" ·")[:28]}
-                sc["graphic"], sc["shot"] = None, "wide"
+            # (Video 259: „Runde zwei, die Ausbildung: Doch wie viel kostet der Einstieg eigentlich vorher?“ – ohne Namen: beide stehen nebeneinander)
+            sc["overlay"] = {"type": "card", "text": (str(g.get("kicker") or "") + " · " + str(g.get("text") or "")).strip(" ·")[:28]}
+            sc["graphic"], sc["shot"] = None, "wide"
+            if len(named) == 1:
                 if not any(isinstance(a, dict) and str(a.get("id")).lower() == named[0] for a in sc.get("actors") or []):
                     sc["actors"] = [{"id": named[0], "action": "talk", "emotion": "happy", "speaks": True, "pos": "center"}]
+            elif len(owner) >= 2:
+                both()
+                continue
         if sc.get("shot") == "graphic" and g and g.get("type") == "number" and not sc.get("overlay"):
             # „Pilot Max bekommt im Mittel rund zehntausend Euro …“: fünf Sekunden nur die Zahl „10.000“ (Video 258) – die Zahl zählt über der Szene hoch
-            hs_n = [a for a in (sc.get("actors") or []) if isinstance(a, dict) and str(a.get("id")).lower() in owner]
             digits = _re.sub(r"\D", "", str(g.get("value") or ""))
-            if len(hs_n) == 1 and digits and _re.search(r"\b" + _re.escape(str(hs_n[0]["id"]).lower()) + r"s?\b", low):
+            if len(named) == 1 and digits:
+                sc["actors"] = [next((a for a in (sc.get("actors") or []) if isinstance(a, dict) and str(a.get("id")).lower() == named[0]),
+                                     {"id": named[0], "action": "talk", "emotion": "happy", "speaks": True, "pos": "center"})]
                 euro = bool(_re.search(r"€|euro", (str(g.get("value") or "") + " " + str(g.get("label") or "")).lower()))
                 sc["overlay"] = {"type": "counter", "label": str(g.get("kicker") or ("" if euro else g.get("label")) or "IM MONAT")[:16], "value": int(digits), "unit": "EURO" if euro else ""}
                 sc["graphic"], sc["shot"] = None, "wide"
+        pk_ = lambda q: extras.PROP_ALIASES.get(str(q.get("type") if isinstance(q, dict) else q).lower(), str(q.get("type") if isinstance(q, dict) else q).lower())   # noqa: E731
+        if sc.get("shot") == "insert" and len(named) == 1 and all(pk_(q) == "money" for q in sc.get("props") or []):
+            sc["shot"] = "wide"                           # fünf Sekunden nur ein Geldstapel (Video 259): die Person an ihrem Arbeitsplatz, die Zahl steht als Einblendung darüber
         if sc.get("shot") in ("graphic", "insert", "mirror") or isinstance(backdrop(sc), dict):
             continue
         humans = [a for a in (sc.get("actors") or []) if isinstance(a, dict) and a.get("id") and not a.get("kind") and not str(a.get("id")).startswith("_")]
+        if not any(str(a["id"]).lower() in owner for a in humans):
+            # Satz ohne die beiden im Bild (Video 259: „… geht der Punkt an den Piloten“ – drei Fremde im Büro neben einer Wippe; Schlussfrage – eine dritte Figur im Büro)
+            if len(named) == 1:
+                sc["actors"] = humans = [{"id": named[0], "action": "talk", "emotion": "happy", "speaks": True, "pos": "center"}]
+                sc["crowd"] = ""
+            elif len(owner) >= 2 and (len(named) >= 2 or _re.search(JOB_BOTH_RE, low)):
+                both()
+                continue
+            else:
+                continue
         for a in humans:
             if owner.get(str(a["id"]).lower()) == "pilot":
                 a["_outfit"] = "pilot"                    # die Uniform trägt der Pilot überall
-        named = [k for k in owner if _re.search(r"\b" + _re.escape(k) + r"s?\b", low)]
         if len(humans) == 1 and len(named) == 1 and str(humans[0]["id"]).lower() != named[0] and str(humans[0]["id"]).lower() in owner:
             humans[0]["id"] = named[0]                    # der Satz handelt vom anderen: der Genannte steht im Bild
             humans[0].pop("_outfit", None)
@@ -6511,6 +6542,20 @@ def _job_story(scenes, topic=""):
                 last_air = i                              # das Flugzeug von außen: eine Maschine hoch am Himmel
                 sc.update(place="highsky", props=[{"type": "plane"}], actors=[], shot="event", crowd="", weather="")
                 sc["_no_cut"] = True
+                continue
+            if _re.search(r"\bhotels?\b|hotelzimmer|hotelbett", low):   # „schläft oft im Hotel statt zu Hause“: Hotelzimmer bei Nacht, nicht das Cockpit
+                sc.update(place="bedroom", time="night", crowd="", weather="", props=[])
+                sc["actors"] = [me]
+                me.update(pos="center", action="sleep", emotion="", emote="", hold="")
+                me.pop("to", None)
+                me.pop("_outfit", None)
+                continue
+            if _re.search(r"fliegerarzt|\barzt\b|ärztin|tauglichkeit|untersuchung|medizinisch", low):   # „muss jedes Jahr zum Fliegerarzt“: beim Arzt, in Uniform
+                sc.update(place="hospital", crowd="", weather="", props=[], time="day")
+                sc["actors"] = [me]
+                me.update(pos="center", action="think" if str(me.get("action") or "") in ("sit", "walk", "run", "") else me.get("action"), hold="",
+                          emotion=me.get("emotion") if str(me.get("emotion") or "") in ("worried", "scared", "sad") else "worried")
+                me.pop("to", None)
                 continue
             sc.update(place="cockpit", crowd="", weather="")
             if str(sc.get("time") or "") == "night" and not _re.search(r"nacht|abend|mitternacht", low):

@@ -215,6 +215,32 @@ def _jobs():
     sn = stage.direct([{"text": "Fahrlehrer Ben gegen Pilot Max.", "place": "street", "actors": [{"id": "ben"}, {"id": "max"}]},
                        {"text": "Pilot Max bekommt im Mittel rund zehntausend Euro brutto im Monat.", "place": "cockpit", "shot": "graphic", "actors": [{"id": "max", "action": "talk", "speaks": True}],
                         "graphic": {"type": "number", "value": "10.000", "label": "EURO"}}], [(0.0, 4.0), (4.0, 9.0)], "Fahrlehrer gegen Pilot", "vergleich")
+    T2 = [("Fahrlehrer Ben gegen Pilot Max.", "street", ["ben", "max"]),
+          ("Runde zwei, die Ausbildung: Doch wie viel kostet der Einstieg eigentlich vorher?", "street", ["ben", "max"]),
+          ("Beim reinen Einkommen geht der Punkt ganz klar an den Piloten.", "cockpit", ["max"]),
+          ("Später verdient ein erfahrener Kapitän rund zehntausend Euro brutto im Monat.", "cockpit", ["max"]),
+          ("Max schläft sehr oft im Hotel statt im eigenen Bett.", "bedroom", ["max"]),
+          ("Max muss jedes Jahr zum Fliegerarzt, ohne Tauglichkeit ist der Job weg.", "hospital", ["max"]),
+          ("Max braucht zwei Jahre und zahlt bis zu hunderttausend Euro.", "cockpit", ["max"]),
+          ("Zu wem von beiden würdest du lieber gehen?", "street", ["ben", "max"])]
+    raw2 = [{"text": T2[0][0], "place": "street", "actors": [{"id": "ben"}, {"id": "max"}]},
+            {"text": T2[1][0], "place": "classroom", "shot": "graphic", "graphic": {"type": "round", "kicker": "RUNDE 2", "text": "AUSBILDUNG"}, "props": [{"type": "kalender"}]},
+            {"text": T2[2][0], "place": "office", "actors": [], "props": [{"type": "money"}], "crowd": "walk"},
+            {"text": T2[3][0], "place": "cockpit", "shot": "graphic", "actors": [{"id": "max", "action": "talk"}], "graphic": {"type": "number", "value": "10.000", "label": "EURO"}},
+            {"text": T2[4][0], "place": "controlroom", "actors": [{"id": "max", "action": "sit", "speaks": True}]},
+            {"text": T2[5][0], "place": "controlroom", "actors": [{"id": "max", "action": "sit", "speaks": True}]},
+            {"text": T2[6][0], "place": "classroom", "shot": "insert", "actors": [{"id": "max", "action": "talk"}], "props": [{"type": "money"}], "overlay": {"type": "counter", "label": "LIZENZ", "value": 100000, "unit": "€"}},
+            {"text": T2[7][0], "place": "office", "actors": [{"id": "du", "action": "talk", "speaks": True}]}]
+    s2 = stage.direct(raw2, [(k * 4.0, k * 4.0 + 4.0) for k in range(len(raw2))], "Fahrlehrer gegen Pilot: Wer verdient mehr?", "vergleich")
+    for n_, (sc_, (t_, pl_, ids_)) in enumerate(zip(s2, T2)):
+        if n_ == 0:
+            continue
+        assert sc_.get("shot") not in ("graphic", "insert"), f"Satz {n_}: Szene statt Tafel/Geldstapel (Video 259): {sc_.get('shot')}"
+        assert places.resolve(stage.backdrop(sc_)) == pl_ and [a.get("id") for a in sc_.get("actors") or []] == ids_ and not sc_.get("crowd"), \
+            f"Satz {n_}: {pl_} mit {ids_} erwartet: {sc_.get('place')} {[a.get('id') for a in sc_.get('actors') or []]} {sc_.get('crowd')}"
+        for tt_ in (0.4, 2.2):
+            frame(dict(sc_), cast_j, tt_)
+    assert (s2[1].get("overlay") or {}).get("type") == "card" and s2[4]["actors"][0].get("action") == "sleep" and (s2[3].get("overlay") or {}).get("type") == "counter"
     assert sn[1].get("shot") != "graphic" and (sn[1].get("overlay") or {}).get("type") == "counter" and sn[1]["overlay"]["value"] == 10000 and sn[1]["place"] == "cockpit", \
         f"Zahl als Zähler über dem Piloten im Cockpit, nicht fünf Sekunden Zahlentafel (Video 258): {sn[1].get('shot')} {sn[1].get('overlay')}"
 

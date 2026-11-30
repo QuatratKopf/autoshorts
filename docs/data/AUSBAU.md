@@ -1143,3 +1143,10 @@ Im Drehbuch: 50 Euro je Doppelstunde, „zahlt für seinen Schein fast gar nicht
   der Kamera jetzt unten (`cam["ay"]` in `render_scene`). Die Kamera schnitt Front und Heck des Fahrschulwagens und den Fahrlehrer neben dem geparkten Wagen ab –
   der Wagen zählt jetzt zur Bildbreite, kein Sprung ins Bild. Fünf Sekunden reine Zahlentafel „10.000“ über einem Satz, der die Person nennt: Die Zahl zählt
   als Zähler über der Szene hoch (`_job_story`).
+- Nach Video 259 (zweiter Neubau): „… geht der Punkt an den Piloten“ zeigte drei Fremde im Büro neben einer Wippe, die Schlussfrage eine dritte Figur im Büro,
+  Runden-Banner standen fünf Sekunden über langen Sätzen ohne Namen, „ein erfahrener Kapitän verdient …“ war eine reine Zahlentafel, die Ausbildungskosten ein
+  Geldstapel vor braunem Grund, „schläft im Hotel“ und „zum Fliegerarzt“ spielten im Cockpit (15 Sekunden dasselbe Bild). `_job_story` erkennt die Person jetzt
+  auch am Beruf im Satz (`JOB_WORDS`: Pilot, Kapitän, Cockpit / Fahrlehrer, Fahrschule): Szenen ohne die beiden bekommen die genannte Person an ihrem Arbeitsplatz;
+  nennt der Satz beide oder ist er Runden-Ankündigung bzw. Frage (`JOB_BOTH_RE`), stehen beide nebeneinander auf der Straße (`both`), die Runde als Karte darüber.
+  Pilot: Hotel → Hotelzimmer bei Nacht, er schläft; Fliegerarzt/Tauglichkeit → beim Arzt (`hospital`) in Uniform. Geldstapel-Einschub mit genannter Person → Szene.
+  Der schnelle Zoom mit einem unscharfen Zwischenbild zwischen zwei Szenen ist der gewollte Übergang `zoomin` (`render.TOON_TRANSITIONS`), kein Fehler.
