@@ -1021,14 +1021,17 @@
  },
  "brot": {
   "n": 1,
-  "last": "Was wäre wenn VIDEOSPIEL-GELD echt wäre?"
+  "last": "Was wäre wenn VIDEOSPIEL-GELD echt wäre?",
+  "done": true
  },
  "fratze": {
   "n": 1,
-  "last": "Das passiert nachts vor dem Spiegel im Dunkeln"
+  "last": "Das passiert nachts vor dem Spiegel im Dunkeln",
+  "done": true
  },
  "raubtier": {
   "n": 1,
-  "last": "Das passiert nachts vor dem Spiegel im Dunkeln"
+  "last": "Das passiert nachts vor dem Spiegel im Dunkeln",
+  "done": true
  }
 }

@@ -3988,6 +3988,77 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
         brow(hx + 34, by - 38, 13, -1)
         cheek(hx - 28, by + 16, 11)
         mouthf(hx + 12, by + 24, 10)
+    elif kind in ("sabertooth", "säbelzahn", "saebelzahn", "raubtier"):
+        # Säbelzahnkatze (Ausbau 30.11.2026, Wunsch „Raubtier“ – „Instinkt aus der Steinzeit gegen wilde Raubtiere“): gedrungene Raubkatze der Eiszeit –
+        # hohe Schultern, abfallender Rücken, Stummelschwanz, Backenbart, dunkle Streifen auf dem Rücken und zwei lange Säbelzähne.
+        # action = "roar": Maul weit offen, Kopf gehoben; "walk"/"run": schreitet; "stalk": geduckt, schleicht mit gesenktem Kopf
+        col = (204, 156, 98)
+        belly = _light(col, 0.5)
+        dk_ = (122, 84, 52)
+        ivory = (250, 246, 228)
+        roar = action == "roar"
+        stalk = action == "stalk"
+        walk = action in ("walk", "run") or stalk
+        low_ = 34 if stalk else 0                                                # geduckt: der ganze Körper liegt tiefer
+        oy = bob * 0.25 + low_
+        sw = math.sin(t * (4 if stalk else 6)) if walk else 0.0
+        wag = math.sin(t * 3.2) * 8
+        stroke([(-190, -200 + oy), (-232, -214 + oy + wag * 0.5), (-250, -196 + oy + wag)], 22, col)   # Stummelschwanz
+        ell(-268, -212 + oy + wag, -232, -178 + oy + wag, dk_, shade=0)
+
+        def leg(front, e, c2):
+            top = (104, -160 + oy) if front else (-136, -140 + oy)
+            paw = (top[0] + 4 + 44 * e, -12 - 10 * max(0.0, e))
+            knee = ((top[0] + paw[0]) / 2 + (12 if front else -20), (top[1] + paw[1]) / 2 + 4)
+            stroke([top, knee, paw], 44 if front else 36, c2)
+            ell(paw[0] - 28, paw[1] - 16, paw[0] + 40, paw[1] + 12, _light(c2, 0.25), shade=0)   # breite Pranke
+        leg(True, -sw * 0.9 - 0.25, _dark(col, 0.22))                             # Beine der abgewandten Seite
+        leg(False, sw * 0.9 - 0.3, _dark(col, 0.22))
+        ell(-210, -236 + oy, 60, -110 + oy, col)                                 # Hinterleib (niedriger als die Schultern)
+        ell(-30, -300 + oy, 166, -112 + oy, col)                                 # mächtige Schultern und Brust
+        ell(-190, -230 + oy, 110, -124 + oy, col, shade=0, line=False)
+        ell(-130, -172 + oy, 120, -118 + oy, belly, shade=0, line=False)
+        for sx_, sy_, ln_ in ((-150, -228, 30), (-104, -236, 36), (-58, -246, 40), (-10, -268, 44), (38, -286, 44), (84, -290, 38)):   # dunkle Streifen über den Rücken
+            stroke_ = [P(sx_, sy_ + oy), P(sx_ - 10, sy_ + oy + ln_)]
+            _stroke(d, stroke_, 11 * k, dk_)
+        leg(True, sw * 0.9, col)
+        leg(False, -sw * 0.9, col)
+        hx, hy = 186 + (30 if stalk else 0), -300 + oy + (40 if stalk else 0) - (16 if roar else 0)
+        stroke([(110, -250 + oy), (hx - 30, hy + 20)], 96, col)                  # kurzer, dicker Hals
+        ell(-10, -288 + oy, 150, -130 + oy, col, shade=0, line=False)            # … geht ohne Naht in die Schulter über
+        for sx_, sy_, ln_ in ((38, -286, 44), (84, -290, 38)):
+            _stroke(d, [P(sx_, sy_ + oy), P(sx_ - 10, sy_ + oy + ln_)], 11 * k, dk_)
+        for ex_ in (-44, 18):                                                    # kleine runde Ohren
+            ell(hx + ex_ - 18, hy - 84, hx + ex_ + 18, hy - 46, col, shade=0)
+            ell(hx + ex_ - 8, hy - 74, hx + ex_ + 8, hy - 56, dk_, shade=0, line=False)
+        poly([(hx - 66, hy + 4), (hx - 96, hy + 34), (hx - 62, hy + 36), (hx - 78, hy + 66), (hx - 34, hy + 56)], col, shade=0)   # Backenbart
+        ell(hx - 66, hy - 66, hx + 70, hy + 62, col)                             # Kopf
+        for sy_ in (-52, -36):                                                   # Stirnstreifen
+            _stroke(d, [P(hx - 34, hy + sy_), P(hx - 54, hy + sy_ + 10)], 8 * k, dk_)
+        mh_ = (30 + 6 * math.sin(t * 14)) if roar else 0
+        if roar:                                                                 # aufgerissenes Maul, der Unterkiefer klappt weit nach unten
+            ell(hx - 4, hy + 20, hx + 92, hy + 66 + 2 * mh_, col, shade=0)                 # Unterkiefer
+            d.ellipse(B(hx + 8, hy + 28, hx + 82, hy + 54 + 2 * mh_), fill=(110, 36, 46))
+            d.chord(B(hx + 20, hy + 44 + mh_, hx + 70, hy + 52 + 2 * mh_), 0, 180, fill=(240, 120, 130))
+            for tx_ in (26, 44, 62):                                             # kleine untere Zähne
+                poly([(hx + tx_ - 6, hy + 50 + 2 * mh_ - abs(tx_ - 44) * 0.3), (hx + tx_ + 6, hy + 50 + 2 * mh_ - abs(tx_ - 44) * 0.3), (hx + tx_, hy + 32 + 2 * mh_)], ivory, shade=0, line=False)
+        ell(hx + 2, hy - 6, hx + 92, hy + 50, belly, shade=0)                    # helle, breite Schnauze
+        poly([(hx + 56, hy - 4), (hx + 86, hy - 4), (hx + 71, hy + 14)], (70, 44, 40), shade=0)   # Nase
+        d.line((*P(hx + 71, hy + 14), *P(hx + 71, hy + 30)), fill=INK, width=max(2, int(4 * k)))
+        if not roar:
+            d.arc(B(hx + 40, hy + 16, hx + 71, hy + 44), 20, 160, fill=INK, width=max(2, int(4 * k)))
+        for tx_, ln_ in ((30, 0.86), (62, 1.0)):                                 # die Säbelzähne: lang, leicht nach hinten gebogen, weit über das Kinn hinaus
+            L_ = 84 * ln_
+            poly([(hx + tx_ - 11, hy + 40), (hx + tx_ + 11, hy + 40), (hx + tx_ + 8, hy + 40 + L_ * 0.55), (hx + tx_ - 8, hy + 40 + L_),
+                  (hx + tx_ - 13, hy + 40 + L_ * 0.5)], ivory, shade=0)
+            d.line((*P(hx + tx_ - 4, hy + 48), *P(hx + tx_ - 7, hy + 40 + L_ * 0.7)), fill=(214, 204, 178), width=max(2, int(4 * k)))
+        fierce = "angry" if (roar or stalk or mood in ("", "angry")) and not blink and mood not in ("scared", "shocked", "sad", "happy") else None
+        eye(hx + 2, hy - 20, 14, fierce)
+        eye(hx + 46, hy - 20, 14, fierce)
+        if mood not in ("scared", "shocked", "sad", "happy"):
+            d.line((*P(hx - 14, hy - 48), *P(hx + 16, hy - 38)), fill=INK, width=max(2, int(7 * k)))   # schwere, finstere Brauen
+            d.line((*P(hx + 34, hy - 38), *P(hx + 62, hy - 48)), fill=INK, width=max(2, int(7 * k)))
+        cheek(hx - 30, hy + 20, 12)
     elif kind in ("lion", "löwe", "loewe"):
         # Löwe (Prüfung 17.11.2026, „zäher als ein Löwe“): kräftige Raubkatze mit dunkler Mähne, breiter Brust, dicken Pranken und Schwanzquaste;
         # action = "roar": Maul weit offen, Kopf gehoben; action = "walk": schreitet
@@ -4317,7 +4388,7 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
     return out, ax / S, gy / S, fly
 
 
-CREATURES = ("woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum")
+CREATURES = ("woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum", "sabertooth")
 
 
 # ------------------------------------------------------------------ Werkstatt & Technik (Motor, Kran, Reifen, Getriebe …)

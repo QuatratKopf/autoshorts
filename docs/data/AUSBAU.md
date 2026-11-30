@@ -1047,3 +1047,23 @@ Video übernommen – 70 von 80 Sekunden stand der gefrorene Frosch im Schneewal
 - Nach Video 249 (erster Neubau): Beim Tauschhandel liefen nur Passanten an einer Kiste vorbei. Jetzt stehen sich zwei Figuren gegenüber und reichen
   sich Flasche und Tüte. Preis-Grafik: Sagt der Satz „ein einziges Brot kostet …“, steht über der Zahl „1 BROT KOSTET“ (vorher nur „1 MIO. EURO“).
 - Selbsttest: `_pruef2911c`.
+
+## Ausbau 30.11.2026 (Plan „Das passiert nachts vor dem Spiegel im Dunkeln“: fratze, raubtier; dazu die vorläufige Zeichnung brot)
+- Wesen `sabertooth` (`extras.creature`): Säbelzahnkatze – gedrungene Raubkatze der Eiszeit mit hohen Schultern, Stummelschwanz, Backenbart, Rückenstreifen und
+  zwei langen Säbelzähnen; `action` „stalk“ (schleicht geduckt), „roar“ (Maul aufgerissen), „walk“/„run“. Größen in `HERO_SIZE`/`CREATURE_SIZE`, `LONG_KINDS`.
+  Kein Vorbild aus Film oder Spiel. Die Text-KI darf sie besetzen (`writer`: "kind": sabertooth).
+- Regie `stage._predator` (nach `_mirror_story`): Nennt der Satz die Säbelzahnkatze (`SABER_RE`) oder ein Raubtier zusammen mit Steinzeit, Urzeit, Eiszeit,
+  Vorfahren (`PREDATOR_RE` + `STONEAGE_RE`), steht sie groß und allein draußen (Zimmer und Straßen werden zur Savanne, die Tageszeit bleibt) – kein Mensch
+  von heute daneben, kein Schnitt. Im Plan zeigte „ein alter Überlebens-Instinkt aus der Steinzeit gegen wilde Raubtiere“ die schlafende Figur im Bett.
+  Ein Raubtier ohne Urzeit im Satz („Der Hai ist ein Raubtier“) und Szenen, die schon ihr Tier haben, bleiben. „Säbelzahnkatze“ ist keine Hauskatze mehr
+  (`NAMED_ANIMALS`, `TOPIC_CREATURES`).
+- „Fratze“ ist kein Gegenstand: Es gibt sie als Spiegel-Zustand `monster` (`stage._mirror_story`, Video 204). `main.known_thing` kennt Fratze, Grimasse,
+  Raubtier und Säbelzahnkatze – der Plan ist damit nicht mehr blockiert. Im Spiegel-Video gilt die Fratze im zweiten Satz als Ankündigung („… wird die
+  schlimmste Fratze deines Lebens werden“): sie steht im Bild, danach beginnt die Geschichte beim unveränderten Spiegelbild (vorher zeigte schon
+  „dein Blick wird müde“ wieder die Fratze).
+- Bibliothek von Hand neu gezeichnet statt der vorläufigen Fassung: `brot` (angeschnittener Laib mit Mehl und Einschnitten auf dem Holzbrett, eine Scheibe
+  lehnt daneben; auch Brote, Brotlaib, Bauernbrot, Graubrot, Brotscheibe – ohne den englischen Alias „bread“).
+- Selbsttest: `_ausbau3011`.
+- Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. Im Spiegel-Plan spielen die Erklär-Sätze dazwischen weiter im Schlafzimmer (die Figur
+  schläft neben dem Gehirn), und der Schatten „hinter dir im dunklen Flur“ hat kein eigenes Bild. Andere Urzeit-Tiere (Mammut, Höhlenbär) gibt es nicht.
+  Hinweis: Beschreibung und Hashtags des Plans „Videospiel-Geld“ nennen ein Marken-Spiel beim Namen – gezeichnet wurde nichts davon.

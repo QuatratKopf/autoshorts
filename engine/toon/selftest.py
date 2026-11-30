@@ -161,6 +161,50 @@ def _frostfrog():
     assert all(a.get("kind") == "frog" for sc_ in sd2 for a in sc_.get("actors") or [] if a.get("kind")), "der Pfeilgiftfrosch bleibt gelb"
 
 
+def _ausbau3011():
+    """Ausbau 30.11.2026 (Plan „Das passiert nachts vor dem Spiegel im Dunkeln“: fratze, raubtier; dazu brot): Säbelzahnkatze als Wesen, Regie für das
+    Raubtier der Steinzeit, Brot von Hand gezeichnet; die Fratze ist der Spiegel-Zustand „monster“."""
+    from .. import main
+    from ..state import load
+    from . import library
+    library.load_all(load("shapes.json", {}))
+    for act_ in ("", "idle", "roar", "walk", "run", "stalk"):
+        for mood_ in ("", "angry", "scared", "happy"):
+            for f_ in (1, -1):
+                for t_ in (0.05, 0.9, 2.3):
+                    assert extras.creature("sabertooth", t_, f_, 0.5, mood_, 1.0, act_)[0].getbbox(), ("Säbelzahnkatze", act_, mood_)
+    assert not [w for w in ("fratze", "fratzen", "raubtier", "raubtiere", "säbelzahnkatze", "säbelzahntiger", "brot") if not main.known_thing(w)], "Wörter des Plans gelten als bekannt"
+    T = [("Das ist ein alter Überlebens-Instinkt aus der Steinzeit gegen wilde Raubtiere.", "bedroom", "stalk"),
+         ("Die Säbelzahnkatze greift unsere Vorfahren sofort an.", "livingroom", "roar"),
+         ("Der Hai ist ein Raubtier und hat keine Angst.", "livingroom", None),
+         ("Ein einziges Brot kostet eine Million Euro.", "kitchen", None)]
+    sd = stage.direct([{"text": t_, "place": p_, "time": "night", "actors": [{"id": "du", "action": "sleep"}, {"id": "gehirn", "action": "point"}], "props": [], "overlay": None} for t_, p_, _ in T],
+                      [(k * 4.0, k * 4.0 + 4.0) for k in range(len(T))], "Was dein Gehirn nachts tut", "fakten")
+    cast_ = {"du": {"shirt": "schwarz"}, "gehirn": {"kind": "brain"}}
+    for sc_, (t_, _, w_) in zip(sd, T):
+        kinds = [a.get("kind") for a in sc_.get("actors") or [] if a.get("kind") == "sabertooth"]
+        if w_:
+            assert len(sc_["actors"]) == 1 and kinds and sc_["actors"][0]["action"] == w_, ("Raubtier der Steinzeit: Säbelzahnkatze allein im Bild", t_, sc_.get("actors"))
+            assert places.resolve(stage.backdrop(sc_)) not in stage.INDOOR, ("Raubtier steht draußen", sc_.get("place"))
+        else:
+            assert not kinds, ("kein Urzeit-Raubtier ohne Urzeit im Satz", t_)
+        for tt_ in (0.3, 2.2):
+            frame(dict(sc_), cast_, tt_)
+    assert any(str(q.get("type") if isinstance(q, dict) else q) == "lib_brot" for q in sd[3].get("props") or []) or \
+        any(a.get("hold") == "lib_brot" for a in sd[3].get("actors") or []), ("Brot im Bild", sd[3].get("props"))
+    sh = load("shapes.json", {})
+    assert not [k for k, v in sh.items() if isinstance(v, dict) and v.get("auto")] or "brot" in sh and not sh["brot"].get("auto"), "Brot ist von Hand gezeichnet"
+    for sc_ in ({"place": "kitchen", "actors": [{"id": "du", "pos": 300}], "props": [{"type": "lib_brot"}]}, {"shot": "insert", "props": [{"type": "lib_brot"}]}):
+        frame(sc_)
+    sd2 = stage.direct([{"text": "Eine Katze sitzt neben dir.", "place": "livingroom", "actors": [{"id": "du"}], "props": []}], [(0, 4)], "Haustiere", "fakten")
+    assert any(a.get("kind") == "cat" for a in sd2[0]["actors"]), "die Hauskatze bleibt eine Katze"
+    M = ["Ein Blick nachts im Dunkeln in den Spiegel verändert dein Gesicht.", "Dein eigenes Gesicht wird sich nämlich verändern und die schlimmste Fratze deines Lebens werden.",
+         "Wissenschaftler nennen dieses Phänomen den Troxler-Effekt.", "Wenn du deine Augen starr auf einen Punkt richtest, wird dein Blick müde.", "Viele Menschen sehen nach kurzer Zeit ein verzerrtes Gesicht oder Fratzen."]
+    sm = stage.direct([{"text": t_, "place": "bathroom", "time": "night", "actors": [{"id": "du"}], "props": [], "overlay": None} for t_ in M],
+                      [(k * 4.0, k * 4.0 + 4.0) for k in range(len(M))], "Was dein Gehirn tut, wenn du nachts im dunklen Zimmer ein Gesicht im Spiegel siehst", "grusel")
+    assert [s_.get("mirror") for s_ in sm] == ["void", "monster", None, "stare", "monster"], ("Fratze als Ankündigung, dann beginnt die Geschichte von vorn", [s_.get("mirror") for s_ in sm])
+
+
 def _pruef2911c():
     """Prüfung 29.11.2026 (Video 248 „Videospiel-Geld in der echten Welt“): Das Thema nennt „Videospiel“ und „Welt“, spielt aber in der Wirklichkeit –
     keine Pixel-Spielwelt, nicht jede Szene am Rechner im Wohnzimmer. Die Menge rennt in die Läden (kein Kalenderblatt), getauscht wird auf der Straße."""
@@ -297,6 +341,7 @@ def main():
     check("Waldfrosch: gefroren, auftauend, lebendig", _frostfrog)
     check("Prüfung 29.11. (2): Aufzählung mit Waldfrosch, unsterbliche Qualle", _pruef2911b)
     check("Prüfung 29.11. (3): Videospiel-Geld in der echten Welt", _pruef2911c)
+    check("Ausbau 30.11.: Säbelzahnkatze (Raubtier), Fratze, Brot", _ausbau3011)
     check("Anglerfisch: Angel, Beute, Maul, Magen, Männchen", _angler)
     check("Spiegel-Video: Blick in den Spiegel", _mirror)
     all_places = sorted(set(places.PLACES) | set(places.OUTDOOR_SPECS))

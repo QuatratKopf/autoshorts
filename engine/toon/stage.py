@@ -2692,6 +2692,7 @@ def direct(scenes, times, topic="", style="", look=""):
     _tetris_story(scenes, topic)
     _plates_apart(scenes, main_id)
     _mirror_story(scenes, topic, main_id)
+    _predator(scenes)
     _mirror_msg(scenes, topic, style, main_id)
     _screen_msg(scenes, topic, style, main_id)
     _fridge_open(scenes)
@@ -2786,6 +2787,43 @@ def _tetris_story(scenes, topic=""):
                     and str(humans[0].get("action") or "") not in ("sleep", "schlafen"):
                 humans[0]["hold"] = "phone"           # ohne Rechner im Bild (Notaufnahme, Bahn): gespielt wird auf dem Handy in der Hand
 
+# Raubtier der Steinzeit (Ausbau 30.11.2026, Plan „Das passiert nachts vor dem Spiegel im Dunkeln“ – „ein alter Überlebens-Instinkt aus der Steinzeit
+# gegen wilde Raubtiere“ zeigte die schlafende Figur im Bett neben dem Gehirn): Nennt der Satz die Säbelzahnkatze oder ein Raubtier der Urzeit, steht das
+# Wesen `sabertooth` groß und allein draußen – geduckt schleichend, bei Angriff/Brüllen mit aufgerissenem Maul. Kein Mensch im Kapuzenpulli daneben.
+# Ein Raubtier ohne Urzeit im Satz („Der Hai ist ein Raubtier“) bleibt, wie es ist.
+SABER_RE = r"säbelzahn|saebelzahn|smilodon"
+PREDATOR_RE = r"raubtier|raubkatze|\bbestien?\b"
+STONEAGE_RE = r"steinzeit|urzeit|eiszeit|urmensch|höhlenmensch|vorfahr|urahn|\bahnen\b|vor (?:\w+ ){0,3}(?:tausend|millionen) jahren"
+PREDATOR_IDIOM_RE = r"kein raubtier|keine raubtiere"
+
+
+def _predator(scenes):
+    last = -9
+    for i, sc in enumerate(scenes):
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        shot = str(sc.get("shot") or "")
+        if not (re.search(SABER_RE, low) or (re.search(PREDATOR_RE, low) and re.search(STONEAGE_RE, low))) or re.search(PREDATOR_IDIOM_RE, low):
+            continue
+        if (shot == "graphic" and graphics.clean(sc.get("graphic"))) or shot == "mirror":
+            continue
+        if any(str(a.get("kind") or "").lower() not in (("", "brain", "cat", "lion") if re.search(SABER_RE, low) else ("", "brain")) for a in (sc.get("actors") or []) if isinstance(a, dict)):
+            continue                                      # der Satz hat schon sein Tier (Löwe, Hai …)
+        rp = places.resolve(backdrop(sc))
+        if rp in INDOOR or rp in GENERIC or rp in MAPS or rp in ("bathroom", "hallway", "attic", "garage", "supermarket", "station", "restaurant"):
+            sc["place"], sc["backdrop"] = "savannah", None
+        act = "roar" if re.search(r"brüll|faucht|angriff|angreif|greift\b.{0,40}\ban\b|springt|reißt", low) else "stalk"
+        sc["actors"] = [{"id": "_raubtier", "kind": "sabertooth", "hero": True, "pos": "center", "action": act, "emotion": "", "emote": "", "say": "",
+                         "hold": "", "speaks": False, "facing": "left" if i - last <= 1 else ""}]
+        sc["props"], sc["crowd"], sc["weather"], sc["shot"] = [], "", "", ""
+        sc["_no_cut"] = True
+        if isinstance(sc.get("overlay"), dict) and str(sc["overlay"].get("type") or "") not in ("card", "tag", "stamp"):
+            sc["overlay"] = None
+        last = i
+    return scenes
+
+
 def mirror_story(scenes, topic=""):
     head = str(topic or "").lower()
     return bool(re.search(MIRROR_TOPIC_RE, head) and re.search(MIRROR_GAZE_RE, head))
@@ -2838,6 +2876,8 @@ def _mirror_story(scenes, topic="", main_id="du"):
             state = cur if cur != "normal" else "clear" if lit else "stare"
         if i == 0 and state:                              # erstes Bild: gleich das, worum es geht – die schwarzen Augen im Spiegel
             state, cur = "void", "normal"                 # nur der Vorgriff – danach beginnt die Geschichte beim unveränderten Spiegelbild
+        elif i == 1 and state == "monster" and re.search(r"\bwird\b|\bwerden\b|\bgleich\b|\bbald\b", low):
+            cur = "normal"                                # „… wird die schlimmste Fratze deines Lebens werden“: Ankündigung – die Fratze steht jetzt im Bild, die Geschichte beginnt danach von vorn (sonst zeigt schon „dein Blick wird müde“ die Fratze)
         if not state or (run >= 2 and state not in ("snap", "monster")):
             run = 0
             continue
@@ -4125,7 +4165,7 @@ NAMED_ANIMALS = ((r"\bkuh\b|\bkühen?\b|\brind(?:er|ern|es)?\b|\bkalb\b|\bkälbe
                  (r"\bmücken?\b|stechmücke|moskito", "mosquito", r"mücken|moskitos"),
                  (r"\b(?:eine|die|jede|der|einer) fliege\b|stubenfliege", "fly", r"$^"),
                  (r"\blöwen?\b|\blöwin", "lion", r"(?:\b(?:die|viele|alle|zwei|drei|mehrere|ganze[ns]?) |-)löwen\b|\blöwen (?:sind|haben|jagen|leben|töten|brüllen)|löwenrudel"),
-                 (r"spinne|tarantel", "spider", r"spinnen|taranteln"), (r"katze|kater\b|kätzchen", "cat", r"katzen"), (r"\bhund(?:e|es|en|chen)?\b|welpe", "dog", r"\bhunde[n]?\b|welpen"))
+                 (r"spinne|tarantel", "spider", r"spinnen|taranteln"), (r"(?<!säbelzahn)katze|kater\b|kätzchen", "cat", r"(?<!säbelzahn)katzen"), (r"\bhund(?:e|es|en|chen)?\b|welpe", "dog", r"\bhunde[n]?\b|welpen"))
 ANIMAL_IDIOM_RE = (r"schwein gehabt|armes schwein|kein schwein|schweinehund|sparschwein|glücksschwein|schweineteuer|affenhitze|affenzahn|laust der affe|heilige kuh|"
                    r"melkkuh|kuhhandel|hundemüde|hundeelend|katzensprung|katzenwäsche|\bkater\b.{0,20}(?:alkohol|party|getrunken)|spinnst|spinnen die")
 TALKING_RE = r"tiere?n?\b.{0,50}\b(?:sprechen|reden|sprache|sprächen)|sprechende[nrs]? tiere?"
@@ -5706,10 +5746,10 @@ def _lake_story(scenes, topic="", main_id="du"):
 # Tier/Wesen im Titel → es wird die Hauptfigur des Videos (wie in den Vorbild-Shorts: die Spinne ist fast in jeder Szene, mit Gefühl)
 TOPIC_CREATURES = [(r"ki-agent|\bagent|\bbots?\b|chatbot|\bassistent|\bki\b|künstliche intelligenz|\bclaude\b|chatgpt|sprachmodell", "agent"),
                    (r"\bvirus|\bviren|bakterie|\bkeim|erreger|grippe|infektion", "virus"), (r"\bzelle|zellen|blutkörperchen|immunsystem", "cell"),
-                   (r"spinne|tarantel|vogelspinne|weberknecht|kreuzspinne", "spider"), (r"katze|kater|kätzchen", "cat"), (r"\bhund(e|es|en|chen)?\b|\bhunde(?!rt)\w|welpe", "dog"),
+                   (r"spinne|tarantel|vogelspinne|weberknecht|kreuzspinne", "spider"), (r"(?<!säbelzahn)katze|kater|kätzchen", "cat"), (r"\bhund(e|es|en|chen)?\b|\bhunde(?!rt)\w|welpe", "dog"),
                    (r"biene", "bee"), (r"wespe|hornisse", "wasp"), (r"\bhai\b|haie|weißer hai", "shark"), (r"\bfisch|goldfisch", "fish"),
                    (r"\bvogel|vögel|spatz|taube|amsel", "bird"), (r"\bgeist|gespenst", "ghost"), (r"roboter", "robot"),
-                   (r"außerirdisch|(?<![a-zäöüß])aliens?\b|\bufo", "alien"), (r"dinosaurier|\bdino|t-rex", "dino"), (r"monster|ungeheuer", "monster")]
+                   (r"außerirdisch|(?<![a-zäöüß])aliens?\b|\bufo", "alien"), (r"dinosaurier|\bdino|t-rex", "dino"), (r"monster|ungeheuer", "monster"), (r"säbelzahn|smilodon", "sabertooth")]
 PLURAL = {"agent": r"agenten|\bbots\b|assistenten", "virus": r"\bviren|bakterien|keime|erreger", "cell": r"zellen|blutkörperchen",
           "spider": r"spinnen|taranteln", "bee": r"bienen", "wasp": r"wespen", "cat": r"katzen", "dog": r"\bhunde\b", "bird": r"vögel",
           "fish": r"fische", "shark": r"\bhaie", "ghost": r"geister|gespenster", "robot": r"roboter\b", "alien": r"außerirdische|aliens",
@@ -5747,7 +5787,7 @@ SEA_HUMAN_RE = r"\bmensch\w*|\bforscher\w*|wissenschaftler\w*|\bdein\w*|\bdu\b|\
 SEA_PEOPLE_RE = r"^(?:wir )?menschen (?:haben|besitzen|sehen|können|brauchen|schaffen)\b|ein(?:es)? menschliche[rsn]? (?:wimpernschlag|auge|hand)|\bals ein wimpernschlag"   # der Satz handelt von Menschen – auch wenn das Drehbuch dort das Tier hinstellt
 TANK_RE = r"\bbecken\b|plastikbecken|kunststoffbecken|acrylbecken|acrylglas|aquarium\b|aquarien\b"
 CAVI_RE = r"dampfblase|gasblase|kavitation|blasen? (?:kollabier|implodier|platz|fall\w* zusammen)|(?:kollabier|implodier|platz)\w* (?:die|diese) blase|druckwelle"
-LONG_KINDS = ("shrimp", "mantis", "axolotl", "tardigrade", "jelly", "cheetah", "eagle", "flea", "dolphin", "cow", "pig", "lion", "whale", "chimera", "frog", "woodfrog", "platypus", "puffer", "angler")          # breiter als hoch: keine Großaufnahme, Kamera lässt sie ganz im Bild
+LONG_KINDS = ("shrimp", "mantis", "axolotl", "tardigrade", "jelly", "cheetah", "eagle", "flea", "dolphin", "cow", "pig", "lion", "whale", "chimera", "frog", "woodfrog", "platypus", "puffer", "angler", "sabertooth")          # breiter als hoch: keine Großaufnahme, Kamera lässt sie ganz im Bild
 # Winzlinge, die überall vorkommen (Moos, Eis, Weltall): als Figur an dem Ort, von dem der Satz spricht
 ANY_CREATURES = [(r"bärtierchen|wasserbär|tardigrad", "tardigrade"), (r"\bgepard", "cheetah"), (r"\badler|greifvogel|greifvögel", "eagle"), (r"\bfloh|\bflöhe", "flea")]
 # Landtiere und Vögel als Figur der Szene: bleiben nur einen Folgesatz, und nur, wenn er sichtbar weiter vom Tier handelt
@@ -5790,7 +5830,7 @@ def _sea_default(scenes, topic):
     return next(iter(kinds)) if len(kinds) == 1 else None
 
 
-HERO_SIZE = {"cheetah": 1.45, "eagle": 1.5, "flea": 1.35, "shrimp": 1.6, "mantis": 1.6, "jelly": 1.4, "axolotl": 1.6, "tardigrade": 1.5, "agent": 0.8, "brain": 1.6, "virus": 0.75, "cell": 0.75, "spider": 1.15, "cat": 0.95, "dog": 1.0, "bee": 1.0, "wasp": 1.0, "bird": 1.0, "fish": 0.8, "shark": 0.9, "diver": 1.3, "dolphin": 1.5, "cow": 1.25, "pig": 1.1, "chimp": 1.2, "mosquito": 1.0, "fly": 1.0, "lion": 1.3, "whale": 1.75, "chimera": 1.35, "frog": 1.25, "woodfrog": 1.25, "platypus": 1.45, "puffer": 1.35, "angler": 1.5}   # Hauptfigur: etwa halb so hoch wie ein Mensch
+HERO_SIZE = {"cheetah": 1.45, "eagle": 1.5, "flea": 1.35, "shrimp": 1.6, "mantis": 1.6, "jelly": 1.4, "axolotl": 1.6, "tardigrade": 1.5, "agent": 0.8, "brain": 1.6, "virus": 0.75, "cell": 0.75, "spider": 1.15, "cat": 0.95, "dog": 1.0, "bee": 1.0, "wasp": 1.0, "bird": 1.0, "fish": 0.8, "shark": 0.9, "diver": 1.3, "dolphin": 1.5, "cow": 1.25, "pig": 1.1, "chimp": 1.2, "mosquito": 1.0, "fly": 1.0, "lion": 1.3, "whale": 1.75, "chimera": 1.35, "frog": 1.25, "woodfrog": 1.25, "platypus": 1.45, "puffer": 1.35, "angler": 1.5, "sabertooth": 1.3}   # Hauptfigur: etwa halb so hoch wie ein Mensch
 
 
 def _topic_creature(scenes, topic):
@@ -7145,7 +7185,7 @@ TEXT_PROPS = [(r"friseurschere|haarschere|\bscheren?\b(?! (?:zwischen|geht|öffn
 MAP_HINTS = ((r"ganz deutschland|in deutschland|deutschlandweit|bundesweit|bundesländer|jeder deutsche|alle deutschen", "germany"),
              (r"weltweit|auf der ganzen welt|alle länder|rund um den globus|weltbevölkerung|alle kontinente|die ganze erde|die ganze welt", "worldmap"))
 # Tiere neben Menschen: Größe im Verhältnis zur Figur (1.0 = menschengroß). „Riesen…“-Themen heben das auf (giant).
-CREATURE_SIZE = {"cheetah": 1.0, "eagle": 0.8, "flea": 0.4, "shrimp": 0.5, "mantis": 0.5, "jelly": 0.6, "axolotl": 0.5, "tardigrade": 0.5, "brain": 1.6, "spider": 0.38, "cat": 0.42, "dog": 0.55, "bird": 0.45, "bee": 0.45, "wasp": 0.45, "diver": 1.1, "dolphin": 1.0, "cow": 0.9, "pig": 0.6, "chimp": 0.75, "mosquito": 0.45, "fly": 0.45, "lion": 1.15, "whale": 1.4, "chimera": 1.05, "frog": 0.34, "woodfrog": 0.34, "platypus": 0.55, "puffer": 0.6, "angler": 0.9, "wecker": 0.72, "vacuum": 1.1}
+CREATURE_SIZE = {"cheetah": 1.0, "eagle": 0.8, "flea": 0.4, "shrimp": 0.5, "mantis": 0.5, "jelly": 0.6, "axolotl": 0.5, "tardigrade": 0.5, "brain": 1.6, "spider": 0.38, "cat": 0.42, "dog": 0.55, "bird": 0.45, "bee": 0.45, "wasp": 0.45, "diver": 1.1, "dolphin": 1.0, "cow": 0.9, "pig": 0.6, "chimp": 0.75, "mosquito": 0.45, "fly": 0.45, "lion": 1.15, "whale": 1.4, "chimera": 1.05, "frog": 0.34, "woodfrog": 0.34, "platypus": 0.55, "puffer": 0.6, "angler": 0.9, "wecker": 0.72, "vacuum": 1.1, "sabertooth": 1.1}
 GIANT_RE = r"riesen|riesig|gigant|monströs|so groß wie|meterhoh|haushoh|mutier"
 # Nur hier laufen Passanten durchs Bild – auf dem Feld, im Wald, im Keller ist niemand unterwegs
 CROWD_PLACES = ("headquarters", "street", "park", "village", "beach", "icesea", "harbor", "gasstation", "station", "transit", "supermarket", "supermarket_empty", "hospital", "office",
@@ -7784,7 +7824,7 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
             if a_l.get("kind") in LONG_KINDS:
                 xs += [a_l["x1"] - 190, a_l["x1"] + 190]
                 cam["punch"] = None
-            if a_l.get("kind") == "lion" and a_l.get("hero"):          # der Löwe samt Mähne und Schwanzquaste ist breiter als jedes andere Tier
+            if a_l.get("kind") in ("lion", "sabertooth") and a_l.get("hero"):          # der Löwe samt Mähne und Schwanzquaste ist breiter als jedes andere Tier
                 xs += [max(40, a_l["x1"] - 330), min(W - 40, a_l["x1"] + 300)]
         for a_l in actors:                                              # Taucher samt Flossen und Lampe ganz im Bild lassen
             if a_l.get("kind") == "diver":

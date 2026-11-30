@@ -177,7 +177,9 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
   von selbst unter Wasser) · überall: tardigrade (Bärtierchen).
   Wildtiere an Land und in der Luft: cheetah (Gepard – action "run" = Galopp), eagle (Adler, fliegt), flea (Floh – action "jump" = springt hoch).
   Nennt der Satz Gepard, Adler oder Floh, zeigt die Regie das Tier von selbst groß und allein im Bild.
-  lion (Löwe mit Mähne – action "roar" = brüllt; Ort "savannah" = Savanne mit Schirmakazien). Bärtierchen: action "tun" = eingerolltes, ausgetrocknetes
+  lion (Löwe mit Mähne – action "roar" = brüllt; Ort "savannah" = Savanne mit Schirmakazien). sabertooth (Säbelzahnkatze, das Raubtier der Steinzeit –
+  action "stalk" = schleicht geduckt, "roar" = reißt das Maul auf; nennt der Satz Säbelzahnkatze oder ein Raubtier der Steinzeit/Urzeit, zeigt die Regie
+  sie von selbst groß und allein draußen – keinen Menschen von heute daneben stellen). Bärtierchen: action "tun" = eingerolltes, ausgetrocknetes
   Tönnchen. In einem Video über das Bärtierchen zeigt die Regie das Tier von selbst in jedem Satz, der von ihm handelt; Moos heißt "moss".
   woodfrog (Waldfrosch – braun mit dunkler Augenmaske; action "frozen" = steif im Eisblock, "thaw" = taut auf, "hop"; in einem Video über den
   einfrierenden Waldfrosch zeigt die Regie ihn von selbst in jedem Satz im passenden Zustand – Schneewald beim Einfrieren, Frühlingswald beim Auftauen),
