@@ -1,722 +1,4 @@
 {
- "2026-11-29 13:00": {
-  "category": "comedy",
-  "topic": "Die lustigsten Ausreden, um sich vor Hausarbeit zu drücken",
-  "trend": null,
-  "script": {
-   "title": "Die besten Ausreden für Hausarbeit, die wirklich funktionieren",
-   "description": "Willst du nie wieder freiwillig staubsaugen?\nHier sind drei kreative Ausreden für faule Tage.\nWelche davon probierst du heute aus?",
-   "hashtags": [
-    "#shorts",
-    "#comedy",
-    "#hausarbeit",
-    "#relatable",
-    "#genz",
-    "#fyp",
-    "#viral",
-    "#humor"
-   ],
-   "tags": [
-    "hausarbeit ausreden",
-    "kein bock auf putzen",
-    "comedy skit",
-    "alltagsgeschichten",
-    "humor"
-   ],
-   "thumbnail": {
-    "place": "livingroom",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "vacuum_broken"
-    ],
-    "weather": "",
-    "image": "Close-up of a young person staring in panic at a giant monster made of dust bunnies holding a vacuum cleaner, vibrant cartoon style, empty space in the upper third",
-    "text": "KEIN BOCK AUF PUTZEN"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "grün",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "braun",
-     "gender": "w",
-     "skin": "hell"
-    },
-    "staubsauger": {
-     "kind": "robot"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Drei völlig absurd ehrliche Ausreden, um nie wieder Hausarbeit zu machen.",
-     "image": "Young woman standing in living room looking down at her sticky floor with worried expression",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Ausreden",
-      "Hausarbeit"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "TAG 4 OHNE PUTZEN"
-     },
-     "see": "Du stehst im Wohnzimmer und denkst über Ausreden nach.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ausrede Nummer eins: Ich habe ernsthaft behauptet, mein Staubsauger leidet an schwerer Existenzangst.",
-     "image": "Vacuum cleaner robot staring dramatically at a wall",
-     "who": [
-      "staubsauger"
-     ],
-     "place": "hallway",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Staubsauger",
-      "Existenzangst"
-     ],
-     "overlay": null,
-     "see": "Du stehst im Flur neben dem Staubsauger und zeigst darauf.",
-     "time": "day",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Er braucht erst eine Therapie, sonst streikt das ganze Wohnzimmer.",
-     "image": "Vacuum cleaner with tiny arms crossed, looking stubborn",
-     "who": [
-      "staubsauger"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Therapie",
-      "streikt"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "STREIK IN SICHT"
-     },
-     "see": "Der Staubsauger steht einsam im Wohnzimmer.",
-     "time": "day",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber mein Staubsauger ließ sich nicht erweichen und drohte mit sofortiger Kündigung.",
-     "image": "Vacuum cleaner holding a tiny resignation letter",
-     "who": [
-      "staubsauger"
-     ],
-     "place": "livingroom",
-     "camera": "pan_left",
-     "sfx": "ding",
-     "highlight": [
-      "Kündigung"
-     ],
-     "overlay": null,
-     "see": "Der Staubsauger hat einen aufgesprungenen Deckel und eine Staubwolke.",
-     "time": "day",
-     "props": [
-      "vacuum_broken"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "insert",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Also musste Ausrede Nummer zwei her, denn Hausarbeit ist eindeutig ein Fall für die Genfer Konvention.",
-     "image": "Young woman reading a massive heavy law book with serious face",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Nummer zwei",
-      "Genfer Konvention"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "REGEL #1",
-      "text": "Kein Putzen nach Gesetz"
-     },
-     "see": "Du sitzt ratlos auf dem Sofa im Wohnzimmer.",
-     "time": "day",
-     "props": [
-      "sofa"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ich erklärte meiner Familie hochheilig, dass Staubflocken ab jetzt geschützte Haustiere sind.",
-     "image": "Young woman pointing at a small dust bunny on the floor like it is a puppy",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Staubflocken",
-      "geschützte Haustiere"
-     ],
-     "overlay": null,
-     "see": "Du kniest auf dem Boden im Wohnzimmer und betrachtest Staubflocken.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wer jetzt saugt, begeht Tierquälerei, aber wie reagierten meine Eltern darauf?",
-     "image": "Vacuum cleaner looking shocked and dropping its plug",
-     "who": [
-      "staubsauger"
-     ],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Tierquälerei",
-      "Eltern"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "VERBOTEN",
-      "color": "red"
-     },
-     "see": "Du schaust erschrocken zur Seite, weil jemand kommt.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mama kam rein, sah den Boden und fragte nur, ob ich eigentlich noch alle Tassen im Schrank habe.",
-     "image": "Mother character standing at the door looking very disappointed",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Mama",
-      "Tassen im Schrank"
-     ],
-     "overlay": null,
-     "see": "Mama kommt ins Wohnzimmer und schaut streng.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "mama",
-       "action": "talk",
-       "emotion": "angry",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Antwort war nein, denn die Tassen standen alle in der Spüle und hatten längst gestreikt.",
-     "image": "Kitchen sink overflowing with dirty plates and mugs with angry faces",
-     "who": [],
-     "place": "kitchen",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Tassen",
-      "Spüle"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "TASSEN IM STREIK",
-      "value": 14,
-      "unit": "STÜCK"
-     },
-     "see": "In der Küche steht die Spüle voller Tassen.",
-     "time": "day",
-     "props": [
-      "kaffeetasse"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie forderten bessere Arbeitsbedingungen, doch wer bezahlt diesen teuren Streik?",
-     "image": "Coffee maker glaring at the dirty mugs",
-     "who": [],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Arbeitsbedingungen",
-      "Streik"
-     ],
-     "overlay": null,
-     "see": "Du stehst in der Küche vor der Spüle und zuckst mit den Schultern.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ich jedenfalls nicht, denn mein Erspartes geht komplett für den Lieferdienst drauf.",
-     "image": "Young woman looking at an empty wallet with sad face",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "tick",
-     "highlight": [
-      "Erspartes",
-      "Lieferdienst"
-     ],
-     "overlay": null,
-     "see": "Du sitzt auf dem Sofa und zählst Geld.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb blieb mir nur Ausrede Nummer drei, die allerletzte und absolut todsichere.",
-     "image": "Young woman whispering with dramatic suspicious look",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Nummer drei",
-      "todsichere"
-     ],
-     "overlay": null,
-     "see": "Du stehst entschlossen im Zimmer und ballst die Fuste.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ich tat einfach so, als wäre ich von Aliens entführt und sofort wieder zurückgebracht worden.",
-     "image": "Young woman looking up at the ceiling with green glowing light effect",
-     "who": [
-      "du"
-     ],
-     "place": "space",
-     "camera": "pan_up",
-     "sfx": "boom",
-     "highlight": [
-      "Aliens",
-      "entführt"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "UFO ALARM"
-     },
-     "see": "Ein UFO schwebt draußen vor dem Fenster.",
-     "backdrop": {
-      "sky": "night",
-      "ground": "rock",
-      "elements": [
-       "city"
-      ]
-     },
-     "time": "night",
-     "props": [
-      "ufo"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Aliens haben mich komplett durchgecheckt und meinten, mein Zimmer strahlt pure Chaostheorie aus.",
-     "image": "A small cute alien looking at a messy room through a scanner",
-     "who": [],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Chaostheorie"
-     ],
-     "overlay": null,
-     "see": "Du stehst im Zimmer und schaust nachdenklich an die Decke.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jeder Versuch aufzuräumen würde das Raum-Zeit-Gefüge sofort komplett zerstören.",
-     "image": "Clocks melting and floating in the messy room",
-     "who": [],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "Raum-Zeit-Gefüge",
-      "zerstören"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "GEFAHR"
-     },
-     "see": "Ein Riss im Raum-Zeit-Gefüge erscheint als Grafik.",
-     "time": "day",
-     "props": [
-      "crack"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mama nickte langsam, musterte das Chaos und schloss leise die Zimmertür.",
-     "image": "Mother backing out of the room and gently closing the door in defeat",
-     "who": [],
-     "place": "hallway",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "nickte langsam",
-      "schloss die Tür"
-     ],
-     "overlay": null,
-     "see": "Mama schließt leise die Zimmertür von außen.",
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "mama",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Perfekt, dachte ich, bis mein Staubsauger plötzlich anfing, fließend Latein zu sprechen.",
-     "image": "Vacuum cleaner's LED screen glowing with ancient text and glowing eyes",
-     "who": [
-      "staubsauger"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "Staubsauger",
-      "Latein sprechen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "FEHLER 404"
-     },
-     "see": "Du schaust erschrocken auf den Staubsauger in der Ecke.",
-     "time": "day",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Er verlangte ab sofort die Weltherrschaft oder zumindest einen neuen HEPA-Filter.",
-     "image": "Vacuum cleaner looking heroic with a small crown drawn on it",
-     "who": [
-      "staubsauger"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Weltherrschaft",
-      "HEPA-Filter"
-     ],
-     "overlay": null,
-     "see": "Der Staubsauger steht bedrohlich im Raum.",
-     "time": "day",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Seitdem putze ich freiwillig, denn mit einem Staubsauger verhandelt man nicht – und welche Ausrede probierst du heute aus?",
-     "image": "Young woman vacuuming next to a smug vacuum cleaner",
-     "who": [
-      "du",
-      "staubsauger"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "freiwillig",
-      "Ausrede"
-     ],
-     "overlay": null,
-     "see": "Du stehst kleinlaut neben dem zufriedenen Staubsauger im Wohnzimmer.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of living room with sofa and rug",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Die besten Ausreden für Hausarbeit, die wirklich funktionieren",
-  "created": 1795890003.8131475
- },
  "2026-11-29 18:00": {
   "category": "tiere",
   "topic": "Der Unsterbliche Quallen-Trick: Wie die Turritopsis dohrnii ihr Alter einfach auf Null zurücksetzt, wenn sie stirbt",
@@ -2820,5 +2102,900 @@
   ],
   "title": "Das passiert nachts vor dem Spiegel im Dunkeln",
   "created": 1795976367.9538674
+ },
+ "2026-11-30 18:00": {
+  "category": "fakten",
+  "topic": "Das furchtloseste Tier der Welt: Warum der Honigdachs selbst Königskobras zum Frühstück frisst",
+  "trend": null,
+  "script": {
+   "title": "Der Honigdachs: Warum das furchtloseste Tier der Welt unsterblich wirkt",
+   "description": "Dieses Tier legt sich mit Löwen an und frisst Giftschlangen!\nErfahre, warum der Honigdachs schmerzfrei ist und Schlangengift einfach verschläft.\nWürdest du dich trauen, gegen einen Honigdachs zu kämpfen?",
+   "hashtags": [
+    "#shorts",
+    "#tierfakten",
+    "#honigdachs",
+    "#wissen",
+    "#viral",
+    "#biologie",
+    "#fyp"
+   ],
+   "tags": [
+    "honigdachs",
+    "tierfakten",
+    "furchtloseste tier",
+    "königskobra",
+    "dachs gegen löwe",
+    "giftimmun",
+    "tierwelt",
+    "spannende fakten"
+   ],
+   "thumbnail": {
+    "image": "Close-up cartoon shot of a fearless honey badger roaring fiercely right into the camera, holding a venomous snake in its mouth, savannah background, dramatic lighting",
+    "text": "ABSOLUT UNSTERBLICH?"
+   },
+   "wishes": [
+    "spritze"
+   ],
+   "toon": true,
+   "cast": {
+    "dachs": {
+     "kind": "chimp"
+    },
+    "kobra": {
+     "kind": "spider"
+    },
+    "loewe": {
+     "kind": "lion"
+    },
+    "du": {
+     "shirt": "grün",
+     "hat": "",
+     "hair": "curly",
+     "gender": "w",
+     "hair_color": "braun",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Das furchtloseste Tier der Welt legt sich mit Ganoven der Wildnis an",
+     "text": "Ein einziges Tier frisst tödliche Königskobras wie einen kleinen Snack.",
+     "image": "A small fierce honey badger stands central in the savannah, looking super confident.",
+     "who": [
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": [
+       "trees"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "dachs",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Tier-Superkräfte"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "TOP 3 SUPERKRÄFTE"
+     },
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Versprechen auf die gefährlichste Eigenschaft",
+     "text": "Und die letzte Eigenschaft lässt ein Tier sogar Schlangengift einfach verschlafen.",
+     "image": "The honey badger is sleeping peacefully while a poisonous snake bites near it.",
+     "who": [
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": [
+       "trees"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "dachs",
+       "action": "sleep",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Schlangengift"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Honigdachs taucht auf",
+     "text": "Die Rede ist vom Honigdachs, dem laut Guinness-Buch offiziell furchtlosesten Tier der Welt.",
+     "image": "The honey badger strikes a heroic pose in the foreground.",
+     "who": [
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": [
+       "trees"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "dachs",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "furchtlosesten"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "REKORD-TIER",
+      "color": "green"
+     },
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Erster Fakt: Die extrem dicke Haut",
+     "text": "Erstens ist seine Haut fast einen Zentimeter dick und extrem gummiartig elastisch.",
+     "image": "Close-up of thick skin protective shield graphic on the honey badger.",
+     "who": [
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "dachs",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "einen Zentimeter"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "HAUTDICKE",
+      "value": 1,
+      "unit": "ZENTIMETER",
+      "sub": "EXTREM ELASTISCH"
+     },
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Raubkatze beißt hinein, aber ohne Wirkung",
+     "text": "Sogar die scharfen Zähne eines ausgewachsenen Löwen können sie kaum durchdringen.",
+     "image": "A lion trying to bite the honey badger, but its skin stretches harmlessly.",
+     "who": [
+      "loewe",
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": [
+       "trees"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "loewe",
+       "action": "talk",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "right",
+       "speaks": false
+      },
+      {
+       "id": "dachs",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "left",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Löwen"
+     ],
+     "overlay": null,
+     "who_desc": "; ",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Dachs dreht sich im eigenen Fell um",
+     "text": "Wird er festgehalten, dreht er sich in seiner Haut um – aber wie übersteht er Gift?",
+     "image": "The honey badger turns around inside its loose skin to face the lion.",
+     "who": [
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": [
+       "trees"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "dachs",
+       "action": "run",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "pan_left",
+     "sfx": "whoosh",
+     "highlight": [
+      "beißt zurück"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "360 GRAD DREHUNG"
+     },
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Rehook zum Thema Gift",
+     "text": "Aber wie überlebt dieser kleine Kerl den tödlichsten Schlangenbiss der Welt?",
+     "image": "A poisonous snake stands tall in front of the badger.",
+     "who": [
+      "kobra",
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "kobra",
+       "action": "talk",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "right",
+       "speaks": false
+      },
+      {
+       "id": "dachs",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Schlangenbiss"
+     ],
+     "overlay": null,
+     "who_desc": "; ",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Zweite Superkraft: Speiseplan",
+     "text": "Nummer zwei: Er jagt gezielt Königskobras und Puffottern zum Mittagessen.",
+     "image": "The honey badger eats a cobra like a snack stick.",
+     "who": [
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "dachs",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Königskobras"
+     ],
+     "overlay": {
+      "type": "checklist",
+      "title": "SPEISEKARTE",
+      "items": [
+       [
+        "Königskobra",
+        true
+       ],
+       [
+        "Puffotter",
+        true
+       ],
+       [
+        "Skorpion",
+        true
+       ]
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Finte: Gift tödet Menschen sofort",
+     "text": "Du denkst, das Gift tötet ihn in wenigen Sekunden.",
+     "image": "A human character faints dramaticaly next to a snake sign.",
+     "who": [
+      "du"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "shot": "wide",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "tötet ihn"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Auflösung der Finte: Gift wirkt bei ihm anders",
+     "text": "Falsch: Ein Biss reicht aus, um vierzig Menschen zu töten, aber der Dachs reagiert anders.",
+     "image": "Graphic displaying comparison of 40 humans vs 1 badger.",
+     "who": [],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "vierzig Menschen"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik zur Dosis des Giftes",
+     "text": "Er wird zwar gebissen und bricht nach dem Kampf ohnmächtig zusammen.",
+     "image": "The badger falls down unconscious on the dry ground.",
+     "who": [
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "dachs",
+       "action": "fall",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "sad",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "ohnmächtig"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "GIFT-SCHOCK"
+     },
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Peak des Videos: Er schläft es aus",
+     "text": "Er schläft die Vergiftung aber für zwei Stunden starr wie tot einfach aus.",
+     "image": "Digital timer counting down 2 hours over sleeping badger.",
+     "who": [
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "dachs",
+       "action": "sleep",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "zwei Stunden"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "NICKERCHEN",
+      "text": "2 Stunden Gift-Schlaf"
+     },
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Er steht wieder auf und frisst weiter",
+     "text": "Danach steht er auf, wischt sich das Maul ab und frisst die Schlange fertig.",
+     "image": "The badger wakes up happy and eats the rest of the snake.",
+     "who": [
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "dachs",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "frisst die Schlange"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Wissenschaftlicher Grund: Rezeptoren",
+     "text": "Sein Körper hat mutierte Rezeptoren, an denen Nervengifte schlichtweg abprallen.",
+     "image": "Biological cell graphic showing poison bouncing off receptor.",
+     "who": [],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "mutierte Rezeptoren"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GIFT-IMMUN",
+      "color": "green"
+     },
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Dritte Superkraft: Absoluter Wahnsinn",
+     "text": "Drittens besitzt der Honigdachs keinerlei Angstgefühl im Gehirn.",
+     "image": "Human figure pointing at a brain symbol on screen.",
+     "who": [
+      "du"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "keinerlei Angstgefühl"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Dachs vertreibt sechs Löwen",
+     "text": "Ein einziger Dachs vertreibt regelmäßig bis zu sechs ausgewachsene Löwen von ihrer Beute.",
+     "image": "One honey badger scaring away a group of six lions.",
+     "who": [
+      "dachs",
+      "loewe"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": [
+       "trees"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "dachs",
+       "action": "run",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "loewe",
+       "action": "run",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "sechs ausgewachsene Löwen"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "VERJAGTE LÖWEN",
+      "value": 6
+     },
+     "who_desc": "; ",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Er greift sogar Autos an",
+     "text": "Er greift selbst vorbeifahrende Autos an, wenn sie ihm im Weg stehen.",
+     "image": "Honey badger charging angrily towards a car tire.",
+     "who": [
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "road",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "dachs",
+       "action": "run",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "shot": "wide",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "vorbeifahrende Autos"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das lag an der extremen Natur des Dachses",
+     "text": "Das war für die Evolution offenbar eine extrem erfolgreiche Strategie.",
+     "image": "The badger sits proudly like a boss.",
+     "who": [
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "dachs",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "erfolgreiche Strategie"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Perfekter Loop zurück zum Anfang",
+     "text": "Und genau deshalb existieren auf diesem Planeten wunderbare Dinge.",
+     "image": "The honey badger winks at the camera, seamlessly leading back to scene one.",
+     "who": [
+      "dachs"
+     ],
+     "place": "savanne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": [
+       "trees"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "dachs",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "wunderbare Dinge"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "savannah",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "königskobra"
+  ],
+  "title": "Der Honigdachs: Warum das furchtloseste Tier der Welt unsterblich wirkt",
+  "created": 1796034006.5758493
  }
 }
