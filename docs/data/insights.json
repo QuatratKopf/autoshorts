@@ -1,5 +1,5 @@
 {
- "updated": 1795999322.3882725,
+ "updated": 1796000975.3275223,
  "enough": true,
  "counted": 54,
  "total": 57,
@@ -72,10 +72,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 3,
-   "avg_views": 1456,
+   "avg_views": 1450,
    "avg_likes": 30.0,
-   "like_rate": 2.06,
-   "avg_score": 1926
+   "like_rate": 2.07,
+   "avg_score": 1920
   },
   {
    "slug": "motivation",
@@ -108,17 +108,17 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 2,
-   "avg_views": 534,
+   "avg_views": 532,
    "avg_likes": 7.5,
    "like_rate": 1.41,
-   "avg_score": 646
+   "avg_score": 644
   }
  ],
  "weights": {
   "fakten": 1.11,
   "grusel": 0.5,
   "tiere": 0.99,
-  "whatif": 1.12,
+  "whatif": 1.13,
   "comedy": 1.37,
   "vergleich": 0.93,
   "motivation": 0.77,
@@ -126,8 +126,8 @@
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 2115 Aufrufe, 2.19 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 534 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2114 zu 1159 Punkte).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 532 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2113 zu 1159 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -140,10 +140,10 @@
   "remix",
   "nummer",
   "unbekannte",
-  "scheibe",
   "eines",
+  "klassikers",
   "jede",
-  "klassikers"
+  "scheibe"
  ],
  "top": [
   {
@@ -202,11 +202,11 @@
    "id": 241,
    "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
    "category": "nachricht",
-   "views": 389,
+   "views": 385,
    "likes": 4,
    "comments": 0,
    "shares": 0,
-   "score": 449
+   "score": 445
   },
   {
    "id": 196,
