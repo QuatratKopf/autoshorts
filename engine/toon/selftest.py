@@ -212,6 +212,11 @@ def _jobs():
         assert places.background("cockpit", nt_).size == (stage.W, stage.H)
     assert places.resolve("Cockpit") == "cockpit" and extras.held_key("kaffee") == "cup"
     assert not stage.job_story([{"text": "Der Autopilot im Auto übernimmt."}], "Selbstfahrende Autos"), "ohne Pilot/Fahrlehrer greift die Regel nicht"
+    sn = stage.direct([{"text": "Fahrlehrer Ben gegen Pilot Max.", "place": "street", "actors": [{"id": "ben"}, {"id": "max"}]},
+                       {"text": "Pilot Max bekommt im Mittel rund zehntausend Euro brutto im Monat.", "place": "cockpit", "shot": "graphic", "actors": [{"id": "max", "action": "talk", "speaks": True}],
+                        "graphic": {"type": "number", "value": "10.000", "label": "EURO"}}], [(0.0, 4.0), (4.0, 9.0)], "Fahrlehrer gegen Pilot", "vergleich")
+    assert sn[1].get("shot") != "graphic" and (sn[1].get("overlay") or {}).get("type") == "counter" and sn[1]["overlay"]["value"] == 10000 and sn[1]["place"] == "cockpit", \
+        f"Zahl als Zähler über dem Piloten im Cockpit, nicht fünf Sekunden Zahlentafel (Video 258): {sn[1].get('shot')} {sn[1].get('overlay')}"
 
 
 def _badger():

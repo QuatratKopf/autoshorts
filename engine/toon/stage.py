@@ -6474,6 +6474,14 @@ def _job_story(scenes, topic=""):
                 sc["graphic"], sc["shot"] = None, "wide"
                 if not any(isinstance(a, dict) and str(a.get("id")).lower() == named[0] for a in sc.get("actors") or []):
                     sc["actors"] = [{"id": named[0], "action": "talk", "emotion": "happy", "speaks": True, "pos": "center"}]
+        if sc.get("shot") == "graphic" and g and g.get("type") == "number" and not sc.get("overlay"):
+            # „Pilot Max bekommt im Mittel rund zehntausend Euro …“: fünf Sekunden nur die Zahl „10.000“ (Video 258) – die Zahl zählt über der Szene hoch
+            hs_n = [a for a in (sc.get("actors") or []) if isinstance(a, dict) and str(a.get("id")).lower() in owner]
+            digits = _re.sub(r"\D", "", str(g.get("value") or ""))
+            if len(hs_n) == 1 and digits and _re.search(r"\b" + _re.escape(str(hs_n[0]["id"]).lower()) + r"s?\b", low):
+                euro = bool(_re.search(r"€|euro", (str(g.get("value") or "") + " " + str(g.get("label") or "")).lower()))
+                sc["overlay"] = {"type": "counter", "label": str(g.get("kicker") or ("" if euro else g.get("label")) or "IM MONAT")[:16], "value": int(digits), "unit": "EURO" if euro else ""}
+                sc["graphic"], sc["shot"] = None, "wide"
         if sc.get("shot") in ("graphic", "insert", "mirror") or isinstance(backdrop(sc), dict):
             continue
         humans = [a for a in (sc.get("actors") or []) if isinstance(a, dict) and a.get("id") and not a.get("kind") and not str(a.get("id")).startswith("_")]
@@ -6537,7 +6545,7 @@ def _job_story(scenes, topic=""):
                 sc["_no_cut"] = True
                 sc["shot"] = "wide"
             else:
-                sc["props"] = [{"type": "schoolcar_parked", "pos": 740}]
+                sc["props"] = [{"type": "schoolcar_parked", "pos": 720}]
                 sc["actors"] = [me]
                 if me.get("to"):
                     me["to"] = 250
@@ -8210,11 +8218,20 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
             if extras.PROP_ALIASES.get(k_b, k_b) in extras.BALLOON_KINDS:
                 xs += [max(210, x_b - 260), min(W - 210, x_b + 190)]
                 cam["punch"] = None
+        for k_b, x_b in props:                                          # Fahrschulwagen (stage._job_story): der ganze Wagen bleibt im Bild – nah dran schnitt die Kamera Front und Heck ab (Video 258)
+            if extras.PROP_ALIASES.get(k_b, k_b) in ("schoolcar", "schoolcar_brake"):
+                xs += [x_b - 330, x_b + 330]
+                cam["punch"] = None
+            elif extras.PROP_ALIASES.get(k_b, k_b) == "schoolcar_parked":
+                xs += [x_b - 110, x_b + 170]
+                cam["punch"] = None
         span = max(xs) - min(xs) + 420                                  # Breite der Gruppe samt Armen
         cam.update(tight=True, zt=max(1.0, min(1.42, W / span)), fx=(max(xs) + min(xs)) / 2)
     if actors and all(a_g["kind"] in LONG_KINDS for a_g in actors) and not scene.get("float") and place != "highsky" and \
             (place != "underwater" or all(a_g["kind"] in TINY_KINDS for a_g in actors)):
         cam["ay"] = 1450.0                                                  # nur Tiere am Boden: Die Kamera zoomt um einen Punkt unter der Bodenlinie, die Füße rücken dabei nach oben – der Fixpunkt oben schob Bärtierchen und Löwe sonst in die Untertitel (Video 137)
+    if place == "cockpit" and any(a_g.get("action") == "sit" and not a_g["kind"] for a_g in actors):
+        cam["ay"] = 1180.0                                                  # sitzt im Pilotensitz: Der Kopf ist tiefer als bei einer stehenden Figur – mit dem Fixpunkt oben lag die Untertitel-Zeile quer über dem Gesicht (Video 258)
     if (scene.get("_balloon") and isinstance(scene.get("overlay"), dict)) or scene.get("_probe"):
         cam["punch"] = None                                                 # kein Sprung ins Bild: der Ballon wüchse sonst unter das Schild
     cam["opener"] = index == 0

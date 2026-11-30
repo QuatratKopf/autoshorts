@@ -1139,3 +1139,7 @@ Im Drehbuch: 50 Euro je Doppelstunde, „zahlt für seinen Schein fast gar nicht
   Ausbildung kostet, Endstand nennen). Selbsttest: `_jobs`.
 - Offen: Die Sitzhaltung der Figur ist seitlich (sieht im Sitz eher gehockt aus). Der Fahrlehrer trägt die Alltagskleidung der Besetzung. Flughafen,
   Kabine und Fluggäste haben kein eigenes Bild. Die Zahlen der Text-KI prüft weiter niemand – für den Neubau wurden sie im Thema vorgegeben.
+- Nach Video 258 (erster Neubau): Im Cockpit lag die Untertitel-Zeile quer über dem Gesicht des sitzenden Piloten (Halbnahe mit Fixpunkt oben) – Fixpunkt
+  der Kamera jetzt unten (`cam["ay"]` in `render_scene`). Die Kamera schnitt Front und Heck des Fahrschulwagens und den Fahrlehrer neben dem geparkten Wagen ab –
+  der Wagen zählt jetzt zur Bildbreite, kein Sprung ins Bild. Fünf Sekunden reine Zahlentafel „10.000“ über einem Satz, der die Person nennt: Die Zahl zählt
+  als Zähler über der Szene hoch (`_job_story`).
