@@ -1,5 +1,5 @@
 {
- "updated": 1796067505.838188,
+ "updated": 1796069685.464839,
  "enough": true,
  "counted": 57,
  "total": 59,
@@ -9,7 +9,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 7,
-   "avg_views": 1977,
+   "avg_views": 1976,
    "avg_likes": 44.3,
    "like_rate": 2.24,
    "avg_score": 2665
@@ -45,10 +45,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 14,
-   "avg_views": 1608,
+   "avg_views": 1607,
    "avg_likes": 44.9,
-   "like_rate": 2.79,
-   "avg_score": 2286
+   "like_rate": 2.8,
+   "avg_score": 2285
   },
   {
    "slug": "storys",
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 5,
-   "avg_views": 1235,
+   "avg_views": 1230,
    "avg_likes": 31.4,
-   "like_rate": 2.54,
-   "avg_score": 1726
+   "like_rate": 2.55,
+   "avg_score": 1721
   },
   {
    "slug": "motivation",
@@ -120,14 +120,14 @@
   "tiere": 0.85,
   "whatif": 1.13,
   "comedy": 1.32,
-  "vergleich": 0.95,
+  "vergleich": 0.96,
   "motivation": 0.82,
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1977 Aufrufe, 2.24 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1976 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2078 zu 1334 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2078 zu 1331 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -139,10 +139,10 @@
   "remix",
   "nummer",
   "unbekannte",
+  "klassikers",
   "jede",
   "eines",
-  "scheibe",
-  "klassikers"
+  "scheibe"
  ],
  "top": [
   {
@@ -198,14 +198,14 @@
  ],
  "flop": [
   {
-   "id": 241,
-   "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
-   "category": "nachricht",
-   "views": 391,
-   "likes": 4,
+   "id": 247,
+   "title": "Unsterbliche Qualle: Wie dieses Tier niemals stirbt",
+   "category": "tiere",
+   "views": 303,
+   "likes": 9,
    "comments": 0,
    "shares": 0,
-   "score": 451
+   "score": 438
   },
   {
    "id": 196,
