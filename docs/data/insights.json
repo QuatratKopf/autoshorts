@@ -1,8 +1,8 @@
 {
- "updated": 1796036823.5476685,
+ "updated": 1796038878.7642102,
  "enough": true,
  "counted": 55,
- "total": 57,
+ "total": 58,
  "needed": 6,
  "categories": [
   {
@@ -72,19 +72,19 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 3,
-   "avg_views": 1458,
+   "avg_views": 1462,
    "avg_likes": 30.0,
-   "like_rate": 2.06,
-   "avg_score": 1928
+   "like_rate": 2.05,
+   "avg_score": 1932
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
-   "avg_views": 1128,
+   "avg_views": 1134,
    "avg_likes": 33.3,
-   "like_rate": 2.96,
-   "avg_score": 1641
+   "like_rate": 2.94,
+   "avg_score": 1648
   },
   {
    "slug": "musik",
@@ -110,8 +110,8 @@
    "n": 2,
    "avg_views": 534,
    "avg_likes": 7.5,
-   "like_rate": 1.41,
-   "avg_score": 646
+   "like_rate": 1.4,
+   "avg_score": 647
   }
  ],
  "weights": {
@@ -140,10 +140,10 @@
   "remix",
   "unbekannte",
   "nummer",
-  "jede",
-  "eines",
+  "scheibe",
   "klassikers",
-  "scheibe"
+  "jede",
+  "eines"
  ],
  "top": [
   {
@@ -202,11 +202,11 @@
    "id": 241,
    "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
    "category": "nachricht",
-   "views": 389,
+   "views": 391,
    "likes": 4,
    "comments": 0,
    "shares": 0,
-   "score": 449
+   "score": 451
   },
   {
    "id": 196,
