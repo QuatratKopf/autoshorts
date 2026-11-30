@@ -1,0 +1,640 @@
+{
+ "title": "Der Honigdachs: Warum das furchtloseste Tier der Welt unsterblich wirkt",
+ "scenes": [
+  {
+   "text": "Ein einziges Tier frisst tödliche Königskobras wie einen kleinen Snack.",
+   "see": "Das furchtloseste Tier der Welt legt sich mit Ganoven der Wildnis an",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": []
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_dach",
+     "pos": 600
+    },
+    {
+     "type": "lib_dach",
+     "pos": 770
+    },
+    {
+     "type": "lib_dach",
+     "pos": 940
+    }
+   ],
+   "actors": [
+    {
+     "id": "dachs",
+     "speaks": false,
+     "action": "shocked",
+     "emotion": "sad",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "stamp",
+    "text": "TÖDLICH",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Und die letzte Eigenschaft lässt ein Tier sogar Schlangengift einfach verschlafen.",
+   "see": "Ein Versprechen auf die gefährlichste Eigenschaft",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "dachs",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Die Rede ist vom Honigdachs, dem laut Guinness-Buch offiziell furchtlosesten Tier der Welt.",
+   "see": "Der Honigdachs taucht auf",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_lehrbuch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dachs",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "stamp",
+    "text": "REKORD-TIER",
+    "color": "green"
+   }
+  },
+  {
+   "text": "Erstens ist seine Haut fast einen Zentimeter dick und extrem gummiartig elastisch.",
+   "see": "Erster Fakt: Die extrem dicke Haut",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": []
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "dachs",
+     "action": "look_around",
+     "emotion": "",
+     "pos": "center",
+     "emote": "?"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "HAUTDICKE",
+    "value": 1,
+    "unit": "ZENTIMETER",
+    "sub": "EXTREM ELASTISCH"
+   }
+  },
+  {
+   "text": "Sogar die scharfen Zähne eines ausgewachsenen Löwen können sie kaum durchdringen.",
+   "see": "Raubkatze beißt hinein, aber ohne Wirkung",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "loewe",
+     "speaks": false,
+     "action": "talk",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "kind": "lion",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier",
+     "pos": 760,
+     "hero": true,
+     "speaks": false
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Wird er festgehalten, dreht er sich in seiner Haut um – aber wie übersteht er Gift?",
+   "see": "Der Dachs dreht sich im eigenen Fell um",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "dachs",
+     "speaks": true,
+     "action": "run",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Aber wie überlebt dieser kleine Kerl den tödlichsten Schlangenbiss der Welt?",
+   "see": "Rehook zum Thema Gift",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": []
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "kobra",
+     "speaks": false,
+     "action": "talk",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    },
+    {
+     "id": "dachs",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "stamp",
+    "text": "TÖDLICH",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Nummer zwei: Er jagt gezielt Königskobras und Puffottern zum Mittagessen.",
+   "see": "Zweite Superkraft: Speiseplan",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": []
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_koenigskobra"
+    }
+   ],
+   "shot": "event",
+   "mood": "calm",
+   "overlay": {
+    "type": "checklist",
+    "title": "SPEISEKARTE",
+    "items": [
+     [
+      "Königskobra",
+      true
+     ],
+     [
+      "Puffotter",
+      true
+     ],
+     [
+      "Skorpion",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Du denkst, das Gift tötet ihn in wenigen Sekunden.",
+   "see": "Finte: Gift tödet Menschen sofort",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": []
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Falsch: Ein Biss reicht aus, um vierzig Menschen zu töten, aber der Dachs reagiert anders.",
+   "see": "Auflösung der Finte: Gift wirkt bei ihm anders",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": []
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_dach"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "number",
+    "value": "40",
+    "label": "MENSCHEN",
+    "dark": false
+   }
+  },
+  {
+   "text": "Er wird zwar gebissen und bricht nach dem Kampf ohnmächtig zusammen.",
+   "see": "Grafik zur Dosis des Giftes",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": []
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_dach",
+     "pos": 600
+    },
+    {
+     "type": "lib_dach",
+     "pos": 770
+    },
+    {
+     "type": "lib_dach",
+     "pos": 940
+    }
+   ],
+   "actors": [
+    {
+     "id": "dachs",
+     "speaks": false,
+     "action": "fall",
+     "emotion": "sad",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "sad",
+   "overlay": {
+    "type": "card",
+    "text": "GIFT-SCHOCK"
+   }
+  },
+  {
+   "text": "Er schläft die Vergiftung aber für zwei Stunden starr wie tot einfach aus.",
+   "see": "Der Peak des Videos: Er schläft es aus",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": []
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "dachs",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "note",
+    "title": "NICKERCHEN",
+    "text": "2 Stunden Gift-Schlaf"
+   }
+  },
+  {
+   "text": "Danach steht er auf, wischt sich das Maul ab und frisst die Schlange fertig.",
+   "see": "Er steht wieder auf und frisst weiter",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": []
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "dachs",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Sein Körper hat mutierte Rezeptoren, an denen Nervengifte schlichtweg abprallen.",
+   "see": "Wissenschaftlicher Grund: Rezeptoren",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": []
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "dachs",
+     "action": "think",
+     "emotion": "",
+     "pos": "center",
+     "emote": ""
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "stamp",
+    "text": "GIFT-IMMUN",
+    "color": "green"
+   }
+  },
+  {
+   "text": "Drittens besitzt der Honigdachs keinerlei Angstgefühl im Gehirn.",
+   "see": "Dritte Superkraft: Absoluter Wahnsinn",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": []
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "scared",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 250
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 800,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Ein einziger Dachs vertreibt regelmäßig bis zu sechs ausgewachsene Löwen von ihrer Beute.",
+   "see": "Dachs vertreibt sechs Löwen",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_dach"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dachs",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "kind": "lion",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier",
+     "pos": 760,
+     "hero": true,
+     "speaks": false
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "counter",
+    "label": "VERJAGTE LÖWEN",
+    "value": 6
+   }
+  },
+  {
+   "text": "Er greift selbst vorbeifahrende Autos an, wenn sie ihm im Weg stehen.",
+   "see": "Er greift sogar Autos an",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "road",
+    "elements": []
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dachs",
+     "speaks": false,
+     "action": "run",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Das war für die Evolution offenbar eine extrem erfolgreiche Strategie.",
+   "see": "Das lag an der extremen Natur des Dachses",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": []
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "dachs",
+     "action": "look_around",
+     "emotion": "",
+     "pos": "center",
+     "emote": "?"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Und genau deshalb existieren auf diesem Planeten wunderbare Dinge.",
+   "see": "Perfekter Loop zurück zum Anfang",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "dachs",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}

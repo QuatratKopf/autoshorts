@@ -9949,5 +9949,47 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7713928002207337761?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 254,
+  "category": "fakten",
+  "topic": "Das furchtloseste Tier der Welt: Warum der Honigdachs selbst Königskobras zum Frühstück frisst",
+  "status": "review",
+  "created": 1796051468.5539064,
+  "title": "Der Honigdachs: Warum das furchtloseste Tier der Welt unsterblich wirkt",
+  "description": "Dieses Tier legt sich mit Löwen an und frisst Giftschlangen!\nErfahre, warum der Honigdachs schmerzfrei ist und Schlangengift einfach verschläft.\nWürdest du dich trauen, gegen einen Honigdachs zu kämpfen?",
+  "hashtags": [
+   "#shorts",
+   "#tierfakten",
+   "#honigdachs",
+   "#wissen",
+   "#viral",
+   "#biologie",
+   "#fyp"
+  ],
+  "tags": [
+   "honigdachs",
+   "tierfakten",
+   "furchtloseste tier",
+   "königskobra",
+   "dachs gegen löwe",
+   "giftimmun",
+   "tierwelt",
+   "spannende fakten"
+  ],
+  "thumb_text": "ABSOLUT UNSTERBLICH?",
+  "missing": null,
+  "cover_ms": 75749,
+  "duration": 75.6,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-11-30 18:00",
+  "review_at": 1796052017.614464
  }
 ]
