@@ -1,15 +1,15 @@
 {
- "updated": 1796069685.464839,
+ "updated": 1796071481.371089,
  "enough": true,
  "counted": 57,
- "total": 59,
+ "total": 60,
  "needed": 6,
  "categories": [
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 7,
-   "avg_views": 1976,
+   "avg_views": 1977,
    "avg_likes": 44.3,
    "like_rate": 2.24,
    "avg_score": 2665
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 5,
-   "avg_views": 1230,
+   "avg_views": 1236,
    "avg_likes": 31.4,
-   "like_rate": 2.55,
-   "avg_score": 1721
+   "like_rate": 2.54,
+   "avg_score": 1727
   },
   {
    "slug": "motivation",
@@ -125,9 +125,9 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1976 Aufrufe, 2.24 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1977 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2078 zu 1331 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2079 zu 1331 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -139,10 +139,10 @@
   "remix",
   "nummer",
   "unbekannte",
-  "klassikers",
+  "scheibe",
   "jede",
   "eines",
-  "scheibe"
+  "klassikers"
  ],
  "top": [
   {
@@ -198,14 +198,14 @@
  ],
  "flop": [
   {
-   "id": 247,
-   "title": "Unsterbliche Qualle: Wie dieses Tier niemals stirbt",
-   "category": "tiere",
-   "views": 303,
-   "likes": 9,
+   "id": 241,
+   "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
+   "category": "nachricht",
+   "views": 391,
+   "likes": 4,
    "comments": 0,
    "shares": 0,
-   "score": 438
+   "score": 451
   },
   {
    "id": 196,
