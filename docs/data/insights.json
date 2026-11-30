@@ -1,5 +1,5 @@
 {
- "updated": 1796038878.7642102,
+ "updated": 1796040683.0614998,
  "enough": true,
  "counted": 55,
  "total": 58,
@@ -12,7 +12,7 @@
    "avg_views": 1973,
    "avg_likes": 44.3,
    "like_rate": 2.24,
-   "avg_score": 2661
+   "avg_score": 2662
   },
   {
    "slug": "liebe",
@@ -99,9 +99,9 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 2,
-   "avg_views": 453,
+   "avg_views": 454,
    "avg_likes": 21.0,
-   "like_rate": 4.64,
+   "like_rate": 4.63,
    "avg_score": 798
   },
   {
@@ -115,7 +115,7 @@
   }
  ],
  "weights": {
-  "fakten": 1.12,
+  "fakten": 1.11,
   "grusel": 0.5,
   "tiere": 0.99,
   "whatif": 1.13,
@@ -138,12 +138,12 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "unbekannte",
   "nummer",
+  "unbekannte",
+  "eines",
   "scheibe",
-  "klassikers",
   "jede",
-  "eines"
+  "klassikers"
  ],
  "top": [
   {
