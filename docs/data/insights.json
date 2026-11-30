@@ -1,5 +1,5 @@
 {
- "updated": 1796080492.7398653,
+ "updated": 1796082218.2368965,
  "enough": true,
  "counted": 57,
  "total": 60,
@@ -9,7 +9,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 7,
-   "avg_views": 1977,
+   "avg_views": 1978,
    "avg_likes": 44.3,
    "like_rate": 2.24,
    "avg_score": 2666
@@ -48,7 +48,7 @@
    "avg_views": 1609,
    "avg_likes": 44.9,
    "like_rate": 2.79,
-   "avg_score": 2287
+   "avg_score": 2286
   },
   {
    "slug": "storys",
@@ -63,28 +63,28 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 3,
-   "avg_views": 1465,
+   "avg_views": 1466,
    "avg_likes": 30.0,
    "like_rate": 2.05,
-   "avg_score": 1935
+   "avg_score": 1936
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 5,
-   "avg_views": 1236,
+   "avg_views": 1237,
    "avg_likes": 31.4,
    "like_rate": 2.54,
-   "avg_score": 1727
+   "avg_score": 1728
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
-   "avg_views": 1138,
+   "avg_views": 1139,
    "avg_likes": 33.7,
    "like_rate": 2.96,
-   "avg_score": 1656
+   "avg_score": 1657
   },
   {
    "slug": "musik",
@@ -120,12 +120,12 @@
   "tiere": 0.85,
   "whatif": 1.13,
   "comedy": 1.32,
-  "vergleich": 0.95,
+  "vergleich": 0.96,
   "motivation": 0.82,
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1977 Aufrufe, 2.24 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1978 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2079 zu 1337 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
@@ -139,10 +139,10 @@
   "remix",
   "unbekannte",
   "nummer",
-  "scheibe",
-  "klassikers",
   "jede",
-  "eines"
+  "scheibe",
+  "eines",
+  "klassikers"
  ],
  "top": [
   {
@@ -170,10 +170,10 @@
    "title": "Was wenn wir Tier-Gene kreuzen könnten?",
    "category": "whatif",
    "views": 2278,
-   "likes": 63,
+   "likes": 62,
    "comments": 0,
    "shares": 0,
-   "score": 3223
+   "score": 3208
   },
   {
    "id": 124,
