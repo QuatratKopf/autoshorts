@@ -1,0 +1,616 @@
+{
+ "title": "Dieses Tier frisst Kobras und chillt danach",
+ "scenes": [
+  {
+   "text": "Welches Tier jagt giftige Kobras und frisst sie einfach auf?",
+   "see": "Eine giftige Kobra zischt drohend in der afrikanischen Savanne.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "eat",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 500,
+     "hero": true,
+     "_ksz": 1.15
+    }
+   ],
+   "overlay": {
+    "type": "stamp",
+    "text": "GIFTIG",
+    "color": "purple"
+   }
+  },
+  {
+   "text": "Die Antwort führt zum Honigdachs, dem furchtlosesten Jäger der Wildnis.",
+   "see": "Ein Honigdachs steht kampfbereit im Gras.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "roar",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 540,
+     "hero": true,
+     "_ksz": 1.2
+    }
+   ]
+  },
+  {
+   "text": "Er streift durch Afrika und Südasien.",
+   "see": "Der Honigdachs streift durch die weite afrikanische Steppe.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 410,
+     "hero": true,
+     "_ksz": 1.05
+    }
+   ]
+  },
+  {
+   "text": "Dabei ist er kaum größer als ein kleiner Hund – oder?",
+   "see": "Der Honigdachs steht neben einem kleinen Hund im Gras.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 660,
+     "hero": true,
+     "_ksz": 1.12
+    }
+   ]
+  },
+  {
+   "text": "Auf die Waage bringt er gerade mal zehn Kilo.",
+   "see": "Eine Waage zeigt genau zehn Kilo an.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 540,
+     "hero": true,
+     "_ksz": 1.2
+    }
+   ],
+   "overlay": {
+    "type": "card",
+    "text": "10 KILO"
+   }
+  },
+  {
+   "text": "Im Guinness Buch steht er offiziell als furchtlosestes Tier der Welt.",
+   "see": "Das Guinness-Buch liegt auf einem Felsen in der Sonne.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "roar",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 410,
+     "hero": true,
+     "_ksz": 1.05
+    }
+   ]
+  },
+  {
+   "text": "Seine Haut ist extrem dick, zäh und dazu noch super locker.",
+   "see": "Der Honigdachs zeigt seine dicke, lockere Haut.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 660,
+     "hero": true,
+     "_ksz": 1.12
+    }
+   ]
+  },
+  {
+   "text": "Du denkst, ein Löwe stoppt ihn? Falsch, er dreht sich einfach in seiner Haut um.",
+   "see": "Ein Löwe packt den Honigdachs, der sich blitzschnell in seiner Haut umdreht.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_lion",
+     "kind": "lion",
+     "action": "roar",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 290,
+     "_ksz": 0.95
+    },
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "twist",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 700,
+     "hero": true,
+     "_ksz": 0.66
+    }
+   ]
+  },
+  {
+   "text": "Danach beißt er gnadenlos zurück.",
+   "see": "Der Honigdachs beißt in das Bein des Löwen.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "roar",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 540,
+     "hero": true,
+     "_ksz": 1.2
+    }
+   ]
+  },
+  {
+   "text": "Er stellt sich fauchend Löwen entgegen, die oft lieber die Flucht ergreifen.",
+   "see": "Der Honigdachs faucht einen großen Löwen an, der zurückweicht.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "roar",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 270,
+     "hero": true,
+     "_ksz": 0.62
+    },
+    {
+     "id": "_lion",
+     "kind": "lion",
+     "action": "roar",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 760,
+     "_ksz": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Nebenbei plündert er Bienenstöcke für süßen Honig und energiereiche Larven.",
+   "see": "Der Honigdachs plündert einen Bienenstock auf einem Baum.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 260,
+     "hero": true,
+     "_ksz": 0.9
+    },
+    {
+     "id": "_bee0",
+     "kind": "bee",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 700,
+     "_ksz": 0.6
+    },
+    {
+     "id": "_bee1",
+     "kind": "bee",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 930,
+     "_ksz": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Die Hunderte Stiche der Bienen ignorieren seine dicken Haare völlig.",
+   "see": "Wütende Bienen schwärmen um den Kopf des Honigdachses, der unbeeindruckt bleibt.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 260,
+     "hero": true,
+     "_ksz": 0.9
+    },
+    {
+     "id": "_bee0",
+     "kind": "bee",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 700,
+     "_ksz": 0.6
+    },
+    {
+     "id": "_bee1",
+     "kind": "bee",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 930,
+     "_ksz": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Sein Hauptgericht bleiben aber gefährliche Giftschlangen wie die Puffotter.",
+   "see": "Eine giftige Puffotter liegt im Gras und lauert auf Beute.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 290,
+     "hero": true,
+     "_ksz": 0.95
+    },
+    {
+     "id": "_snake",
+     "kind": "snake",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 790,
+     "_ksz": 0.9
+    }
+   ],
+   "overlay": {
+    "type": "stamp",
+    "text": "GEFAHR",
+    "color": "orange"
+   }
+  },
+  {
+   "text": "Wird er gebissen, bricht er manchmal mitten im Kampf ohnmächtig zusammen.",
+   "see": "Der Honigdachs bricht mitten im Schlangenkampf ohnmächtig zusammen.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "out",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 430,
+     "hero": true,
+     "_ksz": 1.0
+    },
+    {
+     "id": "_cobra",
+     "kind": "cobra",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 860,
+     "_ksz": 0.72
+    }
+   ]
+  },
+  {
+   "text": "Dann schläft er ein paar Stunden regungslos wie tot im Gras.",
+   "see": "Der Honigdachs liegt regungslos wie tot im Gras.",
+   "place": "savannah",
+   "backdrop": {
+    "sky": "sunset",
+    "ground": "dry",
+    "elements": [
+     "savannah",
+     "acacia"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "sleep",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": "center",
+     "hero": true,
+     "_ksz": 1.25
+    }
+   ]
+  },
+  {
+   "text": "Plötzlich steht er wieder auf, streckt sich und frisst die Schlange einfach weiter.",
+   "see": "Der Honigdachs steht plötzlich wieder auf, streckt sich und frisst weiter.",
+   "place": "savannah",
+   "backdrop": {
+    "sky": "sunset",
+    "ground": "dry",
+    "elements": [
+     "savannah",
+     "acacia"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "eat",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 500,
+     "hero": true,
+     "_ksz": 1.15
+    }
+   ]
+  },
+  {
+   "text": "Der Grund dafür liegt tief in seinem Nervensystem – wie funktioniert das?",
+   "see": "Der Honigdachs sitzt nachdenklich im Gras.",
+   "place": "savannah",
+   "backdrop": {
+    "sky": "sunset",
+    "ground": "dry",
+    "elements": [
+     "savannah",
+     "acacia"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 540,
+     "hero": true,
+     "_ksz": 1.2
+    }
+   ],
+   "overlay": {
+    "type": "tag",
+    "text": "DER GRUND"
+   }
+  },
+  {
+   "text": "Veränderte Rezeptoren verhindern, dass das tödliche Gift überhaupt richtig andockt.",
+   "see": "Eine Nervenzelle mit Rezeptoren leuchtet nah im Bild auf.",
+   "place": "savannah",
+   "backdrop": {
+    "sky": "sunset",
+    "ground": "dry",
+    "elements": [
+     "savannah",
+     "acacia"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 290,
+     "hero": true,
+     "_ksz": 0.95
+    },
+    {
+     "id": "_cobra",
+     "kind": "cobra",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 790,
+     "_ksz": 0.9
+    }
+   ],
+   "overlay": {
+    "type": "stamp",
+    "text": "TÖDLICH",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Deshalb bleibt am Ende nur eine Frage zur Kobra.",
+   "see": "Eine Kobra rollt sich im Gras zusammen und blickt in die Kamera.",
+   "place": "savannah",
+   "backdrop": {
+    "sky": "sunset",
+    "ground": "dry",
+    "elements": [
+     "savannah",
+     "acacia"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 290,
+     "hero": true,
+     "_ksz": 0.95
+    },
+    {
+     "id": "_cobra",
+     "kind": "cobra",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 790,
+     "_ksz": 0.9
+    }
+   ]
+  }
+ ]
+}
