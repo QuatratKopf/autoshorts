@@ -1,5 +1,5 @@
 {
- "updated": 1796046225.5250535,
+ "updated": 1796048207.3174896,
  "enough": true,
  "counted": 56,
  "total": 58,
@@ -9,7 +9,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 7,
-   "avg_views": 1975,
+   "avg_views": 1974,
    "avg_likes": 44.3,
    "like_rate": 2.24,
    "avg_score": 2663
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 3,
-   "avg_views": 1462,
+   "avg_views": 1463,
    "avg_likes": 30.0,
    "like_rate": 2.05,
-   "avg_score": 1932
+   "avg_score": 1933
   },
   {
    "slug": "tiere",
@@ -125,7 +125,7 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1975 Aufrufe, 2.24 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1974 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 534 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2077 zu 1159 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
@@ -139,10 +139,10 @@
   "remix",
   "nummer",
   "unbekannte",
-  "klassikers",
   "jede",
-  "eines",
-  "scheibe"
+  "klassikers",
+  "scheibe",
+  "eines"
  ],
  "top": [
   {
