@@ -1,5 +1,5 @@
 {
- "updated": 1795996415.7670248,
+ "updated": 1795998227.0547266,
  "enough": true,
  "counted": 54,
  "total": 57,
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 9,
-   "avg_views": 1617,
+   "avg_views": 1618,
    "avg_likes": 43.7,
    "like_rate": 2.7,
-   "avg_score": 2292
+   "avg_score": 2293
   },
   {
    "slug": "tiere",
@@ -72,10 +72,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 3,
-   "avg_views": 1450,
+   "avg_views": 1455,
    "avg_likes": 30.0,
-   "like_rate": 2.07,
-   "avg_score": 1920
+   "like_rate": 2.06,
+   "avg_score": 1925
   },
   {
    "slug": "motivation",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 2,
-   "avg_views": 530,
+   "avg_views": 532,
    "avg_likes": 7.5,
    "like_rate": 1.41,
-   "avg_score": 643
+   "avg_score": 644
   }
  ],
  "weights": {
@@ -126,7 +126,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 2114 Aufrufe, 2.19 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 530 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 532 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2113 zu 1159 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
@@ -140,9 +140,9 @@
   "remix",
   "unbekannte",
   "nummer",
+  "jede",
   "eines",
   "scheibe",
-  "jede",
   "klassikers"
  ],
  "top": [
@@ -202,21 +202,21 @@
    "id": 241,
    "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
    "category": "nachricht",
-   "views": 383,
+   "views": 385,
    "likes": 4,
    "comments": 0,
    "shares": 0,
-   "score": 443
+   "score": 445
   },
   {
    "id": 196,
    "title": "Jede Scheibe ein Ton: Lo-Fi-Remix eines Klassikers",
    "category": "musik",
-   "views": 360,
+   "views": 361,
    "likes": 3,
    "comments": 0,
    "shares": 0,
-   "score": 405
+   "score": 406
   },
   {
    "id": 44,
