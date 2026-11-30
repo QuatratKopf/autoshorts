@@ -10125,5 +10125,44 @@
   "slot": "2026-11-30 21:00",
   "review_at": 1796062715.875052,
   "error": "Bei der Prüfung verworfen: Pilot in Raumfahrt-Leitstelle, Fahrlehrer nie im Auto, falsche Kosten-Angaben, 10 s reine Texttafeln"
+ },
+ {
+  "id": 258,
+  "category": "vergleich",
+  "topic": "Fahrlehrer gegen Pilot: Wer verdient mehr? – Vorgaben: Duell in drei Runden mit den Figuren ben und max; nenne sie im Text „Fahrlehrer Ben“ und „Pilot Max“. Diese Punkte als Stichworte, nicht wörtlich abschreiben, jeden nur einmal: Runde eins Gehalt – ein angestellter Fahrlehrer verdient in Deutschland im Mittel rund 3200 Euro brutto im Monat, ein Pilot im Mittel rund 10000 Euro brutto, als Co-Pilot zum Einstieg etwa 4500 Euro. Runde zwei Ausbildung – die Fahrlehrerausbildung dauert etwa zwölf Monate und kostet rund 8000 Euro, die Pilotenausbildung dauert etwa zwei Jahre und kostet bis zu 100000 Euro, Gehalt gibt es währenddessen nicht. Runde drei Alltag – Ben sitzt den ganzen Tag im Schulungsauto neben nervösen Fahrschülern und muss mit seinem eigenen Bremspedal in die Eisen gehen, oft auch abends und samstags; Max sitzt im Cockpit, trinkt Kaffee, kämpft mit dem Jetlag, schläft oft im Hotel statt zu Hause und muss jedes Jahr zum Fliegerarzt – ohne Tauglichkeit ist der Job weg. Fazit: Max verdient etwa dreimal so viel, dafür schläft Ben jede Nacht im eigenen Bett; den Endstand nennen. Letzter Satz ist eine Frage an die Zuschauer. Zahlen immer mit „rund“ oder „etwa“, keine anderen Zahlen, keine Jahreszahlen, kein Netto, keine Namen von Fluggesellschaften. Nicht sagen: Umsatz, Honorar, Flugauftrag, fast nichts, ohne Schulden. Titelbild-Text: WER VERDIENT MEHR",
+  "status": "rendered",
+  "created": 1796064703.3340893,
+  "title": "Fahrlehrer gegen Pilot: Wer verdient mehr?",
+  "description": "Fahrlehrer Ben oder Pilot Max: Wer macht das große Geld?\nHier siehst du Gehalt, Ausbildung und den stressigen Arbeitsalltag.\nZu wem würdest du gehen? Schreib es in die Kommentare.",
+  "hashtags": [
+   "#shorts",
+   "#pilot",
+   "#fahrlehrer",
+   "#gehalt",
+   "#beruf",
+   "#vergleich",
+   "#viral"
+  ],
+  "tags": [
+   "fahrlehrer",
+   "pilot",
+   "gehalt",
+   "beruf",
+   "vergleich",
+   "ausbildung",
+   "geld verdienen"
+  ],
+  "thumb_text": "WER VERDIENT MEHR",
+  "missing": null,
+  "cover_ms": 66939,
+  "duration": 66.8,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
