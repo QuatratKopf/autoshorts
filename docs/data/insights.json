@@ -1,5 +1,5 @@
 {
- "updated": 1796011600.0461183,
+ "updated": 1796013700.2371058,
  "enough": true,
  "counted": 54,
  "total": 57,
@@ -72,19 +72,19 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 3,
-   "avg_views": 1457,
+   "avg_views": 1458,
    "avg_likes": 30.0,
    "like_rate": 2.06,
-   "avg_score": 1927
+   "avg_score": 1928
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
-   "avg_views": 1097,
+   "avg_views": 1096,
    "avg_likes": 33.0,
    "like_rate": 3.01,
-   "avg_score": 1605
+   "avg_score": 1604
   },
   {
    "slug": "musik",
@@ -120,7 +120,7 @@
   "tiere": 0.99,
   "whatif": 1.12,
   "comedy": 1.37,
-  "vergleich": 0.93,
+  "vergleich": 0.94,
   "motivation": 0.78,
   "nachricht": 0.5
  },
@@ -141,9 +141,9 @@
   "nummer",
   "unbekannte",
   "klassikers",
+  "jede",
   "scheibe",
-  "eines",
-  "jede"
+  "eines"
  ],
  "top": [
   {
