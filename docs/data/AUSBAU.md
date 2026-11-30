@@ -1086,3 +1086,22 @@ Video übernommen – 70 von 80 Sekunden stand der gefrorene Frosch im Schneewal
 - Selbsttest: `_pruef3011`.
 - Noch offen: Im Spiegel-Bild liegen die Untertitel auf der Ablage (Becher und Kerze ragen an den Text). Das Gehirn steht in drei Erklär-Bildern gleich da
   (reden/denken) – eine Handlung wie „löscht mit dem Radiergummi“ gibt es nicht.
+
+## Prüfung 30.11.2026, 18-Uhr-Termin (Video 254 „Der Honigdachs: Warum das furchtloseste Tier der Welt unsterblich wirkt“, Kategorie `fakten`)
+Gezeigt wurde 75 Sekunden lang ein Schimpanse (Besetzung der Text-KI: `dachs` = chimp, `kobra` = spider), die Kobra war eine Spinne, bei jedem „Dachs“ standen
+Hausdächer in der Savanne (Bibliothek: „dach“ + Beugungs-s), bei „sechs Löwen“ ein Löwe neben dem Affen vor einem Haus, bei „keinerlei Angstgefühl“ ein Mensch
+neben einem Gehirn, das Auto fuhr durch eine Stadtstraße, auf dem Titelbild stand nur die Zuschauer-Figur.
+- Wesen `badger` (`extras.creature`; Honigdachs: flach und lang, schwarz mit grauweißem Rückenmantel und hellem Saum, Grabkrallen). action `walk`/`run`, `roar`
+  (faucht), `twist` (Kopf nach hinten gedreht, Drehfalten – „dreht sich in seiner Haut um“), `eat` (Schlange hängt aus dem Maul), `out` (ohnmächtig, Sternchen),
+  `sleep` (Zzz). Wesen `cobra` (aufgerichtet mit Nackenschild, züngelt; `strike` = stößt mit Giftzähnen vor, `limp` = liegt schlaff) und `snake` (ohne Schild,
+  braun – Puffotter). Größen in `HERO_SIZE`/`CREATURE_SIZE`, alle drei in `LONG_KINDS`.
+- Regie `stage._badger_story` (ganz am Schluss von `direct`, greift, wenn Thema oder ein Satz „Honigdachs“ nennt – `stage.badger_story`): jeder Satz ohne Schaubild
+  spielt in der Savanne und zeigt den Dachs so, wie der Satz ihn beschreibt. Schlange/Gift/Biss → Kobra rechts, Dachs links (Biss: `strike`); „frisst/jagt …
+  Schlange“ → `eat`; ohnmächtig/bricht zusammen → `out`; schläft/verschläft → `sleep`; Löwe → großer Löwe und kleiner Dachs, bei vertreiben/verjagen laufen zwei
+  Löwen davon; „dreht sich in seiner Haut um“ kurz nach einem Löwen-Satz → Löwe hinter ihm, Dachs `twist`; Bienen → zorniger Schwarm; Auto → Auto in der Savanne;
+  Satz nur an die Zuschauer („Würdest du …?“) → Mensch links, Dachs klein rechts. Sonst der Dachs allein, wechselnd Mitte/seitlich/gespiegelt. Alle übrigen
+  Figuren und Requisiten des Drehbuchs entfallen. Wortlisten `BG_*_RE`. Titelbild: der fauchende Dachs (`TOPIC_CREATURES`, `poster`).
+- Bibliothek: `library.NOT_FORMS` – Beugungsformen, die ein anderes Wort sind („Dachs“ ist kein „Dach“, „Busen“ kein „Bus“). Die automatisch gelernte Zeichnung
+  `königskobra` (Alias „schlage“) ist aus `shapes.json` entfernt, das Wesen `cobra` ersetzt sie.
+- Drehbuch-Anleitung (`writer`): badger, cobra, snake eingetragen. Selftest: `_badger`.
+- Offen: andere Gegner des Dachses (Hyäne, Leopard, Schakal), der Bienenstock und Werkzeuge haben kein eigenes Bild; der Löwe „beißt“ nicht sichtbar zu.

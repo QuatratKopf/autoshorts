@@ -2696,6 +2696,7 @@ def direct(scenes, times, topic="", style="", look=""):
     _mirror_msg(scenes, topic, style, main_id)
     _screen_msg(scenes, topic, style, main_id)
     _fridge_open(scenes)
+    _badger_story(scenes, topic, main_id)
     for sc in scenes:                                     # „Du sitzt auf dem Sofa“: die Figur sitzt AUF dem Sofa, nicht auf einem Hocker davor (Prüfung 29.11.2026, Video 242)
         if isinstance(sc, dict) and not isinstance(backdrop(sc), dict) and places.resolve(backdrop(sc)) == "livingroom" and str(sc.get("shot") or "") in ("", "wide", "event"):
             acts_s = [a_ for a_ in (sc.get("actors") or []) if isinstance(a_, dict)]
@@ -4789,6 +4790,128 @@ def _frost_frog(scenes, topic="", main_id="du"):
 
 
 
+# Honigdachs (Prüfung 30.11.2026, Video 254 „Der Honigdachs: Warum das furchtloseste Tier der Welt unsterblich wirkt“): Die Text-KI besetzte den Dachs als
+# Schimpansen und die Kobra als Spinne, die Bibliothek stellte bei „Dachs“ Hausdächer in die Savanne, bei „sechs Löwen“ stand ein Löwe neben dem Affen vor einem
+# Haus, bei „keinerlei Angstgefühl“ ein Mensch neben einem Gehirn. Die Regie zeigt in jedem Satz den Honigdachs (`extras.creature("badger")`) in der Savanne so,
+# wie der Satz ihn beschreibt: vor der aufgerichteten Kobra, gebissen und ohnmächtig, schlafend, mit der Schlange im Maul, vor dem Löwen, der Löwen verjagt.
+BADGER_RE = r"honigdachs"
+BG_SNAKE_RE = r"kobra|schlange|puffotter|\botter\b|mamba|\bviper|\bnatter|giftzähne|giftzahn"
+BG_PUFF_RE = r"puffotter|\botter\b|\bviper"
+BG_EAT_RE = (r"\bfrisst|\bfressen|verspeis|verschling|\bsnack|mahlzeit|frühstück|mittagessen|abendessen|speiseplan|speisekarte|leibspeise|leibgericht|\bkaut|"
+             r"weiterfr|\bbeute\b|\bjagt\b|\bjagen\b|erbeutet|schmeck")
+BG_BITE_RE = r"gebissen|\bbiss\b|schlangenbiss|beißt (?:\w+ ){0,3}zu\b|zubeiß|zuschnapp|giftzähne|giftzahn|\bzubiss"
+BG_OUT_RE = r"ohnmächtig|ohnmacht|bricht (?:\w+ ){0,6}zusammen|zusammenbr|kippt (?:\w+ ){0,3}um\b|bewusstlos|fällt (?:\w+ ){0,3}um\b|regungslos|wie tot|\bkoma\b|gelähmt"
+BG_SLEEP_RE = r"schläft|schlaf\b|schlafen|verschl[aä]f|nickerchen|\bdöst|ausgeschlafen|\bschlummer"
+BG_WAKE_RE = r"steht (?:\w+ ){0,4}auf\b|wacht (?:\w+ ){0,3}auf\b|erwacht|aufwach|rappelt|schüttelt sich|wieder (?:auf den beinen|fit|wach)"
+BG_LION_RE = r"\blöwen?\b|löwin|raubkatze|löwenrudel"
+BG_FLEE_RE = (r"vertreib|verjag|verscheuch|in die flucht|flieh|flücht|weich\w* (?:\w+ ){0,2}zurück|zurückweich|reißaus|rückzug|ziehen (?:\w+ ){0,3}ab\b|"
+              r"lassen (?:\w+ ){0,4}(?:in ruhe|liegen)|geben (?:\w+ ){0,3}auf\b|nehmen (?:\w+ ){0,2}abstand|machen (?:\w+ ){0,3}bogen")
+BG_TWIST_RE = r"dreht (?:\w+ ){0,8}(?:haut|um)\b|windet|in seiner (?:\w+ )?haut|in ihrer (?:\w+ )?haut|umdrehen|herumdrehen"
+BG_FIERCE_RE = (r"greift|angriff|attack|kämpf|kampf|furchtlos|mutig|aggressiv|wütend|legt sich (?:\w+ ){0,3}an\b|faucht|knurrt|droht|keine angst|kennt (?:\w+ ){0,2}angst|"
+                r"angstfrei|stellt sich|gibt (?:\w+ ){0,2}auf\b|rückwärtsgang|zähne")
+BG_WALK_RE = r"läuft|wandert|streift|trabt|unterwegs|\bsucht\b|\bgräbt|marschiert|zieht (?:\w+ ){0,3}(?:los|weiter)"
+BG_BEE_RE = r"biene|bienenstock|bienennest|bienenstöck|\bwaben?\b|\bstiche?n?\b|stachel"
+BG_CAR_RE = r"\bautos?\b|geländewagen|\bjeeps?\b|fahrzeug"
+BG_YOU_RE = r"\b(?:du|dich|dir|dein\w*)\b"
+BG_NIGHT_RE = r"\bnachts\b|in der nacht|bei nacht|dunkelheit|nachtaktiv"
+
+
+def badger_story(scenes, topic=""):
+    texts = " ".join(str(sc.get("text") or "").lower() for sc in scenes if isinstance(sc, dict))
+    return bool(re.search(BADGER_RE, str(topic or "").lower() + " " + texts))
+
+
+def _badger_story(scenes, topic="", main_id="du"):
+    if not badger_story(scenes, topic):
+        return scenes
+    run, lion_ago = 0, 9
+
+    def beast(kind, **kw):
+        a = {"id": "_" + kind + str(kw.pop("n", "")), "kind": kind, "action": "idle", "emotion": "", "emote": "", "say": "", "hold": "", "facing": "right", "speaks": False, "pos": "center"}
+        a.update(kw)
+        return a
+    for sc in scenes:
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        shot = str(sc.get("shot") or "")
+        lion_ago += 1
+        if shot == "graphic" and graphics.clean(sc.get("graphic")):
+            run = 0
+            continue
+        acts_in = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        snake = bool(re.search(BG_SNAKE_RE + r"|\bgift\w*|nervengift|" + BG_BITE_RE, low))
+        skind = "snake" if re.search(BG_PUFF_RE, low) and not re.search(r"kobra", low) else "cobra"
+        lion = bool(re.search(BG_LION_RE, low))
+        twist = bool(re.search(BG_TWIST_RE, low))
+        sleep = bool(re.search(BG_SLEEP_RE, low))
+        out = bool(re.search(BG_OUT_RE, low)) and not sleep
+        fierce = bool(re.search(BG_FIERCE_RE, low))
+        props, lying = [], False
+        if lion or (twist and lion_ago <= 2):
+            lion_ago = 0 if lion else lion_ago
+            if twist:                                     # gepackt: der Löwe steht hinter ihm, der Dachs dreht den Kopf in seiner losen Haut nach hinten und beißt zurück
+                acts = [beast("lion", pos=290, facing="right", action="roar", _ksz=0.95), beast("badger", pos=700, facing="right", action="twist", hero=True, _ksz=0.66)]
+            elif re.search(BG_FLEE_RE, low):              # die Löwen weichen: sie laufen nach rechts aus dem Bild, der kleine Dachs faucht hinterher
+                acts = [beast("badger", pos=190, facing="right", action="roar", hero=True, _ksz=0.5),
+                        beast("lion", n=1, pos=540, facing="right", action="run", emotion="scared", _ksz=0.62),
+                        beast("lion", n=2, pos=860, facing="right", action="run", emotion="scared", _ksz=0.62)]
+            else:
+                acts = [beast("badger", pos=270, facing="right", action="roar" if fierce else "idle", hero=True, _ksz=0.62),
+                        beast("lion", pos=760, facing="left", action="roar", _ksz=1.0)]
+            run = 0
+        elif twist:
+            acts = [beast("badger", pos="center", facing="right", action="twist", hero=True, _ksz=1.2)]
+            run = 0
+        elif sleep or out:
+            lying = True
+            acts = [beast("badger", pos=430 if snake and out else "center", facing="right", action="sleep" if sleep else "out", hero=True, _ksz=1.0 if snake and out else 1.25)]
+            if snake and out:                             # „wird gebissen und bricht zusammen“: die Schlange steht noch daneben
+                acts.append(beast(skind, pos=860, facing="left", _ksz=0.72))
+            run = 0
+        elif snake and re.search(BG_BITE_RE, low):
+            acts = [beast("badger", pos=300, facing="right", action="roar", hero=True, _ksz=0.95), beast(skind, pos=740, facing="left", action="strike", _ksz=0.9)]
+            run = 0
+        elif snake and re.search(BG_EAT_RE, low) and not re.search(r"\bwie\b[^.!?]*\?", low):
+            acts = [beast("badger", pos=500, facing="right", action="eat", hero=True, _ksz=1.3)]
+            run = 0
+        elif snake:
+            acts = [beast("badger", pos=290, facing="right", action="roar" if fierce else "idle", hero=True, _ksz=0.95), beast(skind, pos=790, facing="left", _ksz=0.9)]
+            run = 0
+        elif re.search(BG_BEE_RE, low):                   # Bienenstock: ein zorniger Schwarm, der Dachs bleibt ungerührt
+            acts = [beast("badger", pos=330, facing="right", action="walk" if re.search(BG_WALK_RE, low) else "idle", hero=True, _ksz=1.05)] + \
+                [beast("bee", n=j, pos=x, facing="left", emotion="angry", _ksz=0.5) for j, x in enumerate((690, 850, 980))]
+            run = 0
+        elif re.search(BG_CAR_RE, low):
+            acts = [beast("badger", pos=300, facing="right", action="roar", hero=True, _ksz=0.8)]
+            props = [{"type": "car", "pos": "right"}]
+            run = 0
+        elif re.search(BG_YOU_RE, low) and not re.search(r"\b(?:er|ihn|ihm)\b|dachs|\btier\b", low):   # der Satz spricht nur die Zuschauer an: Mensch links, der Dachs klein daneben
+            human = next((dict(a) for a in acts_in if not a.get("kind") and not str(a.get("id") or "").startswith("_")), None) or \
+                {"id": main_id, "emotion": "", "emote": "", "say": "", "hold": "", "speaks": False}
+            human.pop("to", None)
+            human.update(pos=300, facing="right", action="think" if "?" in low else "idle", emote="")
+            if str(human.get("emotion") or "") in ("scared", "shocked", "sad", "angry"):
+                human["emotion"] = ""
+            acts = [human, beast("badger", pos=770, facing="left", hero=True, _ksz=0.62)]
+            run = 0
+        else:
+            x_, ksz_ = ((540, 1.3), (410, 1.12), (660, 1.2))[run % 3]   # nie dreimal dasselbe Bild: mal mittig groß, mal seitlich, gespiegelt
+            acts = [beast("badger", pos=x_, facing="left" if run % 2 else "right", hero=True, _ksz=ksz_,
+                          action="roar" if fierce else "walk" if re.search(BG_WALK_RE, low) else "idle")]
+            run += 1
+        sc.update(actors=acts, crowd="", float="", place="savannah", backdrop=None, time="night" if re.search(BG_NIGHT_RE, low) else "day", weather="", props=props, mood="")
+        if shot in ("event", "insert", "close", "mirror"):
+            sc["shot"] = ""
+        if lying or len(acts) > 1:
+            sc["_no_cut"] = True                          # kein näherer Gegenschnitt: der liegende Dachs rutschte unter die Untertitel, Paare würden angeschnitten
+        ov = sc.get("overlay")
+        if isinstance(ov, dict) and str(ov.get("type") or "") == "stamp" and lying:
+            sc["overlay"] = None
+        sc["_cute"] = "badger"
+    return scenes
+
+
 # Tiefsee-Anglerfisch (Prüfung 26.11.2026, Video 222 „Tiefsee-Anglerfisch: Die gefährlichste Falle der Welt“): 80 Sekunden lang schwamm ein lächelnder
 # orangefarbener Clownfisch mit Sprechblase „HI!“ durchs Bild, die „nach innen gebogenen Zähne“ waren ein rosa Menschengebiss, bei „Kleine Fische schwimmen
 # ins Licht“ war der Meeresgrund leer. Die Regie zeigt in jedem Satz den Anglerfisch (`extras.creature("angler")`) so, wie der Satz ihn beschreibt.
@@ -5800,7 +5923,7 @@ def _lake_story(scenes, topic="", main_id="du"):
 
 
 # Tier/Wesen im Titel → es wird die Hauptfigur des Videos (wie in den Vorbild-Shorts: die Spinne ist fast in jeder Szene, mit Gefühl)
-TOPIC_CREATURES = [(r"ki-agent|\bagent|\bbots?\b|chatbot|\bassistent|\bki\b|künstliche intelligenz|\bclaude\b|chatgpt|sprachmodell", "agent"),
+TOPIC_CREATURES = [(r"honigdachs", "badger"), (r"ki-agent|\bagent|\bbots?\b|chatbot|\bassistent|\bki\b|künstliche intelligenz|\bclaude\b|chatgpt|sprachmodell", "agent"),
                    (r"\bvirus|\bviren|bakterie|\bkeim|erreger|grippe|infektion", "virus"), (r"\bzelle|zellen|blutkörperchen|immunsystem", "cell"),
                    (r"spinne|tarantel|vogelspinne|weberknecht|kreuzspinne", "spider"), (r"(?<!säbelzahn)katze|kater|kätzchen", "cat"), (r"\bhund(e|es|en|chen)?\b|\bhunde(?!rt)\w|welpe", "dog"),
                    (r"biene", "bee"), (r"wespe|hornisse", "wasp"), (r"\bhai\b|haie|weißer hai", "shark"), (r"\bfisch|goldfisch", "fish"),
@@ -5843,7 +5966,7 @@ SEA_HUMAN_RE = r"\bmensch\w*|\bforscher\w*|wissenschaftler\w*|\bdein\w*|\bdu\b|\
 SEA_PEOPLE_RE = r"^(?:wir )?menschen (?:haben|besitzen|sehen|können|brauchen|schaffen)\b|ein(?:es)? menschliche[rsn]? (?:wimpernschlag|auge|hand)|\bals ein wimpernschlag"   # der Satz handelt von Menschen – auch wenn das Drehbuch dort das Tier hinstellt
 TANK_RE = r"\bbecken\b|plastikbecken|kunststoffbecken|acrylbecken|acrylglas|aquarium\b|aquarien\b"
 CAVI_RE = r"dampfblase|gasblase|kavitation|blasen? (?:kollabier|implodier|platz|fall\w* zusammen)|(?:kollabier|implodier|platz)\w* (?:die|diese) blase|druckwelle"
-LONG_KINDS = ("shrimp", "mantis", "axolotl", "tardigrade", "jelly", "cheetah", "eagle", "flea", "dolphin", "cow", "pig", "lion", "whale", "chimera", "frog", "woodfrog", "platypus", "puffer", "angler", "sabertooth")          # breiter als hoch: keine Großaufnahme, Kamera lässt sie ganz im Bild
+LONG_KINDS = ("shrimp", "mantis", "axolotl", "tardigrade", "jelly", "cheetah", "eagle", "flea", "dolphin", "cow", "pig", "lion", "whale", "chimera", "frog", "woodfrog", "platypus", "puffer", "angler", "sabertooth", "badger", "cobra", "snake")          # breiter als hoch: keine Großaufnahme, Kamera lässt sie ganz im Bild
 # Winzlinge, die überall vorkommen (Moos, Eis, Weltall): als Figur an dem Ort, von dem der Satz spricht
 ANY_CREATURES = [(r"bärtierchen|wasserbär|tardigrad", "tardigrade"), (r"\bgepard", "cheetah"), (r"\badler|greifvogel|greifvögel", "eagle"), (r"\bfloh|\bflöhe", "flea")]
 # Landtiere und Vögel als Figur der Szene: bleiben nur einen Folgesatz, und nur, wenn er sichtbar weiter vom Tier handelt
@@ -5886,7 +6009,7 @@ def _sea_default(scenes, topic):
     return next(iter(kinds)) if len(kinds) == 1 else None
 
 
-HERO_SIZE = {"cheetah": 1.45, "eagle": 1.5, "flea": 1.35, "shrimp": 1.6, "mantis": 1.6, "jelly": 1.4, "axolotl": 1.6, "tardigrade": 1.5, "agent": 0.8, "brain": 1.6, "virus": 0.75, "cell": 0.75, "spider": 1.15, "cat": 0.95, "dog": 1.0, "bee": 1.0, "wasp": 1.0, "bird": 1.0, "fish": 0.8, "shark": 0.9, "diver": 1.3, "dolphin": 1.5, "cow": 1.25, "pig": 1.1, "chimp": 1.2, "mosquito": 1.0, "fly": 1.0, "lion": 1.3, "whale": 1.75, "chimera": 1.35, "frog": 1.25, "woodfrog": 1.25, "platypus": 1.45, "puffer": 1.35, "angler": 1.5, "sabertooth": 1.3}   # Hauptfigur: etwa halb so hoch wie ein Mensch
+HERO_SIZE = {"cheetah": 1.45, "eagle": 1.5, "flea": 1.35, "shrimp": 1.6, "mantis": 1.6, "jelly": 1.4, "axolotl": 1.6, "tardigrade": 1.5, "agent": 0.8, "brain": 1.6, "virus": 0.75, "cell": 0.75, "spider": 1.15, "cat": 0.95, "dog": 1.0, "bee": 1.0, "wasp": 1.0, "bird": 1.0, "fish": 0.8, "shark": 0.9, "diver": 1.3, "dolphin": 1.5, "cow": 1.25, "pig": 1.1, "chimp": 1.2, "mosquito": 1.0, "fly": 1.0, "lion": 1.3, "whale": 1.75, "chimera": 1.35, "frog": 1.25, "woodfrog": 1.25, "platypus": 1.45, "puffer": 1.35, "angler": 1.5, "sabertooth": 1.3, "badger": 1.25, "cobra": 1.1, "snake": 1.1}   # Hauptfigur: etwa halb so hoch wie ein Mensch
 
 
 def _topic_creature(scenes, topic):
@@ -7241,7 +7364,7 @@ TEXT_PROPS = [(r"friseurschere|haarschere|\bscheren?\b(?! (?:zwischen|geht|öffn
 MAP_HINTS = ((r"ganz deutschland|in deutschland|deutschlandweit|bundesweit|bundesländer|jeder deutsche|alle deutschen", "germany"),
              (r"weltweit|auf der ganzen welt|alle länder|rund um den globus|weltbevölkerung|alle kontinente|die ganze erde|die ganze welt", "worldmap"))
 # Tiere neben Menschen: Größe im Verhältnis zur Figur (1.0 = menschengroß). „Riesen…“-Themen heben das auf (giant).
-CREATURE_SIZE = {"cheetah": 1.0, "eagle": 0.8, "flea": 0.4, "shrimp": 0.5, "mantis": 0.5, "jelly": 0.6, "axolotl": 0.5, "tardigrade": 0.5, "brain": 1.6, "spider": 0.38, "cat": 0.42, "dog": 0.55, "bird": 0.45, "bee": 0.45, "wasp": 0.45, "diver": 1.1, "dolphin": 1.0, "cow": 0.9, "pig": 0.6, "chimp": 0.75, "mosquito": 0.45, "fly": 0.45, "lion": 1.15, "whale": 1.4, "chimera": 1.05, "frog": 0.34, "woodfrog": 0.34, "platypus": 0.55, "puffer": 0.6, "angler": 0.9, "wecker": 0.72, "vacuum": 1.1, "sabertooth": 1.1}
+CREATURE_SIZE = {"cheetah": 1.0, "eagle": 0.8, "flea": 0.4, "shrimp": 0.5, "mantis": 0.5, "jelly": 0.6, "axolotl": 0.5, "tardigrade": 0.5, "brain": 1.6, "spider": 0.38, "cat": 0.42, "dog": 0.55, "bird": 0.45, "bee": 0.45, "wasp": 0.45, "diver": 1.1, "dolphin": 1.0, "cow": 0.9, "pig": 0.6, "chimp": 0.75, "mosquito": 0.45, "fly": 0.45, "lion": 1.15, "whale": 1.4, "chimera": 1.05, "frog": 0.34, "woodfrog": 0.34, "platypus": 0.55, "puffer": 0.6, "angler": 0.9, "wecker": 0.72, "vacuum": 1.1, "sabertooth": 1.1, "badger": 0.6, "cobra": 0.7, "snake": 0.6}
 GIANT_RE = r"riesen|riesig|gigant|monströs|so groß wie|meterhoh|haushoh|mutier"
 # Nur hier laufen Passanten durchs Bild – auf dem Feld, im Wald, im Keller ist niemand unterwegs
 CROWD_PLACES = ("headquarters", "street", "park", "village", "beach", "icesea", "harbor", "gasstation", "station", "transit", "supermarket", "supermarket_empty", "hospital", "office",
@@ -8126,7 +8249,7 @@ def poster(spec: dict, cast: dict, out: Path, topic=""):
     if spec.get("hero_kind") is not None:                # von poster_hero gewählt (Titel/Szenen) – nicht blind die Besetzungsliste
         cast_kind = str(spec.get("hero_kind") or "")
     if hero is None and (kind in extras.CREATURES or cast_kind in extras.CREATURES):
-        res = extras.creature(kind if kind in extras.CREATURES else cast_kind, 0.4, 1, 0.0 if frost_f else 0.6, "", 1.6, "frozen" if frost_f else "")
+        res = extras.creature(kind if kind in extras.CREATURES else cast_kind, 0.4, 1, 0.0 if frost_f else 0.6, "", 1.6, "frozen" if frost_f else "roar" if (kind if kind in extras.CREATURES else cast_kind) == "badger" else "")
         if res and res[0].getbbox():
             hero = res[0].crop(res[0].getbbox())
             if frost_f:                                   # halb durchsichtiges Eis wird auf dem weißen Aufkleber-Grund grau: deckend auf Eisblau legen

@@ -163,6 +163,10 @@ def names():
     return sorted(LIB)
 
 
+# Beugungsformen, die ein anderes Wort sind: „Dachs“ ist kein „Dach“ (Prüfung 30.11.2026, Video 254 – beim Honigdachs standen Hausdächer in der Savanne)
+NOT_FORMS = {"dach": r"(?!dachs(?:e[ns]?)?\b)", "bus": r"(?!busen\b)"}
+
+
 def text_props():
     """(Suchmuster, Requisite) für die Regie: Wird ein gelernter Gegenstand im Satz genannt, erscheint er im Bild."""
     out = []
@@ -173,7 +177,7 @@ def text_props():
     for name, item in LIB.items():
         words = [name] + item["aliases"]
         # ganzes Wort (mit Beugungsendung): „Ball“ steckt nicht in „Ballerspiele“, „Chip“ nicht in „Chipstüte“
-        pat = "|".join(guard(w) + r"\b" + re.escape(w.replace("-", " ")).replace(r"\ ", r"[ -]?") + r"(?:e?s|e?n|e)?\b" for w in words if len(w) > 2)
+        pat = "|".join(guard(w) + r"\b" + NOT_FORMS.get(w, "") + re.escape(w.replace("-", " ")).replace(r"\ ", r"[ -]?") + r"(?:e?s|e?n|e)?\b" for w in words if len(w) > 2)
         if pat:
             out.append((pat, item["key"]))
     return out

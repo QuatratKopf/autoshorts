@@ -4075,6 +4075,170 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
             d.line((*P(hx - 14, hy - 48), *P(hx + 16, hy - 38)), fill=INK, width=max(2, int(7 * k)))   # schwere, finstere Brauen
             d.line((*P(hx + 34, hy - 38), *P(hx + 62, hy - 48)), fill=INK, width=max(2, int(7 * k)))
         cheek(hx - 30, hy + 20, 12)
+    elif kind in ("badger", "honigdachs", "honeybadger"):
+        # Honigdachs (Prüfung 30.11.2026, Video 254 „Der Honigdachs“ – 75 Sekunden lang stand ein Schimpanse im Bild): flacher, langer, gedrungener Körper,
+        # schwarzes Fell unten, grauweißer Mantel vom Scheitel über den Rücken bis zum Schwanz mit hellem Saum, kurze Beine mit langen Grabkrallen, kleiner Kopf.
+        # action "walk"/"run": trabt; "roar": Maul auf, Zähne; "twist": Kopf nach hinten gedreht (dreht sich in seiner losen Haut um); "eat": eine Schlange
+        # hängt aus dem Maul; "out": liegt ohnmächtig mit heraushängender Zunge; "sleep": liegt und schläft (Zzz)
+        blk = (58, 50, 54)
+        mant = (208, 206, 198)
+        rim = (246, 244, 236)
+        snc = (104, 132, 70)                                                     # Farbe der Schlange im Maul (wie `cobra`)
+        lying = action in ("out", "sleep")
+        twist = action == "twist"
+        roar = action in ("roar", "attack") or twist
+        eat = action == "eat"
+        walk = action in ("walk", "run")
+        sw = math.sin(t * (12 if action == "run" else 7)) if walk else 0.0
+        oy = 0.0 if lying else bob * 0.2 - (abs(sw) * 6 if walk else 0)
+        wag = math.sin(t * 3.4) * 8
+
+        def cap(x0, y0, x1, y1, yl, yr, col_):                                   # helle Kappe oben auf der Ellipse, unten gerade von (links, yl) nach (rechts, yr); gibt die Saumlinie zurück
+            mx, my, rx, ry = (x0 + x1) / 2, (y0 + y1) / 2, (x1 - x0) / 2 - 4, (y1 - y0) / 2 - 4
+            dl = math.asin(max(-0.95, min(0.95, (my - yl) / ry)))
+            dr = math.asin(max(-0.95, min(0.95, (my - yr) / ry)))
+            a0, a1 = math.pi + dl, 2 * math.pi - dr
+            pts = [(mx + rx * math.cos(a0 + (a1 - a0) * i / 20), my + ry * math.sin(a0 + (a1 - a0) * i / 20)) for i in range(21)]
+            poly(pts, col_, shade=0, line=False)
+            return pts[0], pts[-1]
+
+        def head(hx, hy, hf, shut=False, tongue=False):
+            X = lambda v: hx + hf * v
+            ell(min(X(-72), X(70)), hy - 56, max(X(-72), X(70)), hy + 50, blk)
+            if hf > 0:
+                e0, e1 = cap(X(-72), hy - 56, X(70), hy + 50, hy + 16, hy - 16, mant)
+            else:
+                e1, e0 = cap(X(70), hy - 56, X(-72), hy + 50, hy - 16, hy + 16, mant)
+            _stroke(d, [P(*e0), P(*e1)], 9 * k, rim)
+            ell(min(X(-40), X(-14)), hy - 2, max(X(-40), X(-14)), hy + 24, _dark(blk, 0.3), shade=0)             # kleines Ohr
+            mh_ = (20 + 5 * math.sin(t * 14)) if roar else (6 + 5 * abs(math.sin(t * 9))) if eat else 0
+            if roar or eat:
+                ell(min(X(30), X(96)), hy + 26, max(X(30), X(96)), hy + 58 + mh_, (96, 84, 86), shade=0)          # Unterkiefer
+                d.ellipse(B(min(X(38), X(90)), hy + 30, max(X(38), X(90)), hy + 50 + mh_), fill=(150, 40, 50))
+                if roar:
+                    for tx_ in (48, 78):
+                        poly([(X(tx_ - 6), hy + 48 + mh_), (X(tx_ + 6), hy + 48 + mh_), (X(tx_), hy + 32 + mh_)], (250, 250, 244), shade=0, line=False)
+            ell(min(X(28), X(102)), hy + 2, max(X(28), X(102)), hy + 46, (96, 84, 86), shade=0)                   # Schnauze
+            if roar:
+                for tx_ in (56, 86):
+                    poly([(X(tx_ - 6), hy + 40), (X(tx_ + 6), hy + 40), (X(tx_), hy + 58)], (250, 250, 244), shade=0, line=False)
+            ell(min(X(82), X(108)), hy + 6, max(X(82), X(108)), hy + 28, INK, shade=0, line=False)                # Nase
+            d.ellipse(B(min(X(90), X(98)), hy + 10, max(X(90), X(98)), hy + 16), fill=(255, 255, 255, 190))
+            if tongue:
+                ell(min(X(60), X(92)), hy + 40, max(X(60), X(92)), hy + 62, (240, 130, 150), shade=0)
+            if shut:
+                d.arc(B(min(X(20), X(48)), hy - 2, max(X(20), X(48)), hy + 22), 20, 160, fill=rim, width=max(2, int(6 * k)))
+            else:
+                fierce = "angry" if mood not in ("scared", "shocked", "sad", "happy") and not blink else None
+                eye(X(34), hy + 10, 13, fierce)
+
+        def paw(px, c2):
+            ell(px - 22, -24, px + 36, 6, c2, shade=0)
+            for c_ in range(3):                                                  # lange helle Grabkrallen
+                _stroke(d, [P(px + 22 + c_ * 9, -8), P(px + 40 + c_ * 9, 3)], 6 * k, rim)
+
+        if lying:
+            br = math.sin(t * 2.0) * (5 if action == "sleep" else 0)
+            stroke([(-186, -52), (-240, -40), (-268, -22 + wag * 0.3)], 28, blk)
+            for lx in (96, -96):                                                 # Beine der abgewandten Seite, steif nach vorn gestreckt
+                stroke([(lx, -58), (lx + 78, -44)], 30, _dark(blk, 0.25))
+            ell(-200, -128 - br, 150, -4, blk)
+            e0, e1 = cap(-200, -128 - br, 150, -4, -78, -84, mant)
+            _stroke(d, [P(*e0), P(*e1)], 9 * k, rim)
+            for lx in (70, -120):
+                stroke([(lx, -36), (lx + 84, -16)], 34, blk)
+                paw(lx + 84, blk)
+            ell(96, -108, 176, -10, blk, shade=0, line=False)
+            head(196, -60, 1, shut=True, tongue=action == "out")
+            if action == "out":                                                  # Sternchen kreisen über dem Kopf
+                for i_s in range(3):
+                    a_s = t * 3 + i_s * 2.094
+                    sx_, sy_ = 196 + math.cos(a_s) * 62, -150 + math.sin(a_s) * 16
+                    poly([(sx_, sy_ - 14), (sx_ + 5, sy_ - 4), (sx_ + 15, sy_ - 3), (sx_ + 7, sy_ + 4), (sx_ + 9, sy_ + 14), (sx_, sy_ + 8), (sx_ - 9, sy_ + 14),
+                          (sx_ - 7, sy_ + 4), (sx_ - 15, sy_ - 3), (sx_ - 5, sy_ - 4)], (255, 214, 70), shade=0)
+            else:                                                                # Zzz steigt auf
+                for i_z in range(3):
+                    ph_ = (t * 0.5 + i_z / 3) % 1.0
+                    s_ = 16 + 16 * ph_
+                    zx, zy = 150 - ph_ * 70 + i_z * 6, -150 - ph_ * 150
+                    stroke([(zx, zy), (zx + s_, zy), (zx, zy + s_), (zx + s_, zy + s_)], 6, (255, 255, 255))
+        else:
+            stroke([(-186, -128 + oy), (-238, -150 + oy + wag * 0.5), (-264, -176 + oy + wag)], 30, blk)          # kurzer buschiger Schwanz
+            _stroke(d, [P(-192, -140 + oy), P(-240, -162 + oy + wag * 0.5)], 12 * k, mant)
+            for lx, e in ((84, -sw), (-128, sw)):                                # Beine der abgewandten Seite
+                stroke([(lx, -92 + oy), (lx + 4 + e * 28, -16)], 34, _dark(blk, 0.25))
+                ell(lx - 18 + e * 28, -24, lx + 38 + e * 28, 4, _dark(blk, 0.25), shade=0)
+            ell(-200, -196 + oy, 140, -52 + oy, blk)                             # langer, flacher Rumpf
+            e0, e1 = cap(-200, -196 + oy, 140, -52 + oy, -134 + oy, -134 + oy, mant)
+            _stroke(d, [P(*e0), P(e1[0] - (0 if twist else 30), e1[1])], 9 * k, rim)
+            if twist:                                                            # die lose Haut wirft Drehfalten
+                for fx_ in (20, 58, 96):
+                    _stroke(d, [P(fx_, -186 + oy), P(fx_ + 26, -130 + oy), P(fx_ + 6, -70 + oy)], 5 * k, (128, 118, 120))
+            for lx, e in ((108, sw), (-100, -sw)):
+                stroke([(lx, -92 + oy), (lx + 4 + e * 28, -16)], 38, blk)
+                paw(lx + 4 + e * 28, blk)
+            if twist:
+                stroke([(96, -150 + oy), (118, -214 + oy), (74, -238 + oy)], 66, blk)
+                head(34, -236 + oy, -1)
+            else:
+                hx, hy = 178, -150 + oy + (10 if eat else 0)
+                ell(96, -188 + oy, 184, -78 + oy, blk, shade=0, line=False)      # Hals: der Kopf sitzt ohne Naht am Rumpf
+                poly([(96, -190 + oy), (150, -196 + oy), (150, -138 + oy), (96, -134 + oy)], mant, shade=0, line=False)
+                if eat:                                                          # die Schlange hängt schlaff aus dem Maul bis auf den Boden
+                    w_ = math.sin(t * 5) * 8
+                    stroke([(hx + 66, hy + 44), (hx + 98, hy + 84 + w_), (hx + 80, -56 + w_ * 0.5), (hx + 106, -16)], 24, snc)
+                    stroke([(hx + 48, hy + 46), (hx + 20, hy + 96 - w_ * 0.5), (hx + 34, -34)], 22, snc)
+                head(hx, hy, 1)
+    elif kind in ("cobra", "kobra", "snake", "schlange", "puffotter"):
+        # Kobra (Prüfung 30.11.2026, Video 254 – die „Königskobra“ war eine Spinne): aufgerollt am Boden, Vorderkörper aufgerichtet, gespreizter Nackenschild
+        # mit heller Bauchseite, gespaltene Zunge züngelt. `snake`: Giftschlange ohne Schild (Puffotter – sandbraun). action "strike": stößt mit offenem
+        # Maul und Giftzähnen vor; "limp": liegt schlaff am Boden
+        hood = kind in ("cobra", "kobra")
+        col = (104, 132, 70) if hood else (146, 104, 62)
+        bel = (232, 220, 156)
+        dk_ = _dark(col, 0.38)
+        strike = action in ("strike", "bite", "attack")
+        sway = math.sin(t * 2.2) * 12
+        if action in ("limp", "dead", "out"):
+            pts = [(-236, -16), (-156, -36), (-76, -16), (4, -36), (84, -18), (150, -24)]
+            stroke(pts, 40, col)
+            for x_, y_ in pts[1:-1]:
+                ell(x_ - 8, y_ - 20, x_ + 8, y_ + 18, dk_, shade=0, line=False)
+            hx, hy = 196, -32
+            ell(hx - 50, hy - 30, hx + 56, hy + 26, col)
+            for a_, b_ in (((hx + 8, hy - 16), (hx + 30, hy + 4)), ((hx + 30, hy - 16), (hx + 8, hy + 4))):       # Kreuz-Auge
+                d.line((*P(*a_), *P(*b_)), fill=INK, width=max(2, int(6 * k)))
+            _stroke(d, [P(hx + 50, hy + 10), P(hx + 88, hy + 20)], 5 * k, (214, 60, 70))
+        else:
+            stroke([(-120, -20), (-200, -26), (-238, -50 + sway * 0.3)], 20, col)                                # Schwanzspitze
+            ell(-164, -62, 152, 0, col)                                                                         # aufgerollter Körper
+            ell(-120, -108, 114, -46, col)
+            for bx_ in (-116, -58, 0, 58, 112):
+                ell(bx_ - 7, -52, bx_ + 7, -8, dk_, shade=0, line=False)
+            for bx_ in (-70, -10, 50):
+                ell(bx_ - 6, -98, bx_ + 6, -60, dk_, shade=0, line=False)
+            lunge = (72 + 14 * math.sin(t * 16)) if strike else 0
+            neck = [(10, -88), (-34 + sway * 0.4, -172), (-10 + sway, -262), (40 + sway + lunge * 0.7, -330 + lunge * 0.5)]
+            hx, hy = 78 + sway + lunge, -344 + lunge * 0.6
+            if hood:
+                ell(-98 + sway, -374, 86 + sway, -196, col)                                                     # gespreizter Nackenschild
+                ell(-50 + sway, -354, 72 + sway, -212, bel, shade=0, line=False)
+                for yy_ in (-322, -292, -262, -234):
+                    d.line((*P(-30 + sway, yy_), *P(56 + sway, yy_)), fill=_dark(bel, 0.25), width=max(2, int(5 * k)))
+            stroke(neck, 46, col)
+            _stroke(d, [P(x_ + 12, y_) for x_, y_ in neck[:3]], 14 * k, bel)
+            if strike:
+                ell(hx - 4, hy + 6, hx + 64, hy + 56, col, shade=0)                                             # aufgerissenes Maul mit Giftzähnen
+                d.ellipse(B(hx + 4, hy + 10, hx + 58, hy + 48), fill=(150, 40, 50))
+            ell(hx - 46, hy - 32, hx + 62, hy + 28, col)
+            if strike:
+                for tx_ in (30, 50):
+                    poly([(hx + tx_ - 5, hy + 22), (hx + tx_ + 5, hy + 22), (hx + tx_, hy + 46)], (250, 250, 244), shade=0, line=False)
+            elif (t % 1.3) < 0.5:
+                _stroke(d, [P(hx + 58, hy + 8), P(hx + 92, hy + 10)], 4 * k, (214, 60, 70))
+                _stroke(d, [P(hx + 92, hy + 10), P(hx + 106, hy + 2)], 3 * k, (214, 60, 70))
+                _stroke(d, [P(hx + 92, hy + 10), P(hx + 106, hy + 18)], 3 * k, (214, 60, 70))
+            eye(hx + 22, hy - 8, 11, "angry" if mood not in ("scared", "shocked", "sad") and not blink else None)
     elif kind in ("lion", "löwe", "loewe"):
         # Löwe (Prüfung 17.11.2026, „zäher als ein Löwe“): kräftige Raubkatze mit dunkler Mähne, breiter Brust, dicken Pranken und Schwanzquaste;
         # action = "roar": Maul weit offen, Kopf gehoben; action = "walk": schreitet
@@ -4404,7 +4568,7 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
     return out, ax / S, gy / S, fly
 
 
-CREATURES = ("woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum", "sabertooth", "shade")
+CREATURES = ("woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum", "sabertooth", "shade", "badger", "cobra", "snake")
 
 
 # ------------------------------------------------------------------ Werkstatt & Technik (Motor, Kran, Reifen, Getriebe …)

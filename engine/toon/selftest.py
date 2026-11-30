@@ -161,6 +161,53 @@ def _frostfrog():
     assert all(a.get("kind") == "frog" for sc_ in sd2 for a in sc_.get("actors") or [] if a.get("kind")), "der Pfeilgiftfrosch bleibt gelb"
 
 
+def _badger():
+    """Prüfung 30.11.2026 (Video 254 „Der Honigdachs“): in jedem Satz der Honigdachs in der Savanne, Kobra und Löwe als eigene Wesen – kein Schimpanse, keine Spinne, kein Hausdach."""
+    T = [("Ein einziges Tier frisst tödliche Kobras wie einen kleinen Snack.", ["badger"], "eat"),
+         ("Die Rede ist vom Honigdachs, dem furchtlosesten Tier der Welt.", ["badger"], None),
+         ("Sogar die Zähne eines Löwen können seine Haut kaum durchdringen.", ["badger", "lion"], None),
+         ("Wird er festgehalten, dreht er sich in seiner Haut um.", ["lion", "badger"], "twist"),
+         ("Aber wie überlebt er den Schlangenbiss?", ["badger", "cobra"], "roar"),
+         ("Er wird gebissen und bricht ohnmächtig zusammen.", ["badger", "cobra"], "out"),
+         ("Er schläft die Vergiftung zwei Stunden lang aus.", ["badger"], "sleep"),
+         ("Danach steht er auf und frisst die Schlange fertig.", ["badger"], "eat"),
+         ("Ein einziger Dachs vertreibt mehrere Löwen von ihrer Beute.", ["badger", "lion", "lion"], "roar"),
+         ("Würdest du dich das trauen?", ["", "badger"], None)]
+    sd = stage.direct([{"text": t_, "place": "savanne", "actors": [{"id": "dachs", "action": "talk"}, {"id": "kobra", "action": "talk"}][:1 + (n_ % 2)], "props": [{"type": "lib_dach"}], "overlay": None}
+                       for n_, (t_, _, _) in enumerate(T)], [(k * 4.0, k * 4.0 + 4.0) for k in range(len(T))], "Der Honigdachs: das furchtloseste Tier der Welt", "fakten")
+    cast_b = {"du": {"shirt": "grün", "gender": "w", "hair": "curly"}, "dachs": {"kind": "chimp"}, "kobra": {"kind": "spider"}}
+    for n_, (sc_, (t_, ks_, act_)) in enumerate(zip(sd, T)):
+        acts = sc_.get("actors") or []
+        if sc_.get("shot") == "graphic":                  # Schaubild der Regie („zwei Stunden“ → Uhr): bleibt
+            frame(dict(sc_), cast_b, 1.0)
+            continue
+        assert [str(a.get("kind") or "") for a in acts] == ks_, f"Satz {n_}: {ks_} erwartet: {[(a.get('kind'), a.get('action')) for a in acts]}"
+        bd_ = next(a for a in acts if a.get("kind") == "badger")
+        assert act_ is None or bd_.get("action") == act_, f"Satz {n_}: Dachs „{act_}“ erwartet, ist „{bd_.get('action')}“"
+        assert not sc_.get("props") and sc_.get("place") == "savannah", f"Satz {n_}: Savanne ohne Hausdach: {sc_.get('place')} {sc_.get('props')}"
+        for tt_ in (0.4, 2.2):
+            frame(dict(sc_), cast_b, tt_)
+    for k_, as_ in (("badger", ("", "walk", "run", "roar", "twist", "eat", "out", "sleep")), ("cobra", ("", "strike", "limp")), ("snake", ("", "strike", "limp"))):
+        for a_ in as_:
+            for f_ in (1, -1):
+                im_, _, _, _ = extras.creature(k_, 1.7, f_, 0.0, "", 1.0, a_)
+                bb_ = im_.getbbox()
+                assert bb_ and bb_[0] > 0 and bb_[2] < im_.width, f"{k_} {a_}: leer oder am Rand angeschnitten {bb_}"
+    assert stage.poster_hero("Der Honigdachs: das furchtloseste Tier der Welt", sd, cast_b) == "badger", "Titelbild: der Honigdachs"
+    from . import library as lib_
+    old_ = dict(lib_.LIB)
+    lib_.LIB["dach"] = {"name": "dach", "aliases": ["dächer"], "key": "lib_dach"}
+    try:
+        pat_ = next(p_ for p_, k_ in lib_.text_props() if k_.endswith("dach"))
+        import re as re_
+        assert re_.search(pat_, "auf dem dach") and re_.search(pat_, "die dächer") and not re_.search(pat_, "der dachs frisst") and not re_.search(pat_, "viele dachse"), "Dachs ist kein Dach"
+    finally:
+        lib_.LIB.clear()
+        lib_.LIB.update(old_)
+    sd2 = stage.direct([{"text": "Der Schimpanse benutzt Werkzeuge.", "place": "forest", "actors": [{"id": "affe", "kind": "chimp"}], "props": []}], [(0, 4)], "Schlaue Affen", "tiere")
+    assert not any(a.get("kind") == "badger" for a in sd2[0].get("actors") or []), "anderes Tier-Video bleibt, wie es ist"
+
+
 def _ausbau3011():
     """Ausbau 30.11.2026 (Plan „Das passiert nachts vor dem Spiegel im Dunkeln“: fratze, raubtier; dazu brot): Säbelzahnkatze als Wesen, Regie für das
     Raubtier der Steinzeit, Brot von Hand gezeichnet; die Fratze ist der Spiegel-Zustand „monster“."""
@@ -381,6 +428,7 @@ def main():
         errors.append(f"Bibliothek laden: {e}")
     check("Mathe-Schaubilder", _math)
     check("Waldfrosch: gefroren, auftauend, lebendig", _frostfrog)
+    check("Honigdachs: Dachs, Kobra und Löwe statt Schimpanse, Spinne und Hausdach", _badger)
     check("Prüfung 29.11. (2): Aufzählung mit Waldfrosch, unsterbliche Qualle", _pruef2911b)
     check("Prüfung 29.11. (3): Videospiel-Geld in der echten Welt", _pruef2911c)
     check("Ausbau 30.11.: Säbelzahnkatze (Raubtier), Fratze, Brot", _ausbau3011)

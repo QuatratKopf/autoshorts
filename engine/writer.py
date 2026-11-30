@@ -177,6 +177,9 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
   von selbst unter Wasser) · überall: tardigrade (Bärtierchen).
   Wildtiere an Land und in der Luft: cheetah (Gepard – action "run" = Galopp), eagle (Adler, fliegt), flea (Floh – action "jump" = springt hoch).
   Nennt der Satz Gepard, Adler oder Floh, zeigt die Regie das Tier von selbst groß und allein im Bild.
+  badger (Honigdachs – schwarz mit grauweißem Rückenmantel; action "roar" = faucht, "eat" = Schlange im Maul, "out" = ohnmächtig, "sleep" = schläft,
+  "twist" = dreht den Kopf nach hinten), cobra (Kobra mit Nackenschild; "strike" = stößt zu, "limp" = liegt schlaff), snake (Giftschlange ohne Schild, Puffotter).
+  In einem Video über den Honigdachs zeigt die Regie Dachs, Schlange und Löwen von selbst passend zum Satz – besetze ihn NIE als chimp, die Schlange nie als spider.
   lion (Löwe mit Mähne – action "roar" = brüllt; Ort "savannah" = Savanne mit Schirmakazien). sabertooth (Säbelzahnkatze, das Raubtier der Steinzeit –
   action "stalk" = schleicht geduckt, "roar" = reißt das Maul auf; nennt der Satz Säbelzahnkatze oder ein Raubtier der Steinzeit/Urzeit, zeigt die Regie
   sie von selbst groß und allein draußen – keinen Menschen von heute daneben stellen). Bärtierchen: action "tun" = eingerolltes, ausgetrocknetes
