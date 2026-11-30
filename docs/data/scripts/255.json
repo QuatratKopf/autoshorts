@@ -1,0 +1,587 @@
+{
+ "title": "Honigdachs: Das furchtloseste Tier der Welt",
+ "scenes": [
+  {
+   "text": "Kaum größer als ein kleiner Hund und zehn Kilo leicht.",
+   "see": "Eine wilde Kobra züngelt drohend am Boden der Savanne.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 540,
+     "hero": true,
+     "_ksz": 1.3
+    }
+   ],
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 10,
+    "unit": "KILO"
+   }
+  },
+  {
+   "text": "Das ist der Honigdachs, das furchtloseste Tier der Welt.",
+   "see": "Der Honigdachs erscheint selbstbewusst neben der Kobra.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "roar",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 410,
+     "hero": true,
+     "_ksz": 1.12
+    }
+   ]
+  },
+  {
+   "text": "Dabei lebt er in Afrika und Südasien und wiegt gerade mal zehn Kilo.",
+   "see": "Ein Zuschauer schaut ungläubig auf den kleinen Dachs.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 660,
+     "hero": true,
+     "_ksz": 1.2
+    }
+   ],
+   "overlay": {
+    "type": "card",
+    "text": "10 KILO"
+   }
+  },
+  {
+   "text": "Er stellt sich sogar brüllenden Löwen entgegen, die danach oft verschwinden.",
+   "see": "Ein riesiger Löwe brüllt den Honigdachs an.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "roar",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 270,
+     "hero": true,
+     "_ksz": 0.62
+    },
+    {
+     "id": "_lion",
+     "kind": "lion",
+     "action": "roar",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 760,
+     "_ksz": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Greift ein Raubtier an, dreht er sich in seiner extrem lockeren Haut einfach um.",
+   "see": "Der Löwe packt den Dachs, doch der Dachs dreht sich in der Haut um.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_lion",
+     "kind": "lion",
+     "action": "roar",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 290,
+     "_ksz": 0.95
+    },
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "twist",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 700,
+     "hero": true,
+     "_ksz": 0.66
+    }
+   ],
+   "overlay": {
+    "type": "tag",
+    "text": "EXTREM ZÄH"
+   }
+  },
+  {
+   "text": "Er beißt sofort zurück, bis der Angreifer genervt aufgibt.",
+   "see": "Der Dachs beißt dem Löwen frech in die Nase.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 540,
+     "hero": true,
+     "_ksz": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Außerdem plündert er voller Gier wilde Bienenstöcke für süßen Honig und Larven.",
+   "see": "Der Dachs klettert auf einen Baum zu einem Bienenstock.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 330,
+     "hero": true,
+     "_ksz": 1.05
+    },
+    {
+     "id": "_bee0",
+     "kind": "bee",
+     "action": "idle",
+     "emotion": "angry",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 690,
+     "_ksz": 0.5
+    },
+    {
+     "id": "_bee1",
+     "kind": "bee",
+     "action": "idle",
+     "emotion": "angry",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 850,
+     "_ksz": 0.5
+    },
+    {
+     "id": "_bee2",
+     "kind": "bee",
+     "action": "idle",
+     "emotion": "angry",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 980,
+     "_ksz": 0.5
+    }
+   ],
+   "overlay": {
+    "type": "tag",
+    "text": "HONIG-HUNGER"
+   }
+  },
+  {
+   "text": "Dabei stören ihn hunderte Bienenstiche wegen des dicken Fells überhaupt nicht.",
+   "see": "Bienen schwärmen um den Dachs, aber er frisst Seelenruhig weiter.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 330,
+     "hero": true,
+     "_ksz": 1.05
+    },
+    {
+     "id": "_bee0",
+     "kind": "bee",
+     "action": "idle",
+     "emotion": "angry",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 690,
+     "_ksz": 0.5
+    },
+    {
+     "id": "_bee1",
+     "kind": "bee",
+     "action": "idle",
+     "emotion": "angry",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 850,
+     "_ksz": 0.5
+    },
+    {
+     "id": "_bee2",
+     "kind": "bee",
+     "action": "idle",
+     "emotion": "angry",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 980,
+     "_ksz": 0.5
+    }
+   ]
+  },
+  {
+   "text": "Doch seine liebste Beschäftigung bleibt das Jagen von extrem giftigen Schlangen.",
+   "see": "Der Dachs greift eine giftige Puffotter an.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "eat",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 500,
+     "hero": true,
+     "_ksz": 1.3
+    }
+   ],
+   "overlay": {
+    "type": "stamp",
+    "text": "GIFTIG",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Wird er von einer tödlichen Kobra gebissen, passiert etwas Verrücktes.",
+   "see": "Die Kobra beißt den Dachs direkt in die Schnauze.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "roar",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 300,
+     "hero": true,
+     "_ksz": 0.95
+    },
+    {
+     "id": "_cobra",
+     "kind": "cobra",
+     "action": "strike",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 740,
+     "_ksz": 0.9
+    }
+   ],
+   "overlay": {
+    "type": "stamp",
+    "text": "TÖDLICH",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Er bricht plötzlich ohnmächtig zusammen und wirkt für alle wie tot.",
+   "see": "Der Dachs fällt wie tot um und liegt reglos im Sand.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "out",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": "center",
+     "hero": true,
+     "_ksz": 1.25
+    }
+   ]
+  },
+  {
+   "text": "Du denkst bestimmt, das war das Ende für das kleine Tier.",
+   "see": "Eine Uhr tickt schnell über dem schlafenden Dachs.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 540,
+     "hero": true,
+     "_ksz": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Falsch, seine Rezeptoren an den Nervenzellen verhindern das Andocken des Nervengifts.",
+   "see": "Eine Grafik zeigt Nervenzellen, an denen Gift-Partikel abprallen.",
+   "place": "savanne",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": []
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_synapse"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "badge",
+    "kicker": "IMMUN-SCHUTZ",
+    "text": "REZEPTOREN BLOCKEN",
+    "dark": false
+   }
+  },
+  {
+   "text": "Er schläft den Giftunfall einfach für ein paar Stunden gemütlich aus.",
+   "see": "Der Dachs schläft entspannt ein paar Stunden im Schatten.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "sleep",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": "center",
+     "hero": true,
+     "_ksz": 1.25
+    }
+   ],
+   "overlay": {
+    "type": "card",
+    "text": "SCHLAF-PAUSE"
+   }
+  },
+  {
+   "text": "Nach dem kurzen Schläfchen steht er auf, als wäre nichts geschehen.",
+   "see": "Der Dachs wacht munter auf und streckt sich.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 540,
+     "hero": true,
+     "_ksz": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Danach frisst er einfach die Schlange von vorhin fertig auf.",
+   "see": "Der Dachs knabbert gelassen an der erlegten Schlange.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "eat",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 500,
+     "hero": true,
+     "_ksz": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Kein anderes Tier zeigt so wenig Respekt vor Gefahren.",
+   "see": "Der Zuschauende schüttelt beeindruckt den Kopf.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 540,
+     "hero": true,
+     "_ksz": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Genau deshalb geht seine wilde Jagd am nächsten Tag weiter.",
+   "see": "Der Dachs spaziert stolz durch die Dunkelheit.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 410,
+     "hero": true,
+     "_ksz": 1.12
+    }
+   ]
+  },
+  {
+   "text": "Und genau dieses Geschöpf fordert Schlangen heraus und gewinnt fast immer.",
+   "see": "Der Dachs sieht eine neue Kobra am Wegesrand.",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_badger",
+     "kind": "badger",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 290,
+     "hero": true,
+     "_ksz": 0.95
+    },
+    {
+     "id": "_cobra",
+     "kind": "cobra",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 790,
+     "_ksz": 0.9
+    }
+   ]
+  }
+ ]
+}
