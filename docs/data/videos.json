@@ -10079,5 +10079,50 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7714003435850403111?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 257,
+  "category": "vergleich",
+  "topic": "Fahrlehrer gegen Pilot – wer verdient mehr?",
+  "status": "review",
+  "created": 1796062219.1653419,
+  "title": "Fahrlehrer gegen Pilot – wer verdient mehr?",
+  "description": "Fahrlehrer oder Pilot – wer hat am Ende des Monats mehr auf dem Konto?\nHier siehst du die Einnahmen, Fixkosten und die harte Realität im Beruf.\nZu wem würdest du ins Cockpit steigen?",
+  "hashtags": [
+   "#shorts",
+   "#pilot",
+   "#fahrschule",
+   "#gehalt",
+   "#vergleich",
+   "#beruf",
+   "#geld",
+   "#fyp"
+  ],
+  "tags": [
+   "fahrlehrer",
+   "pilot",
+   "gehalt vergleich",
+   "wer verdient mehr",
+   "berufe",
+   "einnahmen",
+   "kosten",
+   "stundenlohn",
+   "ausbildung",
+   "karriere"
+  ],
+  "thumb_text": "WER GEWINNT",
+  "missing": null,
+  "cover_ms": 87946,
+  "duration": 87.8,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-11-30 21:00",
+  "review_at": 1796062715.875052
  }
 ]
