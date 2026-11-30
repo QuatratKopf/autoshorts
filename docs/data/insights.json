@@ -1,5 +1,5 @@
 {
- "updated": 1796076886.6985624,
+ "updated": 1796078682.2693548,
  "enough": true,
  "counted": 57,
  "total": 60,
@@ -12,7 +12,7 @@
    "avg_views": 1977,
    "avg_likes": 44.3,
    "like_rate": 2.24,
-   "avg_score": 2665
+   "avg_score": 2666
   },
   {
    "slug": "liebe",
@@ -119,7 +119,7 @@
   "grusel": 0.5,
   "tiere": 0.85,
   "whatif": 1.13,
-  "comedy": 1.31,
+  "comedy": 1.32,
   "vergleich": 0.95,
   "motivation": 0.82,
   "nachricht": 0.5
@@ -137,12 +137,12 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "unbekannte",
   "nummer",
+  "unbekannte",
+  "klassikers",
   "scheibe",
   "jede",
-  "eines",
-  "klassikers"
+  "eines"
  ],
  "top": [
   {
