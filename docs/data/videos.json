@@ -9997,7 +9997,7 @@
   "id": 255,
   "category": "fakten",
   "topic": "Der Honigdachs: das furchtloseste Tier der Welt – Vorgaben: Nenne den Honigdachs spätestens im zweiten Satz beim Namen. Diese Punkte als Stichworte, nicht wörtlich abschreiben: lebt in Afrika und Südasien, kaum größer als ein kleiner Hund, etwa zehn Kilo schwer; steht im Guinness-Buch als furchtlosestes Tier der Welt; seine Haut ist dick, zäh und sehr locker – packt ihn ein Löwe, dreht er sich in seiner Haut um und beißt zurück; er stellt sich fauchend Löwen entgegen, die oft lieber abziehen; er jagt und frisst Giftschlangen wie Kobras und Puffottern; wird er gebissen, bricht er manchmal ohnmächtig zusammen, schläft ein paar Stunden wie tot, steht wieder auf und frisst die Schlange weiter; der Grund: veränderte Rezeptoren an seinen Nervenzellen, an denen das Nervengift der Kobra kaum andocken kann; er plündert Bienenstöcke für Honig und Larven, daher sein Name, die Stiche stören ihn kaum. Einzige Zahl: zehn Kilo. Keine Jahreszahlen. Nicht behaupten: unsterblich, schmerzfrei, kein Angstgefühl im Gehirn, Königskobra, greift Autos an, wie viele Menschen ein Biss tötet, wie viele Löwen. Kein leerer Schlusssatz – der letzte Satz führt zurück zur Schlange vom Anfang. Titel ohne das Wort unsterblich. Titelbild-Text: FRISST KOBRAS",
-  "status": "rendered",
+  "status": "discarded",
   "created": 1796053776.8248346,
   "title": "Honigdachs: Das furchtloseste Tier der Welt",
   "description": "Er legte sich mit Kobras an\nErfahre, warum der Honigdachs der absolute Endboss ist.\nWürdest du dich trauen, gegen ihn zu kämpfen?",
@@ -10028,7 +10028,8 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "error": "Bei der Prüfung verworfen: Prüfung: erster Neubau – Bienen auf dem Dachs, steht nach der Ohnmacht munter da; 256 ist online"
  },
  {
   "id": 256,
