@@ -9898,5 +9898,46 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Bei der Prüfung verworfen: Prüfung: Notizzettel lag auf dem Kopf des Gehirns"
+ },
+ {
+  "id": 253,
+  "category": "grusel",
+  "topic": "Was dein Gehirn tut, wenn du nachts im dunklen Zimmer ein Gesicht im Spiegel siehst",
+  "status": "rendered",
+  "created": 1796038178.175358,
+  "title": "Das passiert nachts vor dem Spiegel im Dunkeln",
+  "description": "Starre nachts nie zu lange in den Spiegel!\nDer Troxler-Effekt lässt dein eigenes Gesicht im Dunkeln verschwinden und Monster erschaffen.\nSiehst du im Dunkeln auch manchmal Fratzen?",
+  "hashtags": [
+   "#shorts",
+   "#grusel",
+   "#troxlereffekt",
+   "#psychologie",
+   "#fakten",
+   "#creepy",
+   "#viral",
+   "#wissen"
+  ],
+  "tags": [
+   "spiegel im dunkeln",
+   "Troxler-Effekt",
+   "gruselige fakten",
+   "gehirn illusion",
+   "gesicht im spiegel",
+   "optische täuschung",
+   "psychologie fakten",
+   "nachts im zimmer"
+  ],
+  "thumb_text": "NIE NACHTS HINSEHEN",
+  "missing": null,
+  "cover_ms": 82628,
+  "duration": 82.5,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
