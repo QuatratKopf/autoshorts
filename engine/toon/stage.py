@@ -2848,6 +2848,12 @@ def _mirror_between(sc, low, acts, main_id="du"):
             a.pop("small", None)
         sc.pop("_beside_bed", None)                         # neben dem Bett stand das Gehirn klein und blass
         hum = []
+    if brain and len(brain) == len([a for a in sc.get("actors") or [] if isinstance(a, dict)]) and isinstance(sc.get("overlay"), dict) \
+            and str(sc["overlay"].get("type") or "") in TALL_OV:
+        for a in brain:                                   # Notiz/Liste füllt das obere Bild: das Gehirn steht kleiner darunter (in Video 252 lag der Notizzettel auf seinem Kopf)
+            a["_ksz"], a["emote"] = 1.22, ""
+            if str(a.get("action") or "").lower() == "think":
+                a["action"] = "talk"                      # das Fragezeichen des Grübelns stünde hinter dem Zettel
     for a in hum:
         if str(a.get("action") or "").lower() in ("sleep", "lie", "sit") and not away:
             a["action"], a["emotion"] = "idle", a.get("emotion") or "worried"

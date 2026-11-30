@@ -228,6 +228,10 @@ def _pruef3011():
     assert [s_.get("mirror") for s_ in sd[:4]] == ["void", None, "fade", "void"], ("verblasst, dann Lücken als schwarze Augenhöhlen", [s_.get("mirror") for s_ in sd])
     for k_ in (1, 4):
         assert not hum(sd[k_]) and len(sd[k_]["actors"]) == 1, ("das Gehirn erklärt allein", sd[k_]["actors"])
+    sn_ = stage.direct([{"text": M[0][0], "place": "bathroom", "time": "night", "actors": [{"id": "du"}], "props": []},
+                        {"text": M[4][0], "place": "bedroom", "time": "night", "actors": [{"id": "gehirn", "action": "think"}], "props": [], "overlay": {"type": "note", "title": "GEHIRN-TRICK", "text": "Fehlende Teile werden erfunden"}}],
+                       [(0, 4), (4, 8)], "Was dein Gehirn tut, wenn du nachts im dunklen Zimmer ein Gesicht im Spiegel siehst", "grusel")
+    assert sn_[1]["actors"][0].get("_ksz") and sn_[1]["actors"][0]["_ksz"] < 1.3 and sn_[1]["actors"][0]["action"] != "think", ("unter dem Notizzettel steht das Gehirn kleiner", sn_[1]["actors"])
     for k_ in (1, 4, 5, 7):
         assert places.resolve(stage.backdrop(sd[k_])) == "bathroom", ("zwischen den Spiegel-Blicken bleibt das Bild im Bad", k_, sd[k_].get("place"))
         assert not any(str(a.get("action")) == "sleep" for a in sd[k_]["actors"]), ("vor dem Spiegel schläft niemand", k_)

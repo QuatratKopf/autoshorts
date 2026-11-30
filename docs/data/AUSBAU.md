@@ -1081,6 +1081,8 @@ Video übernommen – 70 von 80 Sekunden stand der gefrorene Frosch im Schneewal
 - Wesen `shade` (`extras.creature`): hohe dunkle Schattengestalt ohne Gesicht mit zwei fahlen Augen; um 150 Einheiten nach vorn versetzt gezeichnet, damit
   sie in der Großaufnahme hinter der Figur steht und nicht am Bildrand abgeschnitten wird. Die Text-KI besetzt sie nicht (steht nicht in `writer`).
 - Spiegel-Zustand: Nach „fade“ zeigen Lücken/Löcher/fehlende Stellen (`MIRROR_GAP_RE`, ohne Gehirn im Bild) die schwarzen Augenhöhlen („void“).
+- Nachtrag Video 252 (erster Neubau): Der Notizzettel („GEHIRN-TRICK“) lag auf dem Kopf des allein stehenden Gehirns. Steht das Gehirn allein unter einer
+  hohen Einblendung (`TALL_OV`), ist es kleiner (`_ksz` 1,22 – `small` geht bei der Bereinigung der Figuren verloren) und redet statt zu grübeln.
 - Selbsttest: `_pruef3011`.
 - Noch offen: Im Spiegel-Bild liegen die Untertitel auf der Ablage (Becher und Kerze ragen an den Text). Das Gehirn steht in drei Erklär-Bildern gleich da
   (reden/denken) – eine Handlung wie „löscht mit dem Radiergummi“ gibt es nicht.
