@@ -1,5 +1,5 @@
 {
- "updated": 1796035627.1264381,
+ "updated": 1796036823.5476685,
  "enough": true,
  "counted": 55,
  "total": 57,
@@ -12,7 +12,7 @@
    "avg_views": 1973,
    "avg_likes": 44.3,
    "like_rate": 2.24,
-   "avg_score": 2662
+   "avg_score": 2661
   },
   {
    "slug": "liebe",
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
-   "avg_views": 1101,
+   "avg_views": 1128,
    "avg_likes": 33.3,
-   "like_rate": 3.03,
-   "avg_score": 1614
+   "like_rate": 2.96,
+   "avg_score": 1641
   },
   {
    "slug": "musik",
@@ -119,15 +119,15 @@
   "grusel": 0.5,
   "tiere": 0.99,
   "whatif": 1.13,
-  "comedy": 1.3,
+  "comedy": 1.29,
   "vergleich": 0.94,
-  "motivation": 0.79,
+  "motivation": 0.8,
   "nachricht": 0.5
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1973 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 534 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2106 zu 1159 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2108 zu 1159 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -138,12 +138,12 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "nummer",
   "unbekannte",
-  "klassikers",
-  "scheibe",
+  "nummer",
+  "jede",
   "eines",
-  "jede"
+  "klassikers",
+  "scheibe"
  ],
  "top": [
   {
