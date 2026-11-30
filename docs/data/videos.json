@@ -9903,7 +9903,7 @@
   "id": 253,
   "category": "grusel",
   "topic": "Was dein Gehirn tut, wenn du nachts im dunklen Zimmer ein Gesicht im Spiegel siehst",
-  "status": "rendered",
+  "status": "published",
   "created": 1796038178.175358,
   "title": "Das passiert nachts vor dem Spiegel im Dunkeln",
   "description": "Starre nachts nie zu lange in den Spiegel!\nDer Troxler-Effekt lässt dein eigenes Gesicht im Dunkeln verschwinden und Monster erschaffen.\nSiehst du im Dunkeln auch manchmal Fratzen?",
@@ -9938,6 +9938,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b0d6096587c5cf2a5cb4b61",
+  "yt_status": "Zernio: published",
+  "yt_id": "qrWOqnTU9Sk",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b0d6096587c5cf2a5cb4b61",
+  "error": null
  }
 ]
