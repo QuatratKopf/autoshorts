@@ -1,5 +1,5 @@
 {
- "updated": 1796020117.3602798,
+ "updated": 1796021963.8529823,
  "enough": true,
  "counted": 54,
  "total": 57,
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
-   "avg_views": 1107,
+   "avg_views": 1101,
    "avg_likes": 33.3,
-   "like_rate": 3.01,
-   "avg_score": 1620
+   "like_rate": 3.03,
+   "avg_score": 1614
   },
   {
    "slug": "musik",
@@ -121,13 +121,13 @@
   "whatif": 1.12,
   "comedy": 1.37,
   "vergleich": 0.93,
-  "motivation": 0.79,
+  "motivation": 0.78,
   "nachricht": 0.5
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 2115 Aufrufe, 2.19 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 534 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2116 zu 1159 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2115 zu 1159 Punkte).",
   "Wörter in starken Titeln: tier, vier, gänsehaut."
  ],
  "words_good": [
@@ -140,9 +140,9 @@
   "remix",
   "nummer",
   "unbekannte",
-  "klassikers",
-  "eines",
   "jede",
+  "eines",
+  "klassikers",
   "scheibe"
  ],
  "top": [
