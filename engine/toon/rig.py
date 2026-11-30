@@ -15,7 +15,7 @@ COLORS = {
     "blau": (58, 104, 190), "rot": (196, 72, 66), "grün": (74, 138, 92), "gelb": (224, 180, 66),
     "orange": (220, 126, 60), "lila": (118, 88, 170), "pink": (206, 110, 150), "türkis": (52, 150, 152),
     "grau": (112, 118, 128), "weiß": (230, 230, 226), "schwarz": (40, 42, 50), "braun": (126, 90, 62),
-    "beige": (204, 184, 150), "oliv": (122, 132, 78),
+    "beige": (204, 184, 150), "oliv": (122, 132, 78), "marine": (38, 48, 92),
 }
 SKINS = {"schwarz": (22, 22, 26), "hell": (246, 214, 186), "mittel": (210, 160, 118), "dunkel": (124, 84, 58),
          "weiß": (252, 228, 206), "gelb": (250, 214, 70), "grün": (120, 190, 90)}
@@ -118,7 +118,7 @@ class Look:
     shirt: tuple = COLORS["blau"]
     pants: tuple = (40, 40, 48)
     skin: tuple = SKINS["schwarz"]
-    hat: str = ""            # cap | helmet | bow | beanie | crown | army | headphones | chef | tricorn | bonnet | ""
+    hat: str = ""            # cap | helmet | bow | beanie | crown | army | headphones | chef | tricorn | bonnet | pilot | ""
     hat_color: tuple = COLORS["rot"]
     glasses: bool = False
     hair: str = ""           # long | bun | ponytail | bob | curly | "" (kurz)
@@ -143,7 +143,7 @@ class Look:
                     fem=str(spec.get("gender") or "").lower() in ("w", "f", "female", "frau", "weiblich", "girl", "mädchen")
                     or (str(spec.get("hair") or "").lower() in FEM_HAIR and str(spec.get("gender") or "").lower() not in MALE_WORDS),
                     male=str(spec.get("gender") or "").lower() in MALE_WORDS,
-                    outfit=str(spec.get("outfit") or "").lower() if str(spec.get("outfit") or "").lower() in ("period", "king", "guard", "exo", "exo_off") else "")
+                    outfit=str(spec.get("outfit") or "").lower() if str(spec.get("outfit") or "").lower() in ("period", "king", "guard", "exo", "exo_off", "pilot") else "")
 
 
 @dataclass
@@ -324,7 +324,9 @@ def draw(look: Look, pose: Pose, facing=1, scale=1.0, ss=None):
     outfit = look.outfit if not mask and not exo else ""
     if outfit:                                           # Kleidung um 1800: dunkle Lederschuhe, gedeckte Hose – keine Turnschuhe, keine Jeans
         shoe_col, sole = (70, 54, 44), (44, 36, 32)
-        pants = (236, 230, 216) if outfit == "guard" else (104, 86, 70) if look.pants == (40, 40, 48) else look.pants
+        pants = (236, 230, 216) if outfit == "guard" else (30, 38, 74) if outfit == "pilot" else (104, 86, 70) if look.pants == (40, 40, 48) else look.pants
+        if outfit == "pilot":                            # Pilotenuniform: schwarze Schuhe
+            shoe_col, sole = (36, 36, 44), (20, 20, 26)
         pants_d = _dark(pants, 0.3)
     # Haar hinten (lang, Bob, Pferdeschwanz, Locken): VOR dem Körper gezeichnet, liegt also hinter Hals, Kapuze und Schultern
     if not mask and look.hat not in ("helmet", "army", "chef") and look.hair in ("long", "bob", "ponytail", "curly") and not (look.male and look.hair == "curly"):   # Mann mit Locken: kurzer Schopf, keine Wolke hinter dem Kopf
@@ -334,7 +336,7 @@ def draw(look: Look, pose: Pose, facing=1, scale=1.0, ss=None):
     # hinterer Arm, Beine
     sh_b = (shoulder[0] - 36 * k * f, shoulder[1] + 6 * k)      # hintere / vordere Schulter (leicht frontal gezeichnet)
     sh_f = (shoulder[0] + 36 * k * f, shoulder[1] + 6 * k)
-    limb(sh_b, pose.arm_l * f + lean, arm1, pose.fore_l * f, arm2, aw, shirt_d, hand=skin_d, cuff=_dark(shirt_d, 0.2), rail=-1)
+    limb(sh_b, pose.arm_l * f + lean, arm1, pose.fore_l * f, arm2, aw, shirt_d, hand=skin_d, cuff=(196, 158, 66) if outfit == "pilot" else _dark(shirt_d, 0.2), rail=-1)
     hl = (hip[0] - 20 * k * f, hip[1] - 8 * k)
     hr_ = (hip[0] + 20 * k * f, hip[1] - 8 * k)
     if exo:                                               # Akku-Tornister auf dem Rücken: ragt hinter dem Rumpf hervor
@@ -398,6 +400,19 @@ def draw(look: Look, pose: Pose, facing=1, scale=1.0, ss=None):
             d.rounded_rectangle((c_top[0] - 34 * k - o, c_top[1] - 14 * k - o, c_top[0] + 34 * k + o, c_top[1] + 12 * k + o), 10 * k, fill=INK)
             d.rounded_rectangle((c_top[0] - 34 * k, c_top[1] - 14 * k, c_top[0] + 34 * k, c_top[1] + 12 * k), 9 * k, fill=(190, 52, 52))
             d.ellipse((c_mid[0] - 9 * k + fx_, c_mid[1] + 8 * k, c_mid[0] + 9 * k + fx_, c_mid[1] + 26 * k), fill=gold, outline=INK, width=max(2, int(o * 0.5)))
+        elif outfit == "pilot":                                               # Pilotenuniform (Prüfung 30.11.2026, Video 257): weißes Hemd im Ausschnitt, dunkle Krawatte, Goldknöpfe, Streifen auf den Schultern – kein Abzeichen
+            d.polygon([(c_top[0] - 32 * k + fx_, c_top[1] - 10 * k), (c_top[0] + 32 * k + fx_, c_top[1] - 10 * k), (c_top[0] + fx_, c_top[1] + 58 * k)],
+                      fill=(250, 250, 252), outline=INK, width=max(2, int(o * 0.6)))
+            d.polygon([(c_top[0] - 8 * k + fx_, c_top[1] - 6 * k), (c_top[0] + 8 * k + fx_, c_top[1] - 6 * k), (c_top[0] + 6 * k + fx_, c_top[1] + 40 * k), (c_top[0] + fx_, c_top[1] + 52 * k),
+                       (c_top[0] - 6 * k + fx_, c_top[1] + 40 * k)], fill=(28, 30, 44))
+            for j in range(2):
+                yy = c_mid[1] + (j - 0.1) * 26 * k
+                d.ellipse((c_mid[0] - 6 * k + fx_, yy, c_mid[0] + 6 * k + fx_, yy + 12 * k), fill=gold, outline=INK, width=max(1, int(o * 0.4)))
+            for sgn in (-1, 1):                                               # Schulterklappen mit Goldstreifen
+                ex = c_top[0] + sgn * 46 * k
+                d.rounded_rectangle((ex - 16 * k, c_top[1] - 16 * k, ex + 16 * k, c_top[1] + 2 * k), 4 * k, fill=_dark(shirt, 0.3), outline=INK, width=max(1, int(o * 0.5)))
+                for j in (-8, 0, 8):
+                    d.line((ex + j * k, c_top[1] - 13 * k, ex + j * k, c_top[1] - 1 * k), fill=gold, width=max(2, int(4 * k)))
         else:                                                                 # Bürger: weißer Kragen / Halstuch, beim Mann Knopfreihe, bei der Frau Mieder-Schnürung
             d.polygon([(c_top[0] - 30 * k + fx_, c_top[1] - 8 * k), (c_top[0] + 30 * k + fx_, c_top[1] - 8 * k), (c_top[0] + fx_, c_top[1] + 40 * k)],
                       fill=(248, 244, 234), outline=INK, width=max(2, int(o * 0.6)))
@@ -616,6 +631,18 @@ def draw(look: Look, pose: Pose, facing=1, scale=1.0, ss=None):
             d.rounded_rectangle((hcx - rx * 1.04 - o, base - 8 * u - o, hcx + rx * 1.04 + o, base + 16 * u + o), 10 * u, fill=INK)
             d.rounded_rectangle((hcx - rx * 1.04, base - 8 * u, hcx + rx * 1.04, base + 16 * u), 9 * u, fill=_light(col, 0.2))
             _blob(d, (hcx - 22 * u, ty - 50 * u, hcx + 22 * u, ty - 6 * u), _light(col, 0.2), o * 0.8)
+    elif look.hat == "pilot":                              # Schirmmütze der Pilotenuniform: flacher dunkler Deckel, Goldband, schwarzer Schirm – kein Abzeichen
+        col = look.hat_color
+        base = ty + hr * 0.5
+        topy = base - 84 * u
+        crown = _smooth([(hcx - rx * 0.98, base), (hcx - rx * 1.2, topy + 22 * u), (hcx - rx * 0.7, topy), (hcx + rx * 0.7, topy), (hcx + rx * 1.2, topy + 22 * u), (hcx + rx * 0.98, base)], 4)
+        d.polygon(crown, fill=col, outline=INK, width=max(2, int(o)))
+        d.rounded_rectangle((hcx - rx * 1.0 - o, base - 26 * u - o, hcx + rx * 1.0 + o, base + 6 * u + o), 6 * u, fill=INK)
+        d.rounded_rectangle((hcx - rx * 1.0, base - 26 * u, hcx + rx * 1.0, base + 6 * u), 5 * u, fill=_dark(col, 0.3))
+        d.line((hcx - rx * 0.98, base - 10 * u, hcx + rx * 0.98, base - 10 * u), fill=(232, 190, 84), width=max(2, int(8 * u)))
+        x0, x1 = (hcx - rx * 0.5, hcx + rx * 1.3) if f > 0 else (hcx - rx * 1.3, hcx + rx * 0.5)
+        d.rounded_rectangle((x0, base + 2 * u - o, x1, base + 24 * u), 11 * u, fill=INK)
+        d.rounded_rectangle((x0 + o, base + 2 * u, x1 - o, base + 24 * u - o), 9 * u, fill=(40, 42, 52))
     elif look.hat == "headphones":                         # Kopfhörer: Bügel über dem Kopf, Muscheln auf beiden Ohren (Musik-Videos, stage._music)
         col = look.hat_color
         bb = (hcx - rx * 1.07, ty - 20 * u, hcx + rx * 1.07, ty - 20 * u + 2 * (ry + 20 * u))
@@ -665,7 +692,7 @@ def draw(look: Look, pose: Pose, facing=1, scale=1.0, ss=None):
             d.ellipse((hcx + gx * u - 7 * u, y0 - 18 * u, hcx + gx * u + 7 * u, y0 - 4 * u), fill=gc)
 
     # vorderer Arm
-    hp = limb(sh_f, pose.arm_r * f + lean, arm1, pose.fore_r * f, arm2, aw, shirt, hand=skin, cuff=shirt_d, rail=1)
+    hp = limb(sh_f, pose.arm_r * f + lean, arm1, pose.fore_r * f, arm2, aw, shirt, hand=skin, cuff=(232, 190, 84) if outfit == "pilot" else shirt_d, rail=1)
     if exo:
         motor(sh_f, 16 * k)
     pose.extra["hand"] = (hp[0] / SS, hp[1] / SS)          # Handpunkt im fertigen Bild (für Gegenstände in der Hand)

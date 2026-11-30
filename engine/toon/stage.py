@@ -19,7 +19,7 @@ POS = {"left": 250, "center": 540, "right": 830, "offleft": -260, "offright": 13
        "links": 250, "mitte": 540, "rechts": 830}
 CALL_ARM = (106, 70)    # Oberarm/Unterarm für „Handy am Ohr“
 TALL_OV = ("phone", "checklist", "note")
-NO_FURNITURE = ("restaurant", "diningroom", "bathroom", "hallway", "supermarket", "supermarket_empty", "station", "transit", "basement", "attic", "hospital", "serverroom", "chapel", "tattoostudio", "nailstudio", "barbershop", "hairsalon", "controlroom", "throneroom", "royalmuseum")
+NO_FURNITURE = ("restaurant", "diningroom", "bathroom", "hallway", "supermarket", "supermarket_empty", "station", "transit", "basement", "attic", "hospital", "serverroom", "chapel", "tattoostudio", "nailstudio", "barbershop", "hairsalon", "controlroom", "throneroom", "royalmuseum", "cockpit")
 MAIN_IDS = ("du", "ich", "held", "hero", "main", "erzähler", "narrator", "a0")
 
 
@@ -200,7 +200,9 @@ def sanitize(sc):
                 c["_awake"] = True                         # liegt wach im Bett am Handy, von der Regie gesetzt (stage._speech)
             if a.get("_jog") is True:
                 c["_jog"] = True                           # Dauerlauf, von der Regie gesetzt (stage._jogging)
-            if a.get("_outfit") in ("modern", "period", "king", "guard", "exo", "exo_off"):
+            if isinstance(a.get("_incar"), (int, float)) and not isinstance(a.get("_incar"), bool):
+                c["_incar"] = float(a["_incar"])           # sitzt im Fahrschulwagen (Abstand zur Wagenmitte), von der Regie gesetzt (stage._job_story)
+            if a.get("_outfit") in ("modern", "period", "king", "guard", "exo", "exo_off", "pilot"):
                 c["_outfit"] = a["_outfit"]                # Kleidung der Zeit, von der Regie gesetzt (stage._past_story); exo = Exoskelett (stage._exo_story)
             if a.get("_lift") == "barbell":
                 c["_lift"] = "barbell"                     # stemmt eine Langhantel über den Kopf, von der Regie gesetzt (stage._exo_story)
@@ -296,6 +298,8 @@ def _prepare(scene, cast):
             else:
                 hat_a = str(spec.get("hat") or "").lower()
                 spec = dict(spec, outfit="period", hat=("bonnet" if fem_a else "tricorn") if hat_a in ("cap", "beanie", "helmet", "headphones", "army", "chef") else hat_a)
+        if fit_a == "pilot" and not kind:                    # Pilotenuniform mit Schirmmütze (stage._job_story)
+            spec = dict(spec, outfit="pilot", hat="pilot", shirt="marine", hat_color="marine", hair="" if str(spec.get("gender") or "").lower() in rig.MALE_WORDS else spec.get("hair") or "")
         if fit_a in ("exo", "exo_off") and not kind:         # Exoskelett über der Alltagskleidung (stage._exo_story)
             spec = dict(spec, outfit=fit_a)
         if not kind and not spec and aid.lower() not in MAIN_IDS:   # „vogel“ im Bildplan, in der Besetzung heißt er „truthahn“ (kind bird): das Tier, kein Mensch im Pulli (Video 148)
@@ -328,10 +332,12 @@ def _prepare(scene, cast):
         actors.append({"look": look_a, "kind": kind if kind in extras.CREATURES else "",
                        "hold": extras.held_key(a.get("hold")),
                        "action": action, "emotion": str(a.get("emotion") or "").lower(), "emote": a.get("emote") or "", "giant": bool(scene.get("giant")), "small": bool(scene.get("_beside_bed") or a.get("small")), "hero": bool(a.get("hero")), "ksz": float(a["_ksz"]) if isinstance(a.get("_ksz"), (int, float)) and not isinstance(a.get("_ksz"), bool) and 0.2 <= a["_ksz"] <= 2.0 else 0.0, "say": str(a.get("say") or "") if isinstance(a.get("say"), str) else "",
-                       "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind,
+                       "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind, "incar": float(a["_incar"]) if isinstance(a.get("_incar"), (int, float)) and not kind else None,
                        "teeth": TEETH_COLORS.get(str(a.get("teeth") or "").lower())})
     for i, a in enumerate(actors):     # zwei Figuren nie auf derselben Stelle
         for b in actors[:i]:
+            if a.get("incar") is not None and b.get("incar") is not None:
+                continue                                  # im Fahrschulwagen sitzen beide nebeneinander hinter der Scheibe
             if abs(a["x1"] - b["x1"]) < 200:
                 a["x1"] = b["x1"] + (300 if b["x1"] < 600 else -300)
                 if a["x0"] == b["x0"] or abs(a["x0"] - b["x1"]) < 200:
@@ -929,7 +935,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 pose.shape = "e"
             if a.get("hold") and action not in ("run", "sleep", "fall", "jump", "dance", "wave", "shake") and not pose.lying:
                 small_h = a["hold"].startswith("prop:") and (extras.REAL_M.get(a["hold"][5:]) or extras.SIZES.get(a["hold"][5:], (9,))[0]) <= 0.3
-                pose.arm_r, pose.fore_r = (62, 50) if a["hold"] in ("phone", "map", "flashlight", "radio", "bottle", "letter", "phonelight", "phonedead", "phonemusic") or small_h else (104, 34) if a["hold"] == "phoneflash" else (8, 4)   # Kleines (Apfel, Kuchen) hält man vor sich, nicht an der Hüfte
+                pose.arm_r, pose.fore_r = (62, 50) if a["hold"] in ("phone", "map", "flashlight", "radio", "bottle", "cup", "letter", "phonelight", "phonedead", "phonemusic") or small_h else (104, 34) if a["hold"] == "phoneflash" else (8, 4)   # Kleines (Apfel, Kuchen) hält man vor sich, nicht an der Hüfte
                 if a["hold"] in ("umbrella", "sign"):
                     pose.arm_r, pose.fore_r = 40, 100
                 if a["hold"] == "call":                         # Telefonat: Hand mit dem Handy am Ohr
@@ -940,13 +946,30 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 pose.squash *= 1 + 0.07 * math.sin(t / 0.3 * math.pi) * (1 - t / 0.3)
             if action in ("shocked", "scared") and t < 0.45:  # Schreck: Strahlen um den Kopf
                 extras.draw_burst(frame, x, gy - 420 * scale, t / 0.45, scale)
-            if action == "sit" and not pose.lying and not (place == "livingroom" and SOFA_SEAT[0] <= x <= SOFA_SEAT[1]):   # niemand sitzt in der Luft: Hocker unter die Figur – außer auf dem Sofa im Wohnzimmer (Video 242: Hocker vor dem Sofa)
+            if action == "sit" and not pose.lying and not (place == "livingroom" and SOFA_SEAT[0] <= x <= SOFA_SEAT[1]) and not (place == "cockpit" and abs(x - places.COCKPIT_SEAT) < 60 and not close):   # niemand sitzt in der Luft: Hocker unter die Figur – außer auf dem Sofa im Wohnzimmer (Video 242: Hocker vor dem Sofa)
                 sw, sh = 62 * scale, 74 * scale
                 d0 = ImageDraw.Draw(frame, "RGBA")
                 sx = x - facing * 6 * scale
                 d0.rounded_rectangle((sx - sw, gy - sh, sx + sw, gy + 4), 14 * scale, fill=(150, 104, 70) if not night else (86, 70, 80), outline=INK, width=6)
                 d0.rounded_rectangle((sx - sw - 8, gy - sh - 16 * scale, sx + sw + 8, gy - sh + 8 * scale), 12 * scale,
                                      fill=(214, 90, 80) if not night else (120, 70, 86), outline=INK, width=6)
+            car_x = next((px_ for k_, px_ in props if extras.PROP_ALIASES.get(k_, k_) in ("schoolcar", "schoolcar_brake")), None) if a.get("incar") is not None else None
+            if car_x is not None and not close:              # sitzt im Fahrschulwagen: nur Kopf und Schultern hinter der Scheibe, der Wagen liegt davor (extras.FRONT)
+                sc_c = scale * 0.8
+                pose.lift, pose.lean = 0, 0
+                im, fx, fy = rig.draw(a["look"], pose, -1, sc_c)
+                cut_h = max(10, int(fy - 196 * sc_c * a["look"].size))
+                x = car_x + a["incar"]
+                xs_now[-1] = x
+                top_c = places.GROUND - extras.CAR_SILL + 26 - cut_h + math.sin(t * 7) * 3
+                part = im.crop((0, 0, im.width, cut_h))
+                frame.paste(part, (int(x - fx), int(top_c)), part)
+                head_y = top_c + fy - 505 * sc_c * a["look"].size - 70
+                if a["emote"]:
+                    extras.draw_emote(over, a["emote"], x, max(360, head_y), t, min(scale, 1.6))
+                if a["speaks"] or len(actors) == 1:
+                    focus = x
+                continue
             im, fx, fy = rig.draw(a["look"], pose, facing, scale, ss=1 if close else None)
             if pose.lying and in_bed and not close and action == "sleep":    # im Schlafzimmer liegt die schlafende Figur im Bett – wer umfällt, liegt am Boden
                 x, gy = 300, places.GROUND - 108             # Kopf auf dem Kissen, Körper auf der Matratze (nicht darüber)
@@ -997,7 +1020,11 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
         if a["speaks"] or len(actors) == 1:
             focus = x
     for kind, x in props:
-        if extras.PROP_ALIASES.get(kind, kind) in extras.FRONT:
+        if extras.PROP_ALIASES.get(kind, kind) in ("schoolcar", "schoolcar_brake"):   # eigener Layer: die Scheiben bleiben durchsichtig, die Köpfe dahinter sichtbar
+            lay_c = Image.new("RGBA", frame.size, (0, 0, 0, 0))
+            extras.draw_prop(lay_c, kind, x, t)
+            frame.paste(lay_c, (0, 0), lay_c)
+        elif extras.PROP_ALIASES.get(kind, kind) in extras.FRONT:
             _prop(over, kind, x, t, 1.0)
     if weather and not (night and weather in ("dark", "dunkel", "blackout")):
         extras.draw_weather(over, weather, t)
@@ -2713,6 +2740,7 @@ def direct(scenes, times, topic="", style="", look=""):
                 and any(isinstance(a_, dict) and not a_.get("kind") for a_ in sc.get("actors") or []) and not _re0.search(r"schuh|sneaker|stiefel|turnschuh", str(sc.get("text") or "").lower()):
             sc["props"] = [q for q in sc["props"] if _pkey(q).replace("lib_", "") not in ("schuh", "schuhe", "shoe")]   # ein einzelner Schuh auf einem Tischchen, von dem der Satz nicht spricht (Video 242) – die Figur hat ihre Schuhe an
     _studio_money(scenes)
+    _job_story(scenes, topic)
     _speech_final(scenes, style, main_id)
     return scenes
 
@@ -6388,6 +6416,140 @@ def _studio_story(scenes, topic=""):
                 a["hold"] = tool                          # das Werkzeug in der Hand statt am Boden
 
 
+# ------------------------------------------------------------------ Berufe mit eigenem Arbeitsplatz: Pilot im Cockpit, Fahrlehrer im Fahrschulwagen
+# Prüfung 30.11.2026 (Video 257, „Fahrlehrer gegen Pilot – wer verdient mehr?“): Der Pilot stand im Kapuzenpulli in der Raumfahrt-Leitstelle, der
+# Fahrlehrer 88 Sekunden lang neben einem roten Auto; „im Schulungsauto“, „in die Eisen gehen“ (rennende Passanten), „trinkt Kaffee“ (Wasserflasche,
+# Hocker) und „transportiert Passagiere“ (fünf Flugzeuge übereinander vor einem Bürohaus) waren nicht zu sehen. Jetzt: Wer im Text „Pilot Max“ /
+# „Fahrlehrer Ben“ heißt, behält den Beruf im ganzen Video – der Pilot trägt Uniform und sitzt im Cockpit, der Fahrlehrer sitzt neben dem
+# Fahrschüler im Fahrschulwagen (Arbeit) oder steht neben dem geparkten Wagen (Geld, Ausbildung). Weitere Berufe: Zeile in JOBS.
+JOB_PILOT_RE = r"\bpilot(?:en|in|innen)?\b|\bco-?pilot|flugkapitän|cockpit"
+JOB_DRIVE_RE = r"fahrlehrer|fahrschul"
+JOBS = {"pilot": JOB_PILOT_RE, "fahrlehrer": JOB_DRIVE_RE}
+PILOT_AIR_RE = r"passagier|fluggäst|\bmaschinen?\b|hebt ab|\bstartet\b|\blandet\b|über den wolken|langstrecke|kurzstrecke|\bfliegt\b"
+DRIVE_DO_RE = r"schulungsauto|fahrschulauto|fahrschulwagen|fahrschüler|fahrstunde|doppelstunde|\bfahrten\b|in die eisen|\bbrems|vollbremsung|am steuer|lenkrad|beifahrersitz|betreut|unterricht|abgewürgt|würgt|einparken|sitzt"
+DRIVE_BRAKE_RE = r"in die eisen|vollbremsung|\bbrems|notbrems|schreit|panisch|abgewürgt|würgt"
+JOB_INSIDE = ("bedroom", "kitchen", "bathroom", "restaurant", "supermarket", "hospital", "classroom", "highsky", "cockpit")
+
+
+def job_story(scenes, topic=""):
+    import re as _re
+    all_t = (str(topic or "") + " " + " ".join(str(sc.get("text") or "") for sc in scenes if isinstance(sc, dict))).lower()
+    return [k for k, rx in JOBS.items() if _re.search(rx, all_t)]
+
+
+def _job_story(scenes, topic=""):
+    import re as _re
+    jobs = job_story(scenes, topic)
+    if not jobs:
+        return
+    sc_l = [sc for sc in scenes if isinstance(sc, dict)]
+    raw_t = str(topic or "") + " " + " ".join(str(sc.get("text") or "") for sc in sc_l)
+    owner = {}                                            # Kennung der Figur → Beruf („Pilot Max“, „Fahrlehrer Ben“)
+    for job, rx in (("pilot", r"\b(?:Pilot(?:in)?|Flugkapitän(?:in)?)\s+([A-ZÄÖÜ][a-zäöüß]+)"), ("fahrlehrer", r"\bFahrlehrer(?:in)?\s+([A-ZÄÖÜ][a-zäöüß]+)")):
+        if job in jobs:
+            for m in _re.finditer(rx, raw_t):
+                owner.setdefault(m.group(1).lower(), job)
+    ids = {str(a.get("id")).lower() for sc in sc_l for a in (sc.get("actors") or []) if isinstance(a, dict) and a.get("id") and not a.get("kind")}
+    owner = {k: v for k, v in owner.items() if k in ids}
+    for job in jobs:                                      # kein Name im Text: die Figur, die im ersten Satz über den Beruf allein im Bild steht
+        if job not in owner.values():
+            for sc in sc_l:
+                hs = [a for a in (sc.get("actors") or []) if isinstance(a, dict) and a.get("id") and not a.get("kind")]
+                if len(hs) == 1 and _re.search(JOBS[job], str(sc.get("text") or "").lower()) and str(hs[0]["id"]).lower() not in owner \
+                        and not any(_re.search(JOBS[j2], str(sc.get("text") or "").lower()) for j2 in jobs if j2 != job):
+                    owner[str(hs[0]["id"]).lower()] = job
+                    break
+    if not owner:
+        return
+    by_job = {v: k for k, v in owner.items()}
+    last_air, n_car = -9, 0
+    for i, sc in enumerate(sc_l):
+        low = str(sc.get("text") or "").lower()
+        g = sc.get("graphic") if isinstance(sc.get("graphic"), dict) else None
+        if sc.get("shot") == "graphic" and g and g.get("type") == "round" and len(low.split()) > 6:
+            # „Runde zwei. Pilot Max fliegt große Maschinen und kassiert …“: fünf Sekunden nur das Banner – die Runde steht als Karte über der Szene
+            named = [k for k in owner if _re.search(r"\b" + _re.escape(k) + r"s?\b", low)]
+            if named:
+                sc["overlay"] = {"type": "card", "text": (str(g.get("kicker") or "") + " · " + str(g.get("text") or "")).strip(" ·")[:28]}
+                sc["graphic"], sc["shot"] = None, "wide"
+                if not any(isinstance(a, dict) and str(a.get("id")).lower() == named[0] for a in sc.get("actors") or []):
+                    sc["actors"] = [{"id": named[0], "action": "talk", "emotion": "happy", "speaks": True, "pos": "center"}]
+        if sc.get("shot") in ("graphic", "insert", "mirror") or isinstance(backdrop(sc), dict):
+            continue
+        humans = [a for a in (sc.get("actors") or []) if isinstance(a, dict) and a.get("id") and not a.get("kind") and not str(a.get("id")).startswith("_")]
+        for a in humans:
+            if owner.get(str(a["id"]).lower()) == "pilot":
+                a["_outfit"] = "pilot"                    # die Uniform trägt der Pilot überall
+        named = [k for k in owner if _re.search(r"\b" + _re.escape(k) + r"s?\b", low)]
+        if len(humans) == 1 and len(named) == 1 and str(humans[0]["id"]).lower() != named[0] and str(humans[0]["id"]).lower() in owner:
+            humans[0]["id"] = named[0]                    # der Satz handelt vom anderen: der Genannte steht im Bild
+            humans[0].pop("_outfit", None)
+            if owner[named[0]] == "pilot":
+                humans[0]["_outfit"] = "pilot"
+        if not humans and len(named) == 1 and not (sc.get("actors") or []):
+            sc["actors"] = humans = [{"id": named[0], "action": "talk", "emotion": "", "speaks": True, "pos": "center"}]
+            if owner[named[0]] == "pilot":
+                humans[0]["_outfit"] = "pilot"
+        if len(humans) != 1 or str(humans[0]["id"]).lower() not in owner:
+            continue
+        me = humans[0]
+        job = owner[str(me["id"]).lower()]
+        rp = places.resolve(backdrop(sc))
+        if rp in JOB_INSIDE and rp != "cockpit" and (_said_place(low) or _re.search(r"\bbett\b|schläf|zu hause|daheim|feierabend", low)):
+            continue                                      # „schläft im eigenen Bett“: der Satz spielt ausdrücklich woanders
+        key = lambda q: extras.PROP_ALIASES.get(str(q.get("type") if isinstance(q, dict) else q).lower(), str(q.get("type") if isinstance(q, dict) else q).lower())   # noqa: E731
+        if job == "pilot":
+            if _re.search(PILOT_AIR_RE, low) and not _re.search(r"cockpit|kaffee|autopilot|jetlag|stunden", low) and i - last_air > 2:
+                last_air = i                              # das Flugzeug von außen: eine Maschine hoch am Himmel
+                sc.update(place="highsky", props=[{"type": "plane"}], actors=[], shot="event", crowd="", weather="")
+                sc["_no_cut"] = True
+                continue
+            sc.update(place="cockpit", crowd="", weather="")
+            if str(sc.get("time") or "") == "night" and not _re.search(r"nacht|abend|mitternacht", low):
+                sc["time"] = "day"
+            sc["props"] = []
+            sc["actors"] = [me]
+            me.update(pos="center", action="sit", facing="")
+            me.pop("to", None)
+            if str(me.get("emotion") or "") in ("scared",):
+                me["emotion"] = "worried"
+            me["hold"] = "cup" if _re.search(r"kaffee|espresso|\btee\b", low) else ""
+            sc["_no_cut"] = True                          # sitzt im Sitz: kein naher Gegenschnitt (der schnitte Sitz und Figur an)
+            if sc.get("shot") in ("close", "event"):
+                sc["shot"] = "wide"
+        elif job == "fahrlehrer":
+            sc.update(place="street", crowd="", weather="", time="day")
+            sc["no_traffic"] = True
+            if _re.search(DRIVE_DO_RE, low):
+                brake = bool(_re.search(DRIVE_BRAKE_RE, low))
+                n_car += 1
+                sc["props"] = [{"type": "schoolcar_brake" if brake else "schoolcar", "pos": 560}]
+                me.update(pos=560 + extras.CAR_SEATS[1], action="shocked" if brake else "talk", hold="", facing="left",
+                          emotion="scared" if brake else (me.get("emotion") or "happy"), emote="" if brake else str(me.get("emote") or ""))
+                me["_incar"] = extras.CAR_SEATS[1]
+                me.pop("to", None)
+                pupil = {"id": "_schueler", "look": {"shirt": "gelb", "hair_color": "braun", "gender": "w" if n_car % 2 == 0 else "m", "hair": "ponytail" if n_car % 2 == 0 else ""},
+                         "action": "shocked" if brake else "idle", "emotion": "scared" if brake else "worried", "emote": "!" if brake else "", "speaks": False,
+                         "pos": 560 + extras.CAR_SEATS[0], "facing": "left", "_incar": extras.CAR_SEATS[0]}
+                sc["actors"] = [pupil, me]
+                if str(sc.get("mood") or "") == "panic":
+                    sc["mood"] = "tense"                   # Schreck im Auto, keine Massenpanik auf der Straße
+                sc["_no_cut"] = True
+                sc["shot"] = "wide"
+            else:
+                sc["props"] = [{"type": "schoolcar_parked", "pos": 740}]
+                sc["actors"] = [me]
+                if me.get("to"):
+                    me["to"] = 250
+                else:
+                    me["pos"] = 250
+                me["facing"] = "right"
+                if str(me.get("hold") or "") in ("bottle",):
+                    me["hold"] = ""
+                if sc.get("shot") in ("close", "event"):
+                    sc["shot"] = "wide"
+
+
 def _studio_money(scenes):
     """Barbershop und Friseursalon (Prüfung 28.11.2026, Plan „Barbershop gegen Friseursalon“): Der Tisch mit dem Geldstapel stand mitten im
     Barbierstuhl bzw. im Waschplatz, bei „Davon gehen Miete, Material … ab“ gleich dreimal nebeneinander. Die festen Möbel stehen dort rechts –
@@ -7349,7 +7511,7 @@ MOOD_HINTS = [
     (r"menschen|leute|bevölkerung|einwohner|millionen|milliarden|gesellschaft", ("", "walk")),
     (r"staunen|beobachten|schauen zu|zuschauer", ("", "watch")),
 ]
-INDOOR = ("bedroom", "livingroom", "diningroom", "kitchen", "transit", "office", "classroom", "mathroom", "lab", "hospital", "basement", "cave", "underwater", "space", "cinema", "chapel", "tattoostudio", "nailstudio", "barbershop", "hairsalon", "controlroom", "throneroom", "royalmuseum")
+INDOOR = ("cockpit", "bedroom", "livingroom", "diningroom", "kitchen", "transit", "office", "classroom", "mathroom", "lab", "hospital", "basement", "cave", "underwater", "space", "cinema", "chapel", "tattoostudio", "nailstudio", "barbershop", "hairsalon", "controlroom", "throneroom", "royalmuseum")
 MAPS = ("germany", "worldmap")
 GARAGES = ("garage",)                                           # in der Werkstatt stehen Autos (drinnen sonst nie)
 GARAGE_VEHICLES = ("car", "police", "ambulance", "truck", "bike")

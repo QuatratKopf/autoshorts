@@ -161,6 +161,59 @@ def _frostfrog():
     assert all(a.get("kind") == "frog" for sc_ in sd2 for a in sc_.get("actors") or [] if a.get("kind")), "der Pfeilgiftfrosch bleibt gelb"
 
 
+def _jobs():
+    """Prüfung 30.11.2026 (Video 257 „Fahrlehrer gegen Pilot“): der Pilot in Uniform im Cockpit, der Fahrlehrer im Fahrschulwagen – keine Raumfahrt-Leitstelle, kein Hocker, keine Wasserflasche."""
+    T = [("Fahrlehrer Ben gegen Pilot Max: Wer verdient mehr?", "street"),
+         ("Runde eins. Fahrlehrer Ben verdient im Monat rund dreitausend Euro brutto.", "street"),
+         ("Ben betreut bis zu acht nervöse Fahrschüler im Schulungsauto.", "street"),
+         ("Dazu schreit dauernd jemand panisch, wenn Ben in die Eisen gehen muss.", "street"),
+         ("Runde zwei. Pilot Max sitzt vierzig Stunden pro Woche im Cockpit.", "cockpit"),
+         ("Max trinkt dabei nur schwarzen Kaffee und redet über den Autopiloten.", "cockpit"),
+         ("Max transportiert hunderte Passagiere, sieht sie aber nie aus der Nähe.", "highsky"),
+         ("Fazit. Max verdient mehr, aber Ben schläft jede Nacht im eigenen Bett.", "bedroom")]
+    mk = lambda n_, t_: {"text": t_, "place": "bedroom" if "Bett" in t_ else "controlroom" if "Max" in t_ and n_ else "street", "time": "night" if "Bett" in t_ else "day",   # noqa: E731
+                         "actors": [{"id": "ben" if ("Ben " in t_ and not t_.startswith(("Max", "Runde zwei"))) else "max", "action": "sleep" if "Bett" in t_ else "sit" if "Kaffee" in t_ else "talk",
+                                     "hold": "bottle" if "Kaffee" in t_ else "", "speaks": True}], "props": [{"type": "car"}, {"type": "money"}], "crowd": "panic" if "Eisen" in t_ else "",
+                         **({"shot": "graphic", "graphic": {"type": "round", "kicker": "RUNDE 2", "text": "GEHALT"}} if t_.startswith("Runde zwei") else {})}
+    sd = stage.direct([mk(n_, t_) for n_, (t_, _) in enumerate(T)], [(k * 4.0, k * 4.0 + 4.0) for k in range(len(T))], "Fahrlehrer gegen Pilot – wer verdient mehr?", "vergleich")
+    cast_j = {"ben": {"shirt": "blau", "hat": "cap", "gender": "m"}, "max": {"shirt": "rot", "gender": "m"}}
+    for n_, (sc_, (t_, pl_)) in enumerate(zip(sd, T)):
+        if sc_.get("shot") in ("graphic", "insert"):
+            frame(dict(sc_), cast_j, 1.0)
+            assert n_ != 4, "„Runde zwei. Pilot Max sitzt …“: die Szene, nicht fünf Sekunden Banner"
+            continue
+        assert places.resolve(stage.backdrop(sc_)) == pl_, f"Satz {n_}: Ort {pl_} erwartet, ist {sc_.get('place')}"
+        acts = sc_.get("actors") or []
+        if pl_ == "cockpit":
+            assert len(acts) == 1 and acts[0]["id"] == "max" and acts[0].get("_outfit") == "pilot" and acts[0].get("action") == "sit" and not sc_.get("props"), f"Satz {n_}: Pilot sitzt in Uniform im Cockpit: {acts} {sc_.get('props')}"
+            look_ = stage._prepare(dict(sc_), cast_j)[3][0]["look"]
+            assert look_.outfit == "pilot" and look_.hat == "pilot", "Uniform und Schirmmütze"
+        if "Kaffee" in t_:
+            assert acts[0].get("hold") == "cup", f"Kaffeebecher statt Wasserflasche: {acts[0].get('hold')}"
+        if n_ in (2, 3):
+            assert [a.get("id") for a in acts] == ["_schueler", "ben"] and all(a.get("_incar") is not None for a in acts), f"Satz {n_}: Fahrschüler und Fahrlehrer im Wagen: {acts}"
+            assert [p.get("type") for p in sc_["props"]] == ["schoolcar_brake" if n_ == 3 else "schoolcar"] and not sc_.get("crowd"), f"Satz {n_}: Fahrschulwagen, keine Passanten: {sc_.get('props')} {sc_.get('crowd')}"
+            pr_ = stage._prepare(dict(sc_), cast_j)[3]
+            assert abs(pr_[0]["x0"] - pr_[1]["x0"]) < 200, "beide sitzen nebeneinander hinter der Scheibe"
+        if pl_ == "highsky":
+            assert not acts and [p.get("type") for p in sc_["props"]] == ["plane"], f"ein Flugzeug am Himmel: {acts} {sc_.get('props')}"
+        if pl_ == "bedroom":
+            assert acts[0].get("action") == "sleep" and acts[0]["id"] == "ben", "Ben schläft im Bett"
+        for tt_ in (0.4, 2.2):
+            im_ = frame(dict(sc_), cast_j, tt_)
+            assert im_.size == (stage.W, stage.H)
+    from PIL import Image
+    car_ = Image.new("RGBA", (stage.W, stage.H), (0, 0, 0, 0))
+    extras.draw_prop(car_, "schoolcar", 560, 1.0)
+    bb_ = car_.getbbox()
+    assert bb_ and bb_[0] > 0 and bb_[2] < stage.W, f"Fahrschulwagen ganz im Bild: {bb_}"
+    assert car_.getpixel((560 + extras.CAR_SEATS[1], places.GROUND - 400))[3] < 120, "Scheibe ist durchsichtig"
+    for nt_ in (False, True):
+        assert places.background("cockpit", nt_).size == (stage.W, stage.H)
+    assert places.resolve("Cockpit") == "cockpit" and extras.held_key("kaffee") == "cup"
+    assert not stage.job_story([{"text": "Der Autopilot im Auto übernimmt."}], "Selbstfahrende Autos"), "ohne Pilot/Fahrlehrer greift die Regel nicht"
+
+
 def _badger():
     """Prüfung 30.11.2026 (Video 254 „Der Honigdachs“): in jedem Satz der Honigdachs in der Savanne, Kobra und Löwe als eigene Wesen – kein Schimpanse, keine Spinne, kein Hausdach."""
     T = [("Ein einziges Tier frisst tödliche Kobras wie einen kleinen Snack.", ["badger"], "eat"),
@@ -436,6 +489,7 @@ def main():
     check("Mathe-Schaubilder", _math)
     check("Waldfrosch: gefroren, auftauend, lebendig", _frostfrog)
     check("Honigdachs: Dachs, Kobra und Löwe statt Schimpanse, Spinne und Hausdach", _badger)
+    check("Berufe: Pilot in Uniform im Cockpit, Fahrlehrer im Fahrschulwagen", _jobs)
     check("Prüfung 29.11. (2): Aufzählung mit Waldfrosch, unsterbliche Qualle", _pruef2911b)
     check("Prüfung 29.11. (3): Videospiel-Geld in der echten Welt", _pruef2911c)
     check("Ausbau 30.11.: Säbelzahnkatze (Raubtier), Fratze, Brot", _ausbau3011)

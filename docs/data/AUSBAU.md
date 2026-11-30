@@ -1114,3 +1114,28 @@ neben einem Gehirn, das Auto fuhr durch eine Stadtstraße, auf dem Titelbild sta
 - Nach Video 256 (zweiter Neubau, veröffentlicht): „Wird er gebissen“ nach dem Puffotter-Satz zeigte eine Kobra – die Regie merkt sich die zuletzt genannte
   Schlange (`last_snake`). Beim ohnmächtigen Dachs lag der Kopf auf der Schlange, die zwei Bienen überdeckten sich – mehr Abstand, Bienen kleiner.
   Offen: Hashtags ohne #honigdachs und schiefe Sätze der Text-KI („Die Hunderte Stiche der Bienen ignorieren seine dicken Haare“) prüft niemand.
+
+## Prüfung 30.11.2026, 21-Uhr-Termin (Video 257 „Fahrlehrer gegen Pilot – wer verdient mehr?“, Kategorie `vergleich`)
+Der Pilot stand im Kapuzenpulli in der Raumfahrt-Leitstelle (`controlroom`, Flugbahn um die Erde), der Fahrlehrer 88 Sekunden lang neben einem roten Auto.
+„Im Schulungsauto“, „in die Eisen gehen“ (rennende Passanten in Panik), „trinkt Kaffee“ (Wasserflasche, auf einem Hocker), „transportiert Passagiere“ (fünf
+Flugzeuge übereinander vor einem Bürohaus) waren nicht zu sehen; zweimal fünf bis zehn Sekunden reine Texttafeln („RUNDE 2 GEHALT“, dann „10.000“).
+Im Drehbuch: 50 Euro je Doppelstunde, „zahlt für seinen Schein fast gar nichts“ (die Fahrlehrerausbildung kostet mehrere tausend Euro), „Bruttoumsatz“ eines Piloten.
+- Ort `cockpit` (`places.cockpit`): Schalterfeld oben, vier Frontscheiben mit Himmel und Wolken (nachts Sterne), Instrumentenbrett (künstlicher Horizont,
+  Kompassrose, Triebwerksbalken), Pilotensitz in der Mitte (`COCKPIT_SEAT` – `stage._frame` stellt dort keinen Hocker unter die sitzende Figur),
+  Mittelkonsole mit Schubhebeln. Alias: Flugdeck, Pilotenkanzel, Kanzel. Keine Schrift, kein Abzeichen.
+- Figur: Kleidung `pilot` (`rig`, `_outfit` der Regie): dunkelblaue Uniformjacke, weißes Hemd, Krawatte, Goldknöpfe, Schulterklappen und Ärmelstreifen;
+  Mütze `pilot` (Schirmmütze mit Goldband). Farbe `marine`. In der Hand: `cup` (Kaffeebecher mit Dampf; „kaffee“, „becher“, „tasse“).
+- Requisiten (`extras`): `schoolcar` (Fahrschulwagen groß von der Beifahrerseite, Dachschild FAHRSCHULE, durchsichtige Scheiben; liegt als eigener Layer vor
+  den Figuren), `schoolcar_brake` (Vollbremsung: Bremsspuren, Wagen nickt ein), `schoolcar_parked` (derselbe Wagen in echter Größe, leer). Figuren mit
+  `_incar` (Abstand zur Wagenmitte, `extras.CAR_SEATS`) zeichnet `stage._frame` als Kopf und Schultern hinter der Scheibe.
+- Regie `stage._job_story` (am Schluss von `direct`; greift, wenn Thema oder Text Pilot/Cockpit bzw. Fahrlehrer/Fahrschule nennt – `stage.job_story`):
+  „Pilot Max“ / „Fahrlehrer Ben“ im Text legen fest, wer welchen Beruf hat (sonst die Figur, die im ersten Satz über den Beruf allein im Bild steht).
+  Pilot: überall Uniform; allein im Bild → sitzt im Cockpit (Kaffee → Becher), bei Passagieren/Maschinen/„fliegt“ höchstens jede dritte Szene ein
+  einzelnes Flugzeug am hohen Himmel (`highsky`). Fahrlehrer: Arbeit (`DRIVE_DO_RE`: Schulungsauto, Fahrschüler, Doppelstunde, Fahrten, bremsen) → er
+  sitzt neben dem Fahrschüler `_schueler` im Wagen, bei `DRIVE_BRAKE_RE` Vollbremsung mit erschrockenen Gesichtern, keine Passanten; sonst steht er
+  links neben dem geparkten Wagen. Ein Runden-Banner über einem langen Satz, der die Person nennt, wird zur Karte über der Szene.
+  Sätze mit ausdrücklich anderem Ort (Bett, zu Hause) bleiben. Weitere Berufe: Zeile in `JOBS` und ein Zweig in `_job_story`.
+- Drehbuch-Anleitung (`writer`): Ort `cockpit`, `cup`; Absatz „Berufe im Vergleich“ (übliche Größenordnungen mit „rund“, Gehalt statt Umsatz, jede
+  Ausbildung kostet, Endstand nennen). Selbsttest: `_jobs`.
+- Offen: Die Sitzhaltung der Figur ist seitlich (sieht im Sitz eher gehockt aus). Der Fahrlehrer trägt die Alltagskleidung der Besetzung. Flughafen,
+  Kabine und Fluggäste haben kein eigenes Bild. Die Zahlen der Text-KI prüft weiter niemand – für den Neubau wurden sie im Thema vorgegeben.

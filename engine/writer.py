@@ -213,6 +213,8 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
            germany (Deutschlandkarte), worldmap (Weltkugel), hallway (Flur mit Türen: Hotel, Wohnhaus), attic (Dachboden),
            serverroom (Rechenzentrum mit Serverschränken – für Internet, Cloud, KI, Rechenleistung)
            controlroom (Kontrollraum/Leitwarte: große Anzeigewand, Bedienpulte – für Raumfahrt-Missionen, Kraftwerk, Flugsicherung, Leitstelle)
+           cockpit (Cockpit eines Verkehrsflugzeugs: Frontscheiben mit Wolken, Instrumente, Pilotensitz – für Piloten; NIE controlroom für ein Cockpit.
+           Heißt eine Figur im Text „Pilot Max“ oder „Fahrlehrer Ben“, zeigt die Regie sie automatisch in Uniform im Cockpit bzw. im Fahrschulwagen)
            garage (Autowerkstatt mit Werkzeugwand – für Autos, Motoren, Tuning, Umbauten, Reparaturen)
            diningroom (Esszimmer mit gedeckter Festtafel – Familienessen, Feiertage; bei Weihnachts-Themen sind Wohn- und Esszimmer
            automatisch geschmückt). Verwandte (oma, opa, onkel, tante, mama, papa, cousin, cousine, schwester, bruder) unter genau dieser
@@ -280,7 +282,7 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
              float (schwebt schwerelos in der Luft – dann schweben auch die Dinge aus "props" mit; für Sätze über Schweben, Abheben, fehlende Schwerkraft)
              Körper-Reaktionen: cower (zuckt zusammen, zieht den Kopf ein), freeze (erstarrt), tremble (Hände zittern), shiver (friert: Arme um den Körper, bibbert), blink (blinzelt), pupils (Pupillen weiten sich),
              pant (atmet schnell, Hand an der Brust), laugh (lacht laut los: Kopf im Nacken, Augen zu, Hand am Bauch). NICHT in jeder Szene "shocked" – die Figur macht vor, was der Satz beschreibt.
-     hold (optional): was die Figur in der Hand hält – phone, flashlight, bag, bottle, umbrella, sign, map, radio oder jeder kleine Gegenstand
+     hold (optional): was die Figur in der Hand hält – phone, flashlight, bag, bottle, cup (Kaffeebecher), umbrella, sign, map, radio oder jeder kleine Gegenstand
           aus "props"/"wishes" (z. B. "schuh", "glass", "candle")
      HANDLUNG STATT GEGENSTAND: Beschreibt der Satz, dass jemand etwas mit einem Ding tut (Schuhe ausschütteln, Kerze halten, Glas heben),
      dann zeig eine Figur, die genau das tut ("hold" plus passende "action") – nicht den Gegenstand allein als "insert".
@@ -289,7 +291,7 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
      say (optional, selten): Sprechblase mit ein, zwei Wörtern, die die Figur gerade sagt, z. B. "PSST." oder "LAUF!" – höchstens 14 Zeichen
      pos / to: left, center, right, offleft, offright ("to" nur wenn die Figur sich bewegt)
      speaks: true bei der Figur, um die es in dieser Szene geht
-     hold (optional, Gegenstand in der Hand): phone, flashlight, bag, bottle, umbrella, sign, map, radio
+     hold (optional, Gegenstand in der Hand): phone, flashlight, bag, bottle, cup (Kaffeebecher), umbrella, sign, map, radio
      Die Gefühle müssen zum Satz passen: niemand ist erschrocken oder panisch, wenn der Satz ruhig oder sachlich ist.
   "crowd": Menschen im Bild, die die Stimmung zeigen (draußen und in Supermarkt, Bahnhof, Krankenhaus, Büro, Schule):
            "walk" (Alltag, Leute gehen vorbei), "worried" (stehen unruhig, sehen sich besorgt um), "panic" (rennen in Panik
@@ -367,6 +369,10 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
 - DUELL-FORMAT: Vergleicht das Thema zwei Dinge („X oder Y“, „X gegen Y“, „Was ist besser/gesünder/schneller?“), bau das Video als Duell:
   zuerst "versus", dann 3 bis 5 Runden – jede beginnt mit "round", zeigt den Vergleich (gern "compare" mit echten Zahlen) und endet mit
   "score". Am Schluss steht der Sieger fest. Bei „Top 3“ oder „Platz 1“ passt "podium".
+  BERUFE IM VERGLEICH („wer verdient mehr?“): nur übliche Größenordnungen für Deutschland, immer mit „rund“ oder „etwa“. Angestellte bekommen
+  ein Monatsgehalt (brutto) – kein „Umsatz“, kein „Honorar pro Auftrag“. Jede Ausbildung kostet Geld und Zeit: nie „fast nichts“, nie
+  „ohne Ausbildung“, wenn du es nicht sicher weißt. Jede Runde zeigt die Arbeit (Figur an ihrem Arbeitsplatz), nicht nur Zahlen-Tafeln;
+  nach der letzten Runde nennt ein Satz den Endstand, und der "score" dazu zeigt genau diesen Stand.
 - ABWECHSLUNG WIE IN VIRALEN ERKLÄRVIDEOS: Höchstens jede zweite Szene zeigt eine redende Figur. Die anderen Szenen zeigen
   das Geschehen ("shot": "event", actors []), einen Gegenstand groß ("shot": "insert" mit einem Ding aus "props") oder eine
   Zahl als Zähler (overlay "counter"). Das Ding, um das sich das Video dreht, ist mindestens zweimal groß im Bild.

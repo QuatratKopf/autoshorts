@@ -2628,6 +2628,94 @@ def controlroom(night):
     return p.vignette()
 
 
+def cockpit(night):
+    """Cockpit eines Verkehrsflugzeugs (Prüfung 30.11.2026, Video 257 „Fahrlehrer gegen Pilot“: Der Pilot stand in der Raumfahrt-Leitstelle vor
+    einer Flugbahn um die Erde). Blick nach vorn: oben das Schalterfeld, vier Frontscheiben mit Himmel und Wolken (nachts Sterne), darunter
+    das Instrumentenbrett mit Bildschirmen (künstlicher Horizont, Kompassrose, Triebwerksbalken), in der Mitte der Pilotensitz für die Figur
+    (stage._frame stellt dort keinen Hocker unter), rechts die Mittelkonsole mit Schubhebeln. Keine Schrift, kein Abzeichen."""
+    p = P(False)                                                # Kunstlicht im Cockpit; die Tageszeit zeigt nur der Himmel vor den Scheiben
+    p.room((66, 72, 92), (58, 62, 80), stripe=False, panel=False)
+    p.rect((-10, 300, W + 10, 800), (40, 44, 58), o=0)                           # Scheibenrahmen
+    sky_t, sky_b = ((16, 22, 56), (46, 58, 104)) if night else ((96, 170, 244), (206, 232, 255))
+    panes = [[(30, 372), (262, 340), (262, 772), (30, 772)], [(292, 336), (526, 320), (526, 772), (292, 772)],
+             [(554, 320), (788, 336), (788, 772), (554, 772)], [(818, 340), (1050, 372), (1050, 772), (818, 772)]]
+    sky = Image.new("RGB", (W, H), sky_b)
+    ds = ImageDraw.Draw(sky)
+    for yy in range(300, 780, 4):
+        f = (yy - 300) / 480
+        ds.rectangle((0, yy, W, yy + 4), fill=tuple(int(a + (b - a) * f) for a, b in zip(sky_t, sky_b)))
+    rnd = random.Random(31)
+    if night:
+        for _ in range(60):
+            x, y = rnd.randint(30, 1050), rnd.randint(330, 700)
+            ds.ellipse((x - 2, y - 2, x + 2, y + 2), fill=(240, 240, 255))
+    cl, cs = ((70, 78, 124), (52, 58, 100)) if night else ((255, 255, 255), (220, 232, 248))
+    for cx, cy, r in ((150, 640, 70), (250, 690, 90), (430, 600, 60), (620, 700, 100), (760, 650, 70), (930, 610, 64), (1000, 700, 90), (520, 730, 80)):
+        ds.ellipse((cx - r * 1.5, cy - r * 0.55 + 10, cx + r * 1.5, cy + r * 0.55 + 10), fill=cs)
+        ds.ellipse((cx - r * 1.4, cy - r * 0.6, cx + r * 1.4, cy + r * 0.5), fill=cl)
+    ds.rectangle((0, 742, W, 800), fill=cl)                                      # Wolkendecke am unteren Scheibenrand
+    mask = Image.new("L", (W, H), 0)
+    dm = ImageDraw.Draw(mask)
+    for pts in panes:
+        dm.polygon(pts, fill=255)
+    p.im.paste(sky, (0, 0), mask)
+    p.d = ImageDraw.Draw(p.im)
+    for pts in panes:
+        p.d.line(pts + [pts[0]], fill=INK, width=8, joint="curve")
+        p.d.line((pts[0][0] + 40, pts[0][1] + 60, pts[0][0] + 110, pts[0][1] + 40), fill=(255, 255, 255), width=6)
+    p.rect((250, 96, 830, 300), (52, 58, 78), r=14)                              # Schalterfeld über den Scheiben
+    for j in range(3):
+        for i in range(11):
+            x, y = 286 + i * 48, 132 + j * 52
+            p.rect((x, y, x + 26, y + 30), ((96, 104, 130), (120, 128, 150))[(i + j) % 2], r=4, o=3)
+            p.d.ellipse((x + 7, y - 12, x + 19, y), fill=((110, 230, 140), (250, 200, 80), (120, 190, 255))[(i * 2 + j) % 3])
+    p.poly([(-10, 772), (W + 10, 772), (W + 10, 838), (-10, 838)], (30, 32, 44))  # Blendschutz
+    p.rect((-10, 832, W + 10, 1040), (74, 82, 108), o=6)                         # Instrumentenbrett
+    for x0, kind in ((40, "pfd"), (236, "nd"), (444, "eng"), (652, "nd"), (848, "pfd")):
+        x1 = x0 + 176
+        p.rect((x0, 856, x1, 1018), (18, 22, 34), r=10)
+        if kind == "pfd":                                                        # künstlicher Horizont
+            p.d.rectangle((x0 + 14, 870, x1 - 14, 936), fill=(70, 150, 236))
+            p.d.rectangle((x0 + 14, 936, x1 - 14, 1004), fill=(150, 104, 66))
+            p.d.line((x0 + 14, 936, x1 - 14, 936), fill=(255, 255, 255), width=4)
+            p.d.line((x0 + 60, 944, x0 + 88, 936, x1 - 60, 944), fill=(250, 214, 110), width=6)
+        elif kind == "nd":                                                       # Kompassrose mit Kurslinie
+            cx_, cy_ = (x0 + x1) // 2, 950
+            p.d.ellipse((cx_ - 62, cy_ - 62, cx_ + 62, cy_ + 62), outline=(110, 230, 150), width=4)
+            p.d.ellipse((cx_ - 34, cy_ - 34, cx_ + 34, cy_ + 34), outline=(60, 130, 90), width=3)
+            p.d.line((cx_, cy_ + 50, cx_, cy_ - 64), fill=(250, 120, 220), width=5)
+            p.d.polygon([(cx_ - 10, cy_ + 14), (cx_ + 10, cy_ + 14), (cx_, cy_ - 10)], fill=(255, 255, 255))
+        else:                                                                    # Triebwerke: Balken und Rundanzeigen
+            for i, hh in enumerate((70, 74, 52, 56)):
+                p.d.rectangle((x0 + 22 + i * 36, 1000 - hh, x0 + 44 + i * 36, 1000), fill=(110, 230, 150) if i < 2 else (250, 200, 80))
+            p.d.line((x0 + 16, 900, x1 - 16, 900), fill=(60, 70, 96), width=2)
+    for lx in range(70, 1040, 62):
+        p.d.ellipse((lx - 7, 1024, lx + 7, 1038), fill=((110, 230, 140), (250, 200, 80), (240, 96, 90), (120, 190, 255))[(lx // 62) % 4])
+    # Pilotensitz in der Mitte (die Figur sitzt davor)
+    sx = COCKPIT_SEAT
+    p.rect((sx - 150, GROUND - 470, sx + 150, GROUND - 60), (60, 66, 92), r=44)
+    p.rect((sx - 122, GROUND - 440, sx + 122, GROUND - 90), (86, 94, 126), r=34, o=0)
+    p.rect((sx - 86, GROUND - 560, sx + 86, GROUND - 452), (60, 66, 92), r=30)   # Kopfstütze
+    p.rect((sx - 180, GROUND - 250, sx - 132, GROUND - 40), (48, 52, 72), r=14)  # Armlehnen
+    p.rect((sx + 132, GROUND - 250, sx + 180, GROUND - 40), (48, 52, 72), r=14)
+    p.rect((sx - 132, GROUND - 76, sx + 132, GROUND + 6), (44, 48, 66), r=12)    # Sitzsockel
+    # Mittelkonsole mit Schubhebeln rechts, Seitenkonsole links
+    p.rect((820, 1040, 1020, GROUND + 4), (64, 70, 96), r=10)
+    p.rect((842, 1066, 998, 1150), (40, 44, 62), r=8, o=4)
+    for lx in (880, 960):
+        p.d.line((lx, 1150, lx - 14, 1060), fill=INK, width=18)
+        p.d.line((lx, 1150, lx - 14, 1060), fill=(170, 176, 196), width=10)
+        p.rect((lx - 44, 1030, lx + 16, 1070), (236, 236, 240), r=10, o=5)
+    p.rect((60, 1040, 240, GROUND + 4), (64, 70, 96), r=10)
+    p.rect((80, 1066, 220, 1130), (40, 44, 62), r=8, o=4)
+    p.d.line((150, 1066, 150, 990), fill=INK, width=20)                           # Steuerknüppel an der Seite
+    p.rect((126, 950, 174, 1000), (44, 46, 60), r=14, o=5)
+    return p.vignette()
+
+
+COCKPIT_SEAT = 540
+
+
 def plain(night):
     p = P(night)
     p.room((244, 226, 190), (210, 170, 120))
@@ -2801,7 +2889,7 @@ PLACES = {"bedroom": bedroom, "livingroom": livingroom, "street": street, "basem
           "mountain": mountain, "hospital": hospital, "cave": cave, "supermarket": supermarket,
           "supermarket_empty": supermarket_empty, "bathroom": bathroom, "station": station, "restaurant": restaurant, "germany": germany, "worldmap": worldmap, "hallway": hallway, "attic": attic,
           "serverroom": serverroom, "cinema": cinema, "diningroom": diningroom, "highsky": highsky, "garage": garage, "transit": transit, "chapel": chapel, "tattoostudio": tattoostudio, "nailstudio": nailstudio, "barbershop": barbershop, "hairsalon": hairsalon,
-          "controlroom": controlroom, "throneroom": throneroom, "royalmuseum": royalmuseum}
+          "controlroom": controlroom, "throneroom": throneroom, "royalmuseum": royalmuseum, "cockpit": cockpit}
 OUTDOOR = tuple(OUTDOOR_SPECS) + ("custom",)
 ALIASES = {"thronsaal": "throneroom", "thron": "throneroom", "palast": "throneroom", "königshof": "throneroom", "throne room": "throneroom", "throne_room": "throneroom",
            "museum": "royalmuseum", "vitrine": "royalmuseum", "kabinett": "royalmuseum", "schatzkammer": "royalmuseum", "kunstkammer": "royalmuseum",
@@ -2839,7 +2927,9 @@ ALIASES = {"thronsaal": "throneroom", "thron": "throneroom", "palast": "thronero
            "hair salon": "hairsalon", "hair_salon": "hairsalon", "hairdresser": "hairsalon", "coiffeur": "hairsalon", "damensalon": "hairsalon",
            "esszimmer": "diningroom", "esstisch": "diningroom", "dining room": "diningroom", "speisezimmer": "diningroom", "festtafel": "diningroom", "familientisch": "diningroom",
            "hafen": "harbor", "häfen": "harbor", "containerhafen": "harbor", "hafenbecken": "harbor", "frachthafen": "harbor", "seehafen": "harbor", "kai": "harbor",
-           "containerterminal": "harbor", "port": "harbor", "harbour": "harbor"}
+           "containerterminal": "harbor", "port": "harbor", "harbour": "harbor",
+           "flugzeugcockpit": "cockpit", "flugdeck": "cockpit", "pilotenkanzel": "cockpit", "kanzel": "cockpit", "flight deck": "cockpit", "airplane cockpit": "cockpit",
+           "flugzeug_cockpit": "cockpit", "im cockpit": "cockpit"}
 
 
 def resolve(place):

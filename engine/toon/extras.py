@@ -2149,6 +2149,8 @@ def draw_held(layer, kind, x, y, facing, t, k=1.0, night=False):
         d.line((x - 54 * k, y + 34 * k, x + 54 * k, y + 34 * k), fill=(176, 134, 84), width=max(2, int(5 * k)))      # Falz
         for sx in (-1, 1):                                                                                          # Gemüse schaut heraus
             d.ellipse((x + sx * 24 * k - 16 * k, y - 4 * k, x + sx * 24 * k + 16 * k, y + 26 * k), fill=(110, 186, 96) if sx < 0 else (232, 120, 60), outline=INK, width=4)
+    elif kind == "cup":
+        draw_cup(layer, x, y, f, t, k)
     elif kind == "bottle":
         _r(d, (x - 18 * k, y - 70 * k, x + 18 * k, y + 30 * k), (130, 200, 250), 8 * k, 4)
         d.rectangle((x - 17 * k, y - 34 * k, x + 17 * k, y - 10 * k), fill=(250, 250, 246))
@@ -5307,3 +5309,109 @@ def p_router_red(d, x, t, s=1.0):
 
 PROPS["router_red"] = p_router_red                        # setzt die Regie (stage._screen_msg), wenn der Router rot blinkt oder leuchtet
 SIZES["router_red"] = (0.42, 1262)
+
+
+# ------------------------------------------------------------------ Fahrschulwagen und Kaffeebecher (Prüfung 30.11.2026, Video 257 „Fahrlehrer gegen Pilot“)
+# Der Fahrlehrer stand 88 Sekunden lang neben einem roten Auto auf der Straße – „im Schulungsauto“, „in die Eisen gehen“, „betreut Fahrschüler“ waren
+# nie zu sehen. Der Fahrschulwagen ist groß und von der Beifahrerseite gezeichnet (fährt nach links), die Scheiben sind durchsichtig: stage._frame
+# setzt Fahrlehrer und Fahrschüler hinein (Kopf und Schultern hinter dem Glas), der Wagen liegt als FRONT-Requisite davor. Dachschild mit dem
+# Wort FAHRSCHULE – kein Markenzeichen, kein Kennzeichen. `schoolcar_brake`: Vollbremsung (Bremslicht, Bremsspuren, der Wagen nickt vorn ein).
+CAR_SEATS = (-236, -84)                # Fahrschüler (am Lenkrad, vorn) und Fahrlehrer – Abstand der Köpfe zur Wagenmitte
+CAR_SILL = 300                         # Unterkante der Scheibe über dem Boden
+
+
+def _schoolcar(d, x, t, brake=False):
+    from ..overlays import font
+    G = GROUND
+    col, dark, shine = (246, 246, 250), (204, 208, 222), (255, 255, 255)
+    b = 0 if brake else math.sin(t * 7) * 3
+    nod = 10 * math.exp(-t * 1.6) * abs(math.cos(t * 9)) + 6 if brake else 0     # nickt beim Bremsen vorn ein
+    raw = ImageDraw.Draw(d._image) if hasattr(d, "_image") else d                # ohne Alpha-Mischung: die Scheiben werden wirklich durchsichtig
+    if brake:                                                                    # Bremsspuren hinter den Rädern
+        for wx in (-290, 290):
+            for j in range(3):
+                d.line((x + wx + 60 + j * 26, G - 6 + j * 3, x + wx + 330 - j * 30, G - 6 + j * 3), fill=(40, 40, 46, 150), width=8)
+    d.ellipse((x - 500, G - 26, x + 500, G + 22), fill=(0, 0, 0, 60))
+    d.rounded_rectangle((x - 350, G - 560 + b, x + 340, G - 250 + b), 70, fill=col, outline=INK, width=O)              # Kabine
+    d.polygon([(x - 480, G - 250 + b + nod), (x - 350, G - 330 + b), (x + 340, G - 330 + b), (x + 482, G - 262 + b), (x + 482, G - 80 + b), (x - 480, G - 80 + b + nod)],
+              fill=col, outline=INK, width=O)                                                                           # Karosserie
+    d.rounded_rectangle((x - 474, G - 128 + b + nod * 0.6, x + 476, G - 84 + b), 16, fill=dark)                        # Schattenkante
+    d.rectangle((x - 474, G - 216 + b + nod * 0.6, x + 476, G - 190 + b), fill=(60, 132, 214))                          # blaues Zierband (kein Logo)
+    d.rounded_rectangle((x - 300, G - 322 + b, x + 80, G - 306 + b), 8, fill=shine)
+    for x0, x1 in ((x - 318, x + 2), (x + 34, x + 300)):                                                                # Scheiben: Rahmen, dann durchsichtiges Glas
+        d.rounded_rectangle((x0 - 6, G - 532 + b, x1 + 6, G - CAR_SILL + 6 + b), 34, fill=INK)
+        raw.rounded_rectangle((x0, G - 526 + b, x1, G - CAR_SILL + b), 28, fill=(176, 222, 250, 64 if x0 < x else 236))    # hinten sitzt niemand: die Scheibe spiegelt
+        raw.polygon([(x0 + 36, G - 520 + b), (x0 + 84, G - 520 + b), (x0 + 40, G - CAR_SILL - 8 + b), (x0 + 12, G - CAR_SILL - 8 + b)], fill=(236, 246, 255, 96))
+    d.arc((x - 322, G - 430 + b, x - 262, G - 300 + b), 270, 90, fill=(40, 42, 52), width=14)                           # Lenkrad (von der Seite)
+    d.line((x + 18, G - 330 + b, x + 18, G - 96 + b), fill=INK, width=5)                                                # Türfugen, Griffe
+    d.line((x - 336, G - 330 + b, x - 336, G - 96 + b), fill=INK, width=5)
+    for hx in (x - 40, x + 60):
+        d.rounded_rectangle((hx, G - 280 + b, hx + 56, G - 264 + b), 7, fill=INK)
+    d.rounded_rectangle((x - 356, G - 420 + b, x - 328, G - 372 + b), 8, fill=col, outline=INK, width=5)               # Außenspiegel
+    for wx in (-290, 290):
+        _o(d, (x + wx - 88, G - 170, x + wx + 88, G + 6), (40, 40, 46))
+        _o(d, (x + wx - 40, G - 122, x + wx + 40, G - 42), (204, 204, 210), 5)
+        d.ellipse((x + wx - 12, G - 94, x + wx + 12, G - 70), fill=(120, 120, 128))
+    _o(d, (x - 486, G - 236 + b + nod, x - 440, G - 190 + b + nod), (255, 236, 150), 5)                                # Scheinwerfer vorn (links)
+    lit = brake or False
+    _o(d, (x + 446, G - 250 + b, x + 486, G - 196 + b), (255, 70, 60) if lit else (200, 60, 56), 5)                     # Rücklicht
+    d.rounded_rectangle((x - 496, G - 124 + b + nod, x - 456, G - 96 + b + nod), 8, fill=(90, 92, 100))                # Stoßstangen
+    d.rounded_rectangle((x + 458, G - 124 + b, x + 498, G - 96 + b), 8, fill=(90, 92, 100))
+    f_ = font(40, "ExtraBold")                                                                                          # Dachschild
+    tw = d.textlength("FAHRSCHULE", font=f_)
+    _r(d, (x - tw / 2 - 26, G - 640 + b, x + tw / 2 + 26, G - 566 + b), (255, 255, 255), 14)
+    d.rectangle((x - 60, G - 566 + b, x + 60, G - 556 + b), fill=(90, 92, 100))
+    d.text((x - tw / 2, G - 632 + b), "FAHRSCHULE", font=f_, fill=(40, 92, 190))
+    if brake and t < 1.2:                                                                                               # Ruck nach vorn: Strichbündel vor dem Wagen
+        for j in range(3):
+            d.line((x - 520 - j * 8, G - 400 + j * 90, x - 580 - j * 8, G - 420 + j * 100), fill=(255, 255, 255, 220), width=9)
+
+
+def p_schoolcar(d, x, t, s=1.0):
+    _schoolcar(d, x, t)
+
+
+def p_schoolcar_brake(d, x, t, s=1.0):
+    _schoolcar(d, x, t, True)
+
+
+PROPS.update({"schoolcar": p_schoolcar, "schoolcar_brake": p_schoolcar_brake})
+PROP_ALIASES.update({"fahrschulauto": "schoolcar", "fahrschulwagen": "schoolcar", "schulungsauto": "schoolcar", "fahrschule": "schoolcar", "driving school car": "schoolcar"})
+FRONT = FRONT + ("schoolcar", "schoolcar_brake")
+HELD.update({"cup": "cup", "kaffee": "cup", "coffee": "cup", "kaffeetasse": "cup", "kaffeebecher": "cup", "becher": "cup", "tasse": "cup", "mug": "cup"})
+
+
+def draw_cup(layer, x, y, facing, t, k=1.0):
+    """Kaffeebecher in der Hand (x, y = Handpunkt): weißer Becher mit Henkel, dunkler Kaffee, Dampf."""
+    d = ImageDraw.Draw(layer, "RGBA")
+    d.arc((x - facing * 44 * k - 18 * k, y - 46 * k, x - facing * 44 * k + 18 * k, y - 6 * k), 0, 360, fill=INK, width=max(3, int(9 * k)))
+    _r(d, (x - 30 * k, y - 62 * k, x + 30 * k, y + 8 * k), (250, 250, 246), 8 * k, 4)
+    d.ellipse((x - 26 * k, y - 68 * k, x + 26 * k, y - 52 * k), fill=(96, 62, 44), outline=INK, width=3)
+    for j in (-1, 1):
+        ph = (t * 0.7 + (0.5 if j > 0 else 0)) % 1
+        sx, sy = x + j * 10 * k + math.sin(t * 3 + j) * 5 * k, y - 76 * k - ph * 60 * k
+        d.arc((sx - 10 * k, sy - 22 * k, sx + 10 * k, sy), 90 if j > 0 else 270, 270 if j > 0 else 90, fill=(255, 255, 255, int(200 * (1 - ph))), width=max(2, int(5 * k)))
+
+
+def p_schoolcar_parked(d, x, t, s=1.0):
+    """Derselbe Fahrschulwagen in echter Größe neben einer stehenden Figur (leer, parkt)."""
+    img = getattr(d, "_image", None)
+    if img is None:
+        return
+    key = "parked"
+    if key not in _held_sprites:
+        tmp = Image.new("RGBA", (1240, GROUND + 60), (0, 0, 0, 0))
+        _schoolcar(ImageDraw.Draw(tmp, "RGBA"), 620, math.pi / 7)          # Federung in Ruhelage
+        box = tmp.getbbox()
+        cut = tmp.crop(box)
+        f = 0.6
+        _held_sprites[key] = (cut.resize((int(cut.width * f), int(cut.height * f)), Image.LANCZOS), int((620 - box[0]) * f), int((GROUND - box[1]) * f))
+    spr, ax, ay = _held_sprites[key]
+    x0, y0 = int(x - ax), int(GROUND - ay)
+    if img.mode == "RGBA":
+        img.alpha_composite(spr, (max(0, x0), max(0, y0)), (max(0, -x0), max(0, -y0)))
+    else:
+        img.paste(spr, (x0, y0), spr)
+
+
+PROPS["schoolcar_parked"] = p_schoolcar_parked
