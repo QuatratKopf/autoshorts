@@ -1067,3 +1067,20 @@ Video übernommen – 70 von 80 Sekunden stand der gefrorene Frosch im Schneewal
 - Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. Im Spiegel-Plan spielen die Erklär-Sätze dazwischen weiter im Schlafzimmer (die Figur
   schläft neben dem Gehirn), und der Schatten „hinter dir im dunklen Flur“ hat kein eigenes Bild. Andere Urzeit-Tiere (Mammut, Höhlenbär) gibt es nicht.
   Hinweis: Beschreibung und Hashtags des Plans „Videospiel-Geld“ nennen ein Marken-Spiel beim Namen – gezeichnet wurde nichts davon.
+
+## Prüfung 30.11.2026, 13-Uhr-Termin (Video 251 „Das passiert nachts vor dem Spiegel im Dunkeln“, Kategorie `grusel`)
+- Auslöser: Die Spiegel-Blicke stimmten, aber alles dazwischen spielte im Schlafzimmer: Die Figur schlief im Bett, während das Gehirn „die fehlenden
+  Stellen ausfüllt“; in der Großaufnahme stand das Gehirn vor der Figur und verdeckte sie (dreimal); bei „Dein Herz schlägt rasend schnell“ lag ein Herz
+  auf einem Tisch; „verblassen“ und „verträgt keine Lücken“ zeigten achteinhalb Sekunden dasselbe Spiegelbild; das Blinzeln stand winzig im Raum; bei
+  „was nachts hinter dir im dunklen Flur steht“ stand niemand hinter der Figur.
+- `stage._mirror_between` (in `_mirror_story`, vor der Spiegel-Entscheidung jedes Satzes): Nennt der Satz keinen anderen Ort (`MIRROR_ELSEWHERE_RE`: Bett,
+  Schlaf, Labor, draußen …), wird aus Schlafzimmer/Wohnzimmer/allgemeinem Zimmer das dunkle Bad; die Figur schläft/liegt/sitzt dort nicht. Steht das
+  Gehirn mit der Figur im Bild und spricht der Satz nicht von ihrem Gesicht, erklärt das Gehirn allein (mittig, volle Größe, kein `_beside_bed`).
+  „Herz schlägt/rast/klopft/pocht“ mit Mensch im Bild: kein Herz als Gegenstand. Blinzeln/Pupillen einer einzelnen Figur: Großaufnahme.
+  „hinter dir/mir … steht/lauert“ (`MIRROR_BEHIND_RE`): Großaufnahme, dicht hinter der Figur steht das Wesen `shade`.
+- Wesen `shade` (`extras.creature`): hohe dunkle Schattengestalt ohne Gesicht mit zwei fahlen Augen; um 150 Einheiten nach vorn versetzt gezeichnet, damit
+  sie in der Großaufnahme hinter der Figur steht und nicht am Bildrand abgeschnitten wird. Die Text-KI besetzt sie nicht (steht nicht in `writer`).
+- Spiegel-Zustand: Nach „fade“ zeigen Lücken/Löcher/fehlende Stellen (`MIRROR_GAP_RE`, ohne Gehirn im Bild) die schwarzen Augenhöhlen („void“).
+- Selbsttest: `_pruef3011`.
+- Noch offen: Im Spiegel-Bild liegen die Untertitel auf der Ablage (Becher und Kerze ragen an den Text). Das Gehirn steht in drei Erklär-Bildern gleich da
+  (reden/denken) – eine Handlung wie „löscht mit dem Radiergummi“ gibt es nicht.

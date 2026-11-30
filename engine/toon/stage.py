@@ -2824,6 +2824,52 @@ def _predator(scenes):
     return scenes
 
 
+MIRROR_GAP_RE = r"lücke|\bloch\b|löcher|fehlende[nr]? (?:stelle|teil)|leere[nr]? stelle"
+MIRROR_ELSEWHERE_RE = r"\bbett|schl[aä]f|eingeschlafen|aufwach|wachst\b.{0,20}\bauf\b|labor|draußen|küche|wohnzimmer|keller|schule|büro|straße|\bwald"
+MIRROR_BEHIND_RE = r"hinter (?:dir|mir|ihm|ihr|deinem rücken|dem rücken)|in deinem rücken"
+
+
+def _mirror_between(sc, low, acts, main_id="du"):
+    """Spiegel-Video, die Bilder zwischen den Spiegel-Blicken (Prüfung 30.11.2026, Video 251): Die Geschichte spielt nachts vor dem Badezimmerspiegel –
+    die Erklär-Sätze dazwischen sprangen ins Schlafzimmer, die Figur schlief dort im Bett, das Gehirn stand groß vor ihr, ein Herz lag auf einem Tisch,
+    und bei „was hinter dir im dunklen Flur steht“ stand niemand hinter ihr. Jetzt: Nennt der Satz keinen anderen Ort, bleibt das Bild im dunklen Bad;
+    das Gehirn erklärt allein; niemand schläft; im Flur steht ein Schatten hinter der Figur."""
+    shot = str(sc.get("shot") or "")
+    if shot == "graphic" and graphics.clean(sc.get("graphic")):
+        return
+    brain = [a for a in acts if str(a.get("kind") or "").lower() == "brain" or str(a.get("id") or "").lower() in BRAIN_IDS]
+    hum = [a for a in acts if not a.get("kind") and a not in brain]
+    away = re.search(MIRROR_ELSEWHERE_RE, low)
+    if brain and hum and not away and not re.search(MIRROR_SELF_RE, low):
+        sc["actors"] = [a for a in sc.get("actors") or [] if a not in hum]          # das Gehirn erklärt allein – in der Großaufnahme verdeckte es die Figur
+        for a in brain:
+            a["pos"] = "center"
+            a.pop("to", None)
+            a.pop("small", None)
+        sc.pop("_beside_bed", None)                         # neben dem Bett stand das Gehirn klein und blass
+        hum = []
+    for a in hum:
+        if str(a.get("action") or "").lower() in ("sleep", "lie", "sit") and not away:
+            a["action"], a["emotion"] = "idle", a.get("emotion") or "worried"
+            if a.get("pos") in ("left", "right", "", None):
+                a["pos"] = "center"
+            sc.pop("_beside_bed", None)
+    if len(hum) == 1 and len(acts) == 1 and shot in ("", "wide") and not sc.get("props") and str(hum[0].get("action") or "").lower() in ("blink", "pupils"):
+        sc["shot"] = "close"                              # „Ein kurzes Blinzeln reicht“: das Blinzeln sieht man nur von nah (stand winzig im Raum)
+    rp = places.resolve(backdrop(sc))
+    if not away and not isinstance(backdrop(sc), dict) and (rp in ("bedroom", "livingroom") or rp in GENERIC):
+        sc["place"], sc["backdrop"] = "bathroom", None
+        if str(sc.get("time") or "") != "day":
+            sc["time"] = "night"
+    if hum and isinstance(sc.get("props"), list) and re.search(r"\bherz\b.{0,40}(?:schlägt|rast|klopft|pocht|hämmert)", low):
+        sc["props"] = [q for q in sc["props"] if _pkey(q) not in ("lib_herz", "heart")]   # „Dein Herz schlägt rasend schnell“: kein Herz, das auf einem Tisch liegt
+    if len(hum) == 1 and len(acts) == 1 and re.search(MIRROR_BEHIND_RE, low) and re.search(r"\bsteht|\blauert|\bwartet|\bist\b|schatten|gestalt", low):
+        hum[0].update({"pos": "center", "action": "freeze", "emotion": hum[0].get("emotion") or "scared"})
+        sc["actors"] = [hum[0], {"id": "_schatten", "kind": "shade", "pos": 660, "action": "idle", "emotion": "", "emote": "", "say": "", "hold": "", "speaks": False, "facing": "left"}]
+        sc["shot"], sc["props"], sc["crowd"] = "close", [], ""
+        sc["_no_cut"] = True
+
+
 def mirror_story(scenes, topic=""):
     head = str(topic or "").lower()
     return bool(re.search(MIRROR_TOPIC_RE, head) and re.search(MIRROR_GAZE_RE, head))
@@ -2837,6 +2883,8 @@ def _mirror_story(scenes, topic="", main_id="du"):
         if not isinstance(sc, dict):
             continue
         low = str(sc.get("text") or "").lower()
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        _mirror_between(sc, low, acts, main_id)
         acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
         if re.search(r"licht\b.{0,12}\ban\b|licht ein|lichtschalter", low):
             lit = True                                    # „Du machst das Licht an“: ab hier ist das Bad hell
@@ -2870,6 +2918,8 @@ def _mirror_story(scenes, topic="", main_id="du"):
             state = cur = "monster"
         elif re.search(MIRROR_VOID_RE, low):
             state = cur = "void"
+        elif re.search(MIRROR_GAP_RE, low) and cur in ("fade", "void") and not brain:
+            state = cur = "void"                          # „dein Kopf verträgt keine Lücken im Bild“: nach dem Verblassen klaffen die Augen als schwarze Löcher (Video 251: achteinhalb Sekunden dasselbe verblasste Spiegelbild)
         elif re.search(MIRROR_FADE_RE, low) and (re.search(MIRROR_SELF_RE, low) or cur != "normal" or not brain):
             state = cur = "fade"
         elif re.search(MIRROR_SELF_RE, low) and (not (brain and len(brain) == len(acts)) or re.search(r"\bstarr|\bfixier", low)):

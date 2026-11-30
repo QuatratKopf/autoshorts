@@ -2846,6 +2846,22 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
         cheek(72, by + 26, 15)
         h = 22 + mouth * 22
         d.ellipse(B(-10, by + 34, 26, by + 34 + h), fill=(70, 70, 96), outline=INK, width=max(2, int(4 * k)))
+    elif kind in ("shade", "schatten"):
+        # Schattengestalt (Prüfung 30.11.2026, Video 251 „was nachts hinter dir im dunklen Flur steht“): hohe dunkle Gestalt ohne Gesicht,
+        # nur zwei fahle Augen – steht still dicht hinter der Figur (um `fw` nach vorn versetzt: in der Großaufnahme stehen zwei Figuren so weit
+        # auseinander, dass sie sonst am Bildrand abgeschnitten war). Kein Vorbild aus Film oder Spiel.
+        fw = 150
+        sway = math.sin(t * 1.3) * 5
+        dk, rim = (9, 9, 16), (46, 48, 70)
+        d.ellipse(B(fw - 150, -40, fw + 150, 26), fill=(0, 0, 0, 90))
+        for col_, gr in ((rim, 7), (dk, 0)):
+            d.polygon([P(fw - 112 - gr, 6), P(fw - 96 - gr + sway * 0.4, -330), P(fw - 70 - gr + sway, -452), P(fw + 70 + gr + sway, -452),
+                       P(fw + 96 + gr + sway * 0.4, -330), P(fw + 112 + gr, 6)], fill=col_)
+            d.ellipse(B(fw - 84 - gr + sway, -574 - gr, fw + 84 + gr + sway, -404), fill=col_)
+        glow = 150 + int(60 * math.sin(t * 2.1))
+        for sx in (-32, 32):
+            d.ellipse(B(fw + sx - 22 + sway, -512, fw + sx + 22 + sway, -468), fill=(226, 232, 255, 46))
+            d.ellipse(B(fw + sx - 11 + sway, -501, fw + sx + 11 + sway, -479), fill=(232, 236, 255, glow) if not blink else dk)
     elif kind in ("alien", "außerirdischer"):
         col = (120, 206, 120)
         for lx in (-38, 18):
@@ -4388,7 +4404,7 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
     return out, ax / S, gy / S, fly
 
 
-CREATURES = ("woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum", "sabertooth")
+CREATURES = ("woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum", "sabertooth", "shade")
 
 
 # ------------------------------------------------------------------ Werkstatt & Technik (Motor, Kran, Reifen, Getriebe …)

@@ -205,6 +205,44 @@ def _ausbau3011():
     assert [s_.get("mirror") for s_ in sm] == ["void", "monster", None, "stare", "monster"], ("Fratze als Ankündigung, dann beginnt die Geschichte von vorn", [s_.get("mirror") for s_ in sm])
 
 
+def _pruef3011():
+    """Prüfung 30.11.2026 (Video 251 „Das passiert nachts vor dem Spiegel im Dunkeln“): Die Bilder zwischen den Spiegel-Blicken bleiben im dunklen Bad,
+    niemand schläft, das Gehirn erklärt allein, kein Herz auf dem Tisch, Lücken = schwarze Augenhöhlen, im Flur steht ein Schatten hinter der Figur."""
+    for f_ in (1, -1):
+        for t_ in (0.05, 0.9, 2.3):
+            assert extras.creature("shade", t_, f_, 0.0, "", 1.0, "idle")[0].getbbox(), "Schattengestalt"
+    M = [("Ein Blick nachts im Dunkeln in den Spiegel verändert dein Gesicht.", "bathroom", ["du"], []),
+         ("Das Gehirn löscht nach wenigen Sekunden alle unwichtigen Details am Rand deines Sichtfelds.", "bedroom", ["du", "gehirn"], []),
+         ("Deine Ohren, Wangen und Haare verblassen im dunklen Spiegelbild plötzlich komplett.", "bedroom", ["du"], []),
+         ("Aber dein Kopf verträgt keine Lücken im Bild und gerät sofort in Panik.", "bedroom", ["du"], []),
+         ("Also fängt das Gehirn an, die fehlenden Stellen mit eigenen Erinnerungen auszufüllen.", "bedroom", ["du", "gehirn"], []),
+         ("Dein Herz schlägt rasend schnell und du bekommst am ganzen Körper extrem harte Gänsehaut.", "bedroom", ["du"], ["goosebumps"]),
+         ("Wer weiß also genau, was nachts hinter dir im dunklen Flur steht.", "hallway", ["du"], []),
+         ("Ein kurzes Blinzeln reicht schon aus und der Spuk ist wieder vorbei.", "bedroom", ["du"], []),
+         ("Danach schläfst du in deinem Bett sofort wieder ein.", "bedroom", ["du"], [])]
+    sd = stage.direct([{"text": t_, "place": p_, "time": "night", "props": list(q_), "overlay": None,
+                        "actors": [{"id": w_, "action": "sleep" if w_ == "du" and k_ in (1, 4, 8) else "blink" if k_ == 7 else "idle"} for w_ in a_]} for k_, (t_, p_, a_, q_) in enumerate(M)],
+                      [(k * 4.0, k * 4.0 + 4.0) for k in range(len(M))], "Was dein Gehirn tut, wenn du nachts im dunklen Zimmer ein Gesicht im Spiegel siehst", "grusel")
+    cast_ = {"du": {"shirt": "schwarz"}, "gehirn": {"kind": "brain"}}
+    hum = lambda sc_: [a for a in sc_.get("actors") or [] if not a.get("kind") and str(a.get("id")) not in stage.BRAIN_IDS]
+    assert [s_.get("mirror") for s_ in sd[:4]] == ["void", None, "fade", "void"], ("verblasst, dann Lücken als schwarze Augenhöhlen", [s_.get("mirror") for s_ in sd])
+    for k_ in (1, 4):
+        assert not hum(sd[k_]) and len(sd[k_]["actors"]) == 1, ("das Gehirn erklärt allein", sd[k_]["actors"])
+    for k_ in (1, 4, 5, 7):
+        assert places.resolve(stage.backdrop(sd[k_])) == "bathroom", ("zwischen den Spiegel-Blicken bleibt das Bild im Bad", k_, sd[k_].get("place"))
+        assert not any(str(a.get("action")) == "sleep" for a in sd[k_]["actors"]), ("vor dem Spiegel schläft niemand", k_)
+    assert not [q for q in sd[5].get("props") or [] if stage._pkey(q) in ("lib_herz", "heart")], ("kein Herz auf dem Tisch", sd[5].get("props"))
+    assert [a.get("kind") for a in sd[6]["actors"]] == [None, "shade"] or [a.get("kind") or None for a in sd[6]["actors"]] == [None, "shade"], ("Schatten hinter der Figur im Flur", sd[6]["actors"])
+    assert places.resolve(stage.backdrop(sd[6])) == "hallway" and sd[6].get("shot") == "close"
+    assert sd[7].get("shot") == "close", "Blinzeln von nah"
+    assert places.resolve(stage.backdrop(sd[8])) == "bedroom" and any(str(a.get("action")) == "sleep" for a in sd[8]["actors"]), ("nennt der Satz das Bett, bleibt das Schlafzimmer", sd[8].get("place"), sd[8]["actors"])
+    for sc_ in sd:
+        for tt_ in (0.3, 2.2):
+            frame(dict(sc_), cast_, tt_)
+    sn = stage.direct([{"text": "Das Gehirn löscht unwichtige Details.", "place": "bedroom", "time": "night", "actors": [{"id": "du", "action": "sleep"}], "props": []}], [(0, 4)], "Warum wir träumen", "fakten")
+    assert places.resolve(stage.backdrop(sn[0])) == "bedroom", "ohne Spiegel-Thema bleibt alles, wie es war"
+
+
 def _pruef2911c():
     """Prüfung 29.11.2026 (Video 248 „Videospiel-Geld in der echten Welt“): Das Thema nennt „Videospiel“ und „Welt“, spielt aber in der Wirklichkeit –
     keine Pixel-Spielwelt, nicht jede Szene am Rechner im Wohnzimmer. Die Menge rennt in die Läden (kein Kalenderblatt), getauscht wird auf der Straße."""
@@ -342,6 +380,7 @@ def main():
     check("Prüfung 29.11. (2): Aufzählung mit Waldfrosch, unsterbliche Qualle", _pruef2911b)
     check("Prüfung 29.11. (3): Videospiel-Geld in der echten Welt", _pruef2911c)
     check("Ausbau 30.11.: Säbelzahnkatze (Raubtier), Fratze, Brot", _ausbau3011)
+    check("Prüfung 30.11.: Spiegel-Video bleibt im Bad, Schatten im Flur", _pruef3011)
     check("Anglerfisch: Angel, Beute, Maul, Magen, Männchen", _angler)
     check("Spiegel-Video: Blick in den Spiegel", _mirror)
     all_places = sorted(set(places.PLACES) | set(places.OUTDOOR_SPECS))
