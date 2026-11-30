@@ -1,5 +1,5 @@
 {
- "updated": 1796063688.9457772,
+ "updated": 1796065488.0137405,
  "enough": true,
  "counted": 57,
  "total": 59,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 7,
-   "avg_views": 1976,
+   "avg_views": 1977,
    "avg_likes": 44.3,
    "like_rate": 2.24,
-   "avg_score": 2664
+   "avg_score": 2665
   },
   {
    "slug": "liebe",
@@ -45,10 +45,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 14,
-   "avg_views": 1607,
+   "avg_views": 1608,
    "avg_likes": 44.9,
-   "like_rate": 2.8,
-   "avg_score": 2285
+   "like_rate": 2.79,
+   "avg_score": 2286
   },
   {
    "slug": "storys",
@@ -72,18 +72,18 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 5,
-   "avg_views": 1230,
+   "avg_views": 1235,
    "avg_likes": 31.4,
-   "like_rate": 2.55,
-   "avg_score": 1721
+   "like_rate": 2.54,
+   "avg_score": 1726
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
-   "avg_views": 1135,
+   "avg_views": 1136,
    "avg_likes": 33.7,
-   "like_rate": 2.97,
+   "like_rate": 2.96,
    "avg_score": 1654
   },
   {
@@ -120,14 +120,14 @@
   "tiere": 0.85,
   "whatif": 1.13,
   "comedy": 1.32,
-  "vergleich": 0.96,
+  "vergleich": 0.95,
   "motivation": 0.82,
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1976 Aufrufe, 2.24 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1977 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2078 zu 1331 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2078 zu 1334 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -139,21 +139,21 @@
   "remix",
   "nummer",
   "unbekannte",
-  "scheibe",
-  "eines",
   "jede",
-  "klassikers"
+  "scheibe",
+  "klassikers",
+  "eines"
  ],
  "top": [
   {
    "id": 168,
    "title": "Warum du ausgerechnet auf Beerdigungen lachen musst",
    "category": "comedy",
-   "views": 3954,
+   "views": 3955,
    "likes": 55,
    "comments": 1,
    "shares": 0,
-   "score": 4809
+   "score": 4810
   },
   {
    "id": 46,
@@ -198,14 +198,14 @@
  ],
  "flop": [
   {
-   "id": 247,
-   "title": "Unsterbliche Qualle: Wie dieses Tier niemals stirbt",
-   "category": "tiere",
-   "views": 303,
-   "likes": 9,
+   "id": 241,
+   "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
+   "category": "nachricht",
+   "views": 391,
+   "likes": 4,
    "comments": 0,
    "shares": 0,
-   "score": 438
+   "score": 451
   },
   {
    "id": 196,
