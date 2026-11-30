@@ -4826,6 +4826,7 @@ def badger_story(scenes, topic=""):
 def _badger_story(scenes, topic="", main_id="du"):
     if not badger_story(scenes, topic):
         return scenes
+    last_snake = ""                                       # welche Schlange zuletzt genannt war: „wird er gebissen“ meint die Puffotter von eben, keine Kobra (Video 256)
     run, lion_ago, down, late = 0, 9, "", False        # down: liegt ohnmächtig/schlafend, bis ein Satz ihn aufstehen lässt; late: nach dem Schlaf ist es Abend
 
     def beast(kind, **kw):
@@ -4849,7 +4850,9 @@ def _badger_story(scenes, topic="", main_id="du"):
                 sc["overlay"] = {"type": "card", "text": str(g_b.get("text")).strip()[:28]}
         acts_in = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
         snake = bool(re.search(BG_SNAKE_RE + r"|\bgift\w*|nervengift|" + BG_BITE_RE, low))
-        skind = "snake" if re.search(BG_PUFF_RE, low) and not re.search(r"kobra", low) else "cobra"
+        skind = "snake" if re.search(BG_PUFF_RE, low) and not re.search(r"kobra", low) else "cobra" if re.search(r"kobra", low) else (last_snake or "cobra")
+        if snake:
+            last_snake = skind
         lion = bool(re.search(BG_LION_RE, low)) or (lion_ago <= 3 and bool(re.search(BG_FOE_RE, low)))
         twist = bool(re.search(BG_TWIST_RE, low))
         sleep = bool(re.search(BG_SLEEP_RE, low))
@@ -4879,9 +4882,9 @@ def _badger_story(scenes, topic="", main_id="du"):
             lying = True
             down = "sleep" if sleep else "out"
             late = late or sleep
-            acts = [beast("badger", pos=430 if snake and out else "center", facing="right", action="sleep" if sleep else "out", hero=True, _ksz=1.0 if snake and out else 1.25)]
+            acts = [beast("badger", pos=380 if snake and out else "center", facing="right", action="sleep" if sleep else "out", hero=True, _ksz=0.9 if snake and out else 1.25)]
             if snake and out:                             # „wird gebissen und bricht zusammen“: die Schlange steht noch daneben
-                acts.append(beast(skind, pos=860, facing="left", _ksz=0.72))
+                acts.append(beast(skind, pos=900, facing="left", _ksz=0.72))   # mit Abstand: der Kopf des Dachses lag auf der Schlange (Video 256)
             run = 0
         elif snake and re.search(BG_BITE_RE, low):
             acts = [beast("badger", pos=300, facing="right", action="roar", hero=True, _ksz=0.95), beast(skind, pos=740, facing="left", action="strike", _ksz=0.9)]
@@ -4894,7 +4897,7 @@ def _badger_story(scenes, topic="", main_id="du"):
             run = 0
         elif re.search(BG_BEE_RE, low):                   # Bienenstock: ein zorniger Schwarm, der Dachs bleibt ungerührt
             acts = [beast("badger", pos=260, facing="right", hero=True, _ksz=0.9)] + \
-                [beast("bee", n=j, pos=x, facing="left", _ksz=0.6) for j, x in enumerate((700, 930))]   # höchstens drei Figuren, über 200 px Abstand (sonst rückt _prepare sie auf den Dachs)
+                [beast("bee", n=j, pos=x, facing="left", _ksz=0.5) for j, x in enumerate((690, 950))]   # höchstens drei Figuren, über 200 px Abstand (sonst rückt _prepare sie auf den Dachs)
             run = 0
         elif re.search(BG_CAR_RE, low):
             acts = [beast("badger", pos=300, facing="right", action="roar", hero=True, _ksz=0.8)]

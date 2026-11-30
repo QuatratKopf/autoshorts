@@ -1111,3 +1111,6 @@ neben einem Gehirn, das Auto fuhr durch eine Stadtstraße, auf dem Titelbild sta
   Ein bloßes Text-Schild als Schaubild (`badge`, sieben Sekunden „REZEPTOREN BLOCKEN“) wird zur Karte über dem Tier. Nach dem Schlaf ist Abend (Himmel `sunset`).
   „Angreifer/Raubtier/Gegner“ kurz nach einem Löwen-Satz meint den Löwen (`BG_FOE_RE`); fliehende Löwen laufen wirklich aus dem Bild (`to`); „stellt sich …
   entgegen“ bleibt das Gegenüber. Der Dachs allein ist etwas kleiner (der gespiegelte Gegenschnitt schnitt Schwanz oder Kopf an) und trabt jedes zweite Mal ins Bild.
+- Nach Video 256 (zweiter Neubau, veröffentlicht): „Wird er gebissen“ nach dem Puffotter-Satz zeigte eine Kobra – die Regie merkt sich die zuletzt genannte
+  Schlange (`last_snake`). Beim ohnmächtigen Dachs lag der Kopf auf der Schlange, die zwei Bienen überdeckten sich – mehr Abstand, Bienen kleiner.
+  Offen: Hashtags ohne #honigdachs und schiefe Sätze der Text-KI („Die Hunderte Stiche der Bienen ignorieren seine dicken Haare“) prüft niemand.
