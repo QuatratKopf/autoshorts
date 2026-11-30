@@ -1,5 +1,5 @@
 {
- "updated": 1796071481.371089,
+ "updated": 1796073287.9322515,
  "enough": true,
  "counted": 57,
  "total": 60,
@@ -9,7 +9,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 7,
-   "avg_views": 1977,
+   "avg_views": 1976,
    "avg_likes": 44.3,
    "like_rate": 2.24,
    "avg_score": 2665
@@ -45,10 +45,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 14,
-   "avg_views": 1607,
-   "avg_likes": 44.9,
+   "avg_views": 1608,
+   "avg_likes": 45.0,
    "like_rate": 2.8,
-   "avg_score": 2285
+   "avg_score": 2288
   },
   {
    "slug": "storys",
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
-   "avg_views": 1136,
+   "avg_views": 1137,
    "avg_likes": 33.7,
    "like_rate": 2.96,
-   "avg_score": 1654
+   "avg_score": 1656
   },
   {
    "slug": "musik",
@@ -119,15 +119,15 @@
   "grusel": 0.5,
   "tiere": 0.85,
   "whatif": 1.13,
-  "comedy": 1.32,
-  "vergleich": 0.96,
+  "comedy": 1.31,
+  "vergleich": 0.95,
   "motivation": 0.82,
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1977 Aufrufe, 2.24 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1976 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2079 zu 1331 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2079 zu 1340 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -139,21 +139,21 @@
   "remix",
   "nummer",
   "unbekannte",
-  "scheibe",
-  "jede",
+  "klassikers",
   "eines",
-  "klassikers"
+  "scheibe",
+  "jede"
  ],
  "top": [
   {
    "id": 168,
    "title": "Warum du ausgerechnet auf Beerdigungen lachen musst",
    "category": "comedy",
-   "views": 3955,
+   "views": 3954,
    "likes": 55,
    "comments": 1,
    "shares": 0,
-   "score": 4810
+   "score": 4809
   },
   {
    "id": 46,
