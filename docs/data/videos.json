@@ -10084,7 +10084,7 @@
   "id": 257,
   "category": "vergleich",
   "topic": "Fahrlehrer gegen Pilot – wer verdient mehr?",
-  "status": "review",
+  "status": "discarded",
   "created": 1796062219.1653419,
   "title": "Fahrlehrer gegen Pilot – wer verdient mehr?",
   "description": "Fahrlehrer oder Pilot – wer hat am Ende des Monats mehr auf dem Konto?\nHier siehst du die Einnahmen, Fixkosten und die harte Realität im Beruf.\nZu wem würdest du ins Cockpit steigen?",
@@ -10123,6 +10123,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-11-30 21:00",
-  "review_at": 1796062715.875052
+  "review_at": 1796062715.875052,
+  "error": "Bei der Prüfung verworfen: Pilot in Raumfahrt-Leitstelle, Fahrlehrer nie im Auto, falsche Kosten-Angaben, 10 s reine Texttafeln"
  }
 ]
