@@ -1,5 +1,5 @@
 {
- "updated": 1796015496.0380712,
+ "updated": 1796016607.6277976,
  "enough": true,
  "counted": 54,
  "total": 57,
@@ -65,7 +65,7 @@
    "n": 3,
    "avg_views": 1356,
    "avg_likes": 39.7,
-   "like_rate": 2.93,
+   "like_rate": 2.92,
    "avg_score": 1951
   },
   {
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
-   "avg_views": 1096,
+   "avg_views": 1098,
    "avg_likes": 33.0,
    "like_rate": 3.01,
-   "avg_score": 1604
+   "avg_score": 1606
   },
   {
    "slug": "musik",
@@ -138,11 +138,11 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "unbekannte",
   "nummer",
-  "eines",
+  "unbekannte",
   "klassikers",
   "jede",
+  "eines",
   "scheibe"
  ],
  "top": [
