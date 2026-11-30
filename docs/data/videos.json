@@ -10034,7 +10034,7 @@
   "id": 256,
   "category": "fakten",
   "topic": "Der Honigdachs: das furchtloseste Tier der Welt – Vorgaben: Erster Satz ist der Aufhänger mit der Giftschlange (ein Tier, das Kobras frisst), der zweite Satz nennt den Honigdachs beim Namen. Diese Punkte als Stichworte, nicht wörtlich abschreiben, jeden nur einmal: lebt in Afrika und Südasien, kaum größer als ein kleiner Hund, etwa zehn Kilo schwer; steht im Guinness-Buch als furchtlosestes Tier der Welt; seine Haut ist dick, zäh und sehr locker – packt ihn ein Löwe, dreht er sich in seiner Haut um und beißt zurück; er stellt sich fauchend Löwen entgegen, die oft lieber abziehen; er plündert Bienenstöcke für Honig und Larven, daher sein Name, die Stiche stören ihn kaum; er jagt und frisst Giftschlangen wie Kobras und Puffottern; wird er gebissen, bricht er manchmal ohnmächtig zusammen, schläft ein paar Stunden wie tot, steht wieder auf und frisst die Schlange weiter; der Grund: veränderte Rezeptoren an seinen Nervenzellen, an denen das Nervengift der Kobra kaum andocken kann. Einzige Zahl: zehn Kilo, nur einmal nennen. Keine Jahreszahlen. Nicht behaupten: unsterblich, schmerzfrei, kein Angstgefühl im Gehirn, Königskobra, greift Autos an, wie viele Menschen ein Biss tötet, wie viele Löwen. Kein leerer Schlusssatz – der letzte Satz führt zurück zur Schlange vom Anfang. Beschreibung in ganzen Sätzen in der Gegenwart, ohne das Wort Endboss. Titel ohne das Wort unsterblich. Titelbild-Text: FRISST KOBRAS",
-  "status": "rendered",
+  "status": "published",
   "created": 1796055934.3007212,
   "title": "Dieses Tier frisst Kobras und chillt danach",
   "description": "Erlebe das furchtloseste Tier der Welt.\nDer Honigdachs lässt sich von absolut niemandem aufhalten.\nHat er gegen Löwen oder Kobras eine Chance?",
@@ -10067,6 +10067,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b0da52c43d3b94d21c230e8",
+  "yt_status": "Zernio: published",
+  "yt_id": "Q8CLd0uzcFY",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b0da52c43d3b94d21c230e8",
+  "error": null
  }
 ]
