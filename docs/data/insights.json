@@ -1,5 +1,5 @@
 {
- "updated": 1796154109.405366,
+ "updated": 1796156449.7160559,
  "enough": true,
  "counted": 60,
  "total": 62,
@@ -39,16 +39,16 @@
    "avg_views": 1611,
    "avg_likes": 44.9,
    "like_rate": 2.78,
-   "avg_score": 2288
+   "avg_score": 2289
   },
   {
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 10,
-   "avg_views": 1541,
+   "avg_views": 1545,
    "avg_likes": 41.9,
-   "like_rate": 2.72,
-   "avg_score": 2187
+   "like_rate": 2.71,
+   "avg_score": 2191
   },
   {
    "slug": "storys",
@@ -60,15 +60,6 @@
    "avg_score": 1951
   },
   {
-   "slug": "vergleich",
-   "name": "💰 Wer verdient mehr?",
-   "n": 4,
-   "avg_views": 1390,
-   "avg_likes": 28.0,
-   "like_rate": 2.02,
-   "avg_score": 1824
-  },
-  {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 5,
@@ -76,6 +67,15 @@
    "avg_likes": 31.8,
    "like_rate": 2.56,
    "avg_score": 1739
+  },
+  {
+   "slug": "vergleich",
+   "name": "💰 Wer verdient mehr?",
+   "n": 4,
+   "avg_views": 1298,
+   "avg_likes": 27.8,
+   "like_rate": 2.14,
+   "avg_score": 1729
   },
   {
    "slug": "motivation",
@@ -99,10 +99,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 3,
-   "avg_views": 824,
+   "avg_views": 816,
    "avg_likes": 22.7,
-   "like_rate": 2.75,
-   "avg_score": 1184
+   "like_rate": 2.78,
+   "avg_score": 1176
   },
   {
    "slug": "nachricht",
@@ -120,14 +120,14 @@
   "tiere": 0.87,
   "whatif": 1.14,
   "comedy": 1.34,
-  "vergleich": 0.91,
+  "vergleich": 0.86,
   "motivation": 0.83,
   "nachricht": 0.5
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1991 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2055 zu 1344 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2049 zu 1344 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -140,9 +140,9 @@
   "nummer",
   "unbekannte",
   "jede",
-  "scheibe",
+  "eines",
   "klassikers",
-  "eines"
+  "scheibe"
  ],
  "top": [
   {
