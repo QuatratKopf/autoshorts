@@ -1,5 +1,5 @@
 {
- "updated": 1796161061.3271108,
+ "updated": 1796162875.456971,
  "enough": true,
  "counted": 60,
  "total": 63,
@@ -36,19 +36,19 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 14,
-   "avg_views": 1614,
+   "avg_views": 1618,
    "avg_likes": 44.9,
    "like_rate": 2.78,
-   "avg_score": 2293
+   "avg_score": 2297
   },
   {
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 10,
-   "avg_views": 1531,
+   "avg_views": 1550,
    "avg_likes": 41.9,
-   "like_rate": 2.74,
-   "avg_score": 2178
+   "like_rate": 2.7,
+   "avg_score": 2196
   },
   {
    "slug": "storys",
@@ -63,25 +63,25 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 4,
-   "avg_views": 1393,
+   "avg_views": 1395,
    "avg_likes": 28.0,
    "like_rate": 2.01,
-   "avg_score": 1828
+   "avg_score": 1830
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 5,
-   "avg_views": 1240,
+   "avg_views": 1242,
    "avg_likes": 31.8,
    "like_rate": 2.56,
-   "avg_score": 1737
+   "avg_score": 1739
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
-   "avg_views": 1143,
+   "avg_views": 1144,
    "avg_likes": 34.3,
    "like_rate": 3.0,
    "avg_score": 1672
@@ -99,10 +99,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 3,
-   "avg_views": 829,
+   "avg_views": 853,
    "avg_likes": 22.7,
-   "like_rate": 2.73,
-   "avg_score": 1189
+   "like_rate": 2.66,
+   "avg_score": 1213
   },
   {
    "slug": "nachricht",
@@ -115,11 +115,11 @@
   }
  ],
  "weights": {
-  "fakten": 1.08,
-  "grusel": 0.59,
-  "tiere": 0.87,
+  "fakten": 1.09,
+  "grusel": 0.6,
+  "tiere": 0.86,
   "whatif": 1.14,
-  "comedy": 1.34,
+  "comedy": 1.33,
   "vergleich": 0.91,
   "motivation": 0.83,
   "nachricht": 0.5
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1992 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2054 zu 1355 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2059 zu 1368 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -137,12 +137,12 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "nummer",
   "unbekannte",
-  "eines",
+  "nummer",
   "klassikers",
+  "jede",
   "scheibe",
-  "jede"
+  "eines"
  ],
  "top": [
   {
@@ -159,11 +159,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2616,
+   "views": 2617,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3516
+   "score": 3517
   },
   {
    "id": 77,
