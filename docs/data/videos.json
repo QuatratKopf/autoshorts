@@ -10264,7 +10264,7 @@
   "id": 261,
   "category": "comedy",
   "topic": "Wenn in einer virtuellen Welt absolut gar nichts nach Plan läuft",
-  "status": "review",
+  "status": "discarded",
   "created": 1796119762.7769897,
   "title": "Niemand gewinnt in diesem Spiel",
   "description": "Was passiert, wenn deine virtuelle Welt komplett außer Kontrolle gerät?\nDu wolltest nur ein friedliches Spiel spielen, aber deine KI-Einwohner hatten andere Pläne.\nSpielst du lieber friedliche Simulationen oder pure Action?",
@@ -10300,6 +10300,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-01 13:00",
-  "review_at": 1796120270.988421
+  "review_at": 1796120270.988421,
+  "error": "Bei der Prüfung verworfen: Prüfung: Simulation und Einwohner nie im Bild, Handy-Einblendungen fehlen, Tasse statt Kaffeemaschine, Straße statt Balkon"
  }
 ]
