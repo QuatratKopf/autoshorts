@@ -1,0 +1,326 @@
+{
+ "title": "Disziplin ist die einzige Form von echter Selbstliebe",
+ "scenes": [
+  {
+   "text": "Du bist nicht faul. Du bist einfach nur abgelenkt.",
+   "see": "Du sitzt am Schreibtisch und wirkst abgelenkt.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du liegst nachts im Bett und scrollst bis drei Uhr am Handy.",
+   "see": "Du liegst nachts im Bett und schaust auf das Handy.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "clock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du sitzt am Schreibtisch und wartest auf die perfekte Motivation, aber die kommt nicht.",
+   "see": "Du sitzt am Schreibtisch und wartest.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Nicht morgen, nicht nächste Woche, jetzt.",
+   "see": "Eine Uhr zeigt an, dass es jetzt Zeit ist.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": "center",
+     "emotion": "worried",
+     "emote": "none"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Disziplin heißt, dir selbst ein Versprechen zu halten.",
+   "see": "Du stehst im Badezimmer vor dem Spiegel.",
+   "place": "bathroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du legst das Handy weg und beendest das endlose Warten.",
+   "see": "Du legst das Handy zur Seite auf den Tisch.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du stehst auf, obwohl das Bett noch so warm ist.",
+   "see": "Du stehst morgens aus dem warmen Bett auf.",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Fünf Minuten reichen für den ersten kleinen Schritt.",
+   "see": "Eine Stoppuhr läuft für die ersten Minuten.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": "center",
+     "emotion": ""
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du schreibst einfach die erste Zeile und fängst an.",
+   "see": "Du sitzt am Schreibtisch und tippst die erste Zeile.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Du räumst dein Zimmer auf und trägst einen Karton weg.",
+   "see": "Du räumst das Zimmer auf und trägst einen Karton.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "box"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "box",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "right"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Du läufst eine Runde im Park, auch wenn du keine Lust hast.",
+   "see": "Du läufst eine Runde im grünen Park.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 190,
+     "to": 890,
+     "_jog": true
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Kleine Siege jeden Tag schlagen jeden großen Wunschtraum.",
+   "see": "Kleine Siege des Tages werden sichtbar.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "cheer",
+     "pos": "center",
+     "emotion": "happy",
+     "emote": "none"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Du stehst auf dem Berg und reckst die Arme hoch.",
+   "see": "Du stehst auf einem Berg und streckst die Arme hoch.",
+   "place": "mountain",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Disziplin ist kein Gefängnis. Sie ist deine echte Freiheit.",
+   "see": "Du blickst frei in die Weite der Landschaft.",
+   "place": "mountain",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "wave",
+     "emotion": "happy",
+     "pos": "center",
+     "emote": "none"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Was hält dich heute noch davon ab?",
+   "see": "Du schaust direkt in die Kamera und fragst nach.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  }
+ ]
+}

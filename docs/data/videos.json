@@ -10444,5 +10444,45 @@
   "slot": "2026-12-01 18:00",
   "review_at": 1796138484.2173345,
   "error": "Bei der Prüfung verworfen: Bild passt nicht zum Satz: leeres Labor, Figur steht in Uhr und Waage, Sitzen als Stehen"
+ },
+ {
+  "id": 265,
+  "category": "motivation",
+  "topic": "Disziplin ist die einzige Form von echter Selbstliebe – Vorgaben: Rede an „du“, die Hauptfigur du ist in jeder Szene zu sehen und tut sichtbar etwas, kurze harte Sätze. Erster Satz genau so: Du bist nicht faul. Du bist einfach nur abgelenkt. Dann diese Punkte in dieser Reihenfolge, jeden nur einmal, je ein bis zwei Sätze: Du liegst nachts im Bett und scrollst bis drei Uhr am Handy. Du sitzt am Schreibtisch und wartest auf die perfekte Motivation, aber die kommt nicht. Nicht morgen, nicht nächste Woche, jetzt. Disziplin heißt, dir selbst ein Versprechen zu halten (Blick in den Spiegel im Bad). Du legst das Handy weg. Du stehst auf, obwohl das Bett warm ist. Fünf Minuten reichen für den ersten Schritt: du sitzt am Schreibtisch und schreibst die erste Zeile. Du räumst dein Zimmer auf und trägst einen Karton weg. Du läufst eine Runde im Park, auch wenn du keine Lust hast. Kleine Siege jeden Tag schlagen jeden großen Wunschtraum. Du stehst auf dem Berg und reckst die Arme hoch. Vorletzter Satz: Disziplin ist kein Gefängnis. Sie ist deine Freiheit. Letzter Satz ist eine Frage an die Zuschauer. Zahlen: nur drei Uhr und fünf Minuten, sonst keine Zahlen, keine Jahreszahlen, keine Markennamen. Keine Sinnbilder mit Dingen (keine Mauer, keine Waage, kein Stahl, keine Fabrik, kein Labor). Figuren: nur du. Titelbild-Text: DU BIST NICHT FAUL",
+  "status": "rendered",
+  "created": 1796141458.986221,
+  "title": "Disziplin ist die einzige Form von echter Selbstliebe",
+  "description": "Du bist nicht faul. Du bist einfach nur abgelenkt.\nErfahre, wie du deine Ausreden besiegst und echte Disziplin aufbaust.\nBist du bereit für deinen ersten Schritt?",
+  "hashtags": [
+   "#shorts",
+   "#fyp",
+   "#viral",
+   "#motivation",
+   "#disziplin",
+   "#selbstliebe",
+   "#mindset",
+   "#erfolg"
+  ],
+  "tags": [
+   "disziplin",
+   "motivation",
+   "selbstliebe",
+   "fokus",
+   "produktivität",
+   "gewohnheiten",
+   "ziele erreichen"
+  ],
+  "thumb_text": "DU BIST NICHT FAUL",
+  "missing": null,
+  "cover_ms": 55127,
+  "duration": 55.0,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
