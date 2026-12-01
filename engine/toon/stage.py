@@ -1620,7 +1620,7 @@ def direct(scenes, times, topic="", style="", look=""):
                 # Rechnung aufs Handy: Mitteilung auf dem Sperrbildschirm – die Eilmeldung „alert“ zeigt ein Fahndungsbild mit Fadenkreuz
                 g0["mode"] = "lock"
                 if g0.get("label") and len(str(g0["text"]) + str(g0["label"])) <= 90:
-                    g0["text"] = f"{str(g0['text']).rstrip('.!')} – {str(g0.pop('label')).lower()}!"
+                    g0["text"] = f"{str(g0['text']).rstrip('.!:')}: {str(g0.pop('label'))}"
                 g0.pop("label", None)
             g_chk = {k_: v_ for k_, v_ in g0.items() if k_ not in ("text", "sub", "label", "value")}
         elif g0 and g0.get("type") == "phone" and str(style or "").lower() in STORY_STYLES:
@@ -5953,9 +5953,9 @@ def _coffee_talk(scenes, main_id="du"):
             continue
         low = str(sc.get("text") or "").lower()
         named = bool(re.search(COFFEE_RE, low)) and not denied(COFFEE_RE, low)
-        follow = last is not None and i - last == 1 and bool(re.search(r"\b(?:das|dem|dieses) (?:gerät|ding|teil)\b|\bdie maschine\b|^(?:und |aber |doch )?sie (?:" + COFFEE_SAY_RE + r")", low))
+        follow = last is not None and i - last == 1 and bool(re.search(r"\b(?:das|dem|dieses) (?:gerät|ding|teil)\b|\bdie maschine\b|^(?:und |aber |doch )?sie (?:\w+ )?(?:" + COFFEE_SAY_RE + r")", low))
         says = bool(re.search(r"\b(?:" + COFFEE_SAY_RE + r")", low))
-        if not (named and (says or re.search(r"steuer|von selbst|von allein|plötzlich|eigenleben|übern[ia]mm|hack", low))) and not follow:
+        if not (named and (says or re.search(r"steuer|von selbst|von allein|plötzlich|eigenleben|übern[ia]mm|hack|\blief\b|läuft|sprang an|ging an|schaltete sich|brumm|trotzdem", low))) and not follow:
             continue
         last = i
         acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)
@@ -5988,6 +5988,8 @@ def _balcony(scenes):
         if isinstance(sc, dict) and isinstance(sc.get("backdrop"), dict) and places.resolve(str(sc.get("place") or "")) == "balcony":
             sc.pop("backdrop", None)
             sc["crowd"] = ""
+        if isinstance(sc, dict) and isinstance(sc.get("props"), list) and not isinstance(sc.get("backdrop"), dict) and places.resolve(str(sc.get("place") or "")) == "balcony":
+            sc["props"] = [q for q in sc["props"] if _pkey(q).replace("lib_", "") not in ("balkon", "balcony", "geländer")]   # kein gezeichneter Balkon als Gegenstand AUF dem Balkon (Video 263)
 
 
 def _plug_pull(scenes):

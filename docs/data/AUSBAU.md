@@ -1184,3 +1184,8 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   `_wecker_story` stellen genau ein Gerät neben die Hauptfigur (vorher zwei Maschinen bzw. zwei Wecker und kein Mensch). In Simulations-Geschichten
   steht kein oranges KI-Kästchen (`_thema`) als Ding des Themas im Bild. `_plug_pull` nimmt die Steckdose aus den Requisiten und sperrt den
   Zwischenschnitt (zwei Sekunden Steckdose in Großaufnahme). Vermieter-Figuren im Inserat stehen tiefer, frei von der Untertitel-Zeile.
+- Nach dem Upload (Video 263, veröffentlicht): Auf dem Ort `balcony` steht kein Bibliotheks-Gegenstand „balkon“ mehr im Bild (`_balcony`). Die zur
+  Sperrbildschirm-Mitteilung umgebaute Rechnung schreibt Text und Knopf als „TEXT: KNOPF“ (vorher „… – miete für pixel!“). `_coffee_talk` greift auch bei
+  „Trotzdem lief … die Kaffeemaschine“ und beim Folgesatz „Sie meinte …“ – in 263 stand die Maschine allein in der Küche, ohne die Hauptfigur.
+  Offen: Der Ausklang nach dem letzten Satz (bis zu 8 s, wenn das Drehbuch kurz ist) zeigt ein stehendes Bild; die Schlussfrage spielte auf der Straße
+  statt auf dem Balkon.

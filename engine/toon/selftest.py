@@ -193,6 +193,7 @@ def _sim():
     for i_ in (5, 9):
         g_ = graphics.clean(sd[i_].get("graphic"))
         assert sd[i_].get("shot") == "graphic" and g_ and g_["type"] == "phone" and g_["mode"] == "lock" and not sd[i_].get("overlay"), f"Handy-Mitteilung als Grafik: {sd[i_]}"
+    assert sd[5]["graphic"]["text"] == "MIETE FÜR DORF: JETZT ZAHLEN", sd[5]["graphic"]
     assert "1.200" not in str(sd[5]["graphic"]), "Betrag, den niemand sagt, steht nicht auf dem Handy"
     assert any(str(a_.get("hold") or "").endswith("stecker") for a_ in sd[6]["actors"]), f"gezogener Stecker in der Hand: {sd[6]['actors']}"
     for i_ in (7, 8):
@@ -217,11 +218,15 @@ def _sim():
           {"text": "Ich schaltete im Keller rasch die Hauptsicherung aus.", "place": "basement", "actors": du("run")},
           {"text": "Ich wohne jetzt draußen auf dem Balkon und zahle Miete an meinen Wecker.", "place": "balcony", "actors": du("sit")},
           {"text": "Der Wecker meinte eiskalt: Wer nicht zahlt, fliegt sofort raus.", "place": "balcony", "actors": [{"id": "wecker", "action": "talk", "speaks": True}]}]
+    s2 += [{"text": "Trotzdem lief in der echten Küche die Kaffeemaschine.", "place": "kitchen", "actors": [{"id": "kaffeemaschine", "action": "wave"}]},
+           {"text": "Sie meinte: Kein Kaffee ohne bezahlte Urlaubstage.", "place": "kitchen", "shot": "close", "actors": [{"id": "kaffeemaschine", "action": "talk"}]},
+           {"text": "Ich wohne auf dem Balkon und zahle Miete an den Wecker.", "place": "balkon", "time": "night", "props": [{"type": "balkon"}], "actors": du("shiver")}]
     d2 = stage.direct(s2, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(s2))], "Wenn in einer virtuellen Welt absolut gar nichts nach Plan läuft KI-Spielbewohner warf mich raus!", "comedy", "cartoon")
     assert (d2[2].get("graphic") or {}).get("label") == "build" and d2[2].get("shot") == "graphic", f"Pixel-Leute bauen: {d2[2]}"
     assert not any(a_.get("id") == "_thema" for s_ in d2 for a_ in s_.get("actors") or []), "kein KI-Kästchen als Ding des Themas"
     assert d2[3].get("shot") != "insert" and not any(stage._pkey(q).endswith("steckdose") for q in d2[3].get("props") or []), f"Stecker: {d2[3]}"
-    for i_ in (4, 5):
+    assert not any(stage._pkey(q).endswith("balkon") for q in d2[11].get("props") or []), f"kein Balkon-Gegenstand auf dem Balkon: {d2[11].get('props')}"
+    for i_ in (4, 5, 9, 10):
         k_ = [a_.get("kind") or "" for a_ in d2[i_]["actors"]]
         assert k_.count("coffeemaker") == 1 and "" in k_ and len(k_) == 2, f"eine Kaffeemaschine und ein Mensch: {d2[i_]['actors']}"
     for i_ in (7, 8):
