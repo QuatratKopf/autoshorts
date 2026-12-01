@@ -1,5 +1,5 @@
 {
- "updated": 1796133826.8619626,
+ "updated": 1796135297.148461,
  "enough": true,
  "counted": 59,
  "total": 61,
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 10,
-   "avg_views": 1507,
+   "avg_views": 1508,
    "avg_likes": 41.7,
-   "like_rate": 2.77,
-   "avg_score": 2151
+   "like_rate": 2.76,
+   "avg_score": 2152
   },
   {
    "slug": "storys",
@@ -137,12 +137,12 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "unbekannte",
   "nummer",
-  "jede",
+  "unbekannte",
   "eines",
+  "klassikers",
   "scheibe",
-  "klassikers"
+  "jede"
  ],
  "top": [
   {
