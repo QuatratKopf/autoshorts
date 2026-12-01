@@ -3614,6 +3614,16 @@ def main():
         assert sc[1]["actors"][0].get("emotion") == "worried", sc[1]["actors"]                      # „stahl man dir“ ist Stehlen, kein Stahl
         a6 = sc[6]["actors"][0]
         assert a6.get("_jog") and a6["pos"] == 190 and a6["to"] == 890, a6                          # „den schweren Weg“ ist kein Weglaufen: die Figur läuft durchs ganze Bild
+    def _speech266():                                            # Nachtrag Video 266: Karton nicht bis an den Bildrand, „Arme hoch“ mit beiden Armen
+        sc = stage.direct([{"text": "Räum dein Zimmer auf und trag den alten Karton endlich weg.", "see": "Du trägst einen Karton.", "place": "livingroom", "time": "day", "props": [{"type": "box"}],
+                            "actors": [{"id": "du", "action": "walk", "pos": "center", "to": "right", "hold": "box", "speaks": True}]},
+                           {"text": "Irgendwann stehst du oben auf dem Berg und reckst die Arme hoch.", "see": "Du stehst auf dem Berg.", "place": "mountain", "time": "day",
+                            "actors": [{"id": "du", "action": "wave", "emotion": "happy", "pos": "center", "speaks": True}]}],
+                          [(0, 4), (4, 8)], "Disziplin ist die einzige Form von echter Selbstliebe", "motivation")
+        a0, a1 = sc[0]["actors"][0], sc[1]["actors"][0]
+        assert a0.get("to") == 760 and a0.get("pos") == 320, a0
+        assert a1["action"] == "cheer", a1
+    check("Motivation (Video 266): Karton-Träger bleibt im Bild, „Arme hoch“ hebt beide Arme", _speech266)
     check("Motivation (Video 264): Bildplan-Satz bestimmt Sitzen/Handy/Karton, Gehirn als Figur statt leerem Labor, Wanduhr an der Wand, Figur läuft nicht ins Ding", _speech264)
     raw_plan = [{"text": f"Satz {i}.", "see": "Du stehst da.", "place": "bad", "actors": [{"id": "du", "action": "talk", "speaks": True}]} for i in range(9)]
     check("Motivation (Video 237): Spiegel-Blick hell am Morgen, wach im Bett statt Armbanduhr, Schreibtisch nicht unter Wasser, Redewendung ohne Ding, „see“ allein ist kein Bildplan", _speech237)

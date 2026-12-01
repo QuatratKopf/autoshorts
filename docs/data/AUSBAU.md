@@ -1206,3 +1206,8 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
 - Selbsttest: `_speech264`.
 - Noch offen: kein ansteigender Weg am Berg („steilen Bergpfad nach oben“ läuft auf ebenem Boden); „ballst die Faust“ wird als Zeigen gezeigt; die
   Balkenwaage steht im Büro unter dem Schreibtisch am Boden; eine Sanduhr gibt es nicht (wird zur Wanduhr).
+- Nachtrag nach dem Upload (Video 266, veröffentlicht; 265 verworfen: Text-KI überlastet, nur 45 s Text): Wer in einer Motivationsrede einen Karton
+  trägt, läuft nicht mehr bis an den Bildrand (`to` 760 bzw. 320 – Figur und Karton waren drei Sekunden angeschnitten). „reckst die Arme hoch“
+  (`SPEECH_ARMS_RE`) → `cheer` mit beiden Armen statt Winken. Selbsttest `_speech266`. Für Neubauten: Die Vorgabe „Erster Satz genau so: …“ ins Thema
+  schreiben – ohne sie ersetzt „Einstieg geschärft“ den ersten Satz (266 begann mit dem Titel-Satz statt „Du bist nicht faul“). Ist die Text-KI
+  überlastet (HTTP 503/429), das ganze Drehbuch Satz für Satz ins Thema schreiben („Übernimm ALLE folgenden Sätze …“, rund 210 Wörter).

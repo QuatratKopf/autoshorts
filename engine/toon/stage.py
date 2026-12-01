@@ -3563,6 +3563,7 @@ SPEECH_UP_RE = r"aufsteh|stehst\b.{0,30}\bauf\b|steh auf|spring\w* auf|erheb"
 SPEECH_PHONE_RE = r"(?:starr|schau|blick|guck|scroll|tipp|wisch)\w*\b.{0,40}\b(?:handy|smartphone|bildschirm)|(?:handy|smartphone)\b.{0,30}\b(?:starr|scroll|tipp|wisch)"
 SPEECH_BRAIN_RE = r"\bgehirn\b|\bhirn\b"
 SPEECH_STRONG_RE = r"\bformt\b|aus (?:\w+ )?stahl\b|wie stahl|stahlhart|stärker|\bstark\b|wächst|\bstolz|\bsieg|schaffst|unaufhaltsam|unbesiegbar"
+SPEECH_ARMS_RE = r"\barme\b.{0,20}\b(?:hoch|in die luft|in die höhe|nach oben)\b|reck\w* (?:die|deine|beide) (?:arme|fäuste)|reiß\w* (?:die|deine) arme"
 SPEECH_TIDY_RE = r"\bräum\w*\b.{0,40}\bauf\b|aufräum|aufgeräumt"
 
 
@@ -3621,6 +3622,14 @@ def _speech_see(scenes, style="", main_id="du"):
                 and any(_pkey(q) == "box" for q in (sc.get("props") or [])):
             me["hold"] = "box"                             # „Räum dein Zimmer auf“: die Figur trägt den Karton, statt an ihm vorbeizugehen
             sc["props"] = [q for q in sc["props"] if _pkey(q) != "box"]
+        if str(me.get("hold") or "").lower() in ("box", "karton", "prop:box") and str(me.get("to") or "") in ("right", "offright", "left", "offleft"):
+            me["to"] = 760 if "right" in str(me["to"]) else 320   # mit dem Karton bis an den Bildrand: Figur und Karton waren drei Sekunden angeschnitten (Video 266)
+            if me.get("pos") in ("center", "mitte", None, ""):
+                me["pos"] = 320 if me["to"] == 760 else 760
+        if re.search(SPEECH_ARMS_RE, low) and act in ("", "idle", "talk", "wave", "point", "think", "look_around") and not str(me.get("hold") or ""):
+            me["action"] = "cheer"                         # „reckst die Arme hoch“: beide Arme oben, kein Winken mit einer Hand (Video 266)
+            me["emotion"] = me.get("emotion") or "happy"
+            me.pop("to", None)
         if re.search(SPEECH_STRONG_RE, low) and str(me.get("emotion") or "") in ("worried", "sad", "scared") \
                 and not re.search(r"angst|zweifel|\breue|versag|scheiter|verlier|\bnicht\b|\bkein", low):
             me["emotion"] = ""                             # „formt dein neues Ich aus purem Stahl“: entschlossen, nicht besorgt
