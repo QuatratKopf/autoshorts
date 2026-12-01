@@ -3579,6 +3579,42 @@ def main():
         assert hb["pos"] == 250 and bb["pos"] == 790 and bb.get("_ksz") == 0.8, sb["actors"]      # Gehirn kleiner und mit Abstand neben dem Menschen
         from .. import writer
         assert not writer.has_storyboard({"scenes": raw_plan}) and writer.has_storyboard({"scenes": [dict(q, props=["phone"]) for q in raw_plan]})
+    def _speech264():                                            # Prüfung 1.12.2026, Video 264 („Disziplin ist die einzige Form von echter Selbstliebe“)
+        def T(text, see, place, action="talk", **kw):
+            act = {"id": "du", "action": action, "emotion": kw.pop("emotion", ""), "emote": "none", "speaks": True, "pos": kw.pop("pos", "center")}
+            if kw.get("to"):
+                act["to"] = kw.pop("to")
+            return {"text": text, "see": see, "place": place, "time": "day", "actors": [act], **kw}
+        raw = [T("Du bist nicht faul. Du bist einfach nur abgelenkt.", "Du sitzt am Schreibtisch und starrst abgelenkt auf dein Handy.", "office", "shocked", emotion="shocked", props=[{"type": "phone"}]),
+               T("Jeden Tag stahl man dir stundenlang deine wertvolle Lebenszeit.", "Eine Uhr läuft im Zimmer ab.", "livingroom", "walk", emotion="worried", pos="offleft", to="center", props=[{"type": "clock"}], shot="event", mood="tense"),
+               T("Wer dich wirklich liebt, lässt dich nicht in deinen schlechten Gewohnheiten versinken.", "Du sitzt auf dem Sofa und siehst nachdenklich aus.", "livingroom", "think"),
+               {"text": "Motivation kommt erst nach der Handlung, doch wie entsteht dieser erste Funke im Kopf?", "see": "Das Gehirn leuchtet auf und ein Funke springt über.",
+                "place": "lab", "time": "day", "shot": "event", "actors": [{"id": "du", "action": "walk", "pos": "offleft", "to": "center"}]},
+               T("Räum dein Zimmer auf. Starte dieses eine wichtige Projekt sofort.", "Du räumst eifrig dein Zimmer auf.", "bedroom", "walk", pos="offright", to="center", props=[{"type": "box"}]),
+               T("Jeder harte Moment formt dein neues Ich aus purem Stahl.", "Du stehst vor einer Fabrik.", "street", "look_around", emotion="worried", mood="tense"),
+               T("Geh den schweren Weg, weil du es dir verdammt noch mal wert bist.", "Du läufst einen steilen Bergpfad nach oben.", "mountain", "run", emotion="happy", pos="left", to="center")]
+        sc = stage.direct(raw, [(i * 4, i * 4 + 4) for i in range(len(raw))], "Disziplin ist die einzige Form von echter Selbstliebe", "motivation")
+        a0 = sc[0]["actors"][0]
+        assert a0["action"] == "sit" and a0.get("emotion") != "shocked", a0                         # sitzt am Schreibtisch, kein erschrockener Sprung
+        _, _, _, ac0, _, _ = stage._prepare(dict(sc[0]), {"du": {}})
+        assert ac0[0]["hold"], ac0[0]                                                              # … mit dem Handy in der Hand
+        _, _, _, ac1, pr1, _ = stage._prepare(dict(sc[1]), {"du": {}})
+        assert pr1 and all(abs(ac1[0]["x1"] - x) >= 300 for _, x in pr1), (ac1[0]["x1"], pr1)     # die Figur läuft nicht in die Uhr hinein
+        im = frame(dict(sc[1]), {"du": {}}, 2.5).convert("RGB")
+        im0 = frame(dict(sc[1], props=[]), {"du": {}}, 2.5).convert("RGB")
+        from PIL import ImageChops as _IC
+        box = _IC.difference(im, im0).point(lambda v: 255 if v > 40 else 0).getbbox()
+        assert box and box[3] < 1700, ("Wanduhr hängt nicht an der Wand", box)                       # Ereignis-Einstellung vergrößert: der Boden beginnt weit darunter
+        a2 = sc[2]["actors"][0]
+        assert a2["action"] == "sit" and stage.SOFA_SEAT[0] <= a2["pos"] <= stage.SOFA_SEAT[1], a2  # sitzt auf dem Sofa
+        assert places.resolve(stage.backdrop(sc[3])) == "livingroom", sc[3].get("place")            # kein leeres Labor
+        assert [a.get("kind") or "" for a in sc[3]["actors"]] == ["", "brain"] and sc[3]["actors"][0]["pos"] == 250, sc[3]["actors"]
+        assert sc[4]["actors"][0].get("hold") == "box" and not sc[4].get("props"), sc[4]            # trägt den Karton
+        assert sc[5]["actors"][0].get("emotion") == "", sc[5]["actors"]                             # „aus purem Stahl“: nicht besorgt
+        assert sc[1]["actors"][0].get("emotion") == "worried", sc[1]["actors"]                      # „stahl man dir“ ist Stehlen, kein Stahl
+        a6 = sc[6]["actors"][0]
+        assert a6.get("_jog") and a6["pos"] == 190 and a6["to"] == 890, a6                          # „den schweren Weg“ ist kein Weglaufen: die Figur läuft durchs ganze Bild
+    check("Motivation (Video 264): Bildplan-Satz bestimmt Sitzen/Handy/Karton, Gehirn als Figur statt leerem Labor, Wanduhr an der Wand, Figur läuft nicht ins Ding", _speech264)
     raw_plan = [{"text": f"Satz {i}.", "see": "Du stehst da.", "place": "bad", "actors": [{"id": "du", "action": "talk", "speaks": True}]} for i in range(9)]
     check("Motivation (Video 237): Spiegel-Blick hell am Morgen, wach im Bett statt Armbanduhr, Schreibtisch nicht unter Wasser, Redewendung ohne Ding, „see“ allein ist kein Bildplan", _speech237)
     print(f"{count[0]} Prüfungen, {len(errors)} Fehler")

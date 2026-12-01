@@ -1189,3 +1189,20 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   „Trotzdem lief … die Kaffeemaschine“ und beim Folgesatz „Sie meinte …“ – in 263 stand die Maschine allein in der Küche, ohne die Hauptfigur.
   Offen: Der Ausklang nach dem letzten Satz (bis zu 8 s, wenn das Drehbuch kurz ist) zeigt ein stehendes Bild; die Schlussfrage spielte auf der Straße
   statt auf dem Balkon.
+
+## Prüfung 1.12.2026, 18-Uhr-Termin (Video 264 „Disziplin ist die einzige Form von echter Selbstliebe“, Kategorie `motivation`)
+- Auslöser: Das vorbereitete Drehbuch war zu kurz (149 Wörter), die Text-KI war überlastet (HTTP 503/429, Ersatzmodelle) und schrieb neu; der Bildplan
+  wurde eigens nachgeholt. Er beschrieb in `see`, was zu sehen sein soll, die Figuren-Angaben passten aber nicht dazu: „sitzt am Schreibtisch und
+  starrt aufs Handy“ war ein erschrockener Sprung mit dem Handy am ausgestreckten Arm, „sitzt auf dem Sofa“ stand mitten im Raum, „Das Gehirn leuchtet
+  auf“ waren fünf Sekunden leeres Labor, die Wanduhr lag auf dem Wohnzimmerboden und die Figur stand in ihr, ebenso in der Waage; „Räum dein Zimmer
+  auf“ ging am Karton vorbei; „formt dein neues Ich aus purem Stahl“ sah besorgt aus; „Geh den schweren Weg“ blieb nach zwei Schritten stehen.
+- `stage._speech_see` (nur Rubrik `motivation`, vor `_speech_final`): Der Bildplan-Satz bestimmt die Haltung – „sitzt“ in Büro/Wohnzimmer → `sit`
+  (im Wohnzimmer auf der Sofa-Sitzfläche `SOFA_SEAT`), „starrt/scrollt … Handy“ → Handy in der Hand statt `shocked`; „räum … auf“ + Karton → die Figur
+  trägt ihn; `see` nennt das Gehirn und der Satz Kopf/Funke/Gedanke → Gehirn als Figur rechts neben dem Menschen (höchstens zweimal, nie
+  hintereinander), ein Labor ohne Labor-Wort im Satz wird zum Raum davor; starke Sätze (`SPEECH_STRONG_RE`) sind nicht besorgt.
+- `stage._prepare`, Ereignis-Einstellung: Die Zuschauer-Figur bleibt mindestens 300 px links vom Ding stehen (vorher lief sie mit `to: center` hinein).
+- `stage._wall_clock`: Eine Wanduhr hängt in Zimmern (`WALL_CLOCK_ROOMS`) an der Wand (Mitte y = `WALL_CLOCK_Y`), sie steht nicht mehr auf dem Boden.
+- `stage._jogging`: „den schweren Weg“ (Hauptwort) zählt nicht mehr als „weg“-Laufen – die Figur läuft durchs ganze Bild.
+- Selbsttest: `_speech264`.
+- Noch offen: kein ansteigender Weg am Berg („steilen Bergpfad nach oben“ läuft auf ebenem Boden); „ballst die Faust“ wird als Zeigen gezeigt; die
+  Balkenwaage steht im Büro unter dem Schreibtisch am Boden; eine Sanduhr gibt es nicht (wird zur Wanduhr).

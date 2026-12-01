@@ -408,6 +408,12 @@ def _prepare(scene, cast):
     if event:
         props = [(k, 600 if (i == 0 and not p_given[i]) else 540 if (not p_given[i] and extras.PROP_ALIASES.get(k, k) in ("plane", "ufo", "satellite", "drone")) else x)
                  for i, (k, x) in enumerate(props)]           # das Flugzeug über dem Schiff fliegt mittig – am Rand wäre es vergrößert angeschnitten
+        for a in actors:                                  # die Zuschauer-Figur lief bis zur Bildmitte und stand in Wanduhr und Waage (Prüfung 1.12.2026, Video 264)
+            near_p = [x for k, x in props if extras.prop_fit(k) and extras.prop_fit(k)[1] >= 1200 and extras.PROP_ALIASES.get(k, k) not in extras.SKY]
+            if not a["kind"] and near_p and any(abs(a["x1"] - x) < 300 for x in near_p):
+                a["x1"] = max(150, min(near_p) - 360)
+                if a["x0"] > a["x1"] and a["x0"] < 1080:
+                    a["x0"] = a["x1"]
     for a in actors:                  # wer schläft, hält nichts in der ausgestreckten Hand
         if a["action"] == "sleep":
             a["hold"] = ""
@@ -601,6 +607,27 @@ def _prop(frame, kind, x, t, big, table=False, lift=0.0, rot=0.0, grow=1.0):
     ay = 520 if key in extras.SKY else places.GROUND
     big_l = layer.resize((int(W * big), int(H * big)), Image.BILINEAR)
     frame.paste(big_l, (int(x - x * big), int(ay - ay * big)), big_l)
+
+
+WALL_CLOCK_ROOMS = ("livingroom", "office", "bedroom", "kitchen", "hallway", "classroom", "diningroom", "bathroom", "lab", "waitingroom")
+WALL_CLOCK_Y = 905                                        # Mitte der Uhr: unter dem großen Wort (y≈600) und dem Wandregal, über Sofa und Schreibtisch
+
+
+def _wall_clock(frame, kind, x, t, size=180):
+    """Wanduhr an der Zimmerwand: ohne Schatten am Boden, mit kleinem Schlagschatten an der Wand."""
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    extras.draw_prop(layer, kind, 540, t)
+    box = layer.getbbox()
+    if not box:
+        return
+    cut = layer.crop(box)
+    f = size / max(1, cut.height)
+    cut = cut.resize((max(1, int(cut.width * f)), max(1, int(cut.height * f))), Image.BILINEAR)
+    x = max(160, min(W - 160, int(x)))
+    sh = Image.new("RGBA", cut.size, (0, 0, 0, 0))
+    sh.paste((30, 24, 20, 70), (0, 0), cut.getchannel("A"))
+    frame.paste(sh, (x - cut.width // 2 + 8, WALL_CLOCK_Y - cut.height // 2 + 10), sh)
+    frame.paste(cut, (x - cut.width // 2, WALL_CLOCK_Y - cut.height // 2), cut)
 
 
 INK = (22, 22, 26)
@@ -815,6 +842,9 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 rot = (16 + 5 * pi) * math.sin(t * (0.9 + 0.2 * pi) + pi * 1.9) * (1 if pi % 2 else -1) * (0.35 if kind in ("bus", "truck") else 1)
                 rot = rot * min(1.0, lift / 120) if hit is None else (9 if pi % 2 else -7) * (0 if kind in ("car", "bus", "truck") else 1)
                 _prop(frame, kind, x, t, big, False, max(lift, 0.01), rot)
+                continue
+            if indoor and place in WALL_CLOCK_ROOMS and extras.PROP_ALIASES.get(kind, kind) == "clock" and extras.prop_fit(kind):
+                _wall_clock(frame, kind, x, t)               # eine Wanduhr hängt an der Wand – sie lag im Wohnzimmer auf dem Boden (Prüfung 1.12.2026, Video 264)
                 continue
             _prop_many(frame, kind, x, t, big, (opt.get("count") or {}).get(extras.PROP_ALIASES.get(kind, kind), 1), indoor and place != "underwater",
                        grow=max(0.02, extras._pop(t, 0.06 + 0.12 * pi, 0.32)) if opt.get("pop_in", True) else 1.0)
@@ -2768,6 +2798,7 @@ def direct(scenes, times, topic="", style="", look=""):
     _coffee_talk(scenes, main_id)
     _plug_pull(scenes)
     _sim_story(scenes, topic, main_id)
+    _speech_see(scenes, style, main_id)
     _speech_final(scenes, style, main_id)
     return scenes
 
@@ -3523,6 +3554,81 @@ def _speech_places(scenes, style=""):
     return scenes
 
 
+# Motivationsrede „Disziplin ist die einzige Form von echter Selbstliebe“ (Prüfung 1.12.2026, Video 264): Der nachgeholte Bildplan beschrieb in
+# `see`, was zu sehen sein soll („sitzt am Schreibtisch und starrt aufs Handy“, „sitzt auf dem Sofa“, „Das Gehirn leuchtet auf“, „räumst dein Zimmer
+# auf“) – im Bild stand überall dieselbe Figur mitten im Raum, das „Gehirn“ war ein leeres Labor, und zu „formt dein neues Ich aus purem Stahl“ sah
+# sie besorgt aus.
+SPEECH_SIT_RE = r"\b(?:du|figur|hauptfigur)\b.{0,40}\bsitz\w*\b"
+SPEECH_UP_RE = r"aufsteh|stehst\b.{0,30}\bauf\b|steh auf|spring\w* auf|erheb"
+SPEECH_PHONE_RE = r"(?:starr|schau|blick|guck|scroll|tipp|wisch)\w*\b.{0,40}\b(?:handy|smartphone|bildschirm)|(?:handy|smartphone)\b.{0,30}\b(?:starr|scroll|tipp|wisch)"
+SPEECH_BRAIN_RE = r"\bgehirn\b|\bhirn\b"
+SPEECH_STRONG_RE = r"\bformt\b|aus (?:\w+ )?stahl\b|wie stahl|stahlhart|stärker|\bstark\b|wächst|\bstolz|\bsieg|schaffst|unaufhaltsam|unbesiegbar"
+SPEECH_TIDY_RE = r"\bräum\w*\b.{0,40}\bauf\b|aufräum|aufgeräumt"
+
+
+def _speech_see(scenes, style="", main_id="du"):
+    """Motivationsrede: Der Bildplan-Satz (`see`) bestimmt die Haltung der Hauptfigur – sitzen, aufs Handy sehen, Karton tragen –, das Gehirn tritt
+    als Figur neben ihr auf statt als leeres Labor, und starke Sätze sehen nicht besorgt aus."""
+    if str(style or "").lower() != "motivation":
+        return scenes
+    n_brain, last_brain, prev_room = 0, -9, None
+    for i, sc in enumerate(scenes):
+        if not isinstance(sc, dict):
+            continue
+        shot = str(sc.get("shot") or "")
+        low, see = str(sc.get("text") or "").lower(), str(sc.get("see") or "").lower()
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        hum = [a for a in acts if not a.get("kind")]
+        bd = backdrop(sc)
+        pl = places.resolve(bd) if not isinstance(bd, dict) else ""
+        if shot in ("graphic", "insert", "mirror") or sc.get("float") or len(hum) != 1:
+            if pl and pl not in SPEECH_FAR + ("plain", "lab"):
+                prev_room = sc.get("place")
+            continue
+        me = hum[0]
+        act = str(me.get("action") or "idle").lower()
+        if re.search(SPEECH_BRAIN_RE, see) and re.search(SPEECH_BRAIN_RE + r"|im kopf|verstand|gedanke|funke", low) and len(acts) == 1 \
+                and n_brain < 2 and i - last_brain > 1:
+            if pl == "lab" and not re.search(r"labor|forsch|experiment|studie|wissenschaft", low) and prev_room:
+                sc["place"], sc["backdrop"] = prev_room, None   # „Das Gehirn leuchtet auf“ spielte fünf Sekunden in einem leeren Labor
+                pl = places.resolve(prev_room)
+            me.update(action="think" if act in ("", "idle", "walk", "talk", "look_around") else act, pos=250)
+            me.pop("to", None)
+            spark = bool(re.search(r"funke|leuchte|idee|blitz|zünd|licht", low + " " + see))
+            sc["actors"] = acts = [me, {"id": "gehirn", "kind": "brain", "action": "jump" if spark else "talk", "emotion": "happy",
+                                        "emote": "idea" if spark else "", "pos": 790, "_ksz": 0.8, "speaks": False}]
+            sc["shot"], sc["_no_cut"], sc["_no_insert"] = "", True, True
+            n_brain, last_brain = n_brain + 1, i
+            if pl and pl not in SPEECH_FAR + ("plain", "lab"):
+                prev_room = sc.get("place")
+            continue
+        if pl and pl not in SPEECH_FAR + ("plain", "lab"):
+            prev_room = sc.get("place")
+        phone = bool(re.search(SPEECH_PHONE_RE, see)) and not re.search(r"leg\w*\b.{0,30}\bweg\b|ohne (?:dein |das )?(?:handy|smartphone)|lösch", low)
+        if re.search(SPEECH_SIT_RE, see) and not re.search(SPEECH_UP_RE, low + " " + see) and pl in ("office", "livingroom") \
+                and act in ("", "idle", "talk", "think", "shocked", "look_around", "walk") and shot in ("", "wide", "close"):
+            me.update(action="sit", pos=int(sum(SOFA_SEAT) / 2) if pl == "livingroom" else "center")
+            me.pop("to", None)                             # „Du sitzt am Schreibtisch“ / „auf dem Sofa“: die Figur stand mitten im Raum
+            if str(me.get("emotion") or "") == "shocked":
+                me["emotion"] = "worried" if str(sc.get("mood") or "") in ("tense", "sad") else ""
+            act = "sit"
+        if phone and act in ("", "idle", "talk", "sit", "shocked", "think", "look_around"):
+            if act == "shocked":                           # „starrst abgelenkt auf dein Handy“: kein erschrockener Sprung mit dem Handy am ausgestreckten Arm
+                me.update(action="idle", emotion="" if str(me.get("emotion") or "") == "shocked" else me.get("emotion") or "")
+            if not str(me.get("hold") or ""):
+                me["hold"] = "phone"
+        if re.search(SPEECH_TIDY_RE, low) and act in ("walk", "idle", "talk", "") and not str(me.get("hold") or "") \
+                and any(_pkey(q) == "box" for q in (sc.get("props") or [])):
+            me["hold"] = "box"                             # „Räum dein Zimmer auf“: die Figur trägt den Karton, statt an ihm vorbeizugehen
+            sc["props"] = [q for q in sc["props"] if _pkey(q) != "box"]
+        if re.search(SPEECH_STRONG_RE, low) and str(me.get("emotion") or "") in ("worried", "sad", "scared") \
+                and not re.search(r"angst|zweifel|\breue|versag|scheiter|verlier|\bnicht\b|\bkein", low):
+            me["emotion"] = ""                             # „formt dein neues Ich aus purem Stahl“: entschlossen, nicht besorgt
+            if act in ("look_around", "cower", "shiver"):
+                me["action"] = "idle"
+    return scenes
+
+
 def _speech_final(scenes, style="", main_id="du"):
     """Motivationsrede, letzter Durchgang der Regie: kein Bild nur mit einem Ding (Redewendung wörtlich genommen), keine Grafik unter dem großen
     Wort; Sätze über den Blick in den Spiegel zeigen den Spiegel (`mirror`: „day“ hell am Morgen, „clear“ lächelnd)."""
@@ -3660,7 +3766,8 @@ def _jogging(scenes):
         acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
         see_jog = str(acts[0].get("action") or "").lower() == "run" and re.search(r"\bdu (?:läufst|rennst|joggst|sprintest)\b", str(sc.get("see") or "").lower()) if len(acts) == 1 else None
         # „Zieh die Laufschuhe an und lauf zwei Minuten“ / Bildplan „Du rennst durch den Park“: die Figur kam hereingerannt und stand dann da (Video 217)
-        if len(acts) != 1 or acts[0].get("kind") or not (re.search(JOG_RE, low) or see_jog) or re.search(r"\bnicht\b.{0,12}\b(lauf|renn)|davon|\bweg\b|läuft (?:gut|schlecht|schief|ab)", low):
+        if len(acts) != 1 or acts[0].get("kind") or not (re.search(JOG_RE, low) or see_jog) or re.search(r"\bnicht\b.{0,12}\b(lauf|renn)|davon|läuft (?:gut|schlecht|schief|ab)", low) \
+                or re.search(r"(?<![.!?] )\bweg\b", str(sc.get("text") or "")[1:]):   # „lauf weg“ – aber „Geh den schweren Weg“ (Hauptwort) ist kein Weglaufen (Video 264)
             continue
         bd = backdrop(sc)
         if not isinstance(bd, dict) and places.resolve(bd) not in places.OUTDOOR:
