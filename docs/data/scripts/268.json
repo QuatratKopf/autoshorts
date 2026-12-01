@@ -1,0 +1,814 @@
+{
+ "title": "Was wäre, wenn alle Tiere zehnmal so groß wären?",
+ "scenes": [
+  {
+   "text": "Alle Tiere der Welt wachsen plötzlich auf das Zehnfache.",
+   "see": "Alle Tiere der Welt wachsen plötzlich auf das Zehnfache an.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 140
+    },
+    {
+     "id": "_riese",
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 1060,
+     "facing": "left",
+     "_ksz": 1.9,
+     "_grow": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Deine Katze ist jetzt so groß wie ein Lieferwagen.",
+   "see": "Deine Katze ist jetzt so groß wie ein Lieferwagen.",
+   "place": "street",
+   "backdrop": {
+    "sky": "day",
+    "ground": "road",
+    "elements": [
+     "street"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "action": "cower",
+     "emotion": "scared",
+     "pos": 940,
+     "facing": "left"
+    },
+    {
+     "id": "_riese",
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 20,
+     "facing": "right",
+     "_ksz": 1.9
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "LIEFERWAGEN"
+   }
+  },
+  {
+   "text": "Klingt nach Monsterfilm, aber die Physik macht sofort Schluss damit.",
+   "see": "Klingt nach Monsterfilm, aber die Physik macht sofort Schluss damit.",
+   "place": "street",
+   "backdrop": {
+    "sky": "day",
+    "ground": "road",
+    "elements": [
+     "street"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 140
+    },
+    {
+     "id": "_riese",
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 1060,
+     "facing": "left",
+     "_ksz": 1.9
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Zehnmal so groß heißt nämlich tausendmal so schwer.",
+   "see": "Zehnmal so groß heißt nämlich tausendmal so schwer.",
+   "place": "street",
+   "backdrop": {
+    "sky": "day",
+    "ground": "road",
+    "elements": [
+     "street"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "action": "look_around",
+     "emotion": "",
+     "pos": 940,
+     "facing": "left"
+    },
+    {
+     "id": "_riese",
+     "kind": "cow",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 20,
+     "facing": "right",
+     "_ksz": 1.5
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Die Knochen werden aber nur hundertmal so stark.",
+   "see": "Die Knochen werden aber nur hundertmal so stark.",
+   "place": "street",
+   "backdrop": {
+    "sky": "day",
+    "ground": "road",
+    "elements": [
+     "street"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "action": "look_around",
+     "emotion": "",
+     "pos": 140,
+     "facing": "right"
+    },
+    {
+     "id": "_riese",
+     "kind": "bird",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 1060,
+     "facing": "left",
+     "_ksz": 2.3
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Die Riesenkatze wiegt vier Tonnen und ihre Beine knicken einfach ein.",
+   "see": "Die Riesenkatze wiegt vier Tonnen und ihre Beine knicken einfach ein.",
+   "place": "street",
+   "backdrop": {
+    "sky": "day",
+    "ground": "road",
+    "elements": [
+     "street"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "action": "look_around",
+     "emotion": "worried",
+     "pos": 940,
+     "facing": "left"
+    },
+    {
+     "id": "_riese",
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 20,
+     "facing": "right",
+     "_ksz": 1.9,
+     "_down": true
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "VIER TONNEN"
+   }
+  },
+  {
+   "text": "Insekten trifft es am härtesten.",
+   "see": "Insekten trifft es am härteten.",
+   "place": "park",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "action": "cower",
+     "emotion": "scared",
+     "pos": 140,
+     "facing": "right"
+    },
+    {
+     "id": "_riese",
+     "kind": "bee",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 1060,
+     "facing": "left",
+     "_ksz": 2.0
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Sie haben keine Lunge, die Luft sickert nur durch winzige Röhren in den Körper.",
+   "see": "Sie haben keine Lunge, die Luft sickert nur durch winzige Röhren in den Körper.",
+   "place": "park",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "",
+     "pos": 940,
+     "emote": "",
+     "facing": "left"
+    },
+    {
+     "id": "_riese",
+     "kind": "bee",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 20,
+     "facing": "right",
+     "_ksz": 2.0
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Bei einer Riesenbiene reicht das nicht mehr, sie erstickt.",
+   "see": "Bei einer Riesenbiene reicht das nicht mehr, sie erstickt.",
+   "place": "park",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "action": "look_around",
+     "emotion": "",
+     "pos": 140,
+     "facing": "right"
+    },
+    {
+     "id": "_riese",
+     "kind": "bee",
+     "action": "idle",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 1060,
+     "facing": "left",
+     "_ksz": 2.0,
+     "_down": true
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Auch der Adler hat ein Problem.",
+   "see": "Auch der Adler hat ein Problem.",
+   "place": "mountain",
+   "backdrop": {
+    "sky": "day",
+    "ground": "rock",
+    "elements": [
+     "mountains"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "action": "cower",
+     "emotion": "scared",
+     "pos": 940,
+     "facing": "left"
+    },
+    {
+     "id": "_riese",
+     "kind": "eagle",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 20,
+     "facing": "right",
+     "_ksz": 1.8
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Seine Flügel sind zwanzig Meter breit, aber er ist tausendmal schwerer.",
+   "see": "Seine Flügel sind zwanzig Meter breit, aber er ist tausendmal schwerer.",
+   "place": "mountain",
+   "backdrop": {
+    "sky": "day",
+    "ground": "rock",
+    "elements": [
+     "mountains"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "action": "cower",
+     "emotion": "scared",
+     "pos": 140,
+     "facing": "right"
+    },
+    {
+     "id": "_riese",
+     "kind": "eagle",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 1060,
+     "facing": "left",
+     "_ksz": 1.8
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Die Flügelfläche wächst nur auf das Hundertfache, also kann er nicht mehr abheben.",
+   "see": "Die Flügelfläche wächst nur auf das Hundertfache, also kann er nicht mehr abheben.",
+   "place": "mountain",
+   "backdrop": {
+    "sky": "day",
+    "ground": "rock",
+    "elements": [
+     "mountains"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "action": "look_around",
+     "emotion": "",
+     "pos": 940,
+     "facing": "left"
+    },
+    {
+     "id": "_riese",
+     "kind": "eagle",
+     "action": "idle",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 20,
+     "facing": "right",
+     "_ksz": 1.8,
+     "_ground": true
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Der riesige Hund kämpft mit der Hitze.",
+   "see": "Der riesige Hund kämpft mit der Hitze.",
+   "place": "street",
+   "backdrop": {
+    "sky": "day",
+    "ground": "road",
+    "elements": [
+     "street"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "action": "cower",
+     "emotion": "scared",
+     "pos": 140,
+     "facing": "right"
+    },
+    {
+     "id": "_riese",
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 1060,
+     "facing": "left",
+     "_ksz": 1.9
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Sein Körper erzeugt viel mehr Wärme, als die Haut abgeben kann.",
+   "see": "Sein Körper erzeugt viel mehr Wärme, als die Haut abgeben kann.",
+   "place": "street",
+   "backdrop": {
+    "sky": "day",
+    "ground": "road",
+    "elements": [
+     "street"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "action": "cower",
+     "emotion": "scared",
+     "pos": 940,
+     "facing": "left"
+    },
+    {
+     "id": "_riese",
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 20,
+     "facing": "right",
+     "_ksz": 1.9
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Und alle haben Hunger: Ein Riesentier braucht weit über hundertmal so viel Futter.",
+   "see": "Und alle haben Hunger: Ein Riesentier braucht weit über hundertmal so viel Futter.",
+   "place": "fields",
+   "backdrop": {
+    "sky": "day",
+    "ground": "soil",
+    "elements": [
+     "fields"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "cower",
+     "emotion": "scared",
+     "pos": 140,
+     "emote": "",
+     "facing": "right"
+    },
+    {
+     "id": "_riese",
+     "kind": "cow",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 1060,
+     "facing": "left",
+     "_ksz": 1.5
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nach wenigen Tagen sind Wiesen und Wälder kahl gefressen.",
+   "see": "Nach wenigen Tagen sind Wiesen und Wälder kahl gefressen.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "soil",
+    "elements": [
+     "deadtrees"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "",
+     "pos": 940,
+     "emote": "",
+     "facing": "left"
+    },
+    {
+     "id": "_riese",
+     "kind": "cow",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 20,
+     "facing": "right",
+     "_ksz": 1.5
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Nur im Meer geht es gut, denn das Wasser trägt das Gewicht.",
+   "see": "Nur im Meer geht es gut, denn das Wasser trägt das Gewicht.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_riese",
+     "kind": "whale",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 540,
+     "facing": "left",
+     "_ksz": 1.7
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Deshalb ist der Blauwal schon heute das größte Tier der Erde.",
+   "see": "Deshalb ist der Blauwal schon heute das größte Tier der Erde.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_riese",
+     "kind": "whale",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 540,
+     "facing": "right",
+     "_ksz": 1.7
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "An Land setzt die Schwerkraft jedem Körper eine Grenze.",
+   "see": "An Land setzt die Schwerkraft jedem Körper eine Grenze.",
+   "place": "mountain",
+   "backdrop": {
+    "sky": "day",
+    "ground": "rock",
+    "elements": [
+     "mountains"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 140
+    },
+    {
+     "id": "_riese",
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 1060,
+     "facing": "left",
+     "_ksz": 1.9
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Genau darum gibt es keine Riesenspinnen, auch wenn Filme das gern zeigen.",
+   "see": "Genau darum gibt es keine Riesenspinnen, auch wenn Filme das gern zeigen.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "forest"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "action": "look_around",
+     "emotion": "",
+     "pos": 940,
+     "facing": "left"
+    },
+    {
+     "id": "_riese",
+     "kind": "spider",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 20,
+     "facing": "right",
+     "_ksz": 1.6
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Welches Tier würdest du trotzdem gern einmal in Riesengröße sehen?",
+   "see": "Welches Tier würdest du trotzdem gern einmal in Riesengröße sehen?",
+   "place": "park",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 140
+    },
+    {
+     "id": "_riese",
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 1060,
+     "facing": "left",
+     "_ksz": 1.9
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "choice",
+    "a": "Elefant",
+    "b": "Katze"
+   }
+  }
+ ]
+}

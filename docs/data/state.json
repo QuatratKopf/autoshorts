@@ -1,5 +1,5 @@
 {
- "last_category": "tiere",
+ "last_category": "whatif",
  "done_slots": [
   "2026-11-12 13:00",
   "2026-11-12 18:00",
@@ -78,20 +78,20 @@
   "qa5v1ywsb"
  ],
  "last_stats": 1796151891.895927,
- "next_id": 268,
+ "next_id": 269,
  "connected": {
   "youtube": {
    "name": "Wissens Wert 💬",
    "since": "2026-11-10"
   }
  },
- "voice_wps": 2.75,
+ "voice_wps": 2.935,
  "last_trends": 1796151891.8995194,
  "tiktok_handle": "wissens..wert",
  "last_poster": {
-  "hero": "",
-  "palette": 3,
-  "video": 267
+  "hero": "spider",
+  "palette": 4,
+  "video": 268
  },
  "cat_credit": {
   "fakten": 1.8000000000000034,
