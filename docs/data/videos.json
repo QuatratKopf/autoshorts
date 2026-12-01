@@ -10397,5 +10397,51 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7714304256022498599?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 264,
+  "category": "motivation",
+  "topic": "Disziplin ist die einzige Form von echter Selbstliebe.",
+  "status": "review",
+  "created": 1796137858.072769,
+  "title": "Disziplin ist die einzige Form von echter Selbstliebe",
+  "description": "Erfahre, warum harte Regeln dir plötzlich echte Freiheit schenken.\nBist du bereit für die Wahrheit über dich?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#disziplin",
+   "#selbstliebe",
+   "#fokus",
+   "#mindset",
+   "#erfolg",
+   "#viral"
+  ],
+  "tags": [
+   "disziplin",
+   "selbstliebe",
+   "motivation",
+   "fokus",
+   "produktivität",
+   "ziele",
+   "mindset",
+   "leben verändern"
+  ],
+  "thumb_text": "DU BIST NICHT FAUL",
+  "missing": [
+   "projekt",
+   "app"
+  ],
+  "cover_ms": 76809,
+  "duration": 76.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-01 18:00",
+  "review_at": 1796138484.2173345
  }
 ]
