@@ -3639,7 +3639,7 @@ def main():
         sc = stage.direct(raw, [(i * 4, i * 4 + 4) for i in range(len(raw))], topic, "whatif")
         beast = lambda q: next((a for a in q["actors"] if a.get("kind")), None)
         human = lambda q: next((a for a in q["actors"] if not a.get("kind")), None)
-        assert all(beast(q) and beast(q).get("_ksz", 0) >= 1.5 for q in sc[:7]), [q["actors"] for q in sc[:7]]   # in jeder Außen-Szene ein Tier, das den Menschen überragt
+        assert all(beast(q) and beast(q).get("_ksz", 0) >= 1.2 for q in sc[:7]), [q["actors"] for q in sc[:7]]   # in jeder Außen-Szene ein Tier, das den Menschen überragt
         assert beast(sc[0]).get("_grow") and not sc[0].get("props"), sc[0]                           # „wachsen“ wächst im Bild, keine Waage
         assert beast(sc[1])["kind"] == "cat" and beast(sc[1]).get("_down"), sc[1]["actors"]          # „Beine knicken ein“: liegt auf dem Rücken
         assert beast(sc[2])["kind"] == "eagle" and not sc[2].get("weather"), sc[2]
@@ -3664,6 +3664,13 @@ def main():
         small = frame(dict(sc[0]), {"du": {}}, 0.1).convert("RGB")
         big = frame(dict(sc[0]), {"du": {}}, 2.9).convert("RGB")
         assert small.tobytes() != big.tobytes()
+        assert stage.poster_hero("Was wäre, wenn alle Tiere zehnmal so groß wären? " + topic + " – Vorgaben: keine Riesenspinnen", sc) in ("cat", "eagle"), "Titelbild: das Riesentier aus den Szenen"
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as td_g:               # Titelbild: Riesentier, kein Lieferwagen aus dem Vergleich im Text
+            stage.poster({"text": "TIERE WERDEN RIESIG", "props": ["truck"], "hero_kind": "cat", "palette": 1}, {"du": {}}, Path(td_g) / "a.jpg", topic)
+            stage.poster({"text": "TIERE WERDEN RIESIG", "props": [], "hero_kind": "cat", "palette": 1}, {"du": {}}, Path(td_g) / "b.jpg", topic)
+            assert (Path(td_g) / "a.jpg").read_bytes() == (Path(td_g) / "b.jpg").read_bytes(), "Titelbild zeigt einen Gegenstand statt des Riesentiers"
         assert not stage.giant_story([], "Der Riesenkonzern und seine Zentrale")                     # „riesig“ ohne Tiere: keine Riesentier-Regie
     check("Riesentiere (Video 267): Tier überragt den Menschen in jeder Außen-Szene, wächst/liegt/steht am Boden nach dem Satz, Rudel ohne Menschen, kein Mond, kein Tier im Zimmer", _giant267)
     check("Motivation (Video 266): Karton-Träger bleibt im Bild, „Arme hoch“ hebt beide Arme", _speech266)

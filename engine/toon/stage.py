@@ -2841,8 +2841,8 @@ GIANT_KINDS = ((r"\bkatzen?\b|\bkater\b|stubentiger", "cat"), (r"\bhunde?[ns]?\b
                (r"\bwiesen?\b|\bgras\b|kahl gefressen|\bweiden?\b|\bfutter", "cow"))
 GIANT_SAME_RE = r"(?:und |aber |doch |denn |auch )?(?:sie|er|es|ihm|ihn|ihr|seine?[mnrs]?|ihre?[mnrs]?|diese[mnrs]?|bei (?:ihm|ihr))\b"   # „Seine Flügel …“: weiter dasselbe Tier
 GIANT_ROTA = ("cat", "dog", "cow", "bird", "frog", "lion", "pig")
-GIANT_KSZ = {"cat": 1.9, "dog": 1.9, "eagle": 1.8, "bird": 2.3, "bee": 2.0, "wasp": 2.0, "spider": 1.6, "fly": 2.0, "mosquito": 2.0, "cow": 1.5, "pig": 1.8, "lion": 1.5,
-             "frog": 2.0, "snake": 1.9, "chimp": 1.8, "whale": 1.7, "dolphin": 1.8, "cheetah": 1.5}
+GIANT_KSZ = {"cat": 1.75, "dog": 1.75, "eagle": 1.6, "bird": 2.3, "bee": 2.0, "wasp": 2.0, "spider": 1.45, "fly": 2.0, "mosquito": 1.65, "cow": 1.4, "pig": 1.7, "lion": 1.25,
+             "frog": 1.8, "snake": 1.65, "chimp": 1.6, "whale": 1.7, "dolphin": 1.8, "cheetah": 1.3}   # so groß, dass Tier (höchstens rund 760 breit) und Mensch nebeneinander ins Bild passen
 GIANT_FLIERS = ("eagle", "bird", "bee", "wasp", "fly", "mosquito")
 GIANT_DOWN_RE = (r"brech\w*\b[^.!?]{0,70}\bzusammen|zusammenbr\w+|kollabier|knick\w*\b[^.!?]{0,50}\bein\b|einknick|erstick|erdrück|zerquetsch|"
                  r"unter (?:ihrem|dem|seinem|deren) (?:eigenen )?gewicht|verende|\bsterben\b|\bstirbt\b|bleib\w* liegen|kipp\w*\b[^.!?]{0,30}\bum\b")
@@ -8679,8 +8679,10 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
                 r_w = extras.creature(a_w["kind"], 0.0, 1, 0.0, "", scale * 0.9 * ksz_w)
                 bb_w = r_w[0].getbbox() if r_w and ksz_w > 1.5 else None
                 if bb_w:                                  # Riesentier (stage._giant_story): sichtbare Breite, nicht die der Zeichenfläche – sonst stünde es immer in der Bildmitte auf dem Menschen
-                    a_w["_hw"] = max(r_w[1] - bb_w[0], bb_w[2] - r_w[1]) + 10
-                    a_w["x0"] = a_w["x1"] = min(max(a_w["x1"], a_w["_hw"]), W - a_w["_hw"]) if a_w["_hw"] * 2 < W else 540.0
+                    back_w, fwd_w = r_w[1] - bb_w[0], bb_w[2] - r_w[1]   # der Kopf ragt weiter vor als der Schwanz zurück: nach Blickrichtung an den Rand stellen, sonst hängt der Kopf über dem Menschen (Video 268)
+                    lft_w, rgt_w = (fwd_w, back_w) if a_w.get("face") in ("left", "links") else (back_w, fwd_w)
+                    a_w["_hw"] = min(lft_w, rgt_w) + 10
+                    a_w["x0"] = a_w["x1"] = min(max(a_w["x1"], lft_w + 10), W - 10 - rgt_w) if lft_w + rgt_w + 20 < W else 540.0
                 elif r_w:
                     a_w["_hw"] = r_w[0].width / 2 + 40
                     a_w["x0"] = a_w["x1"] = min(max(a_w["x1"], a_w["_hw"]), W - a_w["_hw"]) if a_w["_hw"] * 2 < W else 540.0
@@ -8840,6 +8842,14 @@ def poster_hero(topic, scenes, cast=None, avoid=()):
         return "woodfrog"
     if _re.search(ANGLER_RE, low) or sum(1 for sc in scenes or [] if isinstance(sc, dict) and any(isinstance(a, dict) and a.get("kind") == "angler" for a in sc.get("actors") or [])) >= 3:
         return "angler"                                   # Anglerfisch-Video: der Fisch mit der Leuchtangel aufs Titelbild – kein Goldfisch (Video 222)
+    if giant_story(scenes, topic):                        # Riesentier-Video: das Tier, das am häufigsten riesig im Bild steht – nicht eins aus den Vorgaben hinter dem Gedankenstrich (Video 268: Spinne)
+        big = {}
+        for sc in scenes or []:
+            for a in (sc.get("actors") or []) if isinstance(sc, dict) else []:
+                if isinstance(a, dict) and str(a.get("kind") or "").lower() in extras.CREATURES and isinstance(a.get("_ksz"), (int, float)) and a["_ksz"] >= 1.2:
+                    big[str(a["kind"]).lower()] = big.get(str(a["kind"]).lower(), 0) + 1
+        if big:
+            return max(big, key=big.get)
     named = [k for pat, k in TOPIC_CREATURES if _re.search(pat, low)]
     sk = _sea_kind(low, bool(_re.search(SEA_TOPIC_RE, low)))
     named += [sk] if sk else []
@@ -8924,6 +8934,8 @@ def poster(spec: dict, cast: dict, out: Path, topic=""):
         keys, hk = ["ship_ice"], ""                       # zugefrorenes Meer: das eingefrorene Schiff aufs Titelbild – nicht der Fisch aus einer Nebenszene
     if hk in extras.CREATURES and (_sea_named(low) == hk or any(k_ == hk and _re.search(pat, low) for pat, k_ in TOPIC_CREATURES + ANY_CREATURES)):
         keys = []                                         # das Thema nennt das Tier: Es gehört aufs Titelbild, kein Gegenstand aus dem Text
+    if hk in extras.CREATURES and giant_story([], topic):
+        keys = []                                         # Riesentier-Video: das Riesentier aufs Titelbild – kein Lieferwagen aus einem Vergleich im Text (Video 268)
     if hk in TINY_KINDS:
         keys = []                                         # Video über einen Winzling: das Tier aufs Titelbild – nicht ein Gegenstand aus dem Vorschlag der Text-KI (Videos 138/139: ein Holzfass für „Tönnchen“)
     if hk == "fridge":

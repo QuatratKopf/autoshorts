@@ -1232,3 +1232,8 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
 - `\bhund` traf „Hundertfache“ – Tiernamen in `GIANT_KINDS` deshalb mit Wortgrenze am Ende.
 - Selbsttest `_giant267`. Für Neubauten solcher Themen: geprüfte Physik vorgeben (zehnmal so groß = tausendmal so schwer, Knochen nur
   hundertmal so stark; Insekten atmen durch Röhren; Riesenvögel können nicht abheben) – die Text-KI erfand sonst „Vögel übernehmen den Luftraum“.
+- Nachtrag nach dem ersten Neubau (Video 268): Stand das Tier rechts mit Blick nach links, hing sein Kopf über dem Menschen – `render_scene` stellte
+  es nach der größeren Hälfte seines Umrisses mittig ein. Jetzt nach Blickrichtung (Kopf ragt weiter vor als der Schwanz zurück) an den Rand;
+  `GIANT_KSZ` so gewählt, dass das Tier höchstens rund 760 Pixel breit ist. Titelbild: zeigte einen Lieferwagen („so groß wie ein Lieferwagen“)
+  und hätte als Tier die Spinne aus den Vorgaben genommen – `poster_hero` nimmt bei Riesentier-Themen das Tier, das am häufigsten riesig im Bild
+  steht, `poster` zeichnet dann keinen Gegenstand aus dem Text.
