@@ -10485,5 +10485,46 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Bei der Prüfung verworfen: Nur 45 Sekunden Text (Text-KI überlastet), 8 Sekunden stehender Ausklang"
+ },
+ {
+  "id": 266,
+  "category": "motivation",
+  "topic": "Disziplin ist die einzige Form von echter Selbstliebe – Vorgaben: Rede an „du“, die Hauptfigur du ist in jeder Szene zu sehen und tut sichtbar etwas. Das Drehbuch braucht mindestens 220 Wörter und 22 Szenen: Übernimm ALLE folgenden Sätze in dieser Reihenfolge fast wörtlich, je Satz eine Szene, nichts weglassen, nichts zusammenfassen. Du bist nicht faul. Du bist einfach nur abgelenkt. Jede Nacht liegst du im Bett und scrollst bis drei Uhr am Handy. Am Morgen bist du müde und ärgerst dich über dich selbst. Dann sitzt du am Schreibtisch und wartest auf die perfekte Motivation. Aber die kommt nicht, egal wie lange du wartest. Du sagst dir: morgen fange ich an. Doch morgen sagst du genau dasselbe. Echte Selbstliebe ist nicht, dir alles durchgehen zu lassen. Echte Selbstliebe ist, dir selbst ein Versprechen zu halten. Schau morgens im Bad in den Spiegel und sag dir: heute zähle ich auf mich. Dann leg das Handy weg, weit weg in ein anderes Zimmer. Steh auf, obwohl das Bett noch warm ist. Fünf Minuten reichen für den ersten Schritt. Setz dich an den Schreibtisch und schreib nur die erste Zeile. Räum dein Zimmer auf und trag den alten Karton endlich weg. Lauf eine Runde im Park, auch wenn du keine Lust hast. Nach dem Lauf merkst du: du kannst dich auf dich verlassen. Genau dieses Gefühl ist stärker als jede Ausrede. Kleine Siege jeden Tag schlagen jeden großen Wunschtraum. Irgendwann stehst du oben auf dem Berg und reckst die Arme hoch. Disziplin ist kein Gefängnis. Sie ist deine Freiheit. Welchen kleinen Schritt machst du heute noch? Zahlen: nur drei Uhr und fünf Minuten, sonst keine Zahlen, keine Jahreszahlen, keine Markennamen. Keine Sinnbilder mit Dingen (keine Mauer, keine Waage, kein Stahl, keine Fabrik, kein Labor), keine Grafik-Einstellungen. Figuren: nur du. Titelbild-Text: DU BIST NICHT FAUL",
+  "status": "rendered",
+  "created": 1796141945.4808729,
+  "title": "Disziplin ist echte Selbstliebe",
+  "description": "Du bist nicht faul. Du bist einfach nur abgelenkt.\nErfahre, wie du mit kleinen Schritten deine Gewohnheiten änderst und endlich ins Handeln kommst.\nWas hält dich heute noch von deinen Zielen ab?",
+  "hashtags": [
+   "#shorts",
+   "#fyp",
+   "#viral",
+   "#motivation",
+   "#disziplin",
+   "#selbstliebe",
+   "#fokus",
+   "#erfolg"
+  ],
+  "tags": [
+   "disziplin",
+   "selbstliebe",
+   "motivation",
+   "fokus",
+   "gewohnheiten",
+   "produktivität",
+   "mindset",
+   "ziele"
+  ],
+  "thumb_text": "DU BIST NICHT FAUL",
+  "missing": null,
+  "cover_ms": 74130,
+  "duration": 74.0,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
