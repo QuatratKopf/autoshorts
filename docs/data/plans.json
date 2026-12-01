@@ -1,741 +1,4 @@
 {
- "2026-11-30 13:00": {
-  "category": "grusel",
-  "topic": "Was dein Gehirn tut, wenn du nachts im dunklen Zimmer ein Gesicht im Spiegel siehst",
-  "trend": null,
-  "script": {
-   "title": "Das passiert nachts vor dem Spiegel im Dunkeln",
-   "description": "Starre nachts nie zu lange in den Spiegel!\nDer Troxler-Effekt lässt dein eigenes Gesicht im Dunkeln verschwinden und Monster erschaffen.\nSiehst du im Dunkeln auch manchmal Fratzen?",
-   "hashtags": [
-    "#shorts",
-    "#grusel",
-    "#troxlereffekt",
-    "#psychologie",
-    "#fakten",
-    "#creepy",
-    "#viral",
-    "#wissen"
-   ],
-   "tags": [
-    "spiegel im dunkeln",
-    "Troxler-Effekt",
-    "gruselige fakten",
-    "gehirn illusion",
-    "gesicht im spiegel",
-    "optische täuschung",
-    "psychologie fakten",
-    "nachts im zimmer"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a terrified young man staring into a dark bathroom mirror at night, the reflection starting to warp into a shadowy creature, high contrast, dramatic cinematic lighting, space at the top",
-    "text": "NIE NACHTS HINSEHEN"
-   },
-   "wishes": [
-    "spiegel"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "schwarz",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "dunkelbraun",
-     "skin": "weiß",
-     "gender": "m"
-    },
-    "gehirn": {
-     "kind": "brain"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Ein Junge steht nachts im dunklen Badezimmer vor dem Spiegel.",
-     "text": "Ein Blick nachts im Dunkeln in den Spiegel verändert dein Gesicht.",
-     "image": "A young man standing in front of a bathroom mirror at night in low light, looking intently.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "niemals",
-      "Spiegel"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEFÄHRLICH",
-      "color": "red"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "candle"
-     ],
-     "mood": "scary",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Gesicht der Figur fängt an zu verschwimmen.",
-     "text": "Dein eigenes Gesicht wird sich nämlich verändern und die schlimmste Fratze deines Lebens werden.",
-     "image": "Close-up of the young man looking at his blurred, ominous reflection.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "verändern",
-      "Fratze"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "TROXLER-EFFEKT"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "scary",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik mit einem Timer, der von einer Minute herunterzählt.",
-     "text": "Wissenschaftler nennen dieses Phänomen im Gehirn den Troxler-Effekt.",
-     "image": "Motion graphic showing a timer counting down from 60 seconds.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Troxler Effekt"
-     ],
-     "overlay": null,
-     "actors": [],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "mood": "tense",
-     "shot": "graphic",
-     "graphic": {
-      "type": "timer",
-      "value": "00:60:00",
-      "kicker": "TROXLER-EFFEKT"
-     },
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Gehirn als Figur schaltet die Augen des Jungen scheinbar aus.",
-     "text": "Wenn du deine Augen starr auf einen Punkt richtest, wird dein Blick müde.",
-     "image": "The brain character turning down a glowing dial next to the boy's eyes.",
-     "who": [
-      "gehirn"
-     ],
-     "place": "zimmer",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "starr",
-      "müde"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "AUGEN MÜDE"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "worried",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "calm",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Ränder im Blickfeld verschwinden langsam in der Dunkelheit.",
-     "text": "Das Gehirn löscht nach wenigen Sekunden alle unwichtigen Details am Rand deines Sichtfelds.",
-     "image": "Visual demonstration of peripheral vision fading into pitch black.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "löscht",
-      "Details"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "pupils",
-       "emotion": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "tense",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Wangen und Haare der Figur lösen sich im Spiegel auf.",
-     "text": "Deine Ohren, Wangen und Haare verblassen im dunklen Spiegelbild plötzlich komplett.",
-     "image": "The mirror image loses details like ears and hair, fading into grey contours.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "verblassen",
-      "Spiegelbild"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "DETAILS WEG"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "scary",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik über die Verteilung von Lichtsignalen im Kopf.",
-     "text": "Aber dein Kopf verträgt keine Lücken im Bild und gerät sofort in Panik.",
-     "image": "Graphic displaying neural signals with question marks filling gaps.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "verträgt keine Lücken"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "mood": "panic",
-     "shot": "close",
-     "graphic": {
-      "type": "question",
-      "text": "LÜCKE IM BILD?"
-     },
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Gehirn als kleine Figur bastelt hektisch an einem Monster gesicht.",
-     "text": "Also fängt das Gehirn an, die fehlenden Stellen mit eigenen Erinnerungen auszufüllen.",
-     "image": "The brain character holding a brush and rapidly painting dark shadows onto a face outline.",
-     "who": [
-      "gehirn"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "auszufüllen"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "GEHIRN-TRICK",
-      "text": "Fehlende Teile werden erfunden"
-     },
-     "actors": [
-      {
-       "id": "gehirn",
-       "action": "think",
-       "emotion": "angry",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "mood": "calm",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Nahaufnahme der Augen der Figur, die sich weiten.",
-     "text": "Du denkst jetzt vielleicht, dass du nur Schatten siehst.",
-     "image": "Close-up of the boy's pupils expanding as he peers into darkness.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Schatten"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "pupils",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "tense",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein leeres verzerrendes Schattenwesen erscheint anstelle des Gesichts.",
-     "text": "Viele Menschen sehen nach kurzer Zeit ein verzerrtes Gesicht oder Fratzen.",
-     "image": "A dark demonic shadowy silhouette replacing the boy's reflection in the glass.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Achtzig Prozent",
-      "Monster"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "OP TISCHE TÄUSCHUNG",
-      "value": 80,
-      "unit": "FRATZEN SEHEN",
-      "sub": "GESICHT VERZERRT SEIN"
-     },
-     "actors": [],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "panic",
-     "shot": "event",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Gehirn hält ein Schild mit Urzeit-Kreaturen.",
-     "text": "Das ist ein alter Überlebens-Instinkt aus der Steinzeit gegen wilde Raubtiere.",
-     "image": "Brain character showing an ancient instinct sign with wild beasts.",
-     "who": [
-      "gehirn"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Überlebens-Instinkt"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "STEINZEIT-GEN"
-     },
-     "actors": [
-      {
-       "id": "gehirn",
-       "action": "point",
-       "emotion": "",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "mood": "calm",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Herzschlag-Puls flackert als Grafik auf.",
-     "text": "Sobald Gefahr droht, schüttet dein Körper innerhalb einer Sekunde Adrenalin aus.",
-     "image": "Graphic pulse line beating rapidly across the screen.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Adrenalin"
-     ],
-     "overlay": null,
-     "actors": [],
-     "time": "night",
-     "weather": "",
-     "props": [
-      "adrenaline"
-     ],
-     "mood": "tense",
-     "shot": "graphic",
-     "graphic": {
-      "type": "pulse",
-      "value": "1",
-      "label": "SEKUNDE BIS PANIK"
-     },
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Junge im Bad zuckt erschrocken zurück.",
-     "text": "Dein Herz schlägt rasend schnell und du bekommst am ganzen Körper extrem harte Gänsehaut.",
-     "image": "The boy recoils in horror with wide eyes and shivering posture.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "Gänsehaut"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "PANIK-REAKTION"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "goosebumps"
-     ],
-     "mood": "panic",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Nur noch die Augen der Fratze leuchten tiefschwarz.",
-     "text": "Bleibt die Frage, ob diese unheimlichen Gestalten wirklich nur Einbildung sind.",
-     "image": "Eerie dark reflection showing only hollow black eyes staring out.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Einbildung"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "scary",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Junge starrt verunsichert weiter in den Spiegel.",
-     "text": "Vermutlich verstärkt dein Gehirn in der Dunkelheit nur unklare Schattierungen.",
-     "image": "The boy looking uncertainly at his dimly lit reflection.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "verstärkt"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ERKLÄRUNG"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "tense",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Schatten bewegt sich ganz leicht hinter dem Jungen im Spiegel.",
-     "text": "Wer weiß also genau, was nachts hinter dir im dunklen Flur steht.",
-     "image": "A dark looming shadow subtly moving behind the reflection in the doorway.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "hinter dir"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "scary",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Junge blinzelt kurz.",
-     "text": "Ein kurzes Blinzeln reicht schon aus und der Spuk ist wieder vorbei.",
-     "image": "The boy blinks, briefly breaking the trance.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Blinzeln",
-      "vorbei"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "NEUSTART",
-      "color": "green"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "blink",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "calm",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das normale Spiegelbild ist wieder da, aber die Tür hinten steht offen.",
-     "text": "Das Gespenst verschwindet augenblicklich wieder komplett aus deinem Blickfeld.",
-     "image": "The normal face returns in the mirror reflection instantly.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "verschwindet"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "calm",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Junge dreht sich wieder langsam zum Spiegel um.",
-     "text": "Deshalb starre nachts im dunklen Zimmer niemals länger als eine Minute in den Spiegel.",
-     "image": "The boy turns back towards the mirror, starting the loop again.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "niemals",
-      "Spiegel"
-     ],
-     "overlay": {
-      "type": "choice",
-      "a": "Licht anlassen",
-      "b": "In den Spiegel schauen"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "candle"
-     ],
-     "mood": "scary",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "03:12 UHR · DUNKELHEIT",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "fratze",
-   "raubtier"
-  ],
-  "title": "Das passiert nachts vor dem Spiegel im Dunkeln",
-  "created": 1795976367.9538674
- },
  "2026-11-30 18:00": {
   "category": "fakten",
   "topic": "Das furchtloseste Tier der Welt: Warum der Honigdachs selbst Königskobras zum Frühstück frisst",
@@ -3258,5 +2521,775 @@
   ],
   "title": "Niemand gewinnt in diesem Spiel",
   "created": 1796062790.9425745
+ },
+ "2026-12-01 18:00": {
+  "category": "motivation",
+  "topic": "Disziplin ist die einzige Form von echter Selbstliebe.",
+  "trend": null,
+  "script": {
+   "title": "Disziplin ist die einzige Form von echter Selbstliebe",
+   "description": "Warum echtes Selbstvertrauen erst durch harte Arbeit und klare Grenzen entsteht.\nWas hilft dir an schweren Tagen mehr: Ablenkung oder Disziplin?",
+   "hashtags": [
+    "#shorts",
+    "#motivation",
+    "#disziplin",
+    "#mindset",
+    "#erfolg",
+    "#focus",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "motivation deutsch",
+    "disziplin aufbauen",
+    "fokus",
+    "selbstliebe",
+    "mindset deutsch",
+    "produktivität",
+    "aufschieben stoppen",
+    "erfolgreich werden"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a determined young man with light skin, short brown hair, wearing a grey hoodie, standing in front of a mirror in a dark bathroom. He is wiping water off his face with a fierce expression.",
+    "text": "DISZIPLIN IST SELBSTLIEBE",
+    "place": "bathroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "clock"
+    ],
+    "weather": ""
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grau",
+     "hat": "",
+     "hair": "",
+     "gender": "m",
+     "hair_color": "dunkelbraun",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Die Hauptfigur liegt im dunklen Zimmer im Bett und starrt aufs Handy.",
+     "text": "Echte Selbstliebe beginnt nicht mit Schonung, sondern mit eiserner Disziplin.",
+     "image": "A young man lying in bed at night, glowing phone screen illuminating his face, looking tired.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "abgelenkt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NICHT FAUL"
+     },
+     "shot": "close",
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [
+      "clock"
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik eines Handys mit Alarmen tief in der Nacht.",
+     "text": "Jede Nacht scrollst du bis drei Uhr früh durch sinnlose Videos.",
+     "image": "Close-up of a glowing smartphone interface showing late night time 03:00.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "drei Uhr"
+     ],
+     "overlay": {
+      "type": "phone",
+      "title": "03:00",
+      "items": [
+       "Nur noch ein Video...",
+       "Akku 15%"
+      ]
+     },
+     "shot": "graphic",
+     "graphic": {
+      "type": "phone",
+      "mode": "lock",
+      "value": "03:00",
+      "kicker": "NACHTS",
+      "text": "Nur noch ein Kurzvideo..."
+     },
+     "actors": [],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Figur steht vorm Schreibtisch, schaut verzweifelt auf Stapel von Arbeit.",
+     "text": "Du wartest auf die perfekte Motivation. Aber die kommt nicht.",
+     "image": "Young man standing near a desk full of notebooks, holding his head in frustration.",
+     "who": [
+      "du"
+     ],
+     "place": "schreibtisch",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Motivation"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "DIE AUSREDE"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table",
+      "computer"
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Figur sitzt frustriert auf einem Stuhl und lässt den Kopf hängen.",
+     "text": "Nicht morgen. Nicht nächste Woche. Jetzt.",
+     "image": "Young man sitting on a chair, suddenly sitting up straight with a firm glare.",
+     "who": [
+      "du"
+     ],
+     "place": "schreibtisch",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Jetzt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "JETZT."
+     },
+     "shot": "close",
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [
+      "stuhl"
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine große Kalenderkarte springt ins Bild.",
+     "text": "Ausreden bezahlen deine Zukunft nicht.",
+     "image": "Animated graphic of a calendar showing days ticking away.",
+     "who": [],
+     "place": "schreibtisch",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Zukunft"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "calendar",
+      "kicker": "VERLORENE ZEIT",
+      "value": "30",
+      "label": "TAGE WEG"
+     },
+     "actors": [],
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Figur schaut mutig in einen Badezimmerspiegel und spritzt Wasser ins Gesicht.",
+     "text": "Disziplin bedeutet, dir selbst das Versprechen zu halten.",
+     "image": "Young man looking directly into a bathroom mirror with determination.",
+     "who": [
+      "du"
+     ],
+     "place": "spiegelbad",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Versprechen"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "REGEL #1",
+      "text": "Halte deine eigenen Versprechen."
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [
+      "faucet"
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Figur packt energisch ihre Sachen am Schreibtisch zusammen.",
+     "text": "Wer sich selbst liebt, schützt seine eigene Zeit.",
+     "image": "Young man packing a backpack quickly and intentionally.",
+     "who": [
+      "du"
+     ],
+     "place": "schreibtisch",
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "Zeit"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "right",
+       "speaks": true,
+       "hold": "rucksack"
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [
+      "rucksack"
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du steckst dein Handy in die Hosentasche und drehst dich weg.",
+     "text": "Du legst das Handy weg, wenn es zählt.",
+     "image": "Close-up of putting a smartphone into a pocket with resolve.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_out",
+     "sfx": "pop",
+     "highlight": [
+      "Handy weg"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FOKUS",
+      "color": "green"
+     },
+     "shot": "close",
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst an der Straße und sprintest los.",
+     "text": "Du stehst auf, obwohl das Bett warm ist.",
+     "image": "Young man running outside on a cool morning street.",
+     "who": [
+      "du"
+     ],
+     "place": "strasse",
+     "camera": "pan_left",
+     "sfx": "whoosh",
+     "highlight": [
+      "aufstehen"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "offleft",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "time": "day",
+     "weather": "cold",
+     "props": [],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "street",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Stoppuhr-Grafik läuft schnell ab.",
+     "text": "Fünf Minuten reichen für den ersten Schritt.",
+     "image": "Graphic showing a 5-minute timer counting down quickly.",
+     "who": [],
+     "place": "schreibtisch",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Fünf Minuten"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "timer",
+      "value": "05:00",
+      "kicker": "STARTE JETZT"
+     },
+     "actors": [],
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Figur tippt fokussiert auf einer Tastatur am Schreibtisch.",
+     "text": "Schreib die erste Zeile. Mach die erste Wiederholung.",
+     "image": "Young man typing fast on a laptop keyboard at a clean desk.",
+     "who": [
+      "du"
+     ],
+     "place": "schreibtisch",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "erste Zeile"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "SCHRITT 1"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer",
+      "table"
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur hebt eine schwere Hantel hoch.",
+     "text": "Dein Gehirn will Bequemlichkeit. Du gibst ihm Stärke.",
+     "image": "Young man lifting a heavy dumbbell with focused expression.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Stärke"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "hantel"
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [
+      "hantel"
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik mit Punktestand vor und nach der Veränderung.",
+     "text": "Kleine Siege jeden Tag schlagen jeden großen Wunschtraum.",
+     "image": "Versus graphic comparing Daily Small Wins against Big Dreams.",
+     "who": [],
+     "place": "schreibtisch",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Kleine Siege"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "versus",
+      "left": "DISZIPLIN",
+      "right": "TRAUM",
+      "kicker": "ERGEBNIS"
+     },
+     "actors": [],
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Figur geht selbstbewusst durch eine belebte Straße.",
+     "text": "Echtes Selbstvertrauen baut man nicht durch Sprüche auf.",
+     "image": "Young man walking confidentially down a city street with people passing by.",
+     "who": [
+      "du"
+     ],
+     "place": "strasse",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Selbstvertrauen"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "walk",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "street",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst oben auf einem Berg und schaust über das Tal.",
+     "text": "Du baust es auf durch Taten, die keiner sieht.",
+     "image": "Young man standing on a mountain summit looking at the sunrise.",
+     "who": [
+      "du"
+     ],
+     "place": "gipfel",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "Taten"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "ERFOLG"
+     },
+     "shot": "event",
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "mountain",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Figur vor einer großen geschlossenen Tür, drückt die Klinke runter.",
+     "text": "Hör auf, deinen eigenen Versprechungen auszuweichen.",
+     "image": "Young man pushing open a massive wooden door into bright light.",
+     "who": [
+      "du"
+     ],
+     "place": "strasse",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Hör auf"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "KEINE AUSREDEN",
+      "color": "red"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [
+      "door"
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "street",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du streckst auf dem Berg die Arme siegreich nach oben.",
+     "text": "Disziplin ist kein Gefängnis. Sie ist deine Freiheit.",
+     "image": "Young man raising hands high on a mountain edge in victory.",
+     "who": [
+      "du"
+     ],
+     "place": "gipfel",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Freiheit"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "FREIHEIT"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "mountain",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Notizkarte mit einem Merksatz leuchtet im Bild.",
+     "text": "Speicher dir das für die harten Tage.",
+     "image": "Graphic of a memo note with bold title HARTE TAGE.",
+     "who": [],
+     "place": "schreibtisch",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Speicher dir das"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "MERK DIR DAS",
+      "text": "Disziplin schlägt jede Ausrede."
+     },
+     "shot": "graphic",
+     "graphic": {
+      "type": "badge",
+      "kicker": "DENK DARAN",
+      "text": "HARTE TAGE"
+     },
+     "actors": [],
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Figur schaut entschlossen in die Kamera, führt zurück zur ersten Szene.",
+     "text": "Vergiss nie: Du bist nicht faul.",
+     "image": "Young man looking straight into the camera with a confident smile.",
+     "who": [
+      "du"
+     ],
+     "place": "spiegelbad",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "nicht faul"
+     ],
+     "overlay": null,
+     "shot": "close",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "bathroom",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "tastatur"
+  ],
+  "title": "Disziplin ist die einzige Form von echter Selbstliebe",
+  "created": 1796120725.989468
  }
 }
