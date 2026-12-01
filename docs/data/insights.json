@@ -1,5 +1,5 @@
 {
- "updated": 1796132031.642604,
+ "updated": 1796133826.8619626,
  "enough": true,
  "counted": 59,
  "total": 61,
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 10,
-   "avg_views": 1505,
-   "avg_likes": 41.6,
-   "like_rate": 2.76,
-   "avg_score": 2147
+   "avg_views": 1507,
+   "avg_likes": 41.7,
+   "like_rate": 2.77,
+   "avg_score": 2151
   },
   {
    "slug": "storys",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1990 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2052 zu 1340 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2053 zu 1340 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -139,10 +139,10 @@
   "remix",
   "unbekannte",
   "nummer",
-  "scheibe",
-  "klassikers",
   "jede",
-  "eines"
+  "eines",
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
