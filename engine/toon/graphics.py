@@ -1558,7 +1558,7 @@ def _g_size(frame, g, t, dur):
 
 # ------------------------------------------------------------------ Spielwelt (Videospiel-Themen): eigenes Pixel-Bild, keine Figur und keine Welt aus einem echten Spiel
 GAME_P = 40                                                    # Kantenlänge eines Bildpunkts der Spielwelt
-GAME_SUBS = ("world", "room", "minus", "far")
+GAME_SUBS = ("world", "room", "minus", "far", "sim")
 _GAME_HERO = ("..yyy..", ".yyyyy.", ".yeyey.", ".yyyyy.", "ggggggg", "ggggggg", ".ggggg.", ".d...d.", ".d...d.")
 _GAME_COL = {"y": (255, 214, 80), "e": (24, 24, 36), "g": (70, 190, 110), "d": (40, 44, 70)}
 
@@ -1591,6 +1591,238 @@ def _game_banner(d, text, y, t, col=WHITE):
     d.text((W / 2 - w / 2, y), text, font=f, fill=col)
 
 
+# ------------------------------------------------------------------ Aufbau-Simulation (Prüfung 1.12.2026, Video 261): das Dorf der KI-Einwohner als Pixel-Bild
+SIM_STEPS = ("village", "build", "strike", "menu", "alien", "ag", "rent", "chaos")
+SIM_ROW = 26                                                   # Bodenzeile: darüber stehen Häuser und Einwohner, darunter läuft die Untertitel-Zeile über Erde
+_SIM_SHIRTS = ((230, 90, 80), (80, 150, 240), (250, 190, 70), (150, 100, 220), (70, 190, 150), (240, 130, 190))
+_SIM_ALIEN = ("..a...a..", "..a...a..", ".ppppppp.", "ppppppppp", "ppwwwwwpp", "ppwkkkwpp", "ppwwwwwpp", "ppppppppp", ".ppmmmpp.", ".p.p.p.p.", ".p.p.p.p.")
+_SIM_ACOL = {"a": (120, 240, 150), "p": (150, 90, 220), "w": (250, 250, 250), "k": (24, 24, 36), "m": (60, 30, 90)}
+
+
+def _sim_person(d, x, by, t, px=12, shirt=(230, 90, 80), walk=False, hop=0.0, sign="", hat=False, seed=0):
+    """Kleiner Dorfbewohner der Simulation (eigene Zeichnung): runder Kopf, farbiges Hemd; optional Streikschild oder Zylinder."""
+    by = by - abs(math.sin(t * 7 + seed)) * hop
+    step = int(t * 6 + seed) % 2 if walk else 0
+    skin, ink, leg = (255, 214, 160), (24, 24, 36), (50, 56, 90)
+    rows = ("..sss..", ".sssss.", ".sksks.", ".sssss.", "ccccccc", "ccccccc", ".ccccc.", ".l...l.", ".l...l.")
+    for r, row in enumerate(rows):
+        for c, ch in enumerate(row):
+            if ch == "." or (r == 8 and walk and ((c < 3) == bool(step))):
+                continue
+            x0, y0 = x + (c - 3.5) * px, by - (len(rows) - r) * px
+            d.rectangle((x0, y0, x0 + px - 1, y0 + px - 1), fill={"s": skin, "k": ink, "c": shirt, "l": leg}[ch])
+    top = by - len(rows) * px
+    if hat:                                                    # Zylinder: der Bürgermeister
+        d.rectangle((x - 3.5 * px, top - px, x + 3.5 * px - 1, top - 1), fill=ink)
+        d.rectangle((x - 2.5 * px, top - 4 * px, x + 2.5 * px - 1, top - px), fill=ink)
+        d.rectangle((x - 2.5 * px, top - 2 * px, x + 2.5 * px - 1, top - px - 3), fill=(226, 58, 48))
+    if sign:                                                   # Streikschild an der Stange, wippt
+        sw = math.sin(t * 5 + seed) * px * 0.6
+        sx = x + 4 * px + sw
+        d.rectangle((sx - px * 0.3, top - 5 * px, sx + px * 0.3, by - 3 * px), fill=(120, 84, 54))
+        d.rectangle((sx - 3.4 * px - 4, top - 9 * px - 4, sx + 3.4 * px + 4, top - 4 * px + 4), fill=ink)
+        d.rectangle((sx - 3.4 * px, top - 9 * px, sx + 3.4 * px, top - 4 * px), fill=(255, 250, 240))
+        f = _font(int(px * 4.2))
+        d.text((sx - d.textlength(sign, font=f) / 2, top - 9 * px - px * 0.2), sign, font=f, fill=(226, 58, 48))
+
+
+def _sim_alien(d, x, by, t, px=14, seed=0, hop=10.0):
+    """Pixel-Außerirdischer der Simulation (eigene Zeichnung: lila Kugel mit einem Auge, Fühlern und vier Beinchen)."""
+    by = by - abs(math.sin(t * 6 + seed)) * hop
+    for r, row in enumerate(_SIM_ALIEN):
+        for c, ch in enumerate(row):
+            if ch == "." or (r == len(_SIM_ALIEN) - 1 and (c // 2 + int(t * 6 + seed)) % 2):
+                continue
+            x0, y0 = x + (c - 4.5) * px, by - (len(_SIM_ALIEN) - r) * px
+            d.rectangle((x0, y0, x0 + px - 1, y0 + px - 1), fill=_SIM_ACOL[ch])
+
+
+def _sim_house(d, x, by, grow=1.0, P=GAME_P, wall=(240, 206, 150), roof=(214, 84, 70), w=7, h=5):
+    """Pixel-Haus, das Reihe für Reihe wächst (grow 0…1): Mauern, Tür, Fenster, zum Schluss das Dach."""
+    rows_all = h + 4
+    n = int(round(max(0.0, min(1.0, grow)) * rows_all))
+    for r in range(min(n, h)):
+        for c in range(w):
+            col = wall if (r + c) % 2 else (228, 192, 136)
+            if c == w // 2 and r < 3:
+                col = (120, 80, 54)                            # Tür
+            elif r == 2 and c in (1, w - 2):
+                col = (150, 210, 250)                          # Fenster
+            d.rectangle((x + c * P, by - (r + 1) * P, x + (c + 1) * P - 1, by - r * P - 1), fill=col)
+    for r in range(max(0, n - h)):
+        for c in range(-1 + r, w + 1 - r):
+            d.rectangle((x + c * P, by - (h + r + 1) * P, x + (c + 1) * P - 1, by - (h + r) * P - 1), fill=roof if (r + c) % 2 else (190, 66, 56))
+
+
+def _sim_ground(d, t, sky=(120, 190, 255), grass=(96, 200, 90), alien_from=None):
+    P = GAME_P
+    cols, rows = W // P, H // P
+    d.rectangle((0, 0, W, H), fill=sky)
+    d.rectangle((0, 0, W, 9 * P), fill=tuple(max(0, c - 22) for c in sky))
+    for cx, cy in ((3, 7), (17, 10), (10, 4)):
+        cx = (cx + int(t * 0.6)) % (cols + 6) - 3
+        _game_cells(d, [(cx + i, cy) for i in range(5)] + [(cx + 1 + i, cy - 1) for i in range(3)], WHITE)
+    for c in range(cols + 1):
+        al = alien_from is not None and c >= alien_from
+        _game_cells(d, [(c, SIM_ROW)], (170, 110, 230) if al else grass)
+        _game_cells(d, [(c, r) for r in range(SIM_ROW + 1, SIM_ROW + 4)], (96, 60, 140) if al else (150, 100, 60))
+        _game_cells(d, [(c, r) for r in range(SIM_ROW + 4, rows)], (70, 44, 104) if al else (130, 132, 142))
+        for r in range(SIM_ROW + 4, rows):                     # Gestein mit helleren/dunkleren Brocken und ein paar Erzen – keine leere graue Fläche unter dem Dorf
+            h_ = (c * 73 + r * 151 + (c * r) % 7 * 31) % 23
+            if h_ in (0, 1, 2):
+                _game_cells(d, [(c, r)], (84, 54, 122) if al else (116, 118, 130))
+            elif h_ in (3, 4):
+                _game_cells(d, [(c, r)], (60, 36, 92) if al else (142, 144, 154))
+            elif h_ == 5 and r > SIM_ROW + 9:
+                _game_cells(d, [(c, r)], (120, 240, 150) if al else ((255, 206, 70), (110, 200, 250), (236, 110, 100))[(c + r) % 3])
+    return SIM_ROW * P
+
+
+def _sim_box(d, text, y, col=WHITE, size=84, fill=(12, 12, 20)):
+    text = str(text or "").upper().strip()[:24]
+    if not text:
+        return
+    f = _fit(d, text, size, 880)
+    w = d.textlength(text, font=f)
+    d.rectangle((W / 2 - w / 2 - 40, y - 14, W / 2 + w / 2 + 40, y + f.size + 30), fill=fill, outline=WHITE, width=8)
+    d.text((W / 2 - w / 2, y), text, font=f, fill=col)
+
+
+def _g_sim(frame, g, t, dur):
+    """Blick in die Aufbau-Simulation. label = Bild: village (Dorfleben), build (Einwohner bauen ein Haus), strike (Streik mit Schildern),
+    menu (das Menü wird Knopf für Knopf weggetragen), alien (Außerirdische als Nachbarn), ag (beide Seiten vor der gemeinsamen Firma),
+    rent (Inserat: Zimmer zu vermieten), chaos (alles auf einmal). value = Schild oben (z. B. die Forderung), kicker = gelbes Schild.
+    Der Boden liegt über der Untertitel-Zeile: Figuren und Häuser stehen frei, die Schrift läuft über Erde und Stein."""
+    d = ImageDraw.Draw(frame, "RGBA")
+    step = str(g.get("label") or "village").lower()
+    step = step if step in SIM_STEPS else "village"
+    k = max(0.0, min(1.0, t / max(dur, 1.0)))
+    gy = SIM_ROW * GAME_P
+    if step == "menu":                                         # Spielmenü: die Einwohner tragen die Knöpfe weg, bis nichts mehr da ist
+        _sim_ground(d, t)
+        mx0, my0, mx1 = 190, 210, 890
+        btns = ("BAUEN", "SPEICHERN", "LÖSCHEN")
+        gone = min(3, int(k / 0.2))
+        d.rectangle((mx0 - 10, my0 - 10, mx1 + 10, my0 + 130 + 3 * 150 + 20), fill=(12, 12, 20))
+        d.rectangle((mx0, my0, mx1, my0 + 130 + 3 * 150 + 10), fill=(40, 44, 70), outline=WHITE, width=8)
+        f = _font(76)
+        d.text(((mx0 + mx1) / 2 - d.textlength("MENÜ", font=f) / 2, my0 + 18), "MENÜ", font=f, fill=GOLD if gone < 3 else (110, 110, 130))
+        for i, b in enumerate(btns):
+            by0 = my0 + 130 + i * 150
+            if (2 - i) < gone:                                 # von unten nach oben verschwinden die Knöpfe: nur noch gestrichelter Umriss
+                for xx in range(mx0 + 40, mx1 - 40, 40):
+                    d.rectangle((xx, by0 + 54, xx + 20, by0 + 62), fill=(90, 94, 120))
+                continue
+            col = (226, 58, 48) if b == "LÖSCHEN" else (70, 150, 240)
+            d.rectangle((mx0 + 30, by0, mx1 - 30, by0 + 120), fill=col, outline=(12, 12, 20), width=6)
+            fb = _font(70)
+            d.text(((mx0 + mx1) / 2 - d.textlength(b, font=fb) / 2, by0 + 16), b, font=fb, fill=WHITE)
+        if gone >= 3:
+            fg = _fit(d, "GELÖSCHT", 120, 560)
+            d.text(((mx0 + mx1) / 2 - d.textlength("GELÖSCHT", font=fg) / 2, my0 + 290), "GELÖSCHT", font=fg, fill=(255, 110, 100))
+        px = 22
+        for j in range(3):
+            if j < gone:                                       # je ein Einwohner läuft mit einem Knopf über dem Kopf davon
+                q = min(1.0, (k - 0.2 * (j + 1)) / 0.45)
+                x_ = 540 + (j - 1) * 250 + q * (700 if j != 1 else -760)
+                _sim_person(d, x_, gy, t, px, _SIM_SHIRTS[j], walk=True, seed=j)
+                col = ((226, 58, 48), (70, 150, 240), (70, 150, 240))[j]
+                d.rectangle((x_ - 120, gy - px * 9 - 70, x_ + 120, gy - px * 9 - 12), fill=col, outline=(12, 12, 20), width=6)
+            else:
+                _sim_person(d, 540 + (j - 1) * 250, gy, t, px, _SIM_SHIRTS[j], hop=14, seed=j * 2)
+    elif step == "rent":                                       # Inserat: das eigene Zimmer als Ferienunterkunft
+        d.rectangle((0, 0, W, H), fill=(34, 38, 66))
+        x0, y0, x1, y1 = 130, 200, 950, 1090
+        d.rectangle((x0 - 12, y0 - 12, x1 + 12, y1 + 12), fill=(12, 12, 20))
+        d.rectangle((x0, y0, x1, y1), fill=(250, 246, 236))
+        d.rectangle((x0 + 30, y0 + 30, x1 - 30, y0 + 440), fill=(250, 226, 170))                    # Bild des Zimmers
+        d.rectangle((x0 + 30, y0 + 350, x1 - 30, y0 + 440), fill=(180, 130, 90))
+        d.rectangle((x0 + 90, y0 + 80, x0 + 290, y0 + 250), fill=(150, 210, 250), outline=(12, 12, 20), width=8)   # Fenster
+        d.rectangle((x0 + 360, y0 + 260, x1 - 80, y0 + 380), fill=(226, 90, 80))                    # Bett
+        d.rectangle((x0 + 360, y0 + 220, x0 + 470, y0 + 290), fill=WHITE)
+        d.rectangle((x0 + 340, y0 + 200, x0 + 364, y0 + 400), fill=(120, 80, 54))
+        f = _fit(d, "FERIENZIMMER", 96, 740)
+        d.text((x0 + 40, y0 + 460), "FERIENZIMMER", font=f, fill=(24, 24, 36))
+        n_star = min(5, int(k / 0.1))
+        for i in range(5):
+            cx_ = x0 + 80 + i * 96
+            col = (255, 196, 60) if i < n_star else (210, 206, 196)
+            yy = y0 + 590
+            d.polygon([(cx_, yy), (cx_ + 14, yy + 34), (cx_ + 42, yy + 36), (cx_ + 20, yy + 58), (cx_ + 28, yy + 92), (cx_, yy + 72),
+                       (cx_ - 28, yy + 92), (cx_ - 20, yy + 58), (cx_ - 42, yy + 36), (cx_ - 14, yy + 34)], fill=col)
+        bw = 330 * (1 + 0.04 * math.sin(t * 7))
+        d.rectangle(((x0 + x1) / 2 - bw, y0 + 720, (x0 + x1) / 2 + bw, y0 + 850), fill=(60, 180, 110), outline=(12, 12, 20), width=8)
+        fb = _font(84)
+        d.text(((x0 + x1) / 2 - d.textlength("JETZT BUCHEN", font=fb) / 2, y0 + 738), "JETZT BUCHEN", font=fb, fill=WHITE)
+        for j in range(2):                                     # die Vermieter: Einwohner und Außerirdische reiben sich die Hände
+            _sim_person(d, 230 + j * 190, 1620, t, 22, _SIM_SHIRTS[j], hop=14, seed=j)
+        _sim_alien(d, 700, 1620, t, 20, 1, hop=14)
+        _sim_alien(d, 910, 1620, t, 20, 3, hop=14)
+    else:
+        _sim_ground(d, t, alien_from=14 if step == "alien" else None)
+        if step == "village":
+            _sim_house(d, 60, gy, P=56)
+            _sim_house(d, 700, gy, P=52, wall=(200, 220, 240), roof=(80, 130, 210), w=6, h=4)
+            for j in range(3):
+                x_ = (160 + j * 380 + t * (50 + j * 16)) % (W + 200) - 100
+                _sim_person(d, x_, gy, t, 22, _SIM_SHIRTS[j], walk=True, seed=j)
+        elif step == "build":
+            grow = min(1.0, 0.15 + k / 0.7)
+            _sim_house(d, 300, gy, grow, P=60, w=8, h=6)
+            for j, x_ in enumerate((140, 940)):
+                _sim_person(d, x_, gy, t, 22, _SIM_SHIRTS[j], hop=10 if grow < 1 else 26, seed=j)
+                if grow < 1:                                   # Hammer schlägt
+                    a_ = abs(math.sin(t * 8 + j))
+                    hx_ = x_ + (100 if x_ < 540 else -100)
+                    d.rectangle((hx_ - 8, gy - 250 - a_ * 50, hx_ + 8, gy - 130 - a_ * 50), fill=(120, 84, 54))
+                    d.rectangle((hx_ - 36, gy - 292 - a_ * 50, hx_ + 36, gy - 246 - a_ * 50), fill=(90, 96, 110))
+        elif step in ("strike", "chaos"):
+            n_ = 4 if step == "strike" else 3
+            _sim_house(d, 330 if step == "strike" else 640, gy, 0.42, P=56, w=7, h=6)   # der Rohbau bleibt liegen
+            for j in range(n_):
+                _sim_person(d, (110 + j * 250) if step == "strike" else (100 + j * 215), gy, t, 22, _SIM_SHIRTS[j], hop=18, sign="€!€!"[j], seed=j)
+        elif step == "alien":
+            _sim_house(d, 20, gy, P=52, w=6, h=4)
+            for j in range(2):
+                _sim_person(d, 150 + j * 200, gy, t, 22, _SIM_SHIRTS[j], hop=6, seed=j)
+            for j in range(2):
+                q = min(1.0, max(0.0, (k - j * 0.15) / 0.3))
+                _sim_alien(d, W + 140 - q * (440 - j * 235), gy, t, 24, j, hop=22)
+            sx_, sy_ = 800, gy - 640 + math.sin(t * 2) * 16
+            d.ellipse((sx_ - 70, sy_ - 70, sx_ + 70, sy_ + 30), fill=(150, 240, 190), outline=(12, 12, 20), width=6)   # eigenes Raumschiff: flache Scheibe mit Kuppel
+            d.ellipse((sx_ - 190, sy_ - 20, sx_ + 190, sy_ + 50), fill=(190, 200, 220), outline=(12, 12, 20), width=6)
+        elif step == "ag":
+            P_ = GAME_P
+            bx0, bw_, bh_ = 320, 11, 13
+            for r in range(bh_):                               # Firmensitz aus Glas
+                for c in range(bw_):
+                    col = (150, 210, 250) if (r % 2 and c % 2) else (70, 90, 140)
+                    d.rectangle((bx0 + c * P_, gy - (r + 1) * P_, bx0 + (c + 1) * P_ - 1, gy - r * P_ - 1), fill=col)
+            f = _font(150)
+            d.rectangle((bx0 + 2 * P_, gy - (bh_ + 5) * P_, bx0 + (bw_ - 2) * P_, gy - bh_ * P_ - 10), fill=(12, 12, 20), outline=WHITE, width=8)
+            d.text((bx0 + bw_ * P_ / 2 - d.textlength("AG", font=f) / 2, gy - (bh_ + 5) * P_ + 4), "AG", font=f, fill=GOLD)
+            _sim_person(d, 90, gy, t, 20, _SIM_SHIRTS[0], hop=16, seed=0)
+            _sim_person(d, 240, gy, t, 20, _SIM_SHIRTS[2], hop=16, hat=True, seed=2)
+            _sim_alien(d, 860, gy, t, 16, 0, hop=16)
+            _sim_alien(d, 990, gy, t, 16, 2, hop=16)
+            for i in range(6):                                 # Münzen regnen
+                cx_ = (i * 173 + 90) % W
+                cy_ = 200 + ((t * (260 + i * 40) + i * 200) % (gy - 260))
+                d.ellipse((cx_ - 24, cy_ - 24, cx_ + 24, cy_ + 24), fill=(255, 206, 70), outline=(150, 100, 20), width=5)
+        if step == "chaos":
+            _sim_alien(d, 790, gy, t, 22, 0, hop=24)
+            _sim_alien(d, 975, gy, t, 22, 2, hop=24)
+            for i in range(5):                                 # Rauch überm Rohbau
+                q = (t * 0.5 + i / 5) % 1
+                r_ = 36 + q * 60
+                d.ellipse((860 - r_ + math.sin(i) * 40, gy - 420 - q * 300 - r_, 860 + r_ + math.sin(i) * 40, gy - 420 - q * 300 + r_), fill=(70, 70, 80, int(170 * (1 - q))))
+    if g.get("value"):
+        _sim_box(d, g["value"], 170)
+    _game_banner(d, g.get("kicker"), 300 if not g.get("value") else 340, t, GOLD)
+    for y in range(0, H, 8):
+        d.line((0, y, W, y), fill=(0, 0, 0, 26), width=2)
+
+
 def _g_game(frame, g, t, dur):
     """Blick in eine Spielwelt. sub: "world" (Landschaft mit verborgener Tür), "room" (dunkles Labyrinth, hinter der Wand ein geheimer Raum mit
     blinkender Schrift), "minus" (endloses Unterwasser-Level, das sich wiederholt), "far" (Blocklandschaft, die am Rand der Welt zu einer
@@ -1598,6 +1830,8 @@ def _g_game(frame, g, t, dur):
     P = GAME_P
     sub = str(g.get("sub") or "").lower()
     sub = sub if sub in GAME_SUBS else "world"
+    if sub == "sim":
+        return _g_sim(frame, g, t, dur)
     d = ImageDraw.Draw(frame, "RGBA")
     cols, rows = W // P, H // P
     k = max(0.0, min(1.0, t / max(dur, 1.0)))

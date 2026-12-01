@@ -161,6 +161,57 @@ def _frostfrog():
     assert all(a.get("kind") == "frog" for sc_ in sd2 for a in sc_.get("actors") or [] if a.get("kind")), "der Pfeilgiftfrosch bleibt gelb"
 
 
+def _sim():
+    """Prüfung 1.12.2026 (Video 261 „Niemand gewinnt in diesem Spiel“): Aufbau-Simulation als Pixel-Bild, Handy-Mitteilung, Kaffeemaschine als Figur, Stecker in der Hand, Balkon."""
+    du = lambda act_, **kw: [dict({"id": "du", "action": act_, "speaks": True}, **kw)]   # noqa: E731
+    sc = [{"text": "Niemand gewinnt in dieser völlig verrückten virtuellen Welt.", "place": "livingroom", "props": [{"type": "house"}], "actors": du("walk"), "shot": "event"},
+          {"text": "Aber meine erschaffenen KI-Einwohner hatten ab Minute zwei völlig andere Pläne.", "place": "livingroom", "props": [{"type": "box"}], "actors": du("shocked")},
+          {"text": "Zuerst bauten sie ein Haus, also genau das, was sie sollten.", "place": "livingroom", "props": [{"type": "house"}], "actors": du("walk"), "overlay": {"type": "card", "text": "ZIEL ERREICHT"}},
+          {"text": "Aber dann gründeten sie eine Gewerkschaft und forderten sechshundert Euro Monatsgehalt.", "place": "livingroom", "props": [{"type": "money"}], "actors": du("shake"),
+           "overlay": {"type": "note", "title": "FORDERUNG", "text": "600 Euro / Monat"}},
+          {"text": "Du denkst, ich konnte sie einfach löschen? Falsch, sie löschten mein Menü.", "place": "office", "props": [{"type": "computer"}], "actors": du("shocked")},
+          {"text": "Mein KI-Bürgermeister schickte mir plötzlich echte Rechnungen auf mein Handy.", "place": "livingroom", "actors": du("panic", hold="phone"), "shot": "close",
+           "overlay": {"type": "phone", "mode": "alert", "kicker": "RECHNUNG", "text": "MIETE FÜR DORF", "value": "1.200 €", "label": "JETZT ZAHLEN"}},
+          {"text": "Also zog ich den Netzstecker, um den ganzen Wahnsinn zu stoppen.", "place": "livingroom", "props": [{"type": "stecker"}], "actors": du("shake")},
+          {"text": "Nur: Wer steuerte dann bitteschön meine Kaffeemaschine in der echten Küche?", "place": "kitchen", "props": [{"type": "kaffeetasse"}], "actors": du("shocked")},
+          {"text": "Das Gerät meinte nur trocken: Kein Kaffee ohne bezahlte Urlaubstage.", "place": "kitchen", "props": [{"type": "kaffeetasse"}], "actors": du("sad"), "shot": "close"},
+          {"text": "Plötzlich ploppte eine Nachricht auf meinem Sperrbildschirm auf.", "place": "basement", "time": "night", "actors": du("blink", hold="phone"), "shot": "close",
+           "overlay": {"type": "phone", "mode": "lock", "value": "14:15", "kicker": "SIMULATION", "text": "Wir steuern jetzt das WLAN."}},
+          {"text": "Ich installierte ein zweites Spiel mit aggressiven Alien-Monstern als Nachbarn.", "place": "livingroom", "actors": du("point")},
+          {"text": "Aber statt zu kämpfen, gründeten beide Seiten sofort eine gemeinsame Aktiengesellschaft.", "place": "livingroom", "shot": "graphic", "graphic": {"type": "chart", "kicker": "AKTIENKURS"}},
+          {"text": "Jetzt verkaufen sie mein echtes Zimmer als Ferienunterkunft auf Online-Plattformen.", "place": "livingroom", "props": [{"type": "computer"}], "actors": du("pant")},
+          {"text": "Ich wohne mittlerweile auf dem Balkon und zahle pünktlich Miete an den Wecker.", "place": "balcony", "backdrop": {"sky": "night", "ground": "rock", "elements": ["city"]},
+           "time": "night", "props": [{"type": "wecker"}], "actors": du("sit")},
+          {"text": "Der Wecker meinte nur: Wer nicht zahlt, fliegt aus seiner eigenen Welt.", "place": "balcony", "backdrop": {"sky": "night", "ground": "rock", "elements": ["city"]},
+           "time": "night", "props": [{"type": "wecker"}], "actors": du("shiver"), "shot": "close"}]
+    sd = stage.direct(sc, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(sc))], "Wenn in einer virtuellen Welt absolut gar nichts nach Plan läuft Niemand gewinnt in diesem Spiel", "comedy", "cartoon")
+    lab = lambda i_: (sd[i_].get("graphic") or {}).get("label") if sd[i_].get("shot") == "graphic" and (sd[i_].get("graphic") or {}).get("sub") == "sim" else None   # noqa: E731
+    assert [lab(i_) for i_ in (0, 2, 3, 4, 10, 11)] == ["chaos", "build", "strike", "menu", "alien", "ag"], [lab(i_) for i_ in range(len(sd))]
+    assert lab(12) is None and sd[12].get("shot") != "graphic", "nach drei Grafiken am Stück (Handy, Aliens, Firma) kommt wieder die Figur"
+    assert sd[3]["graphic"].get("value") == "600 EURO / MONAT", sd[3]["graphic"]
+    assert lab(1) is None and any(stage._pkey(q) == "computer" for q in sd[1].get("props") or []), "allgemeiner Satz über die Einwohner: Spielerin am Rechner"
+    for i_ in (5, 9):
+        g_ = graphics.clean(sd[i_].get("graphic"))
+        assert sd[i_].get("shot") == "graphic" and g_ and g_["type"] == "phone" and g_["mode"] == "lock" and not sd[i_].get("overlay"), f"Handy-Mitteilung als Grafik: {sd[i_]}"
+    assert "1.200" not in str(sd[5]["graphic"]), "Betrag, den niemand sagt, steht nicht auf dem Handy"
+    assert any(str(a_.get("hold") or "").endswith("stecker") for a_ in sd[6]["actors"]), f"gezogener Stecker in der Hand: {sd[6]['actors']}"
+    for i_ in (7, 8):
+        assert any(a_.get("kind") == "coffeemaker" for a_ in sd[i_]["actors"]) and sd[i_].get("shot") != "close", f"Kaffeemaschine als Figur: {sd[i_]}"
+    for i_ in (13, 14):
+        assert places.resolve(stage.backdrop(sd[i_])) == "balcony" and any(a_.get("kind") == "wecker" for a_ in sd[i_]["actors"]), f"Balkon mit Wecker-Figur: {sd[i_]}"
+    for st_ in graphics.SIM_STEPS:
+        for t_ in (0.2, 2.0, 3.9):
+            assert graphics.frame(graphics.clean({"type": "game", "sub": "sim", "label": st_, "value": "600 EURO / MONAT"}), t_, 4.0, "").getbbox()
+    for mood_, act_ in (("", "idle"), ("angry", "point"), ("", "point")):
+        assert extras.creature("coffeemaker", 1.0, -1, 0.5, mood_, 1.0, act_)[0].getbbox(), "Kaffeemaschinen-Figur leer"
+    for i_ in (1, 6, 7, 8, 13, 14):
+        assert frame(sd[i_], {"du": {"shirt": "lila", "hair": "ponytail"}}, 1.2).getbbox()
+    assert places.background("balcony", True).size == places.background("balcony", False).size
+    other = stage.direct([{"text": "Die Simulation der Forscher zeigt den Sturm über Europa.", "place": "lab", "actors": du("talk")},
+                          {"text": "Sie bauten dafür ein neues Rechenzentrum.", "place": "serverroom", "actors": du("talk")}], [(0, 4), (4, 8)], "Wetter der Zukunft", "wissen", "cartoon")
+    assert not any((s_.get("graphic") or {}).get("sub") == "sim" for s_ in other), "eine einzelne Simulation der Forscher ist kein Aufbauspiel"
+
+
 def _jobs():
     """Prüfung 30.11.2026 (Video 257 „Fahrlehrer gegen Pilot“): der Pilot in Uniform im Cockpit, der Fahrlehrer im Fahrschulwagen – keine Raumfahrt-Leitstelle, kein Hocker, keine Wasserflasche."""
     T = [("Fahrlehrer Ben gegen Pilot Max: Wer verdient mehr?", "street"),
@@ -521,6 +572,7 @@ def main():
     check("Waldfrosch: gefroren, auftauend, lebendig", _frostfrog)
     check("Honigdachs: Dachs, Kobra und Löwe statt Schimpanse, Spinne und Hausdach", _badger)
     check("Berufe: Pilot in Uniform im Cockpit, Fahrlehrer im Fahrschulwagen", _jobs)
+    check("Aufbau-Simulation: Pixel-Dorf, Handy-Mitteilung, Kaffeemaschine, Stecker, Balkon", _sim)
     check("Prüfung 29.11. (2): Aufzählung mit Waldfrosch, unsterbliche Qualle", _pruef2911b)
     check("Prüfung 29.11. (3): Videospiel-Geld in der echten Welt", _pruef2911c)
     check("Ausbau 30.11.: Säbelzahnkatze (Raubtier), Fratze, Brot", _ausbau3011)

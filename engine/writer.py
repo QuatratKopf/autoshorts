@@ -172,6 +172,14 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
   Zugefrorenes Meer („Ostsee friert zu“): Ort "icesea" (Eisfläche bis zum Horizont) – nicht snow (Gebirge), nicht beach; kein Eisberg ("ice")
   als Zeichen für die Eisdecke. Schiffe im Eis, das Atemloch der Delfine und die Eisdecke unter Wasser zeichnet die Regie von selbst.
   Haushaltsgerät als Figur mit eigenem Willen: "kind": fridge (Kühlschrank mit Gesicht und Armen; Kennung z. B. "kuehlschrank") – nicht robot; keinen zweiten Kühlschrank als Requisite daneben stellen
+  Ebenso "kind": coffeemaker (Kaffeemaschine mit Gesicht; Kennung "kaffeemaschine") und wecker (Wecker mit Gesicht). Sagt oder verweigert ein Gerät im Satz
+  etwas, steht es als Figur im Bild – nicht bloß eine Tasse in der Hand der Hauptfigur.
+  Geschichte über eine Aufbau-Simulation / virtuelle Welt mit KI-Einwohnern: Die Regie zeigt das Dorf von selbst als Pixel-Bild, wenn der Satz sagt, was
+  die Einwohner tun (ein Haus bauen, streiken/Gewerkschaft, das Menü löschen, Außerirdische als Nachbarn, gemeinsame Firma/Aktiengesellschaft, Zimmer
+  als Ferienunterkunft vermieten) – plane dort KEINE Geldstapel, Kartons oder Kurven ohne Wert ein. Der ERSTE oder ZWEITE Satz muss die Lage erklären
+  („Ich wollte nur ein friedliches Aufbauspiel spielen“) – nie mit „Aber …“ auf etwas antworten, das noch niemand gesagt hat.
+  Handy-Mitteilung, die im Satz vorkommt (Rechnung, Nachricht auf dem Sperrbildschirm): als "graphic" {"type": "phone", "mode": "lock", ...} mit
+  "shot": "graphic" – NICHT als "overlay" (die Einblendung "phone" kennt nur "title" und "items").
   Meerestiere: shrimp (Pistolenkrebs, Garnele, Krebs – die Knallschere schnappt zu), mantis (Fangschreckenkrebs – schlägt mit der Keule), jelly (Qualle),
   axolotl (rosa Schwanzlurch mit Kiemenästen), whale (Blauwal und andere Großwale – gleitet groß durchs Bild; nennt der Satz einen Wal, zeigt die Regie ihn
   von selbst unter Wasser) · überall: tardigrade (Bärtierchen).
@@ -213,6 +221,7 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
            germany (Deutschlandkarte), worldmap (Weltkugel), hallway (Flur mit Türen: Hotel, Wohnhaus), attic (Dachboden),
            serverroom (Rechenzentrum mit Serverschränken – für Internet, Cloud, KI, Rechenleistung)
            controlroom (Kontrollraum/Leitwarte: große Anzeigewand, Bedienpulte – für Raumfahrt-Missionen, Kraftwerk, Flugsicherung, Leitstelle)
+           balcony (Balkon: Geländer, Balkontür, Dächer der Stadt – „ich wohne auf dem Balkon“; kein "backdrop" daneben setzen),
            cockpit (Cockpit eines Verkehrsflugzeugs: Frontscheiben mit Wolken, Instrumente, Pilotensitz – für Piloten; NIE controlroom für ein Cockpit.
            Heißt eine Figur im Text „Pilot Max“ oder „Fahrlehrer Ben“, zeigt die Regie sie automatisch in Uniform im Cockpit bzw. im Fahrschulwagen)
            garage (Autowerkstatt mit Werkzeugwand – für Autos, Motoren, Tuning, Umbauten, Reparaturen)

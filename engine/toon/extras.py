@@ -2993,6 +2993,55 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
         else:
             stroke([(128, y0 - 215), (174, y0 - 170 - av * 0.5), (166, y0 - 120)], 16, (120, 128, 142))
             ell(150, y0 - 132, 182, y0 - 100, (250, 250, 250), shade=0)
+    elif kind in ("coffeemaker", "kaffeemaschine"):                                  # Kaffeemaschine als Figur (Prüfung 1.12.2026, Video 261: „Das Gerät meinte nur trocken: Kein Kaffee ohne bezahlte Urlaubstage“ – im Bild stand nur eine Tasse)
+        mad = mood == "angry" or action in ("shake", "ring")
+        jit = math.sin(t * 40) * (4 if mad else 0)
+        y0 = -abs(math.sin(t * 6)) * (8 if mad else 3)
+        body, dark_, steel = (72, 78, 100), (40, 42, 56), (176, 184, 200)
+        for lx in (-86, 50):                                                         # kurze Beine mit Schuhen
+            rr(lx + 6, y0 - 70, lx + 30, y0 - 14, 6, (96, 102, 118), shade=0.2)
+            rr(lx - 10, y0 - 24, lx + 48, y0, 10, (58, 62, 78), shade=0.15)
+        av = math.sin(t * (11 if mad else 3)) * 12
+        stroke([(-138, y0 - 290), (-190, y0 - 240 + av * 0.5), (-182, y0 - 186)], 16, (96, 102, 118))   # Arm hinten
+        ell(-198, y0 - 200, -166, y0 - 168, (250, 250, 250), shade=0)
+        rr(-140 + jit, y0 - 470, 140 + jit, y0 - 60, 30, body)                       # Gehäuse
+        rr(-150 + jit, y0 - 496, 150 + jit, y0 - 440, 20, (214, 70, 60))             # Deckel (Wassertank)
+        rr(-104 + jit, y0 - 420, 104 + jit, y0 - 268, 22, (216, 236, 250), shade=0)  # Anzeige = Gesicht
+        fy_ = y0 - 362
+        for s_ in (-1, 1):
+            eye(s_ * 46 + jit, fy_, 22)
+            if mad:
+                d.line((*P(s_ * 46 - 26 + jit, fy_ - 40 + 12 * s_), *P(s_ * 46 + 26 + jit, fy_ - 40 - 12 * s_)), fill=INK, width=max(2, int(9 * k)))
+            cheek(s_ * 80 + jit, fy_ + 34, 13)
+        my_ = y0 - 306
+        if mouth > 0.1:
+            mh_ = 8 + mouth * 20
+            d.ellipse(B(-24 + jit, my_ - mh_ * 0.3, 24 + jit, my_ + mh_), fill=(110, 36, 46), outline=INK, width=max(2, int(5 * k)))
+        elif mad:
+            d.arc(B(-30 + jit, my_, 30 + jit, my_ + 26), 205, 335, fill=INK, width=max(2, int(7 * k)))
+        else:
+            d.arc(B(-32 + jit, my_ - 22, 32 + jit, my_ + 10), 25, 155, fill=INK, width=max(2, int(7 * k)))
+        rr(-96 + jit, y0 - 250, 96 + jit, y0 - 96, 16, dark_, shade=0)               # Brühnische
+        rr(-24 + jit, y0 - 252, 24 + jit, y0 - 214, 6, steel, shade=0.2)             # Auslauf
+        if mad:                                                                      # rotes Kreuz statt Kaffee: sie gibt nichts her
+            for a_, b_ in (((-34, -196), (34, -128)), ((34, -196), (-34, -128))):
+                d.line((*P(a_[0] + jit, y0 + a_[1]), *P(b_[0] + jit, y0 + b_[1])), fill=(236, 70, 60), width=max(3, int(14 * k)))
+            for s_ in (-1, 1):                                                       # Dampf aus dem Deckel
+                q_ = (t * 1.4 + (0.5 if s_ > 0 else 0)) % 1
+                r_ = 16 + q_ * 22
+                d.ellipse(B(s_ * 70 - r_, y0 - 520 - q_ * 80 - r_, s_ * 70 + r_, y0 - 520 - q_ * 80 + r_), fill=(240, 240, 248, int(190 * (1 - q_))))
+        else:                                                                        # Tasse unter dem Auslauf, Kaffee läuft
+            d.line((*P(jit, y0 - 214), *P(jit, y0 - 170)), fill=(110, 70, 44), width=max(2, int(8 * k)))
+            rr(-34 + jit, y0 - 172, 34 + jit, y0 - 106, 8, (250, 250, 250), shade=0.12)
+        rr(-116 + jit, y0 - 100, 116 + jit, y0 - 76, 8, steel, shade=0.2)            # Abtropfblech
+        for i_, col_ in enumerate(((120, 220, 140), (240, 200, 80))):                # Knöpfe
+            ell(60 + i_ * 36 + jit, y0 - 264, 82 + i_ * 36 + jit, y0 - 242, col_ if not mad else (236, 70, 60), shade=0, line=False)
+        if mad or action == "point":                                                 # Arm vorn: erhoben
+            stroke([(138, y0 - 290), (192, y0 - 336 - av), (214, y0 - 386 - av)], 16, (120, 128, 142))
+            ell(198, y0 - 410 - av, 232, y0 - 376 - av, (250, 250, 250), shade=0)
+        else:
+            stroke([(138, y0 - 290), (184, y0 - 244 - av * 0.5), (176, y0 - 190)], 16, (120, 128, 142))
+            ell(160, y0 - 204, 192, y0 - 172, (250, 250, 250), shade=0)
     elif kind in ("vacuum", "staubsauger"):                                          # Staubsauger als Figur (Prüfung 29.11.2026, Video 242: der Staubsauger „leidet“, „droht mit Kündigung“, „spricht Latein“ – im Bild stand ein stummes Gerät oder gar nichts)
         col, dark_ = (214, 64, 58), (58, 60, 70)
         mad = mood == "angry" or action in ("point", "shake", "ring")
@@ -4570,7 +4619,7 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
     return out, ax / S, gy / S, fly
 
 
-CREATURES = ("woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum", "sabertooth", "shade", "badger", "cobra", "snake")
+CREATURES = ("coffeemaker", "woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum", "sabertooth", "shade", "badger", "cobra", "snake")
 
 
 # ------------------------------------------------------------------ Werkstatt & Technik (Motor, Kran, Reifen, Getriebe …)

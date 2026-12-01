@@ -1154,3 +1154,28 @@ Im Drehbuch: 50 Euro je Doppelstunde, „zahlt für seinen Schein fast gar nicht
   Drehbuchs mit `plane`). Ein Einschub auf ein Ding, von dem der Satz nicht spricht, wird in `_job_story` zur Szene mit der genannten Person (hier: beim Arzt).
   Offen: Karten der Text-KI über dem Fahrschulwagen können das Dachschild berühren; eine Karte („12 MONATE“) bleibt den ganzen Satz stehen, auch wenn er
   danach die Kosten nennt.
+
+## Prüfung 1.12.2026, 13-Uhr-Termin (Video 261 „Niemand gewinnt in diesem Spiel“, Kategorie `comedy`)
+Geschichte über eine Aufbau-Simulation, deren KI-Einwohner streiken, das Menü löschen und mit Außerirdischen eine Firma gründen. Im Video war davon
+nichts zu sehen: 19 Szenen lang die Hauptfigur im Wohnzimmer (Geldstapel, Karton), zweimal dieselbe Kurve, keine Einwohner, kein Spiel. Die
+Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, der Stecker schwebte neben dem Sofa, der Balkon war eine Straße.
+- **Aufbau-Simulation als Pixel-Bild** (`graphics._g_sim`, Grafik `{"type": "game", "sub": "sim", "label": …}`): `village`, `build` (Haus wächst, Einwohner
+  hämmern), `strike` (Schilder mit €/!), `menu` (Einwohner tragen die Knöpfe weg, „GELÖSCHT“), `alien` (eigene lila Außerirdische, Raumschiff), `ag`
+  (Firmensitz „AG“, Münzen), `rent` (Inserat „FERIENZIMMER“), `chaos` (Einstieg). `value` = Schild oben, `kicker` = gelbes Schild. Boden bei
+  `SIM_ROW` (über der Untertitel-Zeile). Eigene Zeichnungen – keine Figuren oder Welten echter Spiele.
+- **Regie `stage._sim_story`** (läuft nach `_job_story`): gilt, wenn `SIM_TOPIC_RE` (virtuelle Welt, Simulation, Aufbauspiel, KI-Einwohner) in zwei Sätzen
+  steht (oder in einem und im Thema) und es kein `game_story` ist. Der Satz bestimmt das Bild (`SIM_STEP_RES`), jedes höchstens einmal, höchstens drei
+  Grafiken am Stück; die Forderung aus Notiz/Zähler wird zum Schild (nur gesprochene Zahlen). Erstes Bild: `chaos`. Kurven ohne Wert weichen dem
+  Spielbild. Allgemeine Sätze über Spiel/Einwohner: Spielerin rechts, Rechner links. Sätze über die echte Wohnung (`SIM_REAL_RE`) bleiben Szenen.
+- **Handy-Einblendung im Grafik-Format** (`overlay` `phone` mit `mode`/`text` statt `items`) wurde nie gezeichnet: wird jetzt zur Handy-Grafik. Spricht der
+  Satz selbst von Handy/Nachricht/Rechnung (`PHONE_SAID_RE`), bleibt die Mitteilung auch außerhalb der Geschichten-Rubriken; ein Betrag, den niemand sagt,
+  fällt weg. Rechnung/Mahnung im `alert`-Modus wird zur Sperrbildschirm-Mitteilung (der Alarm zeigt ein Fahndungsbild).
+- **Kaffeemaschine als Figur** (`extras.creature("coffeemaker")`, Größe in `CREATURE_SIZE`; wütend: rotes Kreuz statt Tasse, Dampf). `stage._coffee_talk`:
+  Kaffeemaschine im Satz, die etwas sagt/verweigert oder „gesteuert“ wird, steht rechts neben dem Menschen in der Küche; der Folgesatz „Das Gerät meinte …“
+  bleibt bei ihr.
+- **Stecker ziehen** (`stage._plug_pull`, `PLUG_RE`): die Figur hält den Stecker in der Hand.
+- **Ort `balcony`** (`places.balcony`, Aliase balkon/loggia/dachterrasse, Ortshinweis „auf dem Balkon“): Hauswand mit Balkontür, Geländer, Häuser gegenüber.
+  `stage._balcony`: der Ort gilt auch, wenn das Drehbuch daneben eine Baukasten-Landschaft setzt.
+- **Wecker als Nebenfigur**: `wecker_story` gilt jetzt auch bei zwei Wecker-Sätzen, wenn er in einem selbst redet („Der Wecker meinte nur …“).
+- Drehbuch-Anleitung: Ort `balcony`, Figur `coffeemaker`, Absatz zur Aufbau-Simulation (erster Satz erklärt die Lage), Handy-Mitteilung als Grafik.
+- Selbsttest-Fall `_sim`.

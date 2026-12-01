@@ -313,6 +313,8 @@ def _prepare(scene, cast):
             kind = "wecker"                               # „wecker“ als Figur: der Wecker selbst mit Gesicht, kein Roboter (Video 225)
         if re.search(r"staubsauger|saugroboter|vacuum", aid.lower()) and kind in ("", "agent", "robot"):
             kind = "vacuum"                               # „staubsauger“ als Figur: der Staubsauger selbst mit Gesicht, kein Roboter (Video 242)
+        if re.search(r"kaffeemaschine|kaffeeautomat|coffee", aid.lower()) and kind in ("", "agent", "robot"):
+            kind = "coffeemaker"                          # „kaffeemaschine“ als Figur: die Maschine selbst mit Gesicht (Video 261)
         if re.search(FRIDGE_ID_RE, aid.lower()) and kind in ("", "agent", "robot"):
             kind = "fridge"                               # „kuehlschrank“ als Figur: der Kühlschrank selbst mit Gesicht – kein Roboter neben einem Kühlschrank
         x0 = _x(a.get("pos"), default_x[i])
@@ -1215,6 +1217,7 @@ def spoken_number(value, text):
     return any(abs(n - v) < 1e-6 or abs(n * 1000 - v) < 1e-6 or abs(n * 1e6 - v) < 1e-3 or abs(n * 1e9 - v) < 1 for n in nums)
 
 
+PHONE_SAID_RE = r"handy|smartphone|nachricht|sperrbildschirm|\bsms\b|rechnung|mitteilung|push-?meldung|benachrichtigung"
 STORY_STYLES = ("nachricht", "storys", "grusel", "mysterien", "horror", "liebe")   # erzählte Geschichten: Nachrichten im Bild gehören zur Handlung
 FIGURE_GFX = ("number", "badge", "houses", "share", "compare", "distance", "days", "pulse", "calendar", "timer", "phone")
 _FIG_WORDS = set(_SCALE) | {"prozent", "hundert", "tausend"}
@@ -1515,6 +1518,12 @@ def direct(scenes, times, topic="", style="", look=""):
                 maps_used -= 1
                 sc["place"] = place = "livingroom"        # die Hauptfigur erlebt den Satz (leere Szene wird unten gefüllt)
         ov_c = sc.get("overlay") if isinstance(sc.get("overlay"), dict) else None
+        if ov_c and str(ov_c.get("type") or "").lower() == "phone" and not ov_c.get("items") and str(ov_c.get("text") or "").strip():
+            # Handy als Einblendung, aber im Format der Handy-Grafik (mode/kicker/text statt items): die Einblendung kann das nicht zeichnen – im Bild
+            # fehlte die Rechnung des KI-Bürgermeisters und die Nachricht auf dem Sperrbildschirm ganz (Prüfung 1.12.2026, Video 261). Als Grafik zeigen.
+            if not sc.get("graphic") and graphics.clean(ov_c):
+                sc["graphic"], sc["shot"] = graphics.clean(ov_c), "graphic"
+            sc["overlay"] = ov_c = None
         if ov_c and str(ov_c.get("type") or "").lower() in graphics.TYPES and str(ov_c.get("type") or "").lower() != "phone":
             if not sc.get("graphic") and graphics.clean(ov_c) and not (i == 0 and str(ov_c.get("type") or "").lower() == "round"
                                                                         and any(isinstance(a_, dict) for a_ in sc.get("actors") or [])):
@@ -1600,7 +1609,21 @@ def direct(scenes, times, topic="", style="", look=""):
                 and not _re0.search(r"zeitung|schlagzeile|titelseite|\bblatt\b", sc["text"].lower()):
             g0["tv"] = True                               # „Im Fernsehen läuft eine Eilmeldung“: Fernsehbild, keine Zeitungsseite (Video 192)
         g_chk = g0
-        if g0 and g0.get("type") == "phone" and str(style or "").lower() in STORY_STYLES:
+        if g0 and g0.get("type") == "phone" and str(style or "").lower() not in STORY_STYLES and str(g0.get("text") or "").strip() \
+                and _re0.search(PHONE_SAID_RE, sc["text"].lower()):
+            # Der Satz selbst spricht von der Nachricht/Rechnung auf dem Handy (auch in Comedy-Geschichten): ihr Wortlaut gehört zur Handlung. Ein
+            # Betrag, den niemand sagt („1.200 €“), fällt weg – die Meldung bleibt.
+            if g0.get("value") and not _re0.fullmatch(r"\s*\d{1,2}[:.]\d{2}\s*(?:uhr)?\s*", str(g0["value"]).lower()) \
+                    and unspoken_figures({"type": "number", "value": g0["value"]}, said_c):
+                g0.pop("value")
+            if str(g0.get("mode") or "alert") == "alert" and _re0.search(r"rechnung|mahnung|zahl|miete|gebühr|abbuch|überweis", " ".join(str(g0.get(k_) or "") for k_ in ("kicker", "text", "label")).lower()):
+                # Rechnung aufs Handy: Mitteilung auf dem Sperrbildschirm – die Eilmeldung „alert“ zeigt ein Fahndungsbild mit Fadenkreuz
+                g0["mode"] = "lock"
+                if g0.get("label") and len(str(g0["text"]) + str(g0["label"])) <= 90:
+                    g0["text"] = f"{str(g0['text']).rstrip('.!')} – {str(g0.pop('label')).lower()}!"
+                g0.pop("label", None)
+            g_chk = {k_: v_ for k_, v_ in g0.items() if k_ not in ("text", "sub", "label", "value")}
+        elif g0 and g0.get("type") == "phone" and str(style or "").lower() in STORY_STYLES:
             # Nachricht auf dem Handy in einer Geschichte: ihr Wortlaut ist Teil der Handlung („Du hast die Nachricht selbst gesendet. Aus dem
             # Jahr 2035.“), keine erfundene Zahl – und die Uhr des Sperrbildschirms ist keine Behauptung (Video 192: die Auflösung fehlte im Bild)
             g_chk = {k_: v_ for k_, v_ in g0.items() if k_ not in ("text", "sub", "label")
@@ -2741,6 +2764,10 @@ def direct(scenes, times, topic="", style="", look=""):
             sc["props"] = [q for q in sc["props"] if _pkey(q).replace("lib_", "") not in ("schuh", "schuhe", "shoe")]   # ein einzelner Schuh auf einem Tischchen, von dem der Satz nicht spricht (Video 242) – die Figur hat ihre Schuhe an
     _studio_money(scenes)
     _job_story(scenes, topic)
+    _balcony(scenes)
+    _coffee_talk(scenes, main_id)
+    _plug_pull(scenes)
+    _sim_story(scenes, topic, main_id)
     _speech_final(scenes, style, main_id)
     return scenes
 
@@ -5112,7 +5139,8 @@ def _barbell(frame, cx, y, k):
 def wecker_story(scenes, topic=""):
     texts = [str(sc.get("text") or "").lower() for sc in scenes if isinstance(sc, dict)]
     if "wecker" not in str(topic or "").lower() and sum("wecker" in x for x in texts) < 3:
-        return False
+        # Nebenrolle (Prüfung 1.12.2026, Video 261: „zahle Miete an den Wecker“, „Der Wecker meinte nur …“): redet der Wecker in einem von zwei Sätzen selbst, ist er eine Figur
+        return sum("wecker" in x for x in texts) >= 2 and any(re.search(r"\bwecker (?:\w+ ){0,2}(?:meint|sagt|antwort|rief|ruft|schrie|droht|lacht|befahl|verlangt|fordert|flüstert)", x) for x in texts)
     return sum(1 for x in texts if re.search(WECKER_REF_RE, x) and re.search(WECKER_ACT_RE, x)) >= 2
 
 
@@ -5831,6 +5859,144 @@ def _game_story(scenes, topic="", main_id="du"):
         sc.update(place="office" if dev else "livingroom", time="day", mood="calm", backdrop=None, weather="", crowd="", float="", graphic=None, actors=acts,
                   props=[] if dev else [{"type": "computer", "pos": 300}])   # Büro: Rechner steht schon da; im Wohnzimmer-Bild steht kein Fernseher (PLACE_HAS behauptet es nur) – der Bildschirm kommt als Requisite
         if sc.get("shot") in ("graphic", "insert", "event"):
+            sc["shot"] = ""
+
+
+# ------------------------------------------------------------------ Prüfung 1.12.2026 (Video 261 „Niemand gewinnt in diesem Spiel“, Kategorie comedy)
+# Eine Geschichte über eine Aufbau-Simulation, deren KI-Einwohner streiken, das Menü löschen und mit Außerirdischen eine Firma gründen – und im ganzen
+# Video war kein einziger Einwohner, kein Spiel und kein Bildschirm zu sehen: nur die Hauptfigur im Wohnzimmer, zweimal dieselbe Kurve. Jetzt zeigt die
+# Grafik „game“ mit sub „sim“ (graphics._g_sim) das Dorf als Pixel-Bild im Zustand, den der Satz beschreibt; allgemeine Sätze über das Spiel zeigen die
+# Spielerin am Rechner. Dazu: die Kaffeemaschine als Figur mit Gesicht, der gezogene Stecker in der Hand, der Balkon als Ort.
+SIM_TOPIC_RE = r"virtuell\w* welt|simulation|aufbauspiel|lebenssimulation|ki-(?:ein|be)wohner|städtebau-?spiel"
+SIM_WHO_RE = r"\bsie\b|\bihnen\b|einwohner|bewohner|beide seiten|alien|außerirdisch|\bspiel\b|simulation|dorfbewohner|spielfiguren"
+SIM_STEP_RES = (("menu", r"\bmenü"), ("alien", r"alien|außerirdisch"), ("ag", r"aktiengesellschaft|\bfirma\b|konzern|\bbörse"),
+                ("rent", r"ferienunterkunft|ferienwohnung|ferienzimmer|vermiet|inserier"),
+                ("strike", r"gewerkschaft|streik"), ("build", r"\bbau(?:t|te|ten|en)\b|\berricht\w+"))
+SIM_REAL_RE = r"smart ?home|\bhandy|küche|kaffeemaschine|\bstecker|sicherung|\bbalkon|wecker|sperrbildschirm|wlan"
+COFFEE_RE = r"kaffeemaschine|kaffeeautomat|kaffeevollautomat|espressomaschine"
+COFFEE_SAY_RE = r"mein|sagt|antwort|verlang|forder|weiger|verweiger|streik|droh|schimpf|erklär|behaupt|rief|ruft|brumm|zisch|protestier|kündig"
+PLUG_RE = r"(?:zog|ziehe|ziehst|zieht|reiße|reißt|riss|rupf\w+)\b[^.!?]{0,40}\b(?:netz)?stecker|(?:netz)?stecker\b[^.!?]{0,30}\b(?:gezogen|herausgerissen|rausgerissen|rausgezogen)"
+
+
+def sim_story(scenes, topic=""):
+    texts = [str(sc.get("text") or "").lower() for sc in scenes if isinstance(sc, dict)]
+    if game_story(scenes, topic):
+        return False
+    n = sum(1 for x in texts if re.search(SIM_TOPIC_RE, x))
+    return n >= 2 or (n >= 1 and bool(re.search(SIM_TOPIC_RE, topic_head(topic).lower())))
+
+
+def _sim_story(scenes, topic="", main_id="du"):
+    """Regie für Geschichten über eine Aufbau-Simulation (siehe oben). Jedes Bild der Spielwelt höchstens einmal, höchstens drei hintereinander."""
+    if not sim_story(scenes, topic):
+        return
+    used, run = set(), 0
+    for i, sc in enumerate(scenes):
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        g_old = graphics.clean(sc.get("graphic")) if sc.get("shot") == "graphic" else None
+        keep_g = bool(g_old) and not (g_old.get("type") == "chart" and not g_old.get("value")) and g_old.get("type") != "game"
+        step = next((k for k, pat in SIM_STEP_RES if re.search(pat, low)), "")
+        if step and (step in used or not re.search(SIM_WHO_RE, low) or (re.search(SIM_REAL_RE, low) and step in ("strike", "build"))):
+            step = ""
+        if not step and i == 0 and "chaos" not in used and not keep_g:
+            step = "chaos"                                # Einstieg: die Welt, in der nichts nach Plan läuft – Streik, Rohbau und Außerirdische auf einmal
+        if step and not keep_g and run < 3:
+            ov = sc.get("overlay") if isinstance(sc.get("overlay"), dict) else {}
+            g = {"type": "game", "sub": "sim", "label": step}
+            ot = str(ov.get("type") or "")
+            val = str(ov.get("text") or "") if ot == "note" else (f"{ov.get('value')} {ov.get('unit') or ''}" if ot == "counter" and ov.get("value") is not None else "")
+            val = " ".join(val.upper().split())
+            if val and len(val) <= 22 and not unspoken_figures({"type": "number", "value": val}, sc.get("text")):
+                g["value"] = val                          # die Forderung („600 EURO / MONAT“) steht als Schild über dem Streik
+            elif ot in ("card", "tag") and 0 < len(str(ov.get("text") or "").strip()) <= 22 and step != "menu" and not numbered_label_wrong(ov, sc.get("text")):
+                g["kicker"] = str(ov.get("text")).strip()
+            sc.update(shot="graphic", graphic=g, overlay=None, crowd="", float="")
+            used.add(step)
+            run += 1
+            continue
+        if keep_g:
+            run += 1
+            continue
+        run = 0
+        if sc.get("shot") == "graphic" and not keep_g:    # Kurve ohne Wert zu einem Satz ohne eigenes Spielbild: die Spielerin am Rechner
+            sc["shot"], sc["graphic"] = "", None
+        if re.search(SIM_REAL_RE, low) or not re.search(SIM_TOPIC_RE + r"|\bspiel\b|installier|\bmenü|lösch", low):
+            continue
+        if isinstance(backdrop(sc), dict) or places.resolve(backdrop(sc)) not in ("livingroom", "office", "bedroom"):
+            continue
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict) and not a.get("kind")][:1]
+        if not acts:
+            acts = [{"id": main_id, "action": "shocked", "emotion": "surprised", "emote": "", "speaks": False}]
+        if acts[0].get("action") in ("fall", "float", "walk", "run", "swim", "sit", "lie"):
+            acts[0]["action"] = "point"
+        acts[0] = dict(acts[0], pos="right")
+        acts[0].pop("to", None)
+        sc.update(place="livingroom", backdrop=None, crowd="", float="", actors=acts, props=[{"type": "computer", "pos": 300}])
+        if sc.get("shot") in ("insert", "event"):
+            sc["shot"] = ""
+
+
+def _coffee_talk(scenes, main_id="du"):
+    """Nennt der Satz die Kaffeemaschine und tut oder sagt sie etwas (oder fragt der Satz, wer sie steuert), steht sie als Figur mit Gesicht neben dem
+    Menschen in der Küche – nicht bloß eine Tasse in der Hand. Der Folgesatz „Das Gerät meinte nur …“ bleibt bei ihr."""
+    last = None
+    for i, sc in enumerate(scenes):
+        if not isinstance(sc, dict) or str(sc.get("shot") or "") in ("graphic", "mirror"):
+            continue
+        low = str(sc.get("text") or "").lower()
+        named = bool(re.search(COFFEE_RE, low)) and not denied(COFFEE_RE, low)
+        follow = last is not None and i - last == 1 and bool(re.search(r"\b(?:das|dem|dieses) (?:gerät|ding|teil)\b|\bdie maschine\b|^(?:und |aber |doch )?sie (?:" + COFFEE_SAY_RE + r")", low))
+        says = bool(re.search(r"\b(?:" + COFFEE_SAY_RE + r")", low))
+        if not (named and (says or re.search(r"steuer|von selbst|von allein|plötzlich|eigenleben|übern[ia]mm|hack", low))) and not follow:
+            continue
+        last = i
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        human = next((a for a in acts if not a.get("kind")), None) or {"id": main_id, "action": "shocked", "emotion": "surprised", "emote": "?", "say": "", "hold": ""}
+        human.update(pos=330, facing="right", hold="")
+        human.pop("to", None)
+        if str(human.get("action") or "").lower() in ("walk", "run", "sit", "lie", "sleep"):
+            human["action"] = "shocked"
+        mad = bool(re.search(r"kein\w* kaffee|weiger|verweiger|streik|droh|forder|verlang|ohne\b", low))
+        talk = says or follow
+        if talk:
+            human["speaks"] = False
+        cm = {"id": "_kaffeemaschine", "kind": "coffeemaker", "action": "point" if talk else "idle", "emotion": "angry" if mad else "", "emote": "", "say": "", "hold": "",
+              "speaks": talk, "pos": 770, "facing": "left"}
+        sc["actors"] = [human, cm]
+        sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q).replace("lib_", "") not in ("kaffeetasse", "cup", "tasse", "kaffeebohne", "kaffeemaschine")]
+        if str(sc.get("shot") or "") in ("close", "insert", "event"):
+            sc["shot"] = ""
+        sc["_no_cut"] = True
+        if isinstance(backdrop(sc), dict) or places.resolve(backdrop(sc)) != "kitchen":
+            sc["place"] = "kitchen"
+            sc.pop("backdrop", None)
+
+
+def _balcony(scenes):
+    """Ort „balcony“ aus dem Drehbuch gilt auch, wenn daneben eine Baukasten-Landschaft steht (Video 261: Straße vor Hochhäusern statt Balkon)."""
+    for sc in scenes:
+        if isinstance(sc, dict) and isinstance(sc.get("backdrop"), dict) and places.resolve(str(sc.get("place") or "")) == "balcony":
+            sc.pop("backdrop", None)
+            sc["crowd"] = ""
+
+
+def _plug_pull(scenes):
+    """„Also zog ich den Netzstecker“: die Figur hält den gezogenen Stecker in der Hand (Video 261: er schwebte neben dem Sofa in der Luft)."""
+    for sc in scenes:
+        if not isinstance(sc, dict) or str(sc.get("shot") or "") in ("graphic", "mirror", "insert") or not re.search(PLUG_RE, str(sc.get("text") or "").lower()):
+            continue
+        key = "lib_stecker" if extras.held_key("lib_stecker") else "stecker" if extras.held_key("stecker") else ""
+        human = next((a for a in (sc.get("actors") or []) if isinstance(a, dict) and not a.get("kind")), None)
+        if not key or human is None:
+            continue
+        human.update(hold=key, action="point", emote="")
+        human.pop("to", None)
+        if str(human.get("pos") or "").startswith("off"):
+            human["pos"] = "center"
+        sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q).replace("lib_", "") not in ("stecker", "netzstecker", "kabel")]
+        if str(sc.get("shot") or "") == "event":
             sc["shot"] = ""
 
 
@@ -7407,6 +7573,7 @@ HINTS = [
     (r"esszimmer|esstisch|festtafel|familientisch|weihnachtsessen|festessen|festtagsessen|am (?:gedeckten |festlich gedeckten |langen )?(?:ess|fest|familien)?tisch\b", "diningroom"),
     (r"\bflur\b|korridor|(?:im|durch den|auf dem|über den|den) gang\b|treppenhaus|hotel|vor der tür|an der tür|türklinke|klopft|zimmernummer", "hallway"),
     (r"dachboden|(?<![a-zäöüß])speicher\b", "attic"),
+    (r"(?:auf|vom|aufm) (?:de[mn] |meine[mn] |deine[mn] |unsere[mn] |eine[mn] )?(?:\w+ )?balkon\b", "balcony"),
     (r"\bbett\b|schlafzimmer|wachst auf|aufwach|einschlaf|schläfst|decke über|schlafen (zu )?(lassen|gehen|legen)|weckt (er |es |sie |das )?(dich|mich)|(dich|mich) (auf)?weck", "bedroom"),
     (r"(?<![a-zäöüß])spiegel(?!bild| (?:im|in|des|der|an|steigt|sinkt|fällt))|badezimmerspiegel|waschbecken", "bathroom"),
     (r"\bkeller|kellertreppe|bunker", "basement"),
@@ -7600,7 +7767,7 @@ TEXT_PROPS = [(r"friseurschere|haarschere|\bscheren?\b(?! (?:zwischen|geht|öffn
 MAP_HINTS = ((r"ganz deutschland|in deutschland|deutschlandweit|bundesweit|bundesländer|jeder deutsche|alle deutschen", "germany"),
              (r"weltweit|auf der ganzen welt|alle länder|rund um den globus|weltbevölkerung|alle kontinente|die ganze erde|die ganze welt", "worldmap"))
 # Tiere neben Menschen: Größe im Verhältnis zur Figur (1.0 = menschengroß). „Riesen…“-Themen heben das auf (giant).
-CREATURE_SIZE = {"cheetah": 1.0, "eagle": 0.8, "flea": 0.4, "shrimp": 0.5, "mantis": 0.5, "jelly": 0.6, "axolotl": 0.5, "tardigrade": 0.5, "brain": 1.6, "spider": 0.38, "cat": 0.42, "dog": 0.55, "bird": 0.45, "bee": 0.45, "wasp": 0.45, "diver": 1.1, "dolphin": 1.0, "cow": 0.9, "pig": 0.6, "chimp": 0.75, "mosquito": 0.45, "fly": 0.45, "lion": 1.15, "whale": 1.4, "chimera": 1.05, "frog": 0.34, "woodfrog": 0.34, "platypus": 0.55, "puffer": 0.6, "angler": 0.9, "wecker": 0.72, "vacuum": 1.1, "sabertooth": 1.1, "badger": 0.6, "cobra": 0.7, "snake": 0.6}
+CREATURE_SIZE = {"cheetah": 1.0, "eagle": 0.8, "flea": 0.4, "shrimp": 0.5, "mantis": 0.5, "jelly": 0.6, "axolotl": 0.5, "tardigrade": 0.5, "brain": 1.6, "spider": 0.38, "cat": 0.42, "dog": 0.55, "bird": 0.45, "bee": 0.45, "wasp": 0.45, "diver": 1.1, "dolphin": 1.0, "cow": 0.9, "pig": 0.6, "chimp": 0.75, "mosquito": 0.45, "fly": 0.45, "lion": 1.15, "whale": 1.4, "chimera": 1.05, "frog": 0.34, "woodfrog": 0.34, "platypus": 0.55, "puffer": 0.6, "angler": 0.9, "wecker": 0.72, "coffeemaker": 0.95, "vacuum": 1.1, "sabertooth": 1.1, "badger": 0.6, "cobra": 0.7, "snake": 0.6}
 GIANT_RE = r"riesen|riesig|gigant|monströs|so groß wie|meterhoh|haushoh|mutier"
 # Nur hier laufen Passanten durchs Bild – auf dem Feld, im Wald, im Keller ist niemand unterwegs
 CROWD_PLACES = ("headquarters", "street", "park", "village", "beach", "icesea", "harbor", "gasstation", "station", "transit", "supermarket", "supermarket_empty", "hospital", "office",

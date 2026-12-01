@@ -2479,6 +2479,42 @@ def worldmap(night):
     return p.im
 
 
+def balcony(night):
+    """Balkon (Prüfung 1.12.2026, Video 261 „Ich wohne mittlerweile auf dem Balkon“): Hauswand mit Balkontür links, Geländer, dahinter die Dächer der Stadt."""
+    p = P(night)
+    p.sky()
+    rnd = random.Random(11)
+    x = 180
+    while x < W:                                                                  # Häuser gegenüber, weit weg
+        w, h = rnd.randint(150, 240), rnd.randint(200, 430)
+        col = ((206, 170, 150), (170, 186, 214), (214, 200, 160), (180, 200, 184))[rnd.randint(0, 3)]
+        p.rect((x, GROUND - 190 - h, x + w, GROUND - 100), col, o=5)
+        for wy in range(GROUND - 190 - h + 36, GROUND - 230, 84):
+            for wx in range(x + 24, x + w - 44, 62):
+                lit = night and not p.dark and rnd.random() < 0.5
+                p.rect((wx, wy, wx + 34, wy + 46), (255, 226, 120) if lit else (120, 160, 206), r=3, o=4, glow=lit)
+        x += w
+    p.rect((-10, 240, 250, GROUND - 40), (232, 214, 190))                          # Hauswand mit Balkontür
+    p.rect((30, 600, 222, GROUND - 40), (250, 250, 246), r=6)
+    lit = night and not p.dark
+    p.rect((50, 624, 202, GROUND - 150), (255, 226, 140) if lit else (150, 200, 240), r=4, o=5, glow=lit)
+    p.rect((50, GROUND - 130, 202, GROUND - 60), (236, 232, 222), r=4, o=5)
+    p.oval((176, GROUND - 330, 198, GROUND - 308), (120, 126, 140), o=4)
+    p.rect((-10, GROUND - 40, W + 10, H), (186, 176, 168), o=0)                     # Boden: Fliesen
+    for yy in range(GROUND + 40, H, 130):
+        p.d.line((0, yy, W, yy), fill=p.c((160, 150, 142)), width=5)
+    for xx in range(-200, W + 400, 180):
+        p.d.line((xx, GROUND - 40, xx + (xx - 540) * 0.5, H), fill=p.c((160, 150, 142)), width=5)
+    for xx in range(270, W + 10, 74):                                             # Geländer: Stäbe und Handlauf
+        p.rect((xx - 7, GROUND - 300, xx + 7, GROUND - 40), (70, 74, 88), r=3, o=4)
+    p.rect((240, GROUND - 322, W + 10, GROUND - 292), (56, 60, 74), r=8)
+    p.rect((240, GROUND - 62, W + 10, GROUND - 34), (56, 60, 74), r=6)
+    p.plant(980, GROUND - 14, 0.9)
+    if lit:
+        p.lamp_glow(126, 820, 380)
+    return p.vignette()
+
+
 def hallway(night):
     """Flur mit Türen (Hotel, Wohnhaus, Schule): Türen in echter Größe, Wandlampen, Läufer in Perspektive."""
     p = P(night)
@@ -2889,9 +2925,9 @@ PLACES = {"bedroom": bedroom, "livingroom": livingroom, "street": street, "basem
           "mountain": mountain, "hospital": hospital, "cave": cave, "supermarket": supermarket,
           "supermarket_empty": supermarket_empty, "bathroom": bathroom, "station": station, "restaurant": restaurant, "germany": germany, "worldmap": worldmap, "hallway": hallway, "attic": attic,
           "serverroom": serverroom, "cinema": cinema, "diningroom": diningroom, "highsky": highsky, "garage": garage, "transit": transit, "chapel": chapel, "tattoostudio": tattoostudio, "nailstudio": nailstudio, "barbershop": barbershop, "hairsalon": hairsalon,
-          "controlroom": controlroom, "throneroom": throneroom, "royalmuseum": royalmuseum, "cockpit": cockpit}
+          "controlroom": controlroom, "throneroom": throneroom, "royalmuseum": royalmuseum, "cockpit": cockpit, "balcony": balcony}
 OUTDOOR = tuple(OUTDOOR_SPECS) + ("custom",)
-ALIASES = {"thronsaal": "throneroom", "thron": "throneroom", "palast": "throneroom", "königshof": "throneroom", "throne room": "throneroom", "throne_room": "throneroom",
+ALIASES = {"balkon": "balcony", "balkone": "balcony", "dachterrasse": "balcony", "loggia": "balcony", "thronsaal": "throneroom", "thron": "throneroom", "palast": "throneroom", "königshof": "throneroom", "throne room": "throneroom", "throne_room": "throneroom",
            "museum": "royalmuseum", "vitrine": "royalmuseum", "kabinett": "royalmuseum", "schatzkammer": "royalmuseum", "kunstkammer": "royalmuseum",
            "altstadt": "oldtown", "old town": "oldtown", "old_town": "oldtown", "gasse": "oldtown", "marktplatz": "oldtown", "fachwerk": "oldtown",
            "savanne": "savannah", "steppe": "savannah", "savanna": "savannah", "serengeti": "savannah", "asphalt": "street", "werkstatt": "garage", "autowerkstatt": "garage", "kfz-werkstatt": "garage", "workshop": "garage",
