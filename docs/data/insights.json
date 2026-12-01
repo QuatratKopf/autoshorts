@@ -1,5 +1,5 @@
 {
- "updated": 1796144271.397358,
+ "updated": 1796146075.8915093,
  "enough": true,
  "counted": 60,
  "total": 62,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 7,
-   "avg_views": 1991,
+   "avg_views": 1990,
    "avg_likes": 44.6,
    "like_rate": 2.24,
-   "avg_score": 2684
+   "avg_score": 2683
   },
   {
    "slug": "liebe",
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 10,
-   "avg_views": 1517,
+   "avg_views": 1520,
    "avg_likes": 41.8,
-   "like_rate": 2.76,
-   "avg_score": 2162
+   "like_rate": 2.75,
+   "avg_score": 2165
   },
   {
    "slug": "storys",
@@ -60,22 +60,22 @@
    "avg_score": 1951
   },
   {
-   "slug": "tiere",
-   "name": "🐾 Tierwelt",
-   "n": 5,
-   "avg_views": 1239,
-   "avg_likes": 31.8,
-   "like_rate": 2.57,
-   "avg_score": 1736
-  },
-  {
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 4,
-   "avg_views": 1297,
-   "avg_likes": 27.8,
-   "like_rate": 2.14,
-   "avg_score": 1728
+   "avg_views": 1308,
+   "avg_likes": 28.2,
+   "like_rate": 2.16,
+   "avg_score": 1746
+  },
+  {
+   "slug": "tiere",
+   "name": "🐾 Tierwelt",
+   "n": 5,
+   "avg_views": 1238,
+   "avg_likes": 31.8,
+   "like_rate": 2.57,
+   "avg_score": 1735
   },
   {
    "slug": "motivation",
@@ -99,10 +99,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 3,
-   "avg_views": 784,
+   "avg_views": 787,
    "avg_likes": 22.7,
-   "like_rate": 2.89,
-   "avg_score": 1144
+   "like_rate": 2.88,
+   "avg_score": 1147
   },
   {
    "slug": "nachricht",
@@ -119,15 +119,15 @@
   "grusel": 0.57,
   "tiere": 0.87,
   "whatif": 1.15,
-  "comedy": 1.35,
+  "comedy": 1.34,
   "vergleich": 0.87,
   "motivation": 0.84,
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1991 Aufrufe, 2.24 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1990 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2041 zu 1340 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2043 zu 1340 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -140,9 +140,9 @@
   "unbekannte",
   "nummer",
   "jede",
+  "eines",
   "klassikers",
-  "scheibe",
-  "eines"
+  "scheibe"
  ],
  "top": [
   {
