@@ -1,899 +1,4 @@
 {
- "2026-11-30 18:00": {
-  "category": "fakten",
-  "topic": "Das furchtloseste Tier der Welt: Warum der Honigdachs selbst Königskobras zum Frühstück frisst",
-  "trend": null,
-  "script": {
-   "title": "Der Honigdachs: Warum das furchtloseste Tier der Welt unsterblich wirkt",
-   "description": "Dieses Tier legt sich mit Löwen an und frisst Giftschlangen!\nErfahre, warum der Honigdachs schmerzfrei ist und Schlangengift einfach verschläft.\nWürdest du dich trauen, gegen einen Honigdachs zu kämpfen?",
-   "hashtags": [
-    "#shorts",
-    "#tierfakten",
-    "#honigdachs",
-    "#wissen",
-    "#viral",
-    "#biologie",
-    "#fyp"
-   ],
-   "tags": [
-    "honigdachs",
-    "tierfakten",
-    "furchtloseste tier",
-    "königskobra",
-    "dachs gegen löwe",
-    "giftimmun",
-    "tierwelt",
-    "spannende fakten"
-   ],
-   "thumbnail": {
-    "image": "Close-up cartoon shot of a fearless honey badger roaring fiercely right into the camera, holding a venomous snake in its mouth, savannah background, dramatic lighting",
-    "text": "ABSOLUT UNSTERBLICH?"
-   },
-   "wishes": [
-    "spritze"
-   ],
-   "toon": true,
-   "cast": {
-    "dachs": {
-     "kind": "chimp"
-    },
-    "kobra": {
-     "kind": "spider"
-    },
-    "loewe": {
-     "kind": "lion"
-    },
-    "du": {
-     "shirt": "grün",
-     "hat": "",
-     "hair": "curly",
-     "gender": "w",
-     "hair_color": "braun",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Das furchtloseste Tier der Welt legt sich mit Ganoven der Wildnis an",
-     "text": "Ein einziges Tier frisst tödliche Königskobras wie einen kleinen Snack.",
-     "image": "A small fierce honey badger stands central in the savannah, looking super confident.",
-     "who": [
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": [
-       "trees"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "dachs",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Tier-Superkräfte"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "TOP 3 SUPERKRÄFTE"
-     },
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Versprechen auf die gefährlichste Eigenschaft",
-     "text": "Und die letzte Eigenschaft lässt ein Tier sogar Schlangengift einfach verschlafen.",
-     "image": "The honey badger is sleeping peacefully while a poisonous snake bites near it.",
-     "who": [
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": [
-       "trees"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "dachs",
-       "action": "sleep",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Schlangengift"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Honigdachs taucht auf",
-     "text": "Die Rede ist vom Honigdachs, dem laut Guinness-Buch offiziell furchtlosesten Tier der Welt.",
-     "image": "The honey badger strikes a heroic pose in the foreground.",
-     "who": [
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": [
-       "trees"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "dachs",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "furchtlosesten"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "REKORD-TIER",
-      "color": "green"
-     },
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Erster Fakt: Die extrem dicke Haut",
-     "text": "Erstens ist seine Haut fast einen Zentimeter dick und extrem gummiartig elastisch.",
-     "image": "Close-up of thick skin protective shield graphic on the honey badger.",
-     "who": [
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "dachs",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "einen Zentimeter"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "HAUTDICKE",
-      "value": 1,
-      "unit": "ZENTIMETER",
-      "sub": "EXTREM ELASTISCH"
-     },
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Raubkatze beißt hinein, aber ohne Wirkung",
-     "text": "Sogar die scharfen Zähne eines ausgewachsenen Löwen können sie kaum durchdringen.",
-     "image": "A lion trying to bite the honey badger, but its skin stretches harmlessly.",
-     "who": [
-      "loewe",
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": [
-       "trees"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "loewe",
-       "action": "talk",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "right",
-       "speaks": false
-      },
-      {
-       "id": "dachs",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "left",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Löwen"
-     ],
-     "overlay": null,
-     "who_desc": "; ",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Dachs dreht sich im eigenen Fell um",
-     "text": "Wird er festgehalten, dreht er sich in seiner Haut um – aber wie übersteht er Gift?",
-     "image": "The honey badger turns around inside its loose skin to face the lion.",
-     "who": [
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": [
-       "trees"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "dachs",
-       "action": "run",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "pan_left",
-     "sfx": "whoosh",
-     "highlight": [
-      "beißt zurück"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "360 GRAD DREHUNG"
-     },
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Rehook zum Thema Gift",
-     "text": "Aber wie überlebt dieser kleine Kerl den tödlichsten Schlangenbiss der Welt?",
-     "image": "A poisonous snake stands tall in front of the badger.",
-     "who": [
-      "kobra",
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "kobra",
-       "action": "talk",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "right",
-       "speaks": false
-      },
-      {
-       "id": "dachs",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Schlangenbiss"
-     ],
-     "overlay": null,
-     "who_desc": "; ",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Zweite Superkraft: Speiseplan",
-     "text": "Nummer zwei: Er jagt gezielt Königskobras und Puffottern zum Mittagessen.",
-     "image": "The honey badger eats a cobra like a snack stick.",
-     "who": [
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "dachs",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Königskobras"
-     ],
-     "overlay": {
-      "type": "checklist",
-      "title": "SPEISEKARTE",
-      "items": [
-       [
-        "Königskobra",
-        true
-       ],
-       [
-        "Puffotter",
-        true
-       ],
-       [
-        "Skorpion",
-        true
-       ]
-      ]
-     },
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Finte: Gift tödet Menschen sofort",
-     "text": "Du denkst, das Gift tötet ihn in wenigen Sekunden.",
-     "image": "A human character faints dramaticaly next to a snake sign.",
-     "who": [
-      "du"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "fall",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "scary",
-     "shot": "wide",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "tötet ihn"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Auflösung der Finte: Gift wirkt bei ihm anders",
-     "text": "Falsch: Ein Biss reicht aus, um vierzig Menschen zu töten, aber der Dachs reagiert anders.",
-     "image": "Graphic displaying comparison of 40 humans vs 1 badger.",
-     "who": [],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "vierzig Menschen"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zur Dosis des Giftes",
-     "text": "Er wird zwar gebissen und bricht nach dem Kampf ohnmächtig zusammen.",
-     "image": "The badger falls down unconscious on the dry ground.",
-     "who": [
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "dachs",
-       "action": "fall",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "ohnmächtig"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "GIFT-SCHOCK"
-     },
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Peak des Videos: Er schläft es aus",
-     "text": "Er schläft die Vergiftung aber für zwei Stunden starr wie tot einfach aus.",
-     "image": "Digital timer counting down 2 hours over sleeping badger.",
-     "who": [
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "dachs",
-       "action": "sleep",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "zwei Stunden"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "NICKERCHEN",
-      "text": "2 Stunden Gift-Schlaf"
-     },
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Er steht wieder auf und frisst weiter",
-     "text": "Danach steht er auf, wischt sich das Maul ab und frisst die Schlange fertig.",
-     "image": "The badger wakes up happy and eats the rest of the snake.",
-     "who": [
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "dachs",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "frisst die Schlange"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Wissenschaftlicher Grund: Rezeptoren",
-     "text": "Sein Körper hat mutierte Rezeptoren, an denen Nervengifte schlichtweg abprallen.",
-     "image": "Biological cell graphic showing poison bouncing off receptor.",
-     "who": [],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "mutierte Rezeptoren"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GIFT-IMMUN",
-      "color": "green"
-     },
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Dritte Superkraft: Absoluter Wahnsinn",
-     "text": "Drittens besitzt der Honigdachs keinerlei Angstgefühl im Gehirn.",
-     "image": "Human figure pointing at a brain symbol on screen.",
-     "who": [
-      "du"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "keinerlei Angstgefühl"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Dachs vertreibt sechs Löwen",
-     "text": "Ein einziger Dachs vertreibt regelmäßig bis zu sechs ausgewachsene Löwen von ihrer Beute.",
-     "image": "One honey badger scaring away a group of six lions.",
-     "who": [
-      "dachs",
-      "loewe"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": [
-       "trees"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "dachs",
-       "action": "run",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "loewe",
-       "action": "run",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "pan_right",
-     "sfx": "whoosh",
-     "highlight": [
-      "sechs ausgewachsene Löwen"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "VERJAGTE LÖWEN",
-      "value": 6
-     },
-     "who_desc": "; ",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Er greift sogar Autos an",
-     "text": "Er greift selbst vorbeifahrende Autos an, wenn sie ihm im Weg stehen.",
-     "image": "Honey badger charging angrily towards a car tire.",
-     "who": [
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "road",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car"
-     ],
-     "actors": [
-      {
-       "id": "dachs",
-       "action": "run",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "shot": "wide",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "vorbeifahrende Autos"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das lag an der extremen Natur des Dachses",
-     "text": "Das war für die Evolution offenbar eine extrem erfolgreiche Strategie.",
-     "image": "The badger sits proudly like a boss.",
-     "who": [
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "dachs",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "erfolgreiche Strategie"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Perfekter Loop zurück zum Anfang",
-     "text": "Und genau deshalb existieren auf diesem Planeten wunderbare Dinge.",
-     "image": "The honey badger winks at the camera, seamlessly leading back to scene one.",
-     "who": [
-      "dachs"
-     ],
-     "place": "savanne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": [
-       "trees"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "dachs",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "wunderbare Dinge"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "savannah",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "königskobra"
-  ],
-  "title": "Der Honigdachs: Warum das furchtloseste Tier der Welt unsterblich wirkt",
-  "created": 1796034006.5758493
- },
  "2026-11-30 21:00": {
   "category": "vergleich",
   "topic": "Fahrlehrer gegen Pilot – wer verdient mehr?",
@@ -3291,5 +2396,612 @@
   ],
   "title": "Disziplin ist die einzige Form von echter Selbstliebe",
   "created": 1796120725.989468
+ },
+ "2026-12-01 21:00": {
+  "category": "whatif",
+  "topic": "Was wäre, wenn Tiere riesenhaft nach oben wachsen würden?",
+  "trend": null,
+  "script": {
+   "title": "Was wäre, wenn Tiere gigantisch groß würden?",
+   "description": "Was passiert, wenn die Natur plötzlich komplett eskaliert?\nWir spielen durch, was gigantische Tiere für die Menschheit bedeuten.\nWürdest du das überleben oder sofort rennen?",
+   "hashtags": [
+    "#shorts",
+    "#fyp",
+    "#viral",
+    "#tiere",
+    "#wissenschaft",
+    "#whatif",
+    "#experiment"
+   ],
+   "tags": [
+    "tiere",
+    "was waere wenn",
+    "biologie",
+    "riesen",
+    "giganten",
+    "evolution",
+    "natur",
+    "wissenschaft",
+    "fakten"
+   ],
+   "thumbnail": {
+    "place": "city",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "eagle"
+    ],
+    "weather": "",
+    "image": "Close-up of a giant cartoon bear towering over a tiny modern city, shocked expression, bold simple composition, strong contrast, empty space in the upper third for text",
+    "text": "TIERE WERDEN RIESIG"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grün",
+     "hair": "bob",
+     "hair_color": "braun",
+     "gender": "w",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Alle Tiere auf der Erde wachsen plötzlich gigantisch nach oben.",
+     "image": "A tiny human looking up in utter shock as a giant cat looms large over the city street",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "Tiere",
+      "wachsen"
+     ],
+     "hud": "",
+     "overlay": {
+      "type": "tag",
+      "text": "GIGANTEN"
+     },
+     "see": "Alle Tiere auf der Erde wachsen plötzlich gigantisch nach oben in der Stadt.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "panic",
+     "backdrop": {
+      "sky": "day",
+      "ground": "road",
+      "elements": [
+       "street"
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "A modern city street with tall buildings and paved road under a clear blue sky",
+     "status": ""
+    },
+    {
+     "text": "Schon nach zehn Sekunden zeigen sich die ersten tödlichen physikalischen Probleme.",
+     "image": "An empty city street with a huge shadow falling across the ground from above",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "zehn Sekunden",
+      "physikalischen Probleme"
+     ],
+     "hud": "10 SEKUNDEN",
+     "overlay": null,
+     "see": "Schon nach zehn Sekunden zeigen sich physikalische Probleme am Boden.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "crowd": "worried",
+     "who_desc": "",
+     "place_desc": "A modern city street with tall buildings and paved road under a clear blue sky",
+     "status": ""
+    },
+    {
+     "text": "Aufgrund ihrer neuen Masse brechen Insekten sofort unter ihrem eigenen Gewicht zusammen.",
+     "image": "A giant beetle struggling to move its huge legs on the asphalt road",
+     "who": [],
+     "place": "fields",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Insekten",
+      "Gewicht"
+     ],
+     "hud": "",
+     "overlay": {
+      "type": "bar",
+      "label": "MASSE",
+      "value": 100
+     },
+     "see": "Insekten brechen unter ihrem eigenen Gewicht zusammen.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Aber auch Tiere mit starkem Skelett würden unter ihrer neuen Masse leiden.",
+     "image": "A giant elephant standing tall on the main road while cars stop in panic",
+     "who": [],
+     "place": "forest",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Skelett",
+      "überleben"
+     ],
+     "hud": "",
+     "overlay": null,
+     "see": "Tiere mit starkem Skelett leiden unter ihrer neuen Masse.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Nach einer Stunde haben Vögel die Kontrolle über den gesamten Luftraum übernommen.",
+     "image": "Huge birds with massive wingspan casting shadows over the skyscrapers",
+     "who": [],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Vögel",
+      "Luftraum"
+     ],
+     "hud": "1 STUNDE",
+     "overlay": {
+      "type": "card",
+      "text": "LUFTMEER"
+     },
+     "see": "Vögel haben die Kontrolle über den Luftraum übernommen.",
+     "time": "day",
+     "weather": "wind",
+     "props": [
+      "eagle"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "crowd": "panic",
+     "who_desc": "",
+     "place_desc": "A modern city street with tall buildings and paved road under a clear blue sky",
+     "status": ""
+    },
+    {
+     "text": "Ein gewöhnlicher Adler misst jetzt plötzlich zwanzig Meter von Flügelspitze zu Flügelspitze.",
+     "image": "A giant eagle flying low over buildings with powerful wingbeats",
+     "who": [],
+     "place": "park",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Adler",
+      "zwanzig Meter"
+     ],
+     "hud": "",
+     "overlay": {
+      "type": "tag",
+      "text": "20 METER"
+     },
+     "see": "Ein gewöhnlicher Adler misst jetzt zwanzig Meter.",
+     "time": "day",
+     "props": [
+      "eagle"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "trees"
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Nach einem Tag reicht der normale Sauerstoffgehalt der Atmosphäre nicht mehr aus.",
+     "image": "A person gasping for breath on the sidewalk while massive animals breathe heavily",
+     "who": [
+      "du"
+     ],
+     "place": "mountain",
+     "camera": "shake",
+     "sfx": "tick",
+     "highlight": [
+      "einem Tag",
+      "Sauerstoffgehalt"
+     ],
+     "hud": "TAG 1",
+     "overlay": {
+      "type": "thermo",
+      "value": 18
+     },
+     "see": "Der normale Sauerstoffgehalt der Atmosphäre reicht nicht mehr aus.",
+     "time": "day",
+     "weather": "storm",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Die gigantischen Lungen dieser Tiere verbrauchen rasant jede verfügbare Luft.",
+     "image": "A massive wolf howling with an enormous chest expanding in the city",
+     "who": [],
+     "place": "forest",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Lungen",
+      "verbrauchen"
+     ],
+     "hud": "",
+     "overlay": null,
+     "see": "Die gigantischen Lungen dieser Tiere verbrauchen jede verfügbare Luft.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Nach einer Woche bricht das weltweite Nahrungssystem komplett zusammen.",
+     "image": "An empty supermarket with torn shelves and panic signs everywhere",
+     "who": [],
+     "place": "supermarket_empty",
+     "camera": "pan_left",
+     "sfx": "boom",
+     "highlight": [
+      "Woche",
+      "Nahrungssystem"
+     ],
+     "hud": "TAG 7",
+     "overlay": {
+      "type": "counter",
+      "label": "VORRAT",
+      "value": 0,
+      "unit": "TAGE",
+      "sub": "LEER"
+     },
+     "see": "Das weltweite Nahrungssystem bricht komplett zusammen.",
+     "time": "day",
+     "props": [
+      "shelf"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "sad",
+     "crowd": "sad",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Eine einzige hungrige Katze frisst nun einen ganzen Kleinwagen als Snack.",
+     "image": "A huge cat playfully batting a car as if it were a tiny toy",
+     "who": [],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Katze",
+      "Kleinwagen"
+     ],
+     "hud": "",
+     "overlay": {
+      "type": "card",
+      "text": "HUNGRIG"
+     },
+     "see": "Eine hungrige Katze frisst nun einen ganzen Kleinwagen.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "crowd": "panic",
+     "backdrop": {
+      "sky": "day",
+      "ground": "road",
+      "elements": [
+       "street"
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "A modern city street with tall buildings and paved road under a clear blue sky",
+     "status": ""
+    },
+    {
+     "text": "Nach einem Monat wandern riesige Rudel durch die verlassenen Straßen der Städte.",
+     "image": "Massive wild animals walking proudly down the empty highway between skyscrapers",
+     "who": [],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Monat",
+      "Rudel"
+     ],
+     "hud": "MONAT 1",
+     "overlay": null,
+     "see": "Riesige Rudel wandern durch die verlassenen Straßen der Städte.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "A modern city street with tall buildings and paved road under a clear blue sky",
+     "status": ""
+    },
+    {
+     "text": "Der Mensch steht plötzlich nicht mehr ganz oben in der Nahrungskette.",
+     "image": "A small human hiding behind a concrete wall while a giant paw steps nearby",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Mensch",
+      "Nahrungskette"
+     ],
+     "hud": "",
+     "overlay": {
+      "type": "tag",
+      "text": "BEUTE"
+     },
+     "see": "Der Mensch steht plötzlich nicht mehr ganz oben in der Nahrungskette.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "A modern city street with tall buildings and paved road under a clear blue sky",
+     "status": ""
+    },
+    {
+     "text": "Nach einem Jahr hat sich die Natur den Planeten endgültig zurückgeholt.",
+     "image": "Overgrown buildings covered in giant vines and massive trees taking over asphalt",
+     "who": [],
+     "place": "forest",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Jahr",
+      "Natur"
+     ],
+     "hud": "JAHR 1",
+     "overlay": {
+      "type": "card",
+      "text": "NEUE ÄRA"
+     },
+     "see": "Die Natur hat sich den Planeten endgültig zurückgeholt.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Städte sind nur noch grüne Ruinen für gigantische Kreaturen.",
+     "image": "Skyscrapers wrapped in huge roots with giant birds nesting on the roofs",
+     "who": [],
+     "place": "ruins",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Städte",
+      "Ruinen"
+     ],
+     "hud": "",
+     "overlay": null,
+     "see": "Städte sind nur noch grüne Ruinen für gigantische Kreaturen.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Unsere Technik ist nutzlos gegen diese biologische Urgewalt.",
+     "image": "A broken smartphone lying on the ground while a giant shadow passes over",
+     "who": [],
+     "place": "ruins",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Technik",
+      "Urgewalt"
+     ],
+     "hud": "",
+     "overlay": {
+      "type": "tag",
+      "text": "NUTZLOS"
+     },
+     "see": "Unsere Technik ist nutzlos gegen diese biologische Urgewalt.",
+     "time": "day",
+     "props": [
+      "generator"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Nach zehn Jahren existiert unsere Zivilisation nur noch in Geschichtsbüchern.",
+     "image": "An old dusty book lying on the grass with a giant wolf resting nearby",
+     "who": [],
+     "place": "classroom",
+     "camera": "pan_left",
+     "sfx": "tick",
+     "highlight": [
+      "zehn Jahren",
+      "Zivilisation"
+     ],
+     "hud": "JAHR 10",
+     "overlay": {
+      "type": "card",
+      "text": "GESCHICHTE"
+     },
+     "see": "Unsere Zivilisation existiert nur noch in Geschichtsbüchern.",
+     "time": "day",
+     "props": [
+      "shelf"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Die Erde atmet auf und die Giganten regieren die Welt.",
+     "image": "A breathtaking landscape with enormous majestic animals roaming free under the sun",
+     "who": [],
+     "place": "mountain",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Erde",
+      "Giganten"
+     ],
+     "hud": "",
+     "overlay": null,
+     "see": "Die Erde atmet auf und die Giganten regieren die Welt.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Niemand hat diesen massiven Wandel kommen sehen.",
+     "image": "A wide view of the wild planet from above showing massive life forms everywhere",
+     "who": [],
+     "place": "worldmap",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Wandel",
+      "sehen"
+     ],
+     "hud": "",
+     "overlay": null,
+     "see": "Niemand hat diesen massiven Wandel kommen sehen.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb fängt die Evolution heute wieder ganz von vorne an.",
+     "image": "A small seed sprouting on the ground right next to a giant footprint",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Evolution",
+      "vorne an"
+     ],
+     "hud": "",
+     "overlay": {
+      "type": "tag",
+      "text": "NEU"
+     },
+     "see": "Deshalb fängt die Evolution heute wieder ganz von vorne an.",
+     "time": "day",
+     "props": [
+      "sprout"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Was wäre, wenn Tiere gigantisch groß würden?",
+  "created": 1796138607.48121
  }
 }
