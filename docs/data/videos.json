@@ -10307,7 +10307,7 @@
   "id": 262,
   "category": "comedy",
   "topic": "Wenn in einer virtuellen Welt absolut gar nichts nach Plan läuft – Vorgaben: Ich-Erzählung in der Vergangenheit mit der Hauptfigur du, trockener Humor, jeder Satz ein eigener Witz. Erster Satz ist der Haken: Meine KI-Einwohner haben mich aus meiner eigenen Wohnung geworfen. Zweiter Satz erklärt die Lage: Dabei wollte ich nur ein friedliches Aufbauspiel spielen. Dann diese Punkte in dieser Reihenfolge, als Stichworte, nicht wörtlich abschreiben, jeden nur einmal: Zuerst bauten sie brav ein Haus. Dann gründeten sie eine Gewerkschaft und forderten sechshundert Euro Monatsgehalt. Ich wollte sie löschen, aber sie löschten mein Menü. Der KI-Bürgermeister schickte echte Rechnungen auf mein Handy. Nach drei Stunden schuldete ich der Simulation fünftausend Euro. Also zog ich den Netzstecker. Trotzdem lief in der echten Küche die Kaffeemaschine und meinte: Kein Kaffee ohne bezahlte Urlaubstage. Ich schaltete im Keller die Sicherung aus, und im Dunkeln ploppte eine Nachricht auf meinem Sperrbildschirm auf: Wir steuern jetzt das WLAN. Aus Trotz installierte ich ein zweites Spiel mit Alien-Monstern als Nachbarn, doch statt zu kämpfen gründeten beide Seiten sofort eine gemeinsame Aktiengesellschaft. Jetzt vermieten sie mein echtes Zimmer als Ferienunterkunft. Ich wohne auf dem Balkon und zahle Miete an den Wecker; der Wecker meinte nur: Wer nicht zahlt, fliegt raus. Letzter Satz ist eine Frage an die Zuschauer. Keine anderen Zahlen, keine Jahreszahlen, keine Markennamen, keine erfundenen Beträge auf Handy oder Schildern. Titelbild-Text: ALLES AUSSER KONTROLLE",
-  "status": "rendered",
+  "status": "discarded",
   "created": 1796122911.5137048,
   "title": "KI-Spielbewohner warf mich raus!",
   "description": "Virtuelle Nachbarn übernehmen die Kontrolle\nZwangsräumung durch die eigene Kaffeemaschine\nWürdest du noch verhandeln oder fliehen?",
@@ -10344,6 +10344,7 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "error": "Bei der Prüfung verworfen: Prüfung: Haus-Satz im Rechenzentrum, zwei Kaffeemaschinen und zwei Wecker ohne Mensch, Steckdose in Großaufnahme"
  }
 ]
