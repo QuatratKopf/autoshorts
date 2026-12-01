@@ -1755,9 +1755,9 @@ def _g_sim(frame, g, t, dur):
         fb = _font(84)
         d.text(((x0 + x1) / 2 - d.textlength("JETZT BUCHEN", font=fb) / 2, y0 + 738), "JETZT BUCHEN", font=fb, fill=WHITE)
         for j in range(2):                                     # die Vermieter: Einwohner und Außerirdische reiben sich die Hände
-            _sim_person(d, 230 + j * 190, 1620, t, 22, _SIM_SHIRTS[j], hop=14, seed=j)
-        _sim_alien(d, 700, 1620, t, 20, 1, hop=14)
-        _sim_alien(d, 910, 1620, t, 20, 3, hop=14)
+            _sim_person(d, 230 + j * 190, 1720, t, 22, _SIM_SHIRTS[j], hop=14, seed=j)
+        _sim_alien(d, 700, 1720, t, 20, 1, hop=14)
+        _sim_alien(d, 910, 1720, t, 20, 3, hop=14)
     else:
         _sim_ground(d, t, alien_from=14 if step == "alien" else None)
         if step == "village":

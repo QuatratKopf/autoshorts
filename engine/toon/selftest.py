@@ -207,6 +207,26 @@ def _sim():
     for i_ in (1, 6, 7, 8, 13, 14):
         assert frame(sd[i_], {"du": {"shirt": "lila", "hair": "ponytail"}}, 1.2).getbbox()
     assert places.background("balcony", True).size == places.background("balcony", False).size
+    # Video 262: „Pixel-Leute“ bauen, die Figur „kaffeemaschine“/„wecker“ aus dem Drehbuch ist das Gerät selbst (nicht zwei Geräte ohne Mensch), kein KI-Kästchen, keine Steckdose in Großaufnahme
+    s2 = [{"text": "Meine KI-Einwohner warfen mich aus meiner eigenen Wohnung.", "place": "livingroom", "actors": du("shocked")},
+          {"text": "Dabei wollte ich doch nur ein ganz friedliches Aufbauspiel spielen.", "place": "livingroom", "props": [{"type": "computer"}], "actors": du("point")},
+          {"text": "Zuerst bauten meine lieben Pixel-Leute ganz brav ein kleines Haus.", "place": "serverroom", "props": [{"type": "house"}], "actors": du("walk")},
+          {"text": "Also zog ich wütend den Netzstecker aus der Steckdose an der Wand.", "place": "livingroom", "props": [{"type": "steckdose"}], "actors": du("point")},
+          {"text": "Trotzdem lief in der echten Küche plötzlich die Kaffeemaschine ganz von allein.", "place": "kitchen", "actors": [{"id": "kaffeemaschine", "action": "talk", "speaks": True}]},
+          {"text": "Die Maschine meinte streng: Kein Kaffee ohne bezahlte Urlaubstage.", "place": "kitchen", "actors": [{"id": "kaffeemaschine", "action": "talk", "speaks": True}]},
+          {"text": "Ich schaltete im Keller rasch die Hauptsicherung aus.", "place": "basement", "actors": du("run")},
+          {"text": "Ich wohne jetzt draußen auf dem Balkon und zahle Miete an meinen Wecker.", "place": "balcony", "actors": du("sit")},
+          {"text": "Der Wecker meinte eiskalt: Wer nicht zahlt, fliegt sofort raus.", "place": "balcony", "actors": [{"id": "wecker", "action": "talk", "speaks": True}]}]
+    d2 = stage.direct(s2, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(s2))], "Wenn in einer virtuellen Welt absolut gar nichts nach Plan läuft KI-Spielbewohner warf mich raus!", "comedy", "cartoon")
+    assert (d2[2].get("graphic") or {}).get("label") == "build" and d2[2].get("shot") == "graphic", f"Pixel-Leute bauen: {d2[2]}"
+    assert not any(a_.get("id") == "_thema" for s_ in d2 for a_ in s_.get("actors") or []), "kein KI-Kästchen als Ding des Themas"
+    assert d2[3].get("shot") != "insert" and not any(stage._pkey(q).endswith("steckdose") for q in d2[3].get("props") or []), f"Stecker: {d2[3]}"
+    for i_ in (4, 5):
+        k_ = [a_.get("kind") or "" for a_ in d2[i_]["actors"]]
+        assert k_.count("coffeemaker") == 1 and "" in k_ and len(k_) == 2, f"eine Kaffeemaschine und ein Mensch: {d2[i_]['actors']}"
+    for i_ in (7, 8):
+        k_ = [a_.get("kind") or ("wecker" if "wecker" in str(a_.get("id")) else "") for a_ in d2[i_]["actors"]]
+        assert k_.count("wecker") == 1 and "" in k_, f"ein Wecker und ein Mensch: {d2[i_]['actors']}"
     other = stage.direct([{"text": "Die Simulation der Forscher zeigt den Sturm über Europa.", "place": "lab", "actors": du("talk")},
                           {"text": "Sie bauten dafür ein neues Rechenzentrum.", "place": "serverroom", "actors": du("talk")}], [(0, 4), (4, 8)], "Wetter der Zukunft", "wissen", "cartoon")
     assert not any((s_.get("graphic") or {}).get("sub") == "sim" for s_ in other), "eine einzelne Simulation der Forscher ist kein Aufbauspiel"

@@ -1179,3 +1179,8 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
 - **Wecker als Nebenfigur**: `wecker_story` gilt jetzt auch bei zwei Wecker-Sätzen, wenn er in einem selbst redet („Der Wecker meinte nur …“).
 - Drehbuch-Anleitung: Ort `balcony`, Figur `coffeemaker`, Absatz zur Aufbau-Simulation (erster Satz erklärt die Lage), Handy-Mitteilung als Grafik.
 - Selbsttest-Fall `_sim`.
+- Nachbesserung nach dem ersten Neubau (Video 262): „Pixel-Leute“, „die Kleinen“, „Bürger“ zählen als Einwohner (`SIM_WHO_RE`) – der Haus-Satz spielte
+  sonst im Rechenzentrum. Besetzt das Drehbuch eine Figur „kaffeemaschine“ oder „wecker“ ohne `kind`, ist sie das Gerät selbst: `_coffee_talk` und
+  `_wecker_story` stellen genau ein Gerät neben die Hauptfigur (vorher zwei Maschinen bzw. zwei Wecker und kein Mensch). In Simulations-Geschichten
+  steht kein oranges KI-Kästchen (`_thema`) als Ding des Themas im Bild. `_plug_pull` nimmt die Steckdose aus den Requisiten und sperrt den
+  Zwischenschnitt (zwei Sekunden Steckdose in Großaufnahme). Vermieter-Figuren im Inserat stehen tiefer, frei von der Untertitel-Zeile.

@@ -5161,8 +5161,12 @@ def _wecker_story(scenes, topic="", main_id="du"):
                for a in acts) and "wecker" not in low:
             prev_solo = False
             continue                                      # ein anderer Mensch im Bild: „er“ kann auch er sein
-        acts = [a for a in acts if str(a.get("kind") or "").lower() not in ("robot", "agent", "wecker")]
+        had_id = any("wecker" in str(a.get("id") or "").lower() and not a.get("kind") for a in acts)
+        acts = [a for a in acts if str(a.get("kind") or "").lower() not in ("robot", "agent", "wecker") and "wecker" not in str(a.get("id") or "").lower()]
         human = next((a for a in acts if not a.get("kind")), None)
+        if human is None and had_id and "wecker" not in str(topic or "").lower():
+            # Nebenrolle: das Drehbuch besetzt nur „wecker“ (ohne kind) – sonst standen zwei Wecker da und kein Mensch (Video 262)
+            human = {"id": main_id, "action": "shiver", "emotion": "scared", "emote": "", "say": "", "hold": "", "speaks": False}
         lol = bool(re.search(r"lach|kicher|stornier|schadenfroh|grinst", low))
         soft = bool(re.search(WECKER_SOFT_RE, low))
         angry = bool(re.search(WECKER_ANGRY_RE, low)) and not soft and not lol
@@ -5868,7 +5872,7 @@ def _game_story(scenes, topic="", main_id="du"):
 # Grafik „game“ mit sub „sim“ (graphics._g_sim) das Dorf als Pixel-Bild im Zustand, den der Satz beschreibt; allgemeine Sätze über das Spiel zeigen die
 # Spielerin am Rechner. Dazu: die Kaffeemaschine als Figur mit Gesicht, der gezogene Stecker in der Hand, der Balkon als Ort.
 SIM_TOPIC_RE = r"virtuell\w* welt|simulation|aufbauspiel|lebenssimulation|ki-(?:ein|be)wohner|städtebau-?spiel"
-SIM_WHO_RE = r"\bsie\b|\bihnen\b|einwohner|bewohner|beide seiten|alien|außerirdisch|\bspiel\b|simulation|dorfbewohner|spielfiguren"
+SIM_WHO_RE = r"\bsie\b|\bihnen\b|einwohner|bewohner|beide seiten|alien|außerirdisch|\bspiel\b|simulation|dorfbewohner|spielfiguren|\bleute\b|pixel|figuren|männchen|dörfler|bürger|\bdie kleinen\b|\bdie\b (?:bleiben|bauten|gründeten|wollten|haben|hatten)"
 SIM_STEP_RES = (("menu", r"\bmenü"), ("alien", r"alien|außerirdisch"), ("ag", r"aktiengesellschaft|\bfirma\b|konzern|\bbörse"),
                 ("rent", r"ferienunterkunft|ferienwohnung|ferienzimmer|vermiet|inserier"),
                 ("strike", r"gewerkschaft|streik"), ("build", r"\bbau(?:t|te|ten|en)\b|\berricht\w+"))
@@ -5895,6 +5899,8 @@ def _sim_story(scenes, topic="", main_id="du"):
         if not isinstance(sc, dict):
             continue
         low = str(sc.get("text") or "").lower()
+        if isinstance(sc.get("actors"), list):            # die „KI“ dieser Geschichte sind die Pixel-Einwohner: kein oranges KI-Kästchen als Ding des Themas in Keller, Küche und auf dem Balkon (Video 262)
+            sc["actors"] = [a for a in sc["actors"] if not (isinstance(a, dict) and str(a.get("id") or "") == "_thema" and str(a.get("kind") or "") == "agent")]
         g_old = graphics.clean(sc.get("graphic")) if sc.get("shot") == "graphic" else None
         keep_g = bool(g_old) and not (g_old.get("type") == "chart" and not g_old.get("value")) and g_old.get("type") != "game"
         step = next((k for k, pat in SIM_STEP_RES if re.search(pat, low)), "")
@@ -5952,8 +5958,10 @@ def _coffee_talk(scenes, main_id="du"):
         if not (named and (says or re.search(r"steuer|von selbst|von allein|plötzlich|eigenleben|übern[ia]mm|hack", low))) and not follow:
             continue
         last = i
-        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
-        human = next((a for a in acts if not a.get("kind")), None) or {"id": main_id, "action": "shocked", "emotion": "surprised", "emote": "?", "say": "", "hold": ""}
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)
+                and not re.search(r"kaffee|coffee|maschine|ger[aä]t", str(a.get("id") or "").lower())]   # Figur „kaffeemaschine“ aus dem Drehbuch IST die Maschine: sonst standen zwei Maschinen da und kein Mensch (Video 262)
+        human = next((a for a in acts if not a.get("kind") and str(a.get("id") or "") != "_thema"), None) \
+            or {"id": main_id, "action": "shocked", "emotion": "surprised", "emote": "?", "say": "", "hold": ""}
         human.update(pos=330, facing="right", hold="")
         human.pop("to", None)
         if str(human.get("action") or "").lower() in ("walk", "run", "sit", "lie", "sleep"):
@@ -5995,8 +6003,10 @@ def _plug_pull(scenes):
         human.pop("to", None)
         if str(human.get("pos") or "").startswith("off"):
             human["pos"] = "center"
-        sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q).replace("lib_", "") not in ("stecker", "netzstecker", "kabel")]
-        if str(sc.get("shot") or "") == "event":
+        sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q).replace("lib_", "") not in ("stecker", "netzstecker", "kabel", "steckdose", "socket")]
+        sc["actors"] = [a for a in sc["actors"] if not (isinstance(a, dict) and str(a.get("id") or "") == "_thema")]
+        sc["_no_cut"] = True                              # kein Zwischenschnitt auf eine Steckdose in Großaufnahme (Video 262): die Hand mit dem Stecker ist das Bild
+        if str(sc.get("shot") or "") in ("event", "insert"):
             sc["shot"] = ""
 
 
