@@ -1,8 +1,8 @@
 {
- "updated": 1796126370.875502,
+ "updated": 1796128239.6260693,
  "enough": true,
- "counted": 58,
- "total": 60,
+ "counted": 59,
+ "total": 61,
  "needed": 6,
  "categories": [
   {
@@ -18,10 +18,10 @@
    "slug": "liebe",
    "name": "💕 Liebe",
    "n": 1,
-   "avg_views": 1529,
+   "avg_views": 1530,
    "avg_likes": 65.0,
    "like_rate": 4.25,
-   "avg_score": 2504
+   "avg_score": 2505
   },
   {
    "slug": "mysterien",
@@ -33,22 +33,22 @@
    "avg_score": 2452
   },
   {
-   "slug": "fakten",
-   "name": "💡 Fakten",
-   "n": 9,
-   "avg_views": 1619,
-   "avg_likes": 43.7,
-   "like_rate": 2.7,
-   "avg_score": 2294
-  },
-  {
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 14,
-   "avg_views": 1609,
+   "avg_views": 1610,
    "avg_likes": 44.9,
    "like_rate": 2.79,
-   "avg_score": 2286
+   "avg_score": 2287
+  },
+  {
+   "slug": "fakten",
+   "name": "💡 Fakten",
+   "n": 10,
+   "avg_views": 1505,
+   "avg_likes": 41.4,
+   "like_rate": 2.75,
+   "avg_score": 2144
   },
   {
    "slug": "storys",
@@ -84,7 +84,7 @@
    "avg_views": 1140,
    "avg_likes": 33.7,
    "like_rate": 2.95,
-   "avg_score": 1658
+   "avg_score": 1659
   },
   {
    "slug": "musik",
@@ -99,10 +99,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 3,
-   "avg_views": 746,
+   "avg_views": 747,
    "avg_likes": 22.0,
    "like_rate": 2.95,
-   "avg_score": 1096
+   "avg_score": 1097
   },
   {
    "slug": "nachricht",
@@ -115,19 +115,19 @@
   }
  ],
  "weights": {
-  "fakten": 1.13,
-  "grusel": 0.54,
-  "tiere": 0.86,
-  "whatif": 1.13,
-  "comedy": 1.33,
-  "vergleich": 0.96,
-  "motivation": 0.82,
+  "fakten": 1.07,
+  "grusel": 0.55,
+  "tiere": 0.87,
+  "whatif": 1.14,
+  "comedy": 1.34,
+  "vergleich": 0.97,
+  "motivation": 0.83,
   "nachricht": 0.5
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1990 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2075 zu 1339 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2051 zu 1339 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -137,11 +137,11 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "dunkeln",
   "nummer",
   "unbekannte",
-  "klassikers",
   "jede",
+  "klassikers",
+  "eines",
   "scheibe"
  ],
  "top": [
