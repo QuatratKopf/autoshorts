@@ -10541,7 +10541,7 @@
   "id": 267,
   "category": "whatif",
   "topic": "Was wäre, wenn Tiere riesenhaft nach oben wachsen würden?",
-  "status": "review",
+  "status": "discarded",
   "created": 1796148583.4294205,
   "title": "Was wäre, wenn Tiere gigantisch groß würden?",
   "description": "Was passiert, wenn die Natur plötzlich komplett eskaliert?\nWir spielen durch, was gigantische Tiere für die Menschheit bedeuten.\nWürdest du das überleben oder sofort rennen?",
@@ -10578,6 +10578,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-01 21:00",
-  "review_at": 1796149111.4868429
+  "review_at": 1796149111.4868429,
+  "error": "Bei der Prüfung verworfen: Kein einziges riesiges Tier im Bild, Fakten falsch (Vögel übernehmen Luftraum), leere Szenen, Figur auf dem Mond"
  }
 ]
