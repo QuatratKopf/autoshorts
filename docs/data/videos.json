@@ -10259,5 +10259,47 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7714060758669118753?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 261,
+  "category": "comedy",
+  "topic": "Wenn in einer virtuellen Welt absolut gar nichts nach Plan läuft",
+  "status": "review",
+  "created": 1796119762.7769897,
+  "title": "Niemand gewinnt in diesem Spiel",
+  "description": "Was passiert, wenn deine virtuelle Welt komplett außer Kontrolle gerät?\nDu wolltest nur ein friedliches Spiel spielen, aber deine KI-Einwohner hatten andere Pläne.\nSpielst du lieber friedliche Simulationen oder pure Action?",
+  "hashtags": [
+   "#shorts",
+   "#gaming",
+   "#virtuellewelt",
+   "#ki",
+   "#comedy",
+   "#gamingmemes",
+   "#deutschland"
+  ],
+  "tags": [
+   "virtuelle welt",
+   "gaming szene",
+   "ki spieler",
+   "gaming comedy",
+   "gaming memes deutsch",
+   "game glitch",
+   "ki übernimmt kontrolle",
+   "spielesimulation"
+  ],
+  "thumb_text": "ALLES AUSSER KONTROLLE",
+  "missing": null,
+  "cover_ms": 83637,
+  "duration": 83.5,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-01 13:00",
+  "review_at": 1796120270.988421
  }
 ]
