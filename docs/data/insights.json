@@ -1,5 +1,5 @@
 {
- "updated": 1796101936.0463822,
+ "updated": 1796104178.8101568,
  "enough": true,
  "counted": 57,
  "total": 60,
@@ -10,9 +10,9 @@
    "name": "🤪 Comedy",
    "n": 7,
    "avg_views": 1979,
-   "avg_likes": 44.4,
+   "avg_likes": 44.6,
    "like_rate": 2.25,
-   "avg_score": 2669
+   "avg_score": 2672
   },
   {
    "slug": "liebe",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1979 Aufrufe, 2.25 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2079 zu 1338 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2080 zu 1338 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -137,12 +137,12 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "nummer",
   "unbekannte",
+  "nummer",
   "scheibe",
   "jede",
-  "eines",
-  "klassikers"
+  "klassikers",
+  "eines"
  ],
  "top": [
   {
