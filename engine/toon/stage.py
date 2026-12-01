@@ -196,6 +196,9 @@ def sanitize(sc):
                  "speaks": a.get("speaks") is True, **({"hero": True} if a.get("hero") is True else {})}
             if isinstance(a.get("_ksz"), (int, float)) and not isinstance(a.get("_ksz"), bool):
                 c["_ksz"] = float(a["_ksz"])               # Größe je Figur, von der Regie gesetzt (stage._tiny_story)
+            for k_g in ("_down", "_grow", "_ground"):      # Riesentiere, von der Regie gesetzt (stage._giant_story)
+                if a.get(k_g) is True:
+                    c[k_g] = True
             if a.get("_awake") is True:
                 c["_awake"] = True                         # liegt wach im Bett am Handy, von der Regie gesetzt (stage._speech)
             if a.get("_jog") is True:
@@ -333,7 +336,8 @@ def _prepare(scene, cast):
             look_a = dataclasses.replace(look_a, hat="headphones")
         actors.append({"look": look_a, "kind": kind if kind in extras.CREATURES else "",
                        "hold": extras.held_key(a.get("hold")),
-                       "action": action, "emotion": str(a.get("emotion") or "").lower(), "emote": a.get("emote") or "", "giant": bool(scene.get("giant")), "small": bool(scene.get("_beside_bed") or a.get("small")), "hero": bool(a.get("hero")), "ksz": float(a["_ksz"]) if isinstance(a.get("_ksz"), (int, float)) and not isinstance(a.get("_ksz"), bool) and 0.2 <= a["_ksz"] <= 2.0 else 0.0, "say": str(a.get("say") or "") if isinstance(a.get("say"), str) else "",
+                       "action": action, "emotion": str(a.get("emotion") or "").lower(), "emote": a.get("emote") or "", "giant": bool(scene.get("giant")), "small": bool(scene.get("_beside_bed") or a.get("small")), "hero": bool(a.get("hero")), "ksz": float(a["_ksz"]) if isinstance(a.get("_ksz"), (int, float)) and not isinstance(a.get("_ksz"), bool) and 0.2 <= a["_ksz"] <= 4.0 else 0.0, "say": str(a.get("say") or "") if isinstance(a.get("say"), str) else "",
+                       "down": bool(a.get("_down")), "grow": bool(a.get("_grow")), "ground": bool(a.get("_ground")),   # Riesentiere (stage._giant_story): liegt auf dem Rücken / wächst im Bild / Flieger steht am Boden
                        "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind, "incar": float(a["_incar"]) if isinstance(a.get("_incar"), (int, float)) and not kind else None,
                        "teeth": TEETH_COLORS.get(str(a.get("teeth") or "").lower())})
     for i, a in enumerate(actors):     # zwei Figuren nie auf derselben Stelle
@@ -917,19 +921,37 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 ksz *= 0.72                                # neben dem Bett: kleiner, damit die Schlafende sichtbar bleibt
             if close and a["kind"] == "brain":
                 ksz = 1.15                                 # Großaufnahme: das Gehirn füllt das Bild, wird aber nicht angeschnitten
+            if a.get("grow"):                              # „wachsen plötzlich gigantisch“: das Tier wächst im Bild von echter Größe zum Riesen (Video 267)
+                nat_g = CREATURE_SIZE.get(a["kind"], 1.0)
+                ksz = nat_g + (ksz - nat_g) * _ease(min(1.0, max(0.0, (t - 0.35) / max(0.8, dur * 0.45))))
             res = extras.creature(a["kind"], t + a["seed"], facing, mouth, a["emotion"] or
                                   ("shocked" if a["action"] in ("shocked", "scared") else ""), scale * 0.9 * ksz, a["action"])
             if res:
                 im, fx, fy, fly = res
+                big_g = (ksz > 1.5 or a.get("down") or a.get("ground")) and not close
+                bb_g = im.getbbox() if big_g else None
                 if not (moving and not arrived) and not close:   # nie über den Bildrand hinaus (große Tiere als Hauptfigur sind breit)
                     lo, hi = 30 + fx, W - 30 - (im.width - fx)
+                    if bb_g:                               # Riesentier: nach dem sichtbaren Umriss begrenzen – die Zeichenfläche ist breiter als das Bild, das Tier stünde sonst immer in der Mitte auf dem Menschen
+                        lo, hi = 10 + fx - bb_g[0], W - 10 - (bb_g[2] - fx)
                     if a["kind"] == "brain" and im.getbbox():           # das Gehirn nach seinem sichtbaren Umriss begrenzen (die Zeichenfläche ist viel breiter): so kann es rechts neben dem Bett stehen
                         bb_ = im.getbbox()
                         lo, hi = 30 + fx - bb_[0], W - 30 - (bb_[2] - fx)
                     x = (lo + hi) / 2 if lo > hi else min(max(x, lo), hi)
+                py_g = None
+                if bb_g:
+                    if a.get("down"):                      # zusammengebrochen: liegt auf dem Rücken, Beine nach oben
+                        im = im.transpose(Image.FLIP_TOP_BOTTOM)
+                        py_g, fly = gy - (im.height - bb_g[1]) + 6, False
+                    elif fly and a.get("ground"):          # zu schwer zum Fliegen: steht am Boden
+                        py_g, fly = gy - bb_g[3] + 4, False
+                    elif fly:                              # Riesen-Flieger: ganz im Bild, unter der Titelzeile – und nicht im Boden
+                        top_g = gy - fy - a_lift + bb_g[1]
+                        if top_g < 470:
+                            py_g = gy - fy - a_lift + min(470 - top_g, max(0.0, gy - 40 - (gy - fy - a_lift + bb_g[3])))
                 if not fly:
                     _shadow(frame, int(x), int(gy - a_lift) if a["kind"] == "jelly" else gy, int(120 * scale * ksz))
-                frame.paste(im, (int(x - fx), int(gy - fy - hop * ksz - a_lift)), im)
+                frame.paste(im, (int(x - fx), int(py_g if py_g is not None else gy - fy - hop * ksz - a_lift)), im)
                 head_y = gy - 430 * scale * ksz - a_lift
                 if a["kind"] == "angler":                  # der Köder ist die einzige Lichtquelle: Er beleuchtet das Maul; in der Finsternis bleibt nur der Lichtpunkt
                     sc_a = scale * 0.9 * ksz
@@ -2800,6 +2822,137 @@ def direct(scenes, times, topic="", style="", look=""):
     _sim_story(scenes, topic, main_id)
     _speech_see(scenes, style, main_id)
     _speech_final(scenes, style, main_id)
+    _giant_story(scenes, topic, main_id)
+    return scenes
+
+
+# Riesentiere (Prüfung 1.12.2026, Video 267 „Was wäre, wenn Tiere gigantisch groß würden?“): Das Video zeigte in 19 Szenen kein einziges riesiges Tier –
+# einen Marienkäfer auf einer Wippe, eine Katze in Katzengröße vor einem Auto, einen Adler kleiner als das Flugzeug darüber, dazu leere Straßen, einen
+# leeren Berg im Regen, die Figur auf dem Mond („hat sich den Planeten zurückgeholt“) und achtmal die Figur allein mit Fragezeichen. Geht das Thema um
+# riesige Tiere, steht in jeder Außen-Szene ein Tier, das den Menschen überragt (`_ksz` bis 4), der Mensch klein am Rand. Das Tier nennt der Satz
+# (Katze, Adler, Insekten, Rudel …); nennt er keins, wechseln die Tiere reihum. „Wachsen“ wächst im Bild, „bricht zusammen“ liegt auf dem Rücken,
+# „kann nicht mehr abheben“ steht am Boden, „Rudel/Schwarm“ sind mehrere, „verlassene Straßen“ sind ohne Menschen.
+GIANT_ANIMAL_RE = r"\btiere?n?\b|\binsekt|\bkatze|\bhund|\bvögel|\bvogel|\bspinne|\bhaustier|\bwal\b|\bwale\b|\bkäfer|\bameise"
+GIANT_KINDS = ((r"\bkatzen?\b|\bkater\b|stubentiger", "cat"), (r"\bhunde?[ns]?\b|\brudel|\bwolf\b|\bwölfe", "dog"), (r"\badler", "eagle"),
+               (r"\bvögel|\bvogel|\btaube|\bspatz|\bmöwe|\bamsel", "bird"), (r"\bwespe", "wasp"), (r"\bbiene|\bhummel|\binsekt|\bkäfer|\bameise", "bee"),
+               (r"\bspinne", "spider"), (r"stubenfliege|\bfliege\b", "fly"), (r"\bmücke", "mosquito"), (r"\bkuh\b|\bkühe|\brind", "cow"), (r"\bschwein", "pig"),
+               (r"\blöwe", "lion"), (r"\bfrosch|\bfrösche|\bkröte", "frog"), (r"\bschlange", "snake"), (r"\baffen?\b|schimpanse", "chimp"),
+               (r"\bwal\b|\bwale\b|\bwalen\b|blauwal|\bmeer\b|\bozean|im wasser", "whale"), (r"\bdelfin", "dolphin"), (r"\bgepard", "cheetah"),
+               (r"\bwiesen?\b|\bgras\b|kahl gefressen|\bweiden?\b|\bfutter", "cow"))
+GIANT_SAME_RE = r"(?:und |aber |doch |denn |auch )?(?:sie|er|es|ihm|ihn|ihr|seine?[mnrs]?|ihre?[mnrs]?|diese[mnrs]?|bei (?:ihm|ihr))\b"   # „Seine Flügel …“: weiter dasselbe Tier
+GIANT_ROTA = ("cat", "dog", "cow", "bird", "frog", "lion", "pig")
+GIANT_KSZ = {"cat": 1.9, "dog": 1.9, "eagle": 1.8, "bird": 2.3, "bee": 2.0, "wasp": 2.0, "spider": 1.6, "fly": 2.0, "mosquito": 2.0, "cow": 1.5, "pig": 1.8, "lion": 1.5,
+             "frog": 2.0, "snake": 1.9, "chimp": 1.8, "whale": 1.7, "dolphin": 1.8, "cheetah": 1.5}
+GIANT_FLIERS = ("eagle", "bird", "bee", "wasp", "fly", "mosquito")
+GIANT_DOWN_RE = (r"brech\w*\b[^.!?]{0,70}\bzusammen|zusammenbr\w+|kollabier|knick\w*\b[^.!?]{0,50}\bein\b|einknick|erstick|erdrück|zerquetsch|"
+                 r"unter (?:ihrem|dem|seinem|deren) (?:eigenen )?gewicht|verende|\bsterben\b|\bstirbt\b|bleib\w* liegen|kipp\w*\b[^.!?]{0,30}\bum\b")
+GIANT_GROW_RE = r"\bwachs\w*|\bwächst|schwill|immer größer|werden\b[^.!?]{0,30}\b(?:riesig|gigantisch|größer)|schießen\b[^.!?]{0,20}\bhöhe"
+GIANT_NOFLY_RE = (r"nicht mehr (?:\w+ ){0,2}(?:abheben|fliegen|starten)|(?:kann|können|könnte\w*)\b[^.!?]{0,40}\bnicht\b[^.!?]{0,20}\b(?:abheben|fliegen)|"
+                  r"heb\w*\b[^.!?]{0,30}\bnicht\b[^.!?]{0,10}\bab\b|zu schwer\b[^.!?]{0,30}\b(?:flieg|flug|abheb)|bleib\w*\b[^.!?]{0,30}\bam boden|flugunfähig")
+GIANT_PACK_RE = r"\brudel|\bherde|schwarm|schwärme|\bhorde|\bscharen\b"
+GIANT_EMPTY_RE = r"verlassen\w*|menschenleer|ausgestorben|kein mensch|niemand mehr"
+GIANT_SPACE_RE = r"weltall|weltraum|\ball\b|\bmond|rakete|astronaut|umlaufbahn|raumstation|raumschiff"
+GIANT_WEATHER_RE = r"\bregen|regnet|\bsturm|stürm|gewitter|unwetter|\bschnee|schneit|\bwind\b|orkan|nebel"
+GIANT_SEA = ("whale", "dolphin")
+GIANT_KEEP_PROPS = ("car", "bus", "truck", "generator", "sprout", "bike", "tent", "trash", "trafficlight")
+
+
+def giant_story(scenes, topic=""):
+    head = topic_head(str(topic or "").lower())
+    return bool(re.search(GIANT_RE, head) and re.search(GIANT_ANIMAL_RE, head))
+
+
+def _giant_story(scenes, topic="", main_id="du"):
+    if not giant_story(scenes, topic):
+        return scenes
+    mains = MAIN_IDS + (str(main_id).lower(),)
+    recent, n_done = [], 0
+    for i, sc in enumerate(scenes):
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        shot = str(sc.get("shot") or "")
+        for a in (sc.get("actors") or []):
+            if isinstance(a, dict) and "?" in str(a.get("emote") or "") and "?" not in str(sc.get("text") or ""):
+                a["emote"] = ""                            # Fragezeichen über dem Kopf nur an einer Frage
+        low_k = re.sub(r"riesen(?=[a-zäöü])", "riesen ", low)   # „Riesenkatze“, „Riesenbiene“
+        kind = next((k for pat, k in GIANT_KINDS if re.search(pat, low_k)), "")
+        if shot in ("graphic", "mirror") and (shot == "mirror" or graphics.clean(sc.get("graphic"))) \
+                and not (shot == "graphic" and kind and re.search(GIANT_DOWN_RE + "|" + GIANT_NOFLY_RE, low)):
+            continue                                      # Zahlen-Grafik bleibt – außer der Satz zeigt, was dem Tier passiert („wiegt vier Tonnen und ihre Beine knicken ein“)
+        rp = places.resolve(backdrop(sc)) if not isinstance(backdrop(sc), dict) else "custom"
+        if rp in MAPS:
+            continue
+        if rp in ("space", "moon", "highsky") and not re.search(GIANT_SPACE_RE, low):
+            sc["place"], rp = ("forest" if re.search(r"natur|wald|grün|pflanz|evolution|wildnis", low) else "street"), "x"   # „den Planeten zurückgeholt“ spielt auf der Erde, nicht auf dem Mond
+            sc.pop("backdrop", None)
+            rp = places.resolve(sc["place"])
+        if kind in GIANT_SEA:
+            if rp != "underwater":
+                sc["place"], rp = "underwater", "underwater"
+                sc.pop("backdrop", None)
+        elif rp == "underwater":
+            sc["place"], rp = "beach", "beach"
+            sc.pop("backdrop", None)
+        elif rp != "custom" and rp not in places.OUTDOOR:
+            continue                                      # drinnen (Klassenzimmer, Labor) passt kein Riesentier ins Bild
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        me = next((a for a in acts if not a.get("kind") and str(a.get("id") or "").lower() in mains), None) or next((a for a in acts if not a.get("kind")), None)
+        if shot == "close" and me is not None and not kind and recent and recent[-1] and n_done % 3 == 2:
+            recent.append("")                             # ab und zu das erschrockene Gesicht groß – dazwischen, nie zweimal hintereinander
+            n_done += 1
+            continue
+        if not kind:
+            kind = (recent[-1] if recent and recent[-1] and (re.match(GIANT_SAME_RE, low) or re.search(r"\b(?:er|ihm|ihn|sein\w*)\b", low))
+                    and recent[-3:] != [recent[-1]] * 3 else "") \
+                or next(k for k in GIANT_ROTA + GIANT_ROTA[:1] if k not in recent[-3:])
+        kind = str(kind).lower()
+        pack = bool(re.search(GIANT_PACK_RE, low))
+        empty = bool(re.search(GIANT_EMPTY_RE, low)) or kind in GIANT_SEA
+        side = 1 if n_done % 2 == 0 else -1               # Tier abwechselnd rechts und links: nie zweimal derselbe Aufbau
+        ksz = GIANT_KSZ.get(kind, 2.0)
+        beast = {"id": "_riese", "kind": kind, "action": "idle", "emotion": "", "emote": "", "say": "", "hold": "", "speaks": False,
+                 "pos": (1060 if side > 0 else 20) if not (pack or empty) else 540, "facing": "left" if side > 0 else "right", "_ksz": ksz}
+        if re.search(GIANT_DOWN_RE, low) and not denied(GIANT_DOWN_RE, low):
+            beast["_down"], beast["emotion"] = True, "sad"
+        elif kind in GIANT_FLIERS and re.search(GIANT_NOFLY_RE, low):
+            beast["_ground"], beast["emotion"] = True, "sad"
+        elif n_done < 3 and re.search(GIANT_GROW_RE, low) and not denied(GIANT_GROW_RE, low):
+            beast["_grow"] = True
+        new = [beast]
+        if pack:
+            beast["pos"] = 720
+            new.append(dict(beast, id="_riese2", pos=300, _ksz=round(ksz * 0.8, 2), facing="right"))
+        if not (empty or pack):
+            scared = str(sc.get("mood") or "") in ("tense", "scary", "panic", "")
+            if me is None:
+                me = {"id": main_id, "emote": "", "say": "", "hold": "", "speaks": False}
+            me.update(action="cower" if scared and not beast.get("_down") and not beast.get("_ground") else "look_around",
+                      emotion=("scared" if scared and not beast.get("_down") else "worried" if scared else ""), pos=140 if side > 0 else 940,
+                      facing="right" if side > 0 else "left")
+            if "?" in str(sc.get("text") or ""):          # die Frage an die Zuschauer: neugierig, nicht geduckt
+                me.update(action="think", emotion="")
+            me.pop("to", None)
+            me.pop("_jog", None)
+            new.insert(0, me)
+        sc["actors"] = new
+        sc["crowd"] = ""
+        sc["giant"] = True
+        sc["_no_cut"] = sc["_no_punch"] = True            # kein Gegenschnitt, kein Kamerasprung: näher dran wäre der Mensch am Rand abgeschnitten
+        if shot in ("event", "insert", "graphic", "close"):
+            sc["shot"] = ""
+            if shot == "graphic":
+                sc["graphic"] = None
+        if isinstance(sc.get("props"), list):
+            named = [k for pat, k in _lib_props() + TEXT_PROPS if re.search(pat, low)]
+            sc["props"] = [q for q in sc["props"] if _pkey(q) in GIANT_KEEP_PROPS and _pkey(q) in named][:1]
+        if sc.get("weather") and not re.search(GIANT_WEATHER_RE, low):
+            sc["weather"] = ""                            # „Sauerstoffgehalt der Atmosphäre“ ist kein Gewitter
+        ov = sc.get("overlay")
+        if isinstance(ov, dict) and str(ov.get("type") or "") == "card" and str(ov.get("text") or "").lower() not in low:
+            sc["overlay"] = None                           # erfundenes Schlagwort („LUFTMEER“) mitten auf dem Tier
+        recent.append(kind)
+        n_done += 1
     return scenes
 
 
@@ -8518,13 +8671,17 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
         lead["gplan"] = gesture_plan([w for w in words if t0 - 0.05 <= w[1] < t0 + dur], t0, lead.get("lips"))
     cam = {"dir": 1 if index % 2 == 0 else -1, "drift": 1 if index % 3 != 2 else -1,
            "fx": ((lead["x1"] if 0 <= lead["x1"] <= W or not (0 <= lead["x0"] <= W) else lead["x0"]) if lead else (props[0][1] if props else 540)),   # Abgang: die Kamera bleibt bei der Figur, nicht beim Ziel außerhalb des Bildes
-           "punch": None if (shot == "close" or moving or ov_tall or ov_kind in ("counter", "bar", "thermo") or place in MAPS or not (actors or props)) else _punch_time(scene, words, t0, dur)}
+           "punch": None if (shot == "close" or moving or ov_tall or scene.get("_no_punch") or ov_kind in ("counter", "bar", "thermo") or place in MAPS or not (actors or props)) else _punch_time(scene, words, t0, dur)}
     if actors and shot != "close" and not ov_tall and place not in MAPS and not scene.get("float") and str(scene.get("shot") or "") != "event":
         for a_w in actors:                                              # Tiere: echte Breite ins Bild nehmen und nicht an den Rand stellen
             if a_w["kind"] and a_w["x0"] == a_w["x1"]:
                 ksz_w = a_w["ksz"] if a_w.get("ksz") else 1.0 if a_w.get("giant") else HERO_SIZE.get(a_w["kind"], 0.8) if a_w.get("hero") else CREATURE_SIZE.get(a_w["kind"], 1.0)
                 r_w = extras.creature(a_w["kind"], 0.0, 1, 0.0, "", scale * 0.9 * ksz_w)
-                if r_w:
+                bb_w = r_w[0].getbbox() if r_w and ksz_w > 1.5 else None
+                if bb_w:                                  # Riesentier (stage._giant_story): sichtbare Breite, nicht die der Zeichenfläche – sonst stünde es immer in der Bildmitte auf dem Menschen
+                    a_w["_hw"] = max(r_w[1] - bb_w[0], bb_w[2] - r_w[1]) + 10
+                    a_w["x0"] = a_w["x1"] = min(max(a_w["x1"], a_w["_hw"]), W - a_w["_hw"]) if a_w["_hw"] * 2 < W else 540.0
+                elif r_w:
                     a_w["_hw"] = r_w[0].width / 2 + 40
                     a_w["x0"] = a_w["x1"] = min(max(a_w["x1"], a_w["_hw"]), W - a_w["_hw"]) if a_w["_hw"] * 2 < W else 540.0
         xs = [a["x1"] for a in actors] + [a["x0"] for a in actors if -100 < a["x0"] < W + 100]

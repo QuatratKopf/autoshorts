@@ -1211,3 +1211,24 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   (`SPEECH_ARMS_RE`) → `cheer` mit beiden Armen statt Winken. Selbsttest `_speech266`. Für Neubauten: Die Vorgabe „Erster Satz genau so: …“ ins Thema
   schreiben – ohne sie ersetzt „Einstieg geschärft“ den ersten Satz (266 begann mit dem Titel-Satz statt „Du bist nicht faul“). Ist die Text-KI
   überlastet (HTTP 503/429), das ganze Drehbuch Satz für Satz ins Thema schreiben („Übernimm ALLE folgenden Sätze …“, rund 210 Wörter).
+
+## Prüfung 1.12.2026, 21-Uhr-Termin (Video 267 „Was wäre, wenn Tiere gigantisch groß würden?“, Kategorie `whatif`)
+- Auslöser: In 19 Szenen war kein einziges riesiges Tier zu sehen. Zum Satz „Alle Tiere wachsen gigantisch“ stand ein Marienkäfer auf einer Wippe
+  mit Gewichten, die Katze, die „einen Kleinwagen frisst“, war katzengroß, der „Zwanzig-Meter-Adler“ kleiner als das Flugzeug über ihm; dazu eine
+  leere Straße („riesige Rudel wandern“), ein leerer Berg im Regen („Sauerstoffgehalt“), die Figur auf dem Mond („Natur hat sich den Planeten
+  zurückgeholt“), achtmal die Figur allein mit Fragezeichen und erfundene Schlagwörter („LUFTMEER“). Grund: `GIANT_RE` setzte nur `giant` – das
+  hebt die echte Tiergröße auf Menschengröße an, mehr nicht, und stellt kein Tier ins Bild.
+- `stage._giant_story` (letzter Schritt von `direct`, greift nur, wenn der Kern des Themas `GIANT_RE` UND `GIANT_ANIMAL_RE` trifft): In jeder
+  Außen-Szene steht ein Tier, das den Menschen überragt (`_ksz` aus `GIANT_KSZ`, Obergrenze in `_prepare` von 2 auf 4 gehoben), der Mensch klein am
+  Rand, Tier und Mensch wechseln von Szene zu Szene die Seite. Das Tier nennt der Satz (`GIANT_KINDS`, auch „Riesenkatze“); ein Fürwort
+  („Seine Flügel …“) bleibt beim Tier davor; sonst reihum (`GIANT_ROTA`). `_grow` („wachsen“, nur in den ersten drei Tier-Szenen): wächst im Bild von
+  echter Größe zum Riesen. `_down` (`GIANT_DOWN_RE`: bricht zusammen, knickt ein, erstickt): liegt auf dem Rücken. `_ground` (`GIANT_NOFLY_RE`):
+  der Flieger steht am Boden. Rudel/Schwarm: zwei Tiere, „verlassen/menschenleer“ und Meerestiere: kein Mensch. Wal/Meer → `underwater`. Mond und
+  Weltall ohne Weltall-Wort → Wald/Straße. Drinnen (Klassenzimmer, Labor) kein Tier. Waage, Flugzeug und andere Verlegenheits-Dinge, Passanten,
+  Wetter ohne Wetter-Wort und Schlagwort-Karten, die nicht im Satz stehen, entfallen. Kein Gegenschnitt und kein Kamerasprung (`_no_cut`,
+  `_no_punch`): näher dran wäre der Mensch am Rand abgeschnitten.
+- `stage._frame` / `render_scene`: Riesentiere werden nach ihrem sichtbaren Umriss ins Bild gestellt (die Zeichenfläche ist breiter als das Bild –
+  das Tier stand sonst immer in der Mitte auf dem Menschen); Riesen-Flieger bleiben unter der Titelzeile und über dem Boden.
+- `\bhund` traf „Hundertfache“ – Tiernamen in `GIANT_KINDS` deshalb mit Wortgrenze am Ende.
+- Selbsttest `_giant267`. Für Neubauten solcher Themen: geprüfte Physik vorgeben (zehnmal so groß = tausendmal so schwer, Knochen nur
+  hundertmal so stark; Insekten atmen durch Röhren; Riesenvögel können nicht abheben) – die Text-KI erfand sonst „Vögel übernehmen den Luftraum“.

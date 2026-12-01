@@ -3623,6 +3623,49 @@ def main():
         a0, a1 = sc[0]["actors"][0], sc[1]["actors"][0]
         assert a0.get("to") == 760 and a0.get("pos") == 320, a0
         assert a1["action"] == "cheer", a1
+    def _giant267():                                             # Prüfung 1.12.2026, Video 267 („Was wäre, wenn Tiere gigantisch groß würden?“)
+        def T(text, place="street", **kw):
+            return {"text": text, "see": text, "place": place, "time": "day", "mood": "tense",
+                    "actors": [{"id": "du", "action": "look_around", "emotion": "worried", "pos": "center", "emote": "?"}], **kw}
+        raw = [T("Alle Tiere auf der Erde wachsen plötzlich gigantisch nach oben.", "park", props=[{"type": "scale"}]),
+               T("Die Riesenkatze wiegt vier Tonnen und ihre Beine knicken einfach ein."),
+               T("Auch der Adler hat ein Problem.", "mountain", weather="storm"),
+               T("Die Flügelfläche wächst nur auf das Hundertfache, also kann er nicht mehr abheben.", "mountain"),
+               T("Nach einem Monat wandern riesige Rudel durch die verlassenen Straßen der Städte.", crowd="worried"),
+               T("Nach einem Jahr gehört die Wildnis wieder den Riesen.", "space", overlay={"type": "card", "text": "NEUE ÄRA"}),
+               T("Deshalb ist der Blauwal schon heute das größte Tier der Erde.", "beach"),
+               T("Unsere Zivilisation existiert nur noch in Geschichtsbüchern.", "classroom")]
+        topic = "Was wäre, wenn Tiere riesenhaft nach oben wachsen würden? Was wäre, wenn Tiere gigantisch groß würden?"
+        sc = stage.direct(raw, [(i * 4, i * 4 + 4) for i in range(len(raw))], topic, "whatif")
+        beast = lambda q: next((a for a in q["actors"] if a.get("kind")), None)
+        human = lambda q: next((a for a in q["actors"] if not a.get("kind")), None)
+        assert all(beast(q) and beast(q).get("_ksz", 0) >= 1.5 for q in sc[:7]), [q["actors"] for q in sc[:7]]   # in jeder Außen-Szene ein Tier, das den Menschen überragt
+        assert beast(sc[0]).get("_grow") and not sc[0].get("props"), sc[0]                           # „wachsen“ wächst im Bild, keine Waage
+        assert beast(sc[1])["kind"] == "cat" and beast(sc[1]).get("_down"), sc[1]["actors"]          # „Beine knicken ein“: liegt auf dem Rücken
+        assert beast(sc[2])["kind"] == "eagle" and not sc[2].get("weather"), sc[2]
+        assert beast(sc[3])["kind"] == "eagle" and beast(sc[3]).get("_ground"), sc[3]["actors"]      # „Hundertfache“ ist kein Hund; „kann er nicht mehr abheben“ steht am Boden
+        assert [a.get("kind") for a in sc[4]["actors"]] == ["dog", "dog"] and not sc[4].get("crowd"), sc[4]   # Rudel in verlassenen Straßen: mehrere Tiere, kein Mensch
+        assert places.resolve(stage.backdrop(sc[5])) in ("forest", "street") and not sc[5].get("overlay"), sc[5]   # spielt auf der Erde, nicht auf dem Mond; kein erfundenes Schlagwort auf dem Tier
+        assert places.resolve(stage.backdrop(sc[6])) == "underwater" and beast(sc[6])["kind"] == "whale" and human(sc[6]) is None, sc[6]
+        assert beast(sc[7]) is None, sc[7]["actors"]                                                # im Klassenzimmer kein Riesentier
+        assert all("?" not in str(a.get("emote") or "") for q in sc for a in q["actors"]), "Fragezeichen ohne Frage"
+        assert all(human(q)["pos"] != human(p_)["pos"] for q, p_ in zip(sc[1:4], sc[:3])), "zweimal derselbe Aufbau"
+        for q in (sc[0], sc[1], sc[3]):                                                              # Tier und Mensch stehen nebeneinander, nicht ineinander; nichts ragt aus dem Bild
+            _, _, _, ac, _, _ = stage._prepare(dict(q), {"du": {}})
+            im = frame(dict(q), {"du": {}}, 2.8).convert("RGB")
+            im0 = frame(dict(q, actors=[a for a in q["actors"] if not a.get("kind")]), {"du": {}}, 2.8).convert("RGB")
+            from PIL import ImageChops as _IC
+            hx = human(q)["pos"]
+            diff = _IC.difference(im, im0).convert("L").point(lambda v: 255 if v > 90 else 0)
+            col = diff.crop((hx - 70, 760, hx + 70, 1220)).resize((14, 46)).getdata()
+            assert sum(1 for v in col if v > 127) < len(col) * 0.3, ("Tier steht auf dem Menschen", hx, sum(1 for v in col if v > 127))
+            far = diff.crop((560, 700, 1040, 1230) if hx < 540 else (40, 700, 520, 1230)).resize((48, 53)).getdata()
+            assert sum(1 for v in far if v > 127) > len(far) * 0.05, ("Tier nicht riesig", hx, sum(1 for v in far if v > 127))
+        small = frame(dict(sc[0]), {"du": {}}, 0.1).convert("RGB")
+        big = frame(dict(sc[0]), {"du": {}}, 2.9).convert("RGB")
+        assert small.tobytes() != big.tobytes()
+        assert not stage.giant_story([], "Der Riesenkonzern und seine Zentrale")                     # „riesig“ ohne Tiere: keine Riesentier-Regie
+    check("Riesentiere (Video 267): Tier überragt den Menschen in jeder Außen-Szene, wächst/liegt/steht am Boden nach dem Satz, Rudel ohne Menschen, kein Mond, kein Tier im Zimmer", _giant267)
     check("Motivation (Video 266): Karton-Träger bleibt im Bild, „Arme hoch“ hebt beide Arme", _speech266)
     check("Motivation (Video 264): Bildplan-Satz bestimmt Sitzen/Handy/Karton, Gehirn als Figur statt leerem Labor, Wanduhr an der Wand, Figur läuft nicht ins Ding", _speech264)
     raw_plan = [{"text": f"Satz {i}.", "see": "Du stehst da.", "place": "bad", "actors": [{"id": "du", "action": "talk", "speaks": True}]} for i in range(9)]
