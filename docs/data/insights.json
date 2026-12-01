@@ -1,18 +1,18 @@
 {
- "updated": 1796141821.0870037,
+ "updated": 1796144271.397358,
  "enough": true,
  "counted": 60,
- "total": 61,
+ "total": 62,
  "needed": 6,
  "categories": [
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 7,
-   "avg_views": 1990,
+   "avg_views": 1991,
    "avg_likes": 44.6,
    "like_rate": 2.24,
-   "avg_score": 2683
+   "avg_score": 2684
   },
   {
    "slug": "liebe",
@@ -27,7 +27,7 @@
    "slug": "mysterien",
    "name": "🕵️ Mysterien & Rätsel",
    "n": 2,
-   "avg_views": 1814,
+   "avg_views": 1815,
    "avg_likes": 40.5,
    "like_rate": 2.23,
    "avg_score": 2452
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 10,
-   "avg_views": 1514,
+   "avg_views": 1517,
    "avg_likes": 41.8,
    "like_rate": 2.76,
-   "avg_score": 2159
+   "avg_score": 2162
   },
   {
    "slug": "storys",
@@ -63,19 +63,19 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 5,
-   "avg_views": 1238,
+   "avg_views": 1239,
    "avg_likes": 31.8,
    "like_rate": 2.57,
-   "avg_score": 1735
+   "avg_score": 1736
   },
   {
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 4,
-   "avg_views": 1288,
+   "avg_views": 1297,
    "avg_likes": 27.8,
-   "like_rate": 2.16,
-   "avg_score": 1719
+   "like_rate": 2.14,
+   "avg_score": 1728
   },
   {
    "slug": "motivation",
@@ -99,10 +99,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 3,
-   "avg_views": 787,
+   "avg_views": 784,
    "avg_likes": 22.7,
-   "like_rate": 2.88,
-   "avg_score": 1147
+   "like_rate": 2.89,
+   "avg_score": 1144
   },
   {
    "slug": "nachricht",
@@ -116,18 +116,18 @@
  ],
  "weights": {
   "fakten": 1.08,
-  "grusel": 0.58,
+  "grusel": 0.57,
   "tiere": 0.87,
   "whatif": 1.15,
   "comedy": 1.35,
-  "vergleich": 0.86,
+  "vergleich": 0.87,
   "motivation": 0.84,
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1990 Aufrufe, 2.24 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1991 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2040 zu 1340 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2041 zu 1340 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -137,23 +137,23 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "nummer",
   "unbekannte",
-  "klassikers",
-  "eines",
+  "nummer",
   "jede",
-  "scheibe"
+  "klassikers",
+  "scheibe",
+  "eines"
  ],
  "top": [
   {
    "id": 168,
    "title": "Warum du ausgerechnet auf Beerdigungen lachen musst",
    "category": "comedy",
-   "views": 3956,
+   "views": 3957,
    "likes": 55,
    "comments": 1,
    "shares": 0,
-   "score": 4811
+   "score": 4812
   },
   {
    "id": 46,
