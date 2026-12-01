@@ -10622,5 +10622,47 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Bei der Prüfung verworfen: Tierkopf über dem Menschen, Titelbild zeigt Lieferwagen"
+ },
+ {
+  "id": 269,
+  "category": "whatif",
+  "topic": "Was wäre, wenn Tiere riesenhaft nach oben wachsen würden? – Vorgaben: Das Drehbuch braucht mindestens 200 Wörter und 21 Szenen: Übernimm ALLE folgenden Sätze in dieser Reihenfolge fast wörtlich, je Satz eine Szene, nichts weglassen, nichts zusammenfassen. Erster Satz genau so: Alle Tiere der Welt wachsen plötzlich auf das Zehnfache. Deine Katze ist jetzt so groß wie ein Lieferwagen. Klingt nach Monsterfilm, aber die Physik macht sofort Schluss damit. Zehnmal so groß heißt nämlich tausendmal so schwer. Die Knochen werden aber nur hundertmal so stark. Die Riesenkatze wiegt vier Tonnen und ihre Beine knicken einfach ein. Insekten trifft es am härtesten. Sie haben keine Lunge, die Luft sickert nur durch winzige Röhren in den Körper. Bei einer Riesenbiene reicht das nicht mehr, sie erstickt. Auch der Adler hat ein Problem. Seine Flügel sind zwanzig Meter breit, aber er ist tausendmal schwerer. Die Flügelfläche wächst nur auf das Hundertfache, also kann er nicht mehr abheben. Der riesige Hund kämpft mit der Hitze. Sein Körper erzeugt viel mehr Wärme, als die Haut abgeben kann. Und alle haben Hunger: Ein Riesentier braucht weit über hundertmal so viel Futter. Nach wenigen Tagen sind Wiesen und Wälder kahl gefressen. Nur im Meer geht es gut, denn das Wasser trägt das Gewicht. Deshalb ist der Blauwal schon heute das größte Tier der Erde. An Land setzt die Schwerkraft jedem Körper eine Grenze. Genau darum gibt es keine Riesenspinnen, auch wenn Filme das gern zeigen. Welches Tier würdest du trotzdem gern einmal in Riesengröße sehen? Zahlen: nur zehnfach, zehnmal, hundertmal, tausendmal, vier Tonnen und zwanzig Meter, sonst keine Zahlen, keine Jahreszahlen, keine Markennamen. Jede Szene spielt draußen (Straße, Park, Wald, Berg, Wiese, Meer), nie in einem Zimmer oder Labor, nie im Weltall. Figuren: nur du und die Tiere, keine Grafik-Einstellungen. Beschreibung handelt von der Physik riesiger Tiere. Titel: Was wäre, wenn alle Tiere zehnmal so groß wären? Titelbild-Text: TIERE WERDEN RIESIG",
+  "status": "rendered",
+  "created": 1796155805.371278,
+  "title": "Was wäre, wenn alle Tiere zehnmal so groß wären?",
+  "description": "Was passiert, wenn deine Katze plötzlich vier Tonnen wiegt?\nWir spielen die verrückteste Was-wäre-wenn-Frage der Biologie durch und zeigen, warum die Physik Riesen-Tieren sofort einen Strich durch die Rechnung macht.\nWelches Tier würdest du trotzdem gern mal in Riesen-Größe sehen?",
+  "hashtags": [
+   "#shorts",
+   "#tiere",
+   "#physik",
+   "#whatif",
+   "#foryou",
+   "#viral",
+   "#tierfakten",
+   "#biologie"
+  ],
+  "tags": [
+   "tiere",
+   "physik",
+   "biologie",
+   "was waere wenn",
+   "riesige tiere",
+   "katze",
+   "insekten",
+   "blauwal",
+   "schwerkraft"
+  ],
+  "thumb_text": "TIERE WERDEN RIESIG",
+  "missing": null,
+  "cover_ms": 71757,
+  "duration": 71.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
