@@ -10536,5 +10536,48 @@
   "yt_thumb_at": 1796144269.2736745,
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
+ },
+ {
+  "id": 267,
+  "category": "whatif",
+  "topic": "Was wäre, wenn Tiere riesenhaft nach oben wachsen würden?",
+  "status": "review",
+  "created": 1796148583.4294205,
+  "title": "Was wäre, wenn Tiere gigantisch groß würden?",
+  "description": "Was passiert, wenn die Natur plötzlich komplett eskaliert?\nWir spielen durch, was gigantische Tiere für die Menschheit bedeuten.\nWürdest du das überleben oder sofort rennen?",
+  "hashtags": [
+   "#shorts",
+   "#fyp",
+   "#viral",
+   "#tiere",
+   "#wissenschaft",
+   "#whatif",
+   "#experiment"
+  ],
+  "tags": [
+   "tiere",
+   "was waere wenn",
+   "biologie",
+   "riesen",
+   "giganten",
+   "evolution",
+   "natur",
+   "wissenschaft",
+   "fakten"
+  ],
+  "thumb_text": "TIERE WERDEN RIESIG",
+  "missing": null,
+  "cover_ms": 79599,
+  "duration": 79.5,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-01 21:00",
+  "review_at": 1796149111.4868429
  }
 ]

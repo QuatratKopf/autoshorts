@@ -1,0 +1,382 @@
+{
+ "title": "Was wäre, wenn Tiere gigantisch groß würden?",
+ "scenes": [
+  {
+   "text": "Alle Tiere auf der Erde wachsen plötzlich gigantisch nach oben.",
+   "see": "Alle Tiere auf der Erde wachsen plötzlich gigantisch nach oben in der Stadt.",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_insekt"
+    },
+    {
+     "type": "scale"
+    }
+   ],
+   "actors": [
+    {
+     "id": "_biene",
+     "kind": "bee",
+     "action": "idle",
+     "pos": "right",
+     "speaks": false
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Schon nach zehn Sekunden zeigen sich die ersten tödlichen physikalischen Probleme.",
+   "see": "Schon nach zehn Sekunden zeigen sich physikalische Probleme am Boden.",
+   "place": "street",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "tense",
+   "crowd": "worried",
+   "graphic": {
+    "type": "number",
+    "kicker": "10 SEKUNDEN",
+    "value": "10",
+    "label": "SEKUNDEN",
+    "dark": false
+   },
+   "hud": "10 SEKUNDEN"
+  },
+  {
+   "text": "Aufgrund ihrer neuen Masse brechen Insekten sofort unter ihrem eigenen Gewicht zusammen.",
+   "see": "Insekten brechen unter ihrem eigenen Gewicht zusammen.",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_insekt"
+    },
+    {
+     "type": "scale"
+    }
+   ],
+   "actors": [
+    {
+     "id": "_biene",
+     "kind": "bee",
+     "action": "idle",
+     "pos": "right",
+     "speaks": false
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Aber auch Tiere mit starkem Skelett würden unter ihrer neuen Masse leiden.",
+   "see": "Tiere mit starkem Skelett leiden unter ihrer neuen Masse.",
+   "place": "forest",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "worried",
+     "pos": "center",
+     "emote": "?"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nach einer Stunde haben Vögel die Kontrolle über den gesamten Luftraum übernommen.",
+   "see": "Vögel haben die Kontrolle über den Luftraum übernommen.",
+   "place": "street",
+   "time": "day",
+   "weather": "wind",
+   "shot": "event",
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "card",
+    "text": "LUFTMEER"
+   },
+   "hud": "1 STUNDE"
+  },
+  {
+   "text": "Ein gewöhnlicher Adler misst jetzt plötzlich zwanzig Meter von Flügelspitze zu Flügelspitze.",
+   "see": "Ein gewöhnlicher Adler misst jetzt zwanzig Meter.",
+   "place": "park",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "plane"
+    }
+   ],
+   "actors": [
+    {
+     "id": "_tier",
+     "kind": "eagle",
+     "hero": true,
+     "action": "idle",
+     "speaks": false,
+     "pos": "center",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "worried"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "20 METER"
+   }
+  },
+  {
+   "text": "Nach einem Tag reicht der normale Sauerstoffgehalt der Atmosphäre nicht mehr aus.",
+   "see": "Der normale Sauerstoffgehalt der Atmosphäre reicht nicht mehr aus.",
+   "place": "mountain",
+   "time": "day",
+   "weather": "storm",
+   "shot": "event",
+   "mood": "tense",
+   "hud": "TAG 1"
+  },
+  {
+   "text": "Die gigantischen Lungen dieser Tiere verbrauchen rasant jede verfügbare Luft.",
+   "see": "Die gigantischen Lungen dieser Tiere verbrauchen jede verfügbare Luft.",
+   "place": "forest",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "worried",
+     "pos": "center",
+     "emote": "?"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nach einer Woche bricht das weltweite Nahrungssystem komplett zusammen.",
+   "see": "Das weltweite Nahrungssystem bricht komplett zusammen.",
+   "place": "worldmap",
+   "time": "day",
+   "mood": "sad",
+   "hud": "TAG 7"
+  },
+  {
+   "text": "Eine einzige hungrige Katze frisst nun einen ganzen Kleinwagen als Snack.",
+   "see": "Eine hungrige Katze frisst nun einen ganzen Kleinwagen.",
+   "place": "street",
+   "backdrop": {
+    "sky": "day",
+    "ground": "road",
+    "elements": [
+     "street"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier",
+     "pos": "center",
+     "hero": true,
+     "speaks": false
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "card",
+    "text": "HUNGRIG"
+   }
+  },
+  {
+   "text": "Nach einem Monat wandern riesige Rudel durch die verlassenen Straßen der Städte.",
+   "see": "Riesige Rudel wandern durch die verlassenen Straßen der Städte.",
+   "place": "street",
+   "time": "day",
+   "mood": "scary",
+   "hud": "MONAT 1"
+  },
+  {
+   "text": "Der Mensch steht plötzlich nicht mehr ganz oben in der Nahrungskette.",
+   "see": "Der Mensch steht plötzlich nicht mehr ganz oben in der Nahrungskette.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Nach einem Jahr hat sich die Natur den Planeten endgültig zurückgeholt.",
+   "see": "Die Natur hat sich den Planeten endgültig zurückgeholt.",
+   "place": "space",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "NEUE ÄRA"
+   },
+   "hud": "JAHR 1"
+  },
+  {
+   "text": "Städte sind nur noch grüne Ruinen für gigantische Kreaturen.",
+   "see": "Städte sind nur noch grüne Ruinen für gigantische Kreaturen.",
+   "place": "ruins",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "",
+     "pos": "center",
+     "emote": "?"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Unsere Technik ist nutzlos gegen diese biologische Urgewalt.",
+   "see": "Unsere Technik ist nutzlos gegen diese biologische Urgewalt.",
+   "place": "ruins",
+   "time": "day",
+   "props": [
+    {
+     "type": "generator"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "NUTZLOS"
+   }
+  },
+  {
+   "text": "Nach zehn Jahren existiert unsere Zivilisation nur noch in Geschichtsbüchern.",
+   "see": "Unsere Zivilisation existiert nur noch in Geschichtsbüchern.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "shelf"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "emotion": "sad",
+     "to": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "sad",
+   "overlay": {
+    "type": "card",
+    "text": "GESCHICHTE"
+   },
+   "hud": "JAHR 10"
+  },
+  {
+   "text": "Die Erde atmet auf und die Giganten regieren die Welt.",
+   "see": "Die Erde atmet auf und die Giganten regieren die Welt.",
+   "place": "mountain",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "think",
+     "emotion": "",
+     "pos": "center",
+     "emote": ""
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Niemand hat diesen massiven Wandel kommen sehen.",
+   "see": "Niemand hat diesen massiven Wandel kommen sehen.",
+   "place": "mountain",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Deshalb fängt die Evolution heute wieder ganz von vorne an.",
+   "see": "Deshalb fängt die Evolution heute wieder ganz von vorne an.",
+   "place": "forest",
+   "time": "day",
+   "props": [
+    {
+     "type": "sprout"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "",
+     "pos": "left",
+     "emote": "?"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "NEU"
+   }
+  }
+ ]
+}
