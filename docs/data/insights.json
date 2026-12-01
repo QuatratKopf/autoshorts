@@ -1,5 +1,5 @@
 {
- "updated": 1796104178.8101568,
+ "updated": 1796106026.0709133,
  "enough": true,
  "counted": 57,
  "total": 60,
@@ -73,18 +73,18 @@
    "name": "🐾 Tierwelt",
    "n": 5,
    "avg_views": 1237,
-   "avg_likes": 31.4,
-   "like_rate": 2.54,
-   "avg_score": 1728
+   "avg_likes": 31.6,
+   "like_rate": 2.55,
+   "avg_score": 1731
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
-   "avg_views": 1139,
+   "avg_views": 1140,
    "avg_likes": 33.7,
-   "like_rate": 2.96,
-   "avg_score": 1657
+   "like_rate": 2.95,
+   "avg_score": 1658
   },
   {
    "slug": "musik",
@@ -137,8 +137,8 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "unbekannte",
   "nummer",
+  "unbekannte",
   "scheibe",
   "jede",
   "klassikers",
