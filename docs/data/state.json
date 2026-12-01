@@ -78,20 +78,20 @@
   "qa5v1ywsb"
  ],
  "last_stats": 1796124521.4317617,
- "next_id": 263,
+ "next_id": 264,
  "connected": {
   "youtube": {
    "name": "Wissens Wert 💬",
    "since": "2026-11-10"
   }
  },
- "voice_wps": 2.658,
+ "voice_wps": 2.791,
  "last_trends": 1796116363.1477404,
  "tiktok_handle": "wissens..wert",
  "last_poster": {
   "hero": "agent",
-  "palette": 0,
-  "video": 262
+  "palette": 2,
+  "video": 263
  },
  "cat_credit": {
   "fakten": -0.35999999999999677,
