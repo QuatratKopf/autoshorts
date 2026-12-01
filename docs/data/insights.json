@@ -1,5 +1,5 @@
 {
- "updated": 1796096493.5724075,
+ "updated": 1796097850.12133,
  "enough": true,
  "counted": 57,
  "total": 60,
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 3,
-   "avg_views": 1138,
+   "avg_views": 1139,
    "avg_likes": 33.7,
    "like_rate": 2.96,
-   "avg_score": 1656
+   "avg_score": 1657
   },
   {
    "slug": "musik",
@@ -139,10 +139,10 @@
   "remix",
   "nummer",
   "unbekannte",
-  "scheibe",
-  "klassikers",
   "eines",
-  "jede"
+  "scheibe",
+  "jede",
+  "klassikers"
  ],
  "top": [
   {
