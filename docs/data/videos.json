@@ -10402,7 +10402,7 @@
   "id": 264,
   "category": "motivation",
   "topic": "Disziplin ist die einzige Form von echter Selbstliebe.",
-  "status": "review",
+  "status": "discarded",
   "created": 1796137858.072769,
   "title": "Disziplin ist die einzige Form von echter Selbstliebe",
   "description": "Erfahre, warum harte Regeln dir plötzlich echte Freiheit schenken.\nBist du bereit für die Wahrheit über dich?",
@@ -10442,6 +10442,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-01 18:00",
-  "review_at": 1796138484.2173345
+  "review_at": 1796138484.2173345,
+  "error": "Bei der Prüfung verworfen: Bild passt nicht zum Satz: leeres Labor, Figur steht in Uhr und Waage, Sitzen als Stehen"
  }
 ]
