@@ -10679,7 +10679,7 @@
   "id": 270,
   "category": "tiere",
   "topic": "Der allerletzte Tag der Mammuts auf Erden",
-  "status": "review",
+  "status": "discarded",
   "created": 1796206214.9007232,
   "title": "Der allerletzte Tag der Mammuts auf Erden",
   "description": "Was ging im Kopf des allerletzten Mammuts vor?\nWir begleiten das riesige Tier durch seine letzten Stunden in eisiger Kälte.\nHättest du gedacht, dass sie länger lebten als die Pyramiden?",
@@ -10716,6 +10716,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-02 13:00",
-  "review_at": 1796206741.976771
+  "review_at": 1796206741.976771,
+  "error": "Bei der Prüfung verworfen: Prüfung: Liste über der Herde, Regen-Sturm, Pyramide abgeschnitten, Stoßzähne abgesägt vor Nachtblau"
  }
 ]
