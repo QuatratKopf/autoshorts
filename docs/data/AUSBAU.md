@@ -1316,3 +1316,7 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
 - `CHART_KICKERS`: „Aufrufe/Klicks/Views“ → Überschrift „AUFRUFE“ statt „KURS“.
 - `writer.write_script`: Eine feste Ecken-Zeile mit Jahreszahl („DEZEMBER 2026“) entfällt, wenn die Sätze noch andere Jahre nennen.
 - Selbsttest: `_gta277`.
+- Nachtrag nach dem zweiten Neubau (Video 278, verworfen): `stage.find_figure` liest „drei Komma sieben neun Milliarden“ als 3,79 (vorher Zähler „9 MRD. DOLLAR“),
+  `_fmt_num` zeigt zwei Nachkommastellen. Nennt nur der Bildsatz (`see`) einen Kalender, kommt er als Requisite dazu (Anfang von `direct`) – viermal liefen sonst
+  Passanten durchs Büro; nach einer Szene ohne Dinge am selben Ort wird er von einer späteren Regel noch gestrichen (offen). „fast viermal so viel … in drei Tagen“:
+  der Zähler „3 TAGE“ wird zur Karte „FAST 4-MAL SO VIEL“. `writer`: „zweieinhalbunddreißig“ → „zweiunddreißig Komma fünf“.

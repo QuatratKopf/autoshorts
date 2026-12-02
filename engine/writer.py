@@ -671,6 +671,8 @@ def polish(js, topic=""):
                                 r"\1 \2", sc["text"])   # „Jeden Tagscrollst du“ – zusammengeklebte Wörter (Video 173)
             sc["text"] = re.sub(r"(?<![Ii]ch )(?<![Ii]ch dann )\b([Ll])ese(?= (?:nur|genau|einfach|jetzt|heute|täglich|jeden|eine|einen|ein|zwei|drei|fünf|zehn|das|die|den|dir|dein|deine|mal|bitte)\b)",
                                 lambda m_: ("L" if m_.group(1) == "L" else "l") + "ies", sc["text"])   # „Schlage das Buch auf und lese genau eine Seite.“ – Befehlsform heißt „lies“ (Video 217)
+            sc["text"] = re.sub(r"(?i)\b(ein|zwei|drei|vier|fünf|sechs|sieben|acht|neun)einhalbund(zwanzig|dreißig|vierzig|fünfzig|sechzig|siebzig|achtzig|neunzig)\b",
+                                lambda m_: m_.group(1) + "und" + m_.group(2) + " Komma fünf", sc["text"])   # „zweieinhalbunddreißig Millionen“ für 32,5 (Prüfung 2.12.2026, Video 278)
             sc["text"] = re.sub(r"\b([Ee])s war ((?:nämlich |eben |ja |wirklich )?nur du)\b", r"\1s warst \2", sc["text"])   # „Es war nämlich nur du.“ (Video 160)   # „viertausendviershundert“
             sc["text"] = re.sub(r"(?i)\b(zwanzig|dreißig|vierzig|fünfzig|sechzig|siebzig|achtzig|neunzig)[ -]und[ -](ein|eins|zwei|drei|vier|fünf|sechs|sieben|acht|neun)\b",
                                 lambda m: (m.group(2).lower().replace("eins", "ein") + "und" + m.group(1).lower()), sc["text"])   # „neunzig und drei Kilometer“ → „dreiundneunzig“ (Video 154: Zähler zeigte „3 KM“)

@@ -1182,7 +1182,16 @@ def find_figure(text):
             continue
         if i >= 2 and ws[i - 1].lower().strip(".,") == "komma" and _number(ws[i - 2]) is not None and 0 <= v < 10 and v == int(v):
             v = _number(ws[i - 2]) + v / 10               # „zweiundzwanzig Komma fünf Stunden“ sind 22,5 – nicht „5 STUNDEN“ (Video 178)
-        j, unit = i + 1, []
+            k_d, place_d = i + 1, 100                      # „drei Komma sieben neun Milliarden“ sind 3,79 – nicht „9 MRD.“ (Prüfung 2.12.2026, Video 278)
+            while k_d < len(ws) and place_d <= 1000 and _number(ws[k_d]) is not None and 0 <= _number(ws[k_d]) < 10 and _number(ws[k_d]) == int(_number(ws[k_d])) \
+                    and ws[k_d].lower().strip(".,") not in ("ein", "eine", "einen", "einem", "einer"):
+                v, place_d, k_d = round(v + _number(ws[k_d]) / place_d, 3), place_d * 10, k_d + 1
+            dec_end = k_d
+        else:
+            dec_end = i + 1
+            if i >= 3 and ws[i - 2].lower().strip(".,") == "komma" and _number(ws[i - 1]) is not None and 0 <= _number(ws[i - 1]) < 10 and _number(ws[i - 3]) is not None and 0 <= v < 10:
+                continue                                  # zweite Nachkommastelle („… sieben NEUN Milliarden“) ist keine eigene Zahl
+        j, unit = dec_end, []
         if j < len(ws) and ws[j].lower().strip(".,;:!?") in _SCALE:
             unit.append(_SCALE[ws[j].lower().strip(".,;:!?")])
             j += 1
@@ -1202,7 +1211,7 @@ def _fmt_num(v):
     if abs(v - round(v)) < 1e-9:
         v = int(round(v))
         return f"{v:,}".replace(",", ".") if v >= 10000 else str(v)
-    return f"{v:.1f}".replace(".", ",")
+    return (f"{v:.1f}" if abs(v * 10 - round(v * 10)) < 1e-9 else f"{v:.2f}").replace(".", ",")   # 3,79 bleibt 3,79 (Video 278)
 
 
 def auto_graphic(text, hud=""):
@@ -1401,6 +1410,13 @@ def direct(scenes, times, topic="", style="", look=""):
             if said_pl and places.resolve(said_pl) == places.resolve(sc["place"]) and places.resolve(sc["place"]) in places.PLACES \
                     and places.resolve(sc["place"]) not in [places.EL_ALIASES.get(str(e_).lower(), str(e_).lower()) for e_ in sc["backdrop"].get("elements") or []]:
                 sc["backdrop"] = None                     # enthält die Landschaft den Ort selbst (Wald mit Schneeboden), ist sie kein Widerspruch: der Winterwald bleibt verschneit (Video 199)
+    for sc in scenes:                                     # „Ein Wandkalender zeigt das Datum“ stand nur im Bildsatz, ohne Requisite: viermal liefen Passanten durchs Büro, kein Kalender (Prüfung 2.12.2026, Video 278)
+        if isinstance(sc, dict) and sc.get("shot") not in ("graphic", "insert", "mirror") and _re0.search(r"kalender", str(sc.get("see") or "").lower()) \
+                and not any("kalen" in _pkey(q) or "calendar" in _pkey(q) for q in (sc.get("props") or [])) and len(sc.get("props") or []) < 2 \
+                and not isinstance(backdrop(sc), dict) and places.resolve(backdrop(sc)) not in places.OUTDOOR and "kalender" in extras.PROP_ALIASES:
+            sc["props"] = list(sc.get("props") or []) + [{"type": "kalender"}]
+            if sc.get("crowd") == "walk":
+                sc["crowd"] = ""
     for sc in scenes:                                     # erfundene Uhrzeit („02:00 UHR · WALD“) in der Ecke oder über einer Zahl: sagt der Satz keine Uhrzeit, entfällt sie
         if not isinstance(sc, dict) or _re0.search(r"\buhr\b", str(sc.get("text") or "").lower()):
             continue
@@ -2826,6 +2842,10 @@ def direct(scenes, times, topic="", style="", look=""):
         if isinstance(sc, dict) and isinstance(sc.get("props"), list) and str(sc.get("shot") or "") not in ("insert", "graphic") \
                 and any(isinstance(a_, dict) and not a_.get("kind") for a_ in sc.get("actors") or []) and not _re0.search(r"schuh|sneaker|stiefel|turnschuh", str(sc.get("text") or "").lower()):
             sc["props"] = [q for q in sc["props"] if _pkey(q).replace("lib_", "") not in ("schuh", "schuhe", "shoe")]   # ein einzelner Schuh auf einem Tischchen, von dem der Satz nicht spricht (Video 242) – die Figur hat ihre Schuhe an
+    for sc in scenes:                                     # „GTA 6 nahm an einem Tag fast viermal so viel ein wie Teil fünf in drei Tagen“ mit Zähler „3 TAGE“ (Videos 277/278):
+        m_x = _re0.search(r"\b(fast |knapp |über |mehr als |rund |etwa )?(\w+?)mal so (viel|groß|hoch|schnell|lang|schwer|teuer|stark)", str(sc.get("text") or "").lower()) if isinstance(sc, dict) else None
+        if m_x and _number(m_x.group(2)) and isinstance(sc.get("overlay"), dict) and sc["overlay"].get("type") == "counter" and sc.get("shot") != "graphic":
+            sc["overlay"] = {"type": "card", "text": ((m_x.group(1) or "").strip() + " " + _fmt_num(_number(m_x.group(2))) + "-MAL SO " + m_x.group(3)).strip().upper()}   # der Vergleich ist die Aussage, nicht die Nebenzahl
     for sc in scenes:
         if not isinstance(sc, dict) or not isinstance(sc.get("props"), list):
             continue

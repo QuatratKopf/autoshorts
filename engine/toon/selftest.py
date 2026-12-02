@@ -1226,6 +1226,18 @@ def main():
         assert T[6].get("actors") or T[6].get("props") or T[6].get("crowd"), "kein leerer Balkon"
         for sc_ in (T[1], T[3], T[6]):
             assert frame(sc_).getbbox()
+        assert stage.find_figure("Drei Komma sieben neun Milliarden Dollar an einem einzigen Tag.") == {"type": "counter", "label": "", "value": 3.79, "unit": "MRD. DOLLAR"}   # Video 278: „9 MRD. DOLLAR“
+        assert stage.find_figure("Schon vor dem Start waren zweiunddreißig Komma fünf Millionen Exemplare verkauft.")["value"] == 32.5 and stage._fmt_num(3.79) == "3,79" and stage._fmt_num(32.5) == "32,5"
+        T2 = [{"text": "So viel hat noch kein Spiel eingespielt.", "place": "livingroom", "time": "day", "actors": du("talk")},
+              {"text": "Das Spiel heißt Grand Theft Auto sechs.", "place": "office", "time": "day", "props": [{"type": "computer"}], "actors": du("talk")},
+              {"text": "Erschienen am neunzehnten November zweitausendsechsundzwanzig.", "see": "Ein Wandkalender zeigt das Datum im November", "place": "office", "time": "day", "crowd": "walk"},
+              {"text": "GTA sechs nahm an einem Tag fast viermal so viel ein wie GTA fünf in drei Tagen.", "place": "livingroom", "time": "day", "actors": du("talk"),
+               "overlay": {"type": "counter", "label": "", "value": 3, "unit": "TAGE"}},
+              {"text": "Hast du es schon gespielt?", "place": "livingroom", "time": "day", "actors": du("talk")}]
+        stage.direct(T2, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T2))], "GTA 6", "fakten")
+        if "kalender" in extras.PROP_ALIASES:
+            assert any("kalen" in key(q) for q in T2[2].get("props") or []) and T2[2].get("crowd") != "walk", "Kalender aus dem Bildsatz"
+        assert T2[3]["overlay"] == {"type": "card", "text": "FAST 4-MAL SO VIEL"}, T2[3]["overlay"]
     check("Videos 276/277: Trailer kein Anhänger, Aufrufe statt Kurs, Palmenstrand, kein leerer Balkon", _gta277)
 
     def _msg240():                                               # Prüfung 28.11.2026, Video 240 „Unbekannte Nummer schickt Countdown“: Bildschirme zeigen das Gesicht, Router blinkt rot, Nachricht bleibt der Einstieg
