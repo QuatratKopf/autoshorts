@@ -448,6 +448,16 @@ def _ausbau0212():
         for a_ in sc_.get("actors") or []:
             if a_.get("action") == "walk" and len(sc_["actors"]) == 1:
                 assert (float(a_["pos"]) <= 540) == (a_.get("facing") == "right") and a_.get("_ksz", 9) <= 1.3, ("schreitet vorwärts ins Bild", a_.get("pos"), a_.get("facing"))
+    # Video 271: „alles liegt unter Eis begraben“ legt das Tier nicht hin; eine Zahlen-Grafik wird zur Karte über dem Tier
+    sd3 = stage.direct([{"text": t_, "place": "snow", "shot": s_, "graphic": g_, "weather": "cold", "actors": [], "props": [], "overlay": None} for t_, s_, g_ in (
+        ("Sechs Tonnen Gewicht lasten auf seinen müden Beinen.", "graphic", {"type": "number", "value": "6", "label": "TONNEN"}),
+        ("Er sucht Gras und Moos, doch alles liegt unter Eis begraben.", "", None),
+        ("Seine Schritte werden langsamer und langsamer.", "", None),
+        ("Dann liegt das Mammut regungslos im Schnee.", "", None),
+        ("Warum genau sie am Ende ausstarben, ist bis heute nicht sicher geklärt.", "graphic", {"type": "badge", "text": "WARUM"}))], [(k * 4.0, k * 4.0 + 4.0) for k in range(5)], topic_, "fakten")
+    assert sd3[4].get("shot") != "graphic" and sd3[4]["actors"] and sd3[4]["actors"][0]["kind"] == "mammoth", ("Schlagwort-Tafel wird zum Tier im Schnee", sd3[4].get("shot"))
+    assert sd3[0].get("shot") != "graphic" and (sd3[0].get("overlay") or {}).get("text") == "6 TONNEN" and sd3[0]["actors"][0]["kind"] == "mammoth", ("Zahl als Karte über dem Tier", sd3[0].get("shot"), sd3[0].get("overlay"))
+    assert [sc_["actors"][0]["action"] for sc_ in sd3[1:4]] == ["graze", "graze", "down"], ("liegt erst, wenn das Tier liegt", [sc_["actors"][0]["action"] for sc_ in sd3[1:4]])
     from PIL import Image
     for tt_ in (0.3, 1.7):
         im_ = Image.new("RGBA", (stage.W, stage.H), (0, 0, 0, 0))

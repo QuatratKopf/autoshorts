@@ -5273,7 +5273,7 @@ def _badger_story(scenes, topic="", main_id="du"):
 MAMMOTH_RE = r"\bmammuts?\b|wollhaarmammut|mammutherde|mammutbulle"
 MM_HERD_RE = r"\bherden?\b|millionen|tausende|handvoll|dieser riesen|\bsie\b (?:\w+ ){0,2}(?:lebten|wanderten|zogen|grasten)|wanderten|\bmammuts (?:lebten|wanderten|zogen|grasten)"
 MM_ALONE_RE = r"niemand|\ballein|einsam|allerletzte|letzte[rsn]? (?:mammut|bulle|tier)|einzige[rsn]?\b|kein trompeten"
-MM_DOWN_RE = r"\bsinkt|\bsackt|bricht (?:\w+ ){0,5}zusammen|legt sich|\bliegt\b|schläft (?:\w+ ){0,3}ein|letzte[nr] atemzug|regungslos|für immer"
+MM_DOWN_RE = r"\bsinkt|\bsackt|bricht (?:\w+ ){0,5}zusammen|legt sich|\bliegt (?:\w+ ){0,3}(?:im schnee|am boden|regungslos|reglos|still\b)|(?:\ber|\bes|tier|mammut|bulle) liegt\b|schläft (?:\w+ ){0,3}ein|letzte[nr] atemzug|regungslos|für immer"
 MM_UP_RE = r"steht (?:\w+ ){0,4}auf\b|rappelt|erhebt sich"
 MM_PANT_RE = r"\batmet|\batem\b|keucht|schnauft|gegen den (?:sturm|wind)"
 MM_LOW_RE = r"trinkwasser|klumpen|\bsucht|\bfrisst|\bmoos|\bgras\b|grast|senkt|schwinden|\bmüde|erschöpf|langsamer|zu schaffen|gelenk|schleifen|schnupper|wittert"
@@ -5307,7 +5307,15 @@ def _mammoth_story(scenes, topic="", main_id="du"):
             continue
         low = str(sc.get("text") or "").lower()
         shot = str(sc.get("shot") or "")
-        if shot == "graphic" and graphics.clean(sc.get("graphic")):
+        g_mm = graphics.clean(sc.get("graphic")) if isinstance(sc.get("graphic"), dict) else None   # auch wenn eine frühere Regel die Einstellung schon vom Schaubild zurückgenommen hat
+        if g_mm and str(g_mm.get("type") or "") == "number" and str(g_mm.get("value") or "").strip() and (shot == "graphic" or not sc.get("overlay")):
+            # „Sechs Tonnen Gewicht lasten auf seinen müden Beinen“ als Zahlen-Grafik vor Nachtblau riss mitten aus der Schnee-Geschichte (Video 271):
+            # das Tier bleibt im Bild, die Zahl steht als Karte darüber
+            sc["overlay"] = {"type": "card", "text": (str(g_mm.get("value")).strip() + " " + str(g_mm.get("label") or "").strip()).strip().upper()[:24]}
+            sc["shot"], sc["graphic"], shot = "", None, ""
+        elif g_mm and shot == "graphic" and str(g_mm.get("type") or "") in ("badge", "question"):
+            sc["shot"], sc["graphic"], shot = "", None, ""   # Schlagwort-Tafel „WARUM“ vor violettem Sternenhimmel als Schlussbild (Video 272): die Geschichte bleibt beim Tier im Schnee
+        elif g_mm and shot == "graphic":
             was_insert = True                             # nach einem Schaubild wieder das Tier
             continue
         ins = next((k for pat, k in MM_INSERTS if re.search(pat, low)), "")

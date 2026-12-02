@@ -1274,5 +1274,10 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
 - Selbsttest: `_ausbau0212` um diese Fälle ergänzt.
 - Neubau: Sätze im Thema vorgegeben (Jagd durch Menschen gestrichen – dafür gibt es kein Bild; „brüchige Knochen“ gestrichen – nicht belegt; Schlussfrage ergänzt;
   Beschreibung behauptete „länger lebten als die Pyramiden“).
+- Nachtrag nach dem ersten Neubau (Video 271): „doch alles liegt unter Eis begraben“ traf `MM_DOWN_RE` (`\bliegt\b`) – das Tier lag ab der Mitte 25 Sekunden lang, auch zu
+  „Seine Schritte werden langsamer“. „liegt“ zählt jetzt nur noch mit dem Tier als Subjekt oder mit „im Schnee / am Boden / regungslos“. Eine Zahlen-Grafik („6 TONNEN“
+  vor Nachtblau) wird in Mammut-Geschichten zur Karte über dem Tier.
+- Nachtrag nach dem zweiten Neubau (Video 272, veröffentlicht): Das Schlussbild war eine Schlagwort-Tafel „WARUM“ vor violettem Sternenhimmel. Tafeln der Art `badge` und
+  `question` werden in Mammut-Geschichten zum Tier im Schnee (erst für künftige Videos wirksam).
 - Noch offen: Steinzeit-Jäger haben weiterhin kein Bild. Die Atemwolken des schwer atmenden Mammuts sind auf Schnee nur schwach zu sehen (die Zeichenfläche des Wesens
   lässt vor dem Rüssel kaum Platz). Viele Szenen hintereinander zeigen ein einzelnes Mammut mittig im Schnee – Abwechslung kommt nur aus Größe, Seite und Haltung.
