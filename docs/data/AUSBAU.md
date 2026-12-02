@@ -1259,3 +1259,20 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
 - Drehbuch-Anleitung (`writer`): mammoth. Selbsttest: `_ausbau0212`.
 - Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. Jäger der Steinzeit („der Mensch machte Jagd auf sie“) haben kein Bild; das Mammut hebt beim
   Gehen die Füße nur wenig; eine Tundra ohne Hochgebirge gibt es nicht (Ort `snow` zeigt Berge und Gletscher).
+
+## Prüfung 2.12.2026, 13-Uhr-Termin (Video 270 „Der allerletzte Tag der Mammuts auf Erden“, Kategorie `tiere`)
+- Auslöser: Über der wandernden Herde lag eine Abhak-Liste „LISTE: Europa, Asien, Amerika“ (`_auto_explain`) und deckte die Köpfe zu. Das einzelne schreitende Mammut
+  („Klima erwärmte sich“) lief rückwärts ins Bild, drehte sich mitten im Satz um und war an Rücken und Stoßzahn abgeschnitten. „Gegen den Sturm“ war Regen mit Blitz
+  bei Sonnenschein, die Atemwolken deckten den Rüssel zu. Auf der Wrangelinsel wehten Herbstblätter. Ägypten hatte Kakteen, die Spitze der Pyramide war abgeschnitten.
+  Knochen und Stoßzähne standen als Einschub vor Nachtblau – abgesägte Stoßzähne zu „schleifen fast über den gefrorenen Boden“.
+- `stage._mammoth_story`: Einblendungen außer Karte/Schild/Stempel entfallen. Wetter „storm“/„wind“ oder „Sturm“ im Satz → `blizzard` mit grauem Himmel (`sky: storm`).
+  Schreitet ein einzelnes Tier, kommt es von der Seite, in die es blickt (`pos` 460 → von links, Blick rechts; 620 → von rechts), mit `_ksz` 1,25. Pyramiden: Kulisse
+  `MM_EGYPT` (Dünen, Palmen), `_cam_flat` (weite Kamera, `render_scene`: `flat`, kein Sprung). Einschub auf Knochen: heller Eis-Grund (`_ins_bg: "ice"`, `INSERT_BG["ice"]`).
+  Einschub auf Stoßzähne: kein Einschub mehr, sondern das Tier groß mit gesenktem Kopf (`_headshot`, `_ksz` 2,0 – `render_scene` stellt die Stirnseite mit Abstand an den Rand).
+- `extras.draw_weather`: neues Wetter `blizzard`/`schneesturm` (schräge Flocken, weiße Windfahnen, leichter Schleier – kein Regen, kein Blitz, keine Blätter).
+  Mammut „pant“: Atemwolken klein vor der Rüsselspitze mit blassblauem Rand statt weiß über dem Rüssel.
+- Selbsttest: `_ausbau0212` um diese Fälle ergänzt.
+- Neubau: Sätze im Thema vorgegeben (Jagd durch Menschen gestrichen – dafür gibt es kein Bild; „brüchige Knochen“ gestrichen – nicht belegt; Schlussfrage ergänzt;
+  Beschreibung behauptete „länger lebten als die Pyramiden“).
+- Noch offen: Steinzeit-Jäger haben weiterhin kein Bild. Die Atemwolken des schwer atmenden Mammuts sind auf Schnee nur schwach zu sehen (die Zeichenfläche des Wesens
+  lässt vor dem Rüssel kaum Platz). Viele Szenen hintereinander zeigen ein einzelnes Mammut mittig im Schnee – Abwechslung kommt nur aus Größe, Seite und Haltung.

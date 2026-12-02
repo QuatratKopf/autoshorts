@@ -339,7 +339,7 @@ def _prepare(scene, cast):
         actors.append({"look": look_a, "kind": kind if kind in extras.CREATURES else "",
                        "hold": extras.held_key(a.get("hold")),
                        "action": action, "emotion": str(a.get("emotion") or "").lower(), "emote": a.get("emote") or "", "giant": bool(scene.get("giant")), "small": bool(scene.get("_beside_bed") or a.get("small")), "hero": bool(a.get("hero")), "ksz": float(a["_ksz"]) if isinstance(a.get("_ksz"), (int, float)) and not isinstance(a.get("_ksz"), bool) and 0.2 <= a["_ksz"] <= 4.0 else 0.0, "say": str(a.get("say") or "") if isinstance(a.get("say"), str) else "",
-                       "down": bool(a.get("_down")), "grow": bool(a.get("_grow")), "ground": bool(a.get("_ground")),   # Riesentiere (stage._giant_story): liegt auf dem Rücken / wächst im Bild / Flieger steht am Boden
+                       "headshot": bool(a.get("_headshot")), "down": bool(a.get("_down")), "grow": bool(a.get("_grow")), "ground": bool(a.get("_ground")),   # Riesentiere (stage._giant_story): liegt auf dem Rücken / wächst im Bild / Flieger steht am Boden
                        "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind, "incar": float(a["_incar"]) if isinstance(a.get("_incar"), (int, float)) and not kind else None,
                        "teeth": TEETH_COLORS.get(str(a.get("teeth") or "").lower())})
     for i, a in enumerate(actors):     # zwei Figuren nie auf derselben Stelle
@@ -5285,6 +5285,7 @@ MM_STEPPE_RE = r"steppe|europa|asien|amerika|klima|erwärm|\btaut|grasland"
 MM_INSERTS = ((r"stoßz[aä]hn|stosszahn|elfenbein", "lib_stosszahn"), (r"knochen|gebein", "lib_knochen"))
 MM_STEPPE = {"ground": "dry", "elements": ["mountains", "rocks"]}
 MM_ISLAND = {"ground": "snow", "elements": ["sea", "rocks"]}
+MM_EGYPT = {"ground": "sand", "elements": ["dunes", "palms"]}
 
 
 def mammoth_story(scenes, topic=""):
@@ -5313,7 +5314,12 @@ def _mammoth_story(scenes, topic="", main_id="du"):
         if shot == "insert" and not was_insert and (ins or sc.get("props")) and not re.search(MM_PYRAMID_RE, low):
             if ins:                                       # „Die riesigen Stoßzähne schleifen …“: das Ding groß allein, wie das Drehbuch es will – aber nie zweimal hintereinander
                 sc["props"] = [{"type": ins}]
-            sc.update(actors=[], crowd="", mood="")
+            if ins == "lib_stosszahn":                    # „Die riesigen Stoßzähne schleifen fast über den gefrorenen Boden“: abgesägte Stoßzähne vor dunkelblauem Grund zeigten das nicht (Video 270) – der Kopf des Tiers groß im Bild, gesenkt, die Stoßzähne am Boden
+                sc.update(actors=[beast(pos=540, facing="left" if run % 2 else "right", action="graze", emotion="sad", _ksz=2.0, _headshot=True)], crowd="", float="", place="snow", backdrop=None,
+                          weather="snow" if str(sc.get("weather") or "").lower() in ("snow", "cold", "wind", "storm") else "", props=[], mood="", shot="", overlay=None, _no_cut=True, _no_punch=True, _cute="mammoth", _ov_low=3, time="day", _cam_flat=True, cam_move="pull")
+                run += 1
+            else:
+                sc.update(actors=[], crowd="", mood="", _ins_bg="ice")   # Knochen: heller Eis-Grund statt Nachtblau mitten in einer Tag-Geschichte im Schnee
             was_insert = True
             continue
         was_insert = False
@@ -5321,12 +5327,17 @@ def _mammoth_story(scenes, topic="", main_id="du"):
         emo = "sad" if sad else ""
         wth = str(sc.get("weather") or "").lower()
         wth = wth if wth in ("snow", "cold", "wind", "storm") else ""
-        props, bd, place = [], None, "snow"
+        wth = "blizzard" if wth in ("wind", "storm") or re.search(r"\bsturm|schneesturm|\bstürm", low) and not re.search(r"kein\w* (?:\w+ ){0,2}sturm", low) else wth   # Sturm im Eis ist ein Schneesturm: kein Regen mit Blitz, keine Herbstblätter (Video 270)
+        props, bd, place = [], (dict(places.spec_of("snow") or {}, sky="storm") if wth == "blizzard" and places.spec_of("snow") else None), "snow"   # Schneesturm: grauer Himmel statt Sonnenschein
+        if isinstance(sc.get("overlay"), dict) and str(sc["overlay"].get("type") or "") not in ("card", "tag", "stamp"):
+            sc["overlay"] = None                          # keine Abhak-Liste „LISTE: Europa, Asien, Amerika“ quer über der Herde (Video 270)
         if re.search(MM_UP_RE, low):
             down = False
         if re.search(MM_PYRAMID_RE, low):                 # „… während in Ägypten längst die Pyramiden standen“: die Pyramiden in der Wüste, kein Mammut im Sand
             acts, place, wth = [], "desert", ""
+            bd = dict(MM_EGYPT)                           # Ägypten: Dünen und Palmen – die Kakteen des Orts „desert“ wachsen nur in Amerika (Video 270)
             props = [{"type": "lib_pyramide", "pos": "center"}]
+            sc["_cam_flat"], sc["cam_move"] = True, "pull"   # die Kamera bleibt weit: halbnah war die Spitze der Pyramide abgeschnitten
         elif re.search(MM_DOWN_RE, low) or down:
             down = True
             acts = [beast(pos=560 if run % 2 else 520, facing="left" if run % 2 else "right", action="down", emotion="sad", _ksz=1.6)]
@@ -5347,6 +5358,8 @@ def _mammoth_story(scenes, topic="", main_id="du"):
                 "graze" if re.search(MM_LOW_RE, low) else "walk" if re.search(MM_WALK_RE, low) else "idle"
             x_, ksz_ = ((540, 1.7), (500, 1.55), (580, 1.65))[run % 3] if not alone else ((620, 1.0), (460, 1.0))[run % 2]   # allein in der Weite: klein im großen Bild
             acts = [beast(pos=x_, facing="left" if run % 2 else "right", action="idle" if alone and act == "walk" else act, emotion=emo, _ksz=ksz_)]
+            if acts[0]["action"] == "walk":               # schreitet ins Bild: kommt von der Seite, von der es blickt (sonst lief es rückwärts herein und drehte sich mitten im Satz um), und etwas kleiner – wer läuft, den stellt die Kamera nicht nach seinem Umriss ein (Video 270: Rücken und Stoßzahn abgeschnitten)
+                acts[0].update(pos=620 if run % 2 else 460, _ksz=1.25)
             if re.search(MM_STEPPE_RE, low) and not re.search(r"schnee|\beis\b|frost|kälte|sturm", low):
                 bd, wth = dict(MM_STEPPE), ""
             elif re.search(MM_ISLAND_RE, low):
@@ -5357,6 +5370,8 @@ def _mammoth_story(scenes, topic="", main_id="du"):
             sc["time"] = "day"
         if shot in ("event", "insert", "close", "mirror", "graphic"):
             sc["shot"] = ""
+        if place != "desert":
+            sc.pop("_cam_flat", None)
     return scenes
 
 
@@ -8236,7 +8251,8 @@ def _hint(text):
 
 
 INSERT_BG = {"panic": ((96, 26, 30), (30, 10, 16)), "tense": ((104, 62, 30), (30, 18, 14)), "scary": ((30, 34, 70), (8, 8, 20)),
-             "sad": ((44, 64, 104), (14, 18, 36)), "happy": ((250, 200, 110), (214, 130, 70)), "": ((52, 70, 120), (16, 20, 44))}
+             "sad": ((44, 64, 104), (14, 18, 36)), "happy": ((250, 200, 110), (214, 130, 70)), "": ((52, 70, 120), (16, 20, 44)),
+             "ice": ((238, 246, 253), (150, 186, 226))}       # heller Eis-Grund (stage._mammoth_story, Schlüssel `_ins_bg`)
 _ins_bg = {}
 
 
@@ -8787,6 +8803,9 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
                     lft_w, rgt_w = (fwd_w, back_w) if a_w.get("face") in ("left", "links") else (back_w, fwd_w)
                     a_w["_hw"] = min(lft_w, rgt_w) + 10
                     a_w["x0"] = a_w["x1"] = min(max(a_w["x1"], lft_w + 10), W - 10 - rgt_w) if lft_w + rgt_w + 20 < W else 540.0
+                    if a_w.get("headshot"):               # Kopf groß im Bild (stage._mammoth_story, Stoßzähne): die Stirnseite steht knapp am Rand, der Rumpf läuft hinten aus dem Bild
+                        a_w["x0"] = a_w["x1"] = (430 + fwd_w) if a_w.get("face") in ("left", "links") else (W - 430 - fwd_w)
+                        a_w["_hw"] = 60
                 elif r_w:
                     a_w["_hw"] = r_w[0].width / 2 + 40
                     a_w["x0"] = a_w["x1"] = min(max(a_w["x1"], a_w["_hw"]), W - a_w["_hw"]) if a_w["_hw"] * 2 < W else 540.0
@@ -8838,6 +8857,8 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
         cam["ay"] = 1180.0                                                  # sitzt im Pilotensitz: Der Kopf ist tiefer als bei einer stehenden Figur – mit dem Fixpunkt oben lag die Untertitel-Zeile quer über dem Gesicht (Video 258)
     if (scene.get("_balloon") and isinstance(scene.get("overlay"), dict)) or scene.get("_probe"):
         cam["punch"] = None                                                 # kein Sprung ins Bild: der Ballon wüchse sonst unter das Schild
+    if scene.get("_cam_flat"):
+        cam.update(flat=True, tight=False, punch=None)
     cam["opener"] = index == 0
     cam["move"] = scene.get("cam_move") or ("push", "pan_r", "pull", "pan_l", "push", "pull")[index % 6]
     if moving or str(scene.get("shot") or "") == "close":
@@ -8899,7 +8920,7 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
                 continue
             if (gfx and not (gfx_cut and t >= gfx_cut)) or ins:
                 frame = (graphics.frame(gfx, t, min(dur, gfx_cut) if gfx_cut else dur, str(scene.get("mood") or "").lower()) if gfx
-                         else _insert_frame(ins, t, dur, str(scene.get("mood") or "").lower(), bool(has_ov), neon_look))
+                         else _insert_frame(ins, t, dur, str(scene.get("_ins_bg") or scene.get("mood") or "").lower(), bool(has_ov), neon_look))
                 if still is not None and fidx == min(n_frames - 1, FPS):
                     frame.save(still, quality=92)
                 ff.stdin.write(_camera(frame.convert("RGB"), t, dur, cam_flat).tobytes())

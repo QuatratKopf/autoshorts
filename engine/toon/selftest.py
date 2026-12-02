@@ -409,7 +409,7 @@ def _ausbau0212():
          ("Ihre Knochen wurden brüchig und das Fell verlor den natürlichen Glanz.", "snow", "insert", None),
          ("An diesem letzten Tag atmet der alte Bulle schwer gegen den Sturm.", "snow", "event", ["pant"]),
          ("Sechs Tonnen Muskeln und schwerer Knochen spüren jede Bewegung in den Gelenken.", "snow", "close", ["graze"]),
-         ("Die riesigen Stoßzähne schleifen fast über den gefrorenen Boden.", "snow", "insert", None),
+         ("Die riesigen Stoßzähne schleifen fast über den gefrorenen Boden.", "snow", "insert", ["graze"]),
          ("Er sucht Moos, doch was frisst er, wenn alles unter Eis begraben ist?", "snow", "event", ["graze"]),
          ("Um ihn herum steht niemand mehr, denn die letzten Artgenossen starben zuvor.", "snow", "wide", ["idle"]),
          ("Kein Trompeten schallt mehr über die weite tundraartige Ebene.", "snow", "wide", ["idle"]),
@@ -432,6 +432,27 @@ def _ausbau0212():
             assert "windturbines" not in str(stage.backdrop(sc_)) and places.resolve(stage.backdrop(sc_)) != "fields", ("Steppe ohne Windräder", stage.backdrop(sc_))
         for tt_ in (0.4, 2.2):
             frame(dict(sc_), cast_, tt_)
+    # Prüfung 2.12.2026 (Video 270): keine Abhak-Liste über der Herde, Schneesturm statt Regen mit Blitz, Ägypten ohne Kakteen und mit ganzer Pyramide,
+    # Knochen vor hellem Eis, Stoßzähne am Tier statt abgesägt vor Nachtblau, das schreitende Mammut kommt von der Seite, in die es blickt
+    assert not any(isinstance(sc_.get("overlay"), dict) and sc_["overlay"].get("type") == "checklist" for sc_ in sd), "keine Liste über der Herde"
+    st_ = next(sc_ for sc_ in sd if "Sturm" in sc_["text"])
+    assert st_.get("weather") == "blizzard" and (stage.backdrop(st_) or {}).get("sky") == "storm", ("Schneesturm", st_.get("weather"), stage.backdrop(st_))
+    assert not any(str(sc_.get("weather") or "") in ("storm", "wind", "rain") for sc_ in sd), "im Eis weder Regen noch Herbstwind"
+    py_ = next(sc_ for sc_ in sd if "Pyramiden" in sc_["text"])
+    assert "cactus" not in str(stage.backdrop(py_)) and py_.get("_cam_flat"), ("Ägypten: keine Kakteen, weite Kamera", stage.backdrop(py_))
+    kn_ = next(sc_ for sc_ in sd if "Knochen wurden" in sc_["text"])
+    assert kn_.get("_ins_bg") == "ice" and "ice" in stage.INSERT_BG
+    tu_ = next(sc_ for sc_ in sd if "Stoßzähne" in sc_["text"])
+    assert tu_.get("shot") != "insert" and tu_["actors"][0].get("_headshot") and not tu_.get("props"), "Stoßzähne am Tier"
+    for sc_ in sd:
+        for a_ in sc_.get("actors") or []:
+            if a_.get("action") == "walk" and len(sc_["actors"]) == 1:
+                assert (float(a_["pos"]) <= 540) == (a_.get("facing") == "right") and a_.get("_ksz", 9) <= 1.3, ("schreitet vorwärts ins Bild", a_.get("pos"), a_.get("facing"))
+    from PIL import Image
+    for tt_ in (0.3, 1.7):
+        im_ = Image.new("RGBA", (stage.W, stage.H), (0, 0, 0, 0))
+        extras.draw_weather(im_, "blizzard", tt_)
+        assert im_.getbbox(), "Schneesturm zeichnet"
     assert stage.poster_hero(topic_, sd, cast_) == "mammoth", "Titelbild: das Mammut"
     assert stage._prepare({"place": "snow", "actors": [{"id": "mammut"}]}, cast_)[3][0]["kind"] == "mammoth", "Besetzung „mammut“ als dino wird das Mammut"
     sd2 = stage.direct([{"text": "Das war eine echte Mammutaufgabe für dich.", "place": "office", "actors": [{"id": "du"}], "props": []}], [(0, 4)], "Stress im Büro", "fakten")

@@ -2293,6 +2293,17 @@ def draw_weather(layer, kind, t):
             y = (b * H + t * (160 + c * 140)) % H
             r = 5 + c * 6
             d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 255, 255, 230))
+    elif kind in ("blizzard", "schneesturm"):               # Schneesturm: Flocken jagen schräg durchs Bild, weiße Windfahnen – kein Regen, kein Blitz, keine Blätter (Prüfung 2.12.2026, Video 270)
+        for i, (a, b, c) in enumerate(_DROPS):
+            x = (a * (W + 400) + t * (620 + c * 420)) % (W + 400) - 200
+            y = (b * H + t * (240 + c * 200) + math.sin(t * 2.2 + c * 9) * 30) % H
+            r = 5 + c * 7
+            d.ellipse((x - r * 2.2, y - r * 0.7, x + r, y + r * 0.7), fill=(255, 255, 255, 215))
+        for a, b, c in _DROPS[:10]:
+            x = (a * (W + 700) + t * (1000 + c * 500)) % (W + 700) - 350
+            y = 260 + b * (GROUND - 200)
+            d.arc((x, y, x + 300, y + 54), 180, 320, fill=(255, 255, 255, 170), width=7)
+        d.rectangle((0, 0, W, H), fill=(236, 242, 250, 34))  # Schneetreiben: das ganze Bild leicht verschleiert
     elif kind in ("wind", "sturmwind"):
         for i, (a, b, c) in enumerate(_DROPS[:14]):
             x = (a * (W + 600) + t * (900 + c * 500)) % (W + 600) - 300
@@ -4799,9 +4810,10 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
                 tx_, ty_ = trunk_[-1]
                 for i_ in range(4):
                     ph_ = (t * 0.9 + i_ / 4) % 1.0
-                    r_ = 16 + 34 * ph_
-                    cx_, cy_ = tx_ + 6 + ph_ * 12, ty_ - 20 - ph_ * 150 + i_ * 6
-                    d.ellipse(B((cx_ - r_) * m, (cy_ - r_ * 0.8) * m, (cx_ + r_) * m, (cy_ + r_ * 0.8) * m), fill=(255, 255, 255, int(170 * (1 - ph_))))
+                    r_ = 12 + 20 * ph_
+                    cx_, cy_ = tx_ + 16 + ph_ * 20, ty_ + 4 - ph_ * 70 + i_ * 6   # nach vorn vom Rüssel weg: über dem Rüssel deckten die weißen Wolken ihn zu (Video 270)
+                    al_ = int(200 * (1 - ph_))
+                    d.ellipse(B((cx_ - r_) * m, (cy_ - r_ * 0.8) * m, (cx_ + r_) * m, (cy_ + r_ * 0.8) * m), fill=(222, 234, 250, al_), outline=(140, 168, 206, al_), width=max(1, int(3 * k)))
     else:
         return None
     out = im.resize((im.width // S, im.height // S), Image.LANCZOS)
