@@ -1,5 +1,5 @@
 {
- "updated": 1796184385.9695237,
+ "updated": 1796186372.6085112,
  "enough": true,
  "counted": 60,
  "total": 63,
@@ -9,9 +9,9 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 7,
-   "avg_views": 1994,
+   "avg_views": 1995,
    "avg_likes": 44.6,
-   "like_rate": 2.24,
+   "like_rate": 2.23,
    "avg_score": 2687
   },
   {
@@ -48,7 +48,7 @@
    "avg_views": 1553,
    "avg_likes": 41.9,
    "like_rate": 2.7,
-   "avg_score": 2205
+   "avg_score": 2206
   },
   {
    "slug": "storys",
@@ -66,16 +66,16 @@
    "avg_views": 1402,
    "avg_likes": 28.0,
    "like_rate": 2.0,
-   "avg_score": 1836
+   "avg_score": 1838
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 5,
-   "avg_views": 1243,
+   "avg_views": 1244,
    "avg_likes": 31.8,
    "like_rate": 2.56,
-   "avg_score": 1740
+   "avg_score": 1741
   },
   {
    "slug": "motivation",
@@ -99,19 +99,19 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 3,
-   "avg_views": 872,
+   "avg_views": 873,
    "avg_likes": 22.7,
    "like_rate": 2.6,
-   "avg_score": 1232
+   "avg_score": 1233
   },
   {
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 2,
-   "avg_views": 536,
+   "avg_views": 537,
    "avg_likes": 7.5,
    "like_rate": 1.4,
-   "avg_score": 649
+   "avg_score": 650
   }
  ],
  "weights": {
@@ -125,8 +125,8 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1994 Aufrufe, 2.24 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1995 Aufrufe, 2.23 % Likes).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 537 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2063 zu 1368 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
@@ -137,12 +137,12 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "nummer",
   "unbekannte",
-  "jede",
+  "nummer",
   "klassikers",
   "scheibe",
-  "eines"
+  "eines",
+  "jede"
  ],
  "top": [
   {
@@ -201,11 +201,11 @@
    "id": 241,
    "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
    "category": "nachricht",
-   "views": 392,
+   "views": 393,
    "likes": 4,
    "comments": 0,
    "shares": 0,
-   "score": 452
+   "score": 453
   },
   {
    "id": 196,
