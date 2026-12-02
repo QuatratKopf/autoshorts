@@ -1,5 +1,5 @@
 {
- "updated": 1796173664.6455894,
+ "updated": 1796175479.496927,
  "enough": true,
  "counted": 60,
  "total": 63,
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 10,
-   "avg_views": 1552,
+   "avg_views": 1553,
    "avg_likes": 41.9,
    "like_rate": 2.7,
-   "avg_score": 2198
+   "avg_score": 2205
   },
   {
    "slug": "storys",
@@ -63,7 +63,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 4,
-   "avg_views": 1401,
+   "avg_views": 1402,
    "avg_likes": 28.0,
    "like_rate": 2.0,
    "avg_score": 1836
@@ -111,7 +111,7 @@
    "avg_views": 536,
    "avg_likes": 7.5,
    "like_rate": 1.4,
-   "avg_score": 648
+   "avg_score": 649
   }
  ],
  "weights": {
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1994 Aufrufe, 2.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 536 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2062 zu 1368 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2063 zu 1368 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -141,8 +141,8 @@
   "unbekannte",
   "scheibe",
   "eines",
-  "jede",
-  "klassikers"
+  "klassikers",
+  "jede"
  ],
  "top": [
   {
@@ -201,11 +201,11 @@
    "id": 241,
    "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
    "category": "nachricht",
-   "views": 391,
+   "views": 392,
    "likes": 4,
    "comments": 0,
    "shares": 0,
-   "score": 451
+   "score": 452
   },
   {
    "id": 196,
