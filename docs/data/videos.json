@@ -10953,7 +10953,7 @@
   "id": 276,
   "category": "fakten",
   "topic": "Grand Theft Auto VI: Warum das Warten auf das gehypteste Spiel aller Zeiten so extrem ist",
-  "status": "review",
+  "status": "discarded",
   "created": 1796235039.670041,
   "trend": {
    "title": "Grand Theft Auto VI",
@@ -10992,6 +10992,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-02 21:00",
-  "review_at": 1796235402.730146
+  "review_at": 1796235402.730146,
+  "error": "Bei der Prüfung verworfen: Inhalt veraltet: GTA VI ist seit 19.11.2026 erschienen, Video spricht vom Warten; dazu leere Bilder"
  }
 ]
