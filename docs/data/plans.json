@@ -1,611 +1,4 @@
 {
- "2026-12-01 21:00": {
-  "category": "whatif",
-  "topic": "Was wäre, wenn Tiere riesenhaft nach oben wachsen würden?",
-  "trend": null,
-  "script": {
-   "title": "Was wäre, wenn Tiere gigantisch groß würden?",
-   "description": "Was passiert, wenn die Natur plötzlich komplett eskaliert?\nWir spielen durch, was gigantische Tiere für die Menschheit bedeuten.\nWürdest du das überleben oder sofort rennen?",
-   "hashtags": [
-    "#shorts",
-    "#fyp",
-    "#viral",
-    "#tiere",
-    "#wissenschaft",
-    "#whatif",
-    "#experiment"
-   ],
-   "tags": [
-    "tiere",
-    "was waere wenn",
-    "biologie",
-    "riesen",
-    "giganten",
-    "evolution",
-    "natur",
-    "wissenschaft",
-    "fakten"
-   ],
-   "thumbnail": {
-    "place": "city",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "eagle"
-    ],
-    "weather": "",
-    "image": "Close-up of a giant cartoon bear towering over a tiny modern city, shocked expression, bold simple composition, strong contrast, empty space in the upper third for text",
-    "text": "TIERE WERDEN RIESIG"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "grün",
-     "hair": "bob",
-     "hair_color": "braun",
-     "gender": "w",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Alle Tiere auf der Erde wachsen plötzlich gigantisch nach oben.",
-     "image": "A tiny human looking up in utter shock as a giant cat looms large over the city street",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "Tiere",
-      "wachsen"
-     ],
-     "hud": "",
-     "overlay": {
-      "type": "tag",
-      "text": "GIGANTEN"
-     },
-     "see": "Alle Tiere auf der Erde wachsen plötzlich gigantisch nach oben in der Stadt.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "panic",
-     "backdrop": {
-      "sky": "day",
-      "ground": "road",
-      "elements": [
-       "street"
-      ]
-     },
-     "who_desc": "",
-     "place_desc": "A modern city street with tall buildings and paved road under a clear blue sky",
-     "status": ""
-    },
-    {
-     "text": "Schon nach zehn Sekunden zeigen sich die ersten tödlichen physikalischen Probleme.",
-     "image": "An empty city street with a huge shadow falling across the ground from above",
-     "who": [],
-     "place": "street",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "zehn Sekunden",
-      "physikalischen Probleme"
-     ],
-     "hud": "10 SEKUNDEN",
-     "overlay": null,
-     "see": "Schon nach zehn Sekunden zeigen sich physikalische Probleme am Boden.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "crowd": "worried",
-     "who_desc": "",
-     "place_desc": "A modern city street with tall buildings and paved road under a clear blue sky",
-     "status": ""
-    },
-    {
-     "text": "Aufgrund ihrer neuen Masse brechen Insekten sofort unter ihrem eigenen Gewicht zusammen.",
-     "image": "A giant beetle struggling to move its huge legs on the asphalt road",
-     "who": [],
-     "place": "fields",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Insekten",
-      "Gewicht"
-     ],
-     "hud": "",
-     "overlay": {
-      "type": "bar",
-      "label": "MASSE",
-      "value": 100
-     },
-     "see": "Insekten brechen unter ihrem eigenen Gewicht zusammen.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Aber auch Tiere mit starkem Skelett würden unter ihrer neuen Masse leiden.",
-     "image": "A giant elephant standing tall on the main road while cars stop in panic",
-     "who": [],
-     "place": "forest",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Skelett",
-      "überleben"
-     ],
-     "hud": "",
-     "overlay": null,
-     "see": "Tiere mit starkem Skelett leiden unter ihrer neuen Masse.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Nach einer Stunde haben Vögel die Kontrolle über den gesamten Luftraum übernommen.",
-     "image": "Huge birds with massive wingspan casting shadows over the skyscrapers",
-     "who": [],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Vögel",
-      "Luftraum"
-     ],
-     "hud": "1 STUNDE",
-     "overlay": {
-      "type": "card",
-      "text": "LUFTMEER"
-     },
-     "see": "Vögel haben die Kontrolle über den Luftraum übernommen.",
-     "time": "day",
-     "weather": "wind",
-     "props": [
-      "eagle"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "A modern city street with tall buildings and paved road under a clear blue sky",
-     "status": ""
-    },
-    {
-     "text": "Ein gewöhnlicher Adler misst jetzt plötzlich zwanzig Meter von Flügelspitze zu Flügelspitze.",
-     "image": "A giant eagle flying low over buildings with powerful wingbeats",
-     "who": [],
-     "place": "park",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Adler",
-      "zwanzig Meter"
-     ],
-     "hud": "",
-     "overlay": {
-      "type": "tag",
-      "text": "20 METER"
-     },
-     "see": "Ein gewöhnlicher Adler misst jetzt zwanzig Meter.",
-     "time": "day",
-     "props": [
-      "eagle"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "tense",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "trees"
-      ]
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Nach einem Tag reicht der normale Sauerstoffgehalt der Atmosphäre nicht mehr aus.",
-     "image": "A person gasping for breath on the sidewalk while massive animals breathe heavily",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "camera": "shake",
-     "sfx": "tick",
-     "highlight": [
-      "einem Tag",
-      "Sauerstoffgehalt"
-     ],
-     "hud": "TAG 1",
-     "overlay": {
-      "type": "thermo",
-      "value": 18
-     },
-     "see": "Der normale Sauerstoffgehalt der Atmosphäre reicht nicht mehr aus.",
-     "time": "day",
-     "weather": "storm",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Die gigantischen Lungen dieser Tiere verbrauchen rasant jede verfügbare Luft.",
-     "image": "A massive wolf howling with an enormous chest expanding in the city",
-     "who": [],
-     "place": "forest",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Lungen",
-      "verbrauchen"
-     ],
-     "hud": "",
-     "overlay": null,
-     "see": "Die gigantischen Lungen dieser Tiere verbrauchen jede verfügbare Luft.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Nach einer Woche bricht das weltweite Nahrungssystem komplett zusammen.",
-     "image": "An empty supermarket with torn shelves and panic signs everywhere",
-     "who": [],
-     "place": "supermarket_empty",
-     "camera": "pan_left",
-     "sfx": "boom",
-     "highlight": [
-      "Woche",
-      "Nahrungssystem"
-     ],
-     "hud": "TAG 7",
-     "overlay": {
-      "type": "counter",
-      "label": "VORRAT",
-      "value": 0,
-      "unit": "TAGE",
-      "sub": "LEER"
-     },
-     "see": "Das weltweite Nahrungssystem bricht komplett zusammen.",
-     "time": "day",
-     "props": [
-      "shelf"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "crowd": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Eine einzige hungrige Katze frisst nun einen ganzen Kleinwagen als Snack.",
-     "image": "A huge cat playfully batting a car as if it were a tiny toy",
-     "who": [],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Katze",
-      "Kleinwagen"
-     ],
-     "hud": "",
-     "overlay": {
-      "type": "card",
-      "text": "HUNGRIG"
-     },
-     "see": "Eine hungrige Katze frisst nun einen ganzen Kleinwagen.",
-     "time": "day",
-     "props": [
-      "car"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "crowd": "panic",
-     "backdrop": {
-      "sky": "day",
-      "ground": "road",
-      "elements": [
-       "street"
-      ]
-     },
-     "who_desc": "",
-     "place_desc": "A modern city street with tall buildings and paved road under a clear blue sky",
-     "status": ""
-    },
-    {
-     "text": "Nach einem Monat wandern riesige Rudel durch die verlassenen Straßen der Städte.",
-     "image": "Massive wild animals walking proudly down the empty highway between skyscrapers",
-     "who": [],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Monat",
-      "Rudel"
-     ],
-     "hud": "MONAT 1",
-     "overlay": null,
-     "see": "Riesige Rudel wandern durch die verlassenen Straßen der Städte.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "A modern city street with tall buildings and paved road under a clear blue sky",
-     "status": ""
-    },
-    {
-     "text": "Der Mensch steht plötzlich nicht mehr ganz oben in der Nahrungskette.",
-     "image": "A small human hiding behind a concrete wall while a giant paw steps nearby",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Mensch",
-      "Nahrungskette"
-     ],
-     "hud": "",
-     "overlay": {
-      "type": "tag",
-      "text": "BEUTE"
-     },
-     "see": "Der Mensch steht plötzlich nicht mehr ganz oben in der Nahrungskette.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "A modern city street with tall buildings and paved road under a clear blue sky",
-     "status": ""
-    },
-    {
-     "text": "Nach einem Jahr hat sich die Natur den Planeten endgültig zurückgeholt.",
-     "image": "Overgrown buildings covered in giant vines and massive trees taking over asphalt",
-     "who": [],
-     "place": "forest",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Jahr",
-      "Natur"
-     ],
-     "hud": "JAHR 1",
-     "overlay": {
-      "type": "card",
-      "text": "NEUE ÄRA"
-     },
-     "see": "Die Natur hat sich den Planeten endgültig zurückgeholt.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Städte sind nur noch grüne Ruinen für gigantische Kreaturen.",
-     "image": "Skyscrapers wrapped in huge roots with giant birds nesting on the roofs",
-     "who": [],
-     "place": "ruins",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Städte",
-      "Ruinen"
-     ],
-     "hud": "",
-     "overlay": null,
-     "see": "Städte sind nur noch grüne Ruinen für gigantische Kreaturen.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Unsere Technik ist nutzlos gegen diese biologische Urgewalt.",
-     "image": "A broken smartphone lying on the ground while a giant shadow passes over",
-     "who": [],
-     "place": "ruins",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Technik",
-      "Urgewalt"
-     ],
-     "hud": "",
-     "overlay": {
-      "type": "tag",
-      "text": "NUTZLOS"
-     },
-     "see": "Unsere Technik ist nutzlos gegen diese biologische Urgewalt.",
-     "time": "day",
-     "props": [
-      "generator"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Nach zehn Jahren existiert unsere Zivilisation nur noch in Geschichtsbüchern.",
-     "image": "An old dusty book lying on the grass with a giant wolf resting nearby",
-     "who": [],
-     "place": "classroom",
-     "camera": "pan_left",
-     "sfx": "tick",
-     "highlight": [
-      "zehn Jahren",
-      "Zivilisation"
-     ],
-     "hud": "JAHR 10",
-     "overlay": {
-      "type": "card",
-      "text": "GESCHICHTE"
-     },
-     "see": "Unsere Zivilisation existiert nur noch in Geschichtsbüchern.",
-     "time": "day",
-     "props": [
-      "shelf"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Die Erde atmet auf und die Giganten regieren die Welt.",
-     "image": "A breathtaking landscape with enormous majestic animals roaming free under the sun",
-     "who": [],
-     "place": "mountain",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Erde",
-      "Giganten"
-     ],
-     "hud": "",
-     "overlay": null,
-     "see": "Die Erde atmet auf und die Giganten regieren die Welt.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Niemand hat diesen massiven Wandel kommen sehen.",
-     "image": "A wide view of the wild planet from above showing massive life forms everywhere",
-     "who": [],
-     "place": "worldmap",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Wandel",
-      "sehen"
-     ],
-     "hud": "",
-     "overlay": null,
-     "see": "Niemand hat diesen massiven Wandel kommen sehen.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb fängt die Evolution heute wieder ganz von vorne an.",
-     "image": "A small seed sprouting on the ground right next to a giant footprint",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Evolution",
-      "vorne an"
-     ],
-     "hud": "",
-     "overlay": {
-      "type": "tag",
-      "text": "NEU"
-     },
-     "see": "Deshalb fängt die Evolution heute wieder ganz von vorne an.",
-     "time": "day",
-     "props": [
-      "sprout"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Was wäre, wenn Tiere gigantisch groß würden?",
-  "created": 1796138607.48121
- },
  "2026-12-02 13:00": {
   "category": "tiere",
   "topic": "Der allerletzte Tag der Mammuts auf Erden",
@@ -2519,5 +1912,734 @@
   ],
   "title": "Warum das Warten auf GTA 6 so extrem ist",
   "created": 1796224786.5401652
+ },
+ "2026-12-03 13:00": {
+  "category": "comedy",
+  "topic": "Skurrile Situationen mit nervigen Mitmenschen im öffentlichen Verkehr",
+  "trend": null,
+  "script": {
+   "title": "Die Kunst, im Bus komplett durchzudrehen",
+   "description": "Warum sind öffentliche Verkehrsmittel ein Magnet für seltsame Typen?\nEin ganz normaler Dienstag im Stadtbus eskaliert völlig.\nSitzt du am Fenster oder lieber ganz nah an der Tür?",
+   "hashtags": [
+    "#shorts",
+    "#comedy",
+    "#öpnv",
+    "#bus",
+    "#relatable",
+    "#alltag",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "oepnv",
+    "bus fahren",
+    "nervige menschen",
+    "comedy",
+    "alltag",
+    "eskalation",
+    "gen z",
+    "humor"
+   ],
+   "thumbnail": {
+    "place": "transit",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "bus"
+    ],
+    "weather": "",
+    "image": "Close-up of a young person in a bus looking stressed out with wide eyes, colorful cartoon style, simple background, empty space in upper third",
+    "text": "BUS-ESKALATION"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grün",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "w",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Ich wollte doch nur kurz mit dem Bus in die Stadt fahren.",
+     "image": "Young person sitting in a bus looking out the window",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Bus"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Ich wollte doch nur kurz mit dem Bus in die Stadt fahren.",
+     "time": "day",
+     "props": [
+      "bus"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Aber der Sitznachbar atmete lauter als ein startender Jumbojet.",
+     "image": "A person sitting next to the main character looking extremely annoyed",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "atmete"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "tag",
+      "text": "LAUTSTÄRKE"
+     },
+     "see": "Aber der Sitznachbar atmete lauter als ein startender Jumbojet.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "left",
+       "speaks": false
+      },
+      {
+       "id": "mann",
+       "action": "pant",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Also setzte ich meine Kopfhörer auf und drehte die Musik auf Anschlag.",
+     "image": "Main character putting on headphones with a determined face",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Kopfhörer"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Also setzte ich meine Kopfhörer auf und drehte die Musik auf Anschlag.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "annoyed",
+       "emote": "music",
+       "pos": "center",
+       "speaks": true,
+       "hold": "kopfhörer"
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Das Handy wurde plötzlich lebendig und verweigerte jede weitere Playlist.",
+     "image": "A smartphone floating slightly with a grumpy face on screen",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "shake",
+     "sfx": "pop",
+     "highlight": [
+      "lebendig"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "card",
+      "text": "FEHLER 404"
+     },
+     "see": "Das Handy wurde plötzlich lebendig und verweigerte jede weitere Playlist.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "phone",
+       "action": "shake",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Das Display meinte nur: Keine Lust auf deinen Musikgeschmack.",
+     "image": "Close-up of the phone screen showing text",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "close",
+     "sfx": "none",
+     "highlight": [
+      "Display"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Das Display meinte nur: Keine Lust auf deinen Musikgeschmack.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Plötzlich fing der Sitz vor mir an zu wackeln wie bei einem Erdbeben.",
+     "image": "A bus seat shaking violently while passengers hold on",
+     "who": [],
+     "place": "transit",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Erdbeben"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Plötzlich fing der Sitz vor mir an zu wackeln wie bei einem Erdbeben.",
+     "time": "day",
+     "weather": "quake",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Ein Mann packte seelenruhig eine komplette Salami aus und schnitt sie mit Taschenmesser.",
+     "image": "A passenger cutting a giant salami with a huge knife",
+     "who": [],
+     "place": "transit",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Salami"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "tag",
+      "text": "SNACK TIME"
+     },
+     "see": "Ein Mann packte seelenruhig eine komplette Salami aus und schnitt sie mit Taschenmesser.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "mann",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Der Duft von Knoblauch und Verzweiflung legte sich wie Blei über den Gang.",
+     "image": "Green smelly air waves spreading through the bus interior",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Knoblauch"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Der Duft von Knoblauch und Verzweiflung legte sich wie Blei über den Gang.",
+     "time": "day",
+     "weather": "steam",
+     "props": [
+      "knoblauch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Der Busfahrer bremste so hart, dass alle Passagiere synchron nach vorne segelten.",
+     "image": "All passengers sliding forward together in slow motion",
+     "who": [],
+     "place": "transit",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "bremste"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Der Busfahrer bremste so hart, dass alle Passagiere synchron nach vorne segelten.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "left",
+       "to": "center",
+       "speaks": true
+      },
+      {
+       "id": "fahrer",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "event",
+     "mood": "panic",
+     "crowd": "panic",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Meine Tasche flog auf und verteilte exakt vierzig unverpackte Bonbons.",
+     "image": "A bag spilling dozens of colorful candies all over the floor",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Bonbons"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "counter",
+      "label": "BONBONS",
+      "value": 40
+     },
+     "see": "Meine Tasche flog auf und verteilte exakt vierzig unverpackte Bonbons.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "shocked",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "rucksack"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Der Salami-Mann blickte mich an und sagte: Die gehören jetzt mir.",
+     "image": "The salami man smiling widely while pointing at the candy",
+     "who": [],
+     "place": "transit",
+     "camera": "close",
+     "sfx": "none",
+     "highlight": [
+      "Salami-Mann"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Der Salami-Mann blickte mich an und sagte: Die gehören jetzt mir.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "left",
+       "speaks": false
+      },
+      {
+       "id": "mann",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Du denkst, schlimmer kann es auf dieser Fahrt wirklich nicht mehr werden.",
+     "image": "Main character looking up to the ceiling with pure despair",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "schlimmer"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Du denkst, schlimmer kann es auf dieser Fahrt wirklich nicht mehr werden.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Falsch, denn jetzt fing der Bus an, laut im Duett zu schnarchen.",
+     "image": "The entire bus vehicle with sleepy eyes and snoring sound waves",
+     "who": [],
+     "place": "transit",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "schnarchen"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "card",
+      "text": "ZZZ..."
+     },
+     "see": "Falsch, denn jetzt fing der Bus an, laut im Duett zu schnarchen.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "bus",
+       "action": "sleep",
+       "emotion": "happy",
+       "emote": "z",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Die Haltestelle kam näher und ich wollte einfach nur noch rennen.",
+     "image": "Main character pressing the stop button nervously",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "pan_right",
+     "sfx": "tick",
+     "highlight": [
+      "Haltestelle"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Die Haltestelle kam näher und ich wollte einfach nur noch rennen.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "left",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Doch die Türen blieben zu, weil der Automat streikte.",
+     "image": "Bus doors tightly shut with a big red error sign glowing",
+     "who": [],
+     "place": "transit",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Türen"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "stamp",
+      "text": "GESPERRT",
+      "color": "red"
+     },
+     "see": "Doch die Türen blieben zu, weil der Automat streikte.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "kasse",
+       "action": "idle",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Der Automat meinte trocken: Fahrkarte bitte erst beim nächsten Mal.",
+     "image": "Ticket machine with a digital face smiling mockingly",
+     "who": [],
+     "place": "transit",
+     "camera": "close",
+     "sfx": "none",
+     "highlight": [
+      "Automat"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Der Automat meinte trocken: Fahrkarte bitte erst beim nächsten Mal.",
+     "time": "day",
+     "props": [
+      "kasse"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Alle schauten mich an und warteten auf meine nächste Reaktion.",
+     "image": "All passengers turning their heads towards the main character simultaneously",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "alle"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Alle schauten mich an und warteten auf meine nächste Reaktion.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    },
+    {
+     "text": "Ich holte tief Luft und beschloss, einfach einzuschlafen.",
+     "image": "Main character closing eyes and pretending to sleep standing up",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "einschlafen"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Ich holte tief Luft und beschloss, einfach einzuschlafen.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "bonbon"
+  ],
+  "title": "Die Kunst, im Bus komplett durchzudrehen",
+  "created": 1796235571.0961998
  }
 }
