@@ -1,774 +1,4 @@
 {
- "2026-12-01 18:00": {
-  "category": "motivation",
-  "topic": "Disziplin ist die einzige Form von echter Selbstliebe.",
-  "trend": null,
-  "script": {
-   "title": "Disziplin ist die einzige Form von echter Selbstliebe",
-   "description": "Warum echtes Selbstvertrauen erst durch harte Arbeit und klare Grenzen entsteht.\nWas hilft dir an schweren Tagen mehr: Ablenkung oder Disziplin?",
-   "hashtags": [
-    "#shorts",
-    "#motivation",
-    "#disziplin",
-    "#mindset",
-    "#erfolg",
-    "#focus",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "motivation deutsch",
-    "disziplin aufbauen",
-    "fokus",
-    "selbstliebe",
-    "mindset deutsch",
-    "produktivität",
-    "aufschieben stoppen",
-    "erfolgreich werden"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a determined young man with light skin, short brown hair, wearing a grey hoodie, standing in front of a mirror in a dark bathroom. He is wiping water off his face with a fierce expression.",
-    "text": "DISZIPLIN IST SELBSTLIEBE",
-    "place": "bathroom",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "clock"
-    ],
-    "weather": ""
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "grau",
-     "hat": "",
-     "hair": "",
-     "gender": "m",
-     "hair_color": "dunkelbraun",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Die Hauptfigur liegt im dunklen Zimmer im Bett und starrt aufs Handy.",
-     "text": "Echte Selbstliebe beginnt nicht mit Schonung, sondern mit eiserner Disziplin.",
-     "image": "A young man lying in bed at night, glowing phone screen illuminating his face, looking tired.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "abgelenkt"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NICHT FAUL"
-     },
-     "shot": "close",
-     "actors": [
-      {
-       "id": "du",
-       "action": "sleep",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [
-      "clock"
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik eines Handys mit Alarmen tief in der Nacht.",
-     "text": "Jede Nacht scrollst du bis drei Uhr früh durch sinnlose Videos.",
-     "image": "Close-up of a glowing smartphone interface showing late night time 03:00.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "drei Uhr"
-     ],
-     "overlay": {
-      "type": "phone",
-      "title": "03:00",
-      "items": [
-       "Nur noch ein Video...",
-       "Akku 15%"
-      ]
-     },
-     "shot": "graphic",
-     "graphic": {
-      "type": "phone",
-      "mode": "lock",
-      "value": "03:00",
-      "kicker": "NACHTS",
-      "text": "Nur noch ein Kurzvideo..."
-     },
-     "actors": [],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Figur steht vorm Schreibtisch, schaut verzweifelt auf Stapel von Arbeit.",
-     "text": "Du wartest auf die perfekte Motivation. Aber die kommt nicht.",
-     "image": "Young man standing near a desk full of notebooks, holding his head in frustration.",
-     "who": [
-      "du"
-     ],
-     "place": "schreibtisch",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Motivation"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DIE AUSREDE"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table",
-      "computer"
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Figur sitzt frustriert auf einem Stuhl und lässt den Kopf hängen.",
-     "text": "Nicht morgen. Nicht nächste Woche. Jetzt.",
-     "image": "Young man sitting on a chair, suddenly sitting up straight with a firm glare.",
-     "who": [
-      "du"
-     ],
-     "place": "schreibtisch",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Jetzt"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "JETZT."
-     },
-     "shot": "close",
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [
-      "stuhl"
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine große Kalenderkarte springt ins Bild.",
-     "text": "Ausreden bezahlen deine Zukunft nicht.",
-     "image": "Animated graphic of a calendar showing days ticking away.",
-     "who": [],
-     "place": "schreibtisch",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Zukunft"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "graphic": {
-      "type": "calendar",
-      "kicker": "VERLORENE ZEIT",
-      "value": "30",
-      "label": "TAGE WEG"
-     },
-     "actors": [],
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Figur schaut mutig in einen Badezimmerspiegel und spritzt Wasser ins Gesicht.",
-     "text": "Disziplin bedeutet, dir selbst das Versprechen zu halten.",
-     "image": "Young man looking directly into a bathroom mirror with determination.",
-     "who": [
-      "du"
-     ],
-     "place": "spiegelbad",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Versprechen"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "REGEL #1",
-      "text": "Halte deine eigenen Versprechen."
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [
-      "faucet"
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Figur packt energisch ihre Sachen am Schreibtisch zusammen.",
-     "text": "Wer sich selbst liebt, schützt seine eigene Zeit.",
-     "image": "Young man packing a backpack quickly and intentionally.",
-     "who": [
-      "du"
-     ],
-     "place": "schreibtisch",
-     "camera": "pan_right",
-     "sfx": "whoosh",
-     "highlight": [
-      "Zeit"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "right",
-       "speaks": true,
-       "hold": "rucksack"
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [
-      "rucksack"
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du steckst dein Handy in die Hosentasche und drehst dich weg.",
-     "text": "Du legst das Handy weg, wenn es zählt.",
-     "image": "Close-up of putting a smartphone into a pocket with resolve.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_out",
-     "sfx": "pop",
-     "highlight": [
-      "Handy weg"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "FOKUS",
-      "color": "green"
-     },
-     "shot": "close",
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst an der Straße und sprintest los.",
-     "text": "Du stehst auf, obwohl das Bett warm ist.",
-     "image": "Young man running outside on a cool morning street.",
-     "who": [
-      "du"
-     ],
-     "place": "strasse",
-     "camera": "pan_left",
-     "sfx": "whoosh",
-     "highlight": [
-      "aufstehen"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "offleft",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "street",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Stoppuhr-Grafik läuft schnell ab.",
-     "text": "Fünf Minuten reichen für den ersten Schritt.",
-     "image": "Graphic showing a 5-minute timer counting down quickly.",
-     "who": [],
-     "place": "schreibtisch",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Fünf Minuten"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "graphic": {
-      "type": "timer",
-      "value": "05:00",
-      "kicker": "STARTE JETZT"
-     },
-     "actors": [],
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Figur tippt fokussiert auf einer Tastatur am Schreibtisch.",
-     "text": "Schreib die erste Zeile. Mach die erste Wiederholung.",
-     "image": "Young man typing fast on a laptop keyboard at a clean desk.",
-     "who": [
-      "du"
-     ],
-     "place": "schreibtisch",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "erste Zeile"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "SCHRITT 1"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer",
-      "table"
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur hebt eine schwere Hantel hoch.",
-     "text": "Dein Gehirn will Bequemlichkeit. Du gibst ihm Stärke.",
-     "image": "Young man lifting a heavy dumbbell with focused expression.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Stärke"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "hantel"
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [
-      "hantel"
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik mit Punktestand vor und nach der Veränderung.",
-     "text": "Kleine Siege jeden Tag schlagen jeden großen Wunschtraum.",
-     "image": "Versus graphic comparing Daily Small Wins against Big Dreams.",
-     "who": [],
-     "place": "schreibtisch",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Kleine Siege"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "graphic": {
-      "type": "versus",
-      "left": "DISZIPLIN",
-      "right": "TRAUM",
-      "kicker": "ERGEBNIS"
-     },
-     "actors": [],
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Figur geht selbstbewusst durch eine belebte Straße.",
-     "text": "Echtes Selbstvertrauen baut man nicht durch Sprüche auf.",
-     "image": "Young man walking confidentially down a city street with people passing by.",
-     "who": [
-      "du"
-     ],
-     "place": "strasse",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Selbstvertrauen"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "walk",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "street",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst oben auf einem Berg und schaust über das Tal.",
-     "text": "Du baust es auf durch Taten, die keiner sieht.",
-     "image": "Young man standing on a mountain summit looking at the sunrise.",
-     "who": [
-      "du"
-     ],
-     "place": "gipfel",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "Taten"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ERFOLG"
-     },
-     "shot": "event",
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "mountain",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Figur vor einer großen geschlossenen Tür, drückt die Klinke runter.",
-     "text": "Hör auf, deinen eigenen Versprechungen auszuweichen.",
-     "image": "Young man pushing open a massive wooden door into bright light.",
-     "who": [
-      "du"
-     ],
-     "place": "strasse",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Hör auf"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "KEINE AUSREDEN",
-      "color": "red"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [
-      "door"
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "street",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du streckst auf dem Berg die Arme siegreich nach oben.",
-     "text": "Disziplin ist kein Gefängnis. Sie ist deine Freiheit.",
-     "image": "Young man raising hands high on a mountain edge in victory.",
-     "who": [
-      "du"
-     ],
-     "place": "gipfel",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Freiheit"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "FREIHEIT"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "mountain",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Notizkarte mit einem Merksatz leuchtet im Bild.",
-     "text": "Speicher dir das für die harten Tage.",
-     "image": "Graphic of a memo note with bold title HARTE TAGE.",
-     "who": [],
-     "place": "schreibtisch",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Speicher dir das"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "MERK DIR DAS",
-      "text": "Disziplin schlägt jede Ausrede."
-     },
-     "shot": "graphic",
-     "graphic": {
-      "type": "badge",
-      "kicker": "DENK DARAN",
-      "text": "HARTE TAGE"
-     },
-     "actors": [],
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Figur schaut entschlossen in die Kamera, führt zurück zur ersten Szene.",
-     "text": "Vergiss nie: Du bist nicht faul.",
-     "image": "Young man looking straight into the camera with a confident smile.",
-     "who": [
-      "du"
-     ],
-     "place": "spiegelbad",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "nicht faul"
-     ],
-     "overlay": null,
-     "shot": "close",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "bathroom",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "tastatur"
-  ],
-  "title": "Disziplin ist die einzige Form von echter Selbstliebe",
-  "created": 1796120725.989468
- },
  "2026-12-01 21:00": {
   "category": "whatif",
   "topic": "Was wäre, wenn Tiere riesenhaft nach oben wachsen würden?",
@@ -2658,5 +1888,636 @@
   "needs": [],
   "title": "Unbekannte Nachricht im Keller: Der Countdown läuft",
   "created": 1796207305.7139263
+ },
+ "2026-12-02 21:00": {
+  "category": "fakten",
+  "topic": "Grand Theft Auto VI: Warum das Warten auf das gehypteste Spiel aller Zeiten so extrem ist",
+  "trend": {
+   "title": "Grand Theft Auto VI",
+   "source": "Wikipedia",
+   "news": [],
+   "summary": "2026 video game – Grand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games. It is the eighth main entry in the Grand Theft Auto series, following 2013's Grand Theft Auto V, and the sixteenth entry overall. Set in the fictional US state of Leonida, based on Flor"
+  },
+  "script": {
+   "title": "Warum das Warten auf GTA 6 so extrem ist",
+   "description": "Grand Theft Auto VI bricht alle Rekorde noch vor dem Release.\nWas das Spiel so besonders macht und warum die Wartezeit so lang ist.\nFreust du dich mehr auf die Grafik oder die Story?",
+   "hashtags": [
+    "#shorts",
+    "#gtavi",
+    "#gaming",
+    "#foryou",
+    "#viral",
+    "#rockstargames",
+    "#trend"
+   ],
+   "tags": [
+    "gta 6",
+    "grand theft auto 6",
+    "rockstar games",
+    "gaming fakten",
+    "videospiele"
+   ],
+   "thumbnail": {
+    "place": "street",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "car"
+    ],
+    "weather": "",
+    "image": "Close up of a gamer looking shocked at a glowing screen with loading bar, neon lighting, dramatic contrast",
+    "text": "WARUM DAUERT DAS SO LANGE"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "w",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Zwölf Jahre warten Fans nun schon auf Grand Theft Auto VI.",
+     "image": "Du sitting on a sofa looking at a game console",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Zwölf Jahre",
+      "Grand Theft Auto"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "SEIT 2013"
+     },
+     "see": "Du zählst an einer Straßenecke mit ungläubigem Blick zwölf Jahre ab.",
+     "time": "day",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Kein anderes Videospiel in der Geschichte hat jemals einen solchen Hype ausgelöst.",
+     "image": "Du looking shocked at the TV screen",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "solchen Hype"
+     ],
+     "overlay": null,
+     "see": "Ein riesiges Plakat zeigt den Hype um das Videospiel.",
+     "time": "day",
+     "props": [
+      "neonreklame"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der erste Trailer brach weltweit alle Rekorde mit über neunzig Millionen Klicks in nur einem Tag.",
+     "image": "Close up of a phone screen showing view count",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "neunzig Millionen"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "VIEWS IN 24H",
+      "value": 90,
+      "unit": "MIO."
+     },
+     "see": "Auf einem riesigen Bildschirm explodieren die Klickzahlen des Trailers.",
+     "time": "day",
+     "props": [
+      "tv"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber warum dauert die Entwicklung von Rockstar Games eigentlich so absurd lange?",
+     "image": "Du scratching head and thinking",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "so absurd lange"
+     ],
+     "overlay": null,
+     "see": "Du stehst im Entwicklerstudio und fragst dich ratlos, warum alles so lange dauert.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Schuld daran ist vor allem die unglaubliche Detailverliebtheit der Entwickler.",
+     "image": "A computer showing complex 3D wireframe graphics",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Detailverliebtheit"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "DER GRUND"
+     },
+     "see": "Ein Entwickler feilt akribisch an winzigen Details im Büro.",
+     "time": "day",
+     "props": [
+      "magnifying_glass"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Spielwelt im fiktiven Staat Leonida soll lebendiger sein als jede virtuelle Welt zuvor.",
+     "image": "Digital map glowing on a futuristic display",
+     "who": [],
+     "place": "beach",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "Leonida"
+     ],
+     "overlay": null,
+     "see": "Eine lebendige, sonnige Spielwelt mit Palmen erstreckt sich als fiktiver Staat.",
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "palms",
+       "city"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jeder Computergegner besitzt vermutlich eine eigene Tagesroutine mit echten Verhaltensmustern.",
+     "image": "Du watching digital figures walk on screen",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Tagesroutine"
+     ],
+     "overlay": null,
+     "see": "Ein Computergegner geht in der Stadt seiner geregelten Tagesroutine nach.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das bedeutet im Klartext: Kein Passant läuft einfach ziellos im Kreis herum.",
+     "image": "Close up of a character model on a monitor",
+     "who": [],
+     "place": "street",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "ziellos"
+     ],
+     "overlay": null,
+     "see": "Passanten gehen zielgerichtet auf dem Gehweg anstatt im Kreis zu laufen.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dazu kommt eine Physik-Engine, die Fahrzeuge und Wetter extrem realistisch berechnet.",
+     "image": "Digital rain pouring over a sports car model",
+     "who": [],
+     "place": "street",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "extrem realistisch"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ECHTE PHYSIK"
+     },
+     "see": "Ein Auto fährt im heftigen Sturm und demonstriert die realistische Physik-Engine.",
+     "time": "night",
+     "weather": "storm",
+     "props": [
+      "car"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Hunderte Millionen Dollar fließen hinein, doch ob sich dieser Aufwand am Ende für das Studio rentiert?",
+     "image": "A massive stack of money growing rapidly",
+     "who": [],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Hunderte Millionen"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "RIESIGES BUDGET",
+      "value": 2,
+      "unit": "MILLIARDEN"
+     },
+     "see": "Auf einer großen Waage wiegen sich gigantische Geldsummen gegen das Risiko.",
+     "time": "day",
+     "props": [
+      "scale",
+      "money"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zum Vergleich: Der Vorgänger spielte nach dem Release innerhalb von drei Tagen eine Milliarde ein.",
+     "image": "Du looking at a massive financial chart",
+     "who": [
+      "du"
+     ],
+     "place": "supermarket",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "eine Milliarde"
+     ],
+     "overlay": null,
+     "see": "Eine Kasse springt auf und spuckt Rekordeinnahmen in nur drei Tagen aus.",
+     "time": "day",
+     "props": [
+      "kasse",
+      "money"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das ist einer der größten kommerziellen Erfolge in der gesamten Unterhaltungsindustrie.",
+     "image": "A shiny trophy symbol glowing on screen",
+     "who": [],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "pop",
+     "highlight": [
+      "größten Erfolge"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "REKORD",
+      "color": "green"
+     },
+     "see": "Ein riesiger Stempel drückt einen fetten Erfolg in der Unterhaltungsindustrie ab.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb darf sich das Studio beim neuen Teil absolut keinen einzigen Fehler erlauben.",
+     "image": "Du looking stressed with hands on face",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "shake",
+     "sfx": "none",
+     "highlight": [
+      "keinen einzigen Fehler"
+     ],
+     "overlay": null,
+     "see": "Du schüttelst im Studio besorgt den Kopf über den fehlenden Spielraum für Fehler.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "worried",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jede Verschiebung treibt die Fangemeinde im Internet fast in den absoluten Wahnsinn.",
+     "image": "Du typing frantically on a smartphone",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Wahnsinn"
+     ],
+     "overlay": null,
+     "see": "Fans treiben im Internet bei jeder Verschiebung fast in den Wahnsinn.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "A cozy modern living room with a sofa, a large TV, and a game console.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jedes vermeintliche Gerücht wird sofort millionenfach analysiert und diskutiert.",
+     "image": "A social media feed scrolling past very fast",
+     "who": [],
+     "place": "serverroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Gerücht"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "INTERNET-HYPE"
+     },
+     "see": "Ein riesiges Gerücht wird im Netz millionenfach analysiert und diskutiert.",
+     "time": "day",
+     "props": [
+      "magazin"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Selbst kleinste Bildausschnitte werden pixelgenau nach Hinweisen abgesucht.",
+     "image": "Magnifying glass moving over a digital image",
+     "who": [],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "pixelgenau"
+     ],
+     "overlay": null,
+     "see": "Du suchst winzige Bildausschnitte auf einem Monitor pixelgenau nach Hinweisen ab.",
+     "time": "night",
+     "props": [
+      "display"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A cozy modern living room with a sofa, a large TV, and a game console.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Im Jahr zweitausendsechsundzwanzig soll das Warten für alle Spieler endlich ein Ende haben.",
+     "image": "A calendar showing the year clearly",
+     "who": [],
+     "place": "classroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "zweitausendsechsundzwanzig"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "RELEASE 2026"
+     },
+     "see": "Ein riesiger Kalender zeigt das Jahr zweitausendsechsundzwanzig als das ersehnte Ende.",
+     "time": "day",
+     "props": [
+      "kalender"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Bis dahin bleibt uns nur die Hoffnung, dass sich die lange Geduld am Ende lohnt.",
+     "image": "Du smiling happily while holding a game controller",
+     "who": [
+      "du"
+     ],
+     "place": "balcony",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "lange Geduld"
+     ],
+     "overlay": null,
+     "see": "Du blickst hoffnungsvoll in die Ferne und wartest geduldig auf das Erscheinen.",
+     "backdrop": {
+      "sky": "sunset",
+      "ground": "road",
+      "elements": [
+       "city"
+      ]
+     },
+     "time": "sunset",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "trailer",
+   "passant"
+  ],
+  "title": "Warum das Warten auf GTA 6 so extrem ist",
+  "created": 1796224786.5401652
  }
 }

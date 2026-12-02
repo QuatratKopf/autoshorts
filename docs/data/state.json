@@ -1,5 +1,5 @@
 {
- "last_category": "nachricht",
+ "last_category": "fakten",
  "done_slots": [
   "2026-11-12 21:00",
   "2026-11-13 13:00",
@@ -77,7 +77,7 @@
   "qrsauuc3k",
   "qa5v1ywsb"
  ],
- "last_stats": 1796222702.100256,
+ "last_stats": 1796224813.9080188,
  "next_id": 274,
  "connected": {
   "youtube": {
@@ -94,14 +94,14 @@
   "video": 273
  },
  "cat_credit": {
-  "fakten": 2.8900000000000032,
-  "tiere": -2.489999999999999,
-  "whatif": -1.599999999999995,
-  "comedy": 2.340000000000002,
-  "vergleich": 1.100000000000004,
-  "motivation": -1.7699999999999978,
-  "grusel": 0.2900000000000018,
-  "nachricht": -3.3399999999999985
+  "fakten": -3.2799999999999963,
+  "tiere": -1.629999999999999,
+  "whatif": -0.4599999999999951,
+  "comedy": 3.630000000000002,
+  "vergleich": 2.020000000000004,
+  "motivation": -0.9299999999999978,
+  "grusel": 0.9100000000000018,
+  "nachricht": -2.8399999999999985
  },
  "bounce_songs": [
   "cc:a0374037-c7fc-4467-94de-28d2e36fc183",
