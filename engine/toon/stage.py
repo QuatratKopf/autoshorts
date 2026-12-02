@@ -3219,8 +3219,10 @@ FRIDGE_IN_RE = r"\b(?:in|im) (?:\w+ )?kühlschrank\w*\b.{0,20}\b(?:lieg\w*|steh\
 
 def _fridge_open(scenes):
     """„Du reißt den Kühlschrank auf“: ein Mensch steht davor, der Kühlschrank steht offen und leuchtet (Video 220: die Figur stand vor der geschlossenen Küchenzeile)."""
-    prev_open = ""
+    prev_open, last_fridge, cur_txt = "", "", ""
     for sc in scenes:
+        if isinstance(sc, dict):
+            last_fridge, cur_txt = cur_txt, str(sc.get("text") or "").lower()
         if not isinstance(sc, dict) or sc.get("shot") in ("graphic", "mirror"):
             continue
         acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
@@ -3237,12 +3239,14 @@ def _fridge_open(scenes):
             continue
         if isinstance(backdrop(sc), dict) or places.resolve(backdrop(sc)) != "kitchen":
             sc["place"], sc["backdrop"] = "kitchen", None
-        prev_open = "fridge_open_schirm" if re.search(r"regenschirm|\bschirm\b", low_f) else "fridge_open_pizza" if "pizza" in low_f else "fridge_open"   # was laut Satz darin liegt, liegt darin
+        said_f = low_f + " " + (last_fridge if "kühlschrank" in last_fridge else "")   # „In deinem Kühlschrank liegen …“ stand in der Nachricht davor, geöffnet wird er erst jetzt (Video 274)
+        prev_open = "fridge_open_schirm" if re.search(r"regenschirm|\bschirm\b", said_f) else "fridge_open_pizza" if "pizza" in said_f else "fridge_open"   # was laut Satz darin liegt, liegt darin
         sc["props"] = [{"type": prev_open, "pos": "right"}]
+        sc["_no_punch"], sc["cam_move"] = True, "push"   # kein Schwenk, kein Sprung: die Figur links war am Bildrand angeschnitten
         if isinstance(sc.get("overlay"), dict) and str(sc["overlay"].get("type") or "") == "note":
             sc["overlay"] = None                          # der Zettel „BEWEIS: Pizza und Regenschirm“ hing über dem Kühlschrank und sagte, was man jetzt sieht
         sc["shot"] = ""
-        acts[0]["pos"], acts[0]["to"], acts[0]["facing"] = "left", "", "right"
+        acts[0]["pos"], acts[0]["to"], acts[0]["facing"] = 330, "", "right"
         sc["_no_cut"] = True
 
 
@@ -8888,8 +8892,14 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
             elif extras.PROP_ALIASES.get(k_b, k_b) == "schoolcar_parked":
                 xs += [x_b - 110, x_b + 170]
                 cam["punch"] = None
+        wide_f = [x_b for k_b, x_b in props if extras.PROP_ALIASES.get(k_b, k_b) in extras.FLOOR_WIDE]
+        for k_b, x_b in props:                                          # Falltür, Teppich, Napf, Handy am Boden: liegen unter der Fußlinie – ganz im Bild lassen, kein Sprung auf den Kopf (Prüfung 2.12.2026, Video 274: die Falltür lag abgeschnitten am unteren Bildrand)
+            if extras.PROP_ALIASES.get(k_b, k_b) in extras.FLOOR_FLAT:
+                hw_b = 250 if extras.PROP_ALIASES.get(k_b, k_b) in extras.FLOOR_WIDE else 90
+                xs += [max(210, x_b - hw_b), min(W - 210, x_b + hw_b)]
+                cam["punch"] = None
         span = max(xs) - min(xs) + 420                                  # Breite der Gruppe samt Armen
-        cam.update(tight=True, zt=max(1.0, min(1.42, W / span)), fx=(max(xs) + min(xs)) / 2)
+        cam.update(tight=True, zt=max(1.0, min(1.14 if wide_f else 1.42, W / span)), fx=(max(xs) + min(xs)) / 2)
     if actors and all(a_g["kind"] in LONG_KINDS for a_g in actors) and not scene.get("float") and place != "highsky" and \
             (place != "underwater" or all(a_g["kind"] in TINY_KINDS for a_g in actors)):
         cam["ay"] = 1450.0                                                  # nur Tiere am Boden: Die Kamera zoomt um einen Punkt unter der Bodenlinie, die Füße rücken dabei nach oben – der Fixpunkt oben schob Bärtierchen und Löwe sonst in die Untertitel (Video 137)
@@ -9234,55 +9244,77 @@ def _cellar_story(scenes, topic="", main_id="du"):
             sc["props"] = props
         elif re.search(PHONE_FLOOR_RE, low) and not any(_pkey(q) == "phone_floor" for q in props) and str(sc.get("shot") or "") != "insert":
             sc["props"] = props = props + [{"type": "phone_floor"}]
-        if any(_pkey(q) == "phone_floor" for q in props) and pets and not humans:
-            pets[0]["pos"], pets[0]["to"], pets[0]["facing"] = 480, "", "right"   # Nase am Handy
-            for q in props:
-                if _pkey(q) == "phone_floor":
-                    q["pos"] = 680
-            sc["_no_insert"] = True
         if rp in ("livingroom", "bedroom", "kitchen", "bathroom") and any(_pkey(q) == "door" for q in props) and not sc.get("_door_open") \
                 and not re.search(r"tür|klopf|klingel|eingang|schloss|riegel|schlüssel", (low + " " + str(sc.get("see") or "")).lower()):
             sc["props"] = props = [q for q in props if _pkey(q) != "door"]   # (7) eine Tür stand frei vor dem Sofa, während die Figur die Nachricht löscht – der Satz nennt keine
-        if sc.get("shot") == "graphic":                  # nach der Tafel sieht man die Szene dahinter: nur Handy und Tiergröße richten
-            continue
+        gfx_shot = sc.get("shot") == "graphic"           # nach der Tafel sieht man die Szene dahinter: sie wird mit eingerichtet, die Tafel bleibt
+        if len(pets) >= 3 and all(str(a.get("id") or "").startswith("_tier") for a in pets) and re.search(r"(?:katzen|hunde)(?:futter|napf|klo|korb|streu|haar)", low) \
+                and not re.search(r"\b(?:katzen|hunde|kater)\b", low):
+            one = dict(pets[1], pos=430, hero=not humans)       # „in den Dosen ist Katzenfutter“ ist kein Satz über drei Katzen – es bleibt die eine der Geschichte (Video 274)
+            sc["actors"] = acts = humans + [one]
+            pets = [one]
+        if (pets or re.search(r"hinter dir\b|hinter mir\b", low)) and trap_place:
+            trap_place = None                             # „Hinter dir sitzt deine Katze“: der Blick geht in die andere Richtung – die Falltür ist nicht mehr im Bild
         if re.search(TRAPDOOR_RE, low) and not denied(TRAPDOOR_RE, low) and rp != "custom":   # (1)
             me = next((a for a in humans if str(a.get("id")) == main_id), None) or (humans[0] if humans else None)
             if me is None and not acts:
                 me = {"id": main_id, "action": "point", "emotion": "shocked", "emote": "!", "say": "", "hold": "", "kind": "", "speaks": True}
             if me is not None:
-                me["pos"], me["to"], me["facing"] = "left", "", "right"
+                me["pos"], me["to"], me["facing"] = 270, "", "right"
                 if str(me.get("action") or "").lower() in ("", "talk", "idle", "walk", "run", "look_around"):
                     me["action"] = "point"
                 sc["actors"] = [me] + [a for a in acts if a is not me and not (not a.get("kind") and not is_pet(a))]
-            sc["props"] = [{"type": "trapdoor_rug" if rug_story else "trapdoor", "pos": 700}]
-            sc["shot"] = ""
+            sc["props"] = [{"type": "trapdoor_rug" if rug_story else "trapdoor", "pos": 690}]
+            if not gfx_shot:
+                sc["shot"] = ""
             sc["_no_cut"] = sc["_no_insert"] = True
             sc.pop("_door_open", None)
             trap_place = rp
             continue
-        if trap_place and rp == trap_place and str(sc.get("shot") or "") != "insert":   # die Falltür ist nicht wieder weg, wenn im nächsten Satz die Katze kommt
-            keep = [q for q in props if _pkey(q) not in ("door", "rug_old")]
-            floor_ph = any(_pkey(q) == "phone_floor" for q in keep)
-            sc["props"] = keep[:1] + [{"type": "trapdoor_rug" if rug_story else "trapdoor", "pos": 330 if floor_ph else 700}]
-            if floor_ph:                                  # das Tier stupst das Handy an: beides nebeneinander, die Falltür links daneben
-                sc["props"][0]["pos"] = 850
-                for a in pets[:1]:
-                    a["pos"], a["to"], a["facing"] = 660, "", "right"
+        if trap_place and rp == trap_place and str(sc.get("shot") or "") != "insert":   # die Falltür ist im nächsten Satz nicht wieder weg
+            keep = [q for q in props if _pkey(q) not in ("door", "rug_old", "phone", "display") and not _pkey(q).startswith("trapdoor")]
+            for a in humans[:1]:                          # die Figur steht neben der Falltür, nicht darauf
+                a["pos"], a["to"] = 270, ""
+            sc["actors"] = humans[:1] + [a for a in acts if a not in humans]
+            sc["props"] = keep[:1] + [{"type": "trapdoor_rug" if rug_story else "trapdoor", "pos": 690}]
+            for q in keep[:1]:
+                q["pos"] = 500
             sc.pop("_door_open", None)
-            sc["_no_insert"] = True
-        elif trap_place is None and re.search(RUG_LIFT_RE, low) and rp in ("basement", "attic", "livingroom", "bedroom", "hallway"):   # (2)
-            sc["props"] = [q for q in props if _pkey(q) not in ("door", "display")][:1] + [{"type": "rug_old", "pos": 700}]
+            sc["_no_cut"] = sc["_no_insert"] = True
+            if str(sc.get("shot") or "") == "close":
+                sc["shot"] = ""
+        elif trap_place is None and re.search(RUG_LIFT_RE, low) and not re.search(TRAPDOOR_RE, low) and rp in ("basement", "attic", "livingroom", "bedroom", "hallway") \
+                and not any(_pkey(q).startswith("trapdoor") for q in props):   # (2)
+            sc["props"] = [q for q in props if _pkey(q) not in ("door", "display")][:1] + [{"type": "rug_old", "pos": 740}]
             for a in humans[:1]:
-                a["pos"], a["to"], a["facing"] = "left", "", "right"
-            sc["shot"] = ""
+                a["pos"], a["to"], a["facing"] = 270, "", "right"
+            if not gfx_shot:
+                sc["shot"] = ""
             sc["_no_cut"] = sc["_no_insert"] = True
             sc.pop("_door_open", None)
-        if pets and re.search(BOWL_RE, low) and not any(_pkey(q) == "napf" for q in (sc.get("props") or [])) and str(sc.get("shot") or "") not in ("insert", "close"):   # (5)
-            pets[0]["pos"], pets[0]["to"], pets[0]["facing"] = 430, "", "right"
+        if gfx_shot:
+            continue
+        if any(_pkey(q) == "phone_floor" for q in (sc.get("props") or [])) and pets:   # das Tier stupst das Handy an: Nase am Handy, der Mensch steht links daneben
+            sc["props"] = [q for q in sc["props"] if _pkey(q) not in ("phone", "display", "door")]
+            for a in humans[:1]:
+                a["pos"], a["to"], a["facing"] = 230, "", "right"
+            pets[0]["pos"], pets[0]["to"], pets[0]["facing"] = 560 if humans else 460, "", "right"
+            for q in sc["props"]:
+                if _pkey(q) == "phone_floor":
+                    q["pos"] = 760 if humans else 680
+            sc["_no_cut"] = sc["_no_insert"] = True
+            if str(sc.get("shot") or "") == "close":
+                sc["shot"] = ""
+        if pets and re.search(BOWL_RE, low) and not any(_pkey(q) == "napf" for q in (sc.get("props") or [])) and str(sc.get("shot") or "") != "insert":   # (5)
+            pets[0]["pos"], pets[0]["to"], pets[0]["facing"] = 400, "", "right"
             for a in humans[:1]:                          # der Mensch steht daneben und sieht es
-                a["pos"], a["to"], a["facing"] = 880, "", "left"
+                a["pos"], a["to"], a["facing"] = 900, "", "left"
             if len(humans) > 1:
                 sc["actors"] = [a for a in acts if a not in humans[1:]]
-            sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q) != "trapdoor" and _pkey(q) != "trapdoor_rug"][:1] + [{"type": "napf", "pos": 640}]
-            sc["_no_insert"] = True
+            if not humans:
+                pets[0]["hero"] = True                    # allein im Bild: die Katze groß, der Napf daneben in ihrem Maß
+            sc["props"] = [q for q in (sc.get("props") or []) if not _pkey(q).startswith("trapdoor")][:1] + [{"type": "napf", "pos": 700 if not humans else 620}]
+            sc["_no_insert"] = sc["_no_cut"] = sc["_no_punch"] = True   # kein Sprung auf den Kopf: die große Katze verdeckte den Napf und war unten abgeschnitten
+            if str(sc.get("shot") or "") == "close":
+                sc["shot"] = ""
     return scenes

@@ -5812,5 +5812,6 @@ def p_fridge_open_schirm(d, x, t, s=1.0):
 PROPS.update({"trapdoor": p_trapdoor, "trapdoor_rug": p_trapdoor_rug, "rug_old": p_rug_old, "napf": p_napf, "phone_floor": p_phone_floor,
               "fridge_open_pizza": p_fridge_open_pizza, "fridge_open_schirm": p_fridge_open_schirm})
 SIZES["fridge_open_pizza"] = SIZES["fridge_open_schirm"] = SIZES["fridge"]
+FLOOR_WIDE = ("trapdoor", "trapdoor_rug", "rug_old")                           # breit und tief unter der Fußlinie: die Kamera bleibt weiter weg
 FLOOR_FLAT = ("trapdoor", "trapdoor_rug", "rug_old", "napf", "phone_floor")    # liegen flach auf dem Boden: werden ohne Größen-Umrechnung an ihrer Stelle gezeichnet
 PROP_ALIASES.update({"falltür": "trapdoor", "falltuer": "trapdoor", "bodenluke": "trapdoor", "futternapf": "napf", "fressnapf": "napf", "food bowl": "napf"})

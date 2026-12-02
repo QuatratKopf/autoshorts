@@ -1159,6 +1159,7 @@ def main():
              {"text": "Am vorletzten Tag heißt es: Rede mit niemandem.", "place": "hallway", "time": "night", "hud": "TAG 3", "actors": du("cower")},
              {"text": "Hebe den alten Teppich im Keller hoch. Dort liegt das Geheimnis.", "place": "basement", "time": "night", "props": ["door"], "actors": du("look_around", hold="phone")},
              {"text": "Du tust es. Zum Vorschein kommt eine schwere Falltür aus rostigem Eisen.", "place": "basement", "time": "night", "props": ["door"], "actors": du("point", pos="left")},
+             {"text": "Dein Handy vibriert ein letztes Mal: Dreh dich um.", "place": "basement", "time": "night", "shot": "close", "actors": du("shocked", hold="phone")},
              {"text": "Du drehst dich um. Deine Katze sitzt direkt hinter dir und starrt dich an.", "place": "basement", "time": "night",
               "actors": [{"id": "du", "action": "freeze", "pos": 300}, {"id": "_tier", "kind": "cat", "hero": True, "action": "idle", "pos": 760}]},
              {"text": "Sie blinzelt dich an und stößt mit der Nase gegen ein zweites Handy am Boden.", "place": "basement", "time": "night", "props": ["display"],
@@ -1175,14 +1176,28 @@ def main():
         assert scs[3].get("hud") == "TAG 2", ("vorletzter Tag", scs[3].get("hud"))
         assert keys(4) == ["rug_old"], ("der Teppich liegt im Keller", keys(4))
         assert keys(5) == ["trapdoor_rug"] and len(scs[5]["actors"]) == 1 and scs[5].get("shot") in ("", None), ("Falltür im Boden, keine Zimmertür", keys(5), scs[5].get("shot"))
-        assert "trapdoor_rug" in keys(6) and not any(a.get("hero") for a in scs[6]["actors"]), "die Falltür bleibt; die Katze ist neben dem Menschen nicht brusthoch"
-        assert "phone_floor" in keys(7) and "display" not in keys(7) and not scs[7]["actors"][0].get("hold"), ("Handy liegt am Boden, die Katze hält nichts", keys(7))
-        assert keys(8) == ["napf"], ("leerer Napf neben der Katze", keys(8))
+        assert keys(6) == ["trapdoor_rug"] and scs[6].get("shot") != "close" and scs[6]["actors"][0]["pos"] == 270, ("die Falltür bleibt im nächsten Satz, die Figur steht daneben", keys(6), scs[6].get("shot"))
+        assert not any(k_.startswith("trapdoor") for k_ in keys(7)) and not any(a.get("hero") for a in scs[7]["actors"]), "„hinter dir“: Blick weg von der Falltür; die Katze ist neben dem Menschen nicht brusthoch"
+        assert "phone_floor" in keys(8) and "display" not in keys(8) and not scs[8]["actors"][0].get("hold"), ("Handy liegt am Boden, die Katze hält nichts", keys(8))
+        assert keys(9) == ["napf"], ("leerer Napf neben der Katze", keys(9))
+        one_ = stage.direct([{"text": "Deine Katze starrt dich an.", "place": "basement", "actors": du("freeze")},
+                             {"text": "Die Nachrichten kamen von ihr, und in den dreihundert Dosen ist Katzenfutter.", "place": "basement", "props": ["cans"], "actors": []}],
+                            [(0, 3), (3, 7)], "Nachricht Katze", "nachricht", "noir")
+        assert len([a for a in one_[1]["actors"] if a.get("kind") == "cat"]) <= 1, ("„Katzenfutter“ ist kein Satz über drei Katzen", one_[1]["actors"])
+        fr_ = stage.direct([{"text": "Eine zweite Nachricht: In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.", "place": "kitchen", "shot": "graphic", "actors": du("shocked"),
+                             "graphic": {"type": "message", "kicker": "UNBEKANNT", "lines": ["Im Kühlschrank:", "Halbe Pizza"]}},
+                            {"text": "Du gehst in die Küche und öffnest den Kühlschrank. Es stimmt tatsächlich.", "place": "kitchen", "props": ["fridge"], "actors": du("shocked")}],
+                           [(0, 4), (4, 8)], "Nachricht", "nachricht", "noir")
+        assert [stage._pkey(q) for q in fr_[1]["props"]] == ["fridge_open_schirm"] and fr_[1].get("_no_punch"), ("Pizza und Schirm aus der Nachricht davor liegen im geöffneten Kühlschrank", fr_[1]["props"])
         assert not stage.direct([{"text": "Öffne niemals die Tür.", "place": "basement", "props": ["door"], "actors": du("idle")}], [(0, 3)], "Tür", "nachricht", "noir")[0].get("props", [{}])[0].get("type", "").startswith("trapdoor")
         assert stage.name_cast({"du": {"shirt": "blau"}, "nachbar": {"shirt": "blau"}}, [{"text": "x", "actors": [{"id": "du"}, {"id": "nachbar"}]}])["nachbar"]["shirt"] != "blau", "Nachbar im Pulli der Hauptfigur"
-        for n_ in (1, 4, 5, 6, 7, 8):
+        for n_ in (1, 4, 5, 6, 7, 8, 9):
             for t_ in (0.2, 1.6):
                 frame(dict(scs[n_], look="noir"), {"du": {"shirt": "blau"}, "katze": {"kind": "cat"}}, t_)
+        place_, night_, scale_, actors_, props_, weather_ = stage._prepare(scs[5], {"du": {"shirt": "blau"}})
+        z_max = 1.14 + 0.1 + 0.08                             # Halbnahe mit Falltür: Zoom-Deckel + Fahrt + Schnitt-Ruck
+        y0_ = stage.TIGHT_AY - (stage.TIGHT_AY / 1920) * (1920 / z_max)
+        assert (stage.places.GROUND + 230 - y0_) * z_max < 1920, "Falltür samt Teppichrolle bleibt in der Halbnahen über dem unteren Bildrand"
         for k_ in extras.FLOOR_FLAT:
             lay_ = extras.Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
             extras.draw_prop(lay_, k_, 540, 1.0)

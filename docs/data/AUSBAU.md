@@ -1298,3 +1298,7 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
 - `render.py`: Countdown ab einem Tag als „6 T 23:59“ und läuft bis zum Schluss auf null; ab einer Stunde „H:MM:SS“. Eine reine Uhrzeit als Grundzeile kehrt nach
   eigenen Szenen-Zeilen („TAG 7 … TAG 1“) nicht zurück.
 - Selbsttest: `_msg273`.
+- Nachtrag nach dem ersten Neubau (Video 274, verworfen): Die Halbnahe (Zoom um einen Punkt oben) schnitt die Falltür am unteren Bildrand ab – mit einem Ding aus
+  `extras.FLOOR_WIDE` im Bild zoomt die Kamera höchstens 1,14 und springt nicht. Die Falltür bleibt nur, bis ein Tier ins Bild kommt oder der Satz „hinter dir“ sagt
+  (die Figur stand sonst darauf). Das Handy am Boden ging neben der Falltür verloren. „In den dreihundert Dosen ist Katzenfutter“ brachte drei Katzen – jetzt bleibt die eine.
+  Der geöffnete Kühlschrank zeigt Pizza und Schirm auch, wenn sie im Satz davor (Nachricht) genannt wurden; die Figur steht nicht mehr am Bildrand. Napf-Szene ohne Kamerasprung.
