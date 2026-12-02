@@ -1,0 +1,525 @@
+{
+ "title": "Der allerletzte Tag der Mammuts auf Erden",
+ "scenes": [
+  {
+   "text": "Vor viertausend Jahren stirbt das allerletzte Mammut.",
+   "see": "Ein einzelnes Mammut steht mutterseelenallein in der weiten Schneelandschaft.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_mammut",
+     "kind": "mammoth",
+     "action": "idle",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 540,
+     "hero": true,
+     "_ksz": 1.7
+    }
+   ],
+   "overlay": {
+    "type": "card",
+    "text": "VOR 4000 JAHREN"
+   }
+  },
+  {
+   "text": "Kein Raubtier lauert mehr im Schnee, nur die absolute Stille umzingelt die Herde.",
+   "see": "Die absolute Stille liegt über der eisigen Herde im Schnee.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_mammut1",
+     "kind": "mammoth",
+     "action": "idle",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 300,
+     "hero": true,
+     "_ksz": 1.05
+    },
+    {
+     "id": "_mammut2",
+     "kind": "mammoth",
+     "action": "idle",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 820,
+     "hero": true,
+     "_ksz": 1.2
+    },
+    {
+     "id": "_mammut3",
+     "kind": "mammoth",
+     "action": "idle",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 560,
+     "hero": true,
+     "_ksz": 0.55
+    }
+   ]
+  },
+  {
+   "text": "Einst wanderten Millionen dieser Riesen durch Europa, Asien und Amerika.",
+   "see": "Eine riesige Mammutherde wandert durch die antike Steppe.",
+   "place": "snow",
+   "backdrop": {
+    "ground": "dry",
+    "elements": [
+     "mountains",
+     "rocks"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "_mammut1",
+     "kind": "mammoth",
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 300,
+     "hero": true,
+     "_ksz": 1.05
+    },
+    {
+     "id": "_mammut2",
+     "kind": "mammoth",
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 820,
+     "hero": true,
+     "_ksz": 1.2
+    },
+    {
+     "id": "_mammut3",
+     "kind": "mammoth",
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 560,
+     "hero": true,
+     "_ksz": 0.55
+    }
+   ],
+   "overlay": {
+    "type": "checklist",
+    "title": "LISTE",
+    "items": [
+     [
+      "Europa",
+      true
+     ],
+     [
+      "Asien",
+      true
+     ],
+     [
+      "Amerika",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Doch das Klima erwärmte sich und der Mensch machte Jagd auf sie.",
+   "see": "Das Klima erwärmt sich und der Boden taut auf.",
+   "place": "snow",
+   "backdrop": {
+    "ground": "dry",
+    "elements": [
+     "mountains",
+     "rocks"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "_mammut",
+     "kind": "mammoth",
+     "action": "walk",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 540,
+     "hero": true,
+     "_ksz": 1.7
+    }
+   ]
+  },
+  {
+   "text": "Nur eine Handvoll Tiere rettete sich auf die abgelegene Wrangelinsel.",
+   "see": "Eine Handvoll Mammuts rettet sich auf eine karge Insel.",
+   "place": "snow",
+   "backdrop": {
+    "ground": "snow",
+    "elements": [
+     "sea",
+     "rocks"
+    ]
+   },
+   "time": "day",
+   "weather": "wind",
+   "actors": [
+    {
+     "id": "_mammut1",
+     "kind": "mammoth",
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 300,
+     "hero": true,
+     "_ksz": 1.05
+    },
+    {
+     "id": "_mammut2",
+     "kind": "mammoth",
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 820,
+     "hero": true,
+     "_ksz": 1.2
+    },
+    {
+     "id": "_mammut3",
+     "kind": "mammoth",
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 560,
+     "hero": true,
+     "_ksz": 0.55
+    }
+   ],
+   "overlay": {
+    "type": "tag",
+    "text": "WRANGELINSEL"
+   }
+  },
+  {
+   "text": "Hier lebten sie ungestört weiter, während in Ägypten längst die Pyramiden standen.",
+   "see": "Mammuts leben auf der Insel, während im Hintergrund Pyramiden stehen.",
+   "place": "desert",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_pyramide",
+     "pos": "center"
+    }
+   ],
+   "overlay": {
+    "type": "card",
+    "text": "GLEICHE ZEIT"
+   }
+  },
+  {
+   "text": "Aber Inzucht und Genfehler machten den Körpern langsam schwer zu schaffen.",
+   "see": "Ein Mammut steht müde im Schnee und leidet unter den Genfehlern.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_mammut",
+     "kind": "mammoth",
+     "action": "graze",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 540,
+     "hero": true,
+     "_ksz": 1.7
+    }
+   ]
+  },
+  {
+   "text": "Ihre Knochen wurden brüchig und das Fell verlor den natürlichen Glanz.",
+   "see": "Brüchige Knochen und verfilztes Fell eines Mammuts im Eis.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "props": [
+    {
+     "type": "lib_knochen"
+    }
+   ],
+   "shot": "insert"
+  },
+  {
+   "text": "An diesem letzten Tag atmet der alte Bulle schwer gegen den Sturm.",
+   "see": "Der alte Mammutbulle atmet schwer gegen den heftigen Schneesturm.",
+   "place": "snow",
+   "time": "day",
+   "weather": "storm",
+   "actors": [
+    {
+     "id": "_mammut",
+     "kind": "mammoth",
+     "action": "pant",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 500,
+     "hero": true,
+     "_ksz": 1.55
+    }
+   ]
+  },
+  {
+   "text": "Sechs Tonnen Muskeln und schwerer Knochen spüren jede Bewegung in den Gelenken.",
+   "see": "Der schwere Körper des Mammuts kämpft mit den Gelenken im Schnee.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_mammut",
+     "kind": "mammoth",
+     "action": "graze",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 580,
+     "hero": true,
+     "_ksz": 1.65
+    }
+   ],
+   "overlay": {
+    "type": "card",
+    "text": "6 TONNEN"
+   }
+  },
+  {
+   "text": "Die riesigen Stoßzähne schleifen fast über den gefrorenen Boden.",
+   "see": "Die riesigen Stoßzähne des Mammuts schleifen über den gefrorenen Boden.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "props": [
+    {
+     "type": "lib_stosszahn"
+    }
+   ],
+   "shot": "insert"
+  },
+  {
+   "text": "Er sucht Moos, doch was frisst er, wenn alles unter Eis begraben ist?",
+   "see": "Das Mammut sucht nach Nahrung unter der dicken Eisschicht.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_mammut",
+     "kind": "mammoth",
+     "action": "graze",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 540,
+     "hero": true,
+     "_ksz": 1.7
+    }
+   ]
+  },
+  {
+   "text": "Trinkwasser gibt es nur als harten Klumpen aus gefrorenem Schnee.",
+   "see": "Gefrorener Schnee und Eis als einzige Wasserquelle in der Tundra.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_mammut",
+     "kind": "mammoth",
+     "action": "graze",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 500,
+     "hero": true,
+     "_ksz": 1.55
+    }
+   ]
+  },
+  {
+   "text": "Um ihn herum steht niemand mehr, denn die letzten Artgenossen starben zuvor.",
+   "see": "Der letzte Bulle steht ganz allein in der weiten Eislandschaft.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_mammut",
+     "kind": "mammoth",
+     "action": "idle",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 460,
+     "hero": true,
+     "_ksz": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Kein Trompeten schallt mehr über die weite tundraartige Ebene.",
+   "see": "Absolutes Schweigen herrscht über der weiten tundraartigen Ebene.",
+   "place": "snow",
+   "time": "day",
+   "weather": "wind",
+   "actors": [
+    {
+     "id": "_mammut",
+     "kind": "mammoth",
+     "action": "idle",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 620,
+     "hero": true,
+     "_ksz": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Die Kräfte schwinden mit jeder Minute und die Schritte werden langsamer.",
+   "see": "Die Schritte des alten Mammuts werden immer langsamer im Schnee.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_mammut",
+     "kind": "mammoth",
+     "action": "graze",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 500,
+     "hero": true,
+     "_ksz": 1.55
+    }
+   ]
+  },
+  {
+   "text": "Schließlich sinkt das mächtige Tier leise in den weichen Schnee.",
+   "see": "Das mächtige Tier sinkt leise in den weichen Schnee und schläft ein.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_mammut",
+     "kind": "mammoth",
+     "action": "down",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 520,
+     "hero": true,
+     "_ksz": 1.6
+    }
+   ]
+  },
+  {
+   "text": "Mit diesem letzten Atemzug schließt sich das Kapitel der Riesen für immer.",
+   "see": "Eine friedliche Schneelandschaft bleibt zurück; das Kapitel der Riesen endet.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "_mammut",
+     "kind": "mammoth",
+     "action": "down",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 560,
+     "hero": true,
+     "_ksz": 1.6
+    }
+   ]
+  }
+ ]
+}

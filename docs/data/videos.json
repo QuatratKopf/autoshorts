@@ -10674,5 +10674,48 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7714433412689382695?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 270,
+  "category": "tiere",
+  "topic": "Der allerletzte Tag der Mammuts auf Erden",
+  "status": "review",
+  "created": 1796206214.9007232,
+  "title": "Der allerletzte Tag der Mammuts auf Erden",
+  "description": "Was ging im Kopf des allerletzten Mammuts vor?\nWir begleiten das riesige Tier durch seine letzten Stunden in eisiger Kälte.\nHättest du gedacht, dass sie länger lebten als die Pyramiden?",
+  "hashtags": [
+   "#shorts",
+   "#mammut",
+   "#tiere",
+   "#geschichte",
+   "#urzeit",
+   "#wissen",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "Mammut",
+   "urzeit",
+   "tiere",
+   "eiszeit",
+   "fakten",
+   "geschichte",
+   "archäologie",
+   "aussterben"
+  ],
+  "thumb_text": "DER LETZTE TAG",
+  "missing": null,
+  "cover_ms": 77979,
+  "duration": 77.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-02 13:00",
+  "review_at": 1796206741.976771
  }
 ]
