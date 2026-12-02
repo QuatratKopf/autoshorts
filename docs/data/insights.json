@@ -1,18 +1,18 @@
 {
- "updated": 1796239193.865189,
+ "updated": 1796240987.382922,
  "enough": true,
  "counted": 63,
- "total": 65,
+ "total": 66,
  "needed": 6,
  "categories": [
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 8,
-   "avg_views": 1968,
+   "avg_views": 1961,
    "avg_likes": 41.8,
-   "like_rate": 2.12,
-   "avg_score": 2616
+   "like_rate": 2.13,
+   "avg_score": 2608
   },
   {
    "slug": "liebe",
@@ -36,19 +36,19 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 15,
-   "avg_views": 1620,
+   "avg_views": 1618,
    "avg_likes": 44.7,
-   "like_rate": 2.76,
-   "avg_score": 2297
+   "like_rate": 2.77,
+   "avg_score": 2295
   },
   {
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 10,
    "avg_views": 1565,
-   "avg_likes": 41.9,
+   "avg_likes": 42.0,
    "like_rate": 2.68,
-   "avg_score": 2217
+   "avg_score": 2219
   },
   {
    "slug": "storys",
@@ -66,7 +66,7 @@
    "avg_views": 1412,
    "avg_likes": 28.0,
    "like_rate": 1.98,
-   "avg_score": 1848
+   "avg_score": 1847
   },
   {
    "slug": "tiere",
@@ -99,10 +99,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 3,
-   "avg_views": 927,
+   "avg_views": 928,
    "avg_likes": 23.0,
    "like_rate": 2.48,
-   "avg_score": 1292
+   "avg_score": 1293
   },
   {
    "slug": "nachricht",
@@ -115,7 +115,7 @@
   }
  ],
  "weights": {
-  "fakten": 1.09,
+  "fakten": 1.1,
   "grusel": 0.64,
   "tiere": 0.86,
   "whatif": 1.13,
@@ -125,9 +125,9 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1968 Aufrufe, 2.12 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1961 Aufrufe, 2.13 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 537 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2069 zu 1369 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2068 zu 1368 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -139,10 +139,10 @@
   "remix",
   "nummer",
   "unbekannte",
-  "eines",
-  "jede",
   "scheibe",
-  "klassikers"
+  "klassikers",
+  "jede",
+  "eines"
  ],
  "top": [
   {
