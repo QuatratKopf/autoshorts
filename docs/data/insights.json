@@ -1,5 +1,5 @@
 {
- "updated": 1796220892.0722854,
+ "updated": 1796222702.1031978,
  "enough": true,
  "counted": 62,
  "total": 64,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 8,
-   "avg_views": 1959,
+   "avg_views": 1958,
    "avg_likes": 41.8,
    "like_rate": 2.13,
-   "avg_score": 2606
+   "avg_score": 2605
   },
   {
    "slug": "liebe",
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 10,
-   "avg_views": 1556,
+   "avg_views": 1557,
    "avg_likes": 41.9,
    "like_rate": 2.69,
-   "avg_score": 2208
+   "avg_score": 2209
   },
   {
    "slug": "storys",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 4,
-   "avg_views": 1407,
+   "avg_views": 1410,
    "avg_likes": 28.0,
    "like_rate": 1.99,
-   "avg_score": 1842
+   "avg_score": 1844
   },
   {
    "slug": "tiere",
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 4,
-   "avg_views": 1148,
+   "avg_views": 1152,
    "avg_likes": 34.8,
-   "like_rate": 3.03,
-   "avg_score": 1680
+   "like_rate": 3.02,
+   "avg_score": 1683
   },
   {
    "slug": "musik",
@@ -99,10 +99,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 3,
-   "avg_views": 880,
+   "avg_views": 886,
    "avg_likes": 22.7,
-   "like_rate": 2.58,
-   "avg_score": 1240
+   "like_rate": 2.56,
+   "avg_score": 1246
   },
   {
    "slug": "nachricht",
@@ -120,12 +120,12 @@
   "tiere": 0.86,
   "whatif": 1.14,
   "comedy": 1.29,
-  "vergleich": 0.91,
-  "motivation": 0.83,
+  "vergleich": 0.92,
+  "motivation": 0.84,
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1959 Aufrufe, 2.13 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1958 Aufrufe, 2.13 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 537 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2058 zu 1368 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
@@ -137,12 +137,12 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "unbekannte",
   "nummer",
-  "scheibe",
-  "jede",
+  "unbekannte",
+  "klassikers",
   "eines",
-  "klassikers"
+  "scheibe",
+  "jede"
  ],
  "top": [
   {
