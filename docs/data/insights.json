@@ -1,18 +1,18 @@
 {
- "updated": 1796230129.0248227,
+ "updated": 1796231927.5298455,
  "enough": true,
  "counted": 63,
- "total": 64,
+ "total": 65,
  "needed": 6,
  "categories": [
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 8,
-   "avg_views": 1958,
+   "avg_views": 1965,
    "avg_likes": 41.8,
-   "like_rate": 2.13,
-   "avg_score": 2605
+   "like_rate": 2.12,
+   "avg_score": 2613
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 15,
-   "avg_views": 1620,
+   "avg_views": 1618,
    "avg_likes": 44.7,
-   "like_rate": 2.76,
-   "avg_score": 2297
+   "like_rate": 2.77,
+   "avg_score": 2295
   },
   {
    "slug": "fakten",
@@ -48,7 +48,7 @@
    "avg_views": 1557,
    "avg_likes": 41.9,
    "like_rate": 2.69,
-   "avg_score": 2209
+   "avg_score": 2210
   },
   {
    "slug": "storys",
@@ -63,7 +63,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 4,
-   "avg_views": 1410,
+   "avg_views": 1409,
    "avg_likes": 28.0,
    "like_rate": 1.99,
    "avg_score": 1844
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 4,
-   "avg_views": 1152,
+   "avg_views": 1154,
    "avg_likes": 34.8,
-   "like_rate": 3.02,
-   "avg_score": 1684
+   "like_rate": 3.01,
+   "avg_score": 1685
   },
   {
    "slug": "musik",
@@ -99,10 +99,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 3,
-   "avg_views": 890,
+   "avg_views": 892,
    "avg_likes": 23.0,
    "like_rate": 2.58,
-   "avg_score": 1255
+   "avg_score": 1257
   },
   {
    "slug": "nachricht",
@@ -125,9 +125,9 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1958 Aufrufe, 2.13 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1965 Aufrufe, 2.12 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 537 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2063 zu 1368 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2064 zu 1368 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -139,10 +139,10 @@
   "remix",
   "nummer",
   "unbekannte",
-  "klassikers",
   "scheibe",
-  "jede",
-  "eines"
+  "eines",
+  "klassikers",
+  "jede"
  ],
  "top": [
   {
