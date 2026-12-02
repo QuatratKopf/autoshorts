@@ -10763,7 +10763,7 @@
   "id": 272,
   "category": "tiere",
   "topic": "Der allerletzte Tag der Mammuts auf Erden – Vorgaben: Das Drehbuch braucht 20 Szenen: Übernimm ALLE folgenden Sätze in dieser Reihenfolge fast wörtlich, je Satz eine Szene, nichts weglassen, nichts zusammenfassen, nichts hinzufügen. Erster Satz genau so: Vor viertausend Jahren stirbt das allerletzte Mammut. Einst wanderten Millionen dieser Riesen in großen Herden durch Europa, Asien und Amerika. Doch das Klima erwärmte sich und die kalte Steppe verschwand. Nur eine kleine Herde überlebte auf der abgelegenen Wrangelinsel im Eismeer. Dort lebten die Mammuts noch sechstausend Jahre lang weiter. In Ägypten standen zu dieser Zeit längst die großen Pyramiden. Aber die Herde war winzig, nur wenige hundert Tiere. In so einer kleinen Gruppe sammeln sich Fehler im Erbgut an. Forscher fanden in alten Knochen Spuren davon: Manche Tiere konnten wohl schlechter riechen. Stell dir den letzten Tag vor: Ein alter Bulle atmet schwer im Schneesturm. Sein tonnenschwerer Körper lastet auf den müden Beinen. Seine riesigen Stoßzähne schleifen fast über den gefrorenen Boden. Er sucht Gras und Moos, doch alles ist unter Eis begraben. Um ihn herum steht niemand mehr, seine Herde ist längst verschwunden. Kein Trompeten antwortet ihm in der weiten Stille. Seine Schritte werden langsamer und langsamer. Schließlich sinkt das mächtige Tier in den weichen Schnee. Mit seinem letzten Atemzug endet die Zeit der Mammuts für immer. Warum genau sie am Ende ausstarben, ist bis heute nicht sicher geklärt. Hättest du gedacht, dass Mammuts noch zur Zeit der Pyramiden lebten? Zahlen: nur viertausend, sechstausend und wenige hundert, sonst keine Zahlen, keine Jahreszahlen. Keine Jagd, keine Menschen im Bild; Figuren: nur Mammuts. WICHTIG: keine einzige Szene mit shot graphic, kein graphic-Feld, keine Zahlen-Grafik. Einschub (shot insert) nur beim Satz mit den Stoßzähnen und beim Satz mit den Knochen. Wetter: Schneesturm nur im Satz mit dem Schneesturm, sonst überall weather cold. Beschreibung: Die letzten Mammuts lebten auf der Wrangelinsel, als in Ägypten schon die Pyramiden standen – nicht behaupten, sie hätten länger gelebt als die Pyramiden. Titel: Der allerletzte Tag der Mammuts auf Erden. Titelbild-Text: DER LETZTE TAG",
-  "status": "rendered",
+  "status": "published",
   "created": 1796211056.5492818,
   "title": "Der allerletzte Tag der Mammuts auf Erden",
   "description": "Das allerletzte Mammut starb nicht in der Eiszeit!\nWo die Riesen überlebten, während in Ägypten schon Pyramiden standen.\nHättest du gedacht, dass Mammuts so lange überlebten?",
@@ -10799,6 +10799,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b10042e308cb80702918c77",
+  "yt_status": "Zernio: published",
+  "yt_id": "_j_ZMiHaoYE",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b10042e308cb80702918c77",
+  "error": null
  }
 ]
