@@ -1,5 +1,5 @@
 {
- "updated": 1796217303.76953,
+ "updated": 1796219105.0213516,
  "enough": true,
  "counted": 62,
  "total": 64,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 8,
-   "avg_views": 1956,
+   "avg_views": 1958,
    "avg_likes": 41.8,
    "like_rate": 2.13,
-   "avg_score": 2603
+   "avg_score": 2605
   },
   {
    "slug": "liebe",
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 4,
-   "avg_views": 1149,
+   "avg_views": 1151,
    "avg_likes": 34.8,
    "like_rate": 3.02,
-   "avg_score": 1680
+   "avg_score": 1682
   },
   {
    "slug": "musik",
@@ -121,13 +121,13 @@
   "whatif": 1.14,
   "comedy": 1.29,
   "vergleich": 0.92,
-  "motivation": 0.83,
+  "motivation": 0.84,
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1956 Aufrufe, 2.13 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1958 Aufrufe, 2.13 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 537 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2057 zu 1368 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2058 zu 1368 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -139,9 +139,9 @@
   "remix",
   "unbekannte",
   "nummer",
+  "jede",
   "eines",
   "klassikers",
-  "jede",
   "scheibe"
  ],
  "top": [
