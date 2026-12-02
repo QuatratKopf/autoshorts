@@ -1,5 +1,5 @@
 {
- "updated": 1796237384.8988266,
+ "updated": 1796239193.865189,
  "enough": true,
  "counted": 63,
  "total": 65,
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 10,
-   "avg_views": 1557,
+   "avg_views": 1565,
    "avg_likes": 41.9,
-   "like_rate": 2.69,
-   "avg_score": 2209
+   "like_rate": 2.68,
+   "avg_score": 2217
   },
   {
    "slug": "storys",
@@ -81,7 +81,7 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 4,
-   "avg_views": 1170,
+   "avg_views": 1171,
    "avg_likes": 35.0,
    "like_rate": 2.99,
    "avg_score": 1706
@@ -99,10 +99,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 3,
-   "avg_views": 890,
+   "avg_views": 927,
    "avg_likes": 23.0,
-   "like_rate": 2.58,
-   "avg_score": 1255
+   "like_rate": 2.48,
+   "avg_score": 1292
   },
   {
    "slug": "nachricht",
@@ -116,9 +116,9 @@
  ],
  "weights": {
   "fakten": 1.09,
-  "grusel": 0.62,
+  "grusel": 0.64,
   "tiere": 0.86,
-  "whatif": 1.14,
+  "whatif": 1.13,
   "comedy": 1.29,
   "vergleich": 0.91,
   "motivation": 0.84,
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1968 Aufrufe, 2.12 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 537 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2066 zu 1368 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2069 zu 1369 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -139,10 +139,10 @@
   "remix",
   "nummer",
   "unbekannte",
-  "klassikers",
   "eines",
   "jede",
-  "scheibe"
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
