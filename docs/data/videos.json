@@ -10947,5 +10947,50 @@
   "yt_thumb_at": 1796231925.3183568,
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
+ },
+ {
+  "id": 276,
+  "category": "fakten",
+  "topic": "Grand Theft Auto VI: Warum das Warten auf das gehypteste Spiel aller Zeiten so extrem ist",
+  "status": "review",
+  "created": 1796235039.670041,
+  "trend": {
+   "title": "Grand Theft Auto VI",
+   "source": "Wikipedia"
+  },
+  "title": "Warum das Warten auf GTA 6 so extrem ist",
+  "description": "Grand Theft Auto VI bricht alle Rekorde noch vor dem Release.\nWas das Spiel so besonders macht und warum die Wartezeit so lang ist.\nFreust du dich mehr auf die Grafik oder die Story?",
+  "hashtags": [
+   "#shorts",
+   "#gtavi",
+   "#gaming",
+   "#foryou",
+   "#viral",
+   "#rockstargames",
+   "#trend"
+  ],
+  "tags": [
+   "gta 6",
+   "grand theft auto 6",
+   "rockstar games",
+   "gaming fakten",
+   "videospiele"
+  ],
+  "thumb_text": "WARUM DAUERT DAS SO LANGE",
+  "missing": [
+   "passant"
+  ],
+  "cover_ms": 83737,
+  "duration": 83.6,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-02 21:00",
+  "review_at": 1796235402.730146
  }
 ]
