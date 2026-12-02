@@ -1237,3 +1237,25 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   `GIANT_KSZ` so gewählt, dass das Tier höchstens rund 760 Pixel breit ist. Titelbild: zeigte einen Lieferwagen („so groß wie ein Lieferwagen“)
   und hätte als Tier die Spinne aus den Vorgaben genommen – `poster_hero` nimmt bei Riesentier-Themen das Tier, das am häufigsten riesig im Bild
   steht, `poster` zeichnet dann keinen Gegenstand aus dem Text.
+
+## Ausbau 2.12.2026 (Plan „Der allerletzte Tag der Mammuts auf Erden“: mammut, pyramide, stoßzahn, knochen; dazu tastatur und die vorläufigen Zeichnungen bremspedal, sicherungskasten, balkon)
+- Wesen `mammoth` (`extras.creature`): Wollhaarmammut – hoher Kopf mit Haarschopf, Buckel, zottiges Fell mit Bauchfransen, Rüssel, zwei geschwungene Stoßzähne.
+  `action`: „walk“ (schreitet), „graze“ (Kopf gesenkt, Rüssel tastet am Boden), „pant“ (atmet schwer, eigene Atemwolken), „trumpet“ (Rüssel hoch), „down“/„sleep“
+  (liegt, Augen zu). Größen in `HERO_SIZE`/`CREATURE_SIZE` (1,6), `LONG_KINDS`; `TOPIC_CREATURES`, `NAMED_ANIMALS` („Mammutaufgabe“ zählt nicht). Eine Figur mit
+  Kennung „mammut“ ist dieses Wesen, auch wenn die Besetzung `dino` sagt (`_prepare`). Die Kälte-Atemwolke sitzt beim Mammut am Maul (`stage._frame`), nicht auf dem Auge.
+- Regie `stage._mammoth_story` (nach `_badger_story`; greift, wenn der Kern des Themas das Mammut nennt oder zwei Sätze es tun – `stage.mammoth_story`): Der Plan
+  hatte in keiner Szene eine Figur. Jeder Satz ohne Schaubild zeigt das Mammut im Schnee, wie der Satz es beschreibt: Herde (`MM_HERD_RE`: zwei Tiere und ein Kalb),
+  allein und klein in der Weite (`MM_ALONE_RE`), schwer atmend (`MM_PANT_RE`), suchend mit gesenktem Kopf (`MM_LOW_RE`), liegend (`MM_DOWN_RE` – bleibt liegen bis
+  `MM_UP_RE`). Steppe/Europa/Klima → trockene Steppe vor Bergen (`MM_STEPPE`, keine Windräder des Orts `fields`), Insel → Schnee-Insel am Meer (`MM_ISLAND`),
+  „Pyramiden“ → die Pyramiden in der Wüste ohne Tier. Ein Einschub des Drehbuchs (`shot: insert`) auf Stoßzähne/Knochen/Eis bleibt, nie zwei hintereinander.
+  Kein Halbdunkel, kein Gegenschnitt, Einblendungen ganz oben (`_ov_low` 3). Titelbild: das Mammut.
+- Bibliothek von Hand gezeichnet: `pyramide` (große und kleine Stufen-Pyramide aus Sandstein mit Eingang; als Bild 8,5 m, steht damit in keinem Zimmer), `stoßzahn`
+  (ein Paar geschwungener Stoßzähne; auch Elfenbein), `knochen` (einzelner Knochen schräg; auch Gebein), `tastatur` (dunkle Tastatur mit hellen Tasten und Kabel).
+  Neu gezeichnet statt der vorläufigen Fassung: `bremspedal` (breites Bremspedal am Hebel, daneben das schmale Gaspedal – ohne die Aliasse „bremse“ und „pedal“),
+  `sicherungskasten` (offener Kasten mit zwei Reihen Sicherungen, eine rot ausgelöst, Warnzeichen an der Tür; ohne den englischen Alias).
+  Entfernt: die vorläufige Zeichnung `balkon` – der Balkon ist der Ort `balcony`.
+- „Wohnung“ ist kein Ding (`main.NO_THINGS`), als Ortsname führt sie ins Wohnzimmer (`places.ALIASES`: wohnung, mietwohnung, apartment). Der Wunsch `königskobra`
+  ist erledigt (Wesen `cobra` seit dem 30.11.).
+- Drehbuch-Anleitung (`writer`): mammoth. Selbsttest: `_ausbau0212`.
+- Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. Jäger der Steinzeit („der Mensch machte Jagd auf sie“) haben kein Bild; das Mammut hebt beim
+  Gehen die Füße nur wenig; eine Tundra ohne Hochgebirge gibt es nicht (Ort `snow` zeigt Berge und Gletscher).

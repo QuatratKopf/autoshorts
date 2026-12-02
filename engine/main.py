@@ -137,7 +137,8 @@ def find_trend(trend_id):
 
 
 # Begriffe, die kein Gegenstand sind: Dafür wird nichts „gelernt“ (aus „Bug“ wurde sonst ein Käfer in jeder Szene).
-NO_THINGS = {"tetris", "tetrisblock", "tetrisblöcke", "tetris-block", "tetris-blöcke", "tetrisstein", "tetrissteine", "tetris-stein", "tetris-steine",   # die Bausteine fallen als Effekt durchs Bild (extras.fallblocks) – kein einzelner gelernter Klotz am Boden (Video 232)
+NO_THINGS = {"wohnung", "wohnungen",   # jede Zimmer-Szene spielt in der Wohnung – kein Ding (Ausbau 2.12.2026)
+             "tetris", "tetrisblock", "tetrisblöcke", "tetris-block", "tetris-blöcke", "tetrisstein", "tetrissteine", "tetris-stein", "tetris-steine",   # die Bausteine fallen als Effekt durchs Bild (extras.fallblocks) – kein einzelner gelernter Klotz am Boden (Video 232)
              "bug", "bugs", "glitch", "glitches", "fehler", "regel", "regeln", "spielregel", "spielregeln", "physik", "schwerkraft", "zeit",
              "idee", "problem", "trick", "system", "update", "spiel", "videospiel", "level", "leben", "alltag", "realität", "inventar",
              "haar", "haare", "härchen", "haarwurzel", "haarwurzeln", "haut", "körper", "kopf",
@@ -167,7 +168,7 @@ def known_thing(word):
                "katze", "hund", "spinne", "krebs", "krebse", "geist", "roboter", "vogel", "vögel", "dinosaurier", "fisch", "fische", "hai", "biene", "bienen",
                "wespe", "tarantel", "taranteln", "vogelspinne", "vogelspinnen", "delfin", "delfine", "delphin", "schweinswal", "schweinswale", "tümmler", "kuh", "kühe", "rind", "rinder", "schwein", "schweine", "ferkel",
                "frosch", "frösche", "pfeilgiftfrosch", "pfeilgiftfrösche", "giftfrosch", "schnabeltier", "schnabeltiere", "kugelfisch", "kugelfische", "fugu", "giftsporn", "sporn",
-               "schimpanse", "schimpansen", "affe", "affen", "honigdachs", "honigdachse", "dachs", "dachse", "kobra", "kobras", "königskobra", "königskobras", "schlange", "schlangen", "giftschlange", "giftschlangen", "puffotter", "puffottern", "mücke", "mücken", "stechmücke", "fliege", "löwe", "löwen", "löwin", "raubkatze", "raubtier", "raubtiere", "säbelzahnkatze", "säbelzahntiger", "säbelzahn", "fratze", "fratzen", "grimasse", "grimassen",   # Raubtier der Urzeit = Wesen sabertooth (stage._predator); die Fratze ist der Spiegel-Zustand „monster“ (Ausbau 30.11.2026)
+               "schimpanse", "schimpansen", "affe", "affen", "honigdachs", "honigdachse", "dachs", "dachse", "kobra", "kobras", "königskobra", "königskobras", "schlange", "schlangen", "giftschlange", "giftschlangen", "puffotter", "puffottern", "mücke", "mücken", "stechmücke", "fliege", "löwe", "löwen", "löwin", "raubkatze", "raubtier", "raubtiere", "säbelzahnkatze", "säbelzahntiger", "säbelzahn", "mammut", "mammuts", "mammute", "wollhaarmammut", "mammutherde", "fratze", "fratzen", "grimasse", "grimassen",   # Raubtier der Urzeit = Wesen sabertooth (stage._predator); die Fratze ist der Spiegel-Zustand „monster“ (Ausbau 30.11.2026)
                "atemloch", "atemlöcher", "eisloch", "eislöcher", "armee", "soldaten", "truppen", "heer",
                "gehirn", "hirn", "himmel", "boden", "licht", "dunkelheit", "nacht", "regen", "schnee", "sturm", "wind", "nebel", "erdbeben", "hitze", "kälte", "kaelte", "frost"})
     forms = {w, w.rstrip("n"), w.rstrip("en"), w.rstrip("e"), w.rstrip("s"), w + "e", w + "n", w + "en"}

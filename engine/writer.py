@@ -188,6 +188,9 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
   badger (Honigdachs – schwarz mit grauweißem Rückenmantel; action "roar" = faucht, "eat" = Schlange im Maul, "out" = ohnmächtig, "sleep" = schläft,
   "twist" = dreht den Kopf nach hinten), cobra (Kobra mit Nackenschild; "strike" = stößt zu, "limp" = liegt schlaff), snake (Giftschlange ohne Schild, Puffotter).
   In einem Video über den Honigdachs zeigt die Regie Dachs, Schlange und Löwen von selbst passend zum Satz – besetze ihn NIE als chimp, die Schlange nie als spider.
+  mammoth (Wollhaarmammut der Eiszeit – action "walk" = schreitet, "graze" = Kopf gesenkt, der Rüssel sucht am Boden, "pant" = atmet schwer mit Atemwolken,
+  "trumpet" = Rüssel hoch, "down" = liegt im Schnee; Ort "snow"). In einem Video über Mammuts zeigt die Regie das Tier von selbst in jedem Satz
+  (Herde, allein, liegend) – besetze es NIE als dino, stelle keinen Menschen von heute daneben; Stoßzähne und Knochen als "shot": "insert" sind möglich.
   lion (Löwe mit Mähne – action "roar" = brüllt; Ort "savannah" = Savanne mit Schirmakazien). sabertooth (Säbelzahnkatze, das Raubtier der Steinzeit –
   action "stalk" = schleicht geduckt, "roar" = reißt das Maul auf; nennt der Satz Säbelzahnkatze oder ein Raubtier der Steinzeit/Urzeit, zeigt die Regie
   sie von selbst groß und allein draußen – keinen Menschen von heute daneben stellen). Bärtierchen: action "tun" = eingerolltes, ausgetrocknetes

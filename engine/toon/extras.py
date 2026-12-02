@@ -4613,13 +4613,202 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
             ell(px_ - 40, py_ - 24, px_ + 40, py_ + 24, pc)
             d.ellipse(B(px_ - 30, py_ - 15, px_ - 12, py_ + 3), fill=(250, 250, 244), outline=INK, width=max(1, int(2 * k)))
             d.ellipse(B(px_ - 27, py_ - 10, px_ - 19, py_ - 2), fill=INK)
+    elif kind in ("mammoth", "mammut", "wollhaarmammut"):
+        # Wollhaarmammut (Ausbau 2.12.2026, Plan „Der allerletzte Tag der Mammuts auf Erden“ – die Text-KI besetzte es als Dinosaurier): hoher Kopf mit
+        # Haarschopf, Buckel über den Schultern, abfallender Rücken, zottiges braunes Fell mit Fransen am Bauch, kleine Ohren, Rüssel und zwei lange,
+        # weit geschwungene Stoßzähne. action "walk": schreitet schwer; "graze": Kopf gesenkt, der Rüssel sucht am Boden; "pant": atmet schwer, Atemwolken;
+        # "trumpet": Rüssel hoch; "down"/"sleep": liegt im Schnee, Augen zu, der Rüssel liegt am Boden.
+        m = 0.84                                                                 # die Zeichnung ist für ±340 Einheiten entworfen
+        fur = (136, 90, 56)
+        dk_ = (96, 60, 40)
+        lt_ = (176, 126, 82)
+        ivory = (250, 244, 224)
+        ivd = (222, 210, 180)
+        lying = action in ("down", "sleep", "out", "dead", "lie")
+        low_ = action in ("graze", "low", "sniff", "eat", "weak")
+        trump = action in ("trumpet", "roar")
+        pant = action in ("pant", "breath")
+        walk = action in ("walk", "run")
+        sw = math.sin(t * 3.4) if walk else 0.0
+        br = math.sin(t * (5.0 if pant else 2.0))
+        oy = 0.0 if lying else br * 3 - abs(sw) * 5
+        sad_ = mood in ("sad", "worried", "scared") or lying or low_ or pant
+
+        def E(x0, y0, x1, y1, col_, **kw):
+            ell(x0 * m, y0 * m, x1 * m, y1 * m, col_, **kw)
+
+        def Pl(pts, col_, **kw):
+            poly([(x * m, y * m) for x, y in pts], col_, **kw)
+
+        def St(pts, w, col_):
+            stroke([(x * m, y * m) for x, y in pts], w * m, col_)
+
+        def Ln(pts, w, col_):
+            _stroke(d, [P(x * m, y * m) for x, y in pts], w * m * k, col_)
+
+        def curve(p0, p1, p2, p3, n=12):
+            out_ = []
+            for i_ in range(n + 1):
+                u = i_ / n
+                a_, b_, c_, e_ = (1 - u) ** 3, 3 * u * (1 - u) ** 2, 3 * u * u * (1 - u), u ** 3
+                out_.append((a_ * p0[0] + b_ * p1[0] + c_ * p2[0] + e_ * p3[0], a_ * p0[1] + b_ * p1[1] + c_ * p2[1] + e_ * p3[1]))
+            return out_
+
+        def horn(pts, w0, w1, col_, line=True):                                  # spitz zulaufender Bogen entlang der Mittellinie (Stoßzahn, Rüssel)
+            L_, R_, n_ = [], [], len(pts)
+            for i_, (x, y) in enumerate(pts):
+                xa, ya = pts[max(0, i_ - 1)]
+                xb, yb = pts[min(n_ - 1, i_ + 1)]
+                dx, dy = xb - xa, yb - ya
+                ln_ = math.hypot(dx, dy) or 1.0
+                w = (w0 + (w1 - w0) * i_ / (n_ - 1)) / 2
+                L_.append((x - dy / ln_ * w, y + dx / ln_ * w))
+                R_.append((x + dy / ln_ * w, y - dx / ln_ * w))
+            Pl(L_ + R_[::-1], col_, shade=0, line=line)
+
+        def tuft(x, y, s_=1.0, col_=dk_):                                         # Fellsträhne: kurzer Haken nach hinten unten
+            Ln([(x, y), (x - 10 * s_, y + 26 * s_), (x - 2 * s_, y + 40 * s_)], 9, col_)
+
+        def fringe(x0, x1, y0, dep, col_):                                       # Zottelkante: Zacken hängen nach unten
+            pts, n_ = [(x0, y0)], max(3, int((x1 - x0) / 34))
+            for i_ in range(n_):
+                xa = x0 + (x1 - x0) * i_ / n_
+                xb = x0 + (x1 - x0) * (i_ + 1) / n_
+                pts += [((xa + xb) / 2 - 6, y0 + dep * (0.75 + 0.25 * math.sin(i_ * 2.3))), (xb, y0 + dep * 0.25)]
+            pts.append((x1, y0))
+            Pl(pts, col_, shade=0)
+
+        def foot(fx_, fy_, c2, nails):
+            E(fx_ - 44, fy_ - 34, fx_ + 48, fy_ + 6, c2, shade=0)
+            if nails:
+                for nx_ in (10, 26, 40):
+                    d.chord(B((fx_ + nx_ - 9) * m, (fy_ - 14) * m, (fx_ + nx_ + 7) * m, (fy_ + 10) * m), 180, 360, fill=ivd)
+
+        def tusks_and_trunk(hx, hy, trunk_pts, far_only=False, near_only=False, drop=0.0):
+            if not near_only:                                                    # Stoßzahn der abgewandten Seite: dunkler, etwas kürzer
+                horn(curve((hx + 40, hy + 62), (hx + 50, hy + 180 + drop), (hx + 120, hy + 236 + drop), (hx + 142, hy + 130 + drop)), 34, 13, ivd)
+            if far_only:
+                return
+            horn(trunk_pts, 84, 32, fur)                                         # Rüssel
+            for i_ in (3, 5, 7, 9):                                              # Querfalten
+                (xa, ya), (xb, yb) = trunk_pts[i_], trunk_pts[i_ + 1]
+                dx, dy = xb - xa, yb - ya
+                ln_ = math.hypot(dx, dy) or 1.0
+                w = (70 - 40 * i_ / 12) * 0.3
+                Ln([(xa - dy / ln_ * w, ya + dx / ln_ * w), (xa + dy / ln_ * w * 0.2, ya - dx / ln_ * w * 0.2)], 6, dk_)
+            horn(curve((hx + 6, hy + 70), (hx - 10, hy + 236 + drop), (hx + 126, hy + 300 + drop), (hx + 146, hy + 120 + drop)), 40, 12, ivory)   # der große Stoßzahn vorn
+            Ln(curve((hx + 6, hy + 96), (hx + 2, hy + 222 + drop), (hx + 96, hy + 268 + drop), (hx + 126, hy + 190 + drop), 8)[1:6], 6, ivd)
+
+        def head(hx, hy, shut):
+            E(hx - 92, hy - 118, hx + 78, hy + 92, fur)                           # hoher, runder Schädel
+            Pl([(hx - 80, hy - 84), (hx - 66, hy - 128), (hx - 24, hy - 156), (hx + 22, hy - 142), (hx + 54, hy - 100), (hx + 40, hy - 70), (hx + 20, hy - 92),
+                (hx + 2, hy - 62), (hx - 20, hy - 90), (hx - 40, hy - 64), (hx - 58, hy - 90)], dk_, shade=0)   # Haarschopf: spitze Kuppe, Fransen in die Stirn
+            E(hx - 96, hy - 44, hx - 40, hy + 50, dk_, shade=0)                   # kleines Ohr
+            E(hx - 84, hy - 28, hx - 54, hy + 34, _dark(dk_, 0.2), shade=0, line=False)
+            tuft(hx - 20, hy + 34, 0.9)
+            tuft(hx + 4, hy + 54, 0.8)
+            ex_, ey_ = hx + 26, hy - 14
+            if shut:
+                d.arc(B((ex_ - 16) * m, (ey_ - 6) * m, (ex_ + 16) * m, (ey_ + 18) * m), 20, 160, fill=INK, width=max(2, int(6 * k)))
+            else:
+                eye(ex_ * m, ey_ * m, 19 * m, "sad" if sad_ and not blink and mood not in ("angry", "shocked", "scared", "happy") else None)
+            cheek((hx + 2) * m, (hy + 22) * m, 13 * m)
+
+        if lying:
+            br2 = br * 5
+            St([(-262, -96), (-312, -70), (-322, -34)], 18, fur)                  # Schwanz
+            E(-340, -52, -304, -6, dk_, shade=0)
+            fringe(-250, 96, -60, 54, dk_)
+            E(-290, -262 - br2, 150, -6, fur)                                    # Rumpf liegt als Berg im Schnee
+            E(-110, -300 - br2, 170, -30, fur)                                   # Schulterbuckel
+            E(-270, -246 - br2, 140, -24, fur, shade=0, line=False)
+            E(-90, -288 - br2, 150, -60, fur, shade=0, line=False)
+            E(-60, -300 - br2, 110, -230 - br2, lt_, shade=0, line=False)        # heller Rücken-Schimmer
+            for tx_, ty_ in ((-200, -200), (-140, -230), (-70, -210), (-10, -180), (-170, -130), (-90, -120), (40, -130)):
+                tuft(tx_, ty_ - br2 * 0.5)
+            St([(-196, -64), (-110, -30), (-40, -26)], 60, fur)                   # eingeknicktes Hinterbein
+            foot(-36, -4, lt_, True)
+            St([(60, -70), (130, -34)], 58, fur)                                  # Vorderbein liegt nach vorn
+            hx, hy = 196, -118
+            E(100, -230, 236, -40, fur, shade=0, line=False)
+            tusks_and_trunk(hx, hy, [], far_only=True, drop=-176)
+            head(hx, hy, True)
+            trunk_ = curve((hx + 58, hy + 30), (hx + 96, hy + 60), (hx + 40, hy + 104), (hx + 118, hy + 100))
+            horn(trunk_, 62, 28, fur)
+            horn(curve((hx + 8, hy + 66), (hx + 10, hy + 118), (hx + 96, hy + 124), (hx + 124, hy + 40)), 34, 7, ivory)
+            if action == "sleep":
+                for i_z in range(3):
+                    ph_ = (t * 0.5 + i_z / 3) % 1.0
+                    s_ = 18 + 18 * ph_
+                    zx, zy = 150 - ph_ * 80 + i_z * 6, -330 - ph_ * 150
+                    St([(zx, zy), (zx + s_, zy), (zx, zy + s_), (zx + s_, zy + s_)], 7, (255, 255, 255))
+        else:
+            wag = math.sin(t * 2.6) * 10
+            St([(-270, -340 + oy), (-304, -300 + oy), (-300 + wag, -236 + oy)], 18, fur)   # kurzer Schwanz mit Quaste
+            E(-320 + wag, -250 + oy, -282 + wag, -196 + oy, dk_, shade=0)
+
+            def leg(x, e, c2, nails):
+                top = (x, -210 + oy)
+                ft = (x + 46 * e, -6 - 16 * max(0.0, e))
+                St([top, ((top[0] + ft[0]) / 2 + 6, (top[1] + ft[1]) / 2 - 20), (ft[0], ft[1] - 44)], 78, c2)
+                fringe(ft[0] - 44, ft[0] + 44, ft[1] - 52, 30, c2 if not nails else dk_)
+                foot(ft[0], ft[1], _light(c2, 0.2), nails)
+            leg(82, -sw * 0.8 - 0.2, _dark(fur, 0.26), False)                     # Beine der abgewandten Seite
+            leg(-166, sw * 0.8 - 0.2, _dark(fur, 0.26), False)
+            fringe(-262, 40, -176 + oy, 74, dk_)                                 # Bauchfransen hängen tief
+            E(-300, -442 + oy, 70, -138 + oy, fur)                               # Rumpf: hinten niedriger
+            E(-150, -520 + oy, 130, -170 + oy, fur)                              # Buckel über den Schultern
+            E(-280, -424 + oy, 60, -160 + oy, fur, shade=0, line=False)
+            E(-130, -500 + oy, 116, -190 + oy, fur, shade=0, line=False)
+            E(-96, -512 + oy, 60, -436 + oy, lt_, shade=0, line=False)           # heller Schimmer auf dem Buckel
+            for tx_, ty_ in ((-236, -360), (-176, -396), (-110, -372), (-216, -280), (-150, -300), (-80, -290), (-20, -330), (-190, -214), (-110, -220), (-36, -236)):
+                tuft(tx_, ty_ + oy)
+            leg(16, sw * 0.8, fur, True)
+            leg(-224, -sw * 0.8, fur, True)
+            fringe(-262, 60, -200 + oy, 44, _dark(fur, 0.12))                    # Fell fällt über die Beinansätze
+            Pl([(-258, -330 + oy), (56, -330 + oy), (56, -191 + oy), (-258, -191 + oy)], fur, shade=0, line=False)
+            for tx_, ty_ in ((-216, -280), (-150, -300), (-80, -290), (-190, -236), (-110, -240), (-36, -250)):
+                tuft(tx_, ty_ + oy)
+            swy = math.sin(t * 1.8) * 12
+            if low_:
+                hx, hy = 196, -262 + oy
+                sn = math.sin(t * 3.0) * 16                                       # der Rüssel tastet über den Boden
+                trunk_ = curve((hx + 46, hy + 40), (hx + 96, hy + 110), (hx + 30, hy + 190), (hx + 92 + sn, hy + 250 - oy))
+                drop = -40.0
+            elif trump:
+                hx, hy = 176, -400 + oy
+                trunk_ = curve((hx + 52, hy + 30), (hx + 150, hy + 80), (hx + 176, hy - 50 + swy * 0.5), (hx + 116, hy - 150 + swy))
+                drop = 0.0
+            else:
+                hx, hy = 186, (-360 if pant else -384) + oy
+                trunk_ = curve((hx + 50, hy + 40), (hx + 112, hy + 120), (hx + 40 + swy * 0.4, hy + 230), (hx + 96 + swy, hy + (318 if pant else 330) - oy * 0.5))
+                drop = 0.0
+            St([(40, -400 + oy), (hx - 30, hy - 6)], 190, fur)                    # dicker Nacken
+            E(-120, -500 + oy, 110, -220 + oy, fur, shade=0, line=False)
+            tuft(60, -430 + oy)
+            tuft(96, -330 + oy)
+            tusks_and_trunk(hx, hy, trunk_, far_only=True, drop=drop)
+            head(hx, hy, False)
+            tusks_and_trunk(hx, hy, trunk_, near_only=True, drop=drop)
+            if trump:                                                             # Schall-Bögen an der Rüsselspitze
+                tx_, ty_ = trunk_[-1]
+                for i_ in range(3):
+                    r_ = 20 + i_ * 16 + (t * 30) % 16
+                    d.arc(B((tx_ - r_) * m, (ty_ - 24 - r_) * m, (tx_ + r_) * m, (ty_ - 24 + r_) * m), 200, 340, fill=(255, 255, 255, 210 - i_ * 50), width=max(2, int(6 * k)))
+            if pant:                                                              # Atemwolken stoßen aus dem Rüssel und steigen auf
+                tx_, ty_ = trunk_[-1]
+                for i_ in range(4):
+                    ph_ = (t * 0.9 + i_ / 4) % 1.0
+                    r_ = 16 + 34 * ph_
+                    cx_, cy_ = tx_ + 6 + ph_ * 12, ty_ - 20 - ph_ * 150 + i_ * 6
+                    d.ellipse(B((cx_ - r_) * m, (cy_ - r_ * 0.8) * m, (cx_ + r_) * m, (cy_ + r_ * 0.8) * m), fill=(255, 255, 255, int(170 * (1 - ph_))))
     else:
         return None
     out = im.resize((im.width // S, im.height // S), Image.LANCZOS)
     return out, ax / S, gy / S, fly
 
 
-CREATURES = ("coffeemaker", "woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum", "sabertooth", "shade", "badger", "cobra", "snake")
+CREATURES = ("coffeemaker", "woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum", "sabertooth", "shade", "badger", "cobra", "snake", "mammoth")
 
 
 # ------------------------------------------------------------------ Werkstatt & Technik (Motor, Kran, Reifen, Getriebe …)

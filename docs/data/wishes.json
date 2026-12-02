@@ -1036,42 +1036,52 @@
  },
  "königskobra": {
   "n": 1,
-  "last": "Der Honigdachs: Warum das furchtloseste Tier der Welt unsterblich wirkt"
+  "last": "Der Honigdachs: Warum das furchtloseste Tier der Welt unsterblich wirkt",
+  "done": true
  },
  "balkon": {
   "n": 1,
-  "last": "Niemand gewinnt in diesem Spiel"
+  "last": "Niemand gewinnt in diesem Spiel",
+  "done": true
  },
  "bremspedal": {
   "n": 1,
-  "last": "Fahrlehrer gegen Pilot: Wer verdient mehr?"
+  "last": "Fahrlehrer gegen Pilot: Wer verdient mehr?",
+  "done": true
  },
  "tastatur": {
   "n": 1,
-  "last": "Disziplin ist die einzige Form von echter Selbstliebe"
+  "last": "Disziplin ist die einzige Form von echter Selbstliebe",
+  "done": true
  },
  "wohnung": {
   "n": 2,
-  "last": "KI übernimmt mein Leben im Aufbauspiel"
+  "last": "KI übernimmt mein Leben im Aufbauspiel",
+  "done": true
  },
  "sicherungskasten": {
   "n": 1,
-  "last": "KI-Spielbewohner warf mich raus!"
+  "last": "KI-Spielbewohner warf mich raus!",
+  "done": true
  },
  "mammut": {
   "n": 1,
-  "last": "Der allerletzte Tag der Mammuts auf Erden"
+  "last": "Der allerletzte Tag der Mammuts auf Erden",
+  "done": true
  },
  "pyramide": {
   "n": 1,
-  "last": "Der allerletzte Tag der Mammuts auf Erden"
+  "last": "Der allerletzte Tag der Mammuts auf Erden",
+  "done": true
  },
  "stoßzahn": {
   "n": 1,
-  "last": "Der allerletzte Tag der Mammuts auf Erden"
+  "last": "Der allerletzte Tag der Mammuts auf Erden",
+  "done": true
  },
  "knochen": {
   "n": 1,
-  "last": "Der allerletzte Tag der Mammuts auf Erden"
+  "last": "Der allerletzte Tag der Mammuts auf Erden",
+  "done": true
  }
 }

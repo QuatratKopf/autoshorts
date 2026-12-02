@@ -314,6 +314,8 @@ def _prepare(scene, cast):
             kind = "brain"                                # „gehirn_bot“, „dein_gehirn“: das Gehirn selbst als Figur, kein oranges KI-Kästchen
         if re.search(r"wecker", aid.lower()) and kind in ("", "agent", "robot"):
             kind = "wecker"                               # „wecker“ als Figur: der Wecker selbst mit Gesicht, kein Roboter (Video 225)
+        if re.search(r"mammut|mammoth", aid.lower()) and kind in ("", "dino", "monster", "cow", "dog", "lion"):
+            kind = "mammoth"                              # „mammut“ als Figur: das Wollhaarmammut, kein Dinosaurier (Ausbau 2.12.2026 – der Plan besetzte es als dino)
         if re.search(r"staubsauger|saugroboter|vacuum", aid.lower()) and kind in ("", "agent", "robot"):
             kind = "vacuum"                               # „staubsauger“ als Figur: der Staubsauger selbst mit Gesicht, kein Roboter (Video 242)
         if re.search(r"kaffeemaschine|kaffeeautomat|coffee", aid.lower()) and kind in ("", "agent", "robot"):
@@ -1066,7 +1068,13 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
             _zzz(od, pose, x, head_y + 75 * scale, t)
         if weather in extras.COLD and not close and not (not a["kind"] and (pose.lying or action in ("sleep", "fall"))):
             ksz_c = (a["ksz"] if a.get("ksz") else 1.0 if a.get("giant") else HERO_SIZE.get(a["kind"], 0.8) if a.get("hero") else CREATURE_SIZE.get(a["kind"], 1.0)) if a["kind"] else a["look"].size
-            extras.draw_breath(over, x + facing * 86 * scale * ksz_c, head_y + 215 * scale * ksz_c, facing, t + a["seed"], scale * ksz_c)   # Kälte: Atemwolke vor dem Mund
+            if a["kind"] == "mammoth":                       # das Maul des Mammuts sitzt weit vorn unter dem Auge – die Wolke lag sonst auf dem Auge; schwer atmend („pant“) zeichnet es seine Wolken selbst
+                if a["action"] not in ("pant", "breath"):
+                    lie_m = a["action"] in ("down", "sleep", "out", "dead", "lie")
+                    extras.draw_breath(over, x + facing * (236 if lie_m else 212) * scale * ksz_c,
+                                       head_y + (372 if lie_m else 300 if a["action"] in ("graze", "low", "sniff", "eat", "weak") else 206) * scale * ksz_c, facing, t + a["seed"], scale * min(ksz_c, 1.2))
+            else:
+                extras.draw_breath(over, x + facing * 86 * scale * ksz_c, head_y + 215 * scale * ksz_c, facing, t + a["seed"], scale * ksz_c)   # Kälte: Atemwolke vor dem Mund
         if a.get("say"):
             extras.draw_bubble(over, a["say"], x, head_y, t, min(scale, 1.4))
         elif a["emote"]:
@@ -2799,6 +2807,7 @@ def direct(scenes, times, topic="", style="", look=""):
     _screen_msg(scenes, topic, style, main_id)
     _fridge_open(scenes)
     _badger_story(scenes, topic, main_id)
+    _mammoth_story(scenes, topic, main_id)
     for sc in scenes:                                     # „Du sitzt auf dem Sofa“: die Figur sitzt AUF dem Sofa, nicht auf einem Hocker davor (Prüfung 29.11.2026, Video 242)
         if isinstance(sc, dict) and not isinstance(backdrop(sc), dict) and places.resolve(backdrop(sc)) == "livingroom" and str(sc.get("shot") or "") in ("", "wide", "event"):
             acts_s = [a_ for a_ in (sc.get("actors") or []) if isinstance(a_, dict)]
@@ -4545,6 +4554,7 @@ NAMED_ANIMALS = ((r"\bkuh\b|\bkühen?\b|\brind(?:er|ern|es)?\b|\bkalb\b|\bkälbe
                  (r"schimpanse|\baffen?\b|menschenaffe|gorilla", "chimp", r"schimpansen|\baffen\b|gorillas"),
                  (r"\bmücken?\b|stechmücke|moskito", "mosquito", r"mücken|moskitos"),
                  (r"\b(?:eine|die|jede|der|einer) fliege\b|stubenfliege", "fly", r"$^"),
+                 (r"\bmammuts?\b|wollhaarmammut", "mammoth", r"\bmammuts\b|mammutherde"),
                  (r"\blöwen?\b|\blöwin", "lion", r"(?:\b(?:die|viele|alle|zwei|drei|mehrere|ganze[ns]?) |-)löwen\b|\blöwen (?:sind|haben|jagen|leben|töten|brüllen)|löwenrudel"),
                  (r"spinne|tarantel", "spider", r"spinnen|taranteln"), (r"(?<!säbelzahn)katze|kater\b|kätzchen", "cat", r"(?<!säbelzahn)katzen"), (r"\bhund(?:e|es|en|chen)?\b|welpe", "dog", r"\bhunde[n]?\b|welpen"))
 ANIMAL_IDIOM_RE = (r"schwein gehabt|armes schwein|kein schwein|schweinehund|sparschwein|glücksschwein|schweineteuer|affenhitze|affenzahn|laust der affe|heilige kuh|"
@@ -5253,6 +5263,100 @@ def _badger_story(scenes, topic="", main_id="du"):
         if isinstance(ov, dict) and str(ov.get("type") or "") == "stamp" and lying:
             sc["overlay"] = None
         sc["_cute"] = "badger"
+    return scenes
+
+
+# Mammut-Video (Ausbau 2.12.2026, Plan „Der allerletzte Tag der Mammuts auf Erden“): Das Drehbuch hatte in keiner Szene eine Figur (Besetzung: „mammut“ als
+# Dinosaurier) – ohne Regie wären es 18 leere Schneelandschaften mit Windrädern in der „Steppe“. Die Regie zeigt in jedem Satz ohne Schaubild das Mammut
+# (`extras.creature("mammoth")`) so, wie der Satz es beschreibt: Herde, allein in der Weite, schwer atmend im Sturm, mit gesenktem Kopf suchend, im Schnee
+# liegend (bleibt liegen). „Pyramiden“ zeigt die Pyramiden in der Wüste; ein Einschub des Drehbuchs auf Stoßzähne/Knochen/Eis bleibt ein Einschub.
+MAMMOTH_RE = r"\bmammuts?\b|wollhaarmammut|mammutherde|mammutbulle"
+MM_HERD_RE = r"\bherden?\b|millionen|tausende|handvoll|dieser riesen|\bsie\b (?:\w+ ){0,2}(?:lebten|wanderten|zogen|grasten)|wanderten|\bmammuts (?:lebten|wanderten|zogen|grasten)"
+MM_ALONE_RE = r"niemand|\ballein|einsam|allerletzte|letzte[rsn]? (?:mammut|bulle|tier)|einzige[rsn]?\b|kein trompeten"
+MM_DOWN_RE = r"\bsinkt|\bsackt|bricht (?:\w+ ){0,5}zusammen|legt sich|\bliegt\b|schläft (?:\w+ ){0,3}ein|letzte[nr] atemzug|regungslos|für immer"
+MM_UP_RE = r"steht (?:\w+ ){0,4}auf\b|rappelt|erhebt sich"
+MM_PANT_RE = r"\batmet|\batem\b|keucht|schnauft|gegen den (?:sturm|wind)"
+MM_LOW_RE = r"trinkwasser|klumpen|\bsucht|\bfrisst|\bmoos|\bgras\b|grast|senkt|schwinden|\bmüde|erschöpf|langsamer|zu schaffen|gelenk|schleifen|schnupper|wittert"
+MM_TRUMPET_RE = r"trompet|\bbrüllt|\bruft\b"
+MM_WALK_RE = r"wander|\bzieht|\bziehen|\bzogen|stapf|marschier|rettete|retten sich|unterwegs|\bjagd\b|läuft|\bgeht\b"
+MM_PYRAMID_RE = r"pyramide"
+MM_ISLAND_RE = r"insel\b|inseln\b"
+MM_STEPPE_RE = r"steppe|europa|asien|amerika|klima|erwärm|\btaut|grasland"
+MM_INSERTS = ((r"stoßz[aä]hn|stosszahn|elfenbein", "lib_stosszahn"), (r"knochen|gebein", "lib_knochen"))
+MM_STEPPE = {"ground": "dry", "elements": ["mountains", "rocks"]}
+MM_ISLAND = {"ground": "snow", "elements": ["sea", "rocks"]}
+
+
+def mammoth_story(scenes, topic=""):
+    hits = sum(1 for sc in scenes if isinstance(sc, dict) and re.search(MAMMOTH_RE, str(sc.get("text") or "").lower()))
+    return bool(re.search(MAMMOTH_RE, topic_head(str(topic or "").lower()))) or hits >= 2
+
+
+def _mammoth_story(scenes, topic="", main_id="du"):
+    if not mammoth_story(scenes, topic):
+        return scenes
+    run, down, was_insert = 0, False, True
+
+    def beast(n="", **kw):
+        a = {"id": "_mammut" + str(n), "kind": "mammoth", "action": "idle", "emotion": "", "emote": "", "say": "", "hold": "", "facing": "right", "speaks": False, "pos": "center", "hero": True}
+        a.update(kw)
+        return a
+    for sc in scenes:
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        shot = str(sc.get("shot") or "")
+        if shot == "graphic" and graphics.clean(sc.get("graphic")):
+            was_insert = True                             # nach einem Schaubild wieder das Tier
+            continue
+        ins = next((k for pat, k in MM_INSERTS if re.search(pat, low)), "")
+        if shot == "insert" and not was_insert and (ins or sc.get("props")) and not re.search(MM_PYRAMID_RE, low):
+            if ins:                                       # „Die riesigen Stoßzähne schleifen …“: das Ding groß allein, wie das Drehbuch es will – aber nie zweimal hintereinander
+                sc["props"] = [{"type": ins}]
+            sc.update(actors=[], crowd="", mood="")
+            was_insert = True
+            continue
+        was_insert = False
+        sad = str(sc.get("mood") or "").lower() in ("sad", "tense", "scary") or bool(re.search(r"letzt|stirbt|starben|allein|niemand|müde|schwer|brüchig|stille", low))
+        emo = "sad" if sad else ""
+        wth = str(sc.get("weather") or "").lower()
+        wth = wth if wth in ("snow", "cold", "wind", "storm") else ""
+        props, bd, place = [], None, "snow"
+        if re.search(MM_UP_RE, low):
+            down = False
+        if re.search(MM_PYRAMID_RE, low):                 # „… während in Ägypten längst die Pyramiden standen“: die Pyramiden in der Wüste, kein Mammut im Sand
+            acts, place, wth = [], "desert", ""
+            props = [{"type": "lib_pyramide", "pos": "center"}]
+        elif re.search(MM_DOWN_RE, low) or down:
+            down = True
+            acts = [beast(pos=560 if run % 2 else 520, facing="left" if run % 2 else "right", action="down", emotion="sad", _ksz=1.6)]
+        elif re.search(BG_YOU_RE, low) and not re.search(r"\b(?:er|ihn|ihm|sie)\b|mammut|\btiere?\b|bulle", low):   # der Satz spricht nur die Zuschauer an: Mensch links, das Mammut rechts
+            human = {"id": main_id, "emotion": "", "emote": "", "say": "", "hold": "", "speaks": False, "pos": 190, "facing": "right", "action": "think" if "?" in low else "idle"}
+            acts = [human, beast(pos=760, facing="left", emotion=emo, _ksz=1.3)]
+        elif re.search(MM_HERD_RE, low) and not re.search(MM_ALONE_RE, low):   # Herde: zwei große Tiere und ein Kalb, alle ziehen in dieselbe Richtung
+            act = "walk" if re.search(MM_WALK_RE, low) else "idle"
+            acts = [beast(1, pos=300, facing="right", action=act, emotion=emo, _ksz=1.05), beast(2, pos=820, facing="right", action=act, emotion=emo, _ksz=1.2),
+                    beast(3, pos=560, facing="right", action=act, emotion=emo, _ksz=0.55)]
+            if re.search(MM_ISLAND_RE, low):
+                bd = dict(MM_ISLAND)
+            elif re.search(MM_STEPPE_RE, low):
+                bd, wth = dict(MM_STEPPE), ""
+        else:
+            alone = bool(re.search(MM_ALONE_RE, low)) and run > 0
+            act = "pant" if re.search(MM_PANT_RE, low) else "trumpet" if re.search(MM_TRUMPET_RE, low) and not re.search(r"kein\w* (?:\w+ ){0,2}trompet", low) else \
+                "graze" if re.search(MM_LOW_RE, low) else "walk" if re.search(MM_WALK_RE, low) else "idle"
+            x_, ksz_ = ((540, 1.7), (500, 1.55), (580, 1.65))[run % 3] if not alone else ((620, 1.0), (460, 1.0))[run % 2]   # allein in der Weite: klein im großen Bild
+            acts = [beast(pos=x_, facing="left" if run % 2 else "right", action="idle" if alone and act == "walk" else act, emotion=emo, _ksz=ksz_)]
+            if re.search(MM_STEPPE_RE, low) and not re.search(r"schnee|\beis\b|frost|kälte|sturm", low):
+                bd, wth = dict(MM_STEPPE), ""
+            elif re.search(MM_ISLAND_RE, low):
+                bd = dict(MM_ISLAND)
+        run += 1
+        sc.update(actors=acts, crowd="", float="", place=place, backdrop=bd, weather=wth, props=props, mood="", _no_cut=True, _cute="mammoth", _ov_low=3)
+        if str(sc.get("time") or "").lower() not in ("night", "dusk", "sunset"):
+            sc["time"] = "day"
+        if shot in ("event", "insert", "close", "mirror", "graphic"):
+            sc["shot"] = ""
     return scenes
 
 
@@ -6418,7 +6522,7 @@ def _lake_story(scenes, topic="", main_id="du"):
 
 
 # Tier/Wesen im Titel → es wird die Hauptfigur des Videos (wie in den Vorbild-Shorts: die Spinne ist fast in jeder Szene, mit Gefühl)
-TOPIC_CREATURES = [(r"honigdachs", "badger"), (r"ki-agent|\bagent|\bbots?\b|chatbot|\bassistent|\bki\b|künstliche intelligenz|\bclaude\b|chatgpt|sprachmodell", "agent"),
+TOPIC_CREATURES = [(r"honigdachs", "badger"), (r"\bmammuts?\b|wollhaarmammut|mammutherde|mammutbulle", "mammoth"), (r"ki-agent|\bagent|\bbots?\b|chatbot|\bassistent|\bki\b|künstliche intelligenz|\bclaude\b|chatgpt|sprachmodell", "agent"),
                    (r"\bvirus|\bviren|bakterie|\bkeim|erreger|grippe|infektion", "virus"), (r"\bzelle|zellen|blutkörperchen|immunsystem", "cell"),
                    (r"spinne|tarantel|vogelspinne|weberknecht|kreuzspinne", "spider"), (r"(?<!säbelzahn)katze|kater|kätzchen", "cat"), (r"\bhund(e|es|en|chen)?\b|\bhunde(?!rt)\w|welpe", "dog"),
                    (r"biene", "bee"), (r"wespe|hornisse", "wasp"), (r"\bhai\b|haie|weißer hai", "shark"), (r"\bfisch|goldfisch", "fish"),
@@ -6461,7 +6565,7 @@ SEA_HUMAN_RE = r"\bmensch\w*|\bforscher\w*|wissenschaftler\w*|\bdein\w*|\bdu\b|\
 SEA_PEOPLE_RE = r"^(?:wir )?menschen (?:haben|besitzen|sehen|können|brauchen|schaffen)\b|ein(?:es)? menschliche[rsn]? (?:wimpernschlag|auge|hand)|\bals ein wimpernschlag"   # der Satz handelt von Menschen – auch wenn das Drehbuch dort das Tier hinstellt
 TANK_RE = r"\bbecken\b|plastikbecken|kunststoffbecken|acrylbecken|acrylglas|aquarium\b|aquarien\b"
 CAVI_RE = r"dampfblase|gasblase|kavitation|blasen? (?:kollabier|implodier|platz|fall\w* zusammen)|(?:kollabier|implodier|platz)\w* (?:die|diese) blase|druckwelle"
-LONG_KINDS = ("shrimp", "mantis", "axolotl", "tardigrade", "jelly", "cheetah", "eagle", "flea", "dolphin", "cow", "pig", "lion", "whale", "chimera", "frog", "woodfrog", "platypus", "puffer", "angler", "sabertooth", "badger", "cobra", "snake")          # breiter als hoch: keine Großaufnahme, Kamera lässt sie ganz im Bild
+LONG_KINDS = ("shrimp", "mantis", "axolotl", "tardigrade", "jelly", "cheetah", "eagle", "flea", "dolphin", "cow", "pig", "lion", "whale", "chimera", "frog", "woodfrog", "platypus", "puffer", "angler", "sabertooth", "badger", "cobra", "snake", "mammoth")          # breiter als hoch: keine Großaufnahme, Kamera lässt sie ganz im Bild
 # Winzlinge, die überall vorkommen (Moos, Eis, Weltall): als Figur an dem Ort, von dem der Satz spricht
 ANY_CREATURES = [(r"bärtierchen|wasserbär|tardigrad", "tardigrade"), (r"\bgepard", "cheetah"), (r"\badler|greifvogel|greifvögel", "eagle"), (r"\bfloh|\bflöhe", "flea")]
 # Landtiere und Vögel als Figur der Szene: bleiben nur einen Folgesatz, und nur, wenn er sichtbar weiter vom Tier handelt
@@ -6504,7 +6608,7 @@ def _sea_default(scenes, topic):
     return next(iter(kinds)) if len(kinds) == 1 else None
 
 
-HERO_SIZE = {"cheetah": 1.45, "eagle": 1.5, "flea": 1.35, "shrimp": 1.6, "mantis": 1.6, "jelly": 1.4, "axolotl": 1.6, "tardigrade": 1.5, "agent": 0.8, "brain": 1.6, "virus": 0.75, "cell": 0.75, "spider": 1.15, "cat": 0.95, "dog": 1.0, "bee": 1.0, "wasp": 1.0, "bird": 1.0, "fish": 0.8, "shark": 0.9, "diver": 1.3, "dolphin": 1.5, "cow": 1.25, "pig": 1.1, "chimp": 1.2, "mosquito": 1.0, "fly": 1.0, "lion": 1.3, "whale": 1.75, "chimera": 1.35, "frog": 1.25, "woodfrog": 1.25, "platypus": 1.45, "puffer": 1.35, "angler": 1.5, "sabertooth": 1.3, "badger": 1.25, "cobra": 1.1, "snake": 1.1}   # Hauptfigur: etwa halb so hoch wie ein Mensch
+HERO_SIZE = {"cheetah": 1.45, "eagle": 1.5, "flea": 1.35, "shrimp": 1.6, "mantis": 1.6, "jelly": 1.4, "axolotl": 1.6, "tardigrade": 1.5, "agent": 0.8, "brain": 1.6, "virus": 0.75, "cell": 0.75, "spider": 1.15, "cat": 0.95, "dog": 1.0, "bee": 1.0, "wasp": 1.0, "bird": 1.0, "fish": 0.8, "shark": 0.9, "diver": 1.3, "dolphin": 1.5, "cow": 1.25, "pig": 1.1, "chimp": 1.2, "mosquito": 1.0, "fly": 1.0, "lion": 1.3, "whale": 1.75, "chimera": 1.35, "frog": 1.25, "woodfrog": 1.25, "platypus": 1.45, "puffer": 1.35, "angler": 1.5, "sabertooth": 1.3, "badger": 1.25, "cobra": 1.1, "snake": 1.1, "mammoth": 1.6}   # Hauptfigur: etwa halb so hoch wie ein Mensch
 
 
 def _topic_creature(scenes, topic):
@@ -8048,7 +8152,7 @@ TEXT_PROPS = [(r"friseurschere|haarschere|\bscheren?\b(?! (?:zwischen|geht|öffn
 MAP_HINTS = ((r"ganz deutschland|in deutschland|deutschlandweit|bundesweit|bundesländer|jeder deutsche|alle deutschen", "germany"),
              (r"weltweit|auf der ganzen welt|alle länder|rund um den globus|weltbevölkerung|alle kontinente|die ganze erde|die ganze welt", "worldmap"))
 # Tiere neben Menschen: Größe im Verhältnis zur Figur (1.0 = menschengroß). „Riesen…“-Themen heben das auf (giant).
-CREATURE_SIZE = {"cheetah": 1.0, "eagle": 0.8, "flea": 0.4, "shrimp": 0.5, "mantis": 0.5, "jelly": 0.6, "axolotl": 0.5, "tardigrade": 0.5, "brain": 1.6, "spider": 0.38, "cat": 0.42, "dog": 0.55, "bird": 0.45, "bee": 0.45, "wasp": 0.45, "diver": 1.1, "dolphin": 1.0, "cow": 0.9, "pig": 0.6, "chimp": 0.75, "mosquito": 0.45, "fly": 0.45, "lion": 1.15, "whale": 1.4, "chimera": 1.05, "frog": 0.34, "woodfrog": 0.34, "platypus": 0.55, "puffer": 0.6, "angler": 0.9, "wecker": 0.72, "coffeemaker": 0.95, "vacuum": 1.1, "sabertooth": 1.1, "badger": 0.6, "cobra": 0.7, "snake": 0.6}
+CREATURE_SIZE = {"cheetah": 1.0, "eagle": 0.8, "flea": 0.4, "shrimp": 0.5, "mantis": 0.5, "jelly": 0.6, "axolotl": 0.5, "tardigrade": 0.5, "brain": 1.6, "spider": 0.38, "cat": 0.42, "dog": 0.55, "bird": 0.45, "bee": 0.45, "wasp": 0.45, "diver": 1.1, "dolphin": 1.0, "cow": 0.9, "pig": 0.6, "chimp": 0.75, "mosquito": 0.45, "fly": 0.45, "lion": 1.15, "whale": 1.4, "chimera": 1.05, "frog": 0.34, "woodfrog": 0.34, "platypus": 0.55, "puffer": 0.6, "angler": 0.9, "wecker": 0.72, "coffeemaker": 0.95, "vacuum": 1.1, "sabertooth": 1.1, "badger": 0.6, "cobra": 0.7, "snake": 0.6, "mammoth": 1.6}
 GIANT_RE = r"riesen|riesig|gigant|monströs|so groß wie|meterhoh|haushoh|mutier"
 # Nur hier laufen Passanten durchs Bild – auf dem Feld, im Wald, im Keller ist niemand unterwegs
 CROWD_PLACES = ("headquarters", "street", "park", "village", "beach", "icesea", "harbor", "gasstation", "station", "transit", "supermarket", "supermarket_empty", "hospital", "office",

@@ -375,6 +375,69 @@ def _badger():
     assert not any(a.get("kind") == "badger" for a in sd2[0].get("actors") or []), "anderes Tier-Video bleibt, wie es ist"
 
 
+def _ausbau0212():
+    """Ausbau 2.12.2026 (Plan „Der allerletzte Tag der Mammuts auf Erden“: mammut, pyramide, stoßzahn, knochen; dazu tastatur und die vorläufigen Zeichnungen
+    bremspedal, sicherungskasten, balkon): Mammut als Wesen mit eigener Regie, Bibliothek von Hand gezeichnet, Balkon ist ein Ort, Wohnung kein Ding."""
+    from .. import main
+    from ..state import load
+    from . import library
+    sh = load("shapes.json", {})
+    library.load_all(sh)
+    for act_ in ("", "idle", "walk", "graze", "pant", "trumpet", "down", "sleep"):
+        for mood_ in ("", "sad", "scared", "happy"):
+            for f_ in (1, -1):
+                for t_ in (0.05, 0.9, 2.3):
+                    im_ = extras.creature("mammoth", t_, f_, 0.5, mood_, 1.0, act_)[0]
+                    bb_ = im_.getbbox()
+                    assert bb_ and bb_[0] > 0 and bb_[2] < im_.width and bb_[1] > 0, ("Mammut leer oder angeschnitten", act_, mood_, f_, t_, bb_)
+    words = ("mammut", "mammuts", "pyramide", "pyramiden", "stoßzahn", "stoßzähne", "knochen", "tastatur", "bremspedal", "sicherungskasten", "balkon", "wohnung", "königskobra")
+    assert not [w for w in words if not main.known_thing(w)], ("Wörter der Pläne gelten als bekannt", [w for w in words if not main.known_thing(w)])
+    assert not [k for k, v in sh.items() if isinstance(v, dict) and v.get("auto") and k in ("bremspedal", "sicherungskasten", "balkon")] and "balkon" not in sh, "vorläufige Zeichnungen ersetzt"
+    for n_ in ("pyramide", "stoßzahn", "knochen", "tastatur", "bremspedal", "sicherungskasten"):
+        key_ = library.LIB[n_]["key"]
+        frame({"place": "desert" if n_ == "pyramide" else "livingroom", "actors": [{"id": "du", "pos": 300}], "props": [{"type": key_}]})
+        frame({"shot": "insert", "props": [{"type": key_}]})
+    import re as re_
+    pats = dict((k_, p_) for p_, k_ in library.text_props())
+    assert not re_.search(pats[library.LIB["bremspedal"]["key"]], "er tritt auf die bremse") and re_.search(pats[library.LIB["bremspedal"]["key"]], "er tritt aufs bremspedal"), "nur das Bremspedal"
+    assert places.resolve("wohnung") == "livingroom" and places.resolve("balkon") == "balcony"
+    T = [("Vor viertausend Jahren stirbt das allerletzte Mammut.", "snow", "event", ["idle"]),
+         ("Kein Raubtier lauert mehr im Schnee, nur die absolute Stille umzingelt die Herde.", "snow", "wide", ["idle"] * 3),
+         ("Einst wanderten Millionen dieser Riesen durch Europa, Asien und Amerika.", "fields", "graphic", ["walk"] * 3),
+         ("Nur eine Handvoll Tiere rettete sich auf die abgelegene Wrangelinsel.", "snow", "wide", ["walk"] * 3),
+         ("Hier lebten sie ungestört weiter, während in Ägypten längst die Pyramiden standen.", "desert", "wide", []),
+         ("Ihre Knochen wurden brüchig und das Fell verlor den natürlichen Glanz.", "snow", "insert", None),
+         ("An diesem letzten Tag atmet der alte Bulle schwer gegen den Sturm.", "snow", "event", ["pant"]),
+         ("Sechs Tonnen Muskeln und schwerer Knochen spüren jede Bewegung in den Gelenken.", "snow", "close", ["graze"]),
+         ("Die riesigen Stoßzähne schleifen fast über den gefrorenen Boden.", "snow", "insert", None),
+         ("Er sucht Moos, doch was frisst er, wenn alles unter Eis begraben ist?", "snow", "event", ["graze"]),
+         ("Um ihn herum steht niemand mehr, denn die letzten Artgenossen starben zuvor.", "snow", "wide", ["idle"]),
+         ("Kein Trompeten schallt mehr über die weite tundraartige Ebene.", "snow", "wide", ["idle"]),
+         ("Schließlich sinkt das mächtige Tier leise in den weichen Schnee.", "snow", "event", ["down"]),
+         ("Mit diesem letzten Atemzug schließt sich das Kapitel der Riesen für immer.", "snow", "wide", ["down"])]
+    topic_ = "Der allerletzte Tag der Mammuts auf Erden"
+    cast_ = {"mammut": {"kind": "dino"}}
+    sd = stage.direct([{"text": t_, "place": p_, "shot": s_, "weather": "cold", "mood": "sad", "actors": [], "props": [], "overlay": None} for t_, p_, s_, _ in T],
+                      [(k * 4.0, k * 4.0 + 4.0) for k in range(len(T))], topic_, "fakten")
+    for n_, (sc_, (t_, _, _, want_)) in enumerate(zip(sd, T)):
+        acts = [a for a in sc_.get("actors") or [] if isinstance(a, dict)]
+        if want_ is None:
+            assert sc_.get("shot") == "insert" and not acts and len(sc_.get("props") or []) == 1, (n_, "Einschub auf Knochen/Stoßzähne bleibt", sc_.get("shot"), sc_.get("props"))
+        else:
+            assert [a.get("kind") for a in acts] == ["mammoth"] * len(want_) and [a.get("action") for a in acts] == want_, (n_, t_, [(a.get("kind"), a.get("action")) for a in acts])
+            assert not want_ or places.resolve(stage.backdrop(sc_)) not in stage.INDOOR
+        if "Pyramiden" in t_:
+            assert sc_.get("place") == "desert" and [str(q.get("type")) for q in sc_.get("props") or []] == ["lib_pyramide"], ("Pyramiden in der Wüste", sc_.get("place"), sc_.get("props"))
+        if "Europa" in t_:
+            assert "windturbines" not in str(stage.backdrop(sc_)) and places.resolve(stage.backdrop(sc_)) != "fields", ("Steppe ohne Windräder", stage.backdrop(sc_))
+        for tt_ in (0.4, 2.2):
+            frame(dict(sc_), cast_, tt_)
+    assert stage.poster_hero(topic_, sd, cast_) == "mammoth", "Titelbild: das Mammut"
+    assert stage._prepare({"place": "snow", "actors": [{"id": "mammut"}]}, cast_)[3][0]["kind"] == "mammoth", "Besetzung „mammut“ als dino wird das Mammut"
+    sd2 = stage.direct([{"text": "Das war eine echte Mammutaufgabe für dich.", "place": "office", "actors": [{"id": "du"}], "props": []}], [(0, 4)], "Stress im Büro", "fakten")
+    assert not any(a.get("kind") == "mammoth" for a in sd2[0].get("actors") or []), "„Mammutaufgabe“ ist kein Mammut"
+
+
 def _ausbau3011():
     """Ausbau 30.11.2026 (Plan „Das passiert nachts vor dem Spiegel im Dunkeln“: fratze, raubtier; dazu brot): Säbelzahnkatze als Wesen, Regie für das
     Raubtier der Steinzeit, Brot von Hand gezeichnet; die Fratze ist der Spiegel-Zustand „monster“."""
@@ -601,6 +664,7 @@ def main():
     check("Prüfung 29.11. (2): Aufzählung mit Waldfrosch, unsterbliche Qualle", _pruef2911b)
     check("Prüfung 29.11. (3): Videospiel-Geld in der echten Welt", _pruef2911c)
     check("Ausbau 30.11.: Säbelzahnkatze (Raubtier), Fratze, Brot", _ausbau3011)
+    check("Ausbau 2.12.: Mammut mit Regie, Pyramide, Stoßzahn, Knochen, Tastatur, Bremspedal, Sicherungskasten", _ausbau0212)
     check("Prüfung 30.11.: Spiegel-Video bleibt im Bad, Schatten im Flur", _pruef3011)
     check("Anglerfisch: Angel, Beute, Maul, Magen, Männchen", _angler)
     check("Spiegel-Video: Blick in den Spiegel", _mirror)

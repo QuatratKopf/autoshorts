@@ -2927,7 +2927,7 @@ PLACES = {"bedroom": bedroom, "livingroom": livingroom, "street": street, "basem
           "serverroom": serverroom, "cinema": cinema, "diningroom": diningroom, "highsky": highsky, "garage": garage, "transit": transit, "chapel": chapel, "tattoostudio": tattoostudio, "nailstudio": nailstudio, "barbershop": barbershop, "hairsalon": hairsalon,
           "controlroom": controlroom, "throneroom": throneroom, "royalmuseum": royalmuseum, "cockpit": cockpit, "balcony": balcony}
 OUTDOOR = tuple(OUTDOOR_SPECS) + ("custom",)
-ALIASES = {"balkon": "balcony", "balkone": "balcony", "dachterrasse": "balcony", "loggia": "balcony", "thronsaal": "throneroom", "thron": "throneroom", "palast": "throneroom", "königshof": "throneroom", "throne room": "throneroom", "throne_room": "throneroom",
+ALIASES = {"wohnung": "livingroom", "mietwohnung": "livingroom", "apartment": "livingroom", "appartement": "livingroom", "balkon": "balcony", "balkone": "balcony", "dachterrasse": "balcony", "loggia": "balcony", "thronsaal": "throneroom", "thron": "throneroom", "palast": "throneroom", "königshof": "throneroom", "throne room": "throneroom", "throne_room": "throneroom",
            "museum": "royalmuseum", "vitrine": "royalmuseum", "kabinett": "royalmuseum", "schatzkammer": "royalmuseum", "kunstkammer": "royalmuseum",
            "altstadt": "oldtown", "old town": "oldtown", "old_town": "oldtown", "gasse": "oldtown", "marktplatz": "oldtown", "fachwerk": "oldtown",
            "savanne": "savannah", "steppe": "savannah", "savanna": "savannah", "serengeti": "savannah", "asphalt": "street", "werkstatt": "garage", "autowerkstatt": "garage", "kfz-werkstatt": "garage", "workshop": "garage",
