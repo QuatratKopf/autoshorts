@@ -1,0 +1,403 @@
+{
+ "title": "GTA 6: Der größte Start aller Zeiten",
+ "scenes": [
+  {
+   "text": "Drei Komma sieben neun Milliarden Dollar an einem einzigen Tag.",
+   "see": "Eine Person steht im Wohnzimmer vor einem großen Geldbetrag auf dem Bildschirm",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 9,
+    "unit": "MRD. DOLLAR"
+   }
+  },
+  {
+   "text": "So viel hat noch kein Spiel und kein Film am ersten Tag eingespielt.",
+   "see": "Ein riesiger Geldstapel liegt im hellen Raum",
+   "place": "cinema",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "",
+     "pos": "center",
+     "speaks": true
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Das Spiel heißt Grand Theft Auto sechs von Rockstar Games.",
+   "see": "Eine Person sitzt am Computer und sieht eine Videospiel-Vorschau",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "ROCKSTAR GAMES"
+   }
+  },
+  {
+   "text": "Erschienen am neunzehnten November zweitausendsechsundzwanzig für PlayStation fünf und Xbox Series X und S.",
+   "see": "Ein Wandkalender zeigt das Veröffentlichungsdatum im November",
+   "place": "office",
+   "time": "day",
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Der Vorgänger GTA fünf kam im Jahr zweitausenddreizehn heraus.",
+   "see": "Eine Person blickt auf eine Konsole aus dem Jahr zweitausenddreizehn",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "konsole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Dreizehn Jahre mussten die Fans warten, doch was folgte danach?",
+   "see": "Eine Person sitzt geduldig auf dem Sofa und wartet",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "sofa"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "left",
+     "say": "",
+     "pos": 800
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "13 JAHRE"
+   }
+  },
+  {
+   "text": "Damals nahm GTA fünf in drei Tagen eine Milliarde Dollar ein.",
+   "see": "Ein kleinerer Geldstapel liegt auf dem Tisch",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "",
+     "pos": "center",
+     "speaks": true
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "MILLIARDE",
+    "value": 1,
+    "unit": "USD"
+   }
+  },
+  {
+   "text": "Du denkst, dieser Rekord hielt ewig? Falsch, das galt jahrelang als absolut unschlagbar.",
+   "see": "Eine Person schüttelt ungläubig den Kopf vor dem Fernseher",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "shocked",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Im Dezember zweitausenddreiundzwanzig folgte das erste Vorschau Video.",
+   "see": "Ein Computerbildschirm zeigt ein beliebtes Vorschauvideo im Dezember",
+   "place": "office",
+   "time": "day",
+   "mood": "calm",
+   "crowd": "walk",
+   "overlay": {
+    "type": "tag",
+    "text": "DEZEMBER 2023"
+   }
+  },
+  {
+   "text": "Es brach alle Rekorde mit über dreiundneunzig Millionen Aufrufen in vierundzwanzig Stunden.",
+   "see": "Eine Person starrt mit großen Augen auf das Handy mit vielen Aufrufen",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "counter",
+    "label": "AUFRUFE",
+    "value": 93,
+    "unit": "MIO."
+   }
+  },
+  {
+   "text": "Zuerst war der Herbst zweitausendfünfundzwanzig als Termin geplant.",
+   "see": "Ein Kalender zeigt den geplanten Termin im Herbst",
+   "place": "office",
+   "time": "day",
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Danach verschoben auf den sechsundzwanzigsten Mai zweitausendsechsundzwanzig.",
+   "see": "Eine Person blättert im Kalender zum Mai",
+   "place": "office",
+   "time": "day",
+   "mood": "calm",
+   "crowd": "walk",
+   "overlay": {
+    "type": "tag",
+    "text": "MAI 2026"
+   }
+  },
+  {
+   "text": "Und schließlich auf den November für den absoluten Feinschliff.",
+   "see": "Ein Kalenderblatt wird auf den November umgeblättert",
+   "place": "office",
+   "time": "day",
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Bei jeder Verschiebung suchten Fans in jedem Bild nach Hinweisen.",
+   "see": "Eine Person sucht mit einer Lupe auf dem Bildschirm nach Hinweisen",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    },
+    {
+     "type": "magazin"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Schauplatz ist der erfundene Bundesstaat Leonida mit sonnigen Stränden und Sümpfen.",
+   "see": "Sonnige Strände und Palmen an einem tropischen Ort",
+   "place": "beach",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "palms",
+     "sea"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "",
+     "pos": "center",
+     "emote": "?"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Schon vor dem Start waren zweieinhalbunddreißig Millionen Exemplare verkauft.",
+   "see": "Eine Person hält eine Verkaufsliste in der Hand",
+   "place": "office",
+   "time": "day",
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "GTA sechs nahm an einem Tag fast viermal so viel ein wie GTA fünf in drei Tagen.",
+   "see": "Zwei Geldstapel im direkten Vergleich auf dem Tisch",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "",
+     "pos": "center",
+     "speaks": true
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 3,
+    "unit": "TAGE"
+   }
+  },
+  {
+   "text": "Ein absoluter Rekord für die gesamte Videospielgeschichte.",
+   "see": "Eine Person jubelt vor einem großen Rekordbanner",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "stamp",
+    "text": "REKORD",
+    "color": "green"
+   }
+  },
+  {
+   "text": "Hast du es schon gespielt oder wartest du noch?",
+   "see": "Eine Person schaut fragend in die Kamera",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  }
+ ]
+}
