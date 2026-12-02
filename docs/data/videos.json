@@ -10901,7 +10901,7 @@
   "id": 275,
   "category": "nachricht",
   "topic": "Eine unbekannte Nummer schickt dir einen Countdown und führt dich zu einer geheimen Falltür unter dem Teppich in deinem Keller – Vorgaben: Erzähle genau diese vierzehn Punkte in genau dieser Reihenfolge. Jeder Punkt ist eine eigene Szene mit eigenem Satz, keine zwei Punkte in einer Szene zusammenfassen, lange Punkte in zwei Szenen teilen. Punkt 1 steht am Anfang und wird am Schluss nicht wiederholt, die letzte Szene ist die Schlussfrage. 1) Drei Uhr zwölf, dein Handy vibriert, eine unbekannte Nummer schreibt: In sieben Tagen beginnt es. Vertrau niemandem. 2) Du hältst es für einen dummen Scherz und löschst die Nachricht. 3) Sofort kommt eine zweite Nachricht als Beweis: In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm. 4) Du gehst in die Küche und öffnest den Kühlschrank. Es stimmt tatsächlich. 5) Tag fünf: Du sollst dreihundert Dosen kaufen, ohne auf das Etikett zu schauen. 6) Du stapelst die Dosen im Keller. 7) Tag drei: Rede mit niemandem, besonders nicht mit dem Nachbarn. 8) Der Nachbar wird misstrauisch und klopft an deine Haustür, aber du machst nicht auf. 9) Im Fernsehen läuft eine seltsame Eilmeldung: In der ganzen Stadt ist das Katzenfutter ausverkauft. 10) Tag eins, die letzte Anweisung: Heb den alten Teppich im Keller hoch. 11) Unter dem Teppich kommt eine schwere Falltür aus rostigem Eisen zum Vorschein. 12) Dein Handy vibriert ein letztes Mal: Dreh dich um. Hinter dir sitzt deine Katze und starrt dich an. 13) Sie stößt mit der Nase gegen ein zweites Handy am Boden. Die Nachrichten kamen die ganze Zeit von ihr, und in den dreihundert Dosen ist Katzenfutter. 14) Sie hat den Countdown nur gestartet, weil ihr das Futter ausgegangen ist. Schlussfrage an die Zuschauer: Was würde dein Haustier dir schreiben? Keine Geldbeträge, keine anderen Zahlen als sieben, fünf, drei, eins, dreihundert und drei Uhr zwölf. Nicht vom vorletzten Tag sprechen. Keine Stromausfälle. Richtig heißt es: sie stößt. Titelbild-Text: DER COUNTDOWN LÄUFT.",
-  "status": "rendered",
+  "status": "published",
   "created": 1796229443.0756843,
   "title": "Unbekannte Nachricht: Das passiert nach diesem Countdown",
   "description": "Drei Uhr zwölf und dein Handy vibriert mit einer Warnung!\nEine unbekannte Nummer führt dich Schritt für Schritt zu einer geheimen Falltür im Keller.\nWas würde dein Haustier dir schreiben?",
@@ -10937,6 +10937,12 @@
   },
   "thumb": true,
   "look": "noir",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b1051657327e7dfeaf54a1e",
+  "yt_status": "Zernio: published",
+  "yt_id": "Zlxh-suorZI",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b1051657327e7dfeaf54a1e",
+  "error": null
  }
 ]
