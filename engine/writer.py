@@ -849,7 +849,8 @@ def trend_topic(cat: dict):
             "Meide Lokalnachrichten (Stadtfeste, Regionales), Börse, Wetter, Randsportarten und alles, was nur ältere Leute interessiert. "
             "Ein TikTok-Sound ist nur geeignet, wenn du den Song, den Artist oder den Trend dazu sicher kennst – sonst lieber einen anderen Trend. "
             "Am besten: ein überraschender Fakt, die Geschichte dahinter oder eine Erklärung, warum alle gerade darüber reden, "
-            "die auch in ein paar Tagen noch stimmt. " + UNSUITABLE + "\n"
+            "die auch in ein paar Tagen noch stimmt. Dein Wissen kann Monate alt sein: Formuliere das Thema nie so, als stünde etwas noch bevor "
+            "(„Warten auf …“, „bald erscheint …“), wenn der Trend-Text das nicht ausdrücklich für heute sagt – ein Termin vor dem heutigen Datum ist vorbei. " + UNSUITABLE + "\n"
             "WICHTIG: Das Thema muss wirklich zur Kategorie passen (z. B. Tierwelt = ein echtes Tier steht im Mittelpunkt; "
             "Grusel = eine Gruselgeschichte). Passt kein Trend sauber, antworte mit {\"index\": null} – lieber kein Trend als ein unpassender. "
             + _insight(cat).replace("\n", " ") + channel_hint().replace("\n", " ") +
@@ -1398,7 +1399,14 @@ def write_script(cat: dict, topic: str, trend=None, source=None) -> tuple[dict, 
         ctx = (f"Aktueller Anlass: „{trend['title']}“ ist gerade im Trend ({trend['source']}).\n"
                + (f"Schlagzeilen dazu:\n{heads}\n" if heads else "")
                + (f"Hintergrund: {trend['summary']}\n" if trend.get("summary") else "")
-               + "Nutze den Anlass im Hook, erkläre dann den zeitlosen, belegbaren Hintergrund.\n")
+               + "Nutze den Anlass im Hook, erkläre dann den zeitlosen, belegbaren Hintergrund.\n"
+               # Prüfung 2.12.2026, Video 276: Das Drehbuch ließ die Fans noch auf Grand Theft Auto VI „warten“ – das Spiel war seit zwei Wochen erschienen.
+               # Die Text-KI kennt den Stand von heute nicht; ohne Datum und ohne diese Vorgabe erzählt sie ihren alten Wissensstand als Gegenwart.
+               + f"Heute ist der {dt.date.today():%d.%m.%Y}. Dein eigenes Wissen kann Monate alt sein: Was beim Stand deines Wissens angekündigt oder geplant war "
+               "(Erscheinungstermin, Start, Wahl, Turnier, Staffel), kann inzwischen längst passiert sein. Behaupte deshalb NIE, dass etwas noch bevorsteht, "
+               "noch nicht erschienen ist oder dass alle noch darauf warten („bald“, „soll erscheinen“, „Fans warten“), wenn Schlagzeilen oder Hintergrund das "
+               "nicht ausdrücklich für heute sagen. Liegt ein genannter Termin vor dem heutigen Datum, erzähle in der Vergangenheit („erschien“, „mussten warten“). "
+               "Bist du beim Stand unsicher, wähle Fakten, die unabhängig davon stimmen (Vorgeschichte, belegte Zahlen, wie etwas funktioniert).\n")
     if source:                                       # Vorlage aus einem eingeschickten Video: in unserem Stil neu aufbauen
         ctx += ("VORLAGE – ein Video, das nachgebaut werden soll. Übernimm Idee, Ablauf, Tempo und Art der Witze, aber schreibe ALLES "
                 "in eigenen Worten neu (keinen Satz wörtlich), in unserem Stil und mit unseren Figuren und Orten. Keine Namen von Kanälen, "
@@ -1607,6 +1615,11 @@ def write_script(cat: dict, topic: str, trend=None, source=None) -> tuple[dict, 
     if "#shorts" not in [t.lower() for t in tags]:
         tags.insert(0, "#shorts")
     th = js.get("thumbnail") if isinstance(js.get("thumbnail"), dict) else {}
+    hud_y = set(re.findall(r"\b(?:1[5-9]\d\d|20\d\d)\b", str(js.get("hud") or "")))
+    if hud_y:                                        # „DEZEMBER 2026“ stand das ganze Video über in der Ecke, auch über „2013“ und „Dezember 2023“ (Prüfung 2.12.2026, Video 277):
+        said_y = {str(y) for y in range(1500, 2100) for s_ in sc if re.search(r"\b(?:" + year_words(y) + "|" + str(y) + r")\b", str(s_.get("text") or "").lower())}
+        if said_y - hud_y:                           # nennt das Video noch andere Jahre, gilt eine feste Jahres-Zeile nicht für alle Szenen – sie entfällt
+            js["hud"] = ""
     js["description"] = "\n".join(l.strip() for l in str(js.get("description") or "").replace("\\n", "\n").split("\n") if l.strip())
     return {"title": str(js.get("title") or topic)[:95], "description": str(js.get("description") or ""),
             "hashtags": tags[:10], "tags": [str(t).strip("# ")[:60] for t in js.get("tags", []) if str(t).strip("# ")][:15],

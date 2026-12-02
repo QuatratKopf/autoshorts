@@ -1204,6 +1204,30 @@ def main():
             assert lay_.getbbox() and lay_.getbbox()[1] >= stage.places.GROUND - 60, (k_, "liegt flach auf dem Boden")
     check("Video 273: Falltür im Boden, offener Kühlschrank mit Inhalt, Handy am Boden, Napf, Katzengröße, Tageszeile", _msg273)
 
+    def _gta277():                                               # Prüfung 2.12.2026, Videos 276/277 „GTA 6“: Trailer ist kein Wohnanhänger, Aufrufe sind kein Kurs, Palmenstrand ohne Laubbaum, kein leerer Balkon
+        du = lambda act, **kw: [{"id": "du", "action": act, "emotion": "happy", "pos": "center", **kw}]      # noqa: E731
+        T = [{"text": "Dreizehn Jahre mussten die Fans warten.", "place": "livingroom", "time": "day", "actors": du("think")},
+             {"text": "Im Dezember zweitausenddreiundzwanzig erschien schließlich der erste Trailer.", "see": "Der Gamer schaut ein Handy-Video", "place": "office", "time": "night",
+              "props": [{"type": "phone"}, {"type": "trailer"}], "actors": du("sit", hold="phone")},
+             {"text": "Er holte über dreiundneunzig Millionen Aufrufe in nur vierundzwanzig Stunden.", "place": "office", "time": "night", "shot": "graphic",
+              "graphic": {"type": "chart", "kicker": "KURS", "value": "93 MIO.", "label": "IN 24 STUNDEN"}},
+             {"text": "Schauplatz ist Leonida mit Vice City, voller Strände und Sümpfe.", "place": "beach", "backdrop": {"sky": "day", "ground": "sand", "elements": ["palms", "sea"]},
+              "time": "day", "props": [{"type": "tree"}], "shot": "event", "mood": "happy", "overlay": {"type": "tag", "text": "VICE CITY"}},
+             {"text": "Der Lkw zieht einen Trailer über die Autobahn.", "place": "street", "time": "day", "props": [{"type": "trailer"}]},
+             {"text": "Das galt jahrelang als unschlagbar.", "place": "office", "time": "day", "actors": du("talk")},
+             {"text": "Bis dahin bleibt uns nur die Hoffnung, dass sich die Geduld lohnt.", "place": "balcony", "time": "sunset", "props": [{"type": "clock"}], "shot": "event", "mood": "calm"}]
+        stage.direct(T, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T))], "GTA 6", "fakten")
+        key = lambda q: str((q.get("type") if isinstance(q, dict) else q) or "").lower().replace("lib_", "")      # noqa: E731
+        assert "trailer" not in [key(q) for q in T[1].get("props") or []], "Trailer eines Spiels ist kein Anhänger"
+        assert T[2]["graphic"]["kicker"] == "AUFRUFE", T[2]["graphic"]
+        assert "tree" not in [key(q) for q in T[3].get("props") or []] and (T[3].get("crowd") or T[3].get("actors")), "Palmenstrand ohne Laubbaum, aber nicht leer"
+        import re as _re_t
+        assert _re_t.search(stage.TRAILER_VEHICLE_RE, T[4]["text"].lower()) and not _re_t.search(stage.TRAILER_VEHICLE_RE, T[1]["text"].lower()), "ein gezogener Anhänger bleibt ein Anhänger"
+        assert T[6].get("actors") or T[6].get("props") or T[6].get("crowd"), "kein leerer Balkon"
+        for sc_ in (T[1], T[3], T[6]):
+            assert frame(sc_).getbbox()
+    check("Videos 276/277: Trailer kein Anhänger, Aufrufe statt Kurs, Palmenstrand, kein leerer Balkon", _gta277)
+
     def _msg240():                                               # Prüfung 28.11.2026, Video 240 „Unbekannte Nummer schickt Countdown“: Bildschirme zeigen das Gesicht, Router blinkt rot, Nachricht bleibt der Einstieg
         du = lambda act, **kw: [{"id": "du", "action": act, "emotion": "scared", "pos": "center", **kw}]      # noqa: E731
         T = [{"text": "Eine unbekannte Nummer schickt dir plötzlich einen unheimlichen Countdown.", "place": "livingroom", "time": "night", "shot": "graphic", "actors": du("shocked", hold="phone"),

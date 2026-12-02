@@ -1302,3 +1302,17 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   `extras.FLOOR_WIDE` im Bild zoomt die Kamera höchstens 1,14 und springt nicht. Die Falltür bleibt nur, bis ein Tier ins Bild kommt oder der Satz „hinter dir“ sagt
   (die Figur stand sonst darauf). Das Handy am Boden ging neben der Falltür verloren. „In den dreihundert Dosen ist Katzenfutter“ brachte drei Katzen – jetzt bleibt die eine.
   Der geöffnete Kühlschrank zeigt Pizza und Schirm auch, wenn sie im Satz davor (Nachricht) genannt wurden; die Figur steht nicht mehr am Bildrand. Napf-Szene ohne Kamerasprung.
+
+## Prüfung 2.12.2026, 21-Uhr-Termin: Videos 276/277 „GTA 6“ (Trend-Thema mit veraltetem Stand)
+- Video 276 ließ die Fans noch auf Grand Theft Auto VI „warten“ – das Spiel war seit dem 19.11.2026 erschienen. Ursache: Das Drehbuch zu einem Trend bekam weder das
+  heutige Datum noch den Hinweis, dass das Wissen der Text-KI alt sein kann; der Wikipedia-Auszug war nach 280 Zeichen abgeschnitten.
+  `writer.write_script` (Trend-Kontext) nennt jetzt das Datum und verbietet „steht noch bevor / Fans warten“, wenn Schlagzeilen oder Hintergrund das nicht für heute sagen;
+  `writer.trend_topic` ebenso für die Themenwahl. `trends.wikipedia_mostread` hebt 700 Zeichen Auszug auf (die Themenliste kürzt weiter auf 160).
+- `stage._never_empty` (ganz am Ende von `direct`): Bleibt in einem Zimmer oder auf dem Balkon weder Figur noch Ding, Menge, Wetter oder Einblendung (eine späte Regel hatte
+  die Uhr auf dem Balkon gestrichen), kommt die Hauptfigur ins Bild.
+- `stage._frame`: Drinnen weicht die Menge den Dingen aus (`avoid` enthält auch die Requisiten) – Waage, Geldstapel und Kasse standen hinter drei Leuten.
+- `stage.direct` (Schluss): Der „Trailer“ eines Spiels oder Films ist kein Anhänger (`TRAILER_VEHICLE_RE` entscheidet; gelernt worden war ein Wohnanhänger, `main.NO_THINGS`
+  kennt jetzt „trailer“, „teaser“, „gameplay“). Am Palmenstrand entfällt ein Laubbaum als Requisite; bleibt der Strand leer, gehen Urlauber vorbei.
+- `CHART_KICKERS`: „Aufrufe/Klicks/Views“ → Überschrift „AUFRUFE“ statt „KURS“.
+- `writer.write_script`: Eine feste Ecken-Zeile mit Jahreszahl („DEZEMBER 2026“) entfällt, wenn die Sätze noch andere Jahre nennen.
+- Selbsttest: `_gta277`.

@@ -833,7 +833,10 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
     spec = opt.get("spec")
     road, traffic = extras.has_road(spec), not opt.get("no_traffic")
     indoor = place not in places.OUTDOOR
-    ckw = dict(road=road, traffic=traffic, indoor=indoor, avoid=[a["x1"] for a in actors])
+    ckw = dict(road=road, traffic=traffic, indoor=indoor, avoid=[a["x1"] for a in actors]
+               + ([x_ for k_, x_ in props if extras.PROP_ALIASES.get(k_, k_) not in extras.FRONT and extras.prop_fit(k_)] if indoor else []))
+    # drinnen stellt sich die Menge neben das Ding, von dem der Satz spricht: Waage und Geldstapel standen im Büro hinter drei Leuten, die Kasse im
+    # Supermarkt hinter den Jubelnden – zu sehen war nur die Menge (Prüfung 2.12.2026, Video 276)
     if opt.get("crowd"):
         _crowd(frame, opt["crowd"], t, night, 0, 1090, **ckw)           # Menschen hinter der Fahrbahn zuerst
     flo, aloft = str(opt.get("float") or ""), bool(opt.get("aloft"))
@@ -2823,6 +2826,29 @@ def direct(scenes, times, topic="", style="", look=""):
         if isinstance(sc, dict) and isinstance(sc.get("props"), list) and str(sc.get("shot") or "") not in ("insert", "graphic") \
                 and any(isinstance(a_, dict) and not a_.get("kind") for a_ in sc.get("actors") or []) and not _re0.search(r"schuh|sneaker|stiefel|turnschuh", str(sc.get("text") or "").lower()):
             sc["props"] = [q for q in sc["props"] if _pkey(q).replace("lib_", "") not in ("schuh", "schuhe", "shoe")]   # ein einzelner Schuh auf einem Tischchen, von dem der Satz nicht spricht (Video 242) – die Figur hat ihre Schuhe an
+    for sc in scenes:
+        if not isinstance(sc, dict) or not isinstance(sc.get("props"), list):
+            continue
+        low_t = (str(sc.get("text") or "") + " " + str(sc.get("see") or "")).lower()
+        # „Der erste Trailer erschien“ (Prüfung 2.12.2026, Video 277): im Büro stand ein Wohnanhänger, danach füllte er allein das Bild. Der Trailer eines Spiels
+        # oder Films ist ein Video und kein Ding – ein Anhänger bleibt nur, wenn der Satz vom Fahren, Ziehen oder Camping spricht.
+        if "trailer" in low_t and not _re0.search(TRAILER_VEHICLE_RE, low_t):
+            keep_t = [q for q in sc["props"] if _pkey(q).replace("lib_", "") not in ("trailer", "anhänger", "wohnwagen", "caravan")]
+            if len(keep_t) != len(sc["props"]):
+                sc["props"] = keep_t
+                if not keep_t and sc.get("shot") == "insert":
+                    sc["shot"] = ""
+        # „Strände und Sümpfe“ am Palmenstrand (Video 277): ein Laubbaum füllte das halbe Bild und stand hinter dem Schild. Am Strand stehen Palmen – der Baum entfällt.
+        bd_t = backdrop(sc)
+        beach_t = (isinstance(bd_t, dict) and (str(bd_t.get("ground") or "") == "sand" or "palms" in [str(e_).lower() for e_ in bd_t.get("elements") or []])) \
+            or (not isinstance(bd_t, dict) and places.resolve(bd_t) == "beach")
+        if beach_t and not _re0.search(r"\bbaum|\bbäume|\bwald|\beiche|\btanne|\blaub", low_t):
+            keep_b = [q for q in sc["props"] if _pkey(q).replace("lib_", "") not in ("tree", "baum", "bäume")]
+            if len(keep_b) != len(sc["props"]):
+                sc["props"] = keep_b
+                if not keep_b and not [a_ for a_ in (sc.get("actors") or []) if isinstance(a_, dict)] and not sc.get("crowd") and not sc.get("weather") \
+                        and str(sc.get("mood") or "") not in ("scary", "sad", "panic") and not _re0.search(GIANT_EMPTY_RE, low_t):
+                    sc["crowd"] = "walk"                    # kein leerer Strand: Urlauber gehen vorbei
     _studio_money(scenes)
     _job_story(scenes, topic)
     _balcony(scenes)
@@ -2833,7 +2859,29 @@ def direct(scenes, times, topic="", style="", look=""):
     _speech_final(scenes, style, main_id)
     _giant_story(scenes, topic, main_id)
     _cellar_story(scenes, topic, main_id)
+    _never_empty(scenes, main_id)
     return scenes
+
+
+# Leeres Bild am Schluss (Prüfung 2.12.2026, Video 276): „Bis dahin bleibt uns nur die Hoffnung …“ zeigte fünf Sekunden einen leeren Balkon. Der Bildplan
+# hatte dort nur eine Uhr; eine späte Regel strich sie, nachdem die „nie ein leeres Bild“-Regeln schon gelaufen waren. Ganz am Ende der Regie deshalb noch
+# einmal: Bleibt in einem Zimmer oder auf dem Balkon weder Figur noch Ding noch Menge noch Einblendung, kommt die Hauptfigur herein und sieht sich um.
+def _never_empty(scenes, main_id="du"):
+    import re as _re
+    for sc in scenes:
+        if not isinstance(sc, dict) or str(sc.get("shot") or "") in ("graphic", "insert", "mirror") or isinstance(backdrop(sc), dict):
+            continue
+        rp = places.resolve(backdrop(sc))
+        if rp in MAPS or (rp in places.OUTDOOR and rp != "balcony"):
+            continue
+        if [a for a in (sc.get("actors") or []) if isinstance(a, dict)] or sc.get("props") or sc.get("crowd") or sc.get("weather") \
+                or sc.get("overlay") or sc.get("hud") or sc.get("status") or sc.get("float"):
+            continue
+        if _re.search(GIANT_EMPTY_RE + r"|\bleer\w*|niemand|verschwunden|\bstill\w*|\bdunkel", str(sc.get("text") or "").lower()):
+            continue
+        mood = str(sc.get("mood") or "")
+        sc["actors"] = [{"id": main_id or "du", "action": "think" if mood in ("", "calm") else "look_around", "pos": "center", "emotion": MOOD_EMOTION.get(mood, "")}]
+        sc["shot"] = "" if sc.get("shot") == "event" else sc.get("shot")
 
 
 # Riesentiere (Prüfung 1.12.2026, Video 267 „Was wäre, wenn Tiere gigantisch groß würden?“): Das Video zeigte in 19 Szenen kein einziges riesiges Tier –
@@ -8142,7 +8190,9 @@ CHART_RE = (r"aktienkurs|börsenkurs|börsenwert|marktwert|börsengang|aktie\w*\
             r"(umsatz|umsätze|gewinn|gewinne|verkaufszahlen|nutzerzahlen|nachfrage|bedarf)\b.{0,40}(steig|stieg|explod|wächst|wuchs|verdoppel|verzehnfach|schieß|schoss|bricht|brach|stürz|durch die decke)|"
             r"(explodier|steig|stieg|schieß|schoss|wächst|wuchs)\w*\b.{0,30}(aktienkurs|\bkurs\b|aktie|umsatz|umsätze|gewinn|verkaufszahlen|nutzerzahlen|nachfrage|bedarf|marktwert)")
 CHART_DOWN_RE = r"fällt|fiel|stürz|brach\b|bricht|crash|einbr|\bsinkt|\bsank|halbier|verlier|verlor|in den keller|abwärts"
-CHART_KICKERS = ((r"aktie|börsenkurs|\bkurs", "AKTIENKURS"), (r"marktwert|börsenwert", "MARKTWERT"), (r"umsatz|umsätze", "UMSATZ"), (r"gewinn", "GEWINN"),
+TRAILER_VEHICLE_RE = r"anhänger|wohnwagen|camping|\blkw\b|lastwagen|sattelzug|kupplung|abschlepp|\bzieh\w*|\bzog\b|gezogen|\bfähr\w*|\bfuhr\w*|\bpark\w*"
+CHART_KICKERS = ((r"aufrufe|\bklicks?\b|\bviews\b|zuschauerzahl|abrufe", "AUFRUFE"),   # „93 Millionen Aufrufe“ unter der Überschrift „KURS“ (Video 277)
+                 (r"aktie|börsenkurs|\\bkurs", "AKTIENKURS"), (r"marktwert|börsenwert", "MARKTWERT"), (r"umsatz|umsätze", "UMSATZ"), (r"gewinn", "GEWINN"),
                  (r"verkaufszahlen", "VERKÄUFE"), (r"nutzerzahlen", "NUTZER"), (r"nachfrage", "NACHFRAGE"), (r"bedarf", "BEDARF"), (r"börsengang", "BÖRSE"))
 # Wörter, die die Engine als Grafik zeigt (für die Gegenprobe „kann die Engine das?“)
 GRAPHIC_WORDS = [(r"aktien|börse|kurve|chart|diagramm|kursverlauf|wachstumskurve", "chart")]

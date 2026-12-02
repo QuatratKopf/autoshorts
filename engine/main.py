@@ -137,7 +137,8 @@ def find_trend(trend_id):
 
 
 # Begriffe, die kein Gegenstand sind: Dafür wird nichts „gelernt“ (aus „Bug“ wurde sonst ein Käfer in jeder Szene).
-NO_THINGS = {"wohnung", "wohnungen",   # jede Zimmer-Szene spielt in der Wohnung – kein Ding (Ausbau 2.12.2026)
+NO_THINGS = {"trailer", "teaser", "gameplay",   # der Trailer eines Spiels ist ein Video – gelernt wurde ein Wohnanhänger (Prüfung 2.12.2026, Video 277)
+             "wohnung", "wohnungen",   # jede Zimmer-Szene spielt in der Wohnung – kein Ding (Ausbau 2.12.2026)
              "tetris", "tetrisblock", "tetrisblöcke", "tetris-block", "tetris-blöcke", "tetrisstein", "tetrissteine", "tetris-stein", "tetris-steine",   # die Bausteine fallen als Effekt durchs Bild (extras.fallblocks) – kein einzelner gelernter Klotz am Boden (Video 232)
              "bug", "bugs", "glitch", "glitches", "fehler", "regel", "regeln", "spielregel", "spielregeln", "physik", "schwerkraft", "zeit",
              "idee", "problem", "trick", "system", "update", "spiel", "videospiel", "level", "leben", "alltag", "realität", "inventar",

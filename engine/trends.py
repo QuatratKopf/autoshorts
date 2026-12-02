@@ -87,7 +87,7 @@ def wikipedia_mostread(lang="de"):
                 if not title or SKIP_WIKI.search(title):
                     continue
                 out.append({"source": "Wikipedia", "region": "US" if lang == "en" else "DE", "title": title, "traffic": f"{a.get('views', 0):,}".replace(",", ".") + " Aufrufe",
-                            "summary": (a.get("description") or "") + (" – " + a["extract"][:280] if a.get("extract") else ""),
+                            "summary": (a.get("description") or "") + (" – " + a["extract"][:700] if a.get("extract") else ""),
                             "news": []})
             if out:
                 return out[:15]
