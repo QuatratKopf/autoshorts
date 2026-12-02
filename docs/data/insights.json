@@ -1,5 +1,5 @@
 {
- "updated": 1796191783.1951272,
+ "updated": 1796193442.4184034,
  "enough": true,
  "counted": 60,
  "total": 63,
@@ -12,7 +12,7 @@
    "avg_views": 1995,
    "avg_likes": 44.6,
    "like_rate": 2.23,
-   "avg_score": 2687
+   "avg_score": 2688
   },
   {
    "slug": "liebe",
@@ -66,7 +66,7 @@
    "avg_views": 1402,
    "avg_likes": 28.0,
    "like_rate": 2.0,
-   "avg_score": 1838
+   "avg_score": 1836
   },
   {
    "slug": "tiere",
@@ -84,7 +84,7 @@
    "avg_views": 1144,
    "avg_likes": 34.3,
    "like_rate": 3.0,
-   "avg_score": 1672
+   "avg_score": 1673
   },
   {
    "slug": "musik",
@@ -139,10 +139,10 @@
   "remix",
   "nummer",
   "unbekannte",
+  "klassikers",
   "jede",
-  "eines",
   "scheibe",
-  "klassikers"
+  "eines"
  ],
  "top": [
   {
