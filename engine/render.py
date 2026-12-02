@@ -234,6 +234,8 @@ def build_ass(words, scenes, times, path, lower=True, hud=None, countdown=None, 
                 cur_hud, hud_i = sc.get("hud"), n_h   # gilt weiter, bis eine neue Angabe kommt –
             elif n_h - hud_i > 2 and not any(isinstance(x.get("hud"), str) and x.get("hud").strip() for x in scenes[n_h:]):
                 cur_hud = hud                  # – aber nicht bis zum Schluss: „WALD“ steht sonst noch über dem Dorf am Ende
+                if hud_i >= 0 and re.fullmatch(r"\s*\d{1,2}[:.]\d{2}(?:\s*UHR)?\s*", str(hud), flags=re.I):
+                    cur_hud = ""               # die Uhrzeit vom Anfang („3:12 UHR“) kehrt nach „TAG 7 … TAG 1“ nicht zurück – sie stand am Schluss über der Küche bei Tag (Prüfung 2.12.2026, Video 273)
             if str(sc.get("shot") or "") == "graphic":
                 continue                       # über einer Grafik (Karten-Titel, Zahl mit Überschrift) stünde die Zeile im Weg
             if sc.get("_ov_low") == 3 and isinstance(sc.get("overlay"), dict):
@@ -268,13 +270,17 @@ def build_ass(words, scenes, times, path, lower=True, hud=None, countdown=None, 
     if countdown and countdown.get("seconds"):
         start_v = max(10, int(countdown["seconds"]))
         rate = max(1.0, start_v * 0.6 / max(1.0, total))      # Story-Zeit läuft schneller als echte Zeit
+        days_cd = start_v >= 86400                           # Countdown über Tage: „TAGE ÜBRIG 10005:35“ (Minuten:Sekunden) las niemand als sieben Tage (Prüfung 2.12.2026, Video 273)
+        if days_cd:
+            rate = start_v / max(1.0, total)                 # … und er läuft bis zum Schluss auf null – am Ende standen noch fast drei Tage in der Ecke, während die Geschichte bei „Tag 1“ war
         lab = str(countdown.get("label") or "").replace("{", "").replace("}", "").upper()[:16]
         t = 0.0
         while t < total:
             v = max(0, int(start_v - t * rate))
             col = r"{\c&H003C3AE2&}" if v < start_v * 0.25 else r"{\c&H003FD2FF&}"
             lines.append(f"Dialogue: 3,{_ts(t)},{_ts(min(total, t + 1))},Cnt,,0,0,0,,"
-                         + (r"{\fs34\c&H00DDDDDD&}" + lab + r"\N" if lab else "") + col + f"{v // 60}:{v % 60:02d}")
+                         + (r"{\fs34\c&H00DDDDDD&}" + lab + r"\N" if lab else "") + col
+                         + (f"{v // 86400} T {v % 86400 // 3600:02d}:{v % 3600 // 60:02d}" if days_cd else f"{v // 3600}:{v % 3600 // 60:02d}:{v % 60:02d}" if start_v >= 3600 else f"{v // 60}:{v % 60:02d}"))
             t += 1.0
 
     head = f"""[Script Info]

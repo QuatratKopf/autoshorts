@@ -1145,10 +1145,49 @@ def main():
         assert extras.prop_fit("mirror") and extras.prop_fit("mirror_covered"), "Spiegel haben eine echte Größe"
         assert stage.CHAPTER_MAX < 3
         fo = stage.direct([{"text": "Du läufst in die Küche, reißt den Kühlschrank auf und erstarrst.", "place": "kitchen", "time": "night", "props": ["fridge"], "actors": du("freeze")},
-                           {"text": "Im Kühlschrank liegt noch Käse.", "place": "kitchen", "props": ["fridge"], "actors": du("idle")}], [(0, 4), (4, 7)], "Nachricht", "nachricht", "noir")
+                           {"text": "Der Kühlschrank brummt leise vor sich hin.", "place": "kitchen", "props": ["fridge"], "actors": du("idle")}], [(0, 4), (4, 7)], "Nachricht", "nachricht", "noir")
         assert [stage._pkey(q) for q in fo[0]["props"]] == ["fridge_open"] and "fridge_open" not in [stage._pkey(q) for q in fo[1].get("props") or []], "Kühlschrank steht nur offen, wenn der Satz ihn öffnet"
         frame(dict(fo[0], look="noir"), {"du": {"shirt": "schwarz"}}, 1.6)
     check("Video 219: Spiegel-Geschichte (Spiegelbild, verhängter Spiegel, Nacht, kein Acker bei „flackern“)", _msg219)
+
+    def _msg273():                                               # Prüfung 2.12.2026, Video 273 „Unbekannte Nachricht im Keller“: Falltür im Boden statt Zimmertür, Kühlschrank offen mit Pizza und Schirm, Handy am Boden, Napf, Katze in echter Größe
+        du = lambda act, **kw: [{"id": "du", "action": act, "emotion": "scared", "pos": "center", **kw}]      # noqa: E731
+        T = [{"text": "Eine unbekannte Nummer schickt dir einen bedrohlichen Countdown auf dein Handy.", "place": "livingroom", "time": "night", "props": ["display"], "actors": du("shocked", hold="phone")},
+             {"text": "Doch dann kommt der Beweis. In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.", "place": "kitchen", "time": "night",
+              "props": ["fridge", "pizza"], "actors": du("freeze", pos="left"), "overlay": {"type": "note", "title": "BEWEIS", "text": "Pizza und Regenschirm"}},
+             {"text": "Du gehst in die Küche und staunst nicht schlecht. Es stimmt tatsächlich.", "place": "kitchen", "time": "night", "props": ["fridge"], "actors": du("freeze", pos="left")},
+             {"text": "Am vorletzten Tag heißt es: Rede mit niemandem.", "place": "hallway", "time": "night", "hud": "TAG 3", "actors": du("cower")},
+             {"text": "Hebe den alten Teppich im Keller hoch. Dort liegt das Geheimnis.", "place": "basement", "time": "night", "props": ["door"], "actors": du("look_around", hold="phone")},
+             {"text": "Du tust es. Zum Vorschein kommt eine schwere Falltür aus rostigem Eisen.", "place": "basement", "time": "night", "props": ["door"], "actors": du("point", pos="left")},
+             {"text": "Du drehst dich um. Deine Katze sitzt direkt hinter dir und starrt dich an.", "place": "basement", "time": "night",
+              "actors": [{"id": "du", "action": "freeze", "pos": 300}, {"id": "_tier", "kind": "cat", "hero": True, "action": "idle", "pos": 760}]},
+             {"text": "Sie blinzelt dich an und stößt mit der Nase gegen ein zweites Handy am Boden.", "place": "basement", "time": "night", "props": ["display"],
+              "actors": [{"id": "katze", "action": "blink", "hold": "phone", "pos": "center"}]},
+             {"text": "Und sie hat den Countdown nur gestartet, weil ihr das Futter ausgegangen ist.", "place": "kitchen", "time": "day", "actors": [{"id": "katze", "action": "idle", "pos": "center", "say": "MAU!"}]}]
+        scs = stage.direct(T, [(n_ * 3.5, n_ * 3.5 + 3.5) for n_ in range(len(T))], "Eine unbekannte Nummer sendet dir einen Countdown Unbekannte Nachricht im Keller", "nachricht", "noir") or T
+        keys = lambda n_: [stage._pkey(q) for q in scs[n_].get("props") or []]      # noqa: E731
+        assert "display" not in keys(0), "die Figur hält das Handy: kein zweites Ständer-Display daneben"
+        dr_ = stage.direct([{"text": "Du hältst es für einen dummen Scherz und löschst die Nachricht sofort.", "place": "livingroom", "props": ["door"], "actors": du("shake", hold="phone")},
+                            {"text": "Dann klopft es an der Tür.", "place": "livingroom", "props": ["door"], "actors": du("freeze")}], [(0, 3), (3, 6)], "Nachricht", "nachricht", "noir")
+        assert "door" not in [stage._pkey(q) for q in dr_[0].get("props") or []], "lose Tür vor dem Sofa, obwohl der Satz keine nennt"
+        assert keys(1) == ["fridge_open_schirm"] and not scs[1].get("overlay"), ("Kühlschrank steht offen, Pizza und Schirm liegen darin", keys(1), scs[1].get("overlay"))
+        assert keys(2) == ["fridge_open_schirm"], ("„Es stimmt tatsächlich“: der Kühlschrank steht noch offen", keys(2))
+        assert scs[3].get("hud") == "TAG 2", ("vorletzter Tag", scs[3].get("hud"))
+        assert keys(4) == ["rug_old"], ("der Teppich liegt im Keller", keys(4))
+        assert keys(5) == ["trapdoor_rug"] and len(scs[5]["actors"]) == 1 and scs[5].get("shot") in ("", None), ("Falltür im Boden, keine Zimmertür", keys(5), scs[5].get("shot"))
+        assert "trapdoor_rug" in keys(6) and not any(a.get("hero") for a in scs[6]["actors"]), "die Falltür bleibt; die Katze ist neben dem Menschen nicht brusthoch"
+        assert "phone_floor" in keys(7) and "display" not in keys(7) and not scs[7]["actors"][0].get("hold"), ("Handy liegt am Boden, die Katze hält nichts", keys(7))
+        assert keys(8) == ["napf"], ("leerer Napf neben der Katze", keys(8))
+        assert not stage.direct([{"text": "Öffne niemals die Tür.", "place": "basement", "props": ["door"], "actors": du("idle")}], [(0, 3)], "Tür", "nachricht", "noir")[0].get("props", [{}])[0].get("type", "").startswith("trapdoor")
+        assert stage.name_cast({"du": {"shirt": "blau"}, "nachbar": {"shirt": "blau"}}, [{"text": "x", "actors": [{"id": "du"}, {"id": "nachbar"}]}])["nachbar"]["shirt"] != "blau", "Nachbar im Pulli der Hauptfigur"
+        for n_ in (1, 4, 5, 6, 7, 8):
+            for t_ in (0.2, 1.6):
+                frame(dict(scs[n_], look="noir"), {"du": {"shirt": "blau"}, "katze": {"kind": "cat"}}, t_)
+        for k_ in extras.FLOOR_FLAT:
+            lay_ = extras.Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
+            extras.draw_prop(lay_, k_, 540, 1.0)
+            assert lay_.getbbox() and lay_.getbbox()[1] >= stage.places.GROUND - 60, (k_, "liegt flach auf dem Boden")
+    check("Video 273: Falltür im Boden, offener Kühlschrank mit Inhalt, Handy am Boden, Napf, Katzengröße, Tageszeile", _msg273)
 
     def _msg240():                                               # Prüfung 28.11.2026, Video 240 „Unbekannte Nummer schickt Countdown“: Bildschirme zeigen das Gesicht, Router blinkt rot, Nachricht bleibt der Einstieg
         du = lambda act, **kw: [{"id": "du", "action": act, "emotion": "scared", "pos": "center", **kw}]      # noqa: E731

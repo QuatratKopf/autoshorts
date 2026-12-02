@@ -605,7 +605,7 @@ def _prop(frame, kind, x, t, big, table=False, lift=0.0, rot=0.0, grow=1.0):
             _shadow(frame, int(x), int(gy), int(cut.width * 0.42))
         frame.paste(cut, (int(px0), int(py0)), cut)
         return
-    if big <= 1.01 or key in ("aurora", "lightning", "crack", "flood", "wave", "eclipse", "ship", "debris", "logs", "crates_sink", "ship_ice", "icehole"):
+    if big <= 1.01 or key in ("aurora", "lightning", "crack", "flood", "wave", "eclipse", "ship", "debris", "logs", "crates_sink", "ship_ice", "icehole") + extras.FLOOR_FLAT:
         extras.draw_prop(frame, kind, x, t)
         return
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -2832,6 +2832,7 @@ def direct(scenes, times, topic="", style="", look=""):
     _speech_see(scenes, style, main_id)
     _speech_final(scenes, style, main_id)
     _giant_story(scenes, topic, main_id)
+    _cellar_story(scenes, topic, main_id)
     return scenes
 
 
@@ -3213,17 +3214,33 @@ MSG_COVER_NOT_RE = r"(?:nicht|kein\w*)\s+(?:\w+\s+){0,2}(?:verh[äa]ng|verhüll|
 FRIDGE_OPEN_RE = r"kühlschrank\w*\b.{0,25}\b(?:auf|offen)\b|(?:öffne|reißt|reisst|machst)\w*\b.{0,30}kühlschrank\w*\b(?:.{0,12}\bauf\b)?|kühlschranktür"
 
 
+FRIDGE_IN_RE = r"\b(?:in|im) (?:\w+ )?kühlschrank\w*\b.{0,20}\b(?:lieg\w*|steh\w*|befind\w*|steck\w*|wart\w*)"   # „In deinem Kühlschrank liegen eine halbe Pizza und …“: was darin liegt, sieht man nur bei offener Tür (Video 273)
+
+
 def _fridge_open(scenes):
     """„Du reißt den Kühlschrank auf“: ein Mensch steht davor, der Kühlschrank steht offen und leuchtet (Video 220: die Figur stand vor der geschlossenen Küchenzeile)."""
+    prev_open = ""
     for sc in scenes:
         if not isinstance(sc, dict) or sc.get("shot") in ("graphic", "mirror"):
             continue
         acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
-        if len(acts) != 1 or acts[0].get("kind") or not re.search(FRIDGE_OPEN_RE, str(sc.get("text") or "").lower()):
+        low_f = str(sc.get("text") or "").lower()
+        if len(acts) == 1 and not acts[0].get("kind") and prev_open and not re.search(FRIDGE_OPEN_RE + "|" + FRIDGE_IN_RE, low_f) \
+                and not isinstance(backdrop(sc), dict) and places.resolve(backdrop(sc)) == "kitchen" and re.search(r"es stimmt|tatsächlich|wirklich|staun|traust deinen augen", low_f):
+            sc["props"] = [{"type": prev_open, "pos": "right"}]   # „Du staunst nicht schlecht. Es stimmt tatsächlich.“: der Kühlschrank steht noch offen, der Beweis liegt darin (Video 273)
+            acts[0]["pos"], acts[0]["to"], acts[0]["facing"] = "left", "", "right"
+            sc["_no_cut"] = True
+            prev_open = ""
+            continue
+        prev_open = ""
+        if len(acts) != 1 or acts[0].get("kind") or not re.search(FRIDGE_OPEN_RE + "|" + FRIDGE_IN_RE, low_f):
             continue
         if isinstance(backdrop(sc), dict) or places.resolve(backdrop(sc)) != "kitchen":
             sc["place"], sc["backdrop"] = "kitchen", None
-        sc["props"] = [{"type": "fridge_open", "pos": "right"}]
+        prev_open = "fridge_open_schirm" if re.search(r"regenschirm|\bschirm\b", low_f) else "fridge_open_pizza" if "pizza" in low_f else "fridge_open"   # was laut Satz darin liegt, liegt darin
+        sc["props"] = [{"type": prev_open, "pos": "right"}]
+        if isinstance(sc.get("overlay"), dict) and str(sc["overlay"].get("type") or "") == "note":
+            sc["overlay"] = None                          # der Zettel „BEWEIS: Pizza und Regenschirm“ hing über dem Kühlschrank und sagte, was man jetzt sieht
         sc["shot"] = ""
         acts[0]["pos"], acts[0]["to"], acts[0]["facing"] = "left", "", "right"
         sc["_no_cut"] = True
@@ -5679,7 +5696,7 @@ def _vacuum_story(scenes, topic="", main_id="du"):
 # Leute an der Tür (Prüfung 27.11.2026, Video 225): „Die Nachbarn klopften genervt an meine Tür“ zeigte die Hauptfigur allein im Flur – kein Nachbar.
 # Jetzt stehen zwei verärgerte Nachbarn im Hausflur vor der Tür. „… verriegelte die Tür“ zeigt eine Tür mit Riegel und Schloss, kein loses Schloss
 # auf dem Tisch. „… hat meine Mutter blockiert“: die Blockierte steht nicht fröhlich im selben Zimmer.
-KNOCK_RE = r"(nachbar\w*|vermieter\w*|hausmeister\w*)\b[^.!?]{0,60}\b(?:klopf|hämmer|poch|klingel|trommel)\w*[^.!?]{0,40}\btür|\b(?:klopf|hämmer|poch|klingel|trommel)\w*[^.!?]{0,40}\b(nachbar\w*|vermieter\w*|hausmeister\w*)"
+KNOCK_RE = r"(nachbar\w*|vermieter\w*|hausmeister\w*)\b[^.!?]{0,60}\b(?:klopf|hämmer|poch|klingel|trommel)\w*[^.!?]{0,40}(?:\b|\bhaus|\bwohnungs|\beingangs)tür|\b(?:klopf|hämmer|poch|klingel|trommel)\w*[^.!?]{0,40}\b(nachbar\w*|vermieter\w*|hausmeister\w*)"
 LOCKED_RE = r"(?:verriegel|verschl[oö]ss|versperr|abgesperr|abgeschlossen|sperrt\w* (?:\w+ ){0,3}die)\w*[^.!?]{0,40}\btür|\btür\w*\b[^.!?]{0,40}(?:verriegel|verschlossen|versperr|abgesperr|abgeschlossen|lässt sich nicht (?:mehr )?öffnen)"
 BLOCKED_RE = r"\b(mutter|mama|mutti|vater|papa|oma|opa|freundin|freund|schwester|bruder|chef|chefin|partner|partnerin)\b[^.!?]{0,20}\b(?:blockiert|geblockt|gesperrt|gelöscht)"
 
@@ -8097,6 +8114,21 @@ def name_cast(cast, scenes):
         look_n = next((pool_n[(start_n + j) % len(pool_n)] for j in range(len(pool_n)) if pool_n[(start_n + j) % len(pool_n)]["shirt"] not in used_n), pool_n[start_n])
         cast[aid] = dict(look_n)
         used_n.add(look_n["shirt"])
+    main_n = next((cast[m] for m in MAIN_IDS if isinstance(cast.get(m), dict) and not cast[m].get("kind")), None)
+    if main_n is not None:                                # der Nachbar trug denselben blauen Pulli wie die Hauptfigur (Prüfung 2.12.2026, Video 273): Nebenrollen bekommen eine eigene Farbe
+        shirt_m = str(main_n.get("shirt") or "blau").lower()
+        for aid in ids_n:
+            low_n = aid.lower()
+            c_n = cast.get(aid) if isinstance(cast.get(aid), dict) else None
+            if low_n in MAIN_IDS or (c_n and c_n.get("kind")) or re.search(PET_ID_RE + r"|gehirn|hirn|brain|" + FRIDGE_ID_RE, low_n):
+                continue
+            if not (c_n or re.search(r"nachbar|freund|kolleg|chef|bote|verkäufer|fremde|besucher|vermieter|hausmeister", low_n)):
+                continue
+            if str((c_n or {}).get("shirt") or "blau").lower() != shirt_m:
+                continue
+            free_n = [x for x in ("grün", "rot", "orange", "gelb", "lila") if x not in used_n and x != shirt_m] or ["grün" if shirt_m != "grün" else "rot"]
+            cast[aid] = dict(c_n or {}, shirt=free_n[sum(map(ord, low_n)) % len(free_n)])
+            used_n.add(cast[aid]["shirt"])
     return cast
 
 
@@ -9143,3 +9175,114 @@ def cover(spec: dict, cast: dict, out: Path):
     # so beschneiden, dass die Figur groß in der unteren Bildhälfte sitzt und das obere Drittel für den Text frei bleibt
     frame = frame.crop((135, 0, 945, 1440)).resize((W, H), Image.LANCZOS)
     frame.save(out, quality=93)
+
+
+
+# ------------------------------------------------------------------ Prüfung 2.12.2026, Video 273 „Unbekannte Nachricht im Keller“
+TRAPDOOR_RE = r"fallt(?:ü|ue)r\w*|bodenluke\w*|bodenklappe\w*|kellerluke\w*|(?:luke|klappe) im (?:\w+ )?(?:boden|fußboden|kellerboden)"
+RUG_LIFT_RE = r"teppich\w*\b.{0,45}\b(?:hoch|an|weg|zur seite|beiseite|zurück)\b|(?:unter|heb\w*|hebst|zieh\w*|roll\w*|schieb\w*)\b.{0,30}teppich"
+PHONE_FLOOR_RE = r"(?:handy|smartphone|telefon)\w*\b.{0,30}\b(?:am|auf dem|auf den) (?:\w+ )?boden|(?:am|auf dem) (?:\w+ )?boden\b.{0,40}(?:handy|smartphone)"
+BOWL_RE = r"futternapf|fressnapf|\bnapf\b|futter\w*\b.{0,40}\b(?:ausgegangen|ausgeht|leer|alle)\b|kein futter"
+DISPLAY_ACTS_RE = r"(?<!auf )(?<!auf dein )(?<!auf dem )(?<!auf deinem )(?<!auf das )(?<!im )(?<!am )\b(?:displays?|handydisplay|bildschirm\w*|touchscreen|sperrbildschirm)\b"   # „Das Display flackert kurz auf“: das Display selbst tut etwas und bleibt groß im Bild – „ein Befehl auf dein Display“ nicht
+PET_ID_RE = r"katze|kater|kätzchen|\bcat\b|hund|welpe|\bdog\b"
+PETS = ("cat", "dog")
+
+
+def _cellar_story(scenes, topic="", main_id="du"):
+    """Schlussdurchgang für Geschichten im Haus (Prüfung 2.12.2026, Video 273):
+    (1) „Zum Vorschein kommt eine schwere Falltür“: eine Falltür liegt im Boden (mit dem aufgerollten Teppich, wenn die Geschichte einen nennt) –
+        das Wort endet auf „tür“ und brachte eine Zimmertür an die Wand, auf die die Figur zeigte. Die Falltür bleibt, solange die Geschichte am selben Ort spielt.
+    (2) „Hebe den alten Teppich hoch“: der Teppich liegt im Bild.
+    (3) Hält ein Mensch das Handy, steht kein zweites, hüfthohes Ständer-Display daneben; „ein Handy am Boden“ liegt klein am Boden.
+    (4) Katze und Hund neben einem Menschen haben ihre echte Größe (die Katze reichte der Figur bis zur Brust).
+    (5) „weil ihr das Futter ausgegangen ist“: ein leerer Napf steht neben dem Tier.
+    (6) „Am vorletzten Tag“ / „Am letzten Tag“: die Ecken-Zeile zählt mit (dort stand TAG 3).
+    (7) Im Wohn-, Schlaf-, Badezimmer und in der Küche steht keine lose Tür im Raum, wenn weder Satz noch Bildbeschreibung eine nennen."""
+    rug_story = bool(re.search(r"teppich", " ".join([str(topic or "")] + [str(sc.get("text") or "") for sc in scenes if isinstance(sc, dict)]).lower()))
+    trap_place = None
+    for sc in scenes:
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        if isinstance(sc.get("hud"), str) and re.fullmatch(r"\s*TAG\s*\d+\s*", sc["hud"].upper()):
+            if re.search(r"\bvorletzte[nrms]? tag", low):
+                sc["hud"] = "TAG 2"
+            elif re.search(r"(?<!vor)\bletzte[nrms]? tag\b", low) and not re.search(r"\bvorletzte", low):
+                sc["hud"] = "TAG 1"
+        if sc.get("shot") == "mirror":
+            continue
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        is_pet = lambda a: str(a.get("kind") or "").lower() in PETS or (not a.get("kind") and re.search(PET_ID_RE, str(a.get("id") or "").lower()))   # noqa: E731
+        humans = [a for a in acts if not a.get("kind") and not is_pet(a)]
+        pets = [a for a in acts if is_pet(a)]
+        rp = places.resolve(backdrop(sc)) if not isinstance(backdrop(sc), dict) else "custom"
+        props = [q if isinstance(q, dict) else {"type": q} for q in (sc.get("props") or [])]
+        if humans and pets and not sc.get("giant"):       # (4)
+            for a in pets:
+                a.pop("hero", None)
+                a.pop("_ksz", None)
+        for a in pets:                                    # ein Tier hält kein Handy in der Pfote
+            if str(a.get("hold") or "").lower() in ("phone", "handy", "smartphone"):
+                a["hold"] = ""
+        if any(_pkey(q) == "display" for q in props):     # (3)
+            if re.search(PHONE_FLOOR_RE, low):
+                props = [dict(q, type="phone_floor") if _pkey(q) == "display" else q for q in props]
+            elif humans and not re.search(SCREEN_ON_RE + "|" + SCREEN_FACE_RE + "|" + BLANK_DISPLAY_RE + "|" + P_DEAD_RE, low) and not re.search(DISPLAY_ACTS_RE, low):
+                props = [q for q in props if _pkey(q) != "display"]
+                if not any(a.get("hold") for a in humans) and str(humans[0].get("action") or "").lower() not in ("sleep", "lie", "fall", "sit"):
+                    humans[0]["hold"] = "phone"
+            sc["props"] = props
+        elif re.search(PHONE_FLOOR_RE, low) and not any(_pkey(q) == "phone_floor" for q in props) and str(sc.get("shot") or "") != "insert":
+            sc["props"] = props = props + [{"type": "phone_floor"}]
+        if any(_pkey(q) == "phone_floor" for q in props) and pets and not humans:
+            pets[0]["pos"], pets[0]["to"], pets[0]["facing"] = 480, "", "right"   # Nase am Handy
+            for q in props:
+                if _pkey(q) == "phone_floor":
+                    q["pos"] = 680
+            sc["_no_insert"] = True
+        if rp in ("livingroom", "bedroom", "kitchen", "bathroom") and any(_pkey(q) == "door" for q in props) and not sc.get("_door_open") \
+                and not re.search(r"tür|klopf|klingel|eingang|schloss|riegel|schlüssel", (low + " " + str(sc.get("see") or "")).lower()):
+            sc["props"] = props = [q for q in props if _pkey(q) != "door"]   # (7) eine Tür stand frei vor dem Sofa, während die Figur die Nachricht löscht – der Satz nennt keine
+        if sc.get("shot") == "graphic":                  # nach der Tafel sieht man die Szene dahinter: nur Handy und Tiergröße richten
+            continue
+        if re.search(TRAPDOOR_RE, low) and not denied(TRAPDOOR_RE, low) and rp != "custom":   # (1)
+            me = next((a for a in humans if str(a.get("id")) == main_id), None) or (humans[0] if humans else None)
+            if me is None and not acts:
+                me = {"id": main_id, "action": "point", "emotion": "shocked", "emote": "!", "say": "", "hold": "", "kind": "", "speaks": True}
+            if me is not None:
+                me["pos"], me["to"], me["facing"] = "left", "", "right"
+                if str(me.get("action") or "").lower() in ("", "talk", "idle", "walk", "run", "look_around"):
+                    me["action"] = "point"
+                sc["actors"] = [me] + [a for a in acts if a is not me and not (not a.get("kind") and not is_pet(a))]
+            sc["props"] = [{"type": "trapdoor_rug" if rug_story else "trapdoor", "pos": 700}]
+            sc["shot"] = ""
+            sc["_no_cut"] = sc["_no_insert"] = True
+            sc.pop("_door_open", None)
+            trap_place = rp
+            continue
+        if trap_place and rp == trap_place and str(sc.get("shot") or "") != "insert":   # die Falltür ist nicht wieder weg, wenn im nächsten Satz die Katze kommt
+            keep = [q for q in props if _pkey(q) not in ("door", "rug_old")]
+            floor_ph = any(_pkey(q) == "phone_floor" for q in keep)
+            sc["props"] = keep[:1] + [{"type": "trapdoor_rug" if rug_story else "trapdoor", "pos": 330 if floor_ph else 700}]
+            if floor_ph:                                  # das Tier stupst das Handy an: beides nebeneinander, die Falltür links daneben
+                sc["props"][0]["pos"] = 850
+                for a in pets[:1]:
+                    a["pos"], a["to"], a["facing"] = 660, "", "right"
+            sc.pop("_door_open", None)
+            sc["_no_insert"] = True
+        elif trap_place is None and re.search(RUG_LIFT_RE, low) and rp in ("basement", "attic", "livingroom", "bedroom", "hallway"):   # (2)
+            sc["props"] = [q for q in props if _pkey(q) not in ("door", "display")][:1] + [{"type": "rug_old", "pos": 700}]
+            for a in humans[:1]:
+                a["pos"], a["to"], a["facing"] = "left", "", "right"
+            sc["shot"] = ""
+            sc["_no_cut"] = sc["_no_insert"] = True
+            sc.pop("_door_open", None)
+        if pets and re.search(BOWL_RE, low) and not any(_pkey(q) == "napf" for q in (sc.get("props") or [])) and str(sc.get("shot") or "") not in ("insert", "close"):   # (5)
+            pets[0]["pos"], pets[0]["to"], pets[0]["facing"] = 430, "", "right"
+            for a in humans[:1]:                          # der Mensch steht daneben und sieht es
+                a["pos"], a["to"], a["facing"] = 880, "", "left"
+            if len(humans) > 1:
+                sc["actors"] = [a for a in acts if a not in humans[1:]]
+            sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q) != "trapdoor" and _pkey(q) != "trapdoor_rug"][:1] + [{"type": "napf", "pos": 640}]
+            sc["_no_insert"] = True
+    return scenes

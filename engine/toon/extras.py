@@ -5665,3 +5665,152 @@ def p_schoolcar_parked(d, x, t, s=1.0):
 
 
 PROPS["schoolcar_parked"] = p_schoolcar_parked
+
+
+# ------------------------------------------------------------------ Prüfung 2.12.2026, Video 273 „Countdown im Keller“
+# Die Falltür unter dem Teppich war eine Zimmertür an der Wand, der Kühlschrank blieb zu, das „zweite Handy am Boden“ war ein
+# Ständer-Display so hoch wie die Katze, und zum ausgegangenen Futter gab es keinen Napf.
+
+def _p_trapdoor(d, x, t, rug):
+    """Falltür im Boden, schräg von vorn gesehen: rostige Eisenplatte mit Nieten, Scharnieren und Zugring; mit rug liegt der Teppich
+    aufgerollt davor. Liegt flach vor der Wand auf dem Boden (wie das Eisloch), die Figuren stehen davor."""
+    k = min(1.0, _pop(t, 0.0, 0.35))
+    y0, y1 = GROUND + 26, GROUND + 150
+    top_w, bot_w = 150, 196
+    d.polygon([(x - top_w - 16, y0 - 10), (x + top_w + 16, y0 - 10), (x + bot_w + 20, y1 + 12), (x - bot_w - 20, y1 + 12)], fill=(46, 40, 40), outline=INK, width=6)   # Rahmen im Boden
+    d.polygon([(x - top_w, y0), (x + top_w, y0), (x + bot_w, y1), (x - bot_w, y1)], fill=(126, 78, 52), outline=INK, width=6)                                         # Eisenplatte
+    d.polygon([(x - top_w + 8, y0 + 6), (x + top_w - 8, y0 + 6), (x + top_w + 4, y0 + 34), (x - top_w - 4, y0 + 34)], fill=(152, 98, 62))                              # Lichtkante hinten
+    for fy in (0.36, 0.68):                                                     # Querstreben
+        yy = y0 + (y1 - y0) * fy
+        ww = top_w + (bot_w - top_w) * fy
+        d.line((x - ww + 6, yy, x + ww - 6, yy), fill=(84, 50, 38), width=7)
+    for rx, ry, rr in ((-0.55, 0.2, 13), (0.3, 0.22, 10), (-0.2, 0.52, 16), (0.62, 0.55, 12), (-0.7, 0.84, 11), (0.1, 0.86, 14)):   # Rostflecken
+        ww = top_w + (bot_w - top_w) * ry
+        d.ellipse((x + rx * ww - rr * 1.6, y0 + (y1 - y0) * ry - rr * 0.6, x + rx * ww + rr * 1.6, y0 + (y1 - y0) * ry + rr * 0.6), fill=(168, 96, 48))
+    for fy in (0.1, 0.9):                                                       # Nieten in den Ecken
+        ww = top_w + (bot_w - top_w) * fy
+        for sx in (-1, 1):
+            cx, cy = x + sx * (ww - 22), y0 + (y1 - y0) * fy
+            d.ellipse((cx - 8, cy - 5, cx + 8, cy + 5), fill=(70, 62, 62), outline=INK, width=3)
+    for hx in (-70, 70):                                                        # Scharniere an der Hinterkante
+        d.rounded_rectangle((x + hx - 22, y0 - 12, x + hx + 22, y0 + 8), 4, fill=(70, 62, 62), outline=INK, width=4)
+    ry0 = y0 + (y1 - y0) * 0.5
+    d.rounded_rectangle((x - 16, ry0 - 6, x + 16, ry0 + 6), 4, fill=(70, 62, 62), outline=INK, width=3)                 # Zugring: blinkt kurz auf
+    d.ellipse((x - 34, ry0 - 2, x + 34, ry0 + 34), outline=INK, width=13)
+    d.ellipse((x - 34, ry0 - 2, x + 34, ry0 + 34), outline=(196, 176, 130) if int(t * 2.5) % 3 else (250, 236, 170), width=6)
+    if rug:                                                                     # aufgerollter Teppich vor der Vorderkante (zum Betrachter hin gerollt): dahinter stehen die Figuren frei
+        ry = y1 + 44
+        _r(d, (x - 236, ry - 30, x + 170, ry + 30), (150, 60, 52), 28, 6)
+        for sx in range(-190, 170, 58):
+            d.line((x + sx, ry - 24, x + sx - 14, ry + 24), fill=(212, 170, 92), width=7)
+        _o(d, (x - 262, ry - 32, x - 206, ry + 32), (176, 84, 66), 6)
+        d.arc((x - 250, ry - 18, x - 220, ry + 16), 20, 320, fill=INK, width=4)
+        d.polygon([(x + 160, ry - 22), (x + 268, ry - 34), (x + 282, ry - 4), (x + 166, ry + 16)], fill=(150, 60, 52), outline=INK, width=5)   # loses Ende liegt flach
+        for fx in range(0, 30, 10):                                             # Fransen
+            d.line((x + 272 + fx * 0.3, ry - 30 + fx, x + 296 + fx * 0.3, ry - 32 + fx), fill=(212, 170, 92), width=4)
+    if k < 1.0:                                                                 # Staub beim Aufdecken
+        for n in range(5):
+            a = 70 + n * 34
+            d.ellipse((x - 240 + n * 110 - 18, y0 - 30 - 40 * k - 14, x - 240 + n * 110 + 18, y0 - 30 - 40 * k + 14), fill=(210, 200, 186, int(150 * (1 - k))))
+
+
+def p_trapdoor(d, x, t, s=1.0):
+    _p_trapdoor(d, x, t, False)
+
+
+def p_trapdoor_rug(d, x, t, s=1.0):
+    _p_trapdoor(d, x, t, True)
+
+
+def p_rug_old(d, x, t, s=1.0):
+    """Alter Teppich flach auf dem Boden (unter ihm liegt etwas): Rechteck schräg von vorn, Muster, Fransen, eine Ecke leicht hochgeschlagen."""
+    y0, y1 = GROUND + 22, GROUND + 156
+    tw, bw = 190, 244
+    d.polygon([(x - tw, y0), (x + tw, y0), (x + bw, y1), (x - bw, y1)], fill=(150, 60, 52), outline=INK, width=6)
+    d.polygon([(x - tw + 26, y0 + 16), (x + tw - 26, y0 + 16), (x + bw - 40, y1 - 18), (x - bw + 40, y1 - 18)], outline=(212, 170, 92), width=6)
+    d.polygon([(x, y0 + 40), (x + 70, (y0 + y1) / 2), (x, y1 - 40), (x - 70, (y0 + y1) / 2)], fill=(212, 170, 92), outline=INK, width=4)
+    for n in range(9):                                                          # Fransen links und rechts
+        f = n / 8
+        yy = y0 + (y1 - y0) * f
+        ww = tw + (bw - tw) * f
+        d.line((x - ww, yy, x - ww - 20, yy + 3), fill=(212, 170, 92), width=4)
+        d.line((x + ww, yy, x + ww + 20, yy + 3), fill=(212, 170, 92), width=4)
+    lift = 10 + 6 * math.sin(t * 3)                                             # vordere Ecke wellt sich: da ist etwas drunter
+    d.polygon([(x + bw, y1), (x + bw - 90, y1), (x + bw - 60, y1 - 34 - lift)], fill=(110, 44, 40), outline=INK, width=5)
+
+
+def p_napf(d, x, t, s=1.0):
+    """Leerer Futternapf auf dem Boden: Blechschale, innen blank, ein letzter Krümel – darüber blinkt kurz ein Glanz."""
+    yb = GROUND + 44
+    d.ellipse((x - 74, yb - 10, x + 74, yb + 16), fill=(30, 26, 30, 70))                                              # Schatten
+    d.polygon([(x - 62, yb - 44), (x + 62, yb - 44), (x + 74, yb + 4), (x - 74, yb + 4)], fill=(206, 74, 66), outline=INK, width=6)
+    d.ellipse((x - 62, yb - 62, x + 62, yb - 26), fill=(236, 238, 242), outline=INK, width=6)                          # leere Schale von oben
+    d.ellipse((x - 46, yb - 54, x + 46, yb - 32), fill=(196, 202, 212))
+    d.ellipse((x + 12, yb - 44, x + 24, yb - 37), fill=(150, 100, 60))                                                 # letzter Krümel
+    if int(t * 2) % 2:
+        d.line((x - 34, yb - 50, x - 16, yb - 48), fill=(255, 255, 255), width=4)
+    d.rounded_rectangle((x - 26, yb - 24, x + 26, yb - 8), 5, fill=(246, 240, 230), outline=INK, width=3)              # Schildchen ohne Schrift: kleine Pfote
+    d.ellipse((x - 6, yb - 20, x + 6, yb - 11), fill=(206, 74, 66))
+
+
+def p_phone_floor(d, x, t, s=1.0):
+    """Handy liegt auf dem Boden: flach, schräg von vorn, der Bildschirm leuchtet hell und pulst, Vibrations-Bögen links und rechts."""
+    yb = GROUND + 62
+    g = 0.6 + 0.4 * math.sin(t * 6)
+    d.ellipse((x - 190, yb - 110, x + 190, yb + 50), fill=(120, 190, 255, int(50 * g)))                                # Lichtschein auf dem Boden
+    d.ellipse((x - 130, yb - 86, x + 130, yb + 30), fill=(170, 220, 255, int(80 * g)))
+    d.polygon([(x - 52, yb - 62), (x + 78, yb - 62), (x + 62, yb), (x - 80, yb)], fill=(34, 36, 48), outline=INK, width=6)
+    d.polygon([(x - 43, yb - 54), (x + 66, yb - 54), (x + 54, yb - 9), (x - 66, yb - 9)], fill=(int(150 + 60 * g), int(215 + 30 * g), 255))
+    d.line((x - 28, yb - 42, x + 34, yb - 42), fill=(40, 70, 130), width=5)                                            # Nachrichtenzeilen
+    d.line((x - 34, yb - 29, x + 12, yb - 29), fill=(40, 70, 130), width=5)
+    d.ellipse((x + 30, yb - 26, x + 44, yb - 16), fill=(226, 70, 60))                                                  # roter Punkt: neue Nachricht
+    for n in range(3):                                                          # Vibrations-Bögen
+        if int(t * 5) % 3 >= n:
+            d.arc((x + 76 + n * 16, yb - 74 - n * 6, x + 116 + n * 20, yb - 2 + n * 6), -50, 50, fill=(250, 236, 170), width=5)
+            d.arc((x - 134 - n * 20, yb - 74 - n * 6, x - 94 - n * 16, yb - 2 + n * 6), 130, 230, fill=(250, 236, 170), width=5)
+
+
+def _p_fridge_odd(d, x, t, umbrella):
+    """Offener Kühlschrank mit dem, wovon der Satz spricht: eine halbe Pizza auf dem Teller, auf Wunsch ein kaputter Regenschirm quer im Fach."""
+    k = min(1.0, _pop(t, 0.0, 0.4))
+    _r(d, (x - 110, GROUND - 440, x + 110, GROUND), (236, 240, 244), 16)
+    d.line((x - 110, GROUND - 150, x + 110, GROUND - 150), fill=INK, width=O)
+    _r(d, (x + 70, GROUND - 120, x + 88, GROUND - 40), (150, 156, 166), 6, 4)
+    d.rounded_rectangle((x - 92, GROUND - 422, x + 92, GROUND - 166), 8, fill=(255, 246, 204), outline=INK, width=5)   # heller Innenraum
+    for sy in (GROUND - 300,):                                                  # ein Fach: Platz für große Dinge
+        d.line((x - 90, sy, x + 90, sy), fill=(176, 188, 198), width=6)
+    d.ellipse((x - 78, GROUND - 216, x + 46, GROUND - 176), fill=(250, 250, 252), outline=INK, width=4)                # Teller
+    d.pieslice((x - 70, GROUND - 268, x + 38, GROUND - 160), 180, 360, fill=(236, 170, 80), outline=INK, width=5)     # halbe Pizza, steht auf der Schnittkante
+    d.pieslice((x - 58, GROUND - 256, x + 26, GROUND - 172), 180, 360, fill=(226, 84, 60))
+    for px_, py_ in ((-40, -226), (-14, -240), (8, -224)):
+        d.ellipse((x + px_ - 8, GROUND + py_ - 8, x + px_ + 8, GROUND + py_ + 8), fill=(160, 40, 40), outline=INK, width=2)   # Salami
+    if umbrella:                                                                # kaputter Regenschirm: geknickter Stock, Stoff hängt, eine Strebe steht ab
+        d.line((x - 76, GROUND - 318, x + 4, GROUND - 392), fill=INK, width=11)
+        d.line((x - 76, GROUND - 318, x + 4, GROUND - 392), fill=(150, 110, 70), width=5)
+        d.line((x + 4, GROUND - 392, x + 70, GROUND - 372), fill=INK, width=11)                                         # Knick
+        d.line((x + 4, GROUND - 392, x + 70, GROUND - 372), fill=(150, 110, 70), width=5)
+        d.arc((x - 88, GROUND - 324, x - 62, GROUND - 302), 0, 200, fill=INK, width=7)                                  # Griff
+        d.polygon([(x - 30, GROUND - 398), (x + 60, GROUND - 414), (x + 84, GROUND - 350), (x + 40, GROUND - 330), (x + 20, GROUND - 362), (x - 10, GROUND - 336)], fill=(70, 110, 200), outline=INK, width=5)
+        d.line((x + 20, GROUND - 362, x + 30, GROUND - 404), fill=INK, width=3)
+        d.line((x + 56, GROUND - 412, x + 86, GROUND - 420), fill=(120, 124, 134), width=4)                             # abstehende Strebe
+    else:
+        _r(d, (x + 30, GROUND - 380, x + 56, GROUND - 306), (110, 170, 110), 6, 4)                                      # Flasche
+        _r(d, (x - 66, GROUND - 340, x - 10, GROUND - 306), (244, 214, 110), 4, 4)                                      # Käse
+    w = 30 + 170 * k                                                            # Türblatt steht nach rechts offen
+    _poly(d, [(x + 110, GROUND - 436), (x + 110 + w, GROUND - 436 - 26 * k), (x + 110 + w, GROUND - 160 + 14 * k), (x + 110, GROUND - 160)], (214, 220, 226), shade=0.06)
+    d.polygon([(x - 100, GROUND), (x + 100, GROUND), (x + 40, GROUND + 130), (x - 330, GROUND + 130)], fill=(255, 240, 180, int(90 * k)))   # Lichtschein am Boden
+
+
+def p_fridge_open_pizza(d, x, t, s=1.0):
+    _p_fridge_odd(d, x, t, False)
+
+
+def p_fridge_open_schirm(d, x, t, s=1.0):
+    _p_fridge_odd(d, x, t, True)
+
+
+PROPS.update({"trapdoor": p_trapdoor, "trapdoor_rug": p_trapdoor_rug, "rug_old": p_rug_old, "napf": p_napf, "phone_floor": p_phone_floor,
+              "fridge_open_pizza": p_fridge_open_pizza, "fridge_open_schirm": p_fridge_open_schirm})
+SIZES["fridge_open_pizza"] = SIZES["fridge_open_schirm"] = SIZES["fridge"]
+FLOOR_FLAT = ("trapdoor", "trapdoor_rug", "rug_old", "napf", "phone_floor")    # liegen flach auf dem Boden: werden ohne Größen-Umrechnung an ihrer Stelle gezeichnet
+PROP_ALIASES.update({"falltür": "trapdoor", "falltuer": "trapdoor", "bodenluke": "trapdoor", "futternapf": "napf", "fressnapf": "napf", "food bowl": "napf"})

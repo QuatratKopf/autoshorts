@@ -1281,3 +1281,20 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   `question` werden in Mammut-Geschichten zum Tier im Schnee (erst für künftige Videos wirksam).
 - Noch offen: Steinzeit-Jäger haben weiterhin kein Bild. Die Atemwolken des schwer atmenden Mammuts sind auf Schnee nur schwach zu sehen (die Zeichenfläche des Wesens
   lässt vor dem Rüssel kaum Platz). Viele Szenen hintereinander zeigen ein einzelnes Mammut mittig im Schnee – Abwechslung kommt nur aus Größe, Seite und Haltung.
+
+## Prüfung 2.12.2026, 18-Uhr-Termin (Video 273 „Unbekannte Nachricht im Keller: Der Countdown läuft“, Kategorie `nachricht`)
+- Befund: Die Falltür unter dem Teppich – das Ding der Geschichte – gab es nicht: „Falltür“ endet auf „tür“ und brachte eine Zimmertür an die Kellerwand, auf die die
+  Figur zeigte; ein Teppich lag nirgends. „In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm“ zeigte die geschlossene Küchenzeile mit einem
+  Zettel „BEWEIS“. Neben der Figur mit Handy stand ein hüfthohes Ständer-Display (`display`), auch als „zweites Handy am Boden“ neben der Katze. Die Katze reichte der
+  Figur bis zur Brust (`hero`). Zum ausgegangenen Futter kein Napf. Der Nachbar trug den blauen Pulli der Hauptfigur und stand halb abgeschnitten am Rand
+  („klopft an deine Haustür“ traf `KNOCK_RE` nicht). Oben rechts „TAGE ÜBRIG 10005:35“ (Minuten:Sekunden), oben links „TAG 3“ zum vorletzten Tag und am Schluss
+  wieder „3:12 UHR“ über der Küche bei Tag. Im Wohnzimmer stand eine lose Tür vor dem Sofa.
+- `extras.py`: neue Zeichnungen `trapdoor`, `trapdoor_rug` (Falltür im Boden, Teppich davor aufgerollt), `rug_old`, `napf`, `phone_floor`,
+  `fridge_open_pizza`, `fridge_open_schirm`. Was in `FLOOR_FLAT` steht, liegt flach am Boden und wird ohne Größen-Umrechnung gezeichnet (wie `icehole`).
+- `stage.py`: Schlussdurchgang `_cellar_story` (Falltür statt Tür, bleibt am selben Ort stehen; Teppich bei „Hebe den Teppich hoch“; kein `display` neben einem Menschen,
+  der das Handy hält; Handy am Boden; Katze/Hund neben Menschen ohne `hero`; Napf; „vorletzter Tag“ → TAG 2; keine lose Tür in Wohn-/Schlaf-/Badezimmer/Küche ohne Tür im Satz).
+  `_fridge_open` öffnet den Kühlschrank auch bei „In deinem Kühlschrank liegen …“ (`FRIDGE_IN_RE`), zeigt Pizza/Schirm und lässt ihn im Folgesatz „Es stimmt tatsächlich“ offen.
+  `KNOCK_RE` kennt „Haustür“. `name_cast`: Nebenrollen (Nachbar, Freund, Chef …) nie im Pulli der Hauptfigur.
+- `render.py`: Countdown ab einem Tag als „6 T 23:59“ und läuft bis zum Schluss auf null; ab einer Stunde „H:MM:SS“. Eine reine Uhrzeit als Grundzeile kehrt nach
+  eigenen Szenen-Zeilen („TAG 7 … TAG 1“) nicht zurück.
+- Selbsttest: `_msg273`.
