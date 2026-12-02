@@ -78,20 +78,20 @@
   "qa5v1ywsb"
  ],
  "last_stats": 1796209552.8196776,
- "next_id": 272,
+ "next_id": 273,
  "connected": {
   "youtube": {
    "name": "Wissens Wert 💬",
    "since": "2026-11-10"
   }
  },
- "voice_wps": 2.655,
+ "voice_wps": 2.61,
  "last_trends": 1796209552.8240962,
  "tiktok_handle": "wissens..wert",
  "last_poster": {
   "hero": "mammoth",
-  "palette": 4,
-  "video": 271
+  "palette": 0,
+  "video": 272
  },
  "cat_credit": {
   "fakten": 2.8900000000000032,
