@@ -10854,5 +10854,46 @@
   "slot": "2026-12-02 18:00",
   "review_at": 1796224669.6914325,
   "error": "Bei der Prüfung verworfen: Prüfung: Falltür war eine Zimmertür, Kühlschrank zu, Ständer-Display statt Handy am Boden, Katze brusthoch – Neubau"
+ },
+ {
+  "id": 274,
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und führt dich zu einer geheimen Falltür unter dem Teppich in deinem Keller – Vorgaben: Erzähle genau diese Punkte in dieser Reihenfolge, jeder Satz mit neuem Inhalt. 1) Drei Uhr zwölf, dein Handy vibriert, unbekannte Nummer, Nachricht: In sieben Tagen beginnt es. Vertrau niemandem. 2) Du hältst es für einen dummen Scherz und löschst die Nachricht. 3) Sofort kommt eine zweite Nachricht als Beweis: In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm. 4) Du gehst in die Küche und öffnest den Kühlschrank. Es stimmt tatsächlich. 5) Tag fünf: Du sollst dreihundert Dosen kaufen und im Keller stapeln, ohne auf das Etikett zu schauen, und du tust es. 6) Tag drei: Rede mit niemandem, besonders nicht mit dem Nachbarn. Der Nachbar wird misstrauisch und klopft an deine Haustür, du machst nicht auf. 7) Im Fernsehen läuft eine seltsame Eilmeldung: In der ganzen Stadt ist das Katzenfutter ausverkauft. 8) Tag eins, die letzte Anweisung: Heb den alten Teppich im Keller hoch. 9) Unter dem Teppich kommt eine schwere Falltür aus rostigem Eisen zum Vorschein. 10) Dein Handy vibriert ein letztes Mal: Dreh dich um. 11) Hinter dir sitzt deine Katze und starrt dich an. Sie stößt mit der Nase gegen ein zweites Handy am Boden. 12) Die Nachrichten kamen die ganze Zeit von ihr, und in den dreihundert Dosen ist Katzenfutter. 13) Sie hat den Countdown nur gestartet, weil ihr das Futter ausgegangen ist. 14) Schlussfrage an die Zuschauer: Was würde dein Haustier dir schreiben? Keine Geldbeträge, keine anderen Zahlen als sieben, fünf, drei, eins, dreihundert und drei Uhr zwölf. Nicht vom vorletzten Tag sprechen. Keine Stromausfälle. Richtig heißt es: sie stößt. Titelbild-Text: DER COUNTDOWN LÄUFT.",
+  "status": "rendered",
+  "created": 1796228436.0587378,
+  "title": "Die mysteriöse Nachricht auf meinem Handy um drei Uhr zwölf",
+  "description": "Eine unbekannte Nummer schickt dir einen Countdown\nAm Ende wartet eine überraschende Entdeckung im Keller\nWas würde dein Haustier dir schreiben?",
+  "hashtags": [
+   "#shorts",
+   "#fyp",
+   "#viral",
+   "#mystery",
+   "#countdown",
+   "#katzen",
+   "#geheimnis",
+   "#geschichte"
+  ],
+  "tags": [
+   "unbekannte nummer",
+   "countdown",
+   "geheimnis",
+   "keller",
+   "katze",
+   "mystery",
+   "handy nachricht",
+   "spannende geschichte"
+  ],
+  "thumb_text": "DER COUNTDOWN LÄUFT",
+  "missing": null,
+  "cover_ms": 70456,
+  "duration": 70.4,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "noir",
+  "mp4": true
  }
 ]
