@@ -1,18 +1,18 @@
 {
- "updated": 1796209552.822455,
+ "updated": 1796211887.0179343,
  "enough": true,
  "counted": 61,
- "total": 63,
+ "total": 64,
  "needed": 6,
  "categories": [
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 8,
-   "avg_views": 1953,
+   "avg_views": 1954,
    "avg_likes": 41.6,
    "like_rate": 2.13,
-   "avg_score": 2598
+   "avg_score": 2600
   },
   {
    "slug": "liebe",
@@ -48,7 +48,7 @@
    "avg_views": 1555,
    "avg_likes": 41.9,
    "like_rate": 2.69,
-   "avg_score": 2207
+   "avg_score": 2208
   },
   {
    "slug": "storys",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 4,
-   "avg_views": 1405,
+   "avg_views": 1407,
    "avg_likes": 28.0,
    "like_rate": 1.99,
-   "avg_score": 1840
+   "avg_score": 1842
   },
   {
    "slug": "tiere",
@@ -99,10 +99,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 3,
-   "avg_views": 877,
+   "avg_views": 880,
    "avg_likes": 22.7,
    "like_rate": 2.58,
-   "avg_score": 1237
+   "avg_score": 1240
   },
   {
    "slug": "nachricht",
@@ -125,9 +125,9 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1953 Aufrufe, 2.13 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1954 Aufrufe, 2.13 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 537 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2062 zu 1368 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2063 zu 1368 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -139,10 +139,10 @@
   "remix",
   "nummer",
   "unbekannte",
-  "jede",
   "klassikers",
+  "eines",
   "scheibe",
-  "eines"
+  "jede"
  ],
  "top": [
   {
@@ -159,11 +159,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2619,
+   "views": 2621,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3519
+   "score": 3521
   },
   {
    "id": 77,
