@@ -1,0 +1,565 @@
+{
+ "title": "Unbekannte Nachricht im Keller: Der Countdown läuft",
+ "scenes": [
+  {
+   "text": "Eine unbekannte Nummer schickt dir einen bedrohlichen Countdown auf dein Handy.",
+   "see": "Eine unbekannte Nummer schickt dir einen bedrohlichen Countdown auf dein Handy.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "display"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "In sieben Tagen beginnt es. Vertrau niemandem. Öffne niemals die Tür.",
+   "see": "Grafik einer bedrohlichen Nachricht auf dem Handy",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "message",
+    "kicker": "UNBEKANNT",
+    "dark": false,
+    "lines": [
+     "In sieben Tagen",
+     "beginnt es.",
+     "Vertrau niemandem.",
+     "!Öffne niemals die",
+     "!Tür."
+    ]
+   },
+   "hud": "TAG 7"
+  },
+  {
+   "text": "Du hältst es für einen dummen Scherz und löschst die Nachricht sofort.",
+   "see": "Du hältst es für einen Scherz und wischt die Nachricht ab.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Doch dann kommt der Beweis. In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
+   "see": "Ein geöffneter Kühlschrank mit einer halben Pizza und einem kaputten Regenschirm darin.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "fridge"
+    },
+    {
+     "type": "pizza"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "note",
+    "title": "BEWEIS",
+    "text": "Pizza und Regenschirm"
+   }
+  },
+  {
+   "text": "Du gehst in die Küche und staunst nicht schlecht. Es stimmt tatsächlich.",
+   "see": "Du stehst erstaunt in der Küche vor dem Kühlschrank.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "fridge"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Sieben Tage übrig. Jeden Tag kommt ein neuer, seltsamer Befehl auf dein Display.",
+   "see": "Countdown-Kapitelkarte: noch 7 Tage",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "display"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "7",
+    "text": "TAGE ÜBRIG",
+    "dark": false
+   }
+  },
+  {
+   "text": "An Tag fünf sollst du dreihundert Konserven kaufen und im Keller verstecken.",
+   "see": "Du stapelst schwere Konservendosen im Keller auf.",
+   "place": "basement",
+   "time": "day",
+   "props": [
+    {
+     "type": "cans"
+    },
+    {
+     "type": "box"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "300 DOSEN"
+   },
+   "hud": "TAG 5"
+  },
+  {
+   "text": "Erspart hast du dafür genau viertausenddreihundert Euro. Alles fließt in diesen Vorrat.",
+   "see": "Du schaust ungläubig auf deinen leeren Geldbeutel und den riesigen Konservenhaufen.",
+   "place": "basement",
+   "time": "day",
+   "props": [
+    {
+     "type": "cans"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sad",
+     "emotion": "sad",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 4300,
+    "unit": "EURO"
+   },
+   "status": "ERSPART: 4.300 €"
+  },
+  {
+   "text": "Am vorletzten Tag heißt es: Rede mit niemandem. Besonders nicht mit dem Nachbarn.",
+   "see": "Du schleichst am Flur vorbei und versuchst leise zu sein.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "center"
+    }
+   ],
+   "mood": "tense",
+   "hud": "TAG 3"
+  },
+  {
+   "text": "Doch der Nachbar wird misstrauisch und klopft plötzlich an deine Haustür.",
+   "see": "Der Nachbar klopft wütend an deine Haustür.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "nachbar",
+     "speaks": true,
+     "action": "point",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Im Fernsehen läuft eine seltsame Eilmeldung über Stromausfälle in der ganzen Stadt.",
+   "see": "Im Fernsehen läuft eine Nachrichtensendung über flächendeckende Stromausfälle.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "nachbar",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "news",
+    "kicker": "EILMELDUNG",
+    "sub": "Ursache noch unbekannt",
+    "text": "STROMAUSFALL IN DER STADT",
+    "dark": false,
+    "tv": true
+   }
+  },
+  {
+   "text": "Nur noch ein Tag verbleibt. Dein Handy vibriert erneut mit einer letzten Warnung.",
+   "see": "Dein Handy vibriert hektisch in deiner Hand.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "NUR 1 TAG"
+   },
+   "hud": "TAG 1"
+  },
+  {
+   "text": "Hebe den alten Teppich im Keller hoch. Dort liegt das Geheimnis.",
+   "see": "Eine Handy-Nachricht mit dem Befehl, den Teppich zu heben.",
+   "place": "basement",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "graphic": {
+    "type": "phone",
+    "kicker": "UNBEKANNT",
+    "value": "23:59",
+    "text": "Hebe den alten Teppich im Keller hoch.",
+    "dark": false,
+    "mode": "lock"
+   }
+  },
+  {
+   "text": "Du tust es. Zum Vorschein kommt eine schwere Falltür aus rostigem Eisen.",
+   "see": "Du ziehst den Teppich zur Seite und entdeckst eine alte rostiges Falltür.",
+   "place": "basement",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "DIE FALLTÜR"
+   }
+  },
+  {
+   "text": "Die letzte Nachricht flüstert dir zu: Pass auf deine Katze auf.",
+   "see": "Eine leuchtende Textzeile warnt vor der Katze.",
+   "place": "basement",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "message",
+    "kicker": "LETZTE WARNUNG",
+    "dark": false,
+    "lines": [
+     "!Pass auf deine Katze",
+     "!auf."
+    ]
+   }
+  },
+  {
+   "text": "Du drehst dich um. Deine Katze sitzt direkt hinter dir und starrt dich an.",
+   "see": "Die Katze sitzt im dunklen Keller und starrt dich unentwegt an.",
+   "place": "basement",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "scared",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier",
+     "pos": 760,
+     "hero": true,
+     "speaks": false
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Sie blinzelt dich an und stoß mit der Nase gegen ein zweites Handy am Boden.",
+   "see": "Die Katze stößt mit der Nase gegen ein rotes Handy, das auf dem Boden liegt.",
+   "place": "basement",
+   "time": "night",
+   "props": [
+    {
+     "type": "display"
+    }
+   ],
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": true,
+     "action": "blink",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Die Nachrichten kamen all die Tage in Wahrheit von ihr.",
+   "see": "Du schaust fassungslos abwechselnd auf dein Handy und auf die Katze.",
+   "place": "basement",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "?",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Und sie hat den Countdown nur gestartet, weil ihr das Futter ausgegangen ist.",
+   "see": "Die Katze sitzt zufrieden vor einem leeren Futternapf.",
+   "place": "kitchen",
+   "time": "day",
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "happy",
+     "emote": "heart",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "MAU!",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  }
+ ]
+}

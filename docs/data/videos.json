@@ -10810,5 +10810,48 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7714670827949559079?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 273,
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer sendet dir einen Countdown und zwingt dich, eine geheime Falltür unter dem Teppich deines eigenen Kellers zu suchen – mit der Warnung, dass dich deine eigene Katze beobachtet.",
+  "status": "review",
+  "created": 1796224275.8505664,
+  "title": "Unbekannte Nachricht im Keller: Der Countdown läuft",
+  "description": "Drei Uhr zwölf und plötzlich vibriert dein Handy im Dunkeln\nEine unbekannte Nummer schickt dir einen unheimlichen Countdown und beweist, dass sie alles über dich weiß.\nBleibst du im Bett oder gehst du in den Keller?",
+  "hashtags": [
+   "#shorts",
+   "#mystery",
+   "#countdown",
+   "#geschichte",
+   "#foryou",
+   "#viral",
+   "#creepypasta",
+   "#deutsch"
+  ],
+  "tags": [
+   "unbekannte nummer",
+   "countdown",
+   "keller geheimnis",
+   "katze",
+   "mystery geschichte",
+   "thriller",
+   "handy nachricht",
+   "grusel geschichte"
+  ],
+  "thumb_text": "DER COUNTDOWN LÄUFT",
+  "missing": null,
+  "cover_ms": 81339,
+  "duration": 81.2,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "noir",
+  "mp4": true,
+  "slot": "2026-12-02 18:00",
+  "review_at": 1796224669.6914325
  }
 ]
