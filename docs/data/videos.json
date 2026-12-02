@@ -10994,5 +10994,46 @@
   "slot": "2026-12-02 21:00",
   "review_at": 1796235402.730146,
   "error": "Bei der Prüfung verworfen: Inhalt veraltet: GTA VI ist seit 19.11.2026 erschienen, Video spricht vom Warten; dazu leere Bilder"
+ },
+ {
+  "id": 277,
+  "category": "fakten",
+  "topic": "GTA 6: Dreizehn Jahre Warten und dann der größte Start aller Zeiten – Fakten-Video, in der Vergangenheit erzählt, denn das Spiel ist am 19. November 2026 erschienen (heute ist Dezember 2026; NIE sagen, dass Fans noch warten oder dass es bald erscheint). Punkte in dieser Reihenfolge, jeder Punkt ein bis zwei Szenen: 1) Hook: 3,79 Milliarden Dollar an einem einzigen Tag – so viel hat noch kein Spiel und kein Film am ersten Tag eingespielt. 2) Das Spiel heißt Grand Theft Auto VI, kurz GTA 6, vom Studio Rockstar Games; erschienen am 19. November 2026 für PlayStation 5 und Xbox Series X/S. 3) Der Vorgänger GTA 5 kam 2013 – dreizehn Jahre mussten die Fans warten. 4) GTA 5 nahm damals in drei Tagen eine Milliarde Dollar ein; das galt als kaum zu schlagen. 5) Dezember 2023: der erste Trailer – über 93 Millionen Aufrufe in 24 Stunden. 6) Geplant war zuerst der Herbst 2025, dann wurde auf den 26. Mai 2026 verschoben, dann noch einmal auf den 19. November 2026 – Rockstar Games wollte mehr Zeit für den Feinschliff. 7) Bei jeder Verschiebung suchten Fans in jedem einzelnen Trailer-Bild nach Hinweisen, und das Internet war voller Witze über das Warten. 8) Schauplatz ist der erfundene Bundesstaat Leonida, Florida nachempfunden, mit der Stadt Vice City – Strände, Palmen, Sümpfe. 9) Schon vor dem Start waren laut Hersteller Take-Two 32,5 Millionen Exemplare verkauft. 10) Vergleich: GTA 6 nahm an einem Tag fast viermal so viel ein wie GTA 5 in drei Tagen. 11) Schlussfrage an die Zuschauer: Hast du es schon gespielt – oder wartest du noch? Geprüfte Zahlen: 3,79 Milliarden Dollar, 93 Millionen, 32,5 Millionen, dreizehn Jahre, eine Milliarde in drei Tagen. Jahreszahlen nur 2013, 2023, 2025, 2026. Keine anderen Jahreszahlen, keine anderen Zahlen, kein Entwicklungsbudget, keine Wertungen, keine Personennamen. Nichts über Spielinhalte behaupten, was hier nicht steht. Bilder: die Hauptfigur mit Handy oder am Computer, Kalender, Weltkarte, Strand mit Palmen, Geldstapel – in jeder Szene eine Figur oder ein Ding, keine Spielfiguren, keine Logos, kein leerer Raum. Titelbild-Text: 3,79 MILLIARDEN AN 1 TAG. Titel: GTA 6: Der größte Start aller Zeiten",
+  "status": "rendered",
+  "created": 1796235787.16691,
+  "title": "GTA 6: Der größte Start aller Zeiten",
+  "description": "GTA 6 bricht alle Rekorde und holt fast 4 Milliarden an Tag eins!\nDie spektakulären Fakten zum größten Medien-Start aller Zeiten im Rückblick.\nHast du es schon gespielt oder wartest du noch?",
+  "hashtags": [
+   "#shorts",
+   "#gta6",
+   "#gaming",
+   "#gta",
+   "#rekord",
+   "#videospiele",
+   "#fakten",
+   "#zocken"
+  ],
+  "tags": [
+   "gta 6",
+   "gta vi",
+   "gta 6 rekord",
+   "rockstar games",
+   "gta 6 start",
+   "vice city",
+   "gaming fakten",
+   "gta 5"
+  ],
+  "thumb_text": "3,79 MILLIARDEN AN 1 TAG",
+  "missing": null,
+  "cover_ms": 75316,
+  "duration": 75.2,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
