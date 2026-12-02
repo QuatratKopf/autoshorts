@@ -1,5 +1,5 @@
 {
- "updated": 1796253590.248434,
+ "updated": 1796255396.7465549,
  "enough": true,
  "counted": 63,
  "total": 66,
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 4,
-   "avg_views": 1185,
+   "avg_views": 1195,
    "avg_likes": 35.2,
-   "like_rate": 2.98,
-   "avg_score": 1724
+   "like_rate": 2.95,
+   "avg_score": 1734
   },
   {
    "slug": "musik",
@@ -121,13 +121,13 @@
   "whatif": 1.13,
   "comedy": 1.29,
   "vergleich": 0.91,
-  "motivation": 0.85,
+  "motivation": 0.86,
   "nachricht": 0.5
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1963 Aufrufe, 2.13 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 537 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2071 zu 1348 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2072 zu 1348 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -137,12 +137,12 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "unbekannte",
   "nummer",
-  "klassikers",
+  "unbekannte",
   "eines",
-  "scheibe",
-  "jede"
+  "jede",
+  "klassikers",
+  "scheibe"
  ],
  "top": [
   {
