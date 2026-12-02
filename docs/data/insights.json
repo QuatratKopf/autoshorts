@@ -1,5 +1,5 @@
 {
- "updated": 1796195455.2551568,
+ "updated": 1796197249.5488594,
  "enough": true,
  "counted": 60,
  "total": 63,
@@ -12,7 +12,7 @@
    "avg_views": 1995,
    "avg_likes": 44.6,
    "like_rate": 2.23,
-   "avg_score": 2687
+   "avg_score": 2688
   },
   {
    "slug": "liebe",
@@ -84,7 +84,7 @@
    "avg_views": 1144,
    "avg_likes": 34.3,
    "like_rate": 3.0,
-   "avg_score": 1672
+   "avg_score": 1673
   },
   {
    "slug": "musik",
@@ -139,10 +139,10 @@
   "remix",
   "nummer",
   "unbekannte",
-  "eines",
+  "scheibe",
   "jede",
   "klassikers",
-  "scheibe"
+  "eines"
  ],
  "top": [
   {
