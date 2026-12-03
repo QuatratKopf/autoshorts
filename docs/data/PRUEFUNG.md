@@ -52,6 +52,9 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    Dasselbe Drehbuch noch einmal rendern (nach einer Engine-Korrektur, ohne neues Drehbuch der Text-KI): `-f 'inputs[topic]=plan:<Termin>'` nimmt das Drehbuch aus
    `docs/data/plans.json` – aber nur, wenn es lang genug ist (Wörter ÷ `voice_wps` ≥ `min_seconds` − 2); sonst schreibt die Text-KI ein ganz neues
    (3.12.2026, Video 283: 155 Wörter galten als zu kurz, das neue Drehbuch spielte im Park). Vorher im Protokoll des Plans nachrechnen.
+   Ein Drehbuch, das erst der Neubau geschrieben hat, lässt sich als Plan eintragen: Szenen aus `docs/data/scripts/<id>.json`, Titel/Beschreibung/Hashtags aus
+   `videos.json`, dazu `cast` und `thumbnail` – unter dem Termin in `plans.json` speichern, committen, dann `plan:<Termin>` (3.12.2026, Videos 285 → 286).
+   Bei zwei Rollen im Duell („streamer“ gegen „kinochef“) im Thema ausdrücklich vorgeben: beide in `cast`, in `actors` nie `du`.
    Thema für den Neubau: zuerst der Kern in einem kurzen Satz, dann nach einem Gedankenstrich die Vorgaben (welche Punkte, geprüfte Zahlen,
    verbotene Wörter, Titelbild-Text). Nur der Kern vor dem Gedankenstrich bestimmt das „Ding des Themas“ (`stage.topic_head`).
    Geprüfte Jahreszahlen als Ziffern nennen und „Keine anderen Jahreszahlen“ dazuschreiben – dann berichtigt `writer.fix_years` Schreibfehler der

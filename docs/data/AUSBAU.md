@@ -1368,3 +1368,24 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   Selbsttest: `_bus283`. Für `plan:`-Neubauten gilt: Das Drehbuch muss mindestens `min_seconds` − 2 lang sein (Wörter ÷ `voice_wps`), sonst wird es neu geschrieben.
 - Noch offen: Der „schnarchende Bus“ und das „lebendige Handy“ haben kein eigenes Bild (Figur mit Schreck, Karte „ZZZ…“); Fahrgäste fallen bei der Vollbremsung nicht mit
   (nur die Hauptfigur); die Bustür ist nicht höher als die Figur; atmen/schnarchen des Sitznachbarn sieht man nicht.
+
+## Prüfung 3.12.2026, 18-Uhr-Termin (Videos 284–286 „Streamer gegen Kino: Wer verdient wirklich mehr?“, Kategorie `vergleich`)
+- Video 284 (aus `review_make`, verworfen): Das Drehbuch besetzte `streamer` und `kinochef`, schrieb in `actors` aber überall `du` – derselbe blonde Junge spielte beide.
+  Der Hook versprach „eine einzige überraschende Einnahmequelle“, die nie kam. Die Einheit „EUROPÄISCHE WÄHRUNG“ einer Einblendung ergab über `auto_graphic` eine
+  Europakarte mit Warnzeichen zu „fünfzigtausend Euro Umsatz“. `weather: storm` im Büro: es regnete im Zimmer. „Rund um die Uhr“: Wanduhr über dem Kinoboden.
+- Behoben: `writer.role_actors` (beim Einlesen des Drehbuchs: Ersatzfigur `du` wird zur Rolle aus `who` bzw. zur Rolle, die der Satz nennt; nennt `who` zwei, stehen beide
+  im Bild) – nur wenn `du` selbst nicht besetzt ist. `auto_graphic`: „europäische Währung“ heißt Euro. `_time_weather`: Regen/Sturm/Schnee/Wind nur draußen, in Zimmern,
+  Kino und Supermarkt entfällt das Wetter. „Rund um die Uhr“ entfernt die Requisite `clock`. `_hint`: „zerstört die Existenz/Karriere/…“ (`FIG_RUIN_RE`) ist keine
+  Trümmerlandschaft. Ortlose Wohnzimmer-Szenen wandern nicht mehr an den Themen-Ort, wenn das Thema ein Duell ist („gegen“, „oder“) oder der Satz Homeoffice/zu Hause nennt.
+  Drehbuch-Vorgabe: Bei zwei Rollen stehen beide in `cast`, `actors` nennt die Rolle des Satzes; eine versprochene Überraschung wird aufgelöst.
+- Video 285 (1. Neubau mit vorgegebenen Punkten, verworfen): Streamer stand an der Kinokasse (Satz ohne Rollennamen nach „Der Kinobetreiber: …“), lag zu „sitzt oft acht
+  Stunden vor der Kamera“ schlafend im Bett, im Hook nur der Kinobetreiber, sechs Sekunden nur ein Geldstapel.
+- Behoben: `writer.duel_roles(scenes, cast)` – bei genau zwei besetzten Rollen ohne `du` gilt die im Satz genannte Rolle, sonst die zuletzt genannte; nennt der erste Satz
+  (oder ein Satz mit „gegen“) beide, stehen beide im Bild. `main.make` ruft es vor UND nach `stage.direct` auf (die Füll-Regeln der Regie setzen sonst `main_id`, also die
+  erste Rolle, in Szenen des Gegners). `direct`: `sleep` ohne Schlaf-Wort im Satz (`SLEEP_OK_RE`) wird `sit`/`idle`, das Schlafzimmer zum Wohnzimmer. Einzelbild eines
+  Gegenstands (`insert`) nur bei Szenen bis fünf Sekunden. Selbsttest: `_duell284`.
+- Video 286 (2. Neubau, veröffentlicht): dasselbe Drehbuch über `plan:2026-12-03 18:00`. Der Plan wurde aus `docs/data/scripts/285.json` (Szenen nach der Regie), Titel/Beschreibung
+  aus `videos.json` und einer festen Besetzung zusammengesetzt – das geht, die Regie verträgt ihren eigenen Bildplan ein zweites Mal. Lokal nachstellen: vorher
+  `library.load_all(json.load(open("docs/data/shapes.json")))` aufrufen, sonst fehlen alle `lib_…`-Gegenstände im Bild.
+- Noch offen: „Konto gesperrt“ zeigt den Streamer ohne Schreck (die Regie überschreibt `shocked` mit `talk`); der Projektor ist in der Hand so klein wie eine Schachtel;
+  „Abo bei Twitch“ hat kein eigenes Bild (Figur zeigt auf den Rechner); die Zahl 5.000 Euro steht nicht groß im Bild (nur „ABONNENTEN 2000“ und der Geldstapel).
