@@ -11256,7 +11256,7 @@
   "id": 283,
   "category": "comedy",
   "topic": "Eine völlig eskalierende Busfahrt mit nervigen Mitmenschen",
-  "status": "rendered",
+  "status": "discarded",
   "created": 1796300746.2867172,
   "title": "Busfahrt des Grauens: Wie mein Tag völlig eskalierte",
   "description": "Busfahrt des Grauens: Wie dein Tag völlig eskalierte\nDu wolltest nur nach Hause, aber nervige Mitmenschen haben deine Fahrt in ein absolutes Chaos verwandelt.\nWelcher Bus-Typ nervt dich am meisten?",
@@ -11290,6 +11290,7 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "error": "Bei der Prüfung verworfen: Prüfung: Busgeschichte spielt komplett im Park, Kühlschrank an der Haltestelle, Sitzen auf Kisten in der Wiese"
  }
 ]
