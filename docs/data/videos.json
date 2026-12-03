@@ -11130,7 +11130,7 @@
   "id": 280,
   "category": "comedy",
   "topic": "Skurrile Situationen mit nervigen Mitmenschen im öffentlichen Verkehr",
-  "status": "review",
+  "status": "discarded",
   "created": 1796292613.7598858,
   "title": "Die Kunst, im Bus komplett durchzudrehen",
   "description": "Warum sind öffentliche Verkehrsmittel ein Magnet für seltsame Typen?\nEin ganz normaler Dienstag im Stadtbus eskaliert völlig.\nSitzt du am Fenster oder lieber ganz nah an der Tür?",
@@ -11167,6 +11167,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-03 13:00",
-  "review_at": 1796293171.4185965
+  "review_at": 1796293171.4185965,
+  "error": "Bei der Prüfung verworfen: Prüfung: Handy, Bus und Automat als fremde Menschen, keine Salami, Hotelflur statt Bus, Zimmertür im Bus"
  }
 ]
