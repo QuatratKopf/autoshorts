@@ -1355,6 +1355,26 @@ def main():
         assert look_.fem, "Oma ist eine Frau"
         for sc_ in T:
             assert frame(sc_, {"du": {"shirt": "blau"}}, 0.6).getbbox()
+    def _bus283():                                               # dritter Neubau (Video 283, verworfen): die ganze Busgeschichte spielte im Park
+        A = lambda i, act="idle", **kw: {"id": i, "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Drei Typen von Mitmenschen machen jede Busfahrt zum Albtraum.", "place": "park", "time": "day", "actors": [A("du", "talk")], "crowd": "walk"},
+             {"text": "Es begann ganz harmlos an einer stinknormalen Haltestelle.", "place": "park", "time": "day", "actors": [A("du")]},
+             {"text": "Kandidat Nummer eins setzt sich neben mich und packt eine riesige Salami aus.", "place": "park", "time": "day", "actors": [A("du", "sit", pos="left"), A("salami_mann", "sit", pos="right")]},
+             {"text": "Der ganze Bus riecht binnen vier Sekunden wie eine alte Räucherkammer.", "place": "park", "time": "day", "actors": [A("du", "cower")]},
+             {"text": "Ich bin einfach schreiend ausgestiegen.", "place": "street", "time": "day", "actors": [A("du", "run")]}]
+        topic_ = "Eine völlig eskalierende Busfahrt mit nervigen Mitmenschen Busfahrt des Grauens: Wie mein Tag völlig eskalierte"
+        stage.direct(T, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T))], topic_, "comedy")
+        pl = lambda n: stage.places.resolve(stage.backdrop(T[n]))               # noqa: E731
+        assert [pl(n) for n in (0, 2, 3)] == ["transit"] * 3, ("die Busgeschichte spielt im Bus", [pl(n) for n in range(5)])
+        assert pl(1) != "transit" and pl(4) != "transit", ("Haltestelle und Aussteigen sind draußen", pl(1), pl(4))
+        assert T[0].get("crowd") != "walk", ("im Bus geht die Menge nicht spazieren", T[0].get("crowd"))
+        P = [{"text": "Im Park füttere ich die Enten.", "place": "park", "time": "day", "actors": [A("du", "talk")]}, {"text": "Dann gehe ich nach Hause.", "place": "park", "time": "day", "actors": [A("du", "walk")]},
+             {"text": "Die Sonne scheint.", "place": "park", "time": "day", "actors": [A("du")]}, {"text": "Alles ist ruhig.", "place": "park", "time": "day", "actors": [A("du")]}]
+        stage.direct(P, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(P))], "Ein Tag im Park", "comedy")
+        assert stage.places.resolve(stage.backdrop(P[0])) == "park", "ohne Bus-Thema bleibt der Park ein Park"
+        for sc_ in T:
+            assert frame(sc_, {"du": {"shirt": "blau"}}, 0.6).getbbox()
+    check("Prüfung 3.12. (Video 283): Busgeschichte spielt im Bus, nicht im Park", _bus283)
     check("Prüfung 3.12. (Video 282): Bus ohne Glasscheibe, Motor, Stuhl; Salami in der Hand des Mannes", _bus282)
     check("Prüfung 3.12. (Video 281): Bus ohne Tischchen, Salami beim Schneiden, Schlafen im Sitzen, nur die Bustür", _bus281)
     check("Prüfung 3.12. (Video 280): Busfahrt – Dinge sind keine Figuren, Salami, Bustür, Automat, Sitz, Gang", _bus280)

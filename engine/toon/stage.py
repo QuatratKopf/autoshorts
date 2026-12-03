@@ -2915,7 +2915,7 @@ def direct(scenes, times, topic="", style="", look=""):
     _giant_story(scenes, topic, main_id)
     _cellar_story(scenes, topic, main_id)
     _candy_spill(scenes)
-    _ride_story(scenes, main_id)
+    _ride_story(scenes, main_id, topic)
     _never_empty(scenes, main_id)
     return scenes
 
@@ -2929,12 +2929,29 @@ RIDE_SALAMI_RE = r"\bsalami|\bwurst\b|mettwurst|\bknacker"
 RIDE_DOOR_RE = r"\btür(?:en)?\b|bustür|ausstieg"
 RIDE_TICKET_RE = r"automat|entwerter|fahrkarte|fahrschein|\bticket"
 RIDE_BRAKE_RE = r"brems\w*|vollbremsung|ruck\w*\b[^.!?]{0,30}\b(?:an|los)\b"
+RIDE_TOPIC_RE = r"\bbusfahrt|\bim bus\b|\blinienbus|\bstadtbus|\bschulbus|straßenbahnfahrt|\bin der (?:straßenbahn|tram|u-bahn)\b"
+RIDE_OUT_RE = r"haltestelle|ausgestiegen|\bsteig\w*\b[^.!?]{0,30}\baus\b|aussteig|draußen|bürgersteig|gehweg|bahnsteig|\bpolizei|zu hause|daheim"
 RIDE_CARRY_RE = r"koffer|kinderwagen|buggy|fahrrad|bike|rollator|rollstuhl|gitarre|rucksack|tasche|bag|einkauf|regenschirm|umbrella|skateboard|roller"
 RIDE_SEATMATE_RE = r"sitznachbar|neben mir (?:saß|sitzt)|auf dem (?:sitz|platz) neben"
 
 
-def _ride_story(scenes, main_id="du"):
+def _ride_story(scenes, main_id="du", topic=""):
     import re as _re
+    # Dritter Neubau (Video 283, verworfen): Die Text-KI setzte für eine ganze Busgeschichte den Ort „park“ – Salami-Mann, Oma und Fahrgäste saßen auf Kisten in der Wiese.
+    # Handelt das Thema von einer Busfahrt, spielen Szenen an einem Allerwelts-Ort im Bus, solange der Satz keinen anderen Ort nennt und niemand aussteigt.
+    if _re.search(RIDE_TOPIC_RE, str(topic or "").lower()) and not any(
+            isinstance(sc, dict) and not isinstance(backdrop(sc), dict) and places.resolve(backdrop(sc)) == "transit" for sc in scenes):   # nur wenn der Bildplan den Bus ganz vergessen hat
+        for sc in scenes:
+            if not isinstance(sc, dict) or str(sc.get("shot") or "") in ("graphic", "mirror", "insert"):
+                continue
+            low_r = str(sc.get("text") or "").lower()
+            rp_r = "" if isinstance(backdrop(sc), dict) else places.resolve(backdrop(sc))
+            if rp_r in ("park", "street", "plain", "livingroom", "city", "village") and not _re.search(RIDE_OUT_RE, low_r) \
+                    and (_said_place(low_r) is None or places.resolve(_said_place(low_r)) == "transit"):
+                sc["place"], sc["backdrop"] = "transit", None
+                sc["weather"] = "" if str(sc.get("weather") or "") in ("rain", "snow", "wind", "storm", "heat") else sc.get("weather")
+                if sc.get("crowd") in ("walk", "panic"):
+                    sc["crowd"] = "watch" if sc.get("crowd") == "walk" else "worried"   # im Bus läuft und rennt die Menge nicht durchs Bild
     salami_id, prev = None, None
     for sc in scenes:
         if not isinstance(sc, dict):

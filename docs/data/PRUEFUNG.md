@@ -49,6 +49,9 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    Dann die alte Fassung verwerfen (`-f 'inputs[action]=discard' -f 'inputs[video_id]=<id>' -f 'inputs[topic]=<Grund>'`) und mit demselben
    Thema und derselben Kategorie neu bauen: `-f 'inputs[action]=make' -f 'inputs[category]=<slug>' -f 'inputs[upload]=0' -f 'inputs[topic]=<Thema>'`.
    Neue Fassung wieder komplett prüfen. Höchstens 3 Neubauten.
+   Dasselbe Drehbuch noch einmal rendern (nach einer Engine-Korrektur, ohne neues Drehbuch der Text-KI): `-f 'inputs[topic]=plan:<Termin>'` nimmt das Drehbuch aus
+   `docs/data/plans.json` – aber nur, wenn es lang genug ist (Wörter ÷ `voice_wps` ≥ `min_seconds` − 2); sonst schreibt die Text-KI ein ganz neues
+   (3.12.2026, Video 283: 155 Wörter galten als zu kurz, das neue Drehbuch spielte im Park). Vorher im Protokoll des Plans nachrechnen.
    Thema für den Neubau: zuerst der Kern in einem kurzen Satz, dann nach einem Gedankenstrich die Vorgaben (welche Punkte, geprüfte Zahlen,
    verbotene Wörter, Titelbild-Text). Nur der Kern vor dem Gedankenstrich bestimmt das „Ding des Themas“ (`stage.topic_head`).
    Geprüfte Jahreszahlen als Ziffern nennen und „Keine anderen Jahreszahlen“ dazuschreiben – dann berichtigt `writer.fix_years` Schreibfehler der

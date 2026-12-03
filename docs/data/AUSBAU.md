@@ -1361,5 +1361,10 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   Kinderwagen, Fahrrad …) entfällt. Mit der Salami in der Hand winkt und zeigt der Mann nicht (sie lag vor dem Gesicht); „packt eine Salami aus“ ist kein Bild der Wurst
   allein (`insert`), sondern der Mann mit der Salami. Oma/Opa ohne Besetzung haben graue Haare. Selbsttest: `_bus282`.
   Der dritte Neubau rendert dasselbe Drehbuch noch einmal (`make` mit Thema `plan:2026-12-03 13:00`; der Plan enthält dafür das Drehbuch von 282 mit fester Besetzung).
+- Nachtrag nach dem dritten Neubau (Video 283, verworfen – kein Upload für den 13-Uhr-Termin): `make` mit `plan:…` hat das Drehbuch NICHT übernommen
+  („Vorbereitetes Drehbuch ist zu kurz (155 Wörter ≈ 59 s) – schreibe es zum selben Thema neu“, `main.make`) und ein ganz neues geschrieben; dessen Bildplan setzte für
+  alle Szenen den Ort `park`. `_ride_story` bekommt jetzt das Thema: Handelt es von einer Busfahrt (`RIDE_TOPIC_RE`) und nennt der Bildplan nirgends `transit`, spielen
+  Szenen an Allerwelts-Orten (park, street, livingroom …) im Bus – außer der Satz nennt einen anderen Ort oder Haltestelle/Aussteigen/Polizei (`RIDE_OUT_RE`).
+  Selbsttest: `_bus283`. Für `plan:`-Neubauten gilt: Das Drehbuch muss mindestens `min_seconds` − 2 lang sein (Wörter ÷ `voice_wps`), sonst wird es neu geschrieben.
 - Noch offen: Der „schnarchende Bus“ und das „lebendige Handy“ haben kein eigenes Bild (Figur mit Schreck, Karte „ZZZ…“); Fahrgäste fallen bei der Vollbremsung nicht mit
   (nur die Hauptfigur); die Bustür ist nicht höher als die Figur; atmen/schnarchen des Sitznachbarn sieht man nicht.
