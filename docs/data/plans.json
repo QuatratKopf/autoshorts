@@ -1,635 +1,4 @@
 {
- "2026-12-02 21:00": {
-  "category": "fakten",
-  "topic": "Grand Theft Auto VI: Warum das Warten auf das gehypteste Spiel aller Zeiten so extrem ist",
-  "trend": {
-   "title": "Grand Theft Auto VI",
-   "source": "Wikipedia",
-   "news": [],
-   "summary": "2026 video game – Grand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games. It is the eighth main entry in the Grand Theft Auto series, following 2013's Grand Theft Auto V, and the sixteenth entry overall. Set in the fictional US state of Leonida, based on Flor"
-  },
-  "script": {
-   "title": "Warum das Warten auf GTA 6 so extrem ist",
-   "description": "Grand Theft Auto VI bricht alle Rekorde noch vor dem Release.\nWas das Spiel so besonders macht und warum die Wartezeit so lang ist.\nFreust du dich mehr auf die Grafik oder die Story?",
-   "hashtags": [
-    "#shorts",
-    "#gtavi",
-    "#gaming",
-    "#foryou",
-    "#viral",
-    "#rockstargames",
-    "#trend"
-   ],
-   "tags": [
-    "gta 6",
-    "grand theft auto 6",
-    "rockstar games",
-    "gaming fakten",
-    "videospiele"
-   ],
-   "thumbnail": {
-    "place": "street",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "car"
-    ],
-    "weather": "",
-    "image": "Close up of a gamer looking shocked at a glowing screen with loading bar, neon lighting, dramatic contrast",
-    "text": "WARUM DAUERT DAS SO LANGE"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hair": "curly",
-     "hair_color": "braun",
-     "gender": "w",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Zwölf Jahre warten Fans nun schon auf Grand Theft Auto VI.",
-     "image": "Du sitting on a sofa looking at a game console",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Zwölf Jahre",
-      "Grand Theft Auto"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "SEIT 2013"
-     },
-     "see": "Du zählst an einer Straßenecke mit ungläubigem Blick zwölf Jahre ab.",
-     "time": "day",
-     "props": [
-      "clock"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Kein anderes Videospiel in der Geschichte hat jemals einen solchen Hype ausgelöst.",
-     "image": "Du looking shocked at the TV screen",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "solchen Hype"
-     ],
-     "overlay": null,
-     "see": "Ein riesiges Plakat zeigt den Hype um das Videospiel.",
-     "time": "day",
-     "props": [
-      "neonreklame"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der erste Trailer brach weltweit alle Rekorde mit über neunzig Millionen Klicks in nur einem Tag.",
-     "image": "Close up of a phone screen showing view count",
-     "who": [],
-     "place": "street",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "neunzig Millionen"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "VIEWS IN 24H",
-      "value": 90,
-      "unit": "MIO."
-     },
-     "see": "Auf einem riesigen Bildschirm explodieren die Klickzahlen des Trailers.",
-     "time": "day",
-     "props": [
-      "tv"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber warum dauert die Entwicklung von Rockstar Games eigentlich so absurd lange?",
-     "image": "Du scratching head and thinking",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "so absurd lange"
-     ],
-     "overlay": null,
-     "see": "Du stehst im Entwicklerstudio und fragst dich ratlos, warum alles so lange dauert.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Schuld daran ist vor allem die unglaubliche Detailverliebtheit der Entwickler.",
-     "image": "A computer showing complex 3D wireframe graphics",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Detailverliebtheit"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DER GRUND"
-     },
-     "see": "Ein Entwickler feilt akribisch an winzigen Details im Büro.",
-     "time": "day",
-     "props": [
-      "magnifying_glass"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Spielwelt im fiktiven Staat Leonida soll lebendiger sein als jede virtuelle Welt zuvor.",
-     "image": "Digital map glowing on a futuristic display",
-     "who": [],
-     "place": "beach",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "Leonida"
-     ],
-     "overlay": null,
-     "see": "Eine lebendige, sonnige Spielwelt mit Palmen erstreckt sich als fiktiver Staat.",
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "palms",
-       "city"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jeder Computergegner besitzt vermutlich eine eigene Tagesroutine mit echten Verhaltensmustern.",
-     "image": "Du watching digital figures walk on screen",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Tagesroutine"
-     ],
-     "overlay": null,
-     "see": "Ein Computergegner geht in der Stadt seiner geregelten Tagesroutine nach.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das bedeutet im Klartext: Kein Passant läuft einfach ziellos im Kreis herum.",
-     "image": "Close up of a character model on a monitor",
-     "who": [],
-     "place": "street",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "ziellos"
-     ],
-     "overlay": null,
-     "see": "Passanten gehen zielgerichtet auf dem Gehweg anstatt im Kreis zu laufen.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dazu kommt eine Physik-Engine, die Fahrzeuge und Wetter extrem realistisch berechnet.",
-     "image": "Digital rain pouring over a sports car model",
-     "who": [],
-     "place": "street",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "extrem realistisch"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ECHTE PHYSIK"
-     },
-     "see": "Ein Auto fährt im heftigen Sturm und demonstriert die realistische Physik-Engine.",
-     "time": "night",
-     "weather": "storm",
-     "props": [
-      "car"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Hunderte Millionen Dollar fließen hinein, doch ob sich dieser Aufwand am Ende für das Studio rentiert?",
-     "image": "A massive stack of money growing rapidly",
-     "who": [],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Hunderte Millionen"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "RIESIGES BUDGET",
-      "value": 2,
-      "unit": "MILLIARDEN"
-     },
-     "see": "Auf einer großen Waage wiegen sich gigantische Geldsummen gegen das Risiko.",
-     "time": "day",
-     "props": [
-      "scale",
-      "money"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zum Vergleich: Der Vorgänger spielte nach dem Release innerhalb von drei Tagen eine Milliarde ein.",
-     "image": "Du looking at a massive financial chart",
-     "who": [
-      "du"
-     ],
-     "place": "supermarket",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "eine Milliarde"
-     ],
-     "overlay": null,
-     "see": "Eine Kasse springt auf und spuckt Rekordeinnahmen in nur drei Tagen aus.",
-     "time": "day",
-     "props": [
-      "kasse",
-      "money"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das ist einer der größten kommerziellen Erfolge in der gesamten Unterhaltungsindustrie.",
-     "image": "A shiny trophy symbol glowing on screen",
-     "who": [],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "pop",
-     "highlight": [
-      "größten Erfolge"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "REKORD",
-      "color": "green"
-     },
-     "see": "Ein riesiger Stempel drückt einen fetten Erfolg in der Unterhaltungsindustrie ab.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb darf sich das Studio beim neuen Teil absolut keinen einzigen Fehler erlauben.",
-     "image": "Du looking stressed with hands on face",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "shake",
-     "sfx": "none",
-     "highlight": [
-      "keinen einzigen Fehler"
-     ],
-     "overlay": null,
-     "see": "Du schüttelst im Studio besorgt den Kopf über den fehlenden Spielraum für Fehler.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "worried",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jede Verschiebung treibt die Fangemeinde im Internet fast in den absoluten Wahnsinn.",
-     "image": "Du typing frantically on a smartphone",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Wahnsinn"
-     ],
-     "overlay": null,
-     "see": "Fans treiben im Internet bei jeder Verschiebung fast in den Wahnsinn.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "A cozy modern living room with a sofa, a large TV, and a game console.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jedes vermeintliche Gerücht wird sofort millionenfach analysiert und diskutiert.",
-     "image": "A social media feed scrolling past very fast",
-     "who": [],
-     "place": "serverroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Gerücht"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "INTERNET-HYPE"
-     },
-     "see": "Ein riesiges Gerücht wird im Netz millionenfach analysiert und diskutiert.",
-     "time": "day",
-     "props": [
-      "magazin"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Selbst kleinste Bildausschnitte werden pixelgenau nach Hinweisen abgesucht.",
-     "image": "Magnifying glass moving over a digital image",
-     "who": [],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "pixelgenau"
-     ],
-     "overlay": null,
-     "see": "Du suchst winzige Bildausschnitte auf einem Monitor pixelgenau nach Hinweisen ab.",
-     "time": "night",
-     "props": [
-      "display"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A cozy modern living room with a sofa, a large TV, and a game console.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Im Jahr zweitausendsechsundzwanzig soll das Warten für alle Spieler endlich ein Ende haben.",
-     "image": "A calendar showing the year clearly",
-     "who": [],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "zweitausendsechsundzwanzig"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "RELEASE 2026"
-     },
-     "see": "Ein riesiger Kalender zeigt das Jahr zweitausendsechsundzwanzig als das ersehnte Ende.",
-     "time": "day",
-     "props": [
-      "kalender"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bis dahin bleibt uns nur die Hoffnung, dass sich die lange Geduld am Ende lohnt.",
-     "image": "Du smiling happily while holding a game controller",
-     "who": [
-      "du"
-     ],
-     "place": "balcony",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "lange Geduld"
-     ],
-     "overlay": null,
-     "see": "Du blickst hoffnungsvoll in die Ferne und wartest geduldig auf das Erscheinen.",
-     "backdrop": {
-      "sky": "sunset",
-      "ground": "road",
-      "elements": [
-       "city"
-      ]
-     },
-     "time": "sunset",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "heart",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "trailer",
-   "passant"
-  ],
-  "title": "Warum das Warten auf GTA 6 so extrem ist",
-  "created": 1796224786.5401652
- },
  "2026-12-03 13:00": {
   "category": "comedy",
   "topic": "Eine völlig eskalierende Busfahrt mit nervigen Mitmenschen",
@@ -2666,5 +2035,685 @@
   ],
   "title": "Siebzig Jahre im Gletscher eingefroren",
   "created": 1796311443.160596
+ },
+ "2026-12-04 13:00": {
+  "category": "grusel",
+  "topic": "Vier unheimliche Regeln für das Überleben im verlassenen Nachbarhaus, die du nachts niemals brechen darfst",
+  "trend": null,
+  "script": {
+   "title": "Vier unheimliche Regeln für das verlassene Nachbarhaus",
+   "description": "Betritt niemals das verlassene Haus am Ende der Straße\nHier sind vier Regeln, die du nachts unbedingt befolgen musst\nGehst du rein oder bleibst du draußen?",
+   "hashtags": [
+    "#shorts",
+    "#grusel",
+    "#horror",
+    "#creepypasta",
+    "#geisterhaus",
+    "#foryou",
+    "#viral",
+    "#creepy"
+   ],
+   "tags": [
+    "verlassenes haus",
+    "gruselgeschichte",
+    "horror regeln",
+    "gruselig",
+    "nachbarhaus"
+   ],
+   "thumbnail": {
+    "place": "hallway",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "scared",
+    "props": [
+     "door"
+    ],
+    "weather": "dark",
+    "image": "Close-up of a terrified person holding a flashlight inside a dark creepy room, dramatic lighting, empty space in upper third",
+    "text": "NIEMALS REINGEHEN"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hat": "",
+     "hair": "kurz",
+     "hair_color": "schwarz",
+     "gender": "m",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Das verlassene Haus am Ende der Straße birgt vier tödliche Geheimnisse.",
+     "image": "A dark spooky abandoned house at night under a full moon, wide shot",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "vier",
+      "tödliche",
+      "Geheimnisse"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "VIER REGELN"
+     },
+     "see": "Das verlassene Haus am Ende der Straße steht im Dunkeln.",
+     "backdrop": {
+      "sky": "night",
+      "ground": "road",
+      "elements": [
+       "houses"
+      ]
+     },
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "house"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wer nachts die Tür öffnet, bricht die erste und wichtigste Regel.",
+     "image": "A hand slowly opening a creaky old wooden door in the dark",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "pan_left",
+     "sfx": "creak",
+     "highlight": [
+      "erste",
+      "wichtigste",
+      "Regel"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "REGEL #1",
+      "text": "Tür geschlossen lassen"
+     },
+     "see": "Du öffnest nachts die Haustür des verlassenen Hauses.",
+     "time": "night",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zweitens darfst du niemals das Licht einer Taschenlampe einschalten.",
+     "image": "A person standing in pitch black darkness holding a flashlight that flickers",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "tick",
+     "highlight": [
+      "niemals",
+      "Licht",
+      "einschalten"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "REGEL #2",
+      "text": "Kein Licht"
+     },
+     "see": "Du schaltest im dunklen Flur eine Taschenlampe ein.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "hold",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "flashlight"
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, Licht schützt dich? Falsch, denn im Dunkeln lauert etwas auf den Schein.",
+     "image": "Shadowy figures moving silently in the dark corners of a room",
+     "who": [],
+     "place": "hallway",
+     "camera": "slow_zoom",
+     "sfx": "none",
+     "highlight": [
+      "im Dunkeln",
+      "lauert",
+      "etwas"
+     ],
+     "overlay": null,
+     "see": "Im Dunkeln lauert etwas auf den Lichtschein der Taschenlampe.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "flashlight"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Drittens führt jedes Flüstern im Flur direkt in die Falle.",
+     "image": "Close up of a mouth whispering with a finger over lips",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Flüstern",
+      "direkt",
+      "Falle"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "REGEL #3",
+      "text": "Absolut stumm bleiben"
+     },
+     "see": "Du flüsterst leise im dunklen Flur.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Wände hören mit und plappern jedes Wort sofort nach.",
+     "image": "Wallpaper peeling off to reveal dozens of painted eyes watching",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Wände",
+      "hören",
+      "nach"
+     ],
+     "overlay": null,
+     "see": "Die Wände im Flur hören zu und plappern nach.",
+     "time": "night",
+     "props": [
+      "house"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Viertens darfst du niemals vor Sonnenaufgang nach hinten schauen.",
+     "image": "A frightened person walking forward while something lurks right behind them",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "niemals",
+      "nach hinten",
+      "schauen"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "REGEL #4",
+      "text": "Nicht umdrehen"
+     },
+     "see": "Du schaust im Flur nach hinten.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Egal wie nah die kalten Schritte hinter dir im Flur klingen.",
+     "image": "Footsteps leaving muddy prints on the wooden floor by themselves",
+     "who": [],
+     "place": "hallway",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "kalten",
+      "Schritte",
+      "im Flur"
+     ],
+     "overlay": null,
+     "see": "Kalte Schritte nähern sich hinter dir im Flur.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wer auch nur eine dieser vier Regeln jemals bricht.",
+     "image": "A hand hesitating over a glowing red door handle",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "vier",
+      "Regeln",
+      "bricht"
+     ],
+     "overlay": null,
+     "see": "Du brichst eine der vier Regeln.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wird Teil des Hauses und zieht niemals wieder aus.",
+     "image": "Silhouettes trapped behind glass windows fading into the dark",
+     "who": [],
+     "place": "hallway",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Teil",
+      "des Hauses",
+      "nie wieder"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FÜR IMMER",
+      "color": "red"
+     },
+     "see": "Du wirst Teil des verlassenen Hauses.",
+     "time": "night",
+     "props": [
+      "house"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dunkle Schatten bewegen sich plötzlich in jeder Ecke.",
+     "image": "Dark shadowy shapes stretching across the walls towards the center",
+     "who": [],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Dunkle",
+      "Schatten",
+      "jeder Ecke"
+     ],
+     "overlay": null,
+     "see": "Dunkle Schatten bewegen sich in jeder Ecke.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein kalter Windstoß bläst die Kerze sofort aus.",
+     "image": "A single candle flame being snuffed out by an invisible gust",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "kalter",
+      "Windstoß",
+      "Kerze aus"
+     ],
+     "overlay": null,
+     "see": "Ein kalter Windstoß bläst die Kerze aus.",
+     "time": "night",
+     "weather": "wind",
+     "props": [
+      "candle"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Niemand weiß genau, was damals in diesen Räumen geschah.",
+     "image": "An old dusty portrait hanging crooked on a blood-red wall",
+     "who": [],
+     "place": "hallway",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Niemand",
+      "weiß",
+      "damals"
+     ],
+     "overlay": null,
+     "see": "Niemand weiß, was in diesen Räumen geschah.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Außer den Gestalten, die jetzt laut in der Finsternis kichern.",
+     "image": "Glowing white eyes appearing in the pitch black hallway",
+     "who": [],
+     "place": "hallway",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Gestalten",
+      "Finsternis",
+      "kichern"
+     ],
+     "overlay": null,
+     "see": "Gestalten kichern laut in der Finsternis.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deine Hand zittert beim Greifen nach der eisernen Türklinke.",
+     "image": "Close up of a trembling hand reaching for a rusty doorknob",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Hand",
+      "zittert",
+      "Türklinke"
+     ],
+     "overlay": null,
+     "see": "Deine Hand zittert beim Greifen nach der Türklinke.",
+     "time": "night",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Plötzlich packt dich eine eiskalte Hand von hinten.",
+     "image": "An invisible hand grabbing a frightened person by the shoulder",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "packt dich",
+      "eiskalte Hand",
+      "von hinten"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEFANGEN",
+      "color": "red"
+     },
+     "see": "Eine eiskalte Hand packt dich von hinten.",
+     "time": "night",
+     "weather": "cold",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du hast soeben die vierte und letzte Regel gebrochen.",
+     "image": "Eyes wide open in pure terror staring directly ahead",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "vierte",
+      "letzte Regel",
+      "gebrochen"
+     ],
+     "overlay": null,
+     "see": "Du hast die letzte Regel gebrochen.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und jetzt hörst du leise Schritte hinter dir im Flur.",
+     "image": "Long dark shadows creeping closer across the wooden floor",
+     "who": [],
+     "place": "hallway",
+     "camera": "slow_zoom",
+     "sfx": "none",
+     "highlight": [
+      "leise",
+      "Schritte",
+      "hinter dir"
+     ],
+     "overlay": null,
+     "see": "Leise Schritte sind hinter dir im Flur zu hören.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "NACHT · 3:00 UHR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Vier unheimliche Regeln für das verlassene Nachbarhaus",
+  "created": 1796322128.6180444
  }
 }
