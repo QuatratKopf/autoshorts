@@ -11428,5 +11428,53 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7715116327685475617?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 287,
+  "category": "whatif",
+  "topic": "Was wäre, wenn du für 70 Jahre in einem Gletscher eingefroren wärst?",
+  "status": "review",
+  "created": 1796321428.6460843,
+  "trend": {
+   "title": "glacier",
+   "source": "Google Trends"
+  },
+  "title": "Siebzig Jahre im Gletscher eingefroren",
+  "description": "Was passiert mit deinem Körper im ewigen Eis?\nEin Gletscher gibt nach Jahrzehnten ein Geheimnis frei.\nWürdest du nach dem Auftauen noch eine Chance haben?",
+  "hashtags": [
+   "#shorts",
+   "#gletscher",
+   "#wissenschaft",
+   "#fakten",
+   "#schweiz",
+   "#experiment",
+   "#fyp"
+  ],
+  "tags": [
+   "gletscher",
+   "einfrieren",
+   "schweiz",
+   "alpen",
+   "wissenschaft",
+   "körper",
+   "physik",
+   "biologie",
+   "mumie",
+   "schweizer alpen"
+  ],
+  "thumb_text": "70 JAHRE IM EIS",
+  "missing": null,
+  "cover_ms": 80130,
+  "duration": 80.0,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-03 21:00",
+  "review_at": 1796321921.5353205
  }
 ]
