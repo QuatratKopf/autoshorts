@@ -11377,5 +11377,46 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Bei der Prüfung verworfen: Prüfung: Streamer an der Kinokasse, Streamer schläft im Bett statt vor der Kamera zu sitzen, Geldstapel sechs Sekunden allein"
+ },
+ {
+  "id": 286,
+  "category": "vergleich",
+  "topic": "Streamer gegen Kinobetreiber: Wer verdient wirklich mehr?",
+  "status": "rendered",
+  "created": 1796314814.9806516,
+  "title": "Streamer gegen Kino: Wer verdient wirklich mehr?",
+  "description": "Streamer gegen Kinobetreiber im knallharten Einkommens-Duell!\nWer holt am Monatsende mehr raus und wer geht pleite?\nZu wem würdest du gehen? Schreib's in die Kommentare.",
+  "hashtags": [
+   "#shorts",
+   "#streaming",
+   "#kino",
+   "#vergleich",
+   "#geld",
+   "#business",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "streamer",
+   "kino",
+   "geld verdienen",
+   "twitch",
+   "popcorn",
+   "einkommen",
+   "vergleich",
+   "kinobetreiber"
+  ],
+  "thumb_text": "WER VERDIENT MEHR",
+  "missing": null,
+  "cover_ms": 86036,
+  "duration": 85.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
