@@ -1612,7 +1612,7 @@ def direct(scenes, times, topic="", style="", look=""):
             sc["weather"] = ""                            # Dunkelheit nur, wenn der Satz davon spricht – sonst erkennt man das Bild nicht
         acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
         for a_sl in acts:                                 # „Er sitzt oft acht Stunden am Stück vor der Kamera“: die Figur lag schlafend im Bett (Prüfung 3.12.2026, Video 285)
-            if str(a_sl.get("action") or "") == "sleep" and not a_sl.get("kind") and not _re0.search(SLEEP_OK_RE, low0):
+            if str(a_sl.get("action") or "") == "sleep" and not a_sl.get("kind") and _re0.search(AWAKE_SIT_RE, low0) and not _re0.search(SLEEP_OK_RE, low0):
                 a_sl["action"] = "sit" if _re0.search(r"\bsitz|\bsaß", low0) else "idle"
                 if places.resolve(sc.get("place")) == "bedroom" and not isinstance(sc.get("backdrop"), dict):
                     sc["place"] = "livingroom"
@@ -5445,6 +5445,7 @@ BG_EAT_RE = (r"\bfrisst|\bfressen|verspeis|verschling|\bsnack|mahlzeit|frühstü
              r"weiterfr|\bbeute\b|\bjagt\b|\bjagen\b|erbeutet|schmeck")
 BG_BITE_RE = r"gebissen|\bbiss\b|schlangenbiss|beißt (?:\w+ ){0,3}zu\b|zubeiß|zuschnapp|giftzähne|giftzahn|\bzubiss"
 BG_OUT_RE = r"ohnmächtig|ohnmacht|bricht (?:\w+ ){0,6}zusammen|zusammenbr|kippt (?:\w+ ){0,3}um\b|bewusstlos|fällt (?:\w+ ){0,3}um\b|regungslos|wie tot|\bkoma\b|gelähmt"
+AWAKE_SIT_RE = r"\bsitzt\b|\bsitzen\b|\bsaß\b|vor der kamera|am rechner|am computer|am schreibtisch|\barbeitet\b|\bstreamt\b"   # nur dann: der Satz sagt ausdrücklich, dass die Figur wach sitzt oder arbeitet
 SLEEP_OK_RE = r"schl[aä]f|schlief|nickerchen|\bdös|schlummer|\bbett|müde|träum|schnarch|gähn|nachts|\bnacht\b|aufwach|wach\b|wecker|erschöpf|ausruh|\bruh|\bliegt|\blag\b|pause|ohnmächt|bewusstlos|umkipp|umgekippt|narkose|koma|\btot\b|stirbt|starb"
 BG_SLEEP_RE = r"schläft|schlaf\b|schlafen|verschl[aä]f|nickerchen|\bdöst|ausgeschlafen|\bschlummer"
 BG_WAKE_RE = r"steht (?:\w+ ){0,4}auf\b|wacht (?:\w+ ){0,3}auf\b|erwacht|aufwach|rappelt|schüttelt sich|wieder (?:auf den beinen|fit|wach)"

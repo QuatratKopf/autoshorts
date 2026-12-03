@@ -1382,7 +1382,7 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   Stunden vor der Kamera“ schlafend im Bett, im Hook nur der Kinobetreiber, sechs Sekunden nur ein Geldstapel.
 - Behoben: `writer.duel_roles(scenes, cast)` – bei genau zwei besetzten Rollen ohne `du` gilt die im Satz genannte Rolle, sonst die zuletzt genannte; nennt der erste Satz
   (oder ein Satz mit „gegen“) beide, stehen beide im Bild. `main.make` ruft es vor UND nach `stage.direct` auf (die Füll-Regeln der Regie setzen sonst `main_id`, also die
-  erste Rolle, in Szenen des Gegners). `direct`: `sleep` ohne Schlaf-Wort im Satz (`SLEEP_OK_RE`) wird `sit`/`idle`, das Schlafzimmer zum Wohnzimmer. Einzelbild eines
+  erste Rolle, in Szenen des Gegners). `direct`: `sleep` wird `sit`/`idle`, wenn der Satz ausdrücklich vom Sitzen oder Arbeiten spricht (`AWAKE_SIT_RE`) und kein Schlaf-Wort enthält (`SLEEP_OK_RE`), das Schlafzimmer zum Wohnzimmer. Einzelbild eines
   Gegenstands (`insert`) nur bei Szenen bis fünf Sekunden. Selbsttest: `_duell284`.
 - Video 286 (2. Neubau, veröffentlicht): dasselbe Drehbuch über `plan:2026-12-03 18:00`. Der Plan wurde aus `docs/data/scripts/285.json` (Szenen nach der Regie), Titel/Beschreibung
   aus `videos.json` und einer festen Besetzung zusammengesetzt – das geht, die Regie verträgt ihren eigenen Bildplan ein zweites Mal. Lokal nachstellen: vorher
