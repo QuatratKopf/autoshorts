@@ -1,512 +1,4 @@
 {
- "2026-12-02 13:00": {
-  "category": "tiere",
-  "topic": "Der allerletzte Tag der Mammuts auf Erden",
-  "trend": null,
-  "script": {
-   "title": "Der allerletzte Tag der Mammuts auf Erden",
-   "description": "Was ging im Kopf des allerletzten Mammuts vor?\nWir begleiten das riesige Tier durch seine letzten Stunden in eisiger Kälte.\nHättest du gedacht, dass sie länger lebten als die Pyramiden?",
-   "hashtags": [
-    "#shorts",
-    "#mammut",
-    "#tiere",
-    "#geschichte",
-    "#urzeit",
-    "#wissen",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "Mammut",
-    "urzeit",
-    "tiere",
-    "eiszeit",
-    "fakten",
-    "geschichte",
-    "archäologie",
-    "aussterben"
-   ],
-   "thumbnail": {
-    "place": "snow",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "sad",
-    "props": [
-     "skulls"
-    ],
-    "weather": "cold",
-    "image": "Close-up of a mammoth eye looking sad in a snowy landscape, dramatic lighting, empty space in the upper third for text",
-    "text": "DER LETZTE TAG"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "mammut": {
-     "kind": "dino"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Vor viertausend Jahren stirbt das allerletzte Mammut.",
-     "image": "A lonely mammoth standing in a vast snowy arctic landscape",
-     "who": [],
-     "place": "snow",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "viertausend Jahren",
-      "allerletzte"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "VOR 4000 JAHREN"
-     },
-     "see": "Ein einzelnes Mammut steht mutterseelenallein in der weiten Schneelandschaft.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Kein Raubtier lauert mehr im Schnee, nur die absolute Stille umzingelt die Herde.",
-     "image": "A mammoth walking slowly through deep snow under a gray sky",
-     "who": [],
-     "place": "snow",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "absolute Stille"
-     ],
-     "overlay": null,
-     "see": "Die absolute Stille liegt über der eisigen Herde im Schnee.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Einst wanderten Millionen dieser Riesen durch Europa, Asien und Amerika.",
-     "image": "Multiple woolly mammoths walking across a vast tundra",
-     "who": [],
-     "place": "fields",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Millionen"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "EINST",
-      "value": 5,
-      "unit": "MIO. TIERE"
-     },
-     "see": "Eine riesige Mammutherde wandert durch die antike Steppe.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch das Klima erwärmte sich und der Mensch machte Jagd auf sie.",
-     "image": "Mammoth looking at melting ice and rising water streams",
-     "who": [],
-     "place": "fields",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Klima",
-      "Jagd"
-     ],
-     "overlay": null,
-     "see": "Das Klima erwärmt sich und der Boden taut auf.",
-     "time": "day",
-     "weather": "heat",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nur eine Handvoll Tiere rettete sich auf die abgelegene Wrangelinsel.",
-     "image": "A small group of mammoths on a rocky arctic island surrounded by sea",
-     "who": [],
-     "place": "snow",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Wrangelinsel"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "WRANGELINSEL"
-     },
-     "see": "Eine Handvoll Mammuts rettet sich auf eine karge Insel.",
-     "time": "day",
-     "weather": "wind",
-     "props": [],
-     "actors": [],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Hier lebten sie ungestört weiter, während in Ägypten längst die Pyramiden standen.",
-     "image": "Mammoth grazing peacefully while ancient stone blocks lie in the distance",
-     "who": [],
-     "place": "desert",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Pyramiden"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "GLEICHE ZEIT"
-     },
-     "see": "Mammuts leben auf der Insel, während im Hintergrund Pyramiden stehen.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber Inzucht und Genfehler machten den Körpern langsam schwer zu schaffen.",
-     "image": "Mammoth shivering slightly in the cold wind",
-     "who": [],
-     "place": "snow",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Genfehler"
-     ],
-     "overlay": null,
-     "see": "Ein Mammut steht müde im Schnee und leidet unter den Genfehlern.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [],
-     "shot": "close",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ihre Knochen wurden brüchig und das Fell verlor den natürlichen Glanz.",
-     "image": "Close up of rough mammoth fur and dusty tusk",
-     "who": [],
-     "place": "snow",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "brüchig"
-     ],
-     "overlay": null,
-     "see": "Brüchige Knochen und verfilztes Fell eines Mammuts im Eis.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [],
-     "shot": "insert",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "An diesem letzten Tag atmet der alte Bulle schwer gegen den Sturm.",
-     "image": "Mammoth breathing out a large cloud of steam in freezing wind",
-     "who": [],
-     "place": "snow",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "letzten Tag"
-     ],
-     "overlay": {
-      "type": "thermo",
-      "value": -35
-     },
-     "see": "Der alte Mammutbulle atmet schwer gegen den heftigen Schneesturm.",
-     "time": "day",
-     "weather": "storm",
-     "props": [
-      "snow"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sechs Tonnen Muskeln und schwerer Knochen spüren jede Bewegung in den Gelenken.",
-     "image": "Mammoth slowly lifting a massive snow-covered foot",
-     "who": [],
-     "place": "snow",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Sechs Tonnen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "6 TONNEN"
-     },
-     "see": "Der schwere Körper des Mammuts kämpft mit den Gelenken im Schnee.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die riesigen Stoßzähne schleifen fast über den gefrorenen Boden.",
-     "image": "Close up of long curved tusks touching the icy ground",
-     "who": [],
-     "place": "snow",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Stoßzähne"
-     ],
-     "overlay": null,
-     "see": "Die riesigen Stoßzähne des Mammuts schleifen über den gefrorenen Boden.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [],
-     "shot": "insert",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Er sucht Moos, doch was frisst er, wenn alles unter Eis begraben ist?",
-     "image": "Mammoth sniffing the frozen snow with its trunk",
-     "who": [],
-     "place": "snow",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "unter Eis"
-     ],
-     "overlay": null,
-     "see": "Das Mammut sucht nach Nahrung unter der dicken Eisschicht.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Trinkwasser gibt es nur als harten Klumpen aus gefrorenem Schnee.",
-     "image": "Mammoth biting into solid ice blocks",
-     "who": [],
-     "place": "snow",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Trinkwasser"
-     ],
-     "overlay": null,
-     "see": "Gefrorener Schnee und Eis als einzige Wasserquelle in der Tundra.",
-     "time": "day",
-     "weather": "cold",
-     "props": [
-      "ice"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Um ihn herum steht niemand mehr, denn die letzten Artgenossen starben zuvor.",
-     "image": "Empty snowy hills stretching out into the cold horizon",
-     "who": [],
-     "place": "snow",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "niemand mehr"
-     ],
-     "overlay": null,
-     "see": "Der letzte Bulle steht ganz allein in der weiten Eislandschaft.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Kein Trompeten schallt mehr über die weite tundraartige Ebene.",
-     "image": "Wind blowing snow across the empty landscape",
-     "who": [],
-     "place": "snow",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Trompeten"
-     ],
-     "overlay": null,
-     "see": "Absolutes Schweigen herrscht über der weiten tundraartigen Ebene.",
-     "time": "day",
-     "weather": "wind",
-     "props": [],
-     "actors": [],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Kräfte schwinden mit jeder Minute und die Schritte werden langsamer.",
-     "image": "Mammoth lowering its heavy head toward the ground",
-     "who": [],
-     "place": "snow",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Kräfte schwinden"
-     ],
-     "overlay": {
-      "type": "bar",
-      "label": "ENERGIE",
-      "value": 5
-     },
-     "see": "Die Schritte des alten Mammuts werden immer langsamer im Schnee.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Schließlich sinkt das mächtige Tier leise in den weichen Schnee.",
-     "image": "Mammoth lying down peacefully on the snowy ground",
-     "who": [],
-     "place": "snow",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "sinkt"
-     ],
-     "overlay": null,
-     "see": "Das mächtige Tier sinkt leise in den weichen Schnee und schläft ein.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mit diesem letzten Atemzug schließt sich das Kapitel der Riesen für immer.",
-     "image": "Snow drifting slowly over the resting mammoth form",
-     "who": [],
-     "place": "snow",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "für immer"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ÄRA ENDET"
-     },
-     "see": "Eine friedliche Schneelandschaft bleibt zurück; das Kapitel der Riesen endet.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "mammut",
-   "pyramide",
-   "stoßzahn",
-   "knochen"
-  ],
-  "title": "Der allerletzte Tag der Mammuts auf Erden",
-  "created": 1796149196.4652054
- },
  "2026-12-02 18:00": {
   "category": "nachricht",
   "topic": "Eine unbekannte Nummer sendet dir einen Countdown und zwingt dich, eine geheime Falltür unter dem Teppich deines eigenen Kellers zu suchen – mit der Warnung, dass dich deine eigene Katze beobachtet.",
@@ -2641,5 +2133,754 @@
   ],
   "title": "Die Kunst, im Bus komplett durchzudrehen",
   "created": 1796235571.0961998
+ },
+ "2026-12-03 18:00": {
+  "category": "vergleich",
+  "topic": "Streaming-Influencer gegen Kino-Betreiber: Wer verdient wirklich mehr?",
+  "trend": null,
+  "script": {
+   "title": "Streaming-Influencer gegen Kino-Betreiber: Wer verdient mehr?",
+   "description": "Streaming-Star oder Kinobesitzer?\nHier siehst du die monatlichen Einnahmen und die harten Kosten im direkten Duell.\nZu wem würdest du gehen?",
+   "hashtags": [
+    "#shorts",
+    "#streaming",
+    "#kino",
+    "#influencer",
+    "#geld",
+    "#vergleich",
+    "#business",
+    "#fyp"
+   ],
+   "tags": [
+    "streaming influencer",
+    "kino betrieb",
+    "einnahmen vergleich",
+    "wer verdient mehr",
+    "kinobesitzer",
+    "influencer geld",
+    "youtube geld"
+   ],
+   "thumbnail": {
+    "place": "office",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "money"
+    ],
+    "weather": "",
+    "image": "Close up of a shocked cinema owner and a smiling streamer with a ring light, split screen, high contrast, bold expression, empty space in the upper third",
+    "text": "WER VERDIENT MEHR"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "streamer": {
+     "shirt": "rot",
+     "hair": "curly",
+     "hair_color": "schwarz",
+     "gender": "m"
+    },
+    "kinochef": {
+     "shirt": "blau",
+     "hair": "bob",
+     "hair_color": "grau",
+     "gender": "m"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Wer verdient im harten Mediengeschäft wirklich mehr?",
+     "image": "English: Streamer with headset and cinema owner in uniform standing side by side looking at camera",
+     "who": [
+      "streamer",
+      "kinochef"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Streamer",
+      "Kino"
+     ],
+     "overlay": null,
+     "see": "Wer verdient im harten Mediengeschäft wirklich mehr?",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am Ende entscheidet eine einzige überraschende Einnahmequelle.",
+     "image": "English: Streamer sitting at desk pointing at computer screen with glowing numbers",
+     "who": [
+      "streamer"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "fünf Euro"
+     ],
+     "overlay": {
+      "type": "round",
+      "kicker": "RUNDE 1",
+      "text": "EINNAHMEN"
+     },
+     "see": "Am Ende entscheidet eine einzige überraschende Einnahmequelle.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zehntausend Abos bringen brutto fünfzigtausend Euro Umsatz im Monat.",
+     "image": "English: Streamer typing rapidly on keyboard with counter graphic showing rising numbers",
+     "who": [
+      "streamer"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "fünfzigtausend Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "MONATS-UMSATZ",
+      "value": 50000,
+      "unit": "EUROPÄISCHE WÄHRUNG"
+     },
+     "see": "Zehntausend Abos bringen brutto fünfzigtausend Euro Umsatz im Monat.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach Steuern und Plattform-Gebühren bleiben davon grob geschätzt dreißigtausend Euro Gewinn.",
+     "image": "English: Streamer holding stack of digital cash smiling proudly",
+     "who": [
+      "streamer"
+     ],
+     "place": "office",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "dreißigtausend Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NETTO GEWINN"
+     },
+     "see": "Nach Steuern und Plattform-Gebühren bleiben davon grob geschätzt dreißigtausend Euro Gewinn.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Kinobetreiber nimmt pro Ticket im Schnitt zehn Euro ein.",
+     "image": "English: Cinema owner standing behind ticket counter holding movie tickets",
+     "who": [
+      "kinochef"
+     ],
+     "place": "supermarket",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "zehn Euro"
+     ],
+     "overlay": {
+      "type": "round",
+      "kicker": "RUNDE 2",
+      "text": "KINO"
+     },
+     "see": "Der Kinobetreiber nimmt pro Ticket im Schnitt zehn Euro ein.",
+     "time": "day",
+     "props": [
+      "kasse"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "shirt": "blau",
+       "hair": "bob",
+       "hair_color": "grau",
+       "gender": "m",
+       "action": "point",
+       "emotion": "happy",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Bei zehntausend verkauften Karten im Monat sind das hunderttausend Euro Umsatz.",
+     "image": "English: Cinema owner pointing at large ledger book on wooden counter",
+     "who": [
+      "kinochef"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "hunderttausend Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "KINOKASSEN",
+      "value": 100000,
+      "unit": "EURO"
+     },
+     "see": "Bei zehntausend verkauften Karten im Monat sind das hunderttausend Euro Umsatz.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber der Verleih, Strom und riesige Mieten fressen fast alles auf.",
+     "image": "English: Cinema owner looking worried at huge stack of bills on desk",
+     "who": [
+      "kinochef"
+     ],
+     "place": "office",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Mieten"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "FIXKOSTEN"
+     },
+     "see": "Aber der Verleih, Strom und riesige Mieten fressen fast alles auf.",
+     "time": "day",
+     "props": [
+      "house"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "shirt": "blau",
+       "hair": "bob",
+       "hair_color": "grau",
+       "gender": "m",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am Ende bleiben dem Kino oft nur zehntausend Euro monatlich übrig.",
+     "image": "English: Cinema owner holding single small coin looking sad",
+     "who": [
+      "kinochef"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zehntausend Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "GEWINN"
+     },
+     "see": "Am Ende bleiben dem Kino oft nur zehntausend Euro monatlich übrig.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das Zwischenstand-Duell zeigt einen klaren Vorsprung für den digitalen Creator.",
+     "image": "English: Split screen graphic comparing both earnings clearly",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Vorsprung"
+     ],
+     "overlay": {
+      "type": "score",
+      "left": "STREAM",
+      "right": "KINO",
+      "value": "2:0",
+      "kicker": "ZWISCHENSTAND"
+     },
+     "see": "Das Zwischenstand-Duell zeigt einen klaren Vorsprung für den digitalen Creator.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Streamer arbeitet im Homeoffice und hat fast null Fixkosten.",
+     "image": "English: Streamer relaxing in office chair drinking from coffee cup",
+     "who": [
+      "streamer"
+     ],
+     "place": "livingroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "null Fixkosten"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "HOME OFFICE"
+     },
+     "see": "Der Streamer arbeitet im Homeoffice und hat fast null Fixkosten.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Seine einzige echte Sorge ist der Algorithmus, der jederzeit abstürzen kann.",
+     "image": "English: Streamer staring at monitor with shocked expression as red warning flashes",
+     "who": [
+      "streamer"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Algorithmus"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "GEFAHR"
+     },
+     "see": "Seine einzige echte Sorge ist der Algorithmus, der jederzeit abstürzen kann.",
+     "time": "night",
+     "props": [
+      "display"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Kinobetreiber kämpft täglich mit riesigen Projektoren und teurem Popcorn.",
+     "image": "English: Cinema owner checking massive digital projector in dark projection room",
+     "who": [
+      "kinochef"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Projektoren"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "TECHNIK"
+     },
+     "see": "Der Kinobetreiber kämpft täglich mit riesigen Projektoren und teurem Popcorn.",
+     "time": "day",
+     "props": [
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "shirt": "blau",
+       "hair": "bob",
+       "hair_color": "grau",
+       "gender": "m",
+       "action": "talk",
+       "emotion": "worried",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein kaputter Beamer kostet mal eben zehntausend Euro Reparatur.",
+     "image": "English: Cinema owner pointing at broken screen with repair bill in hand",
+     "who": [
+      "kinochef"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "zehntausend Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "SCHADEN"
+     },
+     "see": "Ein kaputter Beamer kostet mal eben zehntausend Euro Reparatur.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Zeitaufwand ist beim Kino rund um die Uhr, sieben Tage die Woche.",
+     "image": "English: Cinema owner looking exhausted at wall clock showing midnight",
+     "who": [
+      "kinochef"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "sieben Tage"
+     ],
+     "overlay": {
+      "type": "timer",
+      "value": "24:00:00",
+      "kicker": "ARBEITSZEIT"
+     },
+     "see": "Der Zeitaufwand ist beim Kino rund um die Uhr, sieben Tage die Woche.",
+     "time": "night",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "tired",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Streamer streamt nur vier Stunden am Tag und macht danach Urlaub.",
+     "image": "English: Streamer closing laptop and walking away smiling happily",
+     "who": [
+      "streamer"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "vier Stunden"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "FREIZEIT"
+     },
+     "see": "Der Streamer streamt nur vier Stunden am Tag und macht danach Urlaub.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "dance",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Haken beim Influencer, ein Bann zerstört die gesamte Existenz in Sekunden.",
+     "image": "English: Streamer staring at big red banned sign on monitor screen",
+     "who": [
+      "streamer"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Bann"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "DER HAKEN"
+     },
+     "see": "Der Haken beim Influencer, ein Bann zerstört die gesamte Existenz in Sekunden.",
+     "time": "night",
+     "weather": "storm",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das Kino bleibt trotz allem ein echtes Gebäude mit bleibendem Wert.",
+     "image": "English: Cinema owner standing proudly in front of glowing neon cinema sign",
+     "who": [
+      "kinochef"
+     ],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "bleibendem Wert"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "BESTAND"
+     },
+     "see": "Das Kino bleibt trotz allem ein echtes Gebäude mit bleibendem Wert.",
+     "time": "day",
+     "props": [
+      "house"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am Ende gewinnt der Streaming-Star klar das finanzielle Duell.",
+     "image": "English: Streamer holding trophy while cinema owner claps politely",
+     "who": [
+      "streamer",
+      "kinochef"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "gewinnt"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEWINNER",
+      "color": "green"
+     },
+     "see": "Am Ende gewinnt der Streaming-Star klar das finanzielle Duell.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wer im Internet clever baut, schlägt jede alte Kinokasse.",
+     "image": "English: Streamer smiling and pointing at glowing subscriber count on screen",
+     "who": [
+      "streamer"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "clever baut"
+     ],
+     "overlay": {
+      "type": "choice",
+      "a": "Zum Streamer",
+      "b": "Ins Kino"
+     },
+     "see": "Wer im Internet clever baut, schlägt jede alte Kinokasse.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "popcorn",
+   "projektor"
+  ],
+  "title": "Streaming-Influencer gegen Kino-Betreiber: Wer verdient mehr?",
+  "created": 1796293652.657411
  }
 }
