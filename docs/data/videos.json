@@ -11297,7 +11297,7 @@
   "id": 284,
   "category": "vergleich",
   "topic": "Streaming-Influencer gegen Kino-Betreiber: Wer verdient wirklich mehr?",
-  "status": "review",
+  "status": "discarded",
   "created": 1796310662.5272026,
   "title": "Streaming-Influencer gegen Kino-Betreiber: Wer verdient mehr?",
   "description": "Streaming-Star oder Kinobesitzer?\nHier siehst du die monatlichen Einnahmen und die harten Kosten im direkten Duell.\nZu wem würdest du gehen?",
@@ -11333,6 +11333,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-03 18:00",
-  "review_at": 1796311118.1213276
+  "review_at": 1796311118.1213276,
+  "error": "Bei der Prüfung verworfen: Prüfung: eine Figur spielt beide Rollen, Europakarte zu Euro-Umsatz, Regen im Büro, versprochene Überraschung fehlt"
  }
 ]
