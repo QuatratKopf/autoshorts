@@ -11174,7 +11174,7 @@
   "id": 281,
   "category": "comedy",
   "topic": "Eine völlig eskalierende Busfahrt mit nervigen Mitmenschen – Ich-Erzählung im Stadtbus, alles spielt im Bus (place transit). Diese Punkte der Reihe nach, je ein kurzer Satz: Ich wollte nur kurz mit dem Bus in die Stadt. Der Sitznachbar atmet lauter als ein startender Jumbojet. Ich setze Kopfhörer auf und drehe die Musik auf. Mein Handy verweigert die Playlist: Keine Lust auf deinen Musikgeschmack. Ein Mann packt seelenruhig eine komplette Salami aus und schneidet sie mit dem Taschenmesser. Der Knoblauchduft zieht durch den ganzen Bus. Der Busfahrer bremst so hart, dass ich nach vorne fliege. Meine Tasche fliegt auf und verteilt exakt vierzig unverpackte Bonbons auf dem Boden. Der Salami-Mann sagt: Die gehören jetzt mir. Eine Oma schnarcht laut auf dem Sitz neben mir. An meiner Haltestelle bleiben die Türen zu. Der Fahrkartenautomat piept nur. Alle Fahrgäste schauen mich an. Ich setze mich hin und schlafe einfach ein. Schlussfrage an die Zuschauer als letzter Satz. Nebenfiguren heißen in actors „mann“ und „oma“; Handy, Bus, Automat und Türen sind keine Figuren. Keine Markennamen. Titelbild-Text: BUS-ESKALATION",
-  "status": "rendered",
+  "status": "discarded",
   "created": 1796296314.0691402,
   "title": "Busfahrt eskaliert komplett",
   "description": "Ich wollte doch nur kurz in die Stadt.\nEine ganz normale Busfahrt wird zum absoluten Albtraum.\nWürdest du aussteigen oder einfach weiterschlafen?",
@@ -11207,6 +11207,7 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "error": "Bei der Prüfung verworfen: Prüfung: Tischchen mit Knoblauch und Bremspedal im Bus, Türrahmen hinter der Bustür, schnarchende Oma hellwach, 8 Sekunden Stille am Schluss"
  }
 ]
