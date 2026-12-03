@@ -1,5 +1,5 @@
 {
- "updated": 1796286470.8424327,
+ "updated": 1796288272.6650245,
  "enough": true,
  "counted": 64,
  "total": 66,
@@ -36,16 +36,16 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 15,
-   "avg_views": 1618,
+   "avg_views": 1617,
    "avg_likes": 44.7,
    "like_rate": 2.77,
-   "avg_score": 2295
+   "avg_score": 2294
   },
   {
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 10,
-   "avg_views": 1565,
+   "avg_views": 1566,
    "avg_likes": 41.9,
    "like_rate": 2.68,
    "avg_score": 2218
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 6,
-   "avg_views": 1302,
+   "avg_views": 1303,
    "avg_likes": 31.3,
-   "like_rate": 2.41,
-   "avg_score": 1789
+   "like_rate": 2.4,
+   "avg_score": 1790
   },
   {
    "slug": "motivation",
@@ -141,8 +141,8 @@
   "nummer",
   "scheibe",
   "jede",
-  "eines",
-  "klassikers"
+  "klassikers",
+  "eines"
  ],
  "top": [
   {
@@ -159,11 +159,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2623,
+   "views": 2622,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3523
+   "score": 3522
   },
   {
    "id": 77,
