@@ -206,6 +206,8 @@ def sanitize(sc):
             for k_g in ("_down", "_grow", "_ground"):      # Riesentiere, von der Regie gesetzt (stage._giant_story)
                 if a.get(k_g) is True:
                     c[k_g] = True
+            if a.get("_doze") is True:
+                c["_doze"] = True                          # im Sitzen eingeschlafen, von der Regie gesetzt (stage._ride_story)
             if a.get("_awake") is True:
                 c["_awake"] = True                         # liegt wach im Bett am Handy, von der Regie gesetzt (stage._speech)
             if a.get("_jog") is True:
@@ -356,7 +358,7 @@ def _prepare(scene, cast):
                        "hold": extras.held_key(a.get("hold")),
                        "action": action, "emotion": str(a.get("emotion") or "").lower(), "emote": a.get("emote") or "", "giant": bool(scene.get("giant")), "small": bool(scene.get("_beside_bed") or a.get("small")), "hero": bool(a.get("hero")), "ksz": float(a["_ksz"]) if isinstance(a.get("_ksz"), (int, float)) and not isinstance(a.get("_ksz"), bool) and 0.2 <= a["_ksz"] <= 4.0 else 0.0, "say": str(a.get("say") or "") if isinstance(a.get("say"), str) else "",
                        "headshot": bool(a.get("_headshot")), "down": bool(a.get("_down")), "grow": bool(a.get("_grow")), "ground": bool(a.get("_ground")),   # Riesentiere (stage._giant_story): liegt auf dem Rücken / wächst im Bild / Flieger steht am Boden
-                       "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind, "incar": float(a["_incar"]) if isinstance(a.get("_incar"), (int, float)) and not kind else None,
+                       "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "doze": bool(a.get("_doze")), "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind, "incar": float(a["_incar"]) if isinstance(a.get("_incar"), (int, float)) and not kind else None,
                        "teeth": TEETH_COLORS.get(str(a.get("teeth") or "").lower())})
     for i, a in enumerate(actors):     # zwei Figuren nie auf derselben Stelle
         for b in actors[:i]:
@@ -1004,6 +1006,9 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
             if a.get("awake") and action == "sleep":          # liegt wach im Bett am Handy (Prüfung 26.11.2026, Video 216): Augen offen, kein „zzz“
                 pose.eyes, pose.squash = "normal", 1.0
                 pose.extra.pop("zzz", None)
+            if a.get("doze") and action == "sit":             # im Sitzen eingeschlafen (Bus, Prüfung 3.12.2026, Video 281): Augen zu, Mund zu, „zzz“ über dem Kopf
+                pose.eyes = "closed"
+                pose.extra["zzz"] = True
             if a.get("teeth"):                                # verfärbte Zähne zeigen: Mund bleibt offen
                 pose.teeth = a["teeth"]
                 pose.mouth = max(pose.mouth, 0.75)
@@ -2927,7 +2932,7 @@ RIDE_SEATMATE_RE = r"sitznachbar|neben mir (?:saß|sitzt)|auf dem (?:sitz|platz)
 
 def _ride_story(scenes, main_id="du"):
     import re as _re
-    salami_id = None
+    salami_id, prev = None, None
     for sc in scenes:
         if not isinstance(sc, dict):
             continue
@@ -2994,6 +2999,36 @@ def _ride_story(scenes, main_id="du"):
             if str(sc.get("shot") or "") == "close":
                 sc["shot"] = ""                               # Großaufnahme der Figur zeigte den Automaten nicht, von dem der Satz spricht
             sc["_no_insert"] = True
+        # Zweiter Durchgang nach dem ersten Neubau (Video 281, verworfen): Knoblauch und ein Bremspedal standen auf einem Tischchen im Bus, der Mann schnitt die Salami
+        # ohne Salami in der Hand, die schnarchende Oma war hellwach, hinter der Bustür stand zusätzlich ein Türrahmen, und im ersten Bild stieg Dampf auf.
+        low_prev = str(prev.get("text") or "").lower() if prev is not None else ""
+        if salami_id and prev is not None and prev.get("_salami") and not _re.search(RIDE_SALAMI_RE, low) \
+                and _re.search(r"taschenmesser|schneid|schnitt|scheibe|\bkaut|\bisst\b|\baß\b|schmatz|beißt", low):
+            if not [a for a in humans if a is not me]:       # der Mann fehlt im Bildplan des Folgesatzes: er bleibt im Bild
+                man = {"id": salami_id, "action": "idle", "emotion": "happy", "emote": "", "pos": "center" if me is None else "right", "speaks": False, "kind": "", "facing": "", "say": "", "hold": ""}
+                acts.append(man)
+                humans.append(man)
+                sc["crowd"] = "" if me is None else sc.get("crowd")
+            for a in humans:
+                if a is not me and not a.get("hold"):
+                    a["hold"] = "salami"                      # „Er schneidet sie mit dem Taschenmesser“: er hält die Salami weiter
+                    sc["_salami"] = True
+        if any(str(a.get("hold") or "") == "salami" for a in acts):
+            sc["_salami"] = True
+        if any(_pkey(q) == "busdoor" for q in props):
+            props = [q for q in props if _pkey(q) == "busdoor" or not _re.search(r"tür|door|rahmen|frame", _pkey(q))]
+        small = [q for q in props if _on_table(_pkey(q)) or _pkey(q) in ("table", "lib_knoblauch", "lib_bremspedal")]
+        if small:                                             # im Bus steht kein Tischchen: Kleines aus der Bibliothek entfällt (den Duft zeigt der Dampf, die Bremsung die Figur)
+            props = [q for q in props if q not in small]
+        if str(sc.get("weather") or "") in ("steam", "smoke", "fog") and not _re.search(r"duft|geruch|gestank|stink|riech|dampf|qualm|rauch|nebel|knoblauch|müff", low):
+            sc["weather"] = ""
+        if _re.search(r"schnarch|eingeschlafen|schl(?:a|ä|ie)f\w*\b[^.!?]{0,20}\bein\b|einzuschlafen|\bdöst|\bschläft\b|nickt\w*\b[^.!?]{0,20}\bein\b", low) and not denied(r"schnarch|schl(?:a|ä|ie)f", low):
+            who_z = [a for a in humans if a is not me] if _re.search(r"\b(?:oma|opa|mann|frau|sitznachbar\w*|fahrgast|typ|kerl|der|die|eine?r?)\b[^.!?]{0,30}(?:schnarch|schläft|döst)", low) else ([me] if me is not None else [])
+            for a in who_z or [a for a in humans if a is not me][:1]:
+                a.update(action="sit", emotion="", emote="", _doze=True, speaks=False, hold="" if str(a.get("hold") or "") != "salami" else a.get("hold"))
+            if who_z and me is not None and me not in who_z and str(me.get("action") or "") == "sit":
+                me.update(action="cower", emotion="worried")   # die Hauptfigur daneben hält sich die Ohren zu statt mitzudösen
+        prev = sc
         sc["props"], sc["actors"] = props, acts
 
 

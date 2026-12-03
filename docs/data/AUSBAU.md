@@ -1352,5 +1352,9 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
 - Neue Requisiten (`extras.py`): `salami` (Salami mit Taschenmesser und Scheiben, auch in der Hand), `ticketbox` (Fahrkartenautomat, Bildschirm blinkt mit rotem Kreuz),
   `busdoor` (geschlossene Bustür mit Türlicht). Sitzen im Bus: blauer Bussitz mit Lehne statt braunem Hocker (`stage._frame`).
 - Selbsttest: `_bus280`.
+- Nachtrag nach dem ersten Neubau (Video 281, verworfen): Im Bus steht kein Tischchen mehr – kleine Bibliotheks-Dinge (Knoblauch, Bremspedal) entfallen dort, Dampf bleibt nur,
+  wenn der Satz von Duft/Geruch/Rauch spricht. Der Mann hält die Salami auch im Folgesatz („Er schneidet sie mit dem Taschenmesser“) und bleibt im Bild. „schnarcht“, „schläft ein“:
+  die Figur sitzt mit geschlossenen Augen und „zzz“ auf dem Bussitz (`_doze`, wird in `sanitize` und `_prepare` durchgereicht) – die Oma war hellwach. Neben `busdoor` entfallen
+  Türrahmen und andere Türen. Selbsttest: `_bus281`.
 - Noch offen: Der „schnarchende Bus“ und das „lebendige Handy“ haben kein eigenes Bild (Figur mit Schreck, Karte „ZZZ…“); Fahrgäste fallen bei der Vollbremsung nicht mit
   (nur die Hauptfigur); die Bustür ist nicht höher als die Figur; atmen/schnarchen des Sitznachbarn sieht man nicht.

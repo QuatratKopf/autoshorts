@@ -1317,6 +1317,28 @@ def main():
         for k_ in ("salami", "ticketbox", "busdoor"):
             assert frame({"place": "transit", "actors": [{"id": "du", "pos": 300}], "props": [{"type": k_}]}).getbbox()
             assert frame({"shot": "insert", "props": [{"type": k_}]}).getbbox()
+    def _bus281():                                               # erster Neubau (Video 281, verworfen): Tischchen im Bus, Salami fehlt beim Schneiden, Oma schnarcht hellwach, Türrahmen hinter der Bustür
+        A = lambda i, act="idle", **kw: {"id": i, "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Meine kurze Busfahrt ist gerade komplett eskaliert.", "place": "transit", "time": "day", "weather": "steam", "props": ["knoblauch"], "actors": [A("du", "cower")]},
+             {"text": "Ein Mann packt seelenruhig eine komplette Salami aus.", "place": "transit", "time": "day", "actors": [A("mann")]},
+             {"text": "Er schneidet sie gemütlich mit einem großen Taschenmesser.", "place": "transit", "time": "day", "actors": [A("mann", "talk")]},
+             {"text": "Der intensive Knoblauchduft zieht sofort durch den ganzen Bus.", "place": "transit", "time": "day", "weather": "steam", "props": ["knoblauch"], "actors": [A("du", "cower")]},
+             {"text": "Eine Oma schnarcht extrem laut auf dem Sitz neben mir.", "place": "transit", "time": "day", "actors": [A("oma", "talk", pos="right"), A("du", "sit", pos="left")]},
+             {"text": "An meiner Haltestelle bleiben die Türen eiskalt geschlossen.", "place": "transit", "time": "day", "props": ["türrahmen", "door"], "actors": [A("du", "point")]},
+             {"text": "Ich setze mich einfach hin und schlafe tief ein.", "place": "transit", "time": "day", "actors": [A("du", "sit")]}]
+        stage.direct(T, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T))], "Eine völlig eskalierende Busfahrt", "comedy")
+        keys = lambda n: [stage._pkey(q) for q in T[n].get("props") or []]      # noqa: E731
+        act = lambda n, i: next((a for a in T[n].get("actors") or [] if a.get("id") == i), {})    # noqa: E731
+        assert not keys(0) and not keys(3) and not T[0].get("weather") and T[3].get("weather") == "steam", ("kein Tischchen mit Knoblauch im Bus; Dampf nur beim Duft", keys(0), keys(3), T[0].get("weather"), T[3].get("weather"))
+        assert act(1, "mann").get("hold") == "salami" and act(2, "mann").get("hold") == "salami", ("die Salami bleibt beim Schneiden in der Hand", T[2].get("actors"))
+        assert act(4, "oma").get("_doze") and act(4, "oma").get("action") == "sit" and not act(4, "du").get("_doze"), ("die Oma schläft im Sitzen", T[4].get("actors"))
+        assert keys(5) == ["busdoor"], ("nur die Bustür", keys(5))
+        assert act(6, "du").get("_doze") and act(6, "du").get("action") == "sit", ("eingeschlafen im Sitzen", T[6].get("actors"))
+        pr_ = stage._prepare(T[6], {"du": {"shirt": "blau"}})[3]
+        assert pr_[0].get("doze"), "Schlaf-Kennzeichen kommt beim Zeichnen an"
+        for sc_ in T:
+            assert frame(sc_, {"du": {"shirt": "blau"}}, 0.6).getbbox()
+    check("Prüfung 3.12. (Video 281): Bus ohne Tischchen, Salami beim Schneiden, Schlafen im Sitzen, nur die Bustür", _bus281)
     check("Prüfung 3.12. (Video 280): Busfahrt – Dinge sind keine Figuren, Salami, Bustür, Automat, Sitz, Gang", _bus280)
 
     def _msg240():                                               # Prüfung 28.11.2026, Video 240 „Unbekannte Nummer schickt Countdown“: Bildschirme zeigen das Gesicht, Router blinkt rot, Nachricht bleibt der Einstieg
