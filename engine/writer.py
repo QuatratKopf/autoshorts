@@ -1388,6 +1388,35 @@ def fix_years(js, topic):
     return js
 
 
+def duel_roles(scenes, cast):
+    """Duell zweier besetzter Rollen („streamer“ gegen „kinochef“, keine Hauptfigur „du“): Die Figur der Szene ist die Rolle, die der Satz nennt –
+    nennt er keine, die zuletzt genannte („Beispielrechnung: Achttausend Besucher …“ nach „Der Kinobetreiber: …“ zeigte den Streamer an der
+    Kinokasse, Prüfung 3.12.2026, Video 285). Nennt der erste Satz beide („Streamer gegen Kinobetreiber“), stehen beide im Bild."""
+    if not isinstance(cast, dict) or any(isinstance(cast.get(k), dict) for k in ("du", "ich", "held", "hero", "main")):
+        return scenes
+    roles = [str(k) for k, v in cast.items() if isinstance(v, dict) and not v.get("kind") and re.fullmatch(r"[a-zäöüß_-]{4,20}", str(k).lower())]
+    if len(roles) != 2:
+        return scenes
+    cur = None
+    for n, sc in enumerate(scenes or []):
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        said = [k for k in roles if re.search(r"(?<![a-zäöüß])" + re.escape(k.lower()[:4]), low)]
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        mine = [a for a in acts if str(a.get("id") or "") in roles]
+        if len(said) == 2 and (n == 0 or re.search(r"\bgegen\b", low)) and len(acts) == 1 and len(mine) == 1 and str(sc.get("shot") or "") in ("", "wide"):
+            other = roles[1 - roles.index(mine[0]["id"])]
+            mine[0]["pos"] = "left"
+            sc["actors"] = acts + [{"id": other, "action": "idle", "emotion": "", "emote": "", "pos": "right"}]
+            continue
+        if len(said) == 1:
+            cur = said[0]
+        if cur and len(said) < 2 and len(acts) == 1 and len(mine) == 1 and mine[0]["id"] != cur:
+            mine[0]["id"] = cur
+    return scenes
+
+
 def role_actors(s, raw_cast, ids_w=()):
     """Duell zweier besetzter Rollen: Steht in "actors" nur die Ersatzfigur „du“, wird daraus die Rolle der Szene (aus "who" oder aus dem Satz)."""
     ids_w = list(ids_w or [])

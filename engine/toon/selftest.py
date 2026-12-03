@@ -1408,6 +1408,28 @@ def main():
         assert stage.places.resolve(T[1].get("place")) == "livingroom", ("das Homeoffice des Streamers liegt nicht im Kino des Gegners", T[1].get("place"))
         for sc_ in T:
             assert frame(sc_, C, 0.6).getbbox()
+        # Video 285 (1. Neubau): Streamer an der Kinokasse, Streamer schläft im Bett zu „sitzt acht Stunden vor der Kamera“, nur einer im Hook
+        V = [{"text": "Streamer gegen Kinobetreiber im ultimativen Einkommensvergleich.", "place": "cinema", "actors": [A("kinochef", "jump")]},
+             {"text": "Der Streamer verdient an Abos.", "place": "livingroom", "actors": [A("streamer", "talk")]},
+             {"text": "Der Kinobetreiber: Eine Kinokarte kostet im Schnitt rund zehn Euro.", "place": "cinema", "actors": [A("streamer", "walk")]},
+             {"text": "Beispielrechnung: Achttausend Besucher im Monat bringen achtzigtausend Euro an der Kasse.", "place": "cinema", "actors": [A("streamer", "walk")]},
+             {"text": "Der Haken beim Streamer: Er sitzt oft acht Stunden am Stück vor der Kamera, auch am Wochenende.", "place": "bedroom", "actors": [A("streamer", "sleep")]},
+             {"text": "Zu wem würdest du gehen?", "place": "livingroom", "actors": [A("streamer", "point", pos="left"), A("kinochef", "point", pos="right")]}]
+        writer.duel_roles(V, C)
+        vid = lambda n: [a["id"] for a in V[n]["actors"]]         # noqa: E731
+        assert sorted(vid(0)) == ["kinochef", "streamer"], ("im Hook stehen beide", vid(0))
+        assert vid(1) == ["streamer"] and vid(2) == ["kinochef"] and vid(3) == ["kinochef"], ("die zuletzt genannte Rolle gilt weiter", vid(1), vid(2), vid(3))
+        assert vid(4) == ["streamer"] and len(vid(5)) == 2, (vid(4), vid(5))
+        N = [{"text": "Tom gegen Mia.", "actors": [A("tom")]}, {"text": "Mia lacht.", "actors": [A("tom")]}]
+        writer.duel_roles(N, {"du": {"shirt": "blau"}, "tom": {"shirt": "rot"}, "mia": {"shirt": "gelb"}})
+        assert [a["id"] for a in N[1]["actors"]] == ["tom"], "mit Hauptfigur „du“ in der Besetzung bleibt alles, wie es ist"
+        stage.direct(V, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(V))], "Streamer gegen Kinobetreiber: Wer verdient wirklich mehr?", "vergleich")
+        assert V[4]["actors"][0].get("action") != "sleep" and stage.places.resolve(V[4].get("place")) != "bedroom", ("wer vor der Kamera sitzt, schläft nicht im Bett", V[4]["actors"], V[4].get("place"))
+        Z = [{"text": "Abends bin ich müde und schlafe sofort ein.", "place": "bedroom", "time": "night", "actors": [A("du", "sleep")]}]
+        stage.direct(Z, [(0, 4.0)], "Mein Tag", "comedy")
+        assert Z[0]["actors"][0].get("action") == "sleep", "wer schläft, schläft weiter"
+        for sc_ in V:
+            assert frame(sc_, C, 0.6).getbbox()
     check("Prüfung 3.12. (Video 284): Duell mit zwei Figuren, Euro ohne Europakarte, kein Regen im Büro", _duell284)
     check("Prüfung 3.12. (Video 282): Bus ohne Glasscheibe, Motor, Stuhl; Salami in der Hand des Mannes", _bus282)
     check("Prüfung 3.12. (Video 281): Bus ohne Tischchen, Salami beim Schneiden, Schlafen im Sitzen, nur die Bustür", _bus281)

@@ -1611,6 +1611,11 @@ def direct(scenes, times, topic="", style="", look=""):
         if sc["weather"] in ("dark", "dunkel", "blackout") and not _re0.search(r"dunkel|finster|nacht|schwarz|\bstrom|licht|blackout|sonne", low0):
             sc["weather"] = ""                            # Dunkelheit nur, wenn der Satz davon spricht – sonst erkennt man das Bild nicht
         acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        for a_sl in acts:                                 # „Er sitzt oft acht Stunden am Stück vor der Kamera“: die Figur lag schlafend im Bett (Prüfung 3.12.2026, Video 285)
+            if str(a_sl.get("action") or "") == "sleep" and not a_sl.get("kind") and not _re0.search(SLEEP_OK_RE, low0):
+                a_sl["action"] = "sit" if _re0.search(r"\bsitz|\bsaß", low0) else "idle"
+                if places.resolve(sc.get("place")) == "bedroom" and not isinstance(sc.get("backdrop"), dict):
+                    sc["place"] = "livingroom"
         place = places.resolve(sc.get("place"))
         if place in ("space", "moon") and not isinstance(sc.get("backdrop"), dict) and not _re0.search(SPACE_RE, low0) \
                 and not _re0.search(SPACE_RE, str(topic or "").lower()):
@@ -2352,7 +2357,7 @@ def direct(scenes, times, topic="", style="", look=""):
         elif lone and fig_prev and not window_scene and not sc.get("shot") and not last and ov_t not in TALL_OV and ov_t != "choice" and rp2 not in MAPS:
             things = [q for q in (sc.get("props") or []) if extras.prop_fit(q.get("type"))
                       and extras.PROP_ALIASES.get(q["type"].lower(), q["type"].lower()) not in DULL]
-            if things and inserts < 4:
+            if things and inserts < 4 and (i >= len(times) or times[i][1] - times[i][0] <= 5.0):   # ein Geldstapel allein trägt keine sechs Sekunden (Prüfung 3.12.2026, Video 285: „Der Streamer verdient an Abos …“)
                 sc["shot"], inserts = "insert", inserts + 1
             elif rp2 in places.OUTDOOR:
                 sc["actors"], sc["shot"] = [], "event"
@@ -5440,6 +5445,7 @@ BG_EAT_RE = (r"\bfrisst|\bfressen|verspeis|verschling|\bsnack|mahlzeit|frühstü
              r"weiterfr|\bbeute\b|\bjagt\b|\bjagen\b|erbeutet|schmeck")
 BG_BITE_RE = r"gebissen|\bbiss\b|schlangenbiss|beißt (?:\w+ ){0,3}zu\b|zubeiß|zuschnapp|giftzähne|giftzahn|\bzubiss"
 BG_OUT_RE = r"ohnmächtig|ohnmacht|bricht (?:\w+ ){0,6}zusammen|zusammenbr|kippt (?:\w+ ){0,3}um\b|bewusstlos|fällt (?:\w+ ){0,3}um\b|regungslos|wie tot|\bkoma\b|gelähmt"
+SLEEP_OK_RE = r"schl[aä]f|schlief|nickerchen|\bdös|schlummer|\bbett|müde|träum|schnarch|gähn|nachts|\bnacht\b|aufwach|wach\b|wecker|erschöpf|ausruh|\bruh|\bliegt|\blag\b|pause|ohnmächt|bewusstlos|umkipp|umgekippt|narkose|koma|\btot\b|stirbt|starb"
 BG_SLEEP_RE = r"schläft|schlaf\b|schlafen|verschl[aä]f|nickerchen|\bdöst|ausgeschlafen|\bschlummer"
 BG_WAKE_RE = r"steht (?:\w+ ){0,4}auf\b|wacht (?:\w+ ){0,3}auf\b|erwacht|aufwach|rappelt|schüttelt sich|wieder (?:auf den beinen|fit|wach)"
 BG_LION_RE = r"\blöwen?\b|löwin|raubkatze|löwenrudel"

@@ -1256,29 +1256,30 @@
  },
  "2026-12-03 18:00": {
   "category": "vergleich",
-  "topic": "Streaming-Influencer gegen Kino-Betreiber: Wer verdient wirklich mehr?",
+  "topic": "Streamer gegen Kinobetreiber: Wer verdient wirklich mehr?",
   "trend": null,
   "script": {
-   "title": "Streaming-Influencer gegen Kino-Betreiber: Wer verdient mehr?",
-   "description": "Streaming-Star oder Kinobesitzer?\nHier siehst du die monatlichen Einnahmen und die harten Kosten im direkten Duell.\nZu wem würdest du gehen?",
+   "title": "Streamer gegen Kino: Wer verdient wirklich mehr?",
+   "description": "Streamer gegen Kinobetreiber im knallharten Einkommens-Duell!\nWer holt am Monatsende mehr raus und wer geht pleite?\nZu wem würdest du gehen? Schreib's in die Kommentare.",
    "hashtags": [
     "#shorts",
     "#streaming",
     "#kino",
-    "#influencer",
-    "#geld",
     "#vergleich",
+    "#geld",
     "#business",
-    "#fyp"
+    "#fyp",
+    "#viral"
    ],
    "tags": [
-    "streaming influencer",
-    "kino betrieb",
-    "einnahmen vergleich",
-    "wer verdient mehr",
-    "kinobesitzer",
-    "influencer geld",
-    "youtube geld"
+    "streamer",
+    "kino",
+    "geld verdienen",
+    "twitch",
+    "popcorn",
+    "einkommen",
+    "vergleich",
+    "kinobetreiber"
    ],
    "thumbnail": {
     "place": "office",
@@ -1287,720 +1288,615 @@
     "action": "shocked",
     "emotion": "shocked",
     "props": [
-     "money"
+     "money",
+     "lib_popcorn"
     ],
     "weather": "",
-    "image": "Close up of a shocked cinema owner and a smiling streamer with a ring light, split screen, high contrast, bold expression, empty space in the upper third",
+    "image": "Streamer with headphones and cinema owner with popcorn, split screen",
     "text": "WER VERDIENT MEHR"
    },
    "wishes": [],
    "toon": true,
+   "hud": "",
+   "countdown": null,
    "cast": {
     "streamer": {
      "shirt": "rot",
      "hair": "curly",
      "hair_color": "schwarz",
+     "hat": "headphones",
+     "hat_color": "rot",
      "gender": "m"
     },
     "kinochef": {
      "shirt": "blau",
-     "hair": "bob",
+     "hair": "",
      "hair_color": "grau",
+     "glasses": true,
      "gender": "m"
     }
    },
    "scenes": [
     {
-     "text": "Wer verdient im harten Mediengeschäft wirklich mehr?",
-     "image": "English: Streamer with headset and cinema owner in uniform standing side by side looking at camera",
-     "who": [
-      "streamer",
-      "kinochef"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Streamer",
-      "Kino"
-     ],
-     "overlay": null,
-     "see": "Wer verdient im harten Mediengeschäft wirklich mehr?",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am Ende entscheidet eine einzige überraschende Einnahmequelle.",
-     "image": "English: Streamer sitting at desk pointing at computer screen with glowing numbers",
-     "who": [
-      "streamer"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "fünf Euro"
-     ],
-     "overlay": {
-      "type": "round",
-      "kicker": "RUNDE 1",
-      "text": "EINNAHMEN"
-     },
-     "see": "Am Ende entscheidet eine einzige überraschende Einnahmequelle.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zehntausend Abos bringen brutto fünfzigtausend Euro Umsatz im Monat.",
-     "image": "English: Streamer typing rapidly on keyboard with counter graphic showing rising numbers",
-     "who": [
-      "streamer"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "fünfzigtausend Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "MONATS-UMSATZ",
-      "value": 50000,
-      "unit": "EUROPÄISCHE WÄHRUNG"
-     },
-     "see": "Zehntausend Abos bringen brutto fünfzigtausend Euro Umsatz im Monat.",
-     "time": "day",
+     "text": "Streamer gegen Kinobetreiber im ultimativen Einkommensvergleich.",
+     "place": "cinema",
      "props": [
       "money"
      ],
      "actors": [
       {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach Steuern und Plattform-Gebühren bleiben davon grob geschätzt dreißigtausend Euro Gewinn.",
-     "image": "English: Streamer holding stack of digital cash smiling proudly",
-     "who": [
-      "streamer"
-     ],
-     "place": "office",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "dreißigtausend Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NETTO GEWINN"
-     },
-     "see": "Nach Steuern und Plattform-Gebühren bleiben davon grob geschätzt dreißigtausend Euro Gewinn.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Kinobetreiber nimmt pro Ticket im Schnitt zehn Euro ein.",
-     "image": "English: Cinema owner standing behind ticket counter holding movie tickets",
-     "who": [
-      "kinochef"
-     ],
-     "place": "supermarket",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "zehn Euro"
-     ],
-     "overlay": {
-      "type": "round",
-      "kicker": "RUNDE 2",
-      "text": "KINO"
-     },
-     "see": "Der Kinobetreiber nimmt pro Ticket im Schnitt zehn Euro ein.",
-     "time": "day",
-     "props": [
-      "kasse"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "shirt": "blau",
-       "hair": "bob",
-       "hair_color": "grau",
-       "gender": "m",
+       "id": "kinochef",
+       "speaks": true,
        "action": "point",
        "emotion": "happy",
-       "pos": "center",
-       "speaks": true
+       "emote": "?",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "center"
       }
      ],
-     "shot": "wide",
-     "mood": "calm",
+     "shot": "",
+     "mood": "",
+     "time": "day",
+     "weather": "",
      "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
+     "hud": "",
+     "status": "",
+     "overlay": null
+    },
+    {
+     "text": "Der Streamer verdient an Abos. Ein Abo bei Twitch kostet ein paar Euro, ungefähr die Hälfte davon behält die Plattform.",
+     "place": "livingroom",
+     "props": [
+      "computer",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "streamer",
+       "speaks": true,
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "offleft",
+       "to": "center"
+      }
+     ],
+     "shot": "",
+     "mood": "",
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "hud": "",
+     "status": "",
+     "overlay": null
+    },
+    {
+     "text": "Beispielrechnung: Bei zweitausend Abonnenten landen rund fünftausend Euro im Monat bei ihm.",
+     "place": "livingroom",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "streamer",
+       "action": "walk",
+       "pos": "offleft",
+       "to": "center",
+       "emotion": ""
+      }
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "ABONNENTEN 2000"
+     },
+     "shot": "",
+     "mood": "",
+     "time": "day",
+     "weather": "",
+     "crowd": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Bei zehntausend verkauften Karten im Monat sind das hunderttausend Euro Umsatz.",
-     "image": "English: Cinema owner pointing at large ledger book on wooden counter",
-     "who": [
-      "kinochef"
+     "text": "Seine Kosten sind klein: Kamera, Mikrofon, ein schneller Rechner und Strom.",
+     "place": "livingroom",
+     "props": [
+      "lib_mikrofon",
+      "lib_fotoapparat"
      ],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "hunderttausend Euro"
+     "actors": [
+      {
+       "id": "streamer",
+       "speaks": true,
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "kind": "",
+       "hold": "mikrofon",
+       "facing": "",
+       "say": "",
+       "pos": "center"
+      }
+     ],
+     "shot": "",
+     "mood": "",
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "hud": "",
+     "status": "",
+     "overlay": null
+    },
+    {
+     "text": "Er sendet aus dem Wohnzimmer und zahlt keine Ladenmiete.",
+     "place": "livingroom",
+     "actors": [
+      {
+       "id": "streamer",
+       "speaks": true,
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "center"
+      }
+     ],
+     "shot": "close",
+     "props": [],
+     "mood": "",
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "hud": "",
+     "status": "",
+     "overlay": null
+    },
+    {
+     "text": "Nach Steuern und Krankenkasse bleiben ihm in der Beispielrechnung grob dreitausend Euro.",
+     "place": "livingroom",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "streamer",
+       "speaks": true,
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "kind": "",
+       "hold": "steuererklärung",
+       "facing": "",
+       "say": "",
+       "pos": "center"
+      }
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "GEWINN",
+      "value": "3.000 €",
+      "label": "MONAT",
+      "dark": false
+     },
+     "mood": "",
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "hud": "",
+     "status": "",
+     "overlay": null
+    },
+    {
+     "text": "Der Kinobetreiber: Eine Kinokarte kostet in Deutschland im Schnitt rund zehn Euro.",
+     "place": "germany",
+     "actors": [
+      {
+       "id": "streamer",
+       "action": "walk",
+       "pos": "offleft",
+       "to": "center",
+       "emotion": ""
+      }
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "10 EURO"
+     },
+     "props": [],
+     "shot": "",
+     "mood": "",
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Beispielrechnung: Achttausend Besucher im Monat bringen achtzigtausend Euro an der Kasse.",
+     "place": "cinema",
+     "props": [
+      "lib_kasse",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "streamer",
+       "action": "walk",
+       "pos": "offleft",
+       "to": "center",
+       "emotion": ""
+      }
      ],
      "overlay": {
       "type": "counter",
-      "label": "KINOKASSEN",
-      "value": 100000,
+      "label": "KASSE",
+      "value": 80000,
       "unit": "EURO"
      },
-     "see": "Bei zehntausend verkauften Karten im Monat sind das hunderttausend Euro Umsatz.",
+     "shot": "",
+     "mood": "",
      "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber der Verleih, Strom und riesige Mieten fressen fast alles auf.",
-     "image": "English: Cinema owner looking worried at huge stack of bills on desk",
-     "who": [
-      "kinochef"
-     ],
-     "place": "office",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Mieten"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "FIXKOSTEN"
-     },
-     "see": "Aber der Verleih, Strom und riesige Mieten fressen fast alles auf.",
-     "time": "day",
-     "props": [
-      "house"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "shirt": "blau",
-       "hair": "bob",
-       "hair_color": "grau",
-       "gender": "m",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
+     "weather": "",
      "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Am Ende bleiben dem Kino oft nur zehntausend Euro monatlich übrig.",
-     "image": "English: Cinema owner holding single small coin looking sad",
-     "who": [
-      "kinochef"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zehntausend Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "GEWINN"
-     },
-     "see": "Am Ende bleiben dem Kino oft nur zehntausend Euro monatlich übrig.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das Zwischenstand-Duell zeigt einen klaren Vorsprung für den digitalen Creator.",
-     "image": "English: Split screen graphic comparing both earnings clearly",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Vorsprung"
-     ],
-     "overlay": {
-      "type": "score",
-      "left": "STREAM",
-      "right": "KINO",
-      "value": "2:0",
-      "kicker": "ZWISCHENSTAND"
-     },
-     "see": "Das Zwischenstand-Duell zeigt einen klaren Vorsprung für den digitalen Creator.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Streamer arbeitet im Homeoffice und hat fast null Fixkosten.",
-     "image": "English: Streamer relaxing in office chair drinking from coffee cup",
-     "who": [
-      "streamer"
-     ],
-     "place": "livingroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "null Fixkosten"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "HOME OFFICE"
-     },
-     "see": "Der Streamer arbeitet im Homeoffice und hat fast null Fixkosten.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
+     "text": "Aber rund die Hälfte von jeder Karte geht als Filmmiete an den Filmverleih.",
+     "place": "cinema",
      "actors": [
       {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Seine einzige echte Sorge ist der Algorithmus, der jederzeit abstürzen kann.",
-     "image": "English: Streamer staring at monitor with shocked expression as red warning flashes",
-     "who": [
-      "streamer"
-     ],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Algorithmus"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "GEFAHR"
-     },
-     "see": "Seine einzige echte Sorge ist der Algorithmus, der jederzeit abstürzen kann.",
-     "time": "night",
-     "props": [
-      "display"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Kinobetreiber kämpft täglich mit riesigen Projektoren und teurem Popcorn.",
-     "image": "English: Cinema owner checking massive digital projector in dark projection room",
-     "who": [
-      "kinochef"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Projektoren"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "TECHNIK"
-     },
-     "see": "Der Kinobetreiber kämpft täglich mit riesigen Projektoren und teurem Popcorn.",
-     "time": "day",
-     "props": [
-      "tv"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "shirt": "blau",
-       "hair": "bob",
-       "hair_color": "grau",
-       "gender": "m",
+       "id": "kinochef",
+       "speaks": true,
        "action": "talk",
        "emotion": "worried",
-       "pos": "center",
-       "speaks": true
+       "emote": "!",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "center"
       }
      ],
-     "shot": "wide",
-     "mood": "tense",
+     "shot": "close",
+     "overlay": {
+      "type": "stamp",
+      "text": "HÄLFTE WEG",
+      "color": "red"
+     },
+     "props": [],
+     "mood": "",
+     "time": "day",
+     "weather": "",
      "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Ein kaputter Beamer kostet mal eben zehntausend Euro Reparatur.",
-     "image": "English: Cinema owner pointing at broken screen with repair bill in hand",
-     "who": [
-      "kinochef"
+     "text": "Vom Rest zahlt er die Miete für den Saal, Strom, Heizung, sein Personal und den teuren Projektor.",
+     "place": "cinema",
+     "props": [
+      "lib_projektor"
      ],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "zehntausend Euro"
+     "actors": [
+      {
+       "id": "kinochef",
+       "speaks": true,
+       "action": "point",
+       "emotion": "worried",
+       "emote": "",
+       "kind": "",
+       "hold": "projektor",
+       "facing": "",
+       "say": "",
+       "pos": "center"
+      }
      ],
-     "overlay": {
-      "type": "card",
-      "text": "SCHADEN"
-     },
-     "see": "Ein kaputter Beamer kostet mal eben zehntausend Euro Reparatur.",
+     "shot": "",
+     "mood": "",
      "time": "day",
+     "weather": "",
+     "crowd": "",
+     "hud": "",
+     "status": "",
+     "overlay": null
+    },
+    {
+     "text": "Von den Karten allein bleibt ihm fast nichts übrig.",
+     "place": "cinema",
+     "actors": [
+      {
+       "id": "kinochef",
+       "speaks": true,
+       "action": "sad",
+       "emotion": "sad",
+       "emote": "",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "center"
+      }
+     ],
+     "props": [],
+     "shot": "",
+     "mood": "",
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "hud": "",
+     "status": "",
+     "overlay": null
+    },
+    {
+     "text": "Jetzt die Überraschung: Popcorn. Der Mais kostet nur ein paar Cent, die Tüte mehrere Euro.",
+     "place": "cinema",
+     "props": [
+      "lib_popcorn",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "kinochef",
+       "speaks": true,
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "idea",
+       "kind": "",
+       "hold": "popcorn",
+       "facing": "",
+       "say": "",
+       "pos": "center"
+      }
+     ],
+     "shot": "",
+     "mood": "",
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "hud": "",
+     "status": "",
+     "overlay": null
+    },
+    {
+     "text": "An Popcorn und Getränken verdient ein Kino am meisten.",
+     "place": "cinema",
+     "props": [
+      "lib_popcorn",
+      "glass"
+     ],
+     "actors": [
+      {
+       "id": "kinochef",
+       "action": "point",
+       "pos": 330,
+       "emotion": ""
+      }
+     ],
+     "shot": "",
+     "mood": "",
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "hud": "",
+     "status": "",
+     "overlay": null
+    },
+    {
+     "text": "Mit den Snacks bleiben ihm in der Beispielrechnung rund sechstausend Euro im Monat.",
+     "place": "cinema",
      "props": [
       "money"
      ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Zeitaufwand ist beim Kino rund um die Uhr, sieben Tage die Woche.",
-     "image": "English: Cinema owner looking exhausted at wall clock showing midnight",
-     "who": [
-      "kinochef"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "sieben Tage"
-     ],
-     "overlay": {
-      "type": "timer",
-      "value": "24:00:00",
-      "kicker": "ARBEITSZEIT"
-     },
-     "see": "Der Zeitaufwand ist beim Kino rund um die Uhr, sieben Tage die Woche.",
-     "time": "night",
-     "props": [
-      "clock"
-     ],
      "actors": [
       {
-       "id": "du",
-       "action": "shake",
-       "emotion": "tired",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Streamer streamt nur vier Stunden am Tag und macht danach Urlaub.",
-     "image": "English: Streamer closing laptop and walking away smiling happily",
-     "who": [
-      "streamer"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "vier Stunden"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "FREIZEIT"
-     },
-     "see": "Der Streamer streamt nur vier Stunden am Tag und macht danach Urlaub.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "dance",
+       "id": "kinochef",
+       "speaks": true,
+       "action": "talk",
        "emotion": "happy",
-       "emote": "heart",
-       "pos": "center",
-       "speaks": true
+       "emote": "",
+       "kind": "",
+       "hold": "popcorn",
+       "facing": "",
+       "say": "",
+       "pos": "center"
       }
      ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "GEWINN",
+      "value": "6.000 €",
+      "label": "MONAT",
+      "dark": false
+     },
+     "mood": "",
+     "time": "day",
+     "weather": "",
+     "crowd": "",
      "hud": "",
-     "status": ""
+     "status": "",
+     "overlay": null
     },
     {
-     "text": "Der Haken beim Influencer, ein Bann zerstört die gesamte Existenz in Sekunden.",
-     "image": "English: Streamer staring at big red banned sign on monitor screen",
-     "who": [
-      "streamer"
+     "text": "Der Haken beim Streamer: Er sitzt oft acht Stunden am Stück vor der Kamera, auch am Wochenende.",
+     "place": "bedroom",
+     "props": [
+      "lib_fotoapparat"
      ],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Bann"
+     "actors": [
+      {
+       "id": "streamer",
+       "speaks": true,
+       "action": "sleep",
+       "emotion": "sad",
+       "emote": "",
+       "kind": "",
+       "hold": "computer",
+       "facing": "",
+       "say": "",
+       "pos": "center"
+      }
      ],
      "overlay": {
       "type": "card",
       "text": "DER HAKEN"
      },
-     "see": "Der Haken beim Influencer, ein Bann zerstört die gesamte Existenz in Sekunden.",
-     "time": "night",
-     "weather": "storm",
-     "props": [
-      "computer"
-     ],
+     "shot": "",
+     "mood": "",
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und wenn die Plattform sein Konto sperrt, ist das Einkommen von heute auf morgen weg.",
+     "place": "livingroom",
      "actors": [
       {
-       "id": "du",
+       "id": "streamer",
+       "speaks": true,
        "action": "shocked",
        "emotion": "scared",
        "emote": "!",
-       "pos": "center",
-       "speaks": true
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "offleft",
+       "to": "center"
       }
      ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das Kino bleibt trotz allem ein echtes Gebäude mit bleibendem Wert.",
-     "image": "English: Cinema owner standing proudly in front of glowing neon cinema sign",
-     "who": [
-      "kinochef"
-     ],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "bleibendem Wert"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "BESTAND"
-     },
-     "see": "Das Kino bleibt trotz allem ein echtes Gebäude mit bleibendem Wert.",
+     "props": [],
+     "shot": "",
+     "mood": "",
      "time": "day",
-     "props": [
-      "house"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "",
+     "weather": "",
+     "crowd": "",
      "hud": "",
-     "status": ""
+     "status": "",
+     "overlay": null
     },
     {
-     "text": "Am Ende gewinnt der Streaming-Star klar das finanzielle Duell.",
-     "image": "English: Streamer holding trophy while cinema owner claps politely",
-     "who": [
-      "streamer",
-      "kinochef"
+     "text": "Der Haken beim Kino: In einem schwachen Filmmonat bleibt der Saal leer, aber Miete und Personal kosten weiter.",
+     "place": "cinema",
+     "props": [
+      "money"
      ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "gewinnt"
+     "actors": [
+      {
+       "id": "kinochef",
+       "speaks": true,
+       "action": "sad",
+       "emotion": "sad",
+       "emote": "",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "center"
+      }
      ],
+     "shot": "",
+     "mood": "",
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "hud": "",
+     "status": "",
+     "overlay": null
+    },
+    {
+     "text": "Fazit: In dieser Beispielrechnung gewinnt der Kinobetreiber, sechstausend gegen dreitausend Euro, dank Popcorn.",
+     "place": "cinema",
+     "props": [
+      "lib_popcorn",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "kinochef",
+       "speaks": true,
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "!",
+       "kind": "",
+       "hold": "popcorn",
+       "facing": "",
+       "say": "",
+       "pos": "center"
+      }
+     ],
+     "mood": "happy",
      "overlay": {
       "type": "stamp",
       "text": "GEWINNER",
       "color": "green"
      },
-     "see": "Am Ende gewinnt der Streaming-Star klar das finanzielle Duell.",
+     "shot": "",
      "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "; ",
-     "place_desc": "",
+     "weather": "",
+     "crowd": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Wer im Internet clever baut, schlägt jede alte Kinokasse.",
-     "image": "English: Streamer smiling and pointing at glowing subscriber count on screen",
-     "who": [
-      "streamer"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "clever baut"
-     ],
-     "overlay": {
-      "type": "choice",
-      "a": "Zum Streamer",
-      "b": "Ins Kino"
-     },
-     "see": "Wer im Internet clever baut, schlägt jede alte Kinokasse.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
+     "text": "Zu wem würdest du gehen? Schreib es in die Kommentare.",
+     "place": "livingroom",
      "actors": [
       {
-       "id": "du",
+       "id": "streamer",
+       "speaks": true,
        "action": "point",
        "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
+       "emote": "?",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "left"
+      },
+      {
+       "id": "kinochef",
+       "speaks": false,
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "right"
       }
      ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
+     "props": [],
+     "shot": "",
+     "mood": "",
+     "time": "day",
+     "weather": "",
+     "crowd": "",
      "hud": "",
-     "status": ""
+     "status": "",
+     "overlay": null
     }
-   ],
-   "hud": "",
-   "countdown": null
+   ]
   },
   "provider": "gemini",
   "remake": false,
-  "needs": [
-   "popcorn",
-   "projektor"
-  ],
-  "title": "Streaming-Influencer gegen Kino-Betreiber: Wer verdient mehr?",
+  "needs": [],
+  "title": "Streamer gegen Kino: Wer verdient wirklich mehr?",
   "created": 1796293652.657411
  },
  "2026-12-03 21:00": {

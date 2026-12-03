@@ -454,6 +454,7 @@ def make(category_slug=None, topic=None, upload=True, trend_id=None, plan=None, 
                                         "hair_color": rnd_c.choice(["schwarz", "braun", "blond", "rot"]), "glasses": rnd_c.random() < 0.3}
             script["cast"] = stage.balance_cast(script["cast"], v["id"] + (sum(map(ord, channel_seed())) % 2 if channel_seed() else 0), scenes)   # „du“ ist in jedem zweiten Video eine Frau
             script["cast"] = stage.name_cast(script["cast"], scenes)   # „murat“, „sandra“ ohne Besetzung: jede Figur ihr eigenes Aussehen, Frauen als Frauen (Video 213)
+            writer.duel_roles(scenes, script["cast"])     # Duell zweier Rollen: im Bild steht die Rolle, von der der Satz handelt (Prüfung 3.12.2026, Video 285)
             word_caps = str(cat.get("caption_style") or "") == "word"   # Motivation: das große Wort ist die Einblendung – keine Schilder, Karten, Grafiken
 
             def _no_overlays(graphics=True):
@@ -465,6 +466,7 @@ def make(category_slug=None, topic=None, upload=True, trend_id=None, plan=None, 
                         sc_w["hud"], sc_w["status"] = None, None
             _no_overlays()
             stage.direct(scenes, times, f"{stage.topic_head(v.get('topic'))} {script.get('title') or ''}", cat["slug"], os.environ.get("AS_LOOK") or cat.get("look") or cfg("look") or "")
+            writer.duel_roles(scenes, script["cast"])     # noch einmal: Füll-Regeln der Regie setzen sonst die erste Rolle als „Hauptfigur“ in die Szenen des Gegners
             _no_overlays(False)                           # auch Schilder, die die Regie selbst ergänzt hat (ihre Grafiken füllen sonst leere Szenen)
             kick = " ".join(str(script.get("thumb") or (script.get("thumbnail") or {}).get("text") or v.get("thumb_text") or "").split())[:36]   # das Drehbuch führt den Titelbild-Text unter thumbnail.text – „thumb“ gab es nie, der Hook-Titel fehlte deshalb in jedem Video
             kick_ok = bool(kick) and str(cat.get("caption_style") or "") != "word" and bool(scenes) and isinstance(scenes[0], dict) and scenes[0].get("shot") != "graphic"
