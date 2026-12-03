@@ -11433,7 +11433,7 @@
   "id": 287,
   "category": "whatif",
   "topic": "Was wäre, wenn du für 70 Jahre in einem Gletscher eingefroren wärst?",
-  "status": "review",
+  "status": "discarded",
   "created": 1796321428.6460843,
   "trend": {
    "title": "glacier",
@@ -11475,6 +11475,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-03 21:00",
-  "review_at": 1796321921.5353205
+  "review_at": 1796321921.5353205,
+  "error": "Bei der Prüfung verworfen: Prüfung: Figur nie im Eis, leere Bilder, Turnschuh statt Stiefel, Funk-Tafel abgeschnitten"
  }
 ]
