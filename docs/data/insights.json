@@ -1,5 +1,5 @@
 {
- "updated": 1796260793.071253,
+ "updated": 1796262590.8041708,
  "enough": true,
  "counted": 63,
  "total": 66,
@@ -12,7 +12,7 @@
    "avg_views": 1963,
    "avg_likes": 41.9,
    "like_rate": 2.13,
-   "avg_score": 2613
+   "avg_score": 2612
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 15,
-   "avg_views": 1617,
+   "avg_views": 1618,
    "avg_likes": 44.7,
    "like_rate": 2.77,
-   "avg_score": 2294
+   "avg_score": 2295
   },
   {
    "slug": "fakten",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 4,
-   "avg_views": 1415,
+   "avg_views": 1416,
    "avg_likes": 28.0,
    "like_rate": 1.98,
-   "avg_score": 1850
+   "avg_score": 1851
   },
   {
    "slug": "tiere",
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 4,
-   "avg_views": 1199,
+   "avg_views": 1195,
    "avg_likes": 35.2,
-   "like_rate": 2.94,
-   "avg_score": 1738
+   "like_rate": 2.95,
+   "avg_score": 1734
   },
   {
    "slug": "musik",
@@ -101,7 +101,7 @@
    "n": 3,
    "avg_views": 929,
    "avg_likes": 23.0,
-   "like_rate": 2.48,
+   "like_rate": 2.47,
    "avg_score": 1294
   },
   {
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1963 Aufrufe, 2.13 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 537 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2072 zu 1348 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2072 zu 1349 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -137,12 +137,12 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "nummer",
   "unbekannte",
-  "klassikers",
+  "nummer",
+  "scheibe",
   "eines",
   "jede",
-  "scheibe"
+  "klassikers"
  ],
  "top": [
   {
