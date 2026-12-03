@@ -11382,7 +11382,7 @@
   "id": 286,
   "category": "vergleich",
   "topic": "Streamer gegen Kinobetreiber: Wer verdient wirklich mehr?",
-  "status": "rendered",
+  "status": "published",
   "created": 1796314814.9806516,
   "title": "Streamer gegen Kino: Wer verdient wirklich mehr?",
   "description": "Streamer gegen Kinobetreiber im knallharten Einkommens-Duell!\nWer holt am Monatsende mehr raus und wer geht pleite?\nZu wem würdest du gehen? Schreib's in die Kommentare.",
@@ -11417,6 +11417,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b1199578d34d294275acaeb",
+  "yt_status": "Zernio: published",
+  "yt_id": "P_eqcRLmfSE",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b1199578d34d294275acaeb",
+  "error": null
  }
 ]
