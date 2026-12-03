@@ -1320,3 +1320,19 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   `_fmt_num` zeigt zwei Nachkommastellen. Nennt nur der Bildsatz (`see`) einen Kalender, kommt er als Requisite dazu (Anfang von `direct`) – viermal liefen sonst
   Passanten durchs Büro; nach einer Szene ohne Dinge am selben Ort wird er von einer späteren Regel noch gestrichen (offen). „fast viermal so viel … in drei Tagen“:
   der Zähler „3 TAGE“ wird zur Karte „FAST 4-MAL SO VIEL“. `writer`: „zweieinhalbunddreißig“ → „zweiunddreißig Komma fünf“.
+
+## Ausbau 3.12.2026 (Plan „Die Kunst, im Bus komplett durchzudrehen“: bonbon; dazu die vorläufige Zeichnung trailer und der Wunsch passant)
+- Bibliothek von Hand gezeichnet: `bonbon` (eingewickeltes rot-weißes Bonbon, davor zwei unverpackte Drops; auch Bonbons, Lutschbonbon, Hustenbonbon,
+  Karamellbonbon). Neu gezeichnet statt der vorläufigen Fassung `trailer`: `wohnwagen` (heller Wohnwagen mit türkisem Sockel, Fenster mit Vorhang, Tür,
+  Dachluke, Deichsel mit Stützrad – ohne Schriftzug; auch Wohnanhänger, Campingwagen, Caravan). Die Aliasse „trailer“ (ist meist das Video zu Spiel oder Film,
+  `main.NO_THINGS`) und „anhänger“ (auch Schmuck, Fan) sind weg; `stage.direct` nimmt den Wohnwagen weiter aus Trailer-Sätzen ohne Fahren/Camping (`TRAILER_VEHICLE_RE`).
+- Requisite `candyspill` (`extras.p_candyspill`, in `FLOOR_FLAT`/`FLOOR_WIDE`): vierzehn bunte unverpackte Bonbons kullern aus der Mitte über den Boden, hüpfen kurz
+  und bleiben liegen. Regie `stage._candy_spill` (vor `_never_empty`): Sagt der Satz, dass Bonbons sich verteilen, herausfallen, fliegen, kullern oder am Boden liegen
+  (`CANDY_RE` + `CANDY_SPILL_RE`, verneint zählt nicht), ersetzt sie das einzelne Bibliotheks-Bonbon samt Tischchen; kein Schnitt auf ein Ding allein (`_no_insert`),
+  eine einzelne Figur in der Mitte rückt leicht nach links. Im Plan-Satz „Meine Tasche flog auf und verteilte exakt vierzig unverpackte Bonbons“ lag das Bonbon
+  sonst auf einem Tischchen im Bus halb hinter dem Rucksack. Die Text-KI darf `candyspill` setzen (`writer`).
+- „Passant“ ist kein Gegenstand: Passanten sind die Menge der Regie (`crowd`). `main.known_thing` kennt Passant, Passanten, Passantin, Fußgänger.
+- Selbsttest: `_ausbau0312`.
+- Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. Die Zahl im Satz („vierzig“) bestimmt nicht die Anzahl der Bonbons im Bild (immer vierzehn);
+  andere verstreute Dinge (Münzen, Murmeln, Popcorn) haben kein eigenes Bild. Hinweis: Titel, Beschreibung und Hashtags des Plans vom 2.12., 21 Uhr nennen ein
+  Marken-Spiel und dessen Hersteller beim Namen – gezeichnet wurde nichts davon.

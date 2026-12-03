@@ -1240,6 +1240,44 @@ def main():
         assert T2[3]["overlay"] == {"type": "card", "text": "FAST 4-MAL SO VIEL"}, T2[3]["overlay"]
     check("Videos 276/277: Trailer kein Anhänger, Aufrufe statt Kurs, Palmenstrand, kein leerer Balkon", _gta277)
 
+    def _ausbau0312():                                           # Ausbau 3.12.2026 (Plan „Die Kunst, im Bus komplett durchzudrehen“: bonbon; dazu trailer → wohnwagen, passant)
+        from .. import main
+        from ..state import load
+        from . import library
+        sh = load("shapes.json", {})
+        library.load_all(sh)
+        words = ("bonbon", "bonbons", "wohnwagen", "caravan", "passant", "passanten", "trailer")
+        assert not [w for w in words if not main.known_thing(w)], ("Wörter der Pläne gelten als bekannt", [w for w in words if not main.known_thing(w)])
+        assert "trailer" not in sh and not [k for k, v in sh.items() if isinstance(v, dict) and v.get("auto") and k in ("bonbon", "wohnwagen")], "vorläufige Zeichnung trailer ersetzt"
+        assert "trailer" not in library.LIB["wohnwagen"]["aliases"] and "anhänger" not in library.LIB["wohnwagen"]["aliases"], "Trailer (Video) und Anhänger (Schmuck) sind kein Wohnwagen"
+        for n_, pl_ in (("bonbon", "transit"), ("wohnwagen", "street")):
+            key_ = library.LIB[n_]["key"]
+            assert frame({"place": pl_, "actors": [{"id": "du", "pos": 300}], "props": [{"type": key_}]}).getbbox()
+            assert frame({"shot": "insert", "props": [{"type": key_}]}).getbbox()
+        du = lambda act, **kw: [{"id": "du", "action": act, "emotion": "shocked", "pos": "center", **kw}]      # noqa: E731
+        T = [{"text": "Ich wollte doch nur kurz mit dem Bus in die Stadt fahren.", "place": "transit", "time": "day", "actors": du("talk")},
+             {"text": "Meine Tasche flog auf und verteilte exakt vierzig unverpackte Bonbons.", "place": "transit", "time": "day", "actors": du("shake", hold="rucksack"),
+              "overlay": {"type": "counter", "label": "BONBONS", "value": 40}},
+             {"text": "Die Oma neben mir lutschte seelenruhig ein Bonbon.", "place": "transit", "time": "day", "actors": du("talk")},
+             {"text": "Zum Glück fielen diesmal keine Bonbons auf den Boden.", "place": "transit", "time": "day", "actors": du("talk")},
+             {"text": "Der erste Trailer brach alle Rekorde.", "place": "street", "time": "day", "props": [{"type": "wohnwagen"}], "crowd": "walk"},
+             {"text": "Wir fahren mit dem Wohnwagen an die Ostsee.", "place": "street", "time": "day", "actors": du("talk")}]
+        stage.direct(T, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T))], "Skurrile Situationen im Bus", "comedy")
+        keys = lambda n: [stage._pkey(q) for q in T[n].get("props") or []]      # noqa: E731
+        assert "candyspill" in keys(1) and "lib_bonbon" not in keys(1) and "table" not in keys(1) and T[1].get("shot") != "insert", ("verstreute Bonbons am Boden", keys(1))
+        assert "candyspill" not in keys(2) and "candyspill" not in keys(3), ("ein einzelnes Bonbon / verneint: nichts kullert", keys(2), keys(3))
+        assert "lib_wohnwagen" not in keys(4), ("Trailer eines Spiels zeigt keinen Wohnwagen", keys(4))
+        assert "lib_wohnwagen" in keys(5), ("Wohnwagen im Satz steht im Bild", keys(5))
+        for sc_ in (T[1], T[2], T[5]):
+            for t_ in (0.1, 0.5, 2.4):
+                assert frame(sc_, None, t_).getbbox()
+        for t_ in (0.0, 0.2, 0.6, 3.0):
+            lay_ = extras.Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
+            extras.draw_prop(lay_, "candyspill", 540, t_)
+            bb_ = lay_.getbbox()
+            assert (t_ == 0.0 and not bb_) or (bb_ and bb_[0] > 200 and bb_[2] < 880 and bb_[1] >= stage.places.GROUND - 60), ("Bonbons bleiben im Bild und am Boden", t_, bb_)
+    check("Ausbau 3.12.: Bonbon und verstreute Bonbons, Wohnwagen statt Trailer, Passant bekannt", _ausbau0312)
+
     def _msg240():                                               # Prüfung 28.11.2026, Video 240 „Unbekannte Nummer schickt Countdown“: Bildschirme zeigen das Gesicht, Router blinkt rot, Nachricht bleibt der Einstieg
         du = lambda act, **kw: [{"id": "du", "action": act, "emotion": "scared", "pos": "center", **kw}]      # noqa: E731
         T = [{"text": "Eine unbekannte Nummer schickt dir plötzlich einen unheimlichen Countdown.", "place": "livingroom", "time": "night", "shot": "graphic", "actors": du("shocked", hold="phone"),

@@ -165,7 +165,7 @@ def known_thing(word):
     pool = (set(extras.PROPS) | set(extras.PROP_ALIASES) | set(extras.HELD) | set(extras.CREATURES) | set(places.PLACES) | set(places.ALIASES)
             | set(places.OUTDOOR_SPECS) | set(places.EL_ALIASES) | set(places.BACK) | set(places.MID) | set(places.FRONT_EL)
             | {"teppich", "teppiche", "beerdigung", "trauerfeier", "trauergäste", "sarg", "staub",   # Teppich liegt im Wohnzimmer schon; gelernt wurde ein Tisch mit Muster (Video 167)
-               "mensch", "menschen", "leute", "person", "personen", "figur", "mann", "frau", "kind", "kinder", "menge", "familie",
+               "mensch", "menschen", "leute", "person", "personen", "figur", "mann", "frau", "kind", "kinder", "menge", "familie", "passant", "passanten", "passantin", "passantinnen", "fußgänger", "fussgänger",   # Passanten sind die Menge der Regie (crowd), kein Gegenstand (Ausbau 3.12.2026)
                "katze", "hund", "spinne", "krebs", "krebse", "geist", "roboter", "vogel", "vögel", "dinosaurier", "fisch", "fische", "hai", "biene", "bienen",
                "wespe", "tarantel", "taranteln", "vogelspinne", "vogelspinnen", "delfin", "delfine", "delphin", "schweinswal", "schweinswale", "tümmler", "kuh", "kühe", "rind", "rinder", "schwein", "schweine", "ferkel",
                "frosch", "frösche", "pfeilgiftfrosch", "pfeilgiftfrösche", "giftfrosch", "schnabeltier", "schnabeltiere", "kugelfisch", "kugelfische", "fugu", "giftsporn", "sporn",

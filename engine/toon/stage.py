@@ -2879,9 +2879,35 @@ def direct(scenes, times, topic="", style="", look=""):
     _speech_final(scenes, style, main_id)
     _giant_story(scenes, topic, main_id)
     _cellar_story(scenes, topic, main_id)
+    _candy_spill(scenes)
     _never_empty(scenes, main_id)
     return scenes
 
+
+# Verstreute Bonbons (Ausbau 3.12.2026, Plan „Die Kunst, im Bus komplett durchzudrehen“): „Meine Tasche flog auf und verteilte exakt vierzig unverpackte
+# Bonbons“ – das eine Bonbon aus der Bibliothek lag auf einem Tischchen im Bus, halb hinter dem Rucksack. Sagt der Satz, dass Bonbons sich verteilen, herausfallen,
+# kullern oder am Boden liegen, liegen sie verstreut auf dem Boden (Requisite `candyspill`); ein einzelnes Bonbon („lutscht ein Bonbon“) bleibt das aus der Bibliothek.
+CANDY_RE = r"\b(?:\w*bonbons?|drops|süßigkeiten|kaubonbons?)\b"
+CANDY_SPILL_RE = (r"verteil|verstreu|kuller|purzel|\broll(?:t|en|te|ten)\b|herausf|rausf|\bf(?:a|ä|ie)ll(?:t|en)?\b|\bfl(?:og|iegen|iegt)\w*|regne|prassel|überall|"
+                  r"(?:am|auf dem|auf den|über den|zu) (?:\w+ )?boden|durch den (?:\w+ )?(?:bus|gang|raum|wagen)")
+
+
+def _candy_spill(scenes):
+    import re as _re
+    for sc in scenes:
+        if not isinstance(sc, dict) or str(sc.get("shot") or "") in ("graphic", "mirror"):
+            continue
+        low = str(sc.get("text") or "").lower()
+        if not _re.search(CANDY_RE, low) or denied(CANDY_RE, low) or not _re.search(CANDY_SPILL_RE, low):
+            continue
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        keep = [q for q in (sc.get("props") or []) if _pkey(q) not in ("lib_bonbon", "candyspill", "table")]
+        sc["props"] = keep[:1] + [{"type": "candyspill", "pos": 540}]
+        sc["_no_insert"] = True                               # kein Schnitt auf ein einzelnes Bonbon vor leerem Grund
+        if str(sc.get("shot") or "") == "insert":
+            sc["shot"] = ""
+        if len(acts) == 1 and str(acts[0].get("pos") or "center") in ("center", "") and not acts[0].get("to"):
+            acts[0]["pos"] = 430                              # die Figur steht leicht links, die Bonbons kullern vor ihr nach beiden Seiten
 
 # Leeres Bild am Schluss (Prüfung 2.12.2026, Video 276): „Bis dahin bleibt uns nur die Hoffnung …“ zeigte fünf Sekunden einen leeren Balkon. Der Bildplan
 # hatte dort nur eine Uhr; eine späte Regel strich sie, nachdem die „nie ein leeres Bild“-Regeln schon gelaufen waren. Ganz am Ende der Regie deshalb noch

@@ -5815,3 +5815,37 @@ SIZES["fridge_open_pizza"] = SIZES["fridge_open_schirm"] = SIZES["fridge"]
 FLOOR_WIDE = ("trapdoor", "trapdoor_rug", "rug_old")                           # breit und tief unter der Fußlinie: die Kamera bleibt weiter weg
 FLOOR_FLAT = ("trapdoor", "trapdoor_rug", "rug_old", "napf", "phone_floor")    # liegen flach auf dem Boden: werden ohne Größen-Umrechnung an ihrer Stelle gezeichnet
 PROP_ALIASES.update({"falltür": "trapdoor", "falltuer": "trapdoor", "bodenluke": "trapdoor", "futternapf": "napf", "fressnapf": "napf", "food bowl": "napf"})
+
+
+# Ausbau 3.12.2026 (Plan „Die Kunst, im Bus komplett durchzudrehen“: „Meine Tasche flog auf und verteilte exakt vierzig unverpackte Bonbons“): Das einzelne
+# Bonbon aus der Bibliothek lag auf einem Tischchen im Bus hinter dem Rucksack. Verstreute Bonbons liegen auf dem Boden – bunt, unverpackt, quer durchs Bild.
+_CANDY = ((-250, 26, 0, 0.00), (-196, 84, 1, 0.10), (-150, 14, 2, 0.05), (-112, 108, 3, 0.22), (-78, 50, 4, 0.02), (-30, 96, 0, 0.16), (6, 22, 5, 0.08),
+          (46, 118, 2, 0.26), (78, 62, 1, 0.04), (124, 16, 3, 0.12), (150, 100, 4, 0.20), (196, 46, 5, 0.06), (240, 88, 0, 0.14), (262, 20, 2, 0.24))
+_CANDY_COL = ((214, 80, 79), (242, 201, 76), (111, 191, 115), (236, 138, 62), (150, 110, 200), (240, 150, 170))
+
+
+def p_candyspill(d, x, t, s=1.0):
+    """Verstreute Bonbons auf dem Boden: vierzehn bunte, unverpackte Drops kullern aus der Mitte nach außen, hüpfen kurz und bleiben liegen; jedes dritte ist gestreift."""
+    for n, (dx, dy, ci, at) in sorted(enumerate(_CANDY), key=lambda q: q[1][1]):
+        k = max(0.0, min(1.0, (t - at) / 0.55))
+        if k <= 0:
+            continue
+        e = 1 - (1 - k) ** 3                                                   # rollt aus
+        cx = x + dx * e
+        hop = abs(math.sin(k * math.pi * 2)) * 34 * (1 - k)                    # hüpft zweimal, immer flacher
+        cy = GROUND + 30 + dy * (0.35 + 0.65 * e)
+        r = 23 + dy * 0.08                                                     # vorn etwas größer
+        col = _CANDY_COL[ci]
+        d.ellipse((cx - r * 1.05, cy + r * 0.45, cx + r * 1.05, cy + r * 0.95), fill=(30, 26, 30, 70))   # Schatten bleibt am Boden
+        cy -= hop
+        _o(d, (cx - r, cy - r * 0.86, cx + r, cy + r * 0.86), col, 5)
+        if n % 3 == 0:                                                         # gestreift: zwei helle Bänder
+            a = (n * 37 + t * 200 * (1 - e)) % 360
+            d.arc((cx - r * 0.62, cy - r * 0.5, cx + r * 0.62, cy + r * 0.5), a, a + 120, fill=(251, 243, 234), width=5)
+            d.arc((cx - r * 0.62, cy - r * 0.5, cx + r * 0.62, cy + r * 0.5), a + 180, a + 300, fill=(251, 243, 234), width=5)
+        d.ellipse((cx - r * 0.5, cy - r * 0.56, cx - r * 0.12, cy - r * 0.3), fill=_lt(col, 0.55))      # Glanz
+
+
+PROPS["candyspill"] = p_candyspill
+FLOOR_WIDE = FLOOR_WIDE + ("candyspill",)
+FLOOR_FLAT = FLOOR_FLAT + ("candyspill",)

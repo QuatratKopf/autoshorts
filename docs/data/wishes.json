@@ -1086,14 +1086,17 @@
  },
  "trailer": {
   "n": 1,
-  "last": "Warum das Warten auf GTA 6 so extrem ist"
+  "last": "Warum das Warten auf GTA 6 so extrem ist",
+  "done": true
  },
  "passant": {
   "n": 1,
-  "last": "Warum das Warten auf GTA 6 so extrem ist"
+  "last": "Warum das Warten auf GTA 6 so extrem ist",
+  "done": true
  },
  "bonbon": {
   "n": 1,
-  "last": "Die Kunst, im Bus komplett durchzudrehen"
+  "last": "Die Kunst, im Bus komplett durchzudrehen",
+  "done": true
  }
 }
