@@ -1407,30 +1407,31 @@
  },
  "2026-12-03 13:00": {
   "category": "comedy",
-  "topic": "Skurrile Situationen mit nervigen Mitmenschen im öffentlichen Verkehr",
+  "topic": "Eine völlig eskalierende Busfahrt mit nervigen Mitmenschen",
   "trend": null,
+  "needs": [],
   "script": {
-   "title": "Die Kunst, im Bus komplett durchzudrehen",
-   "description": "Warum sind öffentliche Verkehrsmittel ein Magnet für seltsame Typen?\nEin ganz normaler Dienstag im Stadtbus eskaliert völlig.\nSitzt du am Fenster oder lieber ganz nah an der Tür?",
+   "title": "Busfahrt eskaliert komplett: Salami, Bonbons und eine schnarchende Oma",
+   "description": "Ich wollte doch nur kurz in die Stadt.\nEine simple Busfahrt wird zum absoluten Albtraum mit Salami und Bonbons.\nWürdest du aussteigen oder einfach weiterschlafen?",
    "hashtags": [
     "#shorts",
-    "#comedy",
-    "#öpnv",
     "#bus",
-    "#relatable",
+    "#eskalation",
+    "#comedy",
     "#alltag",
-    "#fyp",
+    "#busfahrt",
+    "#lustig",
     "#viral"
    ],
    "tags": [
-    "oepnv",
-    "bus fahren",
-    "nervige menschen",
-    "comedy",
-    "alltag",
-    "eskalation",
-    "gen z",
-    "humor"
+    "Busfahrt",
+    "nervige Menschen",
+    "Alltag",
+    "Comedy",
+    "eskaliert",
+    "Salami",
+    "Bonbons",
+    "Chaos"
    ],
    "thumbnail": {
     "place": "transit",
@@ -1449,690 +1450,584 @@
    "toon": true,
    "cast": {
     "du": {
-     "shirt": "grün",
-     "hair": "curly",
-     "hair_color": "braun",
-     "gender": "w",
+     "shirt": "blau",
+     "hair_color": "blond",
+     "gender": "m",
      "skin": "hell"
+    },
+    "mann": {
+     "shirt": "rot",
+     "hair_color": "schwarz",
+     "gender": "m"
+    },
+    "oma": {
+     "shirt": "lila",
+     "hair": "bun",
+     "hair_color": "grau",
+     "gender": "w"
     }
    },
    "scenes": [
     {
-     "text": "Ich wollte doch nur kurz mit dem Bus in die Stadt fahren.",
-     "image": "Young person sitting in a bus looking out the window",
-     "who": [
-      "du"
+     "text": "Mein Sitznachbar im Bus atmet lauter als ein startender Jumbojet.",
+     "see": "Mein Sitznachbar im Bus atmet lauter als ein startender Jumbojet.",
+     "place": "transit",
+     "time": "day",
+     "actors": [
+      {
+       "id": "du",
+       "speaks": true,
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "center"
+      }
      ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Bus"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Ich wollte doch nur kurz mit dem Bus in die Stadt fahren.",
+     "mood": "tense",
+     "crowd": "watch"
+    },
+    {
+     "text": "Und am Ende gehört meine komplette Ladung Bonbons dem Salami-Mann.",
+     "see": "Und am Ende gehört meine komplette Ladung Bonbons dem Salami-Mann im Bus.",
+     "place": "transit",
      "time": "day",
      "props": [
-      "bus"
-     ],
-     "actors": [
       {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "center",
-       "speaks": true
+       "type": "candyspill"
       }
      ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Aber der Sitznachbar atmete lauter als ein startender Jumbojet.",
-     "image": "A person sitting next to the main character looking extremely annoyed",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "atmete"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "tag",
-      "text": "LAUTSTÄRKE"
-     },
-     "see": "Aber der Sitznachbar atmete lauter als ein startender Jumbojet.",
-     "time": "day",
-     "props": [],
      "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "left",
-       "speaks": false
-      },
       {
        "id": "mann",
-       "action": "pant",
-       "emotion": "happy",
+       "speaks": false,
+       "action": "point",
+       "emotion": "worried",
        "emote": "",
-       "pos": "right",
-       "speaks": true
+       "kind": "",
+       "hold": "salami",
+       "facing": "",
+       "say": "",
+       "pos": "right"
+      },
+      {
+       "id": "du",
+       "speaks": true,
+       "action": "sad",
+       "emotion": "worried",
+       "emote": "",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "left"
       }
      ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+     "mood": "tense"
     },
     {
-     "text": "Also setzte ich meine Kopfhörer auf und drehte die Musik auf Anschlag.",
-     "image": "Main character putting on headphones with a determined face",
-     "who": [
-      "du"
-     ],
+     "text": "Ich setze Kopfhörer auf und drehe die Musik auf.",
+     "see": "Ich setze Kopfhörer auf und drehe die Musik auf im Bus.",
      "place": "transit",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Kopfhörer"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Also setzte ich meine Kopfhörer auf und drehte die Musik auf Anschlag.",
      "time": "day",
-     "props": [],
      "actors": [
       {
        "id": "du",
+       "speaks": true,
        "action": "idle",
-       "emotion": "annoyed",
+       "emotion": "happy",
        "emote": "music",
+       "kind": "",
+       "hold": "phonemusic",
+       "facing": "",
+       "say": "",
        "pos": "center",
-       "speaks": true,
-       "hold": "kopfhörer"
+       "wear": "headphones"
       }
      ],
      "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+     "mood": "calm"
     },
     {
-     "text": "Das Handy wurde plötzlich lebendig und verweigerte jede weitere Playlist.",
-     "image": "A smartphone floating slightly with a grumpy face on screen",
-     "who": [
-      "du"
-     ],
+     "text": "Mein Handy verweigert die Playlist und meldet: Keine Lust auf deinen Musikgeschmack.",
+     "see": "Mein Handy verweigert die Playlist und meldet Keine Lust auf deinen Musikgeschmack.",
      "place": "transit",
-     "camera": "shake",
-     "sfx": "pop",
-     "highlight": [
-      "lebendig"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "card",
-      "text": "FEHLER 404"
-     },
-     "see": "Das Handy wurde plötzlich lebendig und verweigerte jede weitere Playlist.",
      "time": "day",
-     "props": [],
      "actors": [
       {
        "id": "du",
+       "speaks": true,
        "action": "shocked",
-       "emotion": "shocked",
+       "emotion": "worried",
        "emote": "?",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "phone",
-       "action": "shake",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "right",
-       "speaks": false
+       "kind": "",
+       "hold": "phone",
+       "facing": "",
+       "say": "",
+       "pos": "center"
       }
      ],
-     "shot": "wide",
+     "shot": "graphic",
      "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+     "graphic": {
+      "type": "phone",
+      "kicker": "PLAYER",
+      "value": "12:00",
+      "text": "Keine Lust auf deine Musik.",
+      "dark": false,
+      "mode": "lock"
+     }
     },
     {
-     "text": "Das Display meinte nur: Keine Lust auf deinen Musikgeschmack.",
-     "image": "Close-up of the phone screen showing text",
-     "who": [
-      "du"
-     ],
+     "text": "Ein Mann packt seelenruhig eine komplette Salami aus.",
+     "see": "Ein Mann packt seelenruhig eine komplette Salami aus im Bus.",
      "place": "transit",
-     "camera": "close",
-     "sfx": "none",
-     "highlight": [
-      "Display"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Das Display meinte nur: Keine Lust auf deinen Musikgeschmack.",
      "time": "day",
-     "props": [],
-     "actors": [
+     "props": [
       {
-       "id": "du",
-       "action": "idle",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
+       "type": "salami"
       }
      ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
-    },
-    {
-     "text": "Plötzlich fing der Sitz vor mir an zu wackeln wie bei einem Erdbeben.",
-     "image": "A bus seat shaking violently while passengers hold on",
-     "who": [],
-     "place": "transit",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Erdbeben"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Plötzlich fing der Sitz vor mir an zu wackeln wie bei einem Erdbeben.",
-     "time": "day",
-     "weather": "quake",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
-    },
-    {
-     "text": "Ein Mann packte seelenruhig eine komplette Salami aus und schnitt sie mit Taschenmesser.",
-     "image": "A passenger cutting a giant salami with a huge knife",
-     "who": [],
-     "place": "transit",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Salami"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "tag",
-      "text": "SNACK TIME"
-     },
-     "see": "Ein Mann packte seelenruhig eine komplette Salami aus und schnitt sie mit Taschenmesser.",
-     "time": "day",
-     "props": [],
      "actors": [
       {
        "id": "mann",
-       "action": "idle",
+       "speaks": true,
+       "action": "look_around",
        "emotion": "happy",
        "emote": "",
-       "pos": "center",
-       "speaks": true
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "center"
       }
      ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+     "shot": "",
+     "mood": "calm"
     },
     {
-     "text": "Der Duft von Knoblauch und Verzweiflung legte sich wie Blei über den Gang.",
-     "image": "Green smelly air waves spreading through the bus interior",
-     "who": [
-      "du"
-     ],
+     "text": "Er schneidet die Salami mit dem Taschenmesser in Scheiben.",
+     "see": "Er schneidet die Salami mit dem Taschenmesser in Scheiben.",
      "place": "transit",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Knoblauch"
+     "time": "day",
+     "actors": [
+      {
+       "id": "mann",
+       "speaks": true,
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "kind": "",
+       "hold": "salami",
+       "facing": "",
+       "say": "",
+       "pos": "center"
+      }
      ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Der Duft von Knoblauch und Verzweiflung legte sich wie Blei über den Gang.",
+     "shot": "close",
+     "mood": "calm"
+    },
+    {
+     "text": "Der Knoblauchduft zieht durch den ganzen Bus.",
+     "see": "Der Knoblauchduft zieht durch den ganzen Bus.",
+     "place": "transit",
      "time": "day",
      "weather": "steam",
-     "props": [
-      "knoblauch"
-     ],
      "actors": [
       {
        "id": "du",
+       "speaks": true,
        "action": "cower",
-       "emotion": "sad",
+       "emotion": "scared",
        "emote": "",
-       "pos": "center",
-       "speaks": true
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "left"
       }
      ],
-     "shot": "wide",
      "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+     "overlay": {
+      "type": "tag",
+      "text": "KNOBLAUCH"
+     }
     },
     {
-     "text": "Der Busfahrer bremste so hart, dass alle Passagiere synchron nach vorne segelten.",
-     "image": "All passengers sliding forward together in slow motion",
-     "who": [],
+     "text": "Der Mann bietet mir grinsend eine Scheibe Salami an.",
+     "see": "Der Mann bietet mir grinsend eine Scheibe Salami an.",
      "place": "transit",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "bremste"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Der Busfahrer bremste so hart, dass alle Passagiere synchron nach vorne segelten.",
      "time": "day",
-     "props": [],
+     "props": [
+      {
+       "type": "lib_glasscheibe"
+      }
+     ],
+     "actors": [
+      {
+       "id": "mann",
+       "speaks": true,
+       "action": "wave",
+       "emotion": "worried",
+       "emote": "",
+       "kind": "",
+       "hold": "salami",
+       "facing": "",
+       "say": "",
+       "pos": "right"
+      },
+      {
+       "id": "du",
+       "speaks": false,
+       "action": "shocked",
+       "emotion": "worried",
+       "emote": "?",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "left"
+      }
+     ],
+     "mood": "tense"
+    },
+    {
+     "text": "Der Busfahrer bremst so hart, dass ich nach vorne fliege.",
+     "see": "Der Busfahrer bremst so hart, dass ich nach vorne fliege.",
+     "place": "transit",
+     "time": "day",
      "actors": [
       {
        "id": "du",
+       "speaks": true,
        "action": "fall",
        "emotion": "shocked",
        "emote": "!",
-       "pos": "left",
-       "to": "center",
-       "speaks": true
-      },
-      {
-       "id": "fahrer",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "center",
+       "to": ""
       }
      ],
-     "shot": "event",
-     "mood": "panic",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+     "mood": "tense",
+     "crowd": "worried"
     },
     {
-     "text": "Meine Tasche flog auf und verteilte exakt vierzig unverpackte Bonbons.",
-     "image": "A bag spilling dozens of colorful candies all over the floor",
-     "who": [
-      "du"
-     ],
+     "text": "Meine Tasche fliegt auf und exakt vierzig unverpackte Bonbons rollen über den Boden.",
+     "see": "Meine Tasche fliegt auf und exakt vierzig unverpackte Bonbons rollen über den Boden.",
      "place": "transit",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Bonbons"
+     "time": "day",
+     "props": [
+      {
+       "type": "candyspill",
+       "pos": 540
+      }
      ],
-     "hud": "",
-     "status": "",
+     "actors": [
+      {
+       "id": "du",
+       "speaks": true,
+       "action": "shocked",
+       "emotion": "worried",
+       "emote": "",
+       "kind": "",
+       "hold": "bag",
+       "facing": "",
+       "say": "",
+       "pos": "left"
+      }
+     ],
+     "mood": "tense",
      "overlay": {
       "type": "counter",
       "label": "BONBONS",
-      "value": 40
-     },
-     "see": "Meine Tasche flog auf und verteilte exakt vierzig unverpackte Bonbons.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "shocked",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "rucksack"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+      "value": 40,
+      "unit": ""
+     }
     },
     {
-     "text": "Der Salami-Mann blickte mich an und sagte: Die gehören jetzt mir.",
-     "image": "The salami man smiling widely while pointing at the candy",
-     "who": [],
+     "text": "Der Salami-Mann sagt: Die gehören jetzt mir.",
+     "see": "Der Salami-Mann sagt: Die gehören jetzt mir.",
      "place": "transit",
-     "camera": "close",
-     "sfx": "none",
-     "highlight": [
-      "Salami-Mann"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Der Salami-Mann blickte mich an und sagte: Die gehören jetzt mir.",
      "time": "day",
-     "props": [],
+     "props": [
+      {
+       "type": "candyspill"
+      }
+     ],
+     "actors": [
+      {
+       "id": "mann",
+       "speaks": true,
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "kind": "",
+       "hold": "salami",
+       "facing": "",
+       "say": "MEIN!",
+       "pos": "right"
+      },
+      {
+       "id": "du",
+       "speaks": false,
+       "action": "sad",
+       "emotion": "worried",
+       "emote": "",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "left"
+      }
+     ],
+     "mood": "tense"
+    },
+    {
+     "text": "Eine Oma schnarcht laut auf dem Sitz neben mir.",
+     "see": "Eine Oma schnarcht laut auf dem Sitz neben mir.",
+     "place": "transit",
+     "time": "day",
+     "actors": [
+      {
+       "id": "oma",
+       "speaks": false,
+       "action": "sit",
+       "emotion": "",
+       "emote": "",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "right"
+      },
+      {
+       "id": "du",
+       "speaks": false,
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "left"
+      }
+     ],
+     "mood": "calm"
+    },
+    {
+     "text": "Ihr Schnarchen übertönt sogar den Motor.",
+     "see": "Ihr Schnarchen übertönt sogar den Motor.",
+     "place": "transit",
+     "time": "day",
+     "props": [
+      {
+       "type": "engine"
+      }
+     ],
+     "actors": [
+      {
+       "id": "oma",
+       "speaks": false,
+       "action": "sit",
+       "emotion": "",
+       "emote": "",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "center"
+      }
+     ],
+     "mood": "tense"
+    },
+    {
+     "text": "An meiner Haltestelle bleiben die Türen zu.",
+     "see": "An meiner Haltestelle bleiben die Türen zu.",
+     "place": "transit",
+     "time": "day",
+     "props": [
+      {
+       "type": "busdoor",
+       "pos": 760
+      }
+     ],
      "actors": [
       {
        "id": "du",
-       "action": "look_around",
-       "emotion": "sad",
+       "speaks": true,
+       "action": "shocked",
+       "emotion": "angry",
+       "emote": "!",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": 330,
+       "to": ""
+      }
+     ],
+     "mood": "tense",
+     "overlay": {
+      "type": "tag",
+      "text": "HALTESTELLE"
+     }
+    },
+    {
+     "text": "Ich drücke den Halteknopf zwanzig Mal.",
+     "see": "Ich drücke den Halteknopf zwanzig Mal.",
+     "place": "transit",
+     "time": "day",
+     "props": [
+      {
+       "type": "lib_halteknopf"
+      }
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "speaks": true,
+       "action": "point",
+       "emotion": "angry",
        "emote": "",
-       "pos": "left",
-       "speaks": false
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "center"
+      }
+     ],
+     "shot": "insert",
+     "mood": "tense",
+     "overlay": {
+      "type": "counter",
+      "label": "DRÜCKE",
+      "value": 20,
+      "unit": "MAL"
+     }
+    },
+    {
+     "text": "Der Fahrkartenautomat piept nur.",
+     "see": "Der Fahrkartenautomat piept nur.",
+     "place": "transit",
+     "time": "day",
+     "props": [
+      {
+       "type": "ticketbox",
+       "pos": 780
+      }
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "speaks": true,
+       "action": "shake",
+       "emotion": "worried",
+       "emote": "?",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": 330
+      }
+     ],
+     "mood": "tense"
+    },
+    {
+     "text": "Alle Fahrgäste schauen mich an.",
+     "see": "Alle Fahrgäste schauen mich an.",
+     "place": "transit",
+     "time": "day",
+     "actors": [
+      {
+       "id": "du",
+       "speaks": true,
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "center"
       },
       {
        "id": "mann",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
-    },
-    {
-     "text": "Du denkst, schlimmer kann es auf dieser Fahrt wirklich nicht mehr werden.",
-     "image": "Main character looking up to the ceiling with pure despair",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "schlimmer"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Du denkst, schlimmer kann es auf dieser Fahrt wirklich nicht mehr werden.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
-    },
-    {
-     "text": "Falsch, denn jetzt fing der Bus an, laut im Duett zu schnarchen.",
-     "image": "The entire bus vehicle with sleepy eyes and snoring sound waves",
-     "who": [],
-     "place": "transit",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "schnarchen"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "card",
-      "text": "ZZZ..."
-     },
-     "see": "Falsch, denn jetzt fing der Bus an, laut im Duett zu schnarchen.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "bus",
-       "action": "sleep",
-       "emotion": "happy",
-       "emote": "z",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
-    },
-    {
-     "text": "Die Haltestelle kam näher und ich wollte einfach nur noch rennen.",
-     "image": "Main character pressing the stop button nervously",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "pan_right",
-     "sfx": "tick",
-     "highlight": [
-      "Haltestelle"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Die Haltestelle kam näher und ich wollte einfach nur noch rennen.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "left",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
-    },
-    {
-     "text": "Doch die Türen blieben zu, weil der Automat streikte.",
-     "image": "Bus doors tightly shut with a big red error sign glowing",
-     "who": [],
-     "place": "transit",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Türen"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "stamp",
-      "text": "GESPERRT",
-      "color": "red"
-     },
-     "see": "Doch die Türen blieben zu, weil der Automat streikte.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "kasse",
+       "speaks": false,
        "action": "idle",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "right",
-       "speaks": false
+       "emotion": "worried",
+       "emote": "",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "right"
       }
      ],
-     "shot": "wide",
      "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+     "crowd": "watch"
     },
     {
-     "text": "Der Automat meinte trocken: Fahrkarte bitte erst beim nächsten Mal.",
-     "image": "Ticket machine with a digital face smiling mockingly",
-     "who": [],
+     "text": "Ich setze mich hin und schlafe einfach ein.",
+     "see": "Ich setze mich hin und schlafe einfach ein.",
      "place": "transit",
-     "camera": "close",
-     "sfx": "none",
-     "highlight": [
-      "Automat"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Der Automat meinte trocken: Fahrkarte bitte erst beim nächsten Mal.",
      "time": "day",
      "props": [
-      "kasse"
-     ],
-     "actors": [
       {
-       "id": "du",
-       "action": "idle",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
+       "type": "stuhl"
       }
      ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
-    },
-    {
-     "text": "Alle schauten mich an und warteten auf meine nächste Reaktion.",
-     "image": "All passengers turning their heads towards the main character simultaneously",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "alle"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Alle schauten mich an und warteten auf meine nächste Reaktion.",
-     "time": "day",
-     "props": [],
      "actors": [
       {
        "id": "du",
-       "action": "idle",
-       "emotion": "worried",
+       "speaks": false,
+       "action": "sit",
+       "emotion": "",
        "emote": "",
-       "pos": "center",
-       "speaks": true
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "center"
       }
      ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+     "mood": "calm"
     },
     {
-     "text": "Ich holte tief Luft und beschloss, einfach einzuschlafen.",
-     "image": "Main character closing eyes and pretending to sleep standing up",
-     "who": [
-      "du"
-     ],
+     "text": "Würdest du aussteigen oder einfach weiterschlafen?",
+     "see": "Würdest du aussteigen oder einfach weiterschlafen?",
      "place": "transit",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "einschlafen"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Ich holte tief Luft und beschloss, einfach einzuschlafen.",
      "time": "day",
-     "props": [],
      "actors": [
       {
        "id": "du",
-       "action": "sleep",
+       "speaks": true,
+       "action": "talk",
        "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
+       "emote": "?",
+       "kind": "",
+       "hold": "",
+       "facing": "",
+       "say": "",
+       "pos": "center"
       }
      ],
      "shot": "close",
      "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Inside a crowded city bus with windows showing a blurry street view"
+     "overlay": {
+      "type": "choice",
+      "a": "Aussteigen",
+      "b": "Weiterschlafen"
+     }
     }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "bonbon"
-  ],
-  "title": "Die Kunst, im Bus komplett durchzudrehen",
-  "created": 1796235571.0961998
+   ]
+  }
  },
  "2026-12-03 18:00": {
   "category": "vergleich",

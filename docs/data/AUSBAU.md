@@ -1356,5 +1356,10 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   wenn der Satz von Duft/Geruch/Rauch spricht. Der Mann hält die Salami auch im Folgesatz („Er schneidet sie mit dem Taschenmesser“) und bleibt im Bild. „schnarcht“, „schläft ein“:
   die Figur sitzt mit geschlossenen Augen und „zzz“ auf dem Bussitz (`_doze`, wird in `sanitize` und `_prepare` durchgereicht) – die Oma war hellwach. Neben `busdoor` entfallen
   Türrahmen und andere Türen. Selbsttest: `_bus281`.
+- Nachtrag nach dem zweiten Neubau (Video 282, verworfen): Im Gang des Busses stehen keine Möbel, Motoren oder Glasscheiben mehr („eine Scheibe Salami“ brachte eine
+  Glasscheibe, „übertönt den Motor“ einen V8-Motor, „setze mich hin“ einen Holzstuhl) – alles ab 0,6 m außer Bustür, Automat und Mitgebrachtem (`RIDE_CARRY_RE`: Koffer,
+  Kinderwagen, Fahrrad …) entfällt. Mit der Salami in der Hand winkt und zeigt der Mann nicht (sie lag vor dem Gesicht); „packt eine Salami aus“ ist kein Bild der Wurst
+  allein (`insert`), sondern der Mann mit der Salami. Oma/Opa ohne Besetzung haben graue Haare. Selbsttest: `_bus282`.
+  Der dritte Neubau rendert dasselbe Drehbuch noch einmal (`make` mit Thema `plan:2026-12-03 13:00`; der Plan enthält dafür das Drehbuch von 282 mit fester Besetzung).
 - Noch offen: Der „schnarchende Bus“ und das „lebendige Handy“ haben kein eigenes Bild (Figur mit Schreck, Karte „ZZZ…“); Fahrgäste fallen bei der Vollbremsung nicht mit
   (nur die Hauptfigur); die Bustür ist nicht höher als die Figur; atmen/schnarchen des Sitznachbarn sieht man nicht.

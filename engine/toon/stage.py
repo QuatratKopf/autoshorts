@@ -300,6 +300,8 @@ def _prepare(scene, cast):
             main_shirts = {str(v.get("shirt") or "blau").lower() for k_, v in cast.items() if isinstance(v, dict) and k_.lower() in MAIN_IDS}
             st_r = sum(map(ord, aid.lower())) % len(pool_r)
             spec = next((pool_r[(st_r + j) % len(pool_r)] for j in range(len(pool_r)) if pool_r[(st_r + j) % len(pool_r)]["shirt"] not in main_shirts), pool_r[st_r])
+            if re.search(r"(?:^|_)(?:oma|opa|rentner|rentnerin)(?:$|_|\d)", aid.lower()):
+                spec = dict(spec, hair_color="grau", **({"hair": "bun"} if pool_r is FEM_LOOKS else {}))   # Oma und Opa haben graue Haare
         elif not spec and not a.get("kind") and aid.lower() not in MAIN_IDS and i > 0:
             spec = GROUP_LOOKS[(i + len(aid)) % len(GROUP_LOOKS)]   # Nebenfigur ohne Besetzung: kein Zwilling der Hauptfigur
         elif not spec and not a.get("kind") and aid.lower() in MAIN_IDS:
@@ -2927,6 +2929,7 @@ RIDE_SALAMI_RE = r"\bsalami|\bwurst\b|mettwurst|\bknacker"
 RIDE_DOOR_RE = r"\btür(?:en)?\b|bustür|ausstieg"
 RIDE_TICKET_RE = r"automat|entwerter|fahrkarte|fahrschein|\bticket"
 RIDE_BRAKE_RE = r"brems\w*|vollbremsung|ruck\w*\b[^.!?]{0,30}\b(?:an|los)\b"
+RIDE_CARRY_RE = r"koffer|kinderwagen|buggy|fahrrad|bike|rollator|rollstuhl|gitarre|rucksack|tasche|bag|einkauf|regenschirm|umbrella|skateboard|roller"
 RIDE_SEATMATE_RE = r"sitznachbar|neben mir (?:saß|sitzt)|auf dem (?:sitz|platz) neben"
 
 
@@ -2942,7 +2945,10 @@ def _ride_story(scenes, main_id="du"):
             if str(a.get("wear") or "") == "headphones" and _re.search(r"kopfh|headphone", str(a.get("hold") or "").lower()):
                 a["hold"] = "phonemusic" if _re.search(r"musik|playlist|\blied|\bsong|lautstärke", low) else ""
         if str(sc.get("shot") or "") in ("graphic", "mirror", "insert") or isinstance(backdrop(sc), dict) or places.resolve(backdrop(sc)) != "transit":
-            continue
+            if not (str(sc.get("shot") or "") == "insert" and places.resolve(backdrop(sc)) == "transit" and _re.search(RIDE_SALAMI_RE, low)
+                    and [a for a in acts if not a.get("kind") and str(a.get("id") or "").lower() not in MAIN_IDS]):
+                continue
+            sc["shot"] = ""                                   # „Ein Mann packt eine Salami aus“ als Bild der Wurst allein (Video 282): der Mann packt sie aus
         props = [q for q in (sc.get("props") or []) if _pkey(q) not in ("bus", "lib_bus")]      # der Bus steht nicht im Bus
         if sc.get("shot") == "event":
             sc["shot"] = ""                                   # Ereignis-Einstellung macht die Figur klein – im Bus stand sie halb so groß neben den Fahrgästen
@@ -2952,7 +2958,7 @@ def _ride_story(scenes, main_id="du"):
             if len(acts) == 1 and str(acts[0].get("pos") or "") in ("left", "right") and not acts[0].get("to"):
                 acts[0]["pos"] = "center"
         humans = [a for a in acts if not a.get("kind")]
-        me = next((a for a in humans if str(a.get("id") or "").lower() in MAIN_IDS or str(a.get("id") or "") == main_id), None)
+        me = next((a for a in humans if str(a.get("id") or "").lower() in MAIN_IDS), None) or next((a for a in humans if str(a.get("id") or "") == main_id), None)
         drivers = [a for a in humans if a is not me and _re.search(r"fahrer|driver", str(a.get("id") or "").lower())]
         if drivers:                                           # der Busfahrer sitzt vorn am Steuer, er steht nicht zwischen den Fahrgästen im Gang
             acts = [a for a in acts if a not in drivers]
@@ -2961,7 +2967,8 @@ def _ride_story(scenes, main_id="du"):
                 me["pos"] = "center"
         others = [a for a in humans if a is not me and not _re.fullmatch(THING_ID_RE, str(a.get("id") or "").lower())]
         if _re.search(RIDE_SALAMI_RE, low) and not denied(RIDE_SALAMI_RE, low):
-            man = others[0] if others else None
+            man = others[0] if others else next((a for a in humans if str(a.get("id") or "").lower() not in MAIN_IDS), None)
+            me = None if man is me else me
             if man is None:                                   # „Ein Mann packte eine Salami aus“ ohne Figur im Bildplan: der Mann kommt ins Bild
                 man = {"id": salami_id or "mann", "action": "idle", "emotion": "happy", "emote": "", "pos": "center" if me is None else "right", "speaks": False,
                        "kind": "", "facing": "", "say": ""}
@@ -3017,6 +3024,20 @@ def _ride_story(scenes, main_id="du"):
             sc["_salami"] = True
         if any(_pkey(q) == "busdoor" for q in props):
             props = [q for q in props if _pkey(q) == "busdoor" or not _re.search(r"tür|door|rahmen|frame", _pkey(q))]
+        # Dritter Durchgang (Video 282, verworfen): „eine Scheibe Salami“ stellte eine Glasscheibe in den Gang, „übertönt den Motor“ einen V8-Motor neben die Oma,
+        # „setze mich hin“ einen Holzstuhl neben den Bussitz; beim Winken hielt der Mann die Salami vors Gesicht.
+        def _big_r(q):
+            k_ = _pkey(q)
+            if k_ in ("busdoor", "ticketbox", "candyspill") or _re.search(RIDE_CARRY_RE, k_):
+                return False
+            return (extras.REAL_M.get(k_) or extras.SIZES.get(k_, (0,))[0]) >= 0.6 or bool(_re.search(r"scheibe|stuhl|chair|engine|motor|tisch|table|sessel|sofa", k_))
+        props = [q for q in props if not _big_r(q)]          # Möbel, Motoren, Glasscheiben stehen nicht im Gang – nur was Fahrgäste mitnehmen (Koffer, Kinderwagen, Fahrrad)
+        for a in humans:
+            if str(a.get("hold") or "") == "salami" and str(a.get("action") or "") not in ("idle", "talk", "look_around", "sit", "laugh"):
+                a["action"] = "talk"                          # winken/zeigen mit der Salami: sie landete vor dem Gesicht
+        if sc.get("_salami") or any(str(a.get("hold") or "") == "salami" for a in acts):
+            if str(sc.get("shot") or "") == "insert":
+                sc["shot"] = ""                               # kein Bild der Wurst allein: der Mann mit der Salami ist die Szene
         small = [q for q in props if _on_table(_pkey(q)) or _pkey(q) in ("table", "lib_knoblauch", "lib_bremspedal")]
         if small:                                             # im Bus steht kein Tischchen: Kleines aus der Bibliothek entfällt (den Duft zeigt der Dampf, die Bremsung die Figur)
             props = [q for q in props if q not in small]

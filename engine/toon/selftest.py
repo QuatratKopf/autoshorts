@@ -1338,6 +1338,24 @@ def main():
         assert pr_[0].get("doze"), "Schlaf-Kennzeichen kommt beim Zeichnen an"
         for sc_ in T:
             assert frame(sc_, {"du": {"shirt": "blau"}}, 0.6).getbbox()
+    def _bus282():                                               # zweiter Neubau (Video 282, verworfen): Glasscheibe, Motor und Stuhl im Bus, Salami vor dem Gesicht, Wurst allein im Bild
+        A = lambda i, act="idle", **kw: {"id": i, "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Ein Mann packt seelenruhig eine komplette Salami aus.", "place": "transit", "time": "day", "shot": "insert", "props": ["salami"], "actors": [A("mann", "look_around")]},
+             {"text": "Der Mann bietet mir grinsend eine Scheibe Salami an.", "place": "transit", "time": "day", "props": ["glasscheibe"], "actors": [A("mann", "wave", pos="right"), A("du", "shocked", pos="left")]},
+             {"text": "Ihr Schnarchen übertönt sogar den Motor.", "place": "transit", "time": "day", "props": ["engine"], "actors": [A("oma", "sit")]},
+             {"text": "Ich setze mich hin und schlafe einfach ein.", "place": "transit", "time": "day", "props": ["stuhl"], "actors": [A("du", "sit")]},
+             {"text": "Neben mir steht ein riesiger Koffer im Gang.", "place": "transit", "time": "day", "props": ["koffer"], "actors": [A("du", "talk")]}]
+        stage.direct(T, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T))], "Eine völlig eskalierende Busfahrt", "comedy")
+        keys = lambda n: [stage._pkey(q) for q in T[n].get("props") or []]      # noqa: E731
+        act = lambda n, i: next((a for a in T[n].get("actors") or [] if a.get("id") == i), {})    # noqa: E731
+        assert T[0].get("shot") != "insert" and act(0, "mann").get("hold") == "salami" and not keys(0), ("der Mann packt die Salami aus – kein Bild der Wurst allein", T[0].get("shot"), T[0].get("actors"), keys(0))
+        assert act(1, "mann").get("hold") == "salami" and act(1, "mann").get("action") in ("talk", "idle") and not keys(1), ("Scheibe Salami ist keine Glasscheibe; Salami nicht vors Gesicht", T[1].get("actors"), keys(1))
+        assert not keys(2) and not keys(3), ("kein Motor und kein Stuhl im Gang", keys(2), keys(3))
+        look_ = stage._prepare({"place": "transit", "actors": [A("du"), A("oma", "sit")]}, {"du": {"shirt": "blau"}})[3][1]["look"]
+        assert look_.fem, "Oma ist eine Frau"
+        for sc_ in T:
+            assert frame(sc_, {"du": {"shirt": "blau"}}, 0.6).getbbox()
+    check("Prüfung 3.12. (Video 282): Bus ohne Glasscheibe, Motor, Stuhl; Salami in der Hand des Mannes", _bus282)
     check("Prüfung 3.12. (Video 281): Bus ohne Tischchen, Salami beim Schneiden, Schlafen im Sitzen, nur die Bustür", _bus281)
     check("Prüfung 3.12. (Video 280): Busfahrt – Dinge sind keine Figuren, Salami, Bustür, Automat, Sitz, Gang", _bus280)
 
