@@ -1,5 +1,5 @@
 {
- "updated": 1796255396.7465549,
+ "updated": 1796257202.4788208,
  "enough": true,
  "counted": 63,
  "total": 66,
@@ -46,9 +46,9 @@
    "name": "💡 Fakten",
    "n": 10,
    "avg_views": 1565,
-   "avg_likes": 42.0,
+   "avg_likes": 41.9,
    "like_rate": 2.68,
-   "avg_score": 2219
+   "avg_score": 2218
   },
   {
    "slug": "storys",
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 4,
-   "avg_views": 1195,
+   "avg_views": 1198,
    "avg_likes": 35.2,
-   "like_rate": 2.95,
-   "avg_score": 1734
+   "like_rate": 2.94,
+   "avg_score": 1736
   },
   {
    "slug": "musik",
@@ -115,7 +115,7 @@
   }
  ],
  "weights": {
-  "fakten": 1.1,
+  "fakten": 1.09,
   "grusel": 0.64,
   "tiere": 0.86,
   "whatif": 1.13,
@@ -141,8 +141,8 @@
   "unbekannte",
   "eines",
   "jede",
-  "klassikers",
-  "scheibe"
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
