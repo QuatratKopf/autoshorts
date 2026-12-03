@@ -1,7 +1,7 @@
 {
- "updated": 1796300432.0847843,
+ "updated": 1796302262.9887092,
  "enough": true,
- "counted": 64,
+ "counted": 65,
  "total": 66,
  "needed": 6,
  "categories": [
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 4,
-   "avg_views": 1202,
+   "avg_views": 1204,
    "avg_likes": 35.5,
    "like_rate": 2.95,
-   "avg_score": 1745
+   "avg_score": 1746
   },
   {
    "slug": "musik",
@@ -107,27 +107,27 @@
   {
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
-   "n": 2,
-   "avg_views": 538,
-   "avg_likes": 7.5,
-   "like_rate": 1.39,
-   "avg_score": 650
+   "n": 3,
+   "avg_views": 664,
+   "avg_likes": 9.7,
+   "like_rate": 1.46,
+   "avg_score": 809
   }
  ],
  "weights": {
-  "fakten": 1.09,
+  "fakten": 1.1,
   "grusel": 0.64,
-  "tiere": 0.88,
-  "whatif": 1.13,
-  "comedy": 1.29,
-  "vergleich": 0.91,
-  "motivation": 0.86,
+  "tiere": 0.89,
+  "whatif": 1.14,
+  "comedy": 1.3,
+  "vergleich": 0.92,
+  "motivation": 0.87,
   "nachricht": 0.5
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1964 Aufrufe, 2.13 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 538 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2072 zu 1349 Punkte).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 664 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2057 zu 1349 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -137,12 +137,12 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "nummer",
   "unbekannte",
-  "klassikers",
+  "countdown",
+  "nummer",
   "eines",
-  "scheibe",
-  "jede"
+  "klassikers",
+  "scheibe"
  ],
  "top": [
   {
@@ -201,11 +201,11 @@
    "id": 241,
    "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
    "category": "nachricht",
-   "views": 395,
+   "views": 397,
    "likes": 4,
    "comments": 0,
    "shares": 0,
-   "score": 455
+   "score": 457
   },
   {
    "id": 196,
