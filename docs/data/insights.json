@@ -1,5 +1,5 @@
 {
- "updated": 1796326983.3201947,
+ "updated": 1796328771.159487,
  "enough": true,
  "counted": 66,
  "total": 68,
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 11,
-   "avg_views": 1573,
+   "avg_views": 1574,
    "avg_likes": 41.7,
    "like_rate": 2.65,
-   "avg_score": 2221
+   "avg_score": 2222
   },
   {
    "slug": "storys",
@@ -75,16 +75,16 @@
    "avg_views": 1305,
    "avg_likes": 31.3,
    "like_rate": 2.4,
-   "avg_score": 1791
+   "avg_score": 1792
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 4,
-   "avg_views": 1209,
+   "avg_views": 1211,
    "avg_likes": 35.8,
-   "like_rate": 2.96,
-   "avg_score": 1756
+   "like_rate": 2.95,
+   "avg_score": 1758
   },
   {
    "slug": "musik",
@@ -99,19 +99,19 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 3,
-   "avg_views": 930,
+   "avg_views": 931,
    "avg_likes": 23.0,
    "like_rate": 2.47,
-   "avg_score": 1295
+   "avg_score": 1296
   },
   {
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 3,
-   "avg_views": 673,
-   "avg_likes": 10.0,
-   "like_rate": 1.49,
-   "avg_score": 823
+   "avg_views": 677,
+   "avg_likes": 10.3,
+   "like_rate": 1.53,
+   "avg_score": 832
   }
  ],
  "weights": {
@@ -119,14 +119,14 @@
   "grusel": 0.64,
   "tiere": 0.89,
   "whatif": 1.14,
-  "comedy": 1.3,
+  "comedy": 1.29,
   "vergleich": 0.92,
   "motivation": 0.87,
   "nachricht": 0.5
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1965 Aufrufe, 2.13 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 673 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 677 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2062 zu 1350 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
@@ -141,8 +141,8 @@
   "countdown",
   "nummer",
   "scheibe",
-  "jede",
-  "klassikers"
+  "klassikers",
+  "jede"
  ],
  "top": [
   {
