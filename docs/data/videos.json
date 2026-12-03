@@ -11477,5 +11477,51 @@
   "slot": "2026-12-03 21:00",
   "review_at": 1796321921.5353205,
   "error": "Bei der Prüfung verworfen: Prüfung: Figur nie im Eis, leere Bilder, Turnschuh statt Stiefel, Funk-Tafel abgeschnitten"
+ },
+ {
+  "id": 288,
+  "category": "whatif",
+  "topic": "Was wäre, wenn du für 70 Jahre in einem Gletscher eingefroren wärst?",
+  "status": "rendered",
+  "created": 1796324587.053769,
+  "trend": {
+   "title": "glacier",
+   "source": "Google Trends"
+  },
+  "title": "Siebzig Jahre im Gletscher eingefroren",
+  "description": "Was passiert mit deinem Körper im ewigen Eis?\nEin Gletscher gibt nach Jahrzehnten ein Geheimnis frei.\nWürdest du nach dem Auftauen noch eine Chance haben?",
+  "hashtags": [
+   "#shorts",
+   "#gletscher",
+   "#wissenschaft",
+   "#fakten",
+   "#schweiz",
+   "#experiment",
+   "#fyp"
+  ],
+  "tags": [
+   "gletscher",
+   "einfrieren",
+   "schweiz",
+   "alpen",
+   "wissenschaft",
+   "körper",
+   "physik",
+   "biologie",
+   "mumie",
+   "schweizer alpen"
+  ],
+  "thumb_text": "70 JAHRE IM EIS",
+  "missing": null,
+  "cover_ms": 82025,
+  "duration": 81.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
