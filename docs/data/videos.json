@@ -11125,5 +11125,48 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7714795755881434407?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 280,
+  "category": "comedy",
+  "topic": "Skurrile Situationen mit nervigen Mitmenschen im öffentlichen Verkehr",
+  "status": "review",
+  "created": 1796292613.7598858,
+  "title": "Die Kunst, im Bus komplett durchzudrehen",
+  "description": "Warum sind öffentliche Verkehrsmittel ein Magnet für seltsame Typen?\nEin ganz normaler Dienstag im Stadtbus eskaliert völlig.\nSitzt du am Fenster oder lieber ganz nah an der Tür?",
+  "hashtags": [
+   "#shorts",
+   "#comedy",
+   "#öpnv",
+   "#bus",
+   "#relatable",
+   "#alltag",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "oepnv",
+   "bus fahren",
+   "nervige menschen",
+   "comedy",
+   "alltag",
+   "eskalation",
+   "gen z",
+   "humor"
+  ],
+  "thumb_text": "BUS-ESKALATION",
+  "missing": null,
+  "cover_ms": 73497,
+  "duration": 73.4,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-03 13:00",
+  "review_at": 1796293171.4185965
  }
 ]
