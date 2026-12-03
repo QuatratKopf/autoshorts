@@ -290,6 +290,9 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
            Nimm nur Requisiten, die an diesen Ort gehören (kein Karton mitten auf der Straße als Ersatz für einen Supermarkt –
            dafür gibt es den Ort "supermarket").
   "actors": 1–2 Figuren, z. B. [{"id": "mia", "action": "run", "emotion": "scared", "emote": "!", "pos": "offleft", "to": "center", "speaks": true}]
+     Figuren sind nur Menschen, Tiere und Wesen. Dinge (Handy, Display, Bus, Automat, Kasse, Tür, Sitz) sind NIE eine Figur – sie gehören in "props" oder in "hold"
+     der Figur, die sie benutzt. Nebenfiguren ohne Namen heißen nach ihrer Rolle ("mann", "frau", "oma", "sitznachbar") – in jeder Szene dieselbe Kennung.
+     Im Bus/in der Bahn ("place": "transit"): salami (Salami mit Taschenmesser, auch als "hold"), ticketbox (Fahrkartenautomat), busdoor (geschlossene Bustür).
      action: idle, talk, walk, run, wave, point, shocked, sad, jump, think, sit, sleep, dance, look_around, fall, shake (schüttelt aus, was sie hält – NICHT für Kopfschütteln, dafür idle),
              float (schwebt schwerelos in der Luft – dann schweben auch die Dinge aus "props" mit; für Sätze über Schweben, Abheben, fehlende Schwerkraft)
              Körper-Reaktionen: cower (zuckt zusammen, zieht den Kopf ein), freeze (erstarrt), tremble (Hände zittern), shiver (friert: Arme um den Körper, bibbert), blink (blinzelt), pupils (Pupillen weiten sich),

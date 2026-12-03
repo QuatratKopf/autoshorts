@@ -21,6 +21,13 @@ CALL_ARM = (106, 70)    # Oberarm/Unterarm für „Handy am Ohr“
 TALL_OV = ("phone", "checklist", "note")
 NO_FURNITURE = ("restaurant", "diningroom", "bathroom", "hallway", "supermarket", "supermarket_empty", "station", "transit", "basement", "attic", "hospital", "serverroom", "chapel", "tattoostudio", "nailstudio", "barbershop", "hairsalon", "controlroom", "throneroom", "royalmuseum", "cockpit")
 MAIN_IDS = ("du", "ich", "held", "hero", "main", "erzähler", "narrator", "a0")
+ROLE_MALE_RE = r"(?:^|_)(?:mann|herr|opa|kerl|typ|junge|vater|papa|onkel|bruder|sohn|sitznachbar|nachbar|busfahrer|fahrer|kontrolleur|schaffner|rentner)(?:$|_|\d)|mann$"
+ROLE_FEM_RE = r"(?:^|_)(?:frau|oma|dame|mutter|mama|tante|schwester|tochter|sitznachbarin|nachbarin|busfahrerin|fahrerin|kontrolleurin|schaffnerin|rentnerin)(?:$|_|\d)|frau$"
+AISLE_PLACES = ("transit", "supermarket", "supermarket_empty", "cinema", "chapel", "station", "hospital", "classroom")   # Orte mit eigenem (Mittel-)Gang: „über den Gang“ meint dort keinen Flur
+# Dinge als „Figur“ im Bildplan (Prüfung 3.12.2026, Video 280): Die Text-KI besetzte das Handy, den Bus und den Fahrkartenautomaten als Figuren („phone“, „bus“,
+# „kasse“) – ohne Besetzung zeichnete die Regie dafür fremde Menschen im Pulli. Solche Namen sind keine Menschen; ohne eigene Besetzung (kind/look) entfallen sie.
+THING_ID_RE = (r"(?:phone|handy|smartphone|display|bildschirm|screen|bus|bahn|zug|tram|auto|car|kasse|automat|fahrkartenautomat|ticketautomat|entwerter|"
+               r"tuer|tür|türen|door|sitz|seat|tasche|rucksack|bag|haltestelle|salami|bonbons?|musik|playlist|kopfhörer|headphones)(?:_?\d+)?")
 
 
 def _x(v, default):
@@ -267,6 +274,8 @@ def _prepare(scene, cast):
     raw = [a for a in (scene.get("actors") or []) if isinstance(a, dict)]
     if "actors" not in scene and not event:
         raw = [{"id": next(iter(cast), "held"), "action": "talk", "speaks": True}]
+    raw = [a for a in raw if a.get("kind") or isinstance(a.get("look"), dict) or (isinstance(cast.get(str(a.get("id") or "")), dict) and cast.get(str(a.get("id") or "")))
+           or not re.fullmatch(THING_ID_RE, str(a.get("id") or "").lower().strip())]   # „phone“, „bus“, „kasse“ als Figur ohne Besetzung: kein Mensch (Video 280)
     if place in ("germany", "worldmap"):       # auf der Karte stehen keine Figuren
         raw = []
     if event:            # Ereignis-Einstellung: das Geschehen groß, höchstens eine kleine Figur am Rand als Zuschauer
@@ -282,6 +291,13 @@ def _prepare(scene, cast):
         spec = cast.get(aid) if isinstance(cast.get(aid), dict) else {}
         if not spec and isinstance(a.get("look"), dict):
             spec = a["look"]
+        elif not spec and not a.get("kind") and aid.lower() not in MAIN_IDS and re.search(ROLE_MALE_RE + "|" + ROLE_FEM_RE, aid.lower()):
+            # „mann“ ohne Besetzung war je nach Platz im Bild eine rothaarige Frau im Pulli der Hauptfigur oder gar nicht da (Prüfung 3.12.2026, Video 280:
+            # der „Salami-Mann“): Rollen mit Geschlecht im Namen bekommen in jeder Szene dasselbe passende Aussehen, nie den Pulli der Hauptfigur.
+            pool_r = MALE_LOOKS if re.search(ROLE_MALE_RE, aid.lower()) and not re.search(ROLE_FEM_RE, aid.lower()) else FEM_LOOKS
+            main_shirts = {str(v.get("shirt") or "blau").lower() for k_, v in cast.items() if isinstance(v, dict) and k_.lower() in MAIN_IDS}
+            st_r = sum(map(ord, aid.lower())) % len(pool_r)
+            spec = next((pool_r[(st_r + j) % len(pool_r)] for j in range(len(pool_r)) if pool_r[(st_r + j) % len(pool_r)]["shirt"] not in main_shirts), pool_r[st_r])
         elif not spec and not a.get("kind") and aid.lower() not in MAIN_IDS and i > 0:
             spec = GROUP_LOOKS[(i + len(aid)) % len(GROUP_LOOKS)]   # Nebenfigur ohne Besetzung: kein Zwilling der Hauptfigur
         elif not spec and not a.get("kind") and aid.lower() in MAIN_IDS:
@@ -1009,9 +1025,15 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 sw, sh = 62 * scale, 74 * scale
                 d0 = ImageDraw.Draw(frame, "RGBA")
                 sx = x - facing * 6 * scale
-                d0.rounded_rectangle((sx - sw, gy - sh, sx + sw, gy + 4), 14 * scale, fill=(150, 104, 70) if not night else (86, 70, 80), outline=INK, width=6)
-                d0.rounded_rectangle((sx - sw - 8, gy - sh - 16 * scale, sx + sw + 8, gy - sh + 8 * scale), 12 * scale,
-                                     fill=(214, 90, 80) if not night else (120, 70, 86), outline=INK, width=6)
+                if place == "transit":                       # im Bus sitzt niemand auf einem braunen Hocker im Gang (Prüfung 3.12.2026, Video 280): ein blauer Bussitz mit Lehne
+                    d0.rounded_rectangle((sx - sw - 14, gy - sh - 210 * scale, sx + sw + 14, gy - sh + 6 * scale), 30 * scale, fill=(52, 96, 170), outline=INK, width=6)
+                    d0.rounded_rectangle((sx - sw + 6, gy - sh - 190 * scale, sx + sw - 6, gy - sh - 100 * scale), 22 * scale, fill=(72, 120, 196))
+                    d0.rectangle((sx - 16 * scale, gy - sh + 20 * scale, sx + 16 * scale, gy + 2), fill=(90, 96, 110), outline=INK, width=5)
+                    d0.rounded_rectangle((sx - sw - 20, gy - sh - 20 * scale, sx + sw + 20, gy - sh + 30 * scale), 18 * scale, fill=(40, 78, 146), outline=INK, width=6)
+                else:
+                    d0.rounded_rectangle((sx - sw, gy - sh, sx + sw, gy + 4), 14 * scale, fill=(150, 104, 70) if not night else (86, 70, 80), outline=INK, width=6)
+                    d0.rounded_rectangle((sx - sw - 8, gy - sh - 16 * scale, sx + sw + 8, gy - sh + 8 * scale), 12 * scale,
+                                         fill=(214, 90, 80) if not night else (120, 70, 86), outline=INK, width=6)
             car_x = next((px_ for k_, px_ in props if extras.PROP_ALIASES.get(k_, k_) in ("schoolcar", "schoolcar_brake")), None) if a.get("incar") is not None else None
             if car_x is not None and not close:              # sitzt im Fahrschulwagen: nur Kopf und Schultern hinter der Scheibe, der Wagen liegt davor (extras.FRONT)
                 sc_c = scale * 0.8
@@ -1746,6 +1768,12 @@ def direct(scenes, times, topic="", style="", look=""):
             has_bd = True
         hint = None if has_bd or deep_f else _hint(sc.get("text"))
         said = None if has_bd or place in MAPS or deep_f else _said_place(sc.get("text"))
+        if places.resolve(place) in AISLE_PLACES and _re0.search(r"\bgang\b", str(sc.get("text") or "").lower()) \
+                and not _re0.search(r"\bflur\b|korridor|treppenhaus|hotel", str(sc.get("text") or "").lower()):
+            if isinstance(hint, str) and places.resolve(hint) == "hallway":
+                hint = None                               # „legte sich über den Gang“ im Bus: der Mittelgang des Busses, kein Hotelflur (Prüfung 3.12.2026, Video 280)
+            if said and places.resolve(said) == "hallway":
+                said = None
         if isinstance(hint, str) and not said and not has_bd:
             # „… schickt dir einen Countdown zu deiner Dachbodentür“: der Ort steckt nur in einem zusammengesetzten Ding-Wort – nennt die
             # Bildbeschreibung ausdrücklich einen anderen Ort („schläft im dunklen Schlafzimmer“), gilt der (Video 192: schlief auf dem Dachboden)
@@ -2880,8 +2908,93 @@ def direct(scenes, times, topic="", style="", look=""):
     _giant_story(scenes, topic, main_id)
     _cellar_story(scenes, topic, main_id)
     _candy_spill(scenes)
+    _ride_story(scenes, main_id)
     _never_empty(scenes, main_id)
     return scenes
+
+
+# Busfahrt (Prüfung 3.12.2026, Video 280 „Die Kunst, im Bus komplett durchzudrehen“): Im Bus stimmte fast kein Bild. Das Handy, der Bus und der Automat standen
+# als fremde Menschen im Gang (jetzt `THING_ID_RE` in `_prepare`), die Figur trug Kopfhörer und hielt ein zweites Paar in der Hand, zum Mann mit der Salami
+# zeigten drei Fahrgäste ins Leere, die Hauptfigur war in „Ereignis“-Einstellungen halb so groß wie die Fahrgäste, „die Türen blieben zu“ zeigte eine braune
+# Zimmertür, der Fahrkartenautomat fehlte, der Sitznachbar stand, und geschlafen wurde auf einem Hocker. Diese Regie läuft ganz am Ende über alle Szenen im
+# Innenraum von Bus und Bahn (`transit`); die Kopfhörer-Regel gilt überall.
+RIDE_SALAMI_RE = r"\bsalami|\bwurst\b|mettwurst|\bknacker"
+RIDE_DOOR_RE = r"\btür(?:en)?\b|bustür|ausstieg"
+RIDE_TICKET_RE = r"automat|entwerter|fahrkarte|fahrschein|\bticket"
+RIDE_BRAKE_RE = r"brems\w*|vollbremsung|ruck\w*\b[^.!?]{0,30}\b(?:an|los)\b"
+RIDE_SEATMATE_RE = r"sitznachbar|neben mir (?:saß|sitzt)|auf dem (?:sitz|platz) neben"
+
+
+def _ride_story(scenes, main_id="du"):
+    import re as _re
+    salami_id = None
+    for sc in scenes:
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        for a in acts:                                        # Kopfhörer auf dem Kopf UND ein zweites Paar in der Hand: das Paar in der Hand entfällt, zur Musik hält die Figur das Handy
+            if str(a.get("wear") or "") == "headphones" and _re.search(r"kopfh|headphone", str(a.get("hold") or "").lower()):
+                a["hold"] = "phonemusic" if _re.search(r"musik|playlist|\blied|\bsong|lautstärke", low) else ""
+        if str(sc.get("shot") or "") in ("graphic", "mirror", "insert") or isinstance(backdrop(sc), dict) or places.resolve(backdrop(sc)) != "transit":
+            continue
+        props = [q for q in (sc.get("props") or []) if _pkey(q) not in ("bus", "lib_bus")]      # der Bus steht nicht im Bus
+        if sc.get("shot") == "event":
+            sc["shot"] = ""                                   # Ereignis-Einstellung macht die Figur klein – im Bus stand sie halb so groß neben den Fahrgästen
+        things = [a for a in acts if not a.get("kind") and not isinstance(a.get("look"), dict) and _re.fullmatch(THING_ID_RE, str(a.get("id") or "").lower().strip())]
+        if things:                                            # „phone“, „bus“, „kasse“ als Figur: kein Mensch – die Hauptfigur steht dann allein und rückt in die Mitte
+            acts = [a for a in acts if a not in things]
+            if len(acts) == 1 and str(acts[0].get("pos") or "") in ("left", "right") and not acts[0].get("to"):
+                acts[0]["pos"] = "center"
+        humans = [a for a in acts if not a.get("kind")]
+        me = next((a for a in humans if str(a.get("id") or "").lower() in MAIN_IDS or str(a.get("id") or "") == main_id), None)
+        drivers = [a for a in humans if a is not me and _re.search(r"fahrer|driver", str(a.get("id") or "").lower())]
+        if drivers:                                           # der Busfahrer sitzt vorn am Steuer, er steht nicht zwischen den Fahrgästen im Gang
+            acts = [a for a in acts if a not in drivers]
+            humans = [a for a in humans if a not in drivers]
+            if me is not None and len(acts) == 1 and str(me.get("pos") or "") in ("left", "right") and not me.get("to"):
+                me["pos"] = "center"
+        others = [a for a in humans if a is not me and not _re.fullmatch(THING_ID_RE, str(a.get("id") or "").lower())]
+        if _re.search(RIDE_SALAMI_RE, low) and not denied(RIDE_SALAMI_RE, low):
+            man = others[0] if others else None
+            if man is None:                                   # „Ein Mann packte eine Salami aus“ ohne Figur im Bildplan: der Mann kommt ins Bild
+                man = {"id": salami_id or "mann", "action": "idle", "emotion": "happy", "emote": "", "pos": "center" if me is None else "right", "speaks": False,
+                       "kind": "", "facing": "", "say": ""}
+                acts.append(man)
+            man["hold"] = "salami"
+            if str(man.get("action") or "") in ("shocked", "run", "fall", "cower", "shake", "pant"):
+                man["action"] = "idle"
+            salami_id = str(man.get("id") or "mann")
+            sc["crowd"] = "" if me is None else sc.get("crowd")
+            props = [q for q in props if _pkey(q) != "salami"]
+            sc["_no_insert"] = True
+        if _re.search(RIDE_SEATMATE_RE, low) and others and str(others[0].get("action") or "") not in ("sleep", "fall"):
+            others[0]["action"] = "sit"                       # der Sitznachbar sitzt
+        if _re.search(RIDE_BRAKE_RE, low) and me is not None and _re.search(r"nach vorn|flog|flieg|segel|stürz|fiel|fall|rutsch|purzel", low):
+            me.update(action="fall", emotion="shocked", to="")
+        if _re.search(RIDE_DOOR_RE, low) and not denied(RIDE_DOOR_RE, low):
+            props = [q for q in props if _pkey(q) not in ("door", "door_locked", "busdoor")]
+            props = props[:1] + [{"type": "busdoor", "pos": 760}]
+            for a in humans:
+                if str(a.get("pos") or "") in ("center", "right", "") or isinstance(a.get("pos"), (int, float)):
+                    a["pos"] = 330 if a is me or len(humans) == 1 else 130
+                a["to"] = ""
+            sc["_no_insert"] = True
+        elif _re.search(RIDE_TICKET_RE, low) and not denied(RIDE_TICKET_RE, low):
+            props = [q for q in props if _pkey(q) not in ("lib_kasse", "kasse", "ticketbox", "register", "cashregister")]
+            props = props[:1] + [{"type": "ticketbox", "pos": 780}]
+            if not humans:                                    # nur Zuschauer-Menge vor dem Automaten: die Hauptfigur steht davor
+                me = {"id": main_id or "du", "action": "look_around", "emotion": "worried", "emote": "?", "pos": 330, "speaks": False, "kind": "", "facing": "", "say": "", "hold": ""}
+                acts.append(me)
+                humans = [me]
+                sc["crowd"] = ""
+            for a in humans:
+                if str(a.get("pos") or "") in ("center", "right", "") or isinstance(a.get("pos"), (int, float)):
+                    a["pos"] = 330
+            if str(sc.get("shot") or "") == "close":
+                sc["shot"] = ""                               # Großaufnahme der Figur zeigte den Automaten nicht, von dem der Satz spricht
+            sc["_no_insert"] = True
+        sc["props"], sc["actors"] = props, acts
 
 
 # Verstreute Bonbons (Ausbau 3.12.2026, Plan „Die Kunst, im Bus komplett durchzudrehen“): „Meine Tasche flog auf und verteilte exakt vierzig unverpackte

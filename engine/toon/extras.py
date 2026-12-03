@@ -5849,3 +5849,86 @@ def p_candyspill(d, x, t, s=1.0):
 PROPS["candyspill"] = p_candyspill
 FLOOR_WIDE = FLOOR_WIDE + ("candyspill",)
 FLOOR_FLAT = FLOOR_FLAT + ("candyspill",)
+
+
+# ------------------------------------------------------------------ Busfahrt (Prüfung 3.12.2026, Video 280 „Die Kunst, im Bus komplett durchzudrehen“)
+def p_salami(d, x, t, s=1.0):
+    """Salami mit Taschenmesser: „Ein Mann packte seelenruhig eine komplette Salami aus und schnitt sie mit Taschenmesser“ zeigte drei zeigende
+    Fahrgäste und keine Wurst. Lange dunkelrote Salami schräg im Papier, vorn zwei abgeschnittene Scheiben, davor das aufgeklappte rote Taschenmesser."""
+    _poly(d, [(x - 150, GROUND - 40), (x - 60, GROUND - 130), (x + 30, GROUND - 60), (x - 70, GROUND + 0)], (238, 232, 220))               # Papier
+    a, b = (x - 96, GROUND - 52), (x + 128, GROUND - 190)
+    d.line([a, b], fill=INK, width=92)                                                                                                    # Wurst
+    d.ellipse((a[0] - 46, a[1] - 46, a[0] + 46, a[1] + 46), fill=INK)
+    d.ellipse((b[0] - 46, b[1] - 46, b[0] + 46, b[1] + 46), fill=INK)
+    d.line([a, b], fill=(150, 44, 40), width=78)
+    d.ellipse((a[0] - 39, a[1] - 39, a[0] + 39, a[1] + 39), fill=(150, 44, 40))
+    d.line([(a[0] + 4, a[1] - 22), (b[0] - 26, b[1] - 16)], fill=(186, 70, 62), width=14)                                                 # Glanz
+    _o(d, (b[0] - 40, b[1] - 44, b[0] + 44, b[1] + 40), (206, 84, 74), 6)                                                                 # Anschnitt mit Fettaugen
+    for fx, fy in ((-12, -14), (14, -4), (-6, 14), (18, 18), (-22, 4)):
+        d.ellipse((b[0] + fx - 6, b[1] + fy - 6, b[0] + fx + 6, b[1] + fy + 6), fill=(250, 232, 220))
+    d.line([(a[0] - 40, a[1] + 24), (a[0] - 72, a[1] + 50)], fill=INK, width=8)                                                           # Zipfel mit Schnur
+    for i, sx in enumerate((132, 196)):                                                                                                   # Scheiben
+        _o(d, (x + sx - 34, GROUND - 60 - i * 6, x + sx + 34, GROUND - 16 - i * 6), (206, 84, 74), 6)
+        for fx, fy in ((-12, -4), (8, 4), (0, -10)):
+            d.ellipse((x + sx + fx - 5, GROUND - 38 - i * 6 + fy - 4, x + sx + fx + 5, GROUND - 38 - i * 6 + fy + 4), fill=(250, 232, 220))
+    _poly(d, [(x - 10, GROUND - 216), (x + 26, GROUND - 238), (x + 74, GROUND - 330), (x + 50, GROUND - 336)], STEEL)                     # Klinge
+    d.line([(x - 96, GROUND - 168), (x + 6, GROUND - 226)], fill=INK, width=44)                                                           # Griff
+    d.line([(x - 96, GROUND - 168), (x + 6, GROUND - 226)], fill=RED, width=30)
+    d.ellipse((x - 8, GROUND - 238, x + 14, GROUND - 216), fill=(226, 190, 96), outline=INK, width=4)
+    if int(t * 3) % 2 == 0:
+        d.line((x + 92, GROUND - 372, x + 92, GROUND - 336), fill=(250, 206, 60), width=7)
+        d.line((x + 74, GROUND - 354, x + 110, GROUND - 354), fill=(250, 206, 60), width=7)
+
+
+def p_ticketbox(d, x, t, s=1.0):
+    """Fahrkartenautomat im Bus oder an der Haltestelle: „Der Automat meinte trocken: Fahrkarte bitte erst beim nächsten Mal“ zeigte nur die Figur.
+    Schmaler Automat auf Standfuß mit blinkendem Bildschirm (rotes Kreuz), Tastenfeld, Münzschlitz und Ausgabefach, aus dem eine Fahrkarte ragt – ohne Schriftzug."""
+    _r(d, (x - 44, GROUND - 150, x + 44, GROUND - 6), (120, 126, 140), 10)                                                                 # Standfuß
+    _r(d, (x - 120, GROUND - 16, x + 120, GROUND + 6), (90, 96, 110), 8)
+    _r(d, (x - 130, GROUND - 560, x + 130, GROUND - 130), (250, 206, 60), 26)                                                              # Gehäuse
+    _r(d, (x - 100, GROUND - 530, x + 100, GROUND - 380), (40, 46, 60), 12, 6, shade=False)                                                # Bildschirm
+    on = int(t * 2.5) % 2 == 0
+    d.rounded_rectangle((x - 88, GROUND - 518, x + 88, GROUND - 392), 8, fill=(255, 226, 222) if on else (150, 210, 255))
+    if on:                                                                                                                                # rotes Kreuz: geht gerade nicht
+        d.line((x - 38, GROUND - 492, x + 38, GROUND - 418), fill=RED, width=16)
+        d.line((x + 38, GROUND - 492, x - 38, GROUND - 418), fill=RED, width=16)
+    else:
+        for k in range(3):
+            d.rounded_rectangle((x - 66, GROUND - 500 + k * 32, x + 66 - k * 30, GROUND - 484 + k * 32), 5, fill=(60, 110, 200))
+    for r_ in range(2):                                                                                                                   # Tasten
+        for c_ in range(3):
+            _r(d, (x - 96 + c_ * 44, GROUND - 356 + r_ * 44, x - 62 + c_ * 44, GROUND - 322 + r_ * 44), (232, 234, 240), 6, 4, shade=False)
+    _r(d, (x + 52, GROUND - 356, x + 100, GROUND - 278), (60, 64, 76), 8, 5, shade=False)                                                  # Münzschlitz
+    d.line((x + 76, GROUND - 340, x + 76, GROUND - 296), fill=(200, 204, 214), width=7)
+    _r(d, (x - 96, GROUND - 236, x + 96, GROUND - 160), (40, 46, 60), 10, 6, shade=False)                                                  # Ausgabefach
+    out = int(26 * min(1.0, _pop(t, 0.3, 0.5)))
+    _r(d, (x - 46, GROUND - 216 - out, x + 46, GROUND - 176), (255, 250, 236), 6, 5, shade=False)                                          # Fahrkarte
+    d.line((x - 30, GROUND - 204 - out, x + 30, GROUND - 204 - out), fill=(120, 126, 140), width=5)
+
+
+def p_busdoor(d, x, t, s=1.0):
+    """Geschlossene Bustür: „Doch die Türen blieben zu“ zeigte eine braune Zimmertür mitten im Bus. Zweiflügelige Falttür mit Glasscheiben, Gummilippe in der
+    Mitte, gelben Griffstangen und einem rot blinkenden Türlicht darüber."""
+    _r(d, (x - 190, GROUND - 640, x + 190, GROUND + 4), (90, 96, 110), 18)                                                                 # Rahmen
+    for sx in (-1, 1):
+        x0, x1 = (x - 170, x - 6) if sx < 0 else (x + 6, x + 170)
+        _r(d, (x0, GROUND - 600, x1, GROUND - 6), (196, 202, 214), 10, 6)
+        d.rounded_rectangle((x0 + 20, GROUND - 570, x1 - 20, GROUND - 260), 14, fill=(150, 206, 246), outline=INK, width=6)                # Scheibe
+        d.line((x0 + 40, GROUND - 330, x0 + 96, GROUND - 520), fill=(226, 242, 255), width=12)
+        d.rounded_rectangle((x0 + 20, GROUND - 220, x1 - 20, GROUND - 40), 12, outline=(150, 156, 170), width=6)
+        hx = x1 - 34 if sx < 0 else x0 + 34
+        d.line((hx, GROUND - 470, hx, GROUND - 250), fill=INK, width=20)                                                                   # Griffstange
+        d.line((hx, GROUND - 470, hx, GROUND - 250), fill=(250, 206, 60), width=10)
+    d.line((x, GROUND - 600, x, GROUND - 6), fill=INK, width=14)                                                                           # Gummilippe
+    lit = int(t * 3) % 2 == 0
+    d.ellipse((x - 26, GROUND - 696, x + 26, GROUND - 644), fill=(240, 60, 50) if lit else (120, 50, 50), outline=INK, width=6)            # Türlicht
+    if lit:
+        d.ellipse((x - 60, GROUND - 730, x + 60, GROUND - 610), fill=(255, 80, 60, 60))
+
+
+PROPS.update({"salami": p_salami, "ticketbox": p_ticketbox, "busdoor": p_busdoor})
+PROP_ALIASES.update({"wurst": "salami", "salamis": "salami", "taschenmesser": "salami", "fahrkartenautomat": "ticketbox", "ticketautomat": "ticketbox", "fahrscheinautomat": "ticketbox",
+                     "entwerter": "ticketbox", "ticket machine": "ticketbox", "bustür": "busdoor", "bustüren": "busdoor", "bus door": "busdoor"})
+SIZES["salami"] = (0.42, 1262)
+SIZES["ticketbox"] = (1.6, 1250)
+SIZES["busdoor"] = (2.2, 1238)

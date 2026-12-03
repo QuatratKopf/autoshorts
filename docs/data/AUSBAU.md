@@ -1336,3 +1336,21 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
 - Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. Die Zahl im Satz („vierzig“) bestimmt nicht die Anzahl der Bonbons im Bild (immer vierzehn);
   andere verstreute Dinge (Münzen, Murmeln, Popcorn) haben kein eigenes Bild. Hinweis: Titel, Beschreibung und Hashtags des Plans vom 2.12., 21 Uhr nennen ein
   Marken-Spiel und dessen Hersteller beim Namen – gezeichnet wurde nichts davon.
+
+## Prüfung 3.12.2026, 13-Uhr-Termin (Video 280 „Die Kunst, im Bus komplett durchzudrehen“, Kategorie `comedy`)
+- Dinge als Figur: Die Text-KI besetzte Handy, Bus und Fahrkartenautomat als Figuren („phone“, „bus“, „kasse“) – ohne Besetzung standen dafür fremde Menschen im Gang.
+  `stage.THING_ID_RE`: Solche Kennungen ohne `kind`/`look`/Besetzung sind keine Figur (`_prepare` lässt sie weg, `_ride_story` rückt die Hauptfigur in die Mitte).
+  `writer`: „Dinge sind NIE eine Figur“, Nebenfiguren heißen nach ihrer Rolle.
+- Rollen mit Geschlecht im Namen (`ROLE_MALE_RE`, `ROLE_FEM_RE`: mann, opa, sitznachbar, frau, oma …) bekommen in `_prepare` in jeder Szene dasselbe passende Aussehen
+  (`MALE_LOOKS`/`FEM_LOOKS` nach Kennung, nie der Pulli der Hauptfigur) – der „Salami-Mann“ war eine rothaarige Frau im grünen Pulli der Hauptfigur.
+- „… legte sich über den Gang“ im Bus spielte im Hotelflur: An Orten mit eigenem Gang (`AISLE_PLACES`: transit, supermarket, cinema, chapel, station, hospital, classroom)
+  macht das Wort „Gang“ keinen Flur mehr (außer mit Flur/Korridor/Treppenhaus/Hotel im Satz).
+- `stage._ride_story` (am Ende von `direct`, nur Ort `transit`): kein „Ereignis“-Bild im Bus (die Figur stand halb so groß neben den Fahrgästen); der Busfahrer steht nicht im
+  Gang; der Bus steht nicht als Requisite im Bus; Salami/Wurst im Satz → ein Mann hält sie (`salami`, kommt notfalls selbst ins Bild, keine zeigende Menge); Sitznachbar sitzt;
+  Vollbremsung mit „nach vorne“ → die Figur fällt; „Türen“ → `busdoor` statt Zimmertür; Automat/Fahrkarte → `ticketbox`, Figur daneben, keine Großaufnahme.
+  Überall: Kopfhörer auf dem Kopf und ein zweites Paar in der Hand → in der Hand das Handy mit Musik (`phonemusic`) oder nichts.
+- Neue Requisiten (`extras.py`): `salami` (Salami mit Taschenmesser und Scheiben, auch in der Hand), `ticketbox` (Fahrkartenautomat, Bildschirm blinkt mit rotem Kreuz),
+  `busdoor` (geschlossene Bustür mit Türlicht). Sitzen im Bus: blauer Bussitz mit Lehne statt braunem Hocker (`stage._frame`).
+- Selbsttest: `_bus280`.
+- Noch offen: Der „schnarchende Bus“ und das „lebendige Handy“ haben kein eigenes Bild (Figur mit Schreck, Karte „ZZZ…“); Fahrgäste fallen bei der Vollbremsung nicht mit
+  (nur die Hauptfigur); die Bustür ist nicht höher als die Figur; atmen/schnarchen des Sitznachbarn sieht man nicht.

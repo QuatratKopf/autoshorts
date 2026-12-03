@@ -1278,6 +1278,47 @@ def main():
             assert (t_ == 0.0 and not bb_) or (bb_ and bb_[0] > 200 and bb_[2] < 880 and bb_[1] >= stage.places.GROUND - 60), ("Bonbons bleiben im Bild und am Boden", t_, bb_)
     check("Ausbau 3.12.: Bonbon und verstreute Bonbons, Wohnwagen statt Trailer, Passant bekannt", _ausbau0312)
 
+    def _bus280():                                               # Prüfung 3.12.2026, Video 280 „Die Kunst, im Bus komplett durchzudrehen“
+        A = lambda i, act="idle", **kw: {"id": i, "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Aber der Sitznachbar atmete lauter als ein startender Jumbojet.", "place": "transit", "time": "day", "actors": [A("du", "shocked", pos="left"), A("mann", "pant", pos="right")]},
+             {"text": "Also setzte ich meine Kopfhörer auf und drehte die Musik auf Anschlag.", "place": "transit", "time": "day", "actors": [A("du", hold="kopfhörer")], "shot": "close"},
+             {"text": "Das Handy wurde plötzlich lebendig und verweigerte jede weitere Playlist.", "place": "transit", "time": "day", "actors": [A("du", "shocked", pos="left"), A("phone", "shake", pos="right")]},
+             {"text": "Ein Mann packte seelenruhig eine komplette Salami aus und schnitt sie mit Taschenmesser.", "place": "transit", "time": "day", "actors": [A("mann")]},
+             {"text": "Der Duft von Knoblauch und Verzweiflung legte sich wie Blei über den Gang.", "place": "transit", "time": "day", "actors": [A("du", "cower")]},
+             {"text": "Der Busfahrer bremste so hart, dass alle Passagiere synchron nach vorne segelten.", "place": "transit", "time": "day", "shot": "event",
+              "actors": [A("du", "fall", pos="left"), A("fahrer", "shocked", pos="right")]},
+             {"text": "Doch die Türen blieben zu, weil der Automat streikte.", "place": "transit", "time": "day", "actors": [A("du", "shake", pos="left"), A("kasse", pos="right")]},
+             {"text": "Der Automat meinte trocken: Fahrkarte bitte erst beim nächsten Mal.", "place": "transit", "time": "day", "props": ["kasse"], "actors": [A("du")]},
+             {"text": "Ich holte tief Luft und beschloss, einfach einzuschlafen.", "place": "transit", "time": "day", "actors": [A("du", "sleep")]},
+             {"text": "Im Hotel schlich ich leise über den Gang.", "place": "livingroom", "time": "day", "actors": [A("du", "walk")]}]
+        stage.direct(T, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T))], "Skurrile Situationen im Bus", "comedy")
+        keys = lambda n: [stage._pkey(q) for q in T[n].get("props") or []]      # noqa: E731
+        ids = lambda n: [str(a.get("id")) for a in T[n].get("actors") or []]    # noqa: E731
+        pl = lambda n: stage.places.resolve(stage.backdrop(T[n]))               # noqa: E731
+        assert all(pl(n) == "transit" for n in range(9)), ("alles spielt im Bus – „über den Gang“ ist kein Flur", [pl(n) for n in range(9)])
+        assert pl(9) == "hallway", ("im Hotel ist der Gang der Flur", pl(9))
+        assert not [a for a in T[1]["actors"] if a.get("wear") == "headphones" and "kopfh" in str(a.get("hold") or "").lower()], "Kopfhörer nicht doppelt"
+        assert ids(2) == ["du"] and ids(6) == ["du"], ("Handy und Automat sind keine Menschen", ids(2), ids(6))
+        assert [a.get("hold") for a in T[3]["actors"] if a.get("id") == "mann"] == ["salami"] and not T[3].get("crowd"), ("der Mann hält die Salami", T[3]["actors"], T[3].get("crowd"))
+        assert "fahrer" not in ids(5) and T[5].get("shot") != "event", ("Busfahrer steht nicht im Gang, keine Ereignis-Einstellung im Bus", ids(5), T[5].get("shot"))
+        assert "busdoor" in keys(6) and "door" not in keys(6), ("Bustür statt Zimmertür", keys(6))
+        assert "ticketbox" in keys(7) and ids(7) == ["du"], ("Fahrkartenautomat im Bild", keys(7), ids(7))
+        cast_ = {"du": {"shirt": "grün", "hair": "curly", "gender": "w"}}
+        looks = []
+        for n in (0, 3):
+            acts_ = stage._prepare(T[n], cast_)[3]
+            looks.append(acts_[ids(n).index("mann")]["look"])
+        assert looks[0] == looks[1] and not looks[0].fem, ("der Mann sieht in jeder Szene gleich aus und ist ein Mann", looks)
+        assert len(stage._prepare({"place": "transit", "actors": [A("du"), A("phone"), A("bus")]}, cast_)[3]) == 1, "Dinge ohne Besetzung sind keine Figuren"
+        assert len(stage._prepare({"place": "street", "actors": [A("du"), A("bus", kind="robot")]}, cast_)[3]) == 2, "mit eigener Art bleibt die Figur"
+        for sc_ in T[:9]:
+            for t_ in (0.1, 1.2):
+                assert frame(sc_, cast_, t_).getbbox()
+        for k_ in ("salami", "ticketbox", "busdoor"):
+            assert frame({"place": "transit", "actors": [{"id": "du", "pos": 300}], "props": [{"type": k_}]}).getbbox()
+            assert frame({"shot": "insert", "props": [{"type": k_}]}).getbbox()
+    check("Prüfung 3.12. (Video 280): Busfahrt – Dinge sind keine Figuren, Salami, Bustür, Automat, Sitz, Gang", _bus280)
+
     def _msg240():                                               # Prüfung 28.11.2026, Video 240 „Unbekannte Nummer schickt Countdown“: Bildschirme zeigen das Gesicht, Router blinkt rot, Nachricht bleibt der Einstieg
         du = lambda act, **kw: [{"id": "du", "action": act, "emotion": "scared", "pos": "center", **kw}]      # noqa: E731
         T = [{"text": "Eine unbekannte Nummer schickt dir plötzlich einen unheimlichen Countdown.", "place": "livingroom", "time": "night", "shot": "graphic", "actors": du("shocked", hold="phone"),
