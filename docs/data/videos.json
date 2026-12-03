@@ -11214,7 +11214,7 @@
   "id": 282,
   "category": "comedy",
   "topic": "Eine völlig eskalierende Busfahrt mit nervigen Mitmenschen – Ich-Erzählung im Stadtbus, alles spielt im Bus (place transit), mindestens 20 Sätze und gut 75 Sekunden. Diese Punkte der Reihe nach, jeder mit einem witzigen Vergleich oder Detail ausgeschmückt: Ich wollte nur kurz mit dem Bus in die Stadt. Der Sitznachbar atmet lauter als ein startender Jumbojet. Ich setze Kopfhörer auf und drehe die Musik auf. Mein Handy verweigert die Playlist und meldet: Keine Lust auf deinen Musikgeschmack. Ein Mann packt seelenruhig eine komplette Salami aus. Er schneidet die Salami mit dem Taschenmesser in Scheiben. Der Knoblauchduft zieht durch den ganzen Bus. Der Mann bietet mir grinsend eine Scheibe Salami an. Der Busfahrer bremst so hart, dass ich nach vorne fliege. Meine Tasche fliegt auf und exakt vierzig unverpackte Bonbons rollen über den Boden. Der Salami-Mann sagt: Die gehören jetzt mir. Eine Oma schnarcht laut auf dem Sitz neben mir. Ihr Schnarchen übertönt sogar den Motor. An meiner Haltestelle bleiben die Türen zu. Ich drücke den Halteknopf zwanzig Mal. Der Fahrkartenautomat piept nur. Alle Fahrgäste schauen mich an. Ich setze mich hin und schlafe einfach ein. Letzter Satz ist die Frage an die Zuschauer: Würdest du aussteigen oder einfach weiterschlafen? Im ersten Satz keine Requisiten und kein Wetter. Nebenfiguren heißen in actors „mann“ und „oma“; Handy, Bus, Automat und Türen sind keine Figuren. Keine Markennamen. Hashtags nur auf Deutsch. Titelbild-Text: BUS-ESKALATION",
-  "status": "rendered",
+  "status": "discarded",
   "created": 1796299838.677978,
   "title": "Völlig eskalierende Busfahrt mit nervigen Mitmenschen",
   "description": "Ich wollte doch nur kurz in die Stadt\nEine simple Busfahrt wird zum absoluten Albtraum mit Salami und Bonbons\nWürdest du aussteigen oder einfach weiterschlafen?",
@@ -11249,6 +11249,7 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "error": "Bei der Prüfung verworfen: Prüfung: Glasscheibe, Motor und Stuhl im Bus, Salami vor dem Gesicht"
  }
 ]
