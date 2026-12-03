@@ -1375,6 +1375,40 @@ def main():
         for sc_ in T:
             assert frame(sc_, {"du": {"shirt": "blau"}}, 0.6).getbbox()
     check("Prüfung 3.12. (Video 283): Busgeschichte spielt im Bus, nicht im Park", _bus283)
+
+    def _duell284():                                             # Video 284 „Streaming-Influencer gegen Kino-Betreiber“: derselbe Junge spielte beide, Europakarte zu „Euro“, Regen im Büro, Uhr über dem Kinoboden
+        from .. import writer
+        A = lambda i, act="idle", **kw: {"id": i, "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        C = {"streamer": {"shirt": "rot", "hair": "curly"}, "kinochef": {"shirt": "blau", "hair_color": "grau"}}
+        T = [{"text": "Wer verdient im harten Mediengeschäft wirklich mehr?", "who": ["streamer", "kinochef"], "place": "office", "time": "day", "actors": [A("du", "think")]},
+             {"text": "Der Streamer arbeitet im Homeoffice und hat fast null Fixkosten.", "who": ["streamer"], "place": "livingroom", "time": "day", "actors": [A("du", "sit")]},
+             {"text": "Zehntausend Abos bringen brutto fünfzigtausend Euro Umsatz im Monat.", "who": ["streamer"], "place": "office", "time": "day", "actors": [],
+              "overlay": {"type": "counter", "label": "MONATS-UMSATZ", "value": 50000, "unit": "EUROPÄISCHE WÄHRUNG"}},
+             {"text": "Der Zeitaufwand ist beim Kino rund um die Uhr, sieben Tage die Woche.", "who": ["kinochef"], "place": "cinema", "time": "night", "actors": [A("du", "shake")], "props": ["clock"]},
+             {"text": "Das Kino bleibt trotz allem ein echtes Gebäude mit bleibendem Wert.", "who": ["streamer"], "place": "cinema", "time": "day", "actors": [A("du", "walk")]},
+             {"text": "Der Haken beim Influencer, ein Bann zerstört die gesamte Existenz in Sekunden.", "who": ["streamer"], "place": "office", "time": "night", "weather": "storm", "actors": [A("du", "shocked")]},
+             {"text": "Am Ende gewinnt der Streaming-Star klar das finanzielle Duell.", "who": ["streamer"], "place": "office", "time": "day", "actors": [A("du", "jump")]}]
+        for s_ in T:
+            writer.role_actors(s_, C, [w for w in s_.get("who") or [] if w in C][:2])
+        ids = lambda n: [a["id"] for a in T[n]["actors"]]         # noqa: E731
+        assert ids(0) == ["streamer", "kinochef"], ("der erste Satz stellt beide vor", ids(0))
+        assert ids(1) == ["streamer"] and ids(3) == ["kinochef"], ("jede Rolle ihre eigene Figur", ids(1), ids(3))
+        assert ids(4) == ["kinochef"], ("„Das Kino bleibt“: der Satz entscheidet, nicht ein falsches who", ids(4))
+        D = [{"text": "Du gehst ins Kino.", "who": ["du"], "actors": [A("du")]}]
+        writer.role_actors(D[0], {"du": {"shirt": "blau"}, "tom": {"shirt": "rot"}}, ["du"])
+        assert D[0]["actors"][0]["id"] == "du", "ist „du“ besetzt, bleibt die Hauptfigur"
+        stage.direct(T, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T))], "Streaming-Influencer gegen Kino-Betreiber: Wer verdient mehr?", "vergleich")
+        g = stage.auto_graphic("50000 EUROPÄISCHE WÄHRUNG MONATS-UMSATZ. Zehntausend Abos bringen brutto fünfzigtausend Euro Umsatz im Monat.")
+        assert not g or g.get("type") != "map", ("Euro ist keine Europakarte", g)
+        assert not any((s_.get("graphic") or {}).get("type") == "map" for s_ in T), "keine Europakarte im Geld-Duell"
+        assert not any(str((q.get("type") if isinstance(q, dict) else q) or "") == "clock" for q in T[3].get("props") or []), ("„rund um die Uhr“ ist keine Wanduhr", T[3].get("props"))
+        assert not T[5].get("weather"), ("im Büro regnet es nicht", T[5].get("weather"))
+        assert stage.places.resolve(T[5].get("place")) == "office", ("„zerstört die Existenz“ ist eine Redensart, keine Trümmerlandschaft", T[5].get("place"))
+        assert stage._hint("Das Erdbeben zerstört die halbe Stadt.") == "ruins", "echte Zerstörung bleibt eine Ruine"
+        assert stage.places.resolve(T[1].get("place")) == "livingroom", ("das Homeoffice des Streamers liegt nicht im Kino des Gegners", T[1].get("place"))
+        for sc_ in T:
+            assert frame(sc_, C, 0.6).getbbox()
+    check("Prüfung 3.12. (Video 284): Duell mit zwei Figuren, Euro ohne Europakarte, kein Regen im Büro", _duell284)
     check("Prüfung 3.12. (Video 282): Bus ohne Glasscheibe, Motor, Stuhl; Salami in der Hand des Mannes", _bus282)
     check("Prüfung 3.12. (Video 281): Bus ohne Tischchen, Salami beim Schneiden, Schlafen im Sitzen, nur die Bustür", _bus281)
     check("Prüfung 3.12. (Video 280): Busfahrt – Dinge sind keine Figuren, Salami, Bustür, Automat, Sitz, Gang", _bus280)

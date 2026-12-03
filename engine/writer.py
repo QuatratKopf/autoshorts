@@ -164,6 +164,8 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
   Menschen: shirt/hat_color: blau, rot, grün, gelb, orange, lila, pink, türkis, grau, braun · hat: cap, helmet, beanie, bow, crown, headphones (Kopfhörer auf dem Kopf – in Musik-Videos setzt die Regie sie von selbst auf) oder ""
             hair: long, bun, ponytail, bob, curly oder "" (kurz) · gender: "w" für Frauen (auch mit kurzem Haar) · hair_color: braun, dunkelbraun, schwarz, blond, rot, grau · skin: weiß, hell, mittel, dunkel
             (gib jeder Figur eine andere Kombination aus Pulli-, Haarfarbe und Frisur, damit man sie sofort auseinanderhält)
+            Treten zwei Rollen gegeneinander an (z. B. "streamer" gegen "kinochef"), stehen BEIDE in "cast", und in "actors" steht als "id" immer die
+            Rolle, von der der Satz handelt – nie "du" für beide. Verspricht der erste Satz eine Überraschung, löst ein späterer Satz sie ausdrücklich auf.
             Besetze Frauen und Männer etwa gleich oft – auch die Hauptfigur „du“ ist in ungefähr jedem zweiten Video eine Frau
             (z. B. {"du": {"shirt": "lila", "hair": "ponytail", "hair_color": "blond", "gender": "w"}}); in Gruppen immer gemischt.
   Tiere/Wesen statt Mensch: "kind": cat, dog, spider, ghost, alien, robot, bird, dino, monster, fish, shark, bee, wasp, cow (Kuh, Rind), pig (Schwein),
@@ -1386,6 +1388,27 @@ def fix_years(js, topic):
     return js
 
 
+def role_actors(s, raw_cast, ids_w=()):
+    """Duell zweier besetzter Rollen: Steht in "actors" nur die Ersatzfigur „du“, wird daraus die Rolle der Szene (aus "who" oder aus dem Satz)."""
+    ids_w = list(ids_w or [])
+    roles_w = [str(k) for k, v in raw_cast.items() if isinstance(v, dict) and str(k).lower() not in ("du", "ich", "held", "hero", "main")]
+    acts_w = [a for a in (s.get("actors") or []) if isinstance(a, dict)]
+    if roles_w and acts_w and not any(isinstance(raw_cast.get(k), dict) for k in ("du", "ich", "held", "hero", "main")) \
+            and not any(str(a.get("id") or "") in roles_w for a in acts_w):
+        # Duell zweier besetzter Rollen („streamer“ gegen „kinochef“), aber in "actors" steht überall die Ersatzfigur „du“ (Prüfung 3.12.2026,
+        # Video 284: derselbe blonde Junge war Streamer UND Kinobetreiber): die Figur der Szene ist die Rolle aus "who" – sonst die Rolle, die der Satz nennt
+        low_w = s["text"].lower()
+        said_w = [k for k in roles_w if len(k) >= 4 and k.lower()[:4] in low_w]
+        free_w = list(said_w) if len(said_w) == 1 and len(ids_w) < 2 else (list(ids_w) or [])   # „Das Kino bleibt …“ mit who „streamer“: der Satz entscheidet
+        for a in acts_w:
+            if str(a.get("id") or "du").lower() in ("du", "ich", "held", "hero", "main") and not a.get("kind") and free_w:
+                a["id"] = free_w.pop(0)
+        if ids_w and free_w and len(acts_w) == 1 and str(s.get("shot") or "") not in ("graphic", "insert", "event", "close"):
+            acts_w[0]["pos"] = "left"                 # der Satz stellt beide vor: der Gegner steht daneben
+            s["actors"] = acts_w + [{"id": free_w.pop(0), "action": "idle", "emotion": "", "emote": "", "pos": "right"}]
+    return s
+
+
 def write_script(cat: dict, topic: str, trend=None, source=None) -> tuple[dict, str]:
     secs = int(cfg("target_seconds") or 60)
     from .state import STATE
@@ -1609,6 +1632,7 @@ def write_script(cat: dict, topic: str, trend=None, source=None) -> tuple[dict, 
             # überall stand die Ersatzfigur „du“): daraus werden die Figuren der Szene
             s["actors"] = [{"id": w, "action": "talk", "emotion": "", "emote": "", "speaks": n == 0,
                             "pos": "center" if len(ids_w) == 1 else ("left", "right")[n]} for n, w in enumerate(ids_w)]
+        role_actors(s, raw_cast, ids_w)
         s["place_desc"] = places.get(str(s.get("place") or ""), "")
         s["highlight"] = [str(h) for h in (s.get("highlight") or []) if str(h).strip()][:3]
         s["camera"] = str(s.get("camera") or "")

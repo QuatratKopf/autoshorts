@@ -1248,6 +1248,8 @@ def auto_graphic(text, hud=""):
     import re as _re
     raw = str(text or "").strip()
     low = raw.lower()
+    raw = _re.sub(r"(?i)\beurop\w+ währung\w*", "Euro", raw)   # Einheit „EUROPÄISCHE WÄHRUNG“ aus dem Drehbuch heißt Euro – sie ergab eine Europakarte mit Warnzeichen zu „fünfzigtausend Euro Umsatz“ (Prüfung 3.12.2026, Video 284)
+    low = raw.lower()
     kick = str(hud or "")[:36]
     if not _re.search(r"\d|\bTAG\b|\bJAHR", kick.upper()):
         kick = ""                                         # ein bloßer Ort („WALD“) ist keine Überschrift für eine Zahl
@@ -1791,6 +1793,8 @@ def direct(scenes, times, topic="", style="", look=""):
                 if places.resolve(see_pl) != places.resolve(place) and place in GENERIC:
                     sc["place"] = place = see_pl
         if not said and hint is None and topic_place and place == "livingroom" and not sc.get("props") and topic_place != place \
+                and not _re0.search(r"home-?office|zu ?hause|daheim|wohnzimmer|\bsofa|\bcouch", str(sc.get("text") or "").lower()) \
+                and not _re0.search(r"\bgegen\b|\bvs\.?\b|\boder\b", str(topic or "").lower()) \
                 and not (i and isinstance(scenes[i - 1], dict) and places.resolve(scenes[i - 1].get("place")) == topic_place):
             said = topic_place                            # ortlose Szene im Allerwelts-Wohnzimmer: dort spielen, wovon das Video handelt (Hollywood → Kino)
         if said:                                          # der Satz nennt den Ort selbst („in deinen Garten“, „im Keller“): das gilt
@@ -6266,6 +6270,8 @@ def _devices(scenes):
                 if not a.get("kind") and a.get("action") == "sit":
                     a["action"] = "idle"
         if isinstance(sc.get("props"), list):
+            if re.search(r"rund um die uhr", low):
+                sc["props"] = [p for p in sc["props"] if _pkey(p) != "clock"]        # Redewendung: keine Wanduhr, die im Kinosaal über dem Boden schwebt (Prüfung 3.12.2026, Video 284)
             if re.search(CLOCK_TIME_RE, low) and not re.search(r"wanduhr|armbanduhr|die uhr\b|der uhr\b|eine uhr\b|wecker|zeiger|tickt", low):
                 sc["props"] = [p for p in sc["props"] if _pkey(p) != "clock"]        # „um drei Uhr nachts“: eine Uhrzeit, keine Wanduhr auf dem Flurboden
             if re.search(r"wecker", low) and not denied(r"wecker", low) and "lib_wecker" in extras.SIZES:
@@ -8007,6 +8013,9 @@ def _time_weather(scenes, topic="", style=""):
         elif _re.search(DAY_RE, low) and sc.get("time") == "night" and not _re.search(NIGHT_RE, low):
             sc["time"] = "day"
         outdoor = rp in places.OUTDOOR or rp == "custom"
+        if not outdoor and rp in WALL_CLOCK_ROOMS + ("cinema", "supermarket", "gym", "restaurant", "cafe", "library", "museum") \
+                and str(sc.get("weather") or "") in ("rain", "storm", "snow", "wind"):
+            sc["weather"] = ""                            # das Drehbuch schreibt „storm“ ins Büro: es regnete im Zimmer (Prüfung 3.12.2026, Video 284) – Wetter nur draußen
         if outdoor and str(sc.get("weather") or "") in ("snow", "cold") and _re.search(SHIVER_RE, low) and not _re.search(r"(?:kein\w*|nicht|ohne|nie)\s+(?:\w+\s+){0,2}(?:kälte|frost|frier)", low):
             _shiver(sc)                                   # es schneit und der Satz spricht von Kälte: die Figur friert
         if outdoor and not sc.get("weather"):
@@ -8553,6 +8562,10 @@ def _said_place(text):
     return None
 
 
+_FIG_RUIN = r"(?:existenz|karriere|ruf|vertrauen|tr[aä]um\w*|leben|beziehung|freundschaft|kanal|konto|hoffnung\w*|pl[aä]n\w*|laune|zukunft|geschäft|stimmung|einkommen)"
+FIG_RUIN_RE = r"zerstört\w*\s+(?:[\wäöüß-]+\s+){0,3}" + _FIG_RUIN + r"\b|\b" + _FIG_RUIN + r"\s+(?:[\wäöüß-]+\s+){0,3}zerstört"
+
+
 def _hint(text):
     """Erster passender fester Ort – oder eine Landschaft, in der alle im Satz genannten Teile zusammenkommen."""
     import re as _re
@@ -8564,6 +8577,8 @@ def _hint(text):
                 continue                                  # „im Speicher der Sonde“, „Hauptspeicher“: Computerspeicher, kein Dachboden (Video 177)
             if target == "landfill" and not _re.search(r"müllhalde|müllberg|deponie", t) and _re.search(JUNK_TALK_RE, t):
                 continue                                  # „sendet nur noch Müll“, „Datenmüll“: Redensart, keine Müllkippe (Video 177)
+            if target == "ruins" and not _re.search(r"ruinen|trümmer|apokalypse", t) and _re.search(FIG_RUIN_RE, t):
+                continue                                  # „ein Bann zerstört die gesamte Existenz“: Redensart, keine Trümmerlandschaft (Prüfung 3.12.2026, Video 284)
             if isinstance(target, dict):
                 if merged is None:
                     merged = {k: (list(v) if isinstance(v, list) else v) for k, v in target.items()}
