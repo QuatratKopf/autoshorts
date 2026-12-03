@@ -1,779 +1,4 @@
 {
- "2026-12-02 18:00": {
-  "category": "nachricht",
-  "topic": "Eine unbekannte Nummer sendet dir einen Countdown und zwingt dich, eine geheime Falltür unter dem Teppich deines eigenen Kellers zu suchen – mit der Warnung, dass dich deine eigene Katze beobachtet.",
-  "trend": null,
-  "script": {
-   "title": "Unbekannte Nachricht im Keller: Der Countdown läuft",
-   "description": "Drei Uhr zwölf und plötzlich vibriert dein Handy im Dunkeln\nEine unbekannte Nummer schickt dir einen unheimlichen Countdown und beweist, dass sie alles über dich weiß.\nBleibst du im Bett oder gehst du in den Keller?",
-   "hashtags": [
-    "#shorts",
-    "#mystery",
-    "#countdown",
-    "#geschichte",
-    "#foryou",
-    "#viral",
-    "#creepypasta",
-    "#deutsch"
-   ],
-   "tags": [
-    "unbekannte nummer",
-    "countdown",
-    "keller geheimnis",
-    "katze",
-    "mystery geschichte",
-    "thriller",
-    "handy nachricht",
-    "grusel geschichte"
-   ],
-   "thumbnail": {
-    "place": "basement",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "door"
-    ],
-    "weather": "",
-    "image": "Close up of a terrified person looking at a glowing phone screen in a dark room, dramatic lighting, high contrast",
-    "text": "DER COUNTDOWN LÄUFT"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hair": "curly",
-     "hair_color": "schwarz",
-     "gender": "w"
-    },
-    "katze": {
-     "kind": "cat",
-     "speaks": true
-    }
-   },
-   "scenes": [
-    {
-     "text": "Eine unbekannte Nummer schickt dir einen bedrohlichen Countdown auf dein Handy.",
-     "image": "Person lying in bed in a dark room, phone glowing in hand",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Unbekannte Nummer"
-     ],
-     "overlay": null,
-     "see": "Eine unbekannte Nummer schickt dir einen bedrohlichen Countdown auf dein Handy.",
-     "time": "night",
-     "props": [
-      "display"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "In sieben Tagen beginnt es. Vertrau niemandem. Öffne niemals die Tür.",
-     "image": "Phone screen displaying a creepy message in the dark",
-     "who": [],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Öffne niemals die Tür"
-     ],
-     "hud": "TAG 7",
-     "overlay": {
-      "type": "message",
-      "kicker": "UNBEKANNT",
-      "lines": [
-       "In sieben Tagen",
-       "beginnt es.",
-       "Vertrau niemandem.",
-       "!Öffne niemals die Tür."
-      ]
-     },
-     "see": "Grafik einer bedrohlichen Nachricht auf dem Handy",
-     "time": "night",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "graphic": {
-      "type": "message",
-      "kicker": "UNBEKANNT",
-      "lines": [
-       "In sieben Tagen beginnt es.",
-       "Vertrau niemandem.",
-       "!Öffne niemals die Tür."
-      ]
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Du hältst es für einen dummen Scherz und löschst die Nachricht sofort.",
-     "image": "Person swiping on the phone with an annoyed facial expression",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dummen Scherz"
-     ],
-     "overlay": null,
-     "see": "Du hältst es für einen Scherz und wischt die Nachricht ab.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch dann kommt der Beweis. In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
-     "image": "Open fridge at night showing half a pizza and an umbrella inside",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "halbe Pizza"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "BEWEIS",
-      "text": "Pizza und Regenschirm"
-     },
-     "see": "Ein geöffneter Kühlschrank mit einer halben Pizza und einem kaputten Regenschirm darin.",
-     "time": "day",
-     "props": [
-      "fridge",
-      "pizza"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "simple kitchen at night with a fridge",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du gehst in die Küche und staunst nicht schlecht. Es stimmt tatsächlich.",
-     "image": "Person staring into the fridge in shock, holding the open door",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "shake",
-     "sfx": "none",
-     "highlight": [
-      "Es stimmt"
-     ],
-     "overlay": null,
-     "see": "Du stehst erstaunt in der Küche vor dem Kühlschrank.",
-     "time": "day",
-     "props": [
-      "fridge"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "simple kitchen at night with a fridge",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sieben Tage übrig. Jeden Tag kommt ein neuer, seltsamer Befehl auf dein Display.",
-     "image": "Phone showing a glowing countdown timer on the screen",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Sieben Tage"
-     ],
-     "overlay": {
-      "type": "chapter",
-      "value": "7",
-      "text": "TAGE ÜBRIG"
-     },
-     "see": "Countdown-Kapitelkarte: noch 7 Tage",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "graphic": {
-      "type": "chapter",
-      "value": "7",
-      "text": "TAGE ÜBRIG"
-     },
-     "who_desc": "",
-     "place_desc": "simple kitchen at night with a fridge",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "An Tag fünf sollst du dreihundert Konserven kaufen und im Keller verstecken.",
-     "image": "Person stacking cans in a dark room next to a shelf",
-     "who": [
-      "du"
-     ],
-     "place": "basement",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "dreihundert Konserven"
-     ],
-     "hud": "TAG 5",
-     "overlay": {
-      "type": "card",
-      "text": "300 DOSEN"
-     },
-     "see": "Du stapelst schwere Konservendosen im Keller auf.",
-     "time": "day",
-     "props": [
-      "cans",
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "left",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "dark dusty basement with an old rug on the floor",
-     "status": ""
-    },
-    {
-     "text": "Erspart hast du dafür genau viertausenddreihundert Euro. Alles fließt in diesen Vorrat.",
-     "image": "Person counting money next to a growing pile of food cans",
-     "who": [
-      "du"
-     ],
-     "place": "basement",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "viertausenddreihundert Euro"
-     ],
-     "status": "ERSPART: 4.300 €",
-     "overlay": null,
-     "see": "Du schaust ungläubig auf deinen leeren Geldbeutel und den riesigen Konservenhaufen.",
-     "time": "day",
-     "props": [
-      "cans",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "dark dusty basement with an old rug on the floor",
-     "hud": ""
-    },
-    {
-     "text": "Am vorletzten Tag heißt es: Rede mit niemandem. Besonders nicht mit dem Nachbarn.",
-     "image": "Person looking through the window blinds at the dark street outside",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "dem Nachbarn"
-     ],
-     "hud": "TAG 3",
-     "overlay": null,
-     "see": "Du schleichst am Flur vorbei und versuchst leise zu sein.",
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "left",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Doch der Nachbar wird misstrauisch und klopft plötzlich an deine Haustür.",
-     "image": "Person standing in a hallway looking worried at the front door",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "klopft"
-     ],
-     "overlay": null,
-     "see": "Der Nachbar klopft wütend an deine Haustür.",
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "nachbar",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Im Fernsehen läuft eine seltsame Eilmeldung über Stromausfälle in der ganzen Stadt.",
-     "image": "Television screen showing a red emergency news broadcast",
-     "who": [],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Eilmeldung"
-     ],
-     "overlay": {
-      "type": "news",
-      "kicker": "EILMELDUNG",
-      "text": "STROMAUSFALL",
-      "sub": "Ganze Stadt betroffen"
-     },
-     "see": "Im Fernsehen läuft eine Nachrichtensendung über flächendeckende Stromausfälle.",
-     "time": "night",
-     "props": [
-      "tv"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "graphic": {
-      "type": "news",
-      "kicker": "EILMELDUNG",
-      "text": "STROMAUSFALL IN DER STADT",
-      "sub": "Ursache noch unbekannt"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nur noch ein Tag verbleibt. Dein Handy vibriert erneut mit einer letzten Warnung.",
-     "image": "Phone buzzing brightly on a wooden table in the dark",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "letzten Warnung"
-     ],
-     "hud": "TAG 1",
-     "overlay": {
-      "type": "card",
-      "text": "NUR 1 TAG"
-     },
-     "see": "Dein Handy vibriert hektisch in deiner Hand.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Hebe den alten Teppich im Keller hoch. Dort liegt das Geheimnis.",
-     "image": "Person pulling a dusty old rug away from the stone floor",
-     "who": [
-      "du"
-     ],
-     "place": "basement",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "alten Teppich"
-     ],
-     "overlay": null,
-     "see": "Eine Handy-Nachricht mit dem Befehl, den Teppich zu heben.",
-     "time": "night",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "graphic": {
-      "type": "phone",
-      "mode": "lock",
-      "value": "23:59",
-      "kicker": "UNBEKANNT",
-      "text": "Hebe den alten Teppich im Keller hoch."
-     },
-     "who_desc": "",
-     "place_desc": "dark dusty basement with an old rug on the floor",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du tust es. Zum Vorschein kommt eine schwere Falltür aus rostigem Eisen.",
-     "image": "Close up of a heavy rusty metal trapdoor built into the floor",
-     "who": [
-      "du"
-     ],
-     "place": "basement",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "Falltür"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DIE FALLTÜR"
-     },
-     "see": "Du ziehst den Teppich zur Seite und entdeckst eine alte rostiges Falltür.",
-     "time": "night",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "dark dusty basement with an old rug on the floor",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die letzte Nachricht flüstert dir zu: Pass auf deine Katze auf.",
-     "image": "Cat sitting in the dark corner of the basement, staring with glowing eyes",
-     "who": [
-      "katze"
-     ],
-     "place": "basement",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "deine Katze"
-     ],
-     "overlay": null,
-     "see": "Eine leuchtende Textzeile warnt vor der Katze.",
-     "time": "night",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "scary",
-     "graphic": {
-      "type": "message",
-      "kicker": "LETZTE WARNUNG",
-      "lines": [
-       "!Pass auf deine Katze auf."
-      ]
-     },
-     "who_desc": "",
-     "place_desc": "dark dusty basement with an old rug on the floor",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du drehst dich um. Deine Katze sitzt direkt hinter dir und starrt dich an.",
-     "image": "Person turning around in shock to look at the staring cat",
-     "who": [
-      "du",
-      "katze"
-     ],
-     "place": "basement",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "starrt dich an"
-     ],
-     "overlay": null,
-     "see": "Die Katze sitzt im dunklen Keller und starrt dich unentwegt an.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "katze",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "; ",
-     "place_desc": "dark dusty basement with an old rug on the floor",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie blinzelt dich an und stoß mit der Nase gegen ein zweites Handy am Boden.",
-     "image": "Cat holding a tiny smartphone with a paw, looking very smart",
-     "who": [
-      "katze"
-     ],
-     "place": "basement",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "eigenes Smartphone"
-     ],
-     "overlay": null,
-     "see": "Die Katze stößt mit der Nase gegen ein rotes Handy, das auf dem Boden liegt.",
-     "time": "night",
-     "props": [
-      "display"
-     ],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "blink",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "dark dusty basement with an old rug on the floor",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Nachrichten kamen all die Tage in Wahrheit von ihr.",
-     "image": "Person looking down in absolute disbelief at the texting cat",
-     "who": [
-      "du",
-      "katze"
-     ],
-     "place": "basement",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "in Wahrheit von ihr"
-     ],
-     "overlay": null,
-     "see": "Du schaust fassungslos abwechselnd auf dein Handy und auf die Katze.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true,
-       "hold": "phone"
-      },
-      {
-       "id": "katze",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "; ",
-     "place_desc": "dark dusty basement with an old rug on the floor",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und sie hat den Countdown nur gestartet, weil ihr das Futter ausgegangen ist.",
-     "image": "Cat sitting next to an empty food bowl in the basement",
-     "who": [
-      "katze"
-     ],
-     "place": "kitchen",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Futter ausgegangen"
-     ],
-     "overlay": {
-      "type": "choice",
-      "a": "Dose öffnen",
-      "b": "Weglaufen"
-     },
-     "see": "Die Katze sitzt zufrieden vor einem leeren Futternapf.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "heart",
-       "pos": "center",
-       "speaks": true,
-       "say": "MAU!"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "simple kitchen at night with a fridge",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "3:12 UHR",
-   "countdown": {
-    "label": "TAGE ÜBRIG",
-    "seconds": 604800
-   }
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Unbekannte Nachricht im Keller: Der Countdown läuft",
-  "created": 1796207305.7139263
- },
  "2026-12-02 21:00": {
   "category": "fakten",
   "topic": "Grand Theft Auto VI: Warum das Warten auf das gehypteste Spiel aller Zeiten so extrem ist",
@@ -2777,5 +2002,773 @@
   ],
   "title": "Streaming-Influencer gegen Kino-Betreiber: Wer verdient mehr?",
   "created": 1796293652.657411
+ },
+ "2026-12-03 21:00": {
+  "category": "whatif",
+  "topic": "Was wäre, wenn du für 70 Jahre in einem Gletscher eingefroren wärst?",
+  "trend": {
+   "title": "glacier",
+   "source": "Google Trends",
+   "news": [
+    {
+     "title": "Mummified body wearing gold ring found trapped in glacier for 70 years in Switzerland",
+     "url": "https://www.cbsnews.com/news/body-gold-ring-found-glacier-70-years-switzerland/",
+     "source": "CBS News"
+    },
+    {
+     "title": "Mystery of mummified body found trapped in glacier for 70 years in Swiss Alps",
+     "url": "https://www.the-sun.com/news/17393572/mummified-body-gold-ring-inscription/",
+     "source": "The Sun"
+    },
+    {
+     "title": "Pudu Robotics' PUDU D5 Joins Scientific Expedition to a Glacier in China",
+     "url": "https://www.bignewsnetwork.com/news/279481542/pudu-robotics-pudu-d5-joins-scientific-expedition-to-a-glacier-in-china",
+     "source": "Big News Network.com"
+    }
+   ],
+   "summary": ""
+  },
+  "script": {
+   "title": "Siebzig Jahre im Gletscher eingefroren",
+   "description": "Was passiert mit deinem Körper im ewigen Eis?\nEin Gletscher gibt nach Jahrzehnten ein Geheimnis frei.\nWürdest du nach dem Auftauen noch eine Chance haben?",
+   "hashtags": [
+    "#shorts",
+    "#gletscher",
+    "#wissenschaft",
+    "#fakten",
+    "#schweiz",
+    "#experiment",
+    "#fyp"
+   ],
+   "tags": [
+    "gletscher",
+    "einfrieren",
+    "schweiz",
+    "alpen",
+    "wissenschaft",
+    "körper",
+    "physik",
+    "biologie",
+    "mumie",
+    "schweizer alpen"
+   ],
+   "thumbnail": {
+    "place": "snow",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "ice"
+    ],
+    "weather": "cold",
+    "image": "Close-up of a human face frozen inside clear blue glacial ice, eyes closed, calm expression, cinematic lighting, dramatic contrast",
+    "text": "70 JAHRE IM EIS"
+   },
+   "wishes": [
+    "ring",
+    "stiefel"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "w"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Siebzig Jahre im ewigen Eis eingefroren und plötzlich wieder da.",
+     "image": "A frozen figure trapped deep inside a massive blue glacier wall in the Swiss Alps",
+     "who": [
+      "du"
+     ],
+     "place": "snow",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "Siebzig Jahre",
+      "Eis"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "SCHWEIZER ALPEN"
+     },
+     "see": "Du bist im Schnee eingefroren",
+     "backdrop": {
+      "sky": "day",
+      "ground": "snow",
+      "elements": [
+       "mountains",
+       "glacier"
+      ]
+     },
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "ice"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "snowy mountain landscape with bright white glaciers under a cold blue sky",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das beweist ein spektakulärer Fund in den Schweizer Alpen.",
+     "image": "A realistic view of a steep glacier peak with rocky ridges and deep blue ice crevices",
+     "who": [],
+     "place": "mountain",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Schweizer Alpen"
+     ],
+     "overlay": null,
+     "see": "Ein Gletscher in den Schweizer Alpen",
+     "backdrop": {
+      "sky": "day",
+      "ground": "snow",
+      "elements": [
+       "mountains",
+       "glacier"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber was passiert in den ersten Sekunden im eisigen Gletscher?",
+     "image": "A person standing on cold snow looking down into a deep crack in the glacier ice",
+     "who": [
+      "du"
+     ],
+     "place": "mountain",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "ersten Sekunden"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "SEKUNDE NULL"
+     },
+     "see": "Du stehst im eisigen Gletscher",
+     "backdrop": {
+      "sky": "day",
+      "ground": "ice",
+      "elements": [
+       "glacier"
+      ]
+     },
+     "time": "day",
+     "weather": "cold",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Körper kühlt sofort extrem ab, aber welche Organe geben zuerst auf?",
+     "image": "Close-up of frozen frost crystals forming rapidly on cold winter snow",
+     "who": [],
+     "place": "mountain",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "ab"
+     ],
+     "overlay": {
+      "type": "thermo",
+      "value": -15
+     },
+     "see": "Du frierst extrem im Eis",
+     "backdrop": {
+      "sky": "day",
+      "ground": "ice",
+      "elements": [
+       "glacier"
+      ]
+     },
+     "time": "day",
+     "weather": "cold",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das Herz schlägt langsamer, bis der Puls fast komplett stoppt.",
+     "image": "An animated heart graphic showing a slow heartbeat line pulsing across the screen",
+     "who": [],
+     "place": "mountain",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Puls"
+     ],
+     "overlay": {
+      "type": "pulse",
+      "value": "0",
+      "label": "PULS STOPPT"
+     },
+     "see": "Dein Puls wird langsam",
+     "backdrop": {
+      "sky": "day",
+      "ground": "ice",
+      "elements": [
+       "glacier"
+      ]
+     },
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "herz"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach kurzer Zeit sinkt deine Körpertemperatur rapide unter den lebensrettenden Bereich.",
+     "image": "A wide view of a snowy mountain slope with a glowing digital thermometer overlay",
+     "who": [],
+     "place": "mountain",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "minus zehn Grad"
+     ],
+     "overlay": {
+      "type": "thermo",
+      "value": -10
+     },
+     "see": "Deine Körpertemperatur sinkt rapide",
+     "backdrop": {
+      "sky": "day",
+      "ground": "ice",
+      "elements": [
+       "glacier"
+      ]
+     },
+     "time": "day",
+     "weather": "cold",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das Wasser in den Zellen verwandelt sich dabei in harte Eiskristalle.",
+     "image": "Microscopic view of sharp ice crystals growing inside biological cell structures",
+     "who": [],
+     "place": "mountain",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Eiskristalle"
+     ],
+     "overlay": null,
+     "see": "Eiskristalle bilden sich in den Zellen",
+     "backdrop": {
+      "sky": "day",
+      "ground": "ice",
+      "elements": [
+       "glacier"
+      ]
+     },
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "eiskristall"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dabei zerstören die wachsenden Nadeln von innen jede einzelne Zelle.",
+     "image": "A scientific diagram showing cell walls breaking under pressure from sharp ice shards",
+     "who": [],
+     "place": "mountain",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Zelle"
+     ],
+     "overlay": null,
+     "see": "Eiskristalle zerstören die Zellen von innen",
+     "backdrop": {
+      "sky": "day",
+      "ground": "ice",
+      "elements": [
+       "glacier"
+      ]
+     },
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "eiskristall"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach zehn Tagen bist du komplett konserviert wie ein prähistorischer Fund.",
+     "image": "A frozen figure completely encased in thick blue glacial ice deep beneath the surface",
+     "who": [
+      "du"
+     ],
+     "place": "mountain",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "konserviert"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "TAGE IM EIS",
+      "value": 10,
+      "unit": "TAGE"
+     },
+     "see": "Du bist komplett im Eis konserviert",
+     "backdrop": {
+      "sky": "day",
+      "ground": "ice",
+      "elements": [
+       "glacier"
+      ]
+     },
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "ice"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und so vergehen die Jahre, während der Gletscher Zentimeter für Zentimeter wandert.",
+     "image": "Massive blue glacier ice slowly shifting down a steep mountain valley over decades",
+     "who": [],
+     "place": "mountain",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Jahre"
+     ],
+     "overlay": null,
+     "see": "Der Gletscher wandert langsam durch das Tal",
+     "backdrop": {
+      "sky": "day",
+      "ground": "ice",
+      "elements": [
+       "mountains",
+       "glacier",
+       "rocks"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach zehn Jahren schiebt der Druck des Eises den Körper weiter nach unten.",
+     "image": "A dark rocky mountain glacier with heavy snow layers moving slowly down the slope",
+     "who": [],
+     "place": "mountain",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Druck"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "10 JAHRE"
+     },
+     "see": "Der Druck des Eises schiebt den Körper weiter",
+     "backdrop": {
+      "sky": "day",
+      "ground": "ice",
+      "elements": [
+       "glacier",
+       "rocks"
+      ]
+     },
+     "time": "day",
+     "weather": "cold",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach dreißig Jahren ist dein Name längst vergessen und die Welt hat sich komplett verändert.",
+     "image": "An old paper calendar flipping pages rapidly while set against a cold snowy mountain backdrop",
+     "who": [],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "vergessen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "30 JAHRE SPÄTER"
+     },
+     "see": "Die Welt verändert sich über der Erde",
+     "backdrop": {
+      "sky": "day",
+      "ground": "road",
+      "elements": [
+       "city"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach fünfzig Jahren presst das Eis den Körper an eine steile Felskante im Tal.",
+     "image": "Dark jagged rock cliffs emerging from beneath a melting glacier edge in the high mountains",
+     "who": [],
+     "place": "mountain",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Felskante"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "50 JAHRE"
+     },
+     "see": "Das Eis presst den Körper an eine Felskante",
+     "backdrop": {
+      "sky": "day",
+      "ground": "ice",
+      "elements": [
+       "rocks",
+       "glacier"
+      ]
+     },
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "rock"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach siebzig Jahren schmilzt der Gletscher durch den Klimawandel schneller als je zuvor.",
+     "image": "Melting glacier water streaming rapidly down grey mountain rock faces under bright sunlight",
+     "who": [],
+     "place": "mountain",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "siebzig Jahre"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "70 JAHRE",
+      "value": 70,
+      "unit": "JAHRE"
+     },
+     "see": "Der Gletscher schmilzt durch den Klimawandel",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": [
+       "glacier",
+       "river"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Plötzlich schauen deine gefrorenen Stiefel aus der grauen Schmelzwasserfront heraus.",
+     "image": "Close-up of old winter boots sticking out from the bottom edge of a melting glacier wall",
+     "who": [],
+     "place": "mountain",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Stiefel"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "DER FUND"
+     },
+     "see": "Deine Stiefel schauen aus dem Schmelzwasser",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": [
+       "glacier",
+       "river"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "schuh"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wanderer entdecken den mumifizierten Körper und alarmieren sofort die Bergwacht.",
+     "image": "Rescue workers in bright jackets standing on snow next to a dark melting ice wall",
+     "who": [],
+     "place": "mountain",
+     "camera": "pan_left",
+     "sfx": "ding",
+     "highlight": [
+      "Wanderer"
+     ],
+     "overlay": {
+      "type": "radio",
+      "kicker": "BERGWACHT",
+      "text": "EINSATZ AM GLETSCHER"
+     },
+     "see": "Wanderer entdecken den Körper im Eis",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": [
+       "mountains",
+       "glacier"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Experten bergen den Fund und finden dabei sogar einen goldenen Ring.",
+     "image": "A close-up of a small shiny gold ring resting on a cold surface of dark mountain stone",
+     "who": [],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "goldenen Ring"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "ORIGINAL",
+      "color": "orange"
+     },
+     "see": "Experten finden einen goldenen Ring",
+     "time": "day",
+     "props": [
+      "armbanduhr"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, der Körper zerfällt sofort. Falsch, er blieb wie in der Zeit eingefroren.",
+     "image": "A scientific laboratory desk with clean tools and a cold blue light reflecting on metal",
+     "who": [],
+     "place": "mountain",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Wissenschaft"
+     ],
+     "overlay": null,
+     "see": "Der Körper blieb wie in der Zeit eingefroren",
+     "backdrop": {
+      "sky": "day",
+      "ground": "snow",
+      "elements": [
+       "glacier"
+      ]
+     },
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "ice"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "ring"
+  ],
+  "title": "Siebzig Jahre im Gletscher eingefroren",
+  "created": 1796311443.160596
  }
 }
