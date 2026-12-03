@@ -1,5 +1,5 @@
 {
- "updated": 1796330576.007149,
+ "updated": 1796332378.6007135,
  "enough": true,
  "counted": 66,
  "total": 68,
@@ -18,10 +18,10 @@
    "slug": "liebe",
    "name": "💕 Liebe",
    "n": 1,
-   "avg_views": 1533,
+   "avg_views": 1532,
    "avg_likes": 65.0,
    "like_rate": 4.24,
-   "avg_score": 2508
+   "avg_score": 2507
   },
   {
    "slug": "mysterien",
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 11,
-   "avg_views": 1574,
-   "avg_likes": 41.7,
-   "like_rate": 2.65,
-   "avg_score": 2221
+   "avg_views": 1575,
+   "avg_likes": 41.6,
+   "like_rate": 2.64,
+   "avg_score": 2222
   },
   {
    "slug": "storys",
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "eines",
-  "scheibe",
-  "klassikers"
+  "klassikers",
+  "jede",
+  "eines"
  ],
  "top": [
   {
