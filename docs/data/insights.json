@@ -1,5 +1,5 @@
 {
- "updated": 1796318718.7735357,
+ "updated": 1796320974.8344526,
  "enough": true,
  "counted": 66,
  "total": 67,
@@ -9,7 +9,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 8,
-   "avg_views": 1964,
+   "avg_views": 1965,
    "avg_likes": 41.9,
    "like_rate": 2.13,
    "avg_score": 2614
@@ -38,17 +38,17 @@
    "n": 15,
    "avg_views": 1618,
    "avg_likes": 44.7,
-   "like_rate": 2.77,
+   "like_rate": 2.76,
    "avg_score": 2295
   },
   {
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 11,
-   "avg_views": 1571,
-   "avg_likes": 41.6,
+   "avg_views": 1573,
+   "avg_likes": 41.7,
    "like_rate": 2.65,
-   "avg_score": 2217
+   "avg_score": 2221
   },
   {
    "slug": "storys",
@@ -66,7 +66,7 @@
    "avg_views": 1416,
    "avg_likes": 28.0,
    "like_rate": 1.98,
-   "avg_score": 1851
+   "avg_score": 1852
   },
   {
    "slug": "tiere",
@@ -75,15 +75,15 @@
    "avg_views": 1304,
    "avg_likes": 31.3,
    "like_rate": 2.4,
-   "avg_score": 1790
+   "avg_score": 1791
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 4,
-   "avg_views": 1205,
+   "avg_views": 1206,
    "avg_likes": 35.8,
-   "like_rate": 2.97,
+   "like_rate": 2.96,
    "avg_score": 1752
   },
   {
@@ -125,9 +125,9 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1964 Aufrufe, 2.13 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1965 Aufrufe, 2.13 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 666 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2060 zu 1349 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2061 zu 1350 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
+  "klassikers",
   "jede",
-  "scheibe",
-  "klassikers"
+  "eines"
  ],
  "top": [
   {
@@ -189,11 +189,11 @@
    "id": 139,
    "title": "Dieses winzige Tier ist zäher als ein Löwe",
    "category": "tiere",
-   "views": 2187,
+   "views": 2188,
    "likes": 56,
    "comments": 0,
    "shares": 1,
-   "score": 3067
+   "score": 3068
   }
  ],
  "flop": [
