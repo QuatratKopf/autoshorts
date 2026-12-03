@@ -1,0 +1,566 @@
+{
+ "title": "Völlig eskalierende Busfahrt mit nervigen Mitmenschen",
+ "scenes": [
+  {
+   "text": "Mein Busfahrgast atmet lauter als ein startender Jumbojet.",
+   "see": "Mein Busfahrgast atmet lauter als ein startender Jumbojet im Bus.",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "watch"
+  },
+  {
+   "text": "Und am Ende gehört meine komplette Ladung Bonbons dem Salami-Mann.",
+   "see": "Und am Ende gehört meine komplette Ladung Bonbons dem Salami-Mann im Bus.",
+   "place": "transit",
+   "time": "day",
+   "props": [
+    {
+     "type": "candyspill"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mann",
+     "speaks": false,
+     "action": "point",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "salami",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    },
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sad",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Ich setze Kopfhörer auf und drehe die Musik auf.",
+   "see": "Ich setze Kopfhörer auf und drehe die Musik auf im Bus.",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "happy",
+     "emote": "music",
+     "kind": "",
+     "hold": "phonemusic",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "wear": "headphones"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Mein Handy verweigert die Playlist und meldet: Keine Lust auf deinen Musikgeschmack.",
+   "see": "Mein Handy verweigert die Playlist und meldet Keine Lust auf deinen Musikgeschmack.",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "phone",
+    "kicker": "PLAYER",
+    "value": "12:00",
+    "text": "Keine Lust auf deine Musik.",
+    "dark": false,
+    "mode": "lock"
+   }
+  },
+  {
+   "text": "Ein Mann packt seelenruhig eine komplette Salami aus.",
+   "see": "Ein Mann packt seelenruhig eine komplette Salami aus im Bus.",
+   "place": "transit",
+   "time": "day",
+   "props": [
+    {
+     "type": "salami"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mann",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm"
+  },
+  {
+   "text": "Er schneidet die Salami mit dem Taschenmesser in Scheiben.",
+   "see": "Er schneidet die Salami mit dem Taschenmesser in Scheiben.",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mann",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "salami",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Der Knoblauchduft zieht durch den ganzen Bus.",
+   "see": "Der Knoblauchduft zieht durch den ganzen Bus.",
+   "place": "transit",
+   "time": "day",
+   "weather": "steam",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "KNOBLAUCH"
+   }
+  },
+  {
+   "text": "Der Mann bietet mir grinsend eine Scheibe Salami an.",
+   "see": "Der Mann bietet mir grinsend eine Scheibe Salami an.",
+   "place": "transit",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_glasscheibe"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mann",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "salami",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    },
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "shocked",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Der Busfahrer bremst so hart, dass ich nach vorne fliege.",
+   "see": "Der Busfahrer bremst so hart, dass ich nach vorne fliege.",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "fall",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "to": ""
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried"
+  },
+  {
+   "text": "Meine Tasche fliegt auf und exakt vierzig unverpackte Bonbons rollen über den Boden.",
+   "see": "Meine Tasche fliegt auf und exakt vierzig unverpackte Bonbons rollen über den Boden.",
+   "place": "transit",
+   "time": "day",
+   "props": [
+    {
+     "type": "candyspill",
+     "pos": 540
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "bag",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "counter",
+    "label": "BONBONS",
+    "value": 40,
+    "unit": ""
+   }
+  },
+  {
+   "text": "Der Salami-Mann sagt: Die gehören jetzt mir.",
+   "see": "Der Salami-Mann sagt: Die gehören jetzt mir.",
+   "place": "transit",
+   "time": "day",
+   "props": [
+    {
+     "type": "candyspill"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mann",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "salami",
+     "facing": "",
+     "say": "MEIN!",
+     "pos": "right"
+    },
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "sad",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Eine Oma schnarcht laut auf dem Sitz neben mir.",
+   "see": "Eine Oma schnarcht laut auf dem Sitz neben mir.",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "oma",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right",
+     "_doze": true
+    },
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Ihr Schnarchen übertönt sogar den Motor.",
+   "see": "Ihr Schnarchen übertönt sogar den Motor.",
+   "place": "transit",
+   "time": "day",
+   "props": [
+    {
+     "type": "engine"
+    }
+   ],
+   "actors": [
+    {
+     "id": "oma",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_doze": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "An meiner Haltestelle bleiben die Türen zu.",
+   "see": "An meiner Haltestelle bleiben die Türen zu.",
+   "place": "transit",
+   "time": "day",
+   "props": [
+    {
+     "type": "busdoor",
+     "pos": 760
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 330,
+     "to": ""
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "HALTESTELLE"
+   }
+  },
+  {
+   "text": "Ich drücke den Halteknopf zwanzig Mal.",
+   "see": "Ich drücke den Halteknopf zwanzig Mal.",
+   "place": "transit",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_halteknopf"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "angry",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "tense",
+   "overlay": {
+    "type": "counter",
+    "label": "DRÜCKE",
+    "value": 20,
+    "unit": "MAL"
+   }
+  },
+  {
+   "text": "Der Fahrkartenautomat piept nur.",
+   "see": "Der Fahrkartenautomat piept nur.",
+   "place": "transit",
+   "time": "day",
+   "props": [
+    {
+     "type": "ticketbox",
+     "pos": 780
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 330
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Alle Fahrgäste schauen mich an.",
+   "see": "Alle Fahrgäste schauen mich an.",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    },
+    {
+     "id": "mann",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "watch"
+  },
+  {
+   "text": "Ich setze mich hin und schlafe einfach ein.",
+   "see": "Ich setze mich hin und schlafe einfach ein.",
+   "place": "transit",
+   "time": "day",
+   "props": [
+    {
+     "type": "stuhl"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_doze": true
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Würdest du aussteigen oder einfach weiterschlafen?",
+   "see": "Würdest du aussteigen oder einfach weiterschlafen?",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm",
+   "overlay": {
+    "type": "choice",
+    "a": "Aussteigen",
+    "b": "Weiterschlafen"
+   }
+  }
+ ]
+}
