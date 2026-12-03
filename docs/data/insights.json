@@ -1,5 +1,5 @@
 {
- "updated": 1796283972.5616088,
+ "updated": 1796286470.8424327,
  "enough": true,
  "counted": 64,
  "total": 66,
@@ -82,9 +82,9 @@
    "name": "🔥 Motivation",
    "n": 4,
    "avg_views": 1201,
-   "avg_likes": 35.2,
-   "like_rate": 2.94,
-   "avg_score": 1740
+   "avg_likes": 35.5,
+   "like_rate": 2.96,
+   "avg_score": 1743
   },
   {
    "slug": "musik",
@@ -137,12 +137,12 @@
  "words_bad": [
   "spiegel",
   "remix",
-  "nummer",
   "unbekannte",
-  "jede",
-  "klassikers",
+  "nummer",
   "scheibe",
-  "eines"
+  "jede",
+  "eines",
+  "klassikers"
  ],
  "top": [
   {
