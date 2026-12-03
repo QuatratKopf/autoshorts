@@ -1404,3 +1404,7 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
 - Funk-Tafel (`graphics._g_radio`): Text bis 24 Zeichen, am Wortende gekürzt, die Schrift passt sich an. Zähler, dessen Überschrift die Zahl wiederholt: ohne Überschrift.
 - Bibliothek: `ring` neu als schlichter Goldring gezeichnet (Linienzug, damit das Loch durchsichtig bleibt; Linien sind höchstens 40 breit, höchstens 40 Punkte).
 - Selbsttest: `_eis287`.
+- Video 288 (1. Neubau, veröffentlicht): dasselbe Drehbuch über `plan:2026-12-03 21:00`. Der volle Selbsttest lief hier rund 37 Minuten (21.000 Prüfungen, 0 Fehler).
+- Noch offen: bei „bis der Puls fast komplett stoppt“ lächelt die Figur in der Nahaufnahme (`freeze` mit Gefühl `worried`); die Stiefel im Eis sind neben dem Wanderer
+  übergroß und er steht knapp am Bildrand; drei Eisblock-Bilder hintereinander (Szenen 8–10) sehen sich sehr ähnlich; zu „Experten bergen den Fund“ ist nur der Ring zu sehen.
+  Drehbuch: kein Schlusssatz mit Frage, „nach zehn Tagen komplett konserviert“ ist nicht belegt, der Hook „plötzlich wieder da“ verspricht mehr als die Auflösung hält.
