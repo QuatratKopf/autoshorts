@@ -1430,6 +1430,54 @@ def main():
         assert Z[0]["actors"][0].get("action") == "sleep", "wer schläft, schläft weiter"
         for sc_ in V:
             assert frame(sc_, C, 0.6).getbbox()
+    def _eis287():                                               # Video 287 „Siebzig Jahre im Gletscher eingefroren“: die Figur stand nie im Eis, leere Bilder, Turnschuh statt Stiefel im Eis, Funk-Tafel abgeschnitten
+        G = {"sky": "day", "ground": "ice", "elements": ["glacier"]}
+        A = lambda act="freeze", **kw: {"id": "du", "action": act, "emotion": "", "emote": "?", "pos": "center", "speaks": True, **kw}      # noqa: E731
+        mk = lambda: [                                                                                                                   # noqa: E731
+            {"text": "Siebzig Jahre im ewigen Eis eingefroren und plötzlich wieder da.", "place": "snow", "time": "day", "weather": "cold", "props": ["ice"], "actors": [A(emotion="shocked", emote="!")], "mood": "tense"},
+            {"text": "Aber was passiert in den ersten Sekunden im eisigen Gletscher?", "place": "mountain", "backdrop": dict(G), "time": "day", "weather": "cold", "actors": [A("shiver", emotion="scared")], "mood": "tense"},
+            {"text": "Das Herz schlägt langsamer, bis der Puls fast komplett stoppt.", "place": "mountain", "backdrop": dict(G), "time": "day", "weather": "cold", "props": ["herz"], "actors": [A()], "mood": "tense"},
+            {"text": "Dabei zerstören die wachsenden Eiskristalle von innen jede einzelne Zelle.", "place": "mountain", "backdrop": dict(G), "time": "day", "weather": "cold", "shot": "event", "mood": "scary"},
+            {"text": "Nach zehn Tagen bist du komplett konserviert wie ein prähistorischer Fund.", "place": "mountain", "backdrop": dict(G), "time": "day", "weather": "cold", "props": ["ice"], "actors": [A()],
+             "overlay": {"type": "counter", "label": "TAGE IM EIS", "value": 10, "unit": "TAGE"}},
+            {"text": "Und so vergehen die Jahre, während der Gletscher Zentimeter für Zentimeter wandert.", "place": "mountain", "backdrop": dict(G), "time": "day", "actors": [A("think")]},
+            {"text": "Nach zehn Jahren schiebt der Druck des Eises den Körper weiter nach unten.", "place": "mountain", "backdrop": dict(G), "time": "day", "shot": "event", "overlay": {"type": "card", "text": "10 JAHRE"}},
+            {"text": "Nach dreißig Jahren ist dein Name längst vergessen und die Welt hat sich komplett verändert.", "place": "street", "time": "day", "crowd": "walk"},
+            {"text": "Nach fünfzig Jahren presst das Eis den Körper an eine steile Felskante im Tal.", "place": "mountain", "backdrop": dict(G), "time": "day", "props": ["rock"], "shot": "event"},
+            {"text": "Nach siebzig Jahren schmilzt der Gletscher durch den Klimawandel schneller als je zuvor.", "place": "mountain", "backdrop": {"sky": "day", "ground": "rock", "elements": ["glacier", "river"]}, "time": "day",
+             "actors": [A("look_around", emotion="worried")], "overlay": {"type": "counter", "label": "70 JAHRE", "value": 70, "unit": "JAHRE"}},
+            {"text": "Plötzlich schauen deine gefrorenen Stiefel aus der grauen Schmelzwasserfront heraus.", "place": "mountain", "backdrop": {"sky": "day", "ground": "rock", "elements": ["glacier", "river"]}, "time": "day",
+             "props": ["schuh"], "shot": "insert"},
+            {"text": "Wanderer entdecken den mumifizierten Körper und alarmieren sofort die Bergwacht.", "place": "mountain", "backdrop": {"sky": "day", "ground": "rock", "elements": ["mountains", "glacier"]}, "time": "day",
+             "actors": [A("point", emotion="shocked", emote="!")], "shot": "graphic", "graphic": {"type": "radio", "kicker": "BERGWACHT", "text": "EINSATZ AM GLETSCHER"}},
+            {"text": "Du denkst, der Körper zerfällt sofort. Falsch, er blieb wie in der Zeit eingefroren.", "place": "mountain", "backdrop": dict(G), "time": "day", "weather": "cold", "props": ["ice"], "actors": [A()]}]
+        V = mk()
+        topic = "Was wäre, wenn du für 70 Jahre in einem Gletscher eingefroren wärst? Siebzig Jahre im Gletscher eingefroren"
+        assert stage.ice_human(V, topic), "Mensch im Gletscher erkannt"
+        stage.direct(V, [(i * 4.4, i * 4.4 + 4.4) for i in range(len(V))], topic, "whatif")
+        iced = [next((a.get("_iced") for a in sc_.get("actors") or [] if isinstance(a, dict) and a.get("_iced")), "") for sc_ in V]
+        assert iced[0] == "block" and iced[1] == "" and iced[2] == "", ("im Hook im Eis, davor lebendig und frierend", iced)
+        assert not any(stage._pkey(q).replace("lib_", "") == "herz" for q in V[2].get("props") or []), ("kein loses Herz auf dem Eis", V[2].get("props"))
+        assert all(iced[n_] == "block" for n_ in (3, 4, 5, 6, 8, 12)), ("nach dem Einfrieren steht die Figur in jedem Gletscher-Bild im Eisblock", iced)
+        assert all(not a.get("emote") and a.get("action") == "freeze" for n_ in (3, 4, 5, 6, 8, 12) for a in V[n_]["actors"]), "im Eis kein Fragezeichen, kein Nachdenken"
+        assert iced[7] == "" and not V[7].get("actors"), ("die Stadt bleibt, wie sie ist", V[7].get("actors"))
+        assert iced[9] == "melt" and not str(V[9]["overlay"].get("label") or ""), ("schmelzender Block, Zähler ohne doppelte Zeile", iced[9], V[9]["overlay"])
+        assert [stage._pkey(q) for q in V[10]["props"]] == ["boots_ice"] and V[10]["shot"] == "event" and not V[10]["actors"], ("Stiefel ragen aus dem Eis – kein Turnschuh vor leerem Grund", V[10])
+        assert [a["id"] for a in V[11]["actors"]] == ["_wanderer"] and V[11]["shot"] != "graphic" and [stage._pkey(q) for q in V[11]["props"]] == ["boots_ice"], ("ein Wanderer findet die Stiefel", V[11])
+        assert len({(sc_.get("shot"), str((sc_.get("actors") or [{}])[0].get("pos"))) for sc_ in V[3:7]}) >= 2, "nicht viermal dasselbe Bild"
+        cast = {"du": {"shirt": "blau", "hair": "curly", "gender": "w"}}
+        a_ = frame(V[4], cast, 1.0).convert("RGB")
+        b_ = frame(dict(V[4], actors=[dict(V[4]["actors"][0], _iced="")]), cast, 1.0).convert("RGB")
+        from PIL import ImageChops
+        bb = ImageChops.difference(a_, b_).getbbox()
+        assert bb and bb[2] - bb[0] > 400 and bb[3] - bb[1] > 600, ("der Eisblock umschließt die ganze Figur", bb)
+        for sc_ in V:
+            assert frame(sc_, cast, 0.6).getbbox()
+        W = [{"text": "Wenn die Ostsee zufriert, stecken Schiffe im Eis fest.", "place": "icesea"}, {"text": "Du stehst am Ufer und frierst."}, {"text": "Das Eis ist dick."}, {"text": "Im Gletscher ist es kalt."}]
+        assert not stage.ice_human(W, "Was passiert, wenn die Ostsee zufriert?") and not stage.ice_human(V, "Der Waldfrosch friert im Eis ein"), "Meer und Frosch sind kein Mensch im Gletscher"
+        g_ = stage.graphics.clean({"type": "radio", "kicker": "BERGWACHT", "text": "EINSATZ AM GLETSCHER"})
+        assert frame({"shot": "graphic", "graphic": g_, "place": "mountain"}, cast, 1.0).getbbox()
+    check("Prüfung 3.12. (Video 287): Mensch im Gletscher – Figur im Eisblock, Stiefel im Eis, Wanderer als Finder", _eis287)
     check("Prüfung 3.12. (Video 284): Duell mit zwei Figuren, Euro ohne Europakarte, kein Regen im Büro", _duell284)
     check("Prüfung 3.12. (Video 282): Bus ohne Glasscheibe, Motor, Stuhl; Salami in der Hand des Mannes", _bus282)
     check("Prüfung 3.12. (Video 281): Bus ohne Tischchen, Salami beim Schneiden, Schlafen im Sitzen, nur die Bustür", _bus281)

@@ -1389,3 +1389,18 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   `library.load_all(json.load(open("docs/data/shapes.json")))` aufrufen, sonst fehlen alle `lib_…`-Gegenstände im Bild.
 - Noch offen: „Konto gesperrt“ zeigt den Streamer ohne Schreck (die Regie überschreibt `shocked` mit `talk`); der Projektor ist in der Hand so klein wie eine Schachtel;
   „Abo bei Twitch“ hat kein eigenes Bild (Figur zeigt auf den Rechner); die Zahl 5.000 Euro steht nicht groß im Bild (nur „ABONNENTEN 2000“ und der Geldstapel).
+
+## Prüfung 3.12.2026, 21-Uhr-Termin (Video 287 „Siebzig Jahre im Gletscher eingefroren“, Kategorie `whatif`)
+- Befund 287: Die Figur stand nie im Eis (bei „komplett konserviert“ lächelnd neben einem Eisbrocken, am Schluss ebenso), bei „Nadeln zerstören jede Zelle“ und
+  „schiebt den Körper weiter“ war das Bild bis auf eine winzige Flocke bzw. Steine leer, bei „Stiefel schauen aus dem Schmelzwasser“ füllte ein roter Turnschuh vor Braun
+  das Bild, zu „Wanderer entdecken den Körper“ kam eine Funk-Tafel mit abgeschnittenem Text („EINSATZ AM GLETS“) vor Party-Lichtern, die Eingefrorene stand nach 70 Jahren
+  ratlos am Fluss, der „goldene Ring“ war ein Edelstein-Ring mit weiß ausgemaltem Loch, ein loses Herz lag neben der Frierenden auf dem Eis, die düstere Vignette machte
+  den Gletscher am hellen Tag grau.
+- Behoben: `stage._ice_human` (nach `_mammoth_story`) – erkennt ein Thema „Mensch im Gletscher/Eis eingefroren“ (`ice_human`, nicht bei zugefrorenem Meer, Frosch, Mammut)
+  und führt Buch: vor dem Einfrieren bleibt das Drehbuch (ohne loses Herz, mit Schild „PULS SINKT“ / „KÖRPER KÜHLT AUS“), danach steht die Figur in jedem Gletscher-Bild
+  im Eisblock (Figur-Schalter `_iced`: „block“ oder „melt“; `extras.draw_ice_block`, `extras.ice_tint` – Augen zu, blass-blau, Reif-Sterne, keine Atemwolke, kein Zeichen
+  über dem Kopf), beim Schmelzen im halb weggetauten Block mit Pfütze; „Stiefel ragen heraus“ zeigt die neue Requisite `boots_ice` groß, der Finder ist ein Wanderer
+  (`_wanderer`) neben den Stiefeln. Kalenderblatt-Grafiken der Regie („10 JAHRE“) werden zur Karte über dem Körper im Eis. Stadt und Labor bleiben, wie sie sind.
+- Funk-Tafel (`graphics._g_radio`): Text bis 24 Zeichen, am Wortende gekürzt, die Schrift passt sich an. Zähler, dessen Überschrift die Zahl wiederholt: ohne Überschrift.
+- Bibliothek: `ring` neu als schlichter Goldring gezeichnet (Linienzug, damit das Loch durchsichtig bleibt; Linien sind höchstens 40 breit, höchstens 40 Punkte).
+- Selbsttest: `_eis287`.

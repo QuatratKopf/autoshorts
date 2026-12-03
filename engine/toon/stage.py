@@ -206,6 +206,8 @@ def sanitize(sc):
             for k_g in ("_down", "_grow", "_ground"):      # Riesentiere, von der Regie gesetzt (stage._giant_story)
                 if a.get(k_g) is True:
                     c[k_g] = True
+            if a.get("_iced") in ("block", "melt"):
+                c["_iced"] = a["_iced"]                    # im Eis eingefroren, von der Regie gesetzt (stage._ice_human)
             if a.get("_doze") is True:
                 c["_doze"] = True                          # im Sitzen eingeschlafen, von der Regie gesetzt (stage._ride_story)
             if a.get("_awake") is True:
@@ -360,7 +362,7 @@ def _prepare(scene, cast):
                        "hold": extras.held_key(a.get("hold")),
                        "action": action, "emotion": str(a.get("emotion") or "").lower(), "emote": a.get("emote") or "", "giant": bool(scene.get("giant")), "small": bool(scene.get("_beside_bed") or a.get("small")), "hero": bool(a.get("hero")), "ksz": float(a["_ksz"]) if isinstance(a.get("_ksz"), (int, float)) and not isinstance(a.get("_ksz"), bool) and 0.2 <= a["_ksz"] <= 4.0 else 0.0, "say": str(a.get("say") or "") if isinstance(a.get("say"), str) else "",
                        "headshot": bool(a.get("_headshot")), "down": bool(a.get("_down")), "grow": bool(a.get("_grow")), "ground": bool(a.get("_ground")),   # Riesentiere (stage._giant_story): liegt auf dem Rücken / wächst im Bild / Flieger steht am Boden
-                       "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "doze": bool(a.get("_doze")), "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind, "incar": float(a["_incar"]) if isinstance(a.get("_incar"), (int, float)) and not kind else None,
+                       "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "doze": bool(a.get("_doze")), "iced": str(a.get("_iced") or "") if not kind else "", "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind, "incar": float(a["_incar"]) if isinstance(a.get("_incar"), (int, float)) and not kind else None,
                        "teeth": TEETH_COLORS.get(str(a.get("teeth") or "").lower())})
     for i, a in enumerate(actors):     # zwei Figuren nie auf derselben Stelle
         for b in actors[:i]:
@@ -625,7 +627,7 @@ def _prop(frame, kind, x, t, big, table=False, lift=0.0, rot=0.0, grow=1.0):
             _shadow(frame, int(x), int(gy), int(cut.width * 0.42))
         frame.paste(cut, (int(px0), int(py0)), cut)
         return
-    if big <= 1.01 or key in ("aurora", "lightning", "crack", "flood", "wave", "eclipse", "ship", "debris", "logs", "crates_sink", "ship_ice", "icehole") + extras.FLOOR_FLAT:
+    if big <= 1.01 or key in ("aurora", "lightning", "crack", "flood", "wave", "eclipse", "ship", "debris", "logs", "crates_sink", "ship_ice", "icehole", "boots_ice") + extras.FLOOR_FLAT:
         extras.draw_prop(frame, kind, x, t)
         return
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -995,8 +997,13 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 action = "talk"
             if flo:                                           # schwerelos treiben – nach dem Absturz liegt die Figur am Boden
                 action, tt = ("fall", a_hit) if a_hit is not None else ("float", t)
+            if a.get("iced"):                                 # im Eis eingefroren (stage._ice_human): stocksteif, nichts bewegt sich
+                action, tt = "freeze", 0.0
             pose, _ = rig.pose_at(action, tt, dur, a["emotion"], mouth, a["seed"],
                                   _gest_at(a.get("gplan"), t) if action in ("talk", "idle") and not a.get("hold") else None, shape)
+            if a.get("iced"):                                 # Augen zu, Mund zu, kein Schreck im Gesicht
+                pose.eyes, pose.mouth, pose.smile, pose.brow, pose.squash, pose.lift, pose.lean, pose.head = "closed", 0.0, -0.3, 0.0, 1.0, 0, 0, 0
+                pose.extra.pop("dots", None)
             if a.get("lift"):                                 # stemmt die Langhantel: beide Arme gestreckt nach oben, federt leicht in den Knien
                 bob_l = math.sin(t * 2.4)
                 pose.arm_l, pose.fore_l, pose.arm_r, pose.fore_r = -162, -6, 162, 6
@@ -1024,6 +1031,8 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                     pose.arm_r, pose.fore_r = CALL_ARM
             if 0 <= t - move_t < 0.18 and arrived:           # kleines Abfedern beim Ankommen
                 pose.squash *= 1 - 0.08 * math.sin((t - move_t) / 0.18 * math.pi)
+            elif a.get("iced"):
+                pass
             elif not moving and t < 0.3 and not pose.lying:  # Szenenbeginn: die Figur federt kurz – nichts steht steif da
                 pose.squash *= 1 + 0.07 * math.sin(t / 0.3 * math.pi) * (1 - t / 0.3)
             if action in ("shocked", "scared") and t < 0.45:  # Schreck: Strahlen um den Kopf
@@ -1066,7 +1075,13 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
             if not (pose.lying and in_bed and not close and action == "sleep"):   # im Bett kein Bodenschatten (er lag als Fleck auf der Decke)
                 _shadow(frame, int(x), gy, int(72 * scale * (1 - min(0.5, max(0, pose.lift + a_lift) / 400))))
             gy0, gy = gy, gy - int(a_lift)
+            if a.get("iced"):                                 # Eisblock: massiv hinter der Figur, die Figur blass-blau, darüber die halb durchsichtige Eisschicht
+                s_i = scale * a["look"].size
+                extras.draw_ice_block(frame, x, gy, s_i, t, "back", a["iced"] == "melt")
+                im = extras.ice_tint(im)
             frame.paste(im, (int(x - fx), int(gy - fy)), im)
+            if a.get("iced"):
+                extras.draw_ice_block(frame, x, gy, s_i, t, "front", a["iced"] == "melt")
             if pose.lying and in_bed and not close and action == "sleep":    # zugedeckt: die Decke liegt über Bauch und Beinen – niemand liegt steif obenauf, keine Füße ragen übers Bettende
                 d_b = ImageDraw.Draw(frame)
                 col_b = places.BLANKET if not night else places._mix(places.BLANKET, 0.5, (22, 26, 66))
@@ -1098,7 +1113,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
             if pose.lean > 60 or pose.lying:                 # liegt am Boden: Zeichen knapp über statt weit über der Figur
                 head_y = gy - 300 * scale
             _zzz(od, pose, x, head_y + 75 * scale, t)
-        if weather in extras.COLD and not close and not (not a["kind"] and (pose.lying or action in ("sleep", "fall"))):
+        if weather in extras.COLD and not close and not a.get("iced") and not (not a["kind"] and (pose.lying or action in ("sleep", "fall"))):
             ksz_c = (a["ksz"] if a.get("ksz") else 1.0 if a.get("giant") else HERO_SIZE.get(a["kind"], 0.8) if a.get("hero") else CREATURE_SIZE.get(a["kind"], 1.0)) if a["kind"] else a["look"].size
             if a["kind"] == "mammoth":                       # das Maul des Mammuts sitzt weit vorn unter dem Auge – die Wolke lag sonst auf dem Auge; schwer atmend („pant“) zeichnet es seine Wolken selbst
                 if a["action"] not in ("pant", "breath"):
@@ -1109,7 +1124,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 extras.draw_breath(over, x + facing * 86 * scale * ksz_c, head_y + 215 * scale * ksz_c, facing, t + a["seed"], scale * ksz_c)   # Kälte: Atemwolke vor dem Mund
         if a.get("say"):
             extras.draw_bubble(over, a["say"], x, head_y, t, min(scale, 1.4))
-        elif a["emote"]:
+        elif a["emote"] and not a.get("iced"):
             extras.draw_emote(over, a["emote"], x, head_y, t, min(scale, 1.6))
         if a["speaks"] or len(actors) == 1:
             focus = x
@@ -2871,6 +2886,7 @@ def direct(scenes, times, topic="", style="", look=""):
     _fridge_open(scenes)
     _badger_story(scenes, topic, main_id)
     _mammoth_story(scenes, topic, main_id)
+    _ice_human(scenes, topic, main_id)
     for sc in scenes:                                     # „Du sitzt auf dem Sofa“: die Figur sitzt AUF dem Sofa, nicht auf einem Hocker davor (Prüfung 29.11.2026, Video 242)
         if isinstance(sc, dict) and not isinstance(backdrop(sc), dict) and places.resolve(backdrop(sc)) == "livingroom" and str(sc.get("shot") or "") in ("", "wide", "event"):
             acts_s = [a_ for a_ in (sc.get("actors") or []) if isinstance(a_, dict)]
@@ -5603,6 +5619,119 @@ MM_EGYPT = {"ground": "sand", "elements": ["dunes", "palms"]}
 def mammoth_story(scenes, topic=""):
     hits = sum(1 for sc in scenes if isinstance(sc, dict) and re.search(MAMMOTH_RE, str(sc.get("text") or "").lower()))
     return bool(re.search(MAMMOTH_RE, topic_head(str(topic or "").lower()))) or hits >= 2
+
+
+# Mensch im Gletscher (Prüfung 3.12.2026, Video 287 „Siebzig Jahre im Gletscher eingefroren“): Das Video handelt von einem Menschen, der im Eis einfriert
+# und nach Jahrzehnten wieder auftaucht – gezeigt wurde er aber nie im Eis: Bei „komplett konserviert“ stand die Figur lächelnd neben einem Eisbrocken, bei
+# „schiebt das Eis den Körper weiter“ war das Bild leer, bei „deine gefrorenen Stiefel schauen aus dem Schmelzwasser“ füllte ein roter Turnschuh das Bild, und
+# zu „Wanderer entdecken den Körper“ zeigte die Hauptfigur selbst auf nichts. Die Regie führt Buch über den Zustand: vor dem Einfrieren bleibt das Drehbuch,
+# danach steht die Figur in jedem Gletscher-Bild im Eisblock (`_iced`: Augen zu, blass-blau, Reif), beim Schmelzen im halb weggetauten Block mit Pfütze, die
+# Stiefel ragen aus der Eiskante (`boots_ice`), und Finder ist ein Wanderer, nicht die Eingefrorene selbst.
+ICE_HUMAN_TOPIC_RE = r"gletscher|ewigen? eis|im eis\b|eisblock|permafrost"
+ICE_HUMAN_FREEZE_RE = r"eingefror|einfrier|einfrör|einfror|konservier|mumifi|gletscherleiche|eismumie"
+ICE_HUMAN_WHO_RE = r"\b(?:du|dein\w*|dich|dir|mensch\w*|körper\w*|leiche|mann|frau|bergsteiger\w*|wanderer\w*|skifahrer\w*)\b"
+ICE_HUMAN_NOT_RE = FROSTFROG_RE + r"|mammut|\btier\w*|\bfisch|\bschiff|bakteri|\bvirus|\bviren|pflanze|\bsamen\b"
+IH_FROZEN_RE = (r"eingefror|konservier|eiskristall|gefrier|gefror|erstarr|mumifi|vergehen (?:\w+ ){0,2}jahr|jahr\w* vergehen|jahrzehnt|"
+                r"nach \w+ (?:jahren|tagen|wochen|monaten)|im eis (?:gefangen|eingeschlossen|begraben)")
+IH_MELT_RE = r"schmilz|schmelz|\btaut\b|auftau|aufgetaut|gibt (?:\w+ ){0,5}frei\b"
+IH_BOOTS_RE = r"stiefel|\bschuhe?\b (?:\w+ ){0,4}(?:ragen|ragt|schauen|schaut|gucken)|(?:ragen|ragt|schauen|schaut) (?:\w+ ){0,5}aus (?:dem|der) (?:eis|schmelzwasser|gletscher)"
+IH_FOUND_RE = (r"wanderer|spazierg|bergsteiger\w* (?:\w+ ){0,3}(?:entdeck|find)|entdeck\w* (?:\w+ ){0,5}(?:körper|leiche|mumie|fund)|"
+               r"find\w* (?:\w+ ){0,5}(?:körper|leiche|mumie)|bergwacht|bergrettung")
+IH_ICE_GROUND = ("snow", "ice", "rock")
+
+
+def ice_human(scenes, topic=""):
+    low_t = topic_head(str(topic or "").lower()) if "–" in str(topic or "") else str(topic or "").lower()
+    texts = " ".join(str(sc.get("text") or "").lower() for sc in scenes if isinstance(sc, dict))
+    if re.search(ICE_HUMAN_NOT_RE, low_t) or re.search(FROZEN_SEA_RE, low_t):
+        return False
+    return bool(re.search(ICE_HUMAN_TOPIC_RE, low_t) and re.search(ICE_HUMAN_FREEZE_RE, low_t + " " + texts) and re.search(ICE_HUMAN_WHO_RE, low_t + " " + texts)
+                and sum(1 for sc in scenes if isinstance(sc, dict) and re.search(r"gletscher|\beis\b|eises|eisig|gefror|gefrier|schmelz", str(sc.get("text") or "").lower())) >= 3)
+
+
+def _ih_outdoor(sc):
+    b = backdrop(sc)
+    if isinstance(b, dict):
+        els = [places.EL_ALIASES.get(str(e_).lower(), str(e_).lower()) for e_ in b.get("elements") or []]
+        return bool(set(els) & {"glacier", "mountains", "packice", "rocks"}) or str(b.get("ground") or "").lower() in IH_ICE_GROUND
+    return places.resolve(b) in ("mountain", "snow", "glacier", "arctic", "cave")
+
+
+def _ice_human(scenes, topic="", main_id="du"):
+    if not ice_human(scenes, topic):
+        return scenes
+    state, run, prev_ins = "alive", 0, False
+    for i, sc in enumerate(scenes):
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        shot = str(sc.get("shot") or "")
+        ov = sc.get("overlay") if isinstance(sc.get("overlay"), dict) else None
+        if ov and str(ov.get("type") or "") == "counter" and str(ov.get("label") or "").strip().upper() in (
+                f"{ov.get('value')} {str(ov.get('unit') or '').strip().upper()}".strip(), str(ov.get("unit") or "").strip().upper()):
+            ov["label"] = ""                              # Zähler „70 JAHRE“ mit der Überschrift „70 JAHRE“: einmal reicht
+        me = next((dict(a) for a in (sc.get("actors") or []) if isinstance(a, dict) and not a.get("kind") and str(a.get("id") or "") == main_id), None) \
+            or {"id": main_id, "speaks": False}
+        me.pop("to", None)
+        me.update(action="freeze", emotion="", emote="", say="", hold="", facing="right", pos="center")
+        boots, found = bool(re.search(IH_BOOTS_RE, low)), bool(re.search(IH_FOUND_RE, low))
+        if _ih_outdoor(sc) and str(sc.get("time") or "").lower() not in ("night", "nacht") and str(sc.get("mood") or "").lower() in ("tense", "scary", "dark", "sad"):
+            sc["mood"] = ""                               # heller Tag auf dem Gletscher: die düstere Vignette machte das Eis grau und die Figur zum Schattenriss
+        if not ov and shot not in ("graphic", "insert") and i > 0 and re.search(r"schweizer alpen", low):
+            sc["overlay"] = ov = {"type": "tag", "text": "SCHWEIZER ALPEN"}
+        if state != "alive" and (boots or found) and _ih_outdoor(sc):
+            bd_f = dict(backdrop(sc)) if isinstance(backdrop(sc), dict) else {"sky": "day", "ground": "rock", "elements": ["mountains", "glacier"]}
+            if found and not boots:                       # ein Wanderer zeigt entsetzt auf die Stiefel im Eis – nicht die Eingefrorene auf sich selbst, keine Funk-Tafel vor Party-Lichtern
+                hiker = {"id": "_wanderer", "action": "point", "emotion": "shocked", "emote": "!", "pos": 880, "facing": "left", "speaks": False, "say": "", "hold": "",
+                         "look": {"shirt": "rot", "hat": "beanie", "hat_color": "grün", "hair": "", "hair_color": "blond", "gender": "m"}}
+                sc.update(actors=[hiker], props=[{"type": "boots_ice", "pos": 330}], shot="", graphic=None, backdrop=bd_f, weather="", crowd="", float="", mood="",
+                          _no_cut=True, _no_punch=True, _no_insert=True, cam_move="pull")
+                if re.search(r"bergwacht|bergrettung", low) and not ov:
+                    sc["overlay"] = {"type": "tag", "text": "BERGWACHT ALARMIERT"}
+            else:
+                sc.update(actors=[], props=[{"type": "boots_ice", "pos": 470}], shot="event", graphic=None, backdrop=bd_f, weather="", crowd="", float="", mood="",
+                          _no_cut=True, _no_punch=True, _no_insert=True, cam_move="push")
+            state, run, prev_ins = "found", 0, False
+            continue
+        frozen_now = bool(re.search(IH_FROZEN_RE, low))
+        melt_now = bool(re.search(IH_MELT_RE, low))
+        if state == "alive" and frozen_now and i > 0:
+            state = "ice"
+        show = (state == "ice") or (frozen_now and (i == 0 or state == "found")) or (state == "found" and melt_now)
+        if not show or not _ih_outdoor(sc):
+            prev_ins = False
+            if state == "alive" and _ih_outdoor(sc) and shot not in ("graphic", "insert") and any(isinstance(a_, dict) and not a_.get("kind") for a_ in sc.get("actors") or []):
+                if re.search(r"\bherz|\bpuls", low):      # ein loses Herz lag neben der Frierenden auf dem Eis: der Puls steht als Schild im Bild
+                    sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q).replace("lib_", "") not in ("herz", "heart", "herzen")]
+                    sc["_no_insert"] = True
+                    if not ov and re.search(r"langsam|stoppt|sinkt|schwächer|setzt aus", low):
+                        sc["overlay"] = {"type": "tag", "text": "PULS SINKT"}
+                elif not ov and re.search(r"körpertemperatur|kühlt (?:\w+ ){0,3}(?:ab|aus)|unterkühl", low) and str(sc.get("shot") or "") != "close":
+                    sc["overlay"] = {"type": "tag", "text": "KÖRPER KÜHLT AUS"}
+            continue                                      # vor dem Einfrieren und abseits des Gletschers (Stadt, Labor) bleibt das Drehbuch
+        g_i = graphics.clean(sc.get("graphic")) if shot == "graphic" else None
+        if g_i and g_i.get("type") in ("calendar", "number", "days") and re.search(r"körper|\bdu\b|\bdich\b|\beis", low) and str(g_i.get("value") or "").strip():
+            sc["overlay"] = ov = {"type": "card", "text": (str(g_i["value"]) + " " + str(g_i.get("label") or "")).strip().upper()[:24]}
+            g_i = None                                    # „Nach zehn Jahren schiebt das Eis den Körper weiter“: die Zahl als Karte über dem Körper im Eis – kein Kalenderblatt ohne Bild
+        if g_i:
+            prev_ins = False
+            continue
+        if shot == "insert" and sc.get("props") and not prev_ins and re.search(r"eiskristall|kristall", low):
+            prev_ins = True
+            continue                                      # der Eiskristall groß im Bild bleibt – einmal
+        prev_ins = False
+        me["_iced"] = "melt" if melt_now and state != "alive" and not re.search(r"eingefror|konservier", low) else "block"
+        rock = bool(re.search(r"fels|gestein|\bstein", low))
+        props = [{"type": "rock", "pos": 880}] if rock else []
+        if rock:
+            me["pos"] = 400
+        elif run % 3 == 2:
+            me["pos"] = 420                               # nie dreimal dasselbe Bild
+        close = not ov and not rock and run % 3 == 1 and me["_iced"] == "block"
+        sc.update(actors=[me], props=props, shot="close" if close else "", graphic=None if shot == "graphic" else sc.get("graphic"), crowd="", float="", mood="",
+                  weather="cold" if me["_iced"] == "block" else "", _no_cut=True, _no_punch=True, _no_insert=True, cam_move=("push", "pull", "pan_r")[run % 3])
+        run += 1
+    return scenes
 
 
 def _mammoth_story(scenes, topic="", main_id="du"):
@@ -9445,6 +9574,21 @@ def poster(spec: dict, cast: dict, out: Path, topic=""):
                 base_f.paste((204, 232, 250, 255), (0, 0), hero.split()[3].point(lambda a_: 255 if a_ > 20 else 0))
                 base_f.alpha_composite(hero)
                 hero = base_f
+    low_ih = topic_head(str(topic or "").lower())
+    if re.search(ICE_HUMAN_TOPIC_RE, low_ih) and re.search(ICE_HUMAN_FREEZE_RE, low_ih) and re.search(ICE_HUMAN_WHO_RE, low_ih) \
+            and not re.search(ICE_HUMAN_NOT_RE, low_ih) and not re.search(FROZEN_SEA_RE, low_ih):
+        # Mensch im Gletscher (Video 287): die Figur im Eisblock aufs Titelbild – nicht ein Eisbrocken ohne Mensch
+        aid_i = next((k for k, v in (cast or {}).items() if isinstance(v, dict) and not v.get("kind")), None)
+        look_i = rig.Look.from_spec((cast or {}).get(aid_i) if aid_i else {}, aid_i or "", list(cast).index(aid_i) if aid_i else None)
+        pose_i, _ = rig.pose_at("freeze", 0.0, 3.0, "", 0.0, 3)
+        pose_i.eyes, pose_i.mouth, pose_i.smile, pose_i.brow = "closed", 0.0, -0.3, 0.0
+        im_i, fx_i, fy_i = rig.draw(look_i, pose_i, 1, 1.0)
+        lay_i = Image.new("RGBA", (700, 900), (0, 0, 0, 0))
+        extras.draw_ice_block(lay_i, 350, 860, look_i.size, 1.0, "back")
+        im_i = extras.ice_tint(im_i)
+        lay_i.paste(im_i, (int(350 - fx_i), int(860 - fy_i)), im_i)
+        extras.draw_ice_block(lay_i, 350, 860, look_i.size, 1.0, "front")
+        hero = lay_i.crop(lay_i.getbbox())
     if mirror_story([], str(topic or "")):                # Spiegel-Video: der Spiegel mit der Fratze aufs Titelbild – nicht eine Kerze aus den Requisiten (Video 204)
         aid_m = next((k for k, v in (cast or {}).items() if isinstance(v, dict) and not v.get("kind")), None)
         hero = mirror_sticker(rig.Look.from_spec((cast or {}).get(aid_m) if aid_m else {}, aid_m or "", list(cast).index(aid_m) if aid_m else None))

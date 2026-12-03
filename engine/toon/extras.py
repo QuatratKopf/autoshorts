@@ -1515,6 +1515,96 @@ def p_icehole(d, x, t, s=1.0):
         d.arc((x + wx - 60, y + 6, x + wx + 60, y + 36), 180, 360, fill=(200, 232, 250), width=6)
 
 
+def ice_tint(im):
+    """Figur im Eis (stage `_iced`): blass und bläulich, wie hinter einer Eisschicht – die Umrisse bleiben erkennbar."""
+    a = im.getchannel("A")
+    cold = Image.new("RGB", im.size, (150, 198, 238))
+    out = Image.blend(im.convert("RGB"), cold, 0.4).convert("RGBA")
+    out.putalpha(a)
+    return out
+
+
+def draw_ice_block(img, x, gy, s, t, part, melt=False):
+    """Eisblock um eine stehende Figur (Prüfung 3.12.2026, Video 287 „Siebzig Jahre im Gletscher eingefroren“): `part` „back“ vor der Figur zeichnen
+    (massiver Block), „front“ danach (halb durchsichtige Eisschicht, Glanzkanten, Reif-Sterne). `melt`: das Eis ist bis zur Brust weggeschmolzen,
+    Tropfen laufen herab, unten steht eine Pfütze. s = Maßstab der Figur (1.0 ≈ 560 px hoch)."""
+    P = lambda px_, py_: (x + px_ * s, gy + py_ * s)
+    top = -350 if melt else -668
+    if melt:
+        blk = [(-236, 14), (-250, -150), (-214, top + 40), (-120, top - 10), (-20, top + 34), (90, top - 6), (196, top + 44), (252, -140), (240, 14)]
+    else:
+        blk = [(-236, 14), (-256, -330), (-214, -590), (-84, top), (132, top - 10), (232, -600), (262, -300), (240, 14)]
+    pts = [P(a_, b_) for a_, b_ in blk]
+    lw = max(3, int(8 * s))
+    if part == "back":
+        d = ImageDraw.Draw(img, "RGBA")
+        if melt:
+            d.ellipse((*P(-330, -6), *P(340, 44)), fill=(120, 176, 226, 215))                                # Schmelzwasser-Pfütze
+        d.polygon(pts, fill=(198, 228, 248, 255))
+        d.polygon([P(a_, b_) for a_, b_ in ((blk[-3][0], blk[-3][1]), (blk[-2][0], blk[-2][1]), (240, 14), (150, 14), (170, -300 if not melt else -150))], fill=(170, 208, 240, 255))   # Schattenseite
+        d.line(pts + pts[:1], fill=INK, width=lw, joint="curve")
+        return
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(lay)
+    ld.polygon(pts, fill=(176, 216, 246, 96))
+    if melt:
+        ld.polygon([P(-250, -150), P(-214, top + 40), P(-120, top - 10), P(-150, -120)], fill=(255, 255, 255, 80))
+        for n_, dx_ in enumerate((-190, -60, 70, 200)):                                                      # Tropfen laufen an der Kante herab
+            ph = (t * 0.7 + n_ * 0.31) % 1.0
+            cx_, cy_ = P(dx_, top + 40 + ph * (abs(top) - 60))
+            r_ = 11 * s
+            ld.polygon([(cx_, cy_ - 2.2 * r_), (cx_ - r_, cy_), (cx_ + r_, cy_)], fill=(236, 248, 255, 235))
+            ld.ellipse((cx_ - r_, cy_ - r_, cx_ + r_, cy_ + r_), fill=(236, 248, 255, 235))
+    else:
+        ld.polygon([P(-214, -590), P(-84, top), P(-120, -540), P(-204, -360)], fill=(255, 255, 255, 84))    # Facetten
+        ld.polygon([P(132, top - 10), P(232, -600), P(262, -300), P(196, -420)], fill=(120, 170, 224, 70))
+        for (x0_, y0_), (x1_, y1_) in (((-204, -500), (-150, -610)), ((-186, -450), (-156, -512)), ((186, -130), (236, -280)), ((-222, -110), (-206, -230))):
+            ld.line((*P(x0_, y0_), *P(x1_, y1_)), fill=(255, 255, 255, 215), width=max(2, int(9 * s)))
+        for n_, (sx_, sy_) in enumerate(((-176, -250), (60, -628), (204, -470), (-200, -40), (190, -40), (-232, -400), (212, -210))):   # Reif-Sterne, funkeln abwechselnd
+            r_ = (13 + 7 * math.sin(t * 2.2 + n_ * 1.7)) * s
+            cx_, cy_ = P(sx_, sy_)
+            for an_ in (0, 60, 120):
+                dx_, dy_ = math.cos(math.radians(an_)) * r_, math.sin(math.radians(an_)) * r_
+                ld.line((cx_ - dx_, cy_ - dy_, cx_ + dx_, cy_ + dy_), fill=(255, 255, 255, 235), width=max(2, int(4 * s)))
+    ld.line(pts + pts[:1], fill=(104, 168, 226, 255), width=max(2, int(5 * s)), joint="curve")
+    img.alpha_composite(lay) if img.mode == "RGBA" else img.paste(lay, (0, 0), lay)
+
+
+def p_boots_ice(d, x, t, s=1.0):
+    """Zwei Bergstiefel ragen aus der schmelzenden Eiskante (nur von der Regie gesetzt – „deine gefrorenen Stiefel schauen aus dem Schmelzwasser“,
+    Video 287): flacher Eiswall, davor Schmelzwasser, die Sohlen zeigen nach vorn, Tropfen fallen."""
+    g = GROUND
+    d.ellipse((x - 430, g - 26, x + 450, g + 46), fill=(128, 150, 170, 235))                               # graues Schmelzwasser
+    d.ellipse((x - 330, g - 10, x + 360, g + 30), fill=(170, 192, 208, 200))
+    ice = [(x - 420, g + 6), (x - 440, g - 150), (x - 330, g - 300), (x - 150, g - 262), (x - 30, g - 340), (x + 96, g - 250), (x + 150, g - 120), (x + 120, g + 6)]
+    d.polygon(ice, fill=(198, 228, 248), outline=INK, width=O)
+    d.polygon([(x - 30, g - 334), (x + 92, g - 248), (x + 144, g - 122), (x + 116, g), (x + 30, g), (x + 40, g - 180)], fill=(164, 204, 238))               # Schattenseite
+    d.polygon([(x - 432, g - 150), (x - 328, g - 292), (x - 300, g - 240), (x - 392, g - 120)], fill=(240, 250, 255))                                    # Glanzkante
+    for x0_, y0_, x1_, y1_ in ((x - 250, g - 210, x - 200, g - 60), (x - 110, g - 200, x - 130, g - 90)):
+        d.line((x0_, y0_, x1_, y1_), fill=(150, 196, 232), width=6)
+    for n_, bx in enumerate((x + 150, x + 310)):                                                           # Stiefel: liegen auf der Ferse, Spitze nach oben
+        by = g - 6 + n_ * 14
+        lea, dk_, sole = (150, 98, 60), (112, 70, 44), (58, 50, 52)
+        d.rounded_rectangle((bx - 120, by - 96, bx + 40, by), 26, fill=lea, outline=INK, width=O)          # Schaft kommt waagerecht aus dem Eis
+        d.rounded_rectangle((bx - 30, by - 232, bx + 74, by), 34, fill=lea, outline=INK, width=O)          # Fuß steht senkrecht
+        d.rounded_rectangle((bx - 22, by - 90, bx + 34, by - 8), 18, fill=lea)                             # Übergang ohne Naht
+        d.rounded_rectangle((bx + 52, by - 240, bx + 92, by + 6), 14, fill=sole, outline=INK, width=O)     # Profilsohle nach vorn
+        for k_ in range(5):
+            d.line((bx + 60, by - 214 + k_ * 48, bx + 86, by - 214 + k_ * 48), fill=(110, 104, 108), width=7)
+        for k_ in range(3):                                                                                # Schnürung mit Haken
+            d.line((bx - 22, by - 196 + k_ * 40, bx + 22, by - 180 + k_ * 40), fill=(232, 196, 96), width=8)
+        d.arc((bx - 120, by - 110, bx - 60, by + 10), 90, 270, fill=dk_, width=10)                         # Schaftrand
+        d.ellipse((bx - 6, by - 250, bx + 60, by - 208), fill=(236, 246, 255, 235))                        # Reif auf der Stiefelspitze
+    d.polygon([(x + 60, g - 150), (x + 96, g - 250), (x + 150, g - 120), (x + 120, g + 6), (x + 70, g + 6)], fill=(198, 228, 248, 200))                   # Eis greift über die Schäfte
+    d.line([(x + 96, g - 250), (x + 150, g - 120), (x + 120, g + 6)], fill=INK, width=O)
+    for n_, dx_ in enumerate((-300, -60, 110)):                                                            # Schmelzwasser tropft
+        ph = (t * 0.8 + n_ * 0.37) % 1.0
+        cx_, cy_ = x + dx_, g - 150 + ph * 150
+        d.polygon([(cx_, cy_ - 26), (cx_ - 11, cy_), (cx_ + 11, cy_)], fill=(232, 246, 255, 235))
+        d.ellipse((cx_ - 11, cy_ - 11, cx_ + 11, cy_ + 11), fill=(232, 246, 255, 235))
+
+
+PROPS["boots_ice"] = p_boots_ice                           # Stiefel ragen aus der Eiskante (nur von der Regie gesetzt)
 PROPS["ship_ice"] = p_ship_ice                             # eingefrorenes Containerschiff (nur von der Regie gesetzt)
 PROPS["icehole"] = p_icehole                               # Atemloch im Eis mit Delfin (nur von der Regie gesetzt)
 PROPS["debris"] = p_debris                                 # Treibgut auf dem Meer (nur von der Regie gesetzt)

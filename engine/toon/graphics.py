@@ -894,7 +894,9 @@ def _g_radio(frame, g, t, dur):
         if (t * 3) % 3 >= i:
             d.arc((cx - w / 2 + 56 - r, cy - h / 2 + 68 - r, cx - w / 2 + 56 + r, cy - h / 2 + 68 + r), -50, 50, fill=GREEN, width=6)
     d.ellipse((cx - w / 2 + 48, cy - h / 2 + 60, cx - w / 2 + 64, cy - h / 2 + 76), fill=GREEN)
-    txt = str(g.get("text") or "").upper()[:16]
+    txt = str(g.get("text") or "").upper()
+    if len(txt) > 24:                                           # zu lang: am Wortende kürzen – „EINSATZ AM GLETS“ stand abgeschnitten im Bild (Prüfung 3.12.2026, Video 287)
+        txt = txt[:25].rsplit(" ", 1)[0] if " " in txt[:25] else txt[:24]
     f = _fit(d, txt, 150, 760)
     d.text((cx - d.textlength(txt, font=f) / 2, cy - 150), txt, font=f, fill=WHITE, stroke_width=4, stroke_fill=INK)
     rnd = random.Random(5)
