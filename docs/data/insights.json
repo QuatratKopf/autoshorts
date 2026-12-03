@@ -1,5 +1,5 @@
 {
- "updated": 1796307656.2098405,
+ "updated": 1796309517.4903762,
  "enough": true,
  "counted": 65,
  "total": 66,
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 4,
-   "avg_views": 1204,
-   "avg_likes": 35.8,
-   "like_rate": 2.97,
-   "avg_score": 1751
+   "avg_views": 1202,
+   "avg_likes": 35.5,
+   "like_rate": 2.95,
+   "avg_score": 1745
   },
   {
    "slug": "musik",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 3,
-   "avg_views": 664,
+   "avg_views": 666,
    "avg_likes": 9.7,
-   "like_rate": 1.46,
-   "avg_score": 809
+   "like_rate": 1.45,
+   "avg_score": 811
   }
  ],
  "weights": {
@@ -126,7 +126,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1964 Aufrufe, 2.13 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 664 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 666 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2057 zu 1349 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
@@ -140,7 +140,7 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "klassikers",
+  "scheibe",
   "eines",
   "jede"
  ],
@@ -201,11 +201,11 @@
    "id": 241,
    "title": "Unbekannte Nummer schickt Countdown und Smart-Home spinnt",
    "category": "nachricht",
-   "views": 397,
+   "views": 395,
    "likes": 4,
    "comments": 0,
    "shares": 0,
-   "score": 457
+   "score": 455
   },
   {
    "id": 196,
