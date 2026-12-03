@@ -1,0 +1,610 @@
+{
+ "title": "Busfahrt des Grauens: Wie mein Tag völlig eskalierte",
+ "scenes": [
+  {
+   "text": "Drei Typen von Mitmenschen machen jede Busfahrt zum Albtraum.",
+   "see": "Du steigst ganz entspannt in einen vollen Stadtbus ein.",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "bus"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 540
+    },
+    {
+     "id": "_team1",
+     "action": "point",
+     "emotion": "",
+     "emote": "",
+     "speaks": false,
+     "look": {
+      "shirt": "rot",
+      "hair": "ponytail",
+      "hair_color": "blond"
+     },
+     "pos": 210,
+     "facing": "",
+     "kind": "",
+     "hold": "",
+     "say": ""
+    },
+    {
+     "id": "_team2",
+     "action": "think",
+     "emotion": "",
+     "emote": "",
+     "speaks": false,
+     "look": {
+      "shirt": "orange",
+      "hat": "cap"
+     },
+     "pos": 870,
+     "facing": "",
+     "kind": "",
+     "hold": "",
+     "say": ""
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried",
+   "status": "BUS: VOLL"
+  },
+  {
+   "text": "Und der letzte Typ hat sogar die Polizei auf den Plan gerufen.",
+   "see": "Du setzt dich hin und hoffst auf eine ruhige Fahrt.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Es begann ganz harmlos an einer stinknormalen Haltestelle.",
+   "see": "Ein Mann setzt sich neben dich und packt eine Salami aus.",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_haltestelle"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "salami_mann",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Kandidat Nummer eins setzt sich neben mich und packt eine riesige Salami aus.",
+   "see": "Der Mann schnippelt mit einem Messer an der Salami herum.",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "salami"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "salami_mann",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "salami",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "TYP 1: SALAMI-MANN"
+   }
+  },
+  {
+   "text": "Kein Brot, kein Messer, er beißt einfach direkt von der Wurst ab.",
+   "see": "Der Geruch der Salami breitet sich stinke-mäßig im Bus aus.",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "salami"
+    }
+   ],
+   "actors": [
+    {
+     "id": "salami_mann",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "salami",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Der ganze Bus riecht binnen vier Sekunden wie eine alte Räucherkammer.",
+   "see": "Du hältst dir die Nase zu wegen des Geruchs.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "GERUCHS-ALARM"
+   },
+   "status": "DUFT: SALAMI"
+  },
+  {
+   "text": "Aber es kommt noch schlimmer, also Augen zu und durch.",
+   "see": "Eine ältere Dame steigt ein und schaut wütend herum.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "oma",
+     "speaks": true,
+     "action": "blink",
+     "emotion": "angry",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer zwei ist die Schatten-Oma, die stumm vor dir steht.",
+   "see": "Die Oma baut sich direkt vor dir auf.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "oma",
+     "speaks": true,
+     "action": "point",
+     "emotion": "angry",
+     "emote": "anger",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "TYP 2: SCHATTEN-OMA"
+   }
+  },
+  {
+   "text": "Sie sagt nichts, sondern starrt dich einfach mit Todesblick an.",
+   "see": "Die Oma starrt dich ohne ein Wort intensiv an.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "oma",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Du stehst natürlich auf, aber sie setzt sich gar nicht hin.",
+   "see": "Du stehst auf und bietest der Oma sofort deinen Sitzplatz an.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "oma",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Sie wirft nur ihre Handtasche auf den Sitz und bleibt stehen.",
+   "see": "Die Oma wirft ihre Handtasche auf den freien Sitzplatz.",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "bag"
+    }
+   ],
+   "actors": [
+    {
+     "id": "oma",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "angry",
+     "emote": "",
+     "kind": "",
+     "hold": "bag",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Genau achtzig Dezibel laut dröhnt plötzlich schlechter Rap durch den Bus.",
+   "see": "Ein Handy mit laut schallender Musik wird gezeigt.",
+   "place": "park",
+   "time": "day",
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "counter",
+    "label": "LAUTSTÄRKE",
+    "value": 80,
+    "unit": "DEZIBEL",
+    "sub": "OHNE KOPFHÖRER"
+   },
+   "status": "MUSIK: MAXIMAL"
+  },
+  {
+   "text": "Du denkst, das ist ein Teenager? Falsch, der Salami-Mann packt ein DJ-Pult aus.",
+   "see": "Der Salami-Mann zieht ein riesiges Mischpult aus seiner Tasche.",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "mischpult"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "salami_mann",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "music",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Er benutzt seine Wurst als Mikrofon und dreht den Bass voll auf.",
+   "see": "Der Salami-Mann nutzt die Salami als Mikrofon und singt laut.",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "salami"
+    },
+    {
+     "type": "bassbox"
+    }
+   ],
+   "actors": [
+    {
+     "id": "salami_mann",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "music",
+     "kind": "",
+     "hold": "salami",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Nur: Wie reagiert die Schatten-Oma auf diesen extremen Lärm?",
+   "see": "Die Schatten-Oma fängt plötzlich an, wild zum Bass zu tanzen.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "oma",
+     "look": {
+      "hair": "bun",
+      "hair_color": "grau",
+      "glasses": true,
+      "shirt": "lila",
+      "gender": "w",
+      "size": 0.9
+     },
+     "speaks": false,
+     "action": "talk",
+     "emotion": "",
+     "say": "",
+     "hold": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Sie holt eine Trillerpfeife raus und macht einfach beim Konzert mit.",
+   "see": "Salami-Mann und Oma tanzen gemeinsam im Gang des Busses.",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "trillerpfeife"
+    }
+   ],
+   "actors": [
+    {
+     "id": "salami_mann",
+     "speaks": false,
+     "action": "dance",
+     "emotion": "happy",
+     "emote": "music",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "oma",
+     "speaks": true,
+     "action": "dance",
+     "emotion": "happy",
+     "emote": "music",
+     "kind": "",
+     "hold": "trillerpfeife",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "crowd": "cheer",
+   "overlay": {
+    "type": "card",
+    "text": "PARTY IM BUS"
+   }
+  },
+  {
+   "text": "Der Busfahrer hält an und ruft direkt die Polizei zur Hilfe.",
+   "see": "Der Busfahrer stoppt den Bus und schaut völlig geschockt nach hinten.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried"
+  },
+  {
+   "text": "Wurst-Raves im öffentlichen Nahverkehr sind ab jetzt streng verboten.",
+   "see": "Eine Nachricht über das Verbot von Wurst-Raves flimmert als Eilmeldung auf einem Handy.",
+   "place": "street",
+   "time": "day",
+   "mood": "calm",
+   "crowd": "walk",
+   "overlay": {
+    "type": "stamp",
+    "text": "VERBOTEN",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Ich bin einfach schreiend ausgestiegen, denn genau drei Typen von Mitmenschen machen jede Busfahrt zu einem Überlebenskampf.",
+   "see": "Du flüchtest panisch aus der Bustür ins Freie.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "bus"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 540
+    },
+    {
+     "id": "_team1",
+     "action": "point",
+     "emotion": "scared",
+     "emote": "",
+     "speaks": false,
+     "look": {
+      "shirt": "rot",
+      "hair": "ponytail",
+      "hair_color": "blond"
+     },
+     "pos": 210,
+     "facing": "",
+     "kind": "",
+     "hold": "",
+     "say": ""
+    },
+    {
+     "id": "_team2",
+     "action": "think",
+     "emotion": "scared",
+     "emote": "",
+     "speaks": false,
+     "look": {
+      "shirt": "orange",
+      "hat": "cap"
+     },
+     "pos": 870,
+     "facing": "",
+     "kind": "",
+     "hold": "",
+     "say": ""
+    }
+   ],
+   "mood": "panic",
+   "crowd": "panic",
+   "status": "BUS: ENTRONNEN"
+  }
+ ]
+}

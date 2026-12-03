@@ -11251,5 +11251,45 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Bei der Prüfung verworfen: Prüfung: Glasscheibe, Motor und Stuhl im Bus, Salami vor dem Gesicht"
+ },
+ {
+  "id": 283,
+  "category": "comedy",
+  "topic": "Eine völlig eskalierende Busfahrt mit nervigen Mitmenschen",
+  "status": "rendered",
+  "created": 1796300746.2867172,
+  "title": "Busfahrt des Grauens: Wie mein Tag völlig eskalierte",
+  "description": "Busfahrt des Grauens: Wie dein Tag völlig eskalierte\nDu wolltest nur nach Hause, aber nervige Mitmenschen haben deine Fahrt in ein absolutes Chaos verwandelt.\nWelcher Bus-Typ nervt dich am meisten?",
+  "hashtags": [
+   "#shorts",
+   "#comedy",
+   "#busfahrt",
+   "#lustig",
+   "#storytime",
+   "#relatable",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "busfahrt",
+   "nervige leute",
+   "alltag comedy",
+   "storytime deutsch",
+   "bus geschichten",
+   "meme",
+   "ausrasten"
+  ],
+  "thumb_text": "BUSFAHRT ESKALIERT VÖLLIG",
+  "missing": null,
+  "cover_ms": 70575,
+  "duration": 70.5,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
