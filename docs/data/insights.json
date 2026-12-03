@@ -1,5 +1,5 @@
 {
- "updated": 1796339627.8255417,
+ "updated": 1796341439.5202901,
  "enough": true,
  "counted": 66,
  "total": 68,
@@ -12,7 +12,7 @@
    "avg_views": 1965,
    "avg_likes": 41.9,
    "like_rate": 2.13,
-   "avg_score": 2615
+   "avg_score": 2614
   },
   {
    "slug": "liebe",
@@ -45,7 +45,7 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 11,
-   "avg_views": 1576,
+   "avg_views": 1575,
    "avg_likes": 41.6,
    "like_rate": 2.64,
    "avg_score": 2222
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 4,
-   "avg_views": 1214,
+   "avg_views": 1209,
    "avg_likes": 35.8,
-   "like_rate": 2.94,
-   "avg_score": 1760
+   "like_rate": 2.96,
+   "avg_score": 1756
   },
   {
    "slug": "musik",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 3,
-   "avg_views": 677,
+   "avg_views": 689,
    "avg_likes": 10.3,
-   "like_rate": 1.53,
-   "avg_score": 832
+   "like_rate": 1.5,
+   "avg_score": 844
   }
  ],
  "weights": {
@@ -126,7 +126,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1965 Aufrufe, 2.13 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 677 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 689 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2063 zu 1350 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
+  "klassikers",
   "eines",
-  "scheibe",
-  "klassikers"
+  "jede"
  ],
  "top": [
   {
