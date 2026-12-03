@@ -11335,5 +11335,46 @@
   "slot": "2026-12-03 18:00",
   "review_at": 1796311118.1213276,
   "error": "Bei der Prüfung verworfen: Prüfung: eine Figur spielt beide Rollen, Europakarte zu Euro-Umsatz, Regen im Büro, versprochene Überraschung fehlt"
+ },
+ {
+  "id": 285,
+  "category": "vergleich",
+  "topic": "Streamer gegen Kinobetreiber: Wer verdient wirklich mehr? – Duell zweier Rollen. In \"cast\" stehen genau \"streamer\" (roter Pulli, schwarze Locken, Kopfhörer) und \"kinochef\" (blauer Pulli, graue Haare, Brille); in \"actors\" steht als id immer die Rolle, von der der Satz handelt, nie \"du\". Alle Geldbeträge sind eine Beispielrechnung und werden auch so genannt. Mindestens 20 Sätze, gut 75 Sekunden. Punkte in dieser Reihenfolge, jeder Punkt ein bis zwei kurze Szenen: 1) Hook: Streamer gegen Kinobetreiber – wer verdient mehr? Und am Ende entscheidet ausgerechnet eine Tüte Popcorn. 2) Der Streamer verdient an Abos: Ein Abo bei Twitch kostet ein paar Euro, ungefähr die Hälfte davon behält die Plattform. 3) Beispielrechnung: Bei 2000 Abonnenten landen rund 5000 Euro im Monat bei ihm (große Zahl 5.000 EURO). 4) Seine Kosten sind klein: Kamera, Mikrofon, ein schneller Rechner und Strom – er sendet aus dem Wohnzimmer und zahlt keine Ladenmiete. 5) Nach Steuern und Krankenkasse bleiben ihm in der Beispielrechnung grob 3000 Euro (große Zahl 3.000 EURO). 6) Der Kinobetreiber: Eine Kinokarte kostet in Deutschland im Schnitt rund zehn Euro. 7) Beispielrechnung: 8000 Besucher im Monat bringen 80000 Euro an der Kasse (große Zahl 80.000 EURO) – klingt nach einem klaren Sieg. 8) Aber rund die Hälfte von jeder Karte geht als Filmmiete an den Filmverleih. 9) Vom Rest zahlt er die Miete für den Saal, Strom, Heizung, sein Personal und den teuren Projektor. 10) Von den Karten allein bleibt ihm fast nichts übrig. 11) Jetzt die Überraschung: Popcorn. Der Mais kostet nur ein paar Cent, die Tüte mehrere Euro – an Popcorn und Getränken verdient ein Kino am meisten. 12) Mit den Snacks bleiben ihm in der Beispielrechnung rund 6000 Euro im Monat (große Zahl 6.000 EURO). 13) Der Haken beim Streamer: Er sitzt oft acht Stunden am Stück vor der Kamera, auch am Wochenende, und wenn die Plattform sein Konto sperrt, ist das Einkommen von heute auf morgen weg. 14) Der Haken beim Kino: In einem schwachen Filmmonat bleibt der Saal leer, aber Miete und Personal kosten weiter. 15) Fazit: In dieser Beispielrechnung gewinnt der Kinobetreiber, 6000 gegen 3000 Euro – dank Popcorn (Stempel GEWINNER beim Kinobetreiber). 16) Der allerletzte Satz ist die Frage an die Zuschauer: Zu wem würdest du gehen? Schreib es in die Kommentare. Danach kommt kein weiterer Satz. Geprüfte Zahlen: 2000 Abonnenten, 5000 Euro, 3000 Euro, zehn Euro pro Karte, 8000 Besucher, 80000 Euro, 6000 Euro, acht Stunden. Keine anderen Zahlen, keine Jahreszahlen, kein Zwischenstand mit Punkten, keine Personennamen, keine Prozentzahlen. Bilder: Sätze über den Streamer spielen im Wohnzimmer (place livingroom) mit Computer, Kamera oder Mikrofon; Sätze über das Kino spielen im Kino (place cinema) mit Popcorn, Projektor oder Kasse; kein Wetter, keine Nacht, keine Passanten, kein Büro; beim Popcorn hält der Kinobetreiber eine Tüte Popcorn in der Hand. Einblendungen zeigen nur die Zahl, von der der Satz gerade spricht, mit der Einheit EURO. Keine feste Orts- oder Zeitangabe in der Ecke (hud leer). Titelbild-Text: WER VERDIENT MEHR. Titel: Streamer gegen Kino: Wer verdient wirklich mehr?",
+  "status": "rendered",
+  "created": 1796313893.9030023,
+  "title": "Streamer gegen Kino: Wer verdient wirklich mehr?",
+  "description": "Streamer gegen Kinobetreiber im knallharten Einkommens-Duell!\nWer holt am Monatsende mehr raus und wer geht pleite?\nZu wem würdest du gehen? Schreib's in die Kommentare.",
+  "hashtags": [
+   "#shorts",
+   "#streaming",
+   "#kino",
+   "#vergleich",
+   "#geld",
+   "#business",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "streamer",
+   "kino",
+   "geld verdienen",
+   "twitch",
+   "popcorn",
+   "einkommen",
+   "vergleich",
+   "kinobetreiber"
+  ],
+  "thumb_text": "WER VERDIENT MEHR",
+  "missing": null,
+  "cover_ms": 84029,
+  "duration": 83.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
