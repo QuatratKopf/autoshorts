@@ -1483,3 +1483,27 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
 - Noch offen: „Kalenderblatt wird abgerissen“ und „hakt vier grüne Tage ab“ zeigen nur den Wandkalender (kein Abreißen, keine Haken); „hebt eine Hantel“ hält
   sie vor dem Bauch; für Liegestütz und Schreiben am Tisch gibt es keine Haltung; am Schreibtisch sitzt die Figur auf einem Hocker vor dem Tisch. Grafiken
   des Bildplans (Sperrbildschirm, Fragezeichen, Balken, Zähler) entfallen in Motivationsreden weiterhin (das große Wort läge darauf).
+
+## Prüfung 4.12.2026, 21-Uhr-Termin (Video 295 „KI-Staubsauger führt Krieg gegen Katze“, Kategorie `comedy`)
+- Auslöser: Die Besetzung nannte den Saugroboter „sauger“ (`kind: robot`). Im Bild stand 78 Sekunden lang ein Blechroboter auf zwei Beinen neben einem roten
+  Bodenstaubsauger (Requisite `vacuum`), dazu in neun Szenen das orange KI-Kästchen als „Ding des Themas“ („KI“ im Titel); die Katze fuhr nie auf dem Sauger
+  („nutzt den Sauger als Taxi“), Plüschmaus und Ladestation fehlten, zu „Felix startete die Gegenoffensive“ stand nur der Bodenstaubsauger vor braunem Grund.
+  Der Zähler zeigte „200 ZWEIHUNDERT“ (Einheit „ZWEIHUNDERT GRAMM“), die Ecken-Zeile sprang nach „TAG 7“ auf „TAG 1“ zurück, das Titelbild zeigte das KI-Kästchen.
+- Neue Figur `extras.creature("robovac")`: flache runde Scheibe schräg von vorn, helle Seitenwand mit Gesicht, dunkler Deckel mit Laser-Turm (Licht: türkis,
+  rot = wütend, gelb = kleinlaut, aus = schläft), drehende Seitenbürste. `run/walk` = Fahrstreifen und Staub (kein Hüpfen), `sleep` = Augen zu und Schlaf-Zeichen,
+  `shake` + traurig = blinkender leerer Akku. `robovac_cat`: dieselbe Scheibe mit der Katze obenauf. Beide in `CREATURES`, `LONG_KINDS` (keine Großaufnahme).
+- Regie `stage._robovac_story` (vor `_vacuum_story`, greift bei `ROBOVAC_RE` in Thema/Titel oder einem Satz): jede Roboter-/Agent-/Staubsauger-Figur und jede
+  Kennung nach `ROBOVAC_ID_RE` wird `robovac`; `vacuum` als Requisite entfällt; `_topic_creature` stellt kein KI-Kästchen dazu; `vacuum_story` greift nicht.
+  Nennt der Satz den Sauger (oder stand er als Requisite im Plan) und fehlt die Figur, kommt sie dazu (neben einem Menschen abwechselnd rechts/links, zwischen zweien
+  in der Mitte) – nicht, wenn der Satz ihn nicht nennt („Ich wohne auf dem Balkon“). Kein Einschub (`insert`), kein Schnitt auf ein Gerät.
+  „als Taxi / lässt sich … fahren / fährt auf dem Sauger“ + Katze → eine Figur `robovac_cat` fährt durchs Bild, abwechselnd nach rechts und links.
+  „Ladestation/Ladekontakte/Station“ → Sauger schläft an der `robodock`, bei „Plüschmaus“ liegt `toymouse` davor. Verfolgung: Katze voraus, Sauger hinterher.
+  Die Katze ist in allen Szenen gleich groß (`_ksz` 0,55), der Sauger 0,74 neben anderen und 1,0 allein.
+- `direct(..., cast=None)`: `main.py` reicht die Besetzung durch (die Art einer Figur steht nur dort).
+- Neue Requisiten `robodock` (Ladestation) und `toymouse` (Plüschmaus), beide in `SPOOK_FLAT` (an ihrer Stelle gezeichnet, ohne Größen-Umrechnung).
+- Zähler: beginnt die Einheit mit einem Zahlwort („ZWEIHUNDERT GRAMM“), entfällt es. Ecken-Zeile (`render.py`): ein Tages-Zähler vom Anfang kehrt nach späteren
+  Angaben nicht zurück. Titelbild: `poster_hero` → `robovac`, kein Gegenstand aus dem Text.
+- Drehbuch-Vorgabe (`writer.py`): `kind: robovac` für Saugroboter.
+- Selftest: `_robovac295`.
+- Noch offen: Die Katze sitzt nicht auf Stuhl oder Theke („springt auf einen Stuhl“, „wirft mein Essen von der Theke“ – sie steht am Boden); „überfuhr meinen
+  Hausschuh“ zeigt keinen Schuh; „packt aus“ ist Winken neben dem Karton.

@@ -176,6 +176,8 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
   Haushaltsgerät als Figur mit eigenem Willen: "kind": fridge (Kühlschrank mit Gesicht und Armen; Kennung z. B. "kuehlschrank") – nicht robot; keinen zweiten Kühlschrank als Requisite daneben stellen
   Ebenso "kind": coffeemaker (Kaffeemaschine mit Gesicht; Kennung "kaffeemaschine") und wecker (Wecker mit Gesicht). Sagt oder verweigert ein Gerät im Satz
   etwas, steht es als Figur im Bild – nicht bloß eine Tasse in der Hand der Hauptfigur.
+  Saugroboter (Roboter-Staubsauger, KI-Staubsauger): "kind": robovac (flache runde Scheibe mit Gesicht; Kennung "saugroboter") – nicht robot (das ist ein Blechroboter auf
+  zwei Beinen) und kein "vacuum" als Requisite daneben. Fährt ein Tier auf ihm, steht das im Satz („nutzt den Sauger als Taxi“); "ladestation" und "plüschmaus" gibt es als Requisiten.
   Geschichte über eine Aufbau-Simulation / virtuelle Welt mit KI-Einwohnern: Die Regie zeigt das Dorf von selbst als Pixel-Bild, wenn der Satz sagt, was
   die Einwohner tun (ein Haus bauen, streiken/Gewerkschaft, das Menü löschen, Außerirdische als Nachbarn, gemeinsame Firma/Aktiengesellschaft, Zimmer
   als Ferienunterkunft vermieten) – plane dort KEINE Geldstapel, Kartons oder Kurven ohne Wert ein. Der ERSTE oder ZWEITE Satz muss die Lage erklären

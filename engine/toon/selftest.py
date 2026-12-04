@@ -4266,6 +4266,58 @@ def main():
     check("Motivation (Video 264): Bildplan-Satz bestimmt Sitzen/Handy/Karton, Gehirn als Figur statt leerem Labor, Wanduhr an der Wand, Figur läuft nicht ins Ding", _speech264)
     raw_plan = [{"text": f"Satz {i}.", "see": "Du stehst da.", "place": "bad", "actors": [{"id": "du", "action": "talk", "speaks": True}]} for i in range(9)]
     check("Motivation (Video 237): Spiegel-Blick hell am Morgen, wach im Bett statt Armbanduhr, Schreibtisch nicht unter Wasser, Redewendung ohne Ding, „see“ allein ist kein Bildplan", _speech237)
+    def _robovac295():                                           # Prüfung 4.12.2026, Video 295 („KI-Staubsauger führt Krieg gegen Katze“): Saugroboter als flache Scheibe mit Gesicht
+        import copy
+        from PIL import Image
+        cast_ = {"du": {"shirt": "blau", "gender": "w"}, "felix": {"kind": "cat"}, "sauger": {"kind": "robot"}}
+        A = lambda i_, act_="idle", **kw: dict({"id": i_, "action": act_, "emotion": "", "emote": "", "pos": "center", "speaks": False}, **kw)   # noqa: E731
+        raw = [{"text": "Mein neuer KI-Staubsauger führt seit zwei Tagen Krieg gegen meine Katze.", "place": "livingroom", "props": ["vacuum", "box"], "actors": [A("du", "wave")]},
+               {"text": "Punkt eins: Der Sauger hat den Napf meiner Katze Felix als Dreck markiert.", "place": "kitchen", "props": ["vacuum", "futternapf"], "actors": [A("sauger", "run", pos="offleft", to="center")]},
+               {"text": "Aber Felix gab nicht auf und startete direkt die Gegenoffensive.", "place": "hallway", "shot": "insert", "props": ["vacuum"], "actors": [A("felix", "look_around", pos="left")]},
+               {"text": "Er warf nachts eine Plüschmaus exakt in die Ladekontakte der Station.", "place": "livingroom", "time": "night", "props": ["vacuum"], "actors": [A("felix", "point", pos="left"), A("sauger", "sleep", pos="right")]},
+               {"text": "Ab da fuhr das Teil gezielt Patrouille und verfolgte Felix bis unters Bett.", "place": "hallway", "props": ["vacuum"], "actors": [A("felix", "run", pos="offleft", to="right"), A("sauger", "run", pos="offleft", to="center")]},
+               {"text": "Du denkst, Felix hat Angst. Falsch: Er nutzt den Sauger jetzt als Taxi.", "place": "livingroom", "props": ["vacuum"], "actors": [A("felix"), A("sauger", "walk", pos="left", to="right")]},
+               {"text": "Er lässt sich täglich dreihundert Meter durch die Wohnung fahren und schnurrt laut.", "place": "kitchen", "props": ["vacuum"], "actors": [A("felix", "sit"), A("sauger", "walk")],
+                "overlay": {"type": "counter", "label": "", "value": 300, "unit": "DREIHUNDERT METER"}},
+               {"text": "Ich wohne mittlerweile auf dem Balkon und darf nur zum Putzen rein.", "place": "balcony", "actors": [A("du", "shiver")]},
+               {"text": "Und genau deshalb habe ich mir jetzt einen zweiten KI-Staubsauger bestellt.", "place": "balcony", "props": ["phone", "vacuum"], "actors": [A("du", "wave")]}]
+        topic_ = "Ich habe einen Roboter-Staubsauger mit 'AI-Persönlichkeit' gekauft KI-Staubsauger führt Krieg gegen Katze"
+        sc = stage.direct(copy.deepcopy(raw), [(i * 4.0, i * 4.0 + 4.0) for i in range(len(raw))], topic_, "comedy", "", cast_)
+        kinds = lambda s_: [stage._prepare(dict(s_), cast_)[3][j]["kind"] for j in range(len(stage._prepare(dict(s_), cast_)[3]))]   # noqa: E731
+        for n_, s_ in enumerate(sc):
+            ks = kinds(s_)
+            assert "robot" not in ks and "agent" not in ks and "vacuum" not in ks, (n_, "kein Blechroboter, kein KI-Kästchen, kein Bodenstaubsauger als Figur", ks)
+            assert not any(stage._pkey(q) in ("vacuum", "vacuum_broken") for q in s_.get("props") or []), (n_, "kein Bodenstaubsauger als Requisite", s_.get("props"))
+            assert s_.get("shot") != "insert", (n_, "kein Einschub auf ein Gerät vor leerem Grund")
+            if n_ != 7:
+                assert any(k_ in ("robovac", "robovac_cat") for k_ in ks), (n_, "der Saugroboter ist im Bild", ks)
+        assert "robovac" not in kinds(sc[7]), "auf den Balkon verbannt: ohne Sauger im Satz steht er nicht daneben"
+        assert kinds(sc[5]) == ["robovac_cat"] and kinds(sc[6]) == ["robovac_cat"], (kinds(sc[5]), kinds(sc[6]), "die Katze fährt auf dem Sauger")
+        assert (sc[5]["actors"][0]["pos"] < sc[5]["actors"][0]["to"]) != (sc[6]["actors"][0]["pos"] < sc[6]["actors"][0]["to"]), "zweimal Taxi: einmal nach rechts, einmal nach links"
+        pk3 = [stage._pkey(q) for q in sc[3].get("props") or []]
+        assert "robodock" in pk3 and "toymouse" in pk3 and sc[3]["actors"][-1]["action"] == "sleep", (pk3, sc[3]["actors"])
+        cat4, vac4 = sc[4]["actors"][0], sc[4]["actors"][1]
+        assert stage._x(cat4["to"], 0) > stage._x(vac4["to"], 0) + 200, ("die Katze flieht voraus", cat4, vac4)
+        assert str(sc[6]["overlay"].get("unit")) == "METER", sc[6].get("overlay")                     # nicht „300 DREIHUNDERT METER“
+        assert stage.poster_hero(topic_, sc, cast_, []) == "robovac"
+        one = stage.direct([{"text": "Mein Staubsauger steht im Flur.", "place": "hallway", "props": ["vacuum"], "actors": [A("du", "point")]}], [(0, 4)], "Putzen", "fakten", "")
+        assert any(stage._pkey(q) == "vacuum" for q in one[0].get("props") or []), "ein gewöhnlicher Staubsauger bleibt ein Bodenstaubsauger"
+        for k_, act_, mood_ in (("robovac", "idle", ""), ("robovac", "run", "angry"), ("robovac", "sleep", ""), ("robovac", "shake", "sad"), ("robovac_cat", "walk", "happy")):
+            for f_ in (1, -1):
+                im_ = extras.creature(k_, 1.1, f_, 0.0, mood_, 1.0, act_)[0]
+                bb_ = im_.getbbox()
+                assert bb_ and bb_[2] - bb_[0] > 380 and bb_[0] > 0 and bb_[2] < im_.width, (k_, act_, f_, bb_, "Saugroboter ganz gezeichnet, nichts abgeschnitten")
+                if k_ == "robovac" and act_ == "idle":
+                    assert bb_[3] - bb_[1] < 260, ("flache Scheibe, kein stehender Roboter", bb_)
+        top_v = extras.creature("robovac", 1.1, 1, 0.0, "", 1.0, "walk")[0].getbbox()[1]
+        top_c = extras.creature("robovac_cat", 1.1, 1, 0.0, "happy", 1.0, "walk")[0].getbbox()[1]
+        assert top_v - top_c > 120, ("die Katze sitzt sichtbar auf dem Sauger", top_v, top_c)
+        assert frame(sc[5], cast_, 1.5).size == (1080, 1920)
+        lay = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
+        for k_ in ("robodock", "toymouse"):
+            extras.draw_prop(lay, k_, 540, 1.0)
+            assert lay.getbbox(), k_
+    check("Video 295: Saugroboter als flache Scheibe mit Gesicht, Katze fährt Taxi, Ladestation und Plüschmaus, kein KI-Kästchen", _robovac295)
     print(f"{count[0]} Prüfungen, {len(errors)} Fehler")
     import collections
     for line, n in collections.Counter(e.strip().splitlines()[-1] + "  @ " + e.strip().splitlines()[-3].strip()[:90] for e in errors).most_common(30):

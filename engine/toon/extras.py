@@ -3208,6 +3208,84 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
             q_ = (t * 0.9) % 1
             poly([(120, y0 - 226 + q_ * 30), (108, y0 - 196 + q_ * 30), (132, y0 - 196 + q_ * 30)], (120, 190, 250), shade=0)
             ell(106, y0 - 204 + q_ * 30, 134, y0 - 178 + q_ * 30, (120, 190, 250), shade=0)
+    elif kind in ("robovac", "robovac_cat", "saugroboter"):                          # Saugroboter als Figur (Prüfung 4.12.2026, Video 295 „KI-Staubsauger führt Krieg gegen Katze“: im Bild stand ein Blechroboter auf zwei Beinen neben einem roten Bodenstaubsauger)
+        # flache runde Scheibe schräg von vorn: helle Seitenwand mit Gesicht, dunkler Deckel mit Laser-Turm; fährt (Fahrstreifen, Staub), schimpft (rotes Licht), schläft (Augen zu, Licht aus)
+        wall, top_, dark_ = (230, 234, 242), (74, 80, 98), (44, 48, 60)
+        mad = mood == "angry" or action in ("point", "ring")
+        low_ = (mood in ("sad", "worried", "scared", "shocked") or action == "shake") and not mad
+        asleep = action in ("sleep", "schlafen")
+        drive = action in ("walk", "run")
+        jit = math.sin(t * 38) * (5 if mad else 3 if action == "shake" else 0)
+        if drive:                                                                    # Fahrstreifen und Staubwölkchen hinter ihm
+            for i in range(3):
+                ly = -34 - i * 34
+                ln = 36 + 30 * ((t * 2.2 + i * 0.37) % 1)
+                d.line((*P(-228 - ln, ly), *P(-228, ly)), fill=(255, 255, 255, 170), width=max(2, int(9 * k)))
+            for i in range(3):
+                ph = (t * 1.4 + i / 3) % 1
+                r_ = 12 + ph * 16
+                d.ellipse(B(-244 - ph * 30 - r_, -30 - ph * 46 - r_, -244 - ph * 30 + r_, -30 - ph * 46 + r_), fill=(206, 198, 186, int(190 * (1 - ph))), outline=(120, 112, 100, int(190 * (1 - ph))), width=max(1, int(3 * k)))
+        sp = t * (16 if drive else 5)                                                # Seitenbürste dreht sich vorn unter dem Rand
+        for i in range(3):
+            an = sp + i * 2.094
+            d.line((*P(150 + jit, -14), *P(150 + jit + math.cos(an) * 52, -14 + math.sin(an) * 14)), fill=INK, width=max(2, int(7 * k)))
+        ell(-210 + jit, -110, 210 + jit, -10, wall, shade=0)                         # Unterkante
+        d.rectangle(B(-210 + jit, -140, 210 + jit, -60), fill=INK)
+        d.rectangle((B(-210 + jit, -140, 210 + jit, -60)[0] + o * 0.5, B(0, -140, 0, -60)[1], B(-210 + jit, -140, 210 + jit, -60)[2] - o * 0.5, B(0, -140, 0, -60)[3]), fill=wall)
+        d.ellipse(B(-210 + jit, -110, 210 + jit, -10), fill=wall)
+        poly([(-210 + jit, -140), (-150 + jit, -140), (-150 + jit, -34), (-176 + jit, -44), (-198 + jit, -62), (-210 + jit, -84)], _dark(wall, 0.2), shade=0, line=False)   # Schattenseite hinten
+        d.arc(B(-210 + jit, -110, 210 + jit, -10), 0, 180, fill=INK, width=o)
+        d.arc(B(-204 + jit, -92, 204 + jit, -22), 20, 160, fill=(150, 158, 176), width=max(2, int(5 * k)))               # Stoßfänger-Fuge
+        ell(-210 + jit, -190, 210 + jit, -90, top_, shade=0)                         # Deckel
+        d.ellipse(B(-176 + jit, -180, 176 + jit, -100), outline=_light(top_, 0.3), width=max(2, int(5 * k)))
+        lamp = (60, 62, 72) if asleep else (240, 70, 60) if mad else (250, 190, 60) if low_ else (90, 220, 250)
+        rr(-58 + jit, -196, 58 + jit, -150, 22, dark_, shade=0.12)                   # Laser-Turm
+        d.ellipse(B(-60 + jit, -212, 60 + jit, -172), fill=dark_, outline=INK, width=o)
+        if not asleep:
+            glow = 0.55 + 0.45 * math.sin(t * (14 if mad else 4))
+            d.ellipse(B(-34 + jit, -203, 34 + jit, -181), fill=lamp + (int(255 * max(0.35, glow)),))
+        else:
+            d.ellipse(B(-34 + jit, -203, 34 + jit, -181), fill=lamp)
+        fy_ = -66
+        for s_ in (-1, 1):                                                           # Gesicht auf der Seitenwand
+            ex_ = 52 + s_ * 54 + jit
+            if asleep:
+                d.arc(B(ex_ - 22, fy_ - 12, ex_ + 22, fy_ + 14), 20, 160, fill=INK, width=max(2, int(7 * k)))
+            else:
+                eye(ex_, fy_, 24)
+            if mad:
+                d.line((*P(ex_ - 26, fy_ - 40 + 11 * s_), *P(ex_ + 26, fy_ - 40 - 11 * s_)), fill=INK, width=max(2, int(8 * k)))
+            elif not asleep:
+                brow(ex_, fy_ - 36, 20, -s_)
+        cheek(52 - 96 + jit, fy_ + 22, 12)
+        cheek(52 + 96 + jit, fy_ + 22, 12)
+        mx_, my_ = 52 + jit, -36
+        if asleep:
+            d.ellipse(B(mx_ - 7, my_ - 4, mx_ + 7, my_ + 8), fill=INK)
+            for i in range(3):                                                       # Schlaf-Zeichen steigen auf
+                ph = (t * 0.45 + i / 3) % 1
+                zx, zy, zs = 110 + ph * 70, -230 - ph * 130, 16 + ph * 16
+                al = int(255 * (1 - ph))
+                d.line([P(zx - zs, zy - zs), P(zx + zs, zy - zs), P(zx - zs, zy + zs), P(zx + zs, zy + zs)], fill=(60, 80, 140, al), width=max(2, int(7 * k)))
+        elif mouth > 0.1 or mad:
+            mh_ = (12 + 4 * math.sin(t * 18)) if (mad and mouth <= 0.1) else 5 + mouth * 12
+            d.ellipse(B(mx_ - 18, my_ - mh_ * 0.4, mx_ + 18, my_ + mh_), fill=(110, 36, 46), outline=INK, width=max(2, int(5 * k)))
+        elif wide:
+            d.ellipse(B(mx_ - 10, my_ - 6, mx_ + 10, my_ + 12), fill=(110, 36, 46), outline=INK, width=max(2, int(5 * k)))
+        elif low_:
+            d.arc(B(mx_ - 20, my_ - 2, mx_ + 20, my_ + 16), 205, 335, fill=INK, width=max(2, int(6 * k)))
+        else:
+            d.arc(B(mx_ - 22, my_ - 16, mx_ + 22, my_ + 8), 25, 155, fill=INK, width=max(2, int(6 * k)))
+        if action == "shake" and low_:                                               # leerer Akku blinkt über ihm
+            if int(t * 3) % 2 == 0:
+                rr(-150, -292, -62, -244, 8, (250, 250, 250), shade=0)
+                rr(-62, -280, -52, -256, 3, INK, shade=0, line=False)
+                d.rectangle(B(-142, -284, -124, -252), fill=(230, 60, 50))
+        if kind == "robovac_cat":                                                    # die Katze thront obenauf und lässt sich fahren („Katzen-Taxi“)
+            cat_ = creature("cat", t + 0.7, facing, 0.0, "happy" if mood in ("", "happy") else mood, scale * 0.72, "sit")
+            if cat_:
+                im.alpha_composite(cat_[0].resize((cat_[0].width * S, cat_[0].height * S), Image.LANCZOS),
+                                   (int(cx - 20 * k * f - cat_[1] * S), int(gy - 150 * k - cat_[2] * S + math.sin(t * 6) * 3 * k)))
     elif kind in ("robot", "roboter"):
         col = (176, 186, 202)
         for lx in (-52, 22):
@@ -4926,7 +5004,7 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
     return out, ax / S, gy / S, fly
 
 
-CREATURES = ("coffeemaker", "woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum", "sabertooth", "shade", "badger", "cobra", "snake", "mammoth")
+CREATURES = ("coffeemaker", "woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum", "robovac", "robovac_cat", "sabertooth", "shade", "badger", "cobra", "snake", "mammoth")
 
 
 # ------------------------------------------------------------------ Werkstatt & Technik (Motor, Kran, Reifen, Getriebe …)
@@ -5957,6 +6035,43 @@ FLOOR_WIDE = FLOOR_WIDE + ("candyspill",)
 FLOOR_FLAT = FLOOR_FLAT + ("candyspill",)
 
 
+def p_robodock(d, x, t, s=1.0):
+    """Ladestation des Saugroboters (Prüfung 4.12.2026, Video 295): flacher weißer Keil an der Wand mit Bodenplatte, zwei Ladekontakten und grünem Licht."""
+    yb = GROUND + 2
+    d.ellipse((x - 96, yb - 12, x + 96, yb + 14), fill=(30, 26, 30, 70))
+    _r(d, (x - 104, yb - 20, x + 60, yb + 2), (206, 210, 220), 8)                                                       # Bodenplatte, auf die er fährt
+    for cx_ in (x - 70, x - 30):                                                                                        # Ladekontakte
+        d.rounded_rectangle((cx_ - 12, yb - 16, cx_ + 12, yb - 6), 4, fill=(232, 190, 80), outline=INK, width=3)
+    _poly(d, [(x - 10, yb), (x - 10, yb - 150), (x + 22, yb - 176), (x + 86, yb - 176), (x + 86, yb)], (238, 240, 246))  # Turm
+    d.rounded_rectangle((x + 8, yb - 150, x + 66, yb - 104), 10, fill=(60, 66, 82), outline=INK, width=4)
+    on = int(t * 2) % 2 == 0
+    d.ellipse((x + 26, yb - 138, x + 48, yb - 116), fill=(90, 230, 120) if on else (40, 120, 70), outline=INK, width=3)
+    d.line((x + 86, yb - 30, x + 124, yb - 30, x + 136, yb - 8), fill=INK, width=8, joint="curve")                       # Kabel zur Wand
+
+
+def p_toymouse(d, x, t, s=1.0):
+    """Plüschmaus (Katzenspielzeug, Video 295): graue Stoffmaus mit rosa Ohren, Knopfauge und Kordelschwanz – liegt am Boden und wackelt leicht."""
+    yb = GROUND + 6
+    w_ = math.sin(t * 7) * 3
+    d.ellipse((x - 52, yb - 8, x + 52, yb + 10), fill=(30, 26, 30, 70))
+    d.line((x - 44, yb - 18, x - 74, yb - 30 + w_, x - 96, yb - 12, x - 116, yb - 26 - w_), fill=INK, width=11, joint="curve")   # Kordelschwanz
+    d.line((x - 44, yb - 18, x - 74, yb - 30 + w_, x - 96, yb - 12, x - 116, yb - 26 - w_), fill=(236, 150, 170), width=5, joint="curve")
+    for ex_, ey_ in ((x + 4, yb - 62), (x + 34, yb - 66)):                                                              # Ohren
+        d.ellipse((ex_ - 20, ey_ - 20, ex_ + 20, ey_ + 20), fill=(150, 154, 166), outline=INK, width=5)
+        d.ellipse((ex_ - 10, ey_ - 10, ex_ + 10, ey_ + 10), fill=(244, 170, 186))
+    d.polygon([(x - 50, yb), (x - 46, yb - 40), (x - 6, yb - 60), (x + 36, yb - 50), (x + 66, yb - 12), (x + 60, yb)], fill=(170, 174, 186), outline=INK, width=6)
+    d.ellipse((x + 56, yb - 20, x + 72, yb - 4), fill=(236, 120, 150), outline=INK, width=4)                            # Nase
+    d.ellipse((x + 28, yb - 38, x + 42, yb - 24), fill=INK)                                                             # Knopfauge
+    d.ellipse((x + 31, yb - 36, x + 36, yb - 31), fill=(255, 255, 255))
+    for sy_ in (-8, 4):                                                                                                 # Naht
+        d.line((x - 30 + sy_, yb - 44, x - 24 + sy_, yb - 30), fill=(110, 114, 126), width=3)
+
+
+PROPS.update({"robodock": p_robodock, "toymouse": p_toymouse})
+PROP_ALIASES.update({"ladestation": "robodock", "dockingstation": "robodock", "charging station": "robodock", "charging dock": "robodock",
+                     "plüschmaus": "toymouse", "spielzeugmaus": "toymouse", "spielmaus": "toymouse", "stoffmaus": "toymouse", "toy mouse": "toymouse", "plush mouse": "toymouse"})
+
+
 # ------------------------------------------------------------------ Busfahrt (Prüfung 3.12.2026, Video 280 „Die Kunst, im Bus komplett durchzudrehen“)
 def p_salami(d, x, t, s=1.0):
     """Salami mit Taschenmesser: „Ein Mann packte seelenruhig eine komplette Salami aus und schnitt sie mit Taschenmesser“ zeigte drei zeigende
@@ -6235,7 +6350,7 @@ def ghost_tint(im):
 
 
 PROPS.update({"spukhaus": p_spukhaus, "wall_eyes": p_wall_eyes, "footprints": p_footprints, "candle_out": p_candle_out})
-SPOOK_FLAT = ("spukhaus", "wall_eyes", "footprints")                           # stehen an ihrer Stelle im Bild, ohne Größen-Umrechnung (stage._prop) – nicht in FLOOR_FLAT: sie liegen nicht flach am Boden
+SPOOK_FLAT = ("spukhaus", "wall_eyes", "footprints", "robodock", "toymouse")                           # stehen an ihrer Stelle im Bild, ohne Größen-Umrechnung (stage._prop) – nicht in FLOOR_FLAT: sie liegen nicht flach am Boden
 
 
 def p_door_old(d, x, t, s=1.0):

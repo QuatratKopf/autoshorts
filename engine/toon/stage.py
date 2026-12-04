@@ -342,7 +342,9 @@ def _prepare(scene, cast):
             kind = "wecker"                               # „wecker“ als Figur: der Wecker selbst mit Gesicht, kein Roboter (Video 225)
         if re.search(r"mammut|mammoth", aid.lower()) and kind in ("", "dino", "monster", "cow", "dog", "lion"):
             kind = "mammoth"                              # „mammut“ als Figur: das Wollhaarmammut, kein Dinosaurier (Ausbau 2.12.2026 – der Plan besetzte es als dino)
-        if re.search(r"staubsauger|saugroboter|vacuum", aid.lower()) and kind in ("", "agent", "robot"):
+        if re.search(r"saug-?roboter|robovac|saugbot", aid.lower()) and kind in ("", "agent", "robot", "vacuum"):
+            kind = "robovac"                              # „saugroboter“ als Figur: die flache Scheibe mit Gesicht (Video 295)
+        elif re.search(r"staubsauger|vacuum", aid.lower()) and kind in ("", "agent", "robot"):
             kind = "vacuum"                               # „staubsauger“ als Figur: der Staubsauger selbst mit Gesicht, kein Roboter (Video 242)
         if re.search(r"kaffeemaschine|kaffeeautomat|coffee", aid.lower()) and kind in ("", "agent", "robot"):
             kind = "coffeemaker"                          # „kaffeemaschine“ als Figur: die Maschine selbst mit Gesicht (Video 261)
@@ -964,7 +966,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
         if a["kind"] and not (moving and not arrived) and not close:   # Wesen steht nie ganz still: treibt/tappt sanft hin und her
             x += 34 * math.sin(t * 0.9 + a["seed"])
         if a["kind"]:
-            hop = abs(math.sin(t * 9)) * 16 if (moving and not arrived) else 0
+            hop = abs(math.sin(t * 9)) * 16 if (moving and not arrived) and a["kind"] not in ("robovac", "robovac_cat") else 0   # der Saugroboter rollt, er hüpft nicht
             ksz = a["ksz"] if a.get("ksz") else 1.0 if a.get("giant") else HERO_SIZE.get(a["kind"], 0.8) if a.get("hero") else CREATURE_SIZE.get(a["kind"], 1.0)   # Tiere in echter Größe – als Hauptfigur des Videos groß
             if a.get("small") and a["kind"] == "brain":
                 ksz *= 0.72                                # neben dem Bett: kleiner, damit die Schlafende sichtbar bleibt
@@ -1001,7 +1003,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 if not fly:
                     _shadow(frame, int(x), int(gy - a_lift) if a["kind"] == "jelly" else gy, int(120 * scale * ksz))
                 frame.paste(im, (int(x - fx), int(py_g if py_g is not None else gy - fy - hop * ksz - a_lift)), im)
-                head_y = gy - 430 * scale * ksz - a_lift
+                head_y = gy - (250 if a["kind"] == "robovac" else 430) * scale * ksz - a_lift   # flache Scheibe: Zeichen dicht über dem Deckel
                 if a["kind"] == "angler":                  # der Köder ist die einzige Lichtquelle: Er beleuchtet das Maul; in der Finsternis bleibt nur der Lichtpunkt
                     sc_a = scale * 0.9 * ksz
                     far_a = a["action"] in ("far", "dark")
@@ -1470,7 +1472,7 @@ def _stay(scenes):
         acts[0].pop("to", None)
 
 
-def direct(scenes, times, topic="", style="", look=""):
+def direct(scenes, times, topic="", style="", look="", cast=None):
     """Kleine Regie über das ganze Video: sorgt für Abwechslung, wenn das Drehbuch mehrmals hintereinander dieselbe
     Einstellung vorgibt (gleicher Ort, gleiche Figur, nur Reden) – andere Position, Nahaufnahme oder Hereinkommen."""
     prev_place, same, changes, prev_bd = None, 0, 0, None
@@ -2901,6 +2903,7 @@ def direct(scenes, times, topic="", style="", look=""):
     _angler_story(scenes, topic)
     _door_people(scenes, main_id)
     _wecker_story(scenes, topic, main_id)
+    _robovac_story(scenes, topic, main_id, cast)
     _vacuum_story(scenes, topic, main_id)
     _exo_story(scenes, topic, main_id)
     _tetris_story(scenes, topic)
@@ -6256,6 +6259,130 @@ def _wecker_story(scenes, topic="", main_id="du"):
     return scenes
 
 
+# Saugroboter als Figur (Prüfung 4.12.2026, Video 295 „KI-Staubsauger führt Krieg gegen Katze“): Die Besetzung nannte ihn „sauger“ (kind robot) – im Bild
+# stand 78 Sekunden lang ein Blechroboter auf zwei Beinen neben einem roten Bodenstaubsauger, dazu das orange KI-Kästchen als „Ding des Themas“; die Katze
+# fuhr nie auf ihm, die Plüschmaus und die Ladestation fehlten. Handelt das Video von einem Saugroboter, ist er die flache Scheibe mit Gesicht
+# (`extras.creature("robovac")`): jede Roboter-/Sauger-Figur wird zu ihm, der Bodenstaubsauger als Requisite entfällt, kein KI-Kästchen daneben.
+ROBOVAC_RE = (r"saug-?roboter|staubsaug\w*-?roboter|roboter-?staubsauger|staubsauger-?roboter|\b(?:ki|ai)-?(?:staub)?sauger|saugbot|sauger-?bot|wischroboter|putzroboter|"
+              r"smart\w*[- ]staubsauger|staubsauger mit (?:ki|ai)\b|robo-?sauger")
+ROBOVAC_ID_RE = r"sauger|saugrob|roboter|robot|robo|vacuum|(?:^|_)bot(?:$|_)|(?:^|_)ki(?:$|_)"
+ROBOVAC_REF_RE = r"sauger|saugroboter|\broboter\b|\bdie ki\b|\bdas gerät\b|\bdas teil\b|ladestation|ladekontakt"
+ROBOVAC_RIDE_RE = (r"als taxi|\btaxi\b|lässt sich .{0,60}\bfahren\b|ließ sich .{0,60}\bfahren\b|(?:fährt|sitzt|thront|reitet|liegt|schläft) (?:\w+ ){0,3}auf (?:dem|seinem|ihrem|meinem) (?:\w+-)?(?:sauger|saugroboter|roboter|staubsauger)|"
+                   r"(?:fährt|reitet) (?:\w+ ){0,2}auf ihm\b")
+ROBOVAC_DOCK_RE = r"ladestation|ladekontakt|\bstation\b|dockingstation|\bdock\b"
+ROBOVAC_CAT_ID_RE = r"katze|kater|kätzchen|\bcat\b"
+
+
+def robovac_story(scenes, topic=""):
+    return bool(re.search(ROBOVAC_RE, str(topic or "").lower())) or sum(
+        1 for sc in scenes if isinstance(sc, dict) and re.search(ROBOVAC_RE, str(sc.get("text") or "").lower())) >= 1
+
+
+def _robovac_story(scenes, topic="", main_id="du", cast=None):
+    if not robovac_story(scenes, topic):
+        return scenes
+    cast = cast if isinstance(cast, dict) else {}
+    ck = lambda a: str(a.get("kind") or (cast.get(str(a.get("id") or "")) or {}).get("kind") or "").lower()   # noqa: E731
+    n_ride, n_side = 0, 0
+    for i, sc in enumerate(scenes):
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        see = str(sc.get("see") or "").lower()
+        shot = str(sc.get("shot") or "")
+        props = [q for q in (sc.get("props") or [])]
+        had = any(_pkey(q) in ("vacuum", "vacuum_broken", "robot", "lib_roboter", "lib_staubsauger", "lib_saugroboter") for q in props)
+        props = [q for q in props if _pkey(q) not in ("vacuum", "vacuum_broken", "robot", "lib_roboter", "lib_staubsauger", "lib_saugroboter")]
+        sc["props"] = props
+        if shot in ("graphic", "mirror"):
+            continue
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict) and not (str(a.get("id") or "").startswith("_thema") and ck(a) in ("agent", "robot"))]
+        is_cat = lambda a: ck(a) == "cat" or bool(re.search(ROBOVAC_CAT_ID_RE, str(a.get("id") or "").lower()))   # noqa: E731
+        if any(not ck(a) and a.get("kind") != "robovac" and str(a.get("id") or "").lower() in MAIN_IDS for a in acts):
+            acts = [a for a in acts if not (str(a.get("id") or "").startswith("_") and is_cat(a))]   # neben Mensch und Sauger keine dazugestellte Katze: sie stand im Karton
+        for a in acts:
+            if is_cat(a):                                 # die Katze überall gleich groß – etwas kleiner als der Sauger, auf dem sie später fährt
+                a["_ksz"], a["hero"] = 0.55, False
+        for a in acts:
+            aid = str(a.get("id") or "").lower()
+            if ck(a) in ("robot", "agent", "vacuum") or (not ck(a) and aid not in MAIN_IDS and re.search(ROBOVAC_ID_RE, aid)):
+                a["kind"] = "robovac"
+                a["hold"] = ""
+        vacs = [a for a in acts if a.get("kind") == "robovac"]
+        acts = [a for a in acts if a.get("kind") != "robovac"] + vacs[:1]                 # nie zwei Saugroboter in einem Bild
+        vac = vacs[0] if vacs else None
+        ref = bool(re.search(ROBOVAC_REF_RE, low)) and not denied(ROBOVAC_REF_RE, low)
+        mood = str(sc.get("mood") or "")
+        if vac is None and (had or ref) and len(acts) <= 2:
+            vac = {"id": "_sauger", "kind": "robovac", "action": "idle", "emotion": {"tense": "angry", "panic": "angry", "scary": "angry", "sad": "sad", "happy": "happy"}.get(mood, ""),
+                   "emote": "", "say": "", "hold": "", "speaks": False}
+            others = [a for a in acts]
+            if len(others) == 1:
+                flip = n_side % 2 == 1
+                n_side += 1
+                o = others[0]
+                if not o.get("to") and str(o.get("action") or "").lower() not in ("walk", "run"):
+                    o["pos"] = 760 if flip else 300
+                    o["facing"] = "left" if flip else "right"
+                vac.update(pos=300 if flip else 760, facing="right" if flip else "left")
+            elif len(others) == 2:
+                others[0]["pos"], others[1]["pos"] = 200, 880
+                for o in others:
+                    o.pop("to", None)
+                    if str(o.get("action") or "").lower() in ("walk", "run"):
+                        o["action"] = "idle"
+                vac.update(pos=540, facing="left")
+                acts = [others[0], vac, others[1]]
+                vac = None
+            else:
+                vac.update(pos="center")
+            if vac is not None:
+                acts.append(vac)
+            vac = next(a for a in acts if a.get("kind") == "robovac")
+        if vac is None:
+            sc["actors"] = acts
+            if shot == "insert" and acts:
+                sc["shot"] = ""
+            continue
+        if shot in ("insert", "close", "event"):
+            sc["shot"] = ""
+        sc["_no_insert"] = True                               # kein Schnitt auf ein Gerät vor leerem Grund: der Saugroboter ist die Figur
+        cats = [a for a in acts if is_cat(a)]
+        humans = [a for a in acts if not ck(a) and a.get("kind") != "robovac"]
+        if cats and not humans and (re.search(ROBOVAC_RIDE_RE, low) or re.search(ROBOVAC_RIDE_RE, see)):
+            back = n_ride % 2 == 1                            # die Katze fährt auf ihm durchs Bild – abwechselnd nach rechts und nach links
+            n_ride += 1
+            sc["actors"] = [{"id": "_taxi", "kind": "robovac_cat", "action": "walk", "emotion": "happy", "emote": str(cats[0].get("emote") or ""), "say": "", "hold": "",
+                             "speaks": False, "pos": 800 if back else 280, "to": 280 if back else 800, "_ksz": 0.9}]
+            sc["_no_cut"] = True
+            continue
+        if re.search(ROBOVAC_DOCK_RE, low) and not any(_pkey(q) == "robodock" for q in props):
+            asleep = str(vac.get("action") or "").lower() in ("sleep", "idle", "") or bool(re.search(r"\blädt\b|\bladen\b|schläft|nachts", low))
+            if asleep:
+                vac.update(action="sleep", pos=600, emote="")
+                vac.pop("to", None)
+                sc["props"] = props + [{"type": "robodock", "pos": 950}]
+                for a in acts:
+                    if a is not vac and not a.get("to"):
+                        a["pos"] = 240
+                        a["facing"] = "right"
+                if re.search(r"plüschmaus|spielzeugmaus|spielmaus|stoffmaus", low):
+                    sc["props"] = [q for q in sc["props"] if _pkey(q) != "toymouse"] + [{"type": "toymouse", "pos": 830}]
+                sc["_no_cut"] = True
+        for c in cats:                                        # Verfolgungsjagd: die Katze flieht voraus, der Sauger kommt hinterher
+            if str(c.get("action") or "").lower() in ("run", "walk") and str(vac.get("action") or "").lower() in ("run", "walk") and str(c.get("pos")) == str(vac.get("pos")):
+                left = "left" in str(c.get("pos"))
+                c["pos"], c["to"] = (330, 900) if left else (750, 180)
+                vac["to"] = 480 if left else 600
+                sc["_no_cut"] = True
+        solo = len(acts) == 1
+        vac["_ksz"] = 1.0 if solo else 0.74   # allein groß im Bild, neben der Katze im echten Verhältnis
+        if solo and not vac.get("to") and str(vac.get("action") or "").lower() not in ("walk", "run"):
+            vac["pos"] = "center"
+        sc["actors"] = acts
+    return scenes
+
+
 # Sprechender Staubsauger (Prüfung 29.11.2026, Video 242 „Die besten Ausreden für Hausarbeit“): „mein Staubsauger leidet an Existenzangst“, „er braucht
 # eine Therapie“, „drohte mit Kündigung“, „fing an, Latein zu sprechen“, „er verlangte die Weltherrschaft“ – im Bild stand ein stummes Gerät vor braunem
 # Grund oder nur die Hauptfigur. Tut der Staubsauger in mindestens zwei Sätzen selbst etwas, ist er eine Figur mit Gesicht (`extras.creature("vacuum")`):
@@ -6269,6 +6396,8 @@ VAC_SPEAK_RE = r"sprech|spricht|sprach|sagt|meint|antwort|flüster|latein|redet|
 
 
 def vacuum_story(scenes, topic=""):
+    if robovac_story(scenes, topic):
+        return False                                  # ein Saugroboter ist kein Bodenstaubsauger mit Schlauch (stage._robovac_story)
     texts = [str(sc.get("text") or "").lower() for sc in scenes if isinstance(sc, dict)]
     return sum(1 for x in texts if re.search(VAC_REF_RE, x) and re.search(VAC_ACT_RE, x)) >= 2
 
@@ -6581,6 +6710,8 @@ def _devices(scenes):
         ov = sc.get("overlay") if isinstance(sc.get("overlay"), dict) else None
         if ov and str(ov.get("type") or "") == "counter" and isinstance(ov.get("unit"), str):
             ov["unit"] = " ".join(w for w in ov["unit"].split() if not (w.isalpha() and len(w) >= 4 and w.lower()[:5] not in low))
+            if ov.get("value") is not None and len(ov["unit"].split()) >= 2 and _number(ov["unit"].split()[0].lower()):
+                ov["unit"] = " ".join(ov["unit"].split()[1:])   # „200“ + „ZWEIHUNDERT GRAMM“ stand als „200 ZWEIHUNDERT“ im Bild, „GRAMM“ passte nicht mehr (Video 295)
         if str(sc.get("shot") or "") == "graphic":
             continue
         acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
@@ -7235,7 +7366,7 @@ SEA_HUMAN_RE = r"\bmensch\w*|\bforscher\w*|wissenschaftler\w*|\bdein\w*|\bdu\b|\
 SEA_PEOPLE_RE = r"^(?:wir )?menschen (?:haben|besitzen|sehen|können|brauchen|schaffen)\b|ein(?:es)? menschliche[rsn]? (?:wimpernschlag|auge|hand)|\bals ein wimpernschlag"   # der Satz handelt von Menschen – auch wenn das Drehbuch dort das Tier hinstellt
 TANK_RE = r"\bbecken\b|plastikbecken|kunststoffbecken|acrylbecken|acrylglas|aquarium\b|aquarien\b"
 CAVI_RE = r"dampfblase|gasblase|kavitation|blasen? (?:kollabier|implodier|platz|fall\w* zusammen)|(?:kollabier|implodier|platz)\w* (?:die|diese) blase|druckwelle"
-LONG_KINDS = ("shrimp", "mantis", "axolotl", "tardigrade", "jelly", "cheetah", "eagle", "flea", "dolphin", "cow", "pig", "lion", "whale", "chimera", "frog", "woodfrog", "platypus", "puffer", "angler", "sabertooth", "badger", "cobra", "snake", "mammoth")          # breiter als hoch: keine Großaufnahme, Kamera lässt sie ganz im Bild
+LONG_KINDS = ("shrimp", "mantis", "axolotl", "tardigrade", "jelly", "cheetah", "eagle", "flea", "dolphin", "cow", "pig", "lion", "whale", "chimera", "frog", "woodfrog", "platypus", "puffer", "angler", "sabertooth", "badger", "cobra", "snake", "mammoth", "robovac", "robovac_cat")          # breiter als hoch: keine Großaufnahme, Kamera lässt sie ganz im Bild
 # Winzlinge, die überall vorkommen (Moos, Eis, Weltall): als Figur an dem Ort, von dem der Satz spricht
 ANY_CREATURES = [(r"bärtierchen|wasserbär|tardigrad", "tardigrade"), (r"\bgepard", "cheetah"), (r"\badler|greifvogel|greifvögel", "eagle"), (r"\bfloh|\bflöhe", "flea")]
 # Landtiere und Vögel als Figur der Szene: bleiben nur einen Folgesatz, und nur, wenn er sichtbar weiter vom Tier handelt
@@ -7287,7 +7418,7 @@ def _topic_creature(scenes, topic):
     import re as _re
     low = str(topic or "").lower()
     hit = next(((pat, k) for pat, k in TOPIC_CREATURES if _re.search(pat, low)), None)
-    if not hit:
+    if not hit or robovac_story(scenes, topic):           # Saugroboter-Video: er ist die Figur (stage._robovac_story) – kein KI-Kästchen, kein Blechroboter daneben
         return
     pat, kind = hit
     for sc in scenes:
@@ -8843,7 +8974,7 @@ TEXT_PROPS = [(r"halteknopf|halteknöpfe|haltetaste|haltewunsch|stopp?[- ]?(?:kn
 MAP_HINTS = ((r"ganz deutschland|in deutschland|deutschlandweit|bundesweit|bundesländer|jeder deutsche|alle deutschen", "germany"),
              (r"weltweit|auf der ganzen welt|alle länder|rund um den globus|weltbevölkerung|alle kontinente|die ganze erde|die ganze welt", "worldmap"))
 # Tiere neben Menschen: Größe im Verhältnis zur Figur (1.0 = menschengroß). „Riesen…“-Themen heben das auf (giant).
-CREATURE_SIZE = {"cheetah": 1.0, "eagle": 0.8, "flea": 0.4, "shrimp": 0.5, "mantis": 0.5, "jelly": 0.6, "axolotl": 0.5, "tardigrade": 0.5, "brain": 1.6, "spider": 0.38, "cat": 0.42, "dog": 0.55, "bird": 0.45, "bee": 0.45, "wasp": 0.45, "diver": 1.1, "dolphin": 1.0, "cow": 0.9, "pig": 0.6, "chimp": 0.75, "mosquito": 0.45, "fly": 0.45, "lion": 1.15, "whale": 1.4, "chimera": 1.05, "frog": 0.34, "woodfrog": 0.34, "platypus": 0.55, "puffer": 0.6, "angler": 0.9, "wecker": 0.72, "coffeemaker": 0.95, "vacuum": 1.1, "sabertooth": 1.1, "badger": 0.6, "cobra": 0.7, "snake": 0.6, "mammoth": 1.6}
+CREATURE_SIZE = {"cheetah": 1.0, "eagle": 0.8, "flea": 0.4, "shrimp": 0.5, "mantis": 0.5, "jelly": 0.6, "axolotl": 0.5, "tardigrade": 0.5, "brain": 1.6, "spider": 0.38, "cat": 0.42, "dog": 0.55, "bird": 0.45, "bee": 0.45, "wasp": 0.45, "diver": 1.1, "dolphin": 1.0, "cow": 0.9, "pig": 0.6, "chimp": 0.75, "mosquito": 0.45, "fly": 0.45, "lion": 1.15, "whale": 1.4, "chimera": 1.05, "frog": 0.34, "woodfrog": 0.34, "platypus": 0.55, "puffer": 0.6, "angler": 0.9, "wecker": 0.72, "coffeemaker": 0.95, "vacuum": 1.1, "robovac": 0.74, "robovac_cat": 0.9, "sabertooth": 1.1, "badger": 0.6, "cobra": 0.7, "snake": 0.6, "mammoth": 1.6}
 GIANT_RE = r"riesen|riesig|gigant|monströs|so groß wie|meterhoh|haushoh|mutier"
 # Nur hier laufen Passanten durchs Bild – auf dem Feld, im Wald, im Keller ist niemand unterwegs
 CROWD_PLACES = ("headquarters", "street", "park", "village", "beach", "icesea", "harbor", "gasstation", "station", "transit", "supermarket", "supermarket_empty", "hospital", "office",
@@ -9653,6 +9784,8 @@ def poster_hero(topic, scenes, cast=None, avoid=()):
         return "chimera"                                  # Misch-Wesen-Video: das gebaute Wesen ist das Gesicht des Videos
     if _re.search(FROSTFROG_RE, low):
         return "woodfrog"
+    if robovac_story(scenes or [], low):
+        return "robovac"                                  # Saugroboter-Video: die Scheibe mit Gesicht aufs Titelbild – kein KI-Kästchen (Video 295)
     if _re.search(ANGLER_RE, low) or sum(1 for sc in scenes or [] if isinstance(sc, dict) and any(isinstance(a, dict) and a.get("kind") == "angler" for a in sc.get("actors") or [])) >= 3:
         return "angler"                                   # Anglerfisch-Video: der Fisch mit der Leuchtangel aufs Titelbild – kein Goldfisch (Video 222)
     if giant_story(scenes, topic):                        # Riesentier-Video: das Tier, das am häufigsten riesig im Bild steht – nicht eins aus den Vorgaben hinter dem Gedankenstrich (Video 268: Spinne)
@@ -9751,8 +9884,8 @@ def poster(spec: dict, cast: dict, out: Path, topic=""):
         keys = []                                         # Riesentier-Video: das Riesentier aufs Titelbild – kein Lieferwagen aus einem Vergleich im Text (Video 268)
     if hk in TINY_KINDS:
         keys = []                                         # Video über einen Winzling: das Tier aufs Titelbild – nicht ein Gegenstand aus dem Vorschlag der Text-KI (Videos 138/139: ein Holzfass für „Tönnchen“)
-    if hk == "fridge":
-        keys = []                                         # der Kühlschrank ist eine Figur der Geschichte: mit Gesicht aufs Titelbild, nicht als Gerät
+    if hk in ("fridge", "robovac"):
+        keys = []                                         # der Kühlschrank/Saugroboter ist eine Figur der Geschichte: mit Gesicht aufs Titelbild, nicht als Gerät
     if _re.search(HYBRID_RE, low):
         keys, hk = [], "chimera"                          # Misch-Wesen-Video: das gebaute Wesen aufs Titelbild – nicht ein Herz aus den Requisiten (Video 153)
         spec["hero_kind"] = "chimera"

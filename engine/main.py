@@ -465,7 +465,7 @@ def make(category_slug=None, topic=None, upload=True, trend_id=None, plan=None, 
                             sc_w["shot"], sc_w["graphic"] = "", None
                         sc_w["hud"], sc_w["status"] = None, None
             _no_overlays()
-            stage.direct(scenes, times, f"{stage.topic_head(v.get('topic'))} {script.get('title') or ''}", cat["slug"], os.environ.get("AS_LOOK") or cat.get("look") or cfg("look") or "")
+            stage.direct(scenes, times, f"{stage.topic_head(v.get('topic'))} {script.get('title') or ''}", cat["slug"], os.environ.get("AS_LOOK") or cat.get("look") or cfg("look") or "", script.get("cast"))
             writer.duel_roles(scenes, script["cast"])     # noch einmal: Füll-Regeln der Regie setzen sonst die erste Rolle als „Hauptfigur“ in die Szenen des Gegners
             _no_overlays(False)                           # auch Schilder, die die Regie selbst ergänzt hat (ihre Grafiken füllen sonst leere Szenen)
             kick = " ".join(str(script.get("thumb") or (script.get("thumbnail") or {}).get("text") or v.get("thumb_text") or "").split())[:36]   # das Drehbuch führt den Titelbild-Text unter thumbnail.text – „thumb“ gab es nie, der Hook-Titel fehlte deshalb in jedem Video
