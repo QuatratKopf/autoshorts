@@ -1,0 +1,425 @@
+{
+ "title": "Vier unheimliche Regeln für das verlassene Nachbarhaus",
+ "scenes": [
+  {
+   "text": "Das verlassene Haus am Ende der Straße birgt vier tödliche Geheimnisse.",
+   "see": "Das verlassene Haus am Ende der Straße steht im Dunkeln.",
+   "place": "street",
+   "backdrop": {
+    "sky": "night",
+    "ground": "road",
+    "elements": [
+     "houses"
+    ]
+   },
+   "time": "night",
+   "props": [
+    {
+     "type": "house"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary",
+   "crowd": "worried",
+   "overlay": {
+    "type": "card",
+    "text": "VIER REGELN"
+   }
+  },
+  {
+   "text": "Wer nachts die Tür öffnet, bricht die erste und wichtigste Regel.",
+   "see": "Du öffnest nachts die Haustür des verlassenen Hauses.",
+   "place": "hallway",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "note",
+    "title": "REGEL #1",
+    "text": "Tür geschlossen lassen"
+   }
+  },
+  {
+   "text": "Zweitens darfst du niemals das Licht einer Taschenlampe einschalten.",
+   "see": "Du schaltest im dunklen Flur eine Taschenlampe ein.",
+   "place": "hallway",
+   "time": "night",
+   "weather": "dark",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "hold",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "flashlight",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary",
+   "overlay": {
+    "type": "note",
+    "title": "REGEL #2",
+    "text": "Kein Licht"
+   }
+  },
+  {
+   "text": "Du denkst, Licht schützt dich? Falsch, denn im Dunkeln lauert etwas auf den Schein.",
+   "see": "Im Dunkeln lauert etwas auf den Lichtschein der Taschenlampe.",
+   "place": "hallway",
+   "time": "night",
+   "weather": "dark",
+   "props": [
+    {
+     "type": "flashlight"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "event",
+   "mood": "scary"
+  },
+  {
+   "text": "Drittens führt jedes Flüstern im Flur direkt in die Falle.",
+   "see": "Du flüsterst leise im dunklen Flur.",
+   "place": "hallway",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "note",
+    "title": "REGEL #3",
+    "text": "Absolut stumm bleiben"
+   }
+  },
+  {
+   "text": "Die Wände hören mit und plappern jedes Wort sofort nach.",
+   "see": "Die Wände im Flur hören zu und plappern nach.",
+   "place": "hallway",
+   "time": "night",
+   "props": [
+    {
+     "type": "house"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "event",
+   "mood": "scary"
+  },
+  {
+   "text": "Viertens darfst du niemals vor Sonnenaufgang nach hinten schauen.",
+   "see": "Du schaust im Flur nach hinten.",
+   "place": "hallway",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "scared",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "note",
+    "title": "REGEL #4",
+    "text": "Nicht umdrehen"
+   }
+  },
+  {
+   "text": "Egal wie nah die kalten Schritte hinter dir im Flur klingen.",
+   "see": "Kalte Schritte nähern sich hinter dir im Flur.",
+   "place": "hallway",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Wer auch nur eine dieser vier Regeln jemals bricht.",
+   "see": "Du brichst eine der vier Regeln.",
+   "place": "hallway",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Wird Teil des Hauses und zieht niemals wieder aus.",
+   "see": "Du wirst Teil des verlassenen Hauses.",
+   "place": "hallway",
+   "time": "night",
+   "props": [
+    {
+     "type": "house"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "scary"
+  },
+  {
+   "text": "Dunkle Schatten bewegen sich plötzlich in jeder Ecke.",
+   "see": "Dunkle Schatten bewegen sich in jeder Ecke.",
+   "place": "hallway",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "event",
+   "mood": "scary"
+  },
+  {
+   "text": "Ein kalter Windstoß bläst die Kerze sofort aus.",
+   "see": "Ein kalter Windstoß bläst die Kerze aus.",
+   "place": "hallway",
+   "time": "night",
+   "props": [
+    {
+     "type": "candle"
+    }
+   ],
+   "shot": "insert",
+   "mood": "tense"
+  },
+  {
+   "text": "Niemand weiß genau, was damals in diesen Räumen geschah.",
+   "see": "Niemand weiß, was in diesen Räumen geschah.",
+   "place": "hallway",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Außer den Gestalten, die jetzt laut in der Finsternis kichern.",
+   "see": "Gestalten kichern laut in der Finsternis.",
+   "place": "hallway",
+   "time": "night",
+   "weather": "dark",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "event",
+   "mood": "scary"
+  },
+  {
+   "text": "Deine Hand zittert beim Greifen nach der eisernen Türklinke.",
+   "see": "Deine Hand zittert beim Greifen nach der Türklinke.",
+   "place": "hallway",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Plötzlich packt dich eine eiskalte Hand von hinten.",
+   "see": "Eine eiskalte Hand packt dich von hinten.",
+   "place": "hallway",
+   "time": "night",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du hast soeben die vierte und letzte Regel gebrochen.",
+   "see": "Du hast die letzte Regel gebrochen.",
+   "place": "hallway",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Und jetzt hörst du leise Schritte hinter dir im Flur.",
+   "see": "Leise Schritte sind hinter dir im Flur zu hören.",
+   "place": "hallway",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  }
+ ]
+}

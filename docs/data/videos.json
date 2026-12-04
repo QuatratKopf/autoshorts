@@ -11533,5 +11533,45 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7715158132133039399?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 289,
+  "category": "grusel",
+  "topic": "Vier unheimliche Regeln für das Überleben im verlassenen Nachbarhaus, die du nachts niemals brechen darfst",
+  "status": "review",
+  "created": 1796379014.8418753,
+  "title": "Vier unheimliche Regeln für das verlassene Nachbarhaus",
+  "description": "Betritt niemals das verlassene Haus am Ende der Straße\nHier sind vier Regeln, die du nachts unbedingt befolgen musst\nGehst du rein oder bleibst du draußen?",
+  "hashtags": [
+   "#shorts",
+   "#grusel",
+   "#horror",
+   "#creepypasta",
+   "#geisterhaus",
+   "#foryou",
+   "#viral",
+   "#creepy"
+  ],
+  "tags": [
+   "verlassenes haus",
+   "gruselgeschichte",
+   "horror regeln",
+   "gruselig",
+   "nachbarhaus"
+  ],
+  "thumb_text": "NIEMALS REINGEHEN",
+  "missing": null,
+  "cover_ms": 67377,
+  "duration": 67.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-04 13:00",
+  "review_at": 1796379397.2992606
  }
 ]
