@@ -1560,6 +1560,7 @@ def main():
         assert "shade" in kinds(11) and next(a for a in V[11]["actors"] if a.get("kind"))["action"] == "grab" and not V[11].get("weather"), ("eiskalte Hand von hinten – kein Schnee im Flur", V[11])
         assert pk(12) == ["footprints"] and "shade" in kinds(12), ("Schluss: Schritte und Gestalt hinter der Figur", V[12])
         assert kinds(1) == [""] and pk(1) == ["door"], ("Sätze ohne Spuk bleiben, wie sie sind", V[1])
+        assert all(V[n_].get("_cam_flat") for n_ in (0, 2, 5, 7, 9, 12)), "Haus, Lauern, Schritte, Ecken, Kichern: die Kamera bleibt weit – nichts am Rand abgeschnitten (Video 290)"
         cast = {"du": {"shirt": "schwarz", "hair": "kurz", "gender": "m"}}
         for sc_ in V:
             for t_ in (0.3, 1.6):

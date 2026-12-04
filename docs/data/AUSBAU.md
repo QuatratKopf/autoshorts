@@ -1447,6 +1447,10 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   - „Hand … von hinten / packt dich“ → `shade` mit `action` „grab“ (Arm und fahle Hand auf der Figur), kein Kälte-Wetter drinnen.
   Im Flur steht nie ein Haus als Requisite; Wetter (Kälte, Schnee) entfällt in allen Innen-Szenen des Spukhauses.
 - `_frame`: die Schattengestalt wird nach ihrem sichtbaren Umriss am Bildrand begrenzt (wie das Gehirn) – vorher rückte die breite Zeichenfläche sie in die Bildmitte.
+- Nachtrag Video 290 (erster Neubau, verworfen): Im fertigen Video standen die Gestalten mitten auf der Figur statt in den Ecken – `render_scene` begrenzte sie
+  nach der Breite der Zeichenfläche (jetzt nach dem sichtbaren Umriss, wie bei Riesentieren). Im ersten Bild und bei den Schritten schnitt die Halbnahe die
+  Figur am Bildrand ab: Haus, Schritte, Lauern, Ecken und Kichern bleiben weit (`_cam_flat`). `selftest.frame` zeigt beides nicht – solche Bilder mit
+  `stage.render_scene` nachstellen.
 - Die neuen Requisiten setzt nur die Regie (`extras.SPOOK_FLAT`, ohne Größen-Umrechnung). Kein Vorbild aus Film oder Spiel.
 - Selbsttest: `_spuk289`.
 - Noch offen: Flüstern hat keine eigene Geste (die Figur redet), die Kerzen-Großaufnahme steht vor blauem Verlauf statt im Flur, Geräusche (Schritte, Kichern)

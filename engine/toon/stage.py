@@ -2999,8 +2999,8 @@ def _spook_house(scenes, topic="", main_id="du"):
         fix = dict(crowd="", float="", weather="", _no_cut=True, _no_punch=True, _no_insert=True)
         if not indoor:
             if re.search(SPOOK_HOUSE_RE, low) or any(_pkey(q) == "house" for q in (sc.get("props") or [])):
-                me.update(action="shocked" if i == 0 else "look_around", emotion="scared", emote="!" if i == 0 else "", say="", hold="", pos=140, facing="right", _ksz=0.7)
-                sc.update(fix, actors=[me], props=[{"type": "spukhaus", "pos": 560}], shot="", place="park", time="night", mood="scary",
+                me.update(action="shocked" if i == 0 else "look_around", emotion="scared", emote="!" if i == 0 else "", say="", hold="", pos=170, facing="right")
+                sc.update(fix, actors=[me], props=[{"type": "spukhaus", "pos": 560}], shot="", place="park", time="night", mood="scary", _cam_flat=True,
                           backdrop={"sky": "night", "ground": "soil", "elements": []}, cam_move="push")
             continue
         if isinstance(sc.get("props"), list):             # im Flur steht kein Haus, und drinnen fallen keine Eiskristalle („eiskalte Hand“)
@@ -3028,22 +3028,22 @@ def _spook_house(scenes, topic="", main_id="du"):
             sc.update(fix, actors=[me], props=[], shot="" if tall else "close", mood="scary", cam_move="pull")
         elif re.search(SPOOK_STEPS_RE, low) and re.search(r"hinter (?:dir|mir|ihm|ihr)|näher|folg|komm", low):   # Schritte hinter dir: Fußabdrücke erscheinen auf dem Boden und kommen näher
             last = i == len(scenes) - 1
-            me.update(action="freeze" if last else "cower", emotion="scared", emote="!" if last else "", say="", hold="", pos=820, facing="right")
-            sc.update(fix, actors=([shade(30, "right")] if last else []) + [me], props=[{"type": "footprints", "pos": 760}], shot="", mood="scary", cam_move="push" if last else "pan_r")
+            me.update(action="freeze" if last else "cower", emotion="scared", emote="!" if last else "", say="", hold="", pos=800, facing="right")
+            sc.update(fix, actors=([shade(30, "right")] if last else []) + [me], props=[{"type": "footprints", "pos": 740}], shot="", mood="scary", cam_move="push" if last else "pull", _cam_flat=True)
         elif re.search(SPOOK_BACK_RE, low):               # nicht umdrehen: genau hinter der Figur steht die Gestalt
             me.update(action="freeze", emotion="scared", emote="", say="", hold="", pos=660, facing="right")
             sc.update(fix, actors=[shade(290, "right"), me], props=[], shot="", cam_move="push")
         elif re.search(SPOOK_LURK_RE, low) and not denied(SPOOK_LURK_RE, low):
             if re.search(r"kicher|lach|grins", low):      # Gestalten kichern in der Finsternis: sie stehen grinsend im Flur, die Figur duckt sich dazwischen
                 me.update(action="cower", emotion="scared", emote="", say="", hold="", pos="center", facing="right")
-                sc.update(fix, actors=[shade(90, "right", "laugh", 1), shade(990, "left", "laugh", 2), me], props=[], shot="", mood="scary", cam_move="pull")
+                sc.update(fix, actors=[shade(90, "right", "laugh", 1), shade(990, "left", "laugh", 2), me], props=[], shot="", mood="scary", cam_move="pull", _cam_flat=True)
             elif re.search(r"\becken?\b|überall|ringsum|um dich", low):   # Schatten in jeder Ecke: links und rechts am Bildrand, die Figur schaut sich um
                 me.update(action="look_around", emotion="scared", emote="!", say="", hold="", pos="center", facing="right")
-                sc.update(fix, actors=[shade(0, "right", "idle", 1), shade(1080, "left", "idle", 2), me], props=[], shot="", mood="scary", cam_move="pan_l")
+                sc.update(fix, actors=[shade(0, "right", "idle", 1), shade(1080, "left", "idle", 2), me], props=[], shot="", mood="scary", cam_move="push", _cam_flat=True)
             else:                                         # im Dunkeln lauert etwas: die Figur links mit der Lampe, rechts im Dunkeln wartet die Gestalt
                 lamp = bool(re.search(r"licht|schein|lampe|leucht", low))
                 me.update(action="hold" if lamp else "freeze", emotion="scared", emote="", say="", hold="flashlight" if lamp else "", pos=230, facing="right")
-                sc.update(fix, actors=[me, shade(970, "left")], props=[], shot="", mood="scary", cam_move="push")
+                sc.update(fix, actors=[me, shade(970, "left")], props=[], shot="", mood="scary", cam_move="push", _cam_flat=True)
         else:
             continue
         run += 1
@@ -9403,7 +9403,7 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
             if a_w["kind"] and a_w["x0"] == a_w["x1"]:
                 ksz_w = a_w["ksz"] if a_w.get("ksz") else 1.0 if a_w.get("giant") else HERO_SIZE.get(a_w["kind"], 0.8) if a_w.get("hero") else CREATURE_SIZE.get(a_w["kind"], 1.0)
                 r_w = extras.creature(a_w["kind"], 0.0, 1, 0.0, "", scale * 0.9 * ksz_w)
-                bb_w = r_w[0].getbbox() if r_w and ksz_w > 1.5 else None
+                bb_w = r_w[0].getbbox() if r_w and (ksz_w > 1.5 or a_w["kind"] == "shade") else None   # auch die Schattengestalt: schmal auf breiter Zeichenfläche – sie stand sonst mitten auf der Figur statt in der Ecke (Video 290)
                 if bb_w:                                  # Riesentier (stage._giant_story): sichtbare Breite, nicht die der Zeichenfläche – sonst stünde es immer in der Bildmitte auf dem Menschen
                     back_w, fwd_w = r_w[1] - bb_w[0], bb_w[2] - r_w[1]   # der Kopf ragt weiter vor als der Schwanz zurück: nach Blickrichtung an den Rand stellen, sonst hängt der Kopf über dem Menschen (Video 268)
                     lft_w, rgt_w = (fwd_w, back_w) if a_w.get("face") in ("left", "links") else (back_w, fwd_w)
