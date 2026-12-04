@@ -1,5 +1,5 @@
 {
- "last_category": "tiere",
+ "last_category": "comedy",
  "done_slots": [
   "2026-11-15 13:00",
   "2026-11-15 18:00",
@@ -78,20 +78,20 @@
   "qa5v1ywsb"
  ],
  "last_stats": 1796410498.4543428,
- "next_id": 296,
+ "next_id": 297,
  "connected": {
   "youtube": {
    "name": "Wissens Wert 💬",
    "since": "2026-11-10"
   }
  },
- "voice_wps": 2.788,
+ "voice_wps": 2.694,
  "last_trends": 1796408690.5841496,
  "tiktok_handle": "wissens..wert",
  "last_poster": {
-  "hero": "agent",
-  "palette": 0,
-  "video": 295
+  "hero": "robovac",
+  "palette": 1,
+  "video": 296
  },
  "cat_credit": {
   "fakten": 4.390000000000005,
