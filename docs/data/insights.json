@@ -1,5 +1,5 @@
 {
- "updated": 1796350490.636791,
+ "updated": 1796352290.799732,
  "enough": true,
  "counted": 66,
  "total": 68,
@@ -9,19 +9,19 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 8,
-   "avg_views": 1965,
+   "avg_views": 1966,
    "avg_likes": 41.9,
    "like_rate": 2.13,
-   "avg_score": 2614
+   "avg_score": 2615
   },
   {
    "slug": "liebe",
    "name": "💕 Liebe",
    "n": 1,
-   "avg_views": 1533,
+   "avg_views": 1534,
    "avg_likes": 65.0,
    "like_rate": 4.24,
-   "avg_score": 2508
+   "avg_score": 2509
   },
   {
    "slug": "mysterien",
@@ -63,19 +63,19 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 4,
-   "avg_views": 1417,
+   "avg_views": 1418,
    "avg_likes": 28.0,
-   "like_rate": 1.98,
-   "avg_score": 1852
+   "like_rate": 1.97,
+   "avg_score": 1853
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 6,
-   "avg_views": 1306,
+   "avg_views": 1307,
    "avg_likes": 31.3,
    "like_rate": 2.4,
-   "avg_score": 1793
+   "avg_score": 1794
   },
   {
    "slug": "motivation",
@@ -125,7 +125,7 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1965 Aufrufe, 2.13 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1966 Aufrufe, 2.13 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 689 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2064 zu 1350 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "klassikers",
   "jede",
-  "scheibe"
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
@@ -159,11 +159,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2623,
+   "views": 2624,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3523
+   "score": 3524
   },
   {
    "id": 77,
