@@ -1,628 +1,4 @@
 {
- "2026-12-03 13:00": {
-  "category": "comedy",
-  "topic": "Eine völlig eskalierende Busfahrt mit nervigen Mitmenschen",
-  "trend": null,
-  "needs": [],
-  "script": {
-   "title": "Busfahrt eskaliert komplett: Salami, Bonbons und eine schnarchende Oma",
-   "description": "Ich wollte doch nur kurz in die Stadt.\nEine simple Busfahrt wird zum absoluten Albtraum mit Salami und Bonbons.\nWürdest du aussteigen oder einfach weiterschlafen?",
-   "hashtags": [
-    "#shorts",
-    "#bus",
-    "#eskalation",
-    "#comedy",
-    "#alltag",
-    "#busfahrt",
-    "#lustig",
-    "#viral"
-   ],
-   "tags": [
-    "Busfahrt",
-    "nervige Menschen",
-    "Alltag",
-    "Comedy",
-    "eskaliert",
-    "Salami",
-    "Bonbons",
-    "Chaos"
-   ],
-   "thumbnail": {
-    "place": "transit",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "bus"
-    ],
-    "weather": "",
-    "image": "Close-up of a young person in a bus looking stressed out with wide eyes, colorful cartoon style, simple background, empty space in upper third",
-    "text": "BUS-ESKALATION"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hair_color": "blond",
-     "gender": "m",
-     "skin": "hell"
-    },
-    "mann": {
-     "shirt": "rot",
-     "hair_color": "schwarz",
-     "gender": "m"
-    },
-    "oma": {
-     "shirt": "lila",
-     "hair": "bun",
-     "hair_color": "grau",
-     "gender": "w"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Mein Sitznachbar im Bus atmet lauter als ein startender Jumbojet.",
-     "see": "Mein Sitznachbar im Bus atmet lauter als ein startender Jumbojet.",
-     "place": "transit",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "tense",
-     "crowd": "watch"
-    },
-    {
-     "text": "Und am Ende gehört meine komplette Ladung Bonbons dem Salami-Mann.",
-     "see": "Und am Ende gehört meine komplette Ladung Bonbons dem Salami-Mann im Bus.",
-     "place": "transit",
-     "time": "day",
-     "props": [
-      {
-       "type": "candyspill"
-      }
-     ],
-     "actors": [
-      {
-       "id": "mann",
-       "speaks": false,
-       "action": "point",
-       "emotion": "worried",
-       "emote": "",
-       "kind": "",
-       "hold": "salami",
-       "facing": "",
-       "say": "",
-       "pos": "right"
-      },
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "sad",
-       "emotion": "worried",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "left"
-      }
-     ],
-     "mood": "tense"
-    },
-    {
-     "text": "Ich setze Kopfhörer auf und drehe die Musik auf.",
-     "see": "Ich setze Kopfhörer auf und drehe die Musik auf im Bus.",
-     "place": "transit",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "music",
-       "kind": "",
-       "hold": "phonemusic",
-       "facing": "",
-       "say": "",
-       "pos": "center",
-       "wear": "headphones"
-      }
-     ],
-     "shot": "close",
-     "mood": "calm"
-    },
-    {
-     "text": "Mein Handy verweigert die Playlist und meldet: Keine Lust auf deinen Musikgeschmack.",
-     "see": "Mein Handy verweigert die Playlist und meldet Keine Lust auf deinen Musikgeschmack.",
-     "place": "transit",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "shocked",
-       "emotion": "worried",
-       "emote": "?",
-       "kind": "",
-       "hold": "phone",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "graphic",
-     "mood": "tense",
-     "graphic": {
-      "type": "phone",
-      "kicker": "PLAYER",
-      "value": "12:00",
-      "text": "Keine Lust auf deine Musik.",
-      "dark": false,
-      "mode": "lock"
-     }
-    },
-    {
-     "text": "Ein Mann packt seelenruhig eine komplette Salami aus.",
-     "see": "Ein Mann packt seelenruhig eine komplette Salami aus im Bus.",
-     "place": "transit",
-     "time": "day",
-     "props": [
-      {
-       "type": "salami"
-      }
-     ],
-     "actors": [
-      {
-       "id": "mann",
-       "speaks": true,
-       "action": "look_around",
-       "emotion": "happy",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "",
-     "mood": "calm"
-    },
-    {
-     "text": "Er schneidet die Salami mit dem Taschenmesser in Scheiben.",
-     "see": "Er schneidet die Salami mit dem Taschenmesser in Scheiben.",
-     "place": "transit",
-     "time": "day",
-     "actors": [
-      {
-       "id": "mann",
-       "speaks": true,
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "kind": "",
-       "hold": "salami",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "close",
-     "mood": "calm"
-    },
-    {
-     "text": "Der Knoblauchduft zieht durch den ganzen Bus.",
-     "see": "Der Knoblauchduft zieht durch den ganzen Bus.",
-     "place": "transit",
-     "time": "day",
-     "weather": "steam",
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "left"
-      }
-     ],
-     "mood": "tense",
-     "overlay": {
-      "type": "tag",
-      "text": "KNOBLAUCH"
-     }
-    },
-    {
-     "text": "Der Mann bietet mir grinsend eine Scheibe Salami an.",
-     "see": "Der Mann bietet mir grinsend eine Scheibe Salami an.",
-     "place": "transit",
-     "time": "day",
-     "props": [
-      {
-       "type": "lib_glasscheibe"
-      }
-     ],
-     "actors": [
-      {
-       "id": "mann",
-       "speaks": true,
-       "action": "wave",
-       "emotion": "worried",
-       "emote": "",
-       "kind": "",
-       "hold": "salami",
-       "facing": "",
-       "say": "",
-       "pos": "right"
-      },
-      {
-       "id": "du",
-       "speaks": false,
-       "action": "shocked",
-       "emotion": "worried",
-       "emote": "?",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "left"
-      }
-     ],
-     "mood": "tense"
-    },
-    {
-     "text": "Der Busfahrer bremst so hart, dass ich nach vorne fliege.",
-     "see": "Der Busfahrer bremst so hart, dass ich nach vorne fliege.",
-     "place": "transit",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "fall",
-       "emotion": "shocked",
-       "emote": "!",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center",
-       "to": ""
-      }
-     ],
-     "mood": "tense",
-     "crowd": "worried"
-    },
-    {
-     "text": "Meine Tasche fliegt auf und exakt vierzig unverpackte Bonbons rollen über den Boden.",
-     "see": "Meine Tasche fliegt auf und exakt vierzig unverpackte Bonbons rollen über den Boden.",
-     "place": "transit",
-     "time": "day",
-     "props": [
-      {
-       "type": "candyspill",
-       "pos": 540
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "shocked",
-       "emotion": "worried",
-       "emote": "",
-       "kind": "",
-       "hold": "bag",
-       "facing": "",
-       "say": "",
-       "pos": "left"
-      }
-     ],
-     "mood": "tense",
-     "overlay": {
-      "type": "counter",
-      "label": "BONBONS",
-      "value": 40,
-      "unit": ""
-     }
-    },
-    {
-     "text": "Der Salami-Mann sagt: Die gehören jetzt mir.",
-     "see": "Der Salami-Mann sagt: Die gehören jetzt mir.",
-     "place": "transit",
-     "time": "day",
-     "props": [
-      {
-       "type": "candyspill"
-      }
-     ],
-     "actors": [
-      {
-       "id": "mann",
-       "speaks": true,
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "kind": "",
-       "hold": "salami",
-       "facing": "",
-       "say": "MEIN!",
-       "pos": "right"
-      },
-      {
-       "id": "du",
-       "speaks": false,
-       "action": "sad",
-       "emotion": "worried",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "left"
-      }
-     ],
-     "mood": "tense"
-    },
-    {
-     "text": "Eine Oma schnarcht laut auf dem Sitz neben mir.",
-     "see": "Eine Oma schnarcht laut auf dem Sitz neben mir.",
-     "place": "transit",
-     "time": "day",
-     "actors": [
-      {
-       "id": "oma",
-       "speaks": false,
-       "action": "sit",
-       "emotion": "",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "right"
-      },
-      {
-       "id": "du",
-       "speaks": false,
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "left"
-      }
-     ],
-     "mood": "calm"
-    },
-    {
-     "text": "Ihr Schnarchen übertönt sogar den Motor.",
-     "see": "Ihr Schnarchen übertönt sogar den Motor.",
-     "place": "transit",
-     "time": "day",
-     "props": [
-      {
-       "type": "engine"
-      }
-     ],
-     "actors": [
-      {
-       "id": "oma",
-       "speaks": false,
-       "action": "sit",
-       "emotion": "",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "tense"
-    },
-    {
-     "text": "An meiner Haltestelle bleiben die Türen zu.",
-     "see": "An meiner Haltestelle bleiben die Türen zu.",
-     "place": "transit",
-     "time": "day",
-     "props": [
-      {
-       "type": "busdoor",
-       "pos": 760
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "shocked",
-       "emotion": "angry",
-       "emote": "!",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": 330,
-       "to": ""
-      }
-     ],
-     "mood": "tense",
-     "overlay": {
-      "type": "tag",
-      "text": "HALTESTELLE"
-     }
-    },
-    {
-     "text": "Ich drücke den Halteknopf zwanzig Mal.",
-     "see": "Ich drücke den Halteknopf zwanzig Mal.",
-     "place": "transit",
-     "time": "day",
-     "props": [
-      {
-       "type": "lib_halteknopf"
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "point",
-       "emotion": "angry",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "insert",
-     "mood": "tense",
-     "overlay": {
-      "type": "counter",
-      "label": "DRÜCKE",
-      "value": 20,
-      "unit": "MAL"
-     }
-    },
-    {
-     "text": "Der Fahrkartenautomat piept nur.",
-     "see": "Der Fahrkartenautomat piept nur.",
-     "place": "transit",
-     "time": "day",
-     "props": [
-      {
-       "type": "ticketbox",
-       "pos": 780
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "shake",
-       "emotion": "worried",
-       "emote": "?",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": 330
-      }
-     ],
-     "mood": "tense"
-    },
-    {
-     "text": "Alle Fahrgäste schauen mich an.",
-     "see": "Alle Fahrgäste schauen mich an.",
-     "place": "transit",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      },
-      {
-       "id": "mann",
-       "speaks": false,
-       "action": "idle",
-       "emotion": "worried",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "right"
-      }
-     ],
-     "mood": "tense",
-     "crowd": "watch"
-    },
-    {
-     "text": "Ich setze mich hin und schlafe einfach ein.",
-     "see": "Ich setze mich hin und schlafe einfach ein.",
-     "place": "transit",
-     "time": "day",
-     "props": [
-      {
-       "type": "stuhl"
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "speaks": false,
-       "action": "sit",
-       "emotion": "",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "calm"
-    },
-    {
-     "text": "Würdest du aussteigen oder einfach weiterschlafen?",
-     "see": "Würdest du aussteigen oder einfach weiterschlafen?",
-     "place": "transit",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "speaks": true,
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "?",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "overlay": {
-      "type": "choice",
-      "a": "Aussteigen",
-      "b": "Weiterschlafen"
-     }
-    }
-   ]
-  }
- },
  "2026-12-03 18:00": {
   "category": "vergleich",
   "topic": "Streamer gegen Kinobetreiber: Wer verdient wirklich mehr?",
@@ -2715,5 +2091,786 @@
   "needs": [],
   "title": "Vier unheimliche Regeln für das verlassene Nachbarhaus",
   "created": 1796322128.6180444
+ },
+ "2026-12-04 18:00": {
+  "category": "motivation",
+  "topic": "Du hast keine Angst vor dem Scheitern – du hast Angst vor deinem eigenen Potenzial.",
+  "trend": null,
+  "script": {
+   "title": "Du hast Angst vor deinem Potenzial! Die Wahrheit",
+   "description": "Warum deine größte Angst nicht das Scheitern ist, sondern dein echter Erfolg.\nFaulheit oder Angst – was bremst dich mehr?",
+   "hashtags": [
+    "#shorts",
+    "#motivation",
+    "#mindset",
+    "#erfolg",
+    "#potenzial",
+    "#mindsetshift",
+    "#viral"
+   ],
+   "tags": [
+    "motivation deutsch",
+    "potenzial entfalten",
+    "keine lust",
+    "aufschieben stopp",
+    "mindset coach",
+    "prokrastination überwinden",
+    "erfolgreich werden"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a young man staring in shock at his own glowing shadow on a wall, high contrast, wide open eyes, dynamic lighting",
+    "text": "ANGST VOR ERFOLG",
+    "place": "zimmer",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "phone"
+    ],
+    "weather": ""
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hat": "",
+     "hair": "curly",
+     "gender": "m",
+     "hair_color": "dunkelbraun",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein junger Mann liegt nachts im dunklen Bett und starrt hypnotisiert aufs Handy.",
+     "text": "Du hast keine Angst vor dem Scheitern, sondern vor deinem eigenen Potenzial.",
+     "image": "Young man lying in bed at night, face illuminated only by his smartphone screen",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "abgelenkt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NICHT FAUL"
+     },
+     "shot": "close",
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Handy-Display flackert mit endlosen Social-Media-Meldungen.",
+     "text": "Du scrollst bis drei Uhr nachts, weil Stille dich nervös macht.",
+     "image": "Hand holds a glowing phone in the dark with notifications popping up continuously",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Stille"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "phone",
+      "mode": "lock",
+      "value": "03:00",
+      "kicker": "NACHRICHTEN",
+      "text": "Noch ein Video ansehen?"
+     },
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [
+      "phone"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann sitzt verzweifelt am Schreibtisch vor geschlossenen Büchern.",
+     "text": "Nicht morgen. Nicht nächste Woche. Dein Leben passiert exakt jetzt.",
+     "image": "Young man sitting at desk looking frustated at his closed notebooks",
+     "who": [
+      "du"
+     ],
+     "place": "buero",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "jetzt"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "EXAKT JETZT"
+     },
+     "shot": "wide",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer",
+      "lehrbuch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Clean office setup with double monitors glowing in the dark",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine große Fragezeichen-Grafik pulsiert in knalligem Gelb.",
+     "text": "Du denkst, du hast Angst vor dem Scheitern.",
+     "image": "Glowing stylized question mark suspended in dark dramatic space",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Scheitern"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "question",
+      "text": "ANGST VOR DEM SCHEITERN?"
+     },
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann steht vor einem dunklen Abgrund und schaut zurück.",
+     "text": "Falsch. Du hast Angst vor deinem eigenen Potenzial.",
+     "image": "Young man standing on the edge of a cliff facing a huge glowing aura",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Potenzial"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FALSCH",
+      "color": "red"
+     },
+     "shot": "close",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein riesiger Schatten der Figur wirft sich über eine Hauswand.",
+     "text": "Denn wenn du alles gibst, gibt es keine Ausreden mehr.",
+     "image": "Massive heroic shadow projected onto a wall while man stands small in front",
+     "who": [
+      "du"
+     ],
+     "place": "flur",
+     "camera": "pan_up",
+     "sfx": "none",
+     "highlight": [
+      "keine Ausreden"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Long dark hallway with one bright open door at the end",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn als rosa Figur schlägt verzweifelt Alarm.",
+     "text": "Dein Kopf schützt dich vor der Arbeit, die dich verändern würde.",
+     "image": "Brain character wearing hard hat and pulling emergency alarms frantically",
+     "who": [
+      "du"
+     ],
+     "place": "buero",
+     "camera": "shake",
+     "sfx": "ding",
+     "highlight": [
+      "Kopf schützt dich"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "SCHUTZ-MODUS"
+     },
+     "shot": "wide",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Clean office setup with double monitors glowing in the dark",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Kalenderblatt wird energisch abgerissen.",
+     "text": "Jeder Tag im Versteck kostet dich dein zweites Leben.",
+     "image": "Calendar pages flipping rapidly in high speed motion",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "zweites Leben"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "calendar",
+      "kicker": "VERLORENE ZEIT",
+      "value": "365",
+      "label": "TAGE"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "kalender"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann blickt entschlossen in eine brennende Flamme.",
+     "text": "Erfolg ist kein Zufall, sondern eine eiskalte Entscheidung.",
+     "image": "Man holding a small glowing spark in his hands with intense focus",
+     "who": [
+      "du"
+     ],
+     "place": "buero",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Entscheidung"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "ENTSCHEIDUNG",
+      "color": "purple"
+     },
+     "shot": "close",
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Clean office setup with double monitors glowing in the dark",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Zwei Balken steigen gegeneinander auf einer Grafik.",
+     "text": "Die meisten Ausreden entstehen durch einfaches Zögern.",
+     "image": "Bar chart showing massive difference between waiting and taking action",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Zögern"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "compare",
+      "left": "HANDELN",
+      "right": "ZÖGERN",
+      "value": "12 %",
+      "sub": "AUSREDEN"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann greift nach seinen Sportschuhen und zieht sie stramm.",
+     "text": "Mach den ersten Schritt so winzig, dass du nicht neinsagen kannst.",
+     "image": "Close up of hands tying running shoe laces with firm grip",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "winzig"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "REGEL #1",
+      "text": "Mach den Schritt winzig"
+     },
+     "shot": "wide",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "schuh"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "schuh"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Notizbuch wird aufgeschlagen und stur ein Satz aufgeschrieben.",
+     "text": "Schreib nur eine Zeile. Mach nur einen einzigen Liegestütz.",
+     "image": "Hand writing just one bold line on a blank notebook page",
+     "who": [
+      "du"
+     ],
+     "place": "buero",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "eine Zeile"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "stift",
+      "lehrbuch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Clean office setup with double monitors glowing in the dark",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann hebt im Fitnessstudio konzentriert eine Hantel an.",
+     "text": "Der Schwung entsteht immer erst nach der ersten Bewegung.",
+     "image": "Man lifting dumbbell with determined gaze in futuristic gym",
+     "who": [
+      "du"
+     ],
+     "place": "gym",
+     "camera": "pan_up",
+     "sfx": "whoosh",
+     "highlight": [
+      "Schwung"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "SCHWUNG NUTZEN"
+     },
+     "shot": "wide",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "hantel"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "hantel"
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "Modern minimalist gym with heavy weights and neon lights",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Monatskalender hakt schnell vier grüne Tage nacheinander ab.",
+     "text": "Konsistenz schlägt Talent an jedem einzelnen Tag der Woche.",
+     "image": "Calendar with green checkmarks appearing quickly on consecutive days",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Konsistenz"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "days",
+      "text": "DISZIPLIN",
+      "value": "7",
+      "sub": "30",
+      "label": "TÄGLICH"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "kalender"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann läuft zügig durch eine lange Türöffnung ins Licht.",
+     "text": "Warte nicht auf Motivation, sie ist ein extrem schlechter Freund.",
+     "image": "Young man stepping boldly through a doorway into a glowing room",
+     "who": [
+      "du"
+     ],
+     "place": "flur",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Motivation"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "DISZIPLIN > MOTIVATION"
+     },
+     "shot": "wide",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "Long dark hallway with one bright open door at the end",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann tippt fokussiert am Laptop und ignoriert das Handy.",
+     "text": "Disziplin bedeutet einfach nur, deinem zukünftigen Ich zu vertrauen.",
+     "image": "Man working attentively at laptop while pushing glowing phone away",
+     "who": [
+      "du"
+     ],
+     "place": "buero",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Disziplin"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer",
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Clean office setup with double monitors glowing in the dark",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein digitaler Zähler zählt die eigene Energie rasant nach oben.",
+     "text": "Sobald du anfängst, verwandelt sich deine Angst in pure Energie.",
+     "image": "Energy counter skyrocketing with glowing sparks and blue aura",
+     "who": [],
+     "place": "gym",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "pure Energie"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "counter",
+      "label": "ENERGIE-LEVEL",
+      "value": 100,
+      "unit": "%",
+      "sub": "MAXIMALER FOKUS"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "Modern minimalist gym with heavy weights and neon lights",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann steht jubelnd auf dem Gipfel des Berges in der Sonne.",
+     "text": "Zeig der Welt endlich, wozu du wirklich fähig bist.",
+     "image": "Man standing victorious on top of mountain with arms raised to sunrise",
+     "who": [
+      "du"
+     ],
+     "place": "berg",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "fähig bist"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "JETZT STARTEN",
+      "color": "green"
+     },
+     "shot": "wide",
+     "backdrop": {
+      "sky": "sunset",
+      "ground": "rock",
+      "elements": [
+       "mountains"
+      ]
+     },
+     "time": "day",
+     "weather": "wind",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "High mountain peak overlooking a cloud ocean at sunrise",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein roter Merkzettel klebt am Schreibtisch mit fettem Text.",
+     "text": "Speicher dir das für die harten Tage.",
+     "image": "Glowing sticky note on desk screen with bold motivation message",
+     "who": [],
+     "place": "buero",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Speicher dir das"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "MERKEN",
+      "text": "Speicher das für harte Tage."
+     },
+     "shot": "insert",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "post-it"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Clean office setup with double monitors glowing in the dark",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Du hast Angst vor deinem Potenzial! Die Wahrheit",
+  "created": 1796379533.7033818
  }
 }
