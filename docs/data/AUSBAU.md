@@ -1451,6 +1451,10 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   nach der Breite der Zeichenfläche (jetzt nach dem sichtbaren Umriss, wie bei Riesentieren). Im ersten Bild und bei den Schritten schnitt die Halbnahe die
   Figur am Bildrand ab: Haus, Schritte, Lauern, Ecken und Kichern bleiben weit (`_cam_flat`). `selftest.frame` zeigt beides nicht – solche Bilder mit
   `stage.render_scene` nachstellen.
+- Nachtrag Video 291 (zweiter Neubau, verworfen): Bild in Ordnung, aber die Spracherkennung stauchte „Die Wände hören mit und plappern jedes“ in 0,4 s vor
+  „Wort sofort nach“ – drei Sekunden Sprache ohne Untertitel, die Augen in der Wand waren nur eine halbe Sekunde zu sehen. `ai.match_words`: Steht neben
+  einem Loch von über einer Sekunde eine Folge von mindestens drei Wörtern im Abstand unter 0,14 s, gelten sie als nicht gehört und werden über das Loch
+  verteilt (Selbsttest `_crammed_words`). Veröffentlicht wurde der dritte Neubau (292), bei dem der Abgleich 98 % erkannte.
 - Die neuen Requisiten setzt nur die Regie (`extras.SPOOK_FLAT`, ohne Größen-Umrechnung). Kein Vorbild aus Film oder Spiel.
 - Selbsttest: `_spuk289`.
 - Noch offen: Flüstern hat keine eigene Geste (die Figur redet), die Kerzen-Großaufnahme steht vor blauem Verlauf statt im Flur, Geräusche (Schritte, Kichern)

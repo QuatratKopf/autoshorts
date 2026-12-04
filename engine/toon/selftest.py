@@ -1923,6 +1923,22 @@ def main():
 
     check("Sprach-Abgleich: gedehntes Wort vor überhörter Stelle", _stretched_word)
 
+    def _crammed_words():                                        # Sprach-Abgleich (Video 291): ein ans Satzende gestauchter Satz wird über das Loch davor verteilt
+        from .. import ai as _ai_c
+        txt_c = "Drittens führt jedes Flüstern direkt in die Falle. Die Wände hören mit und plappern jedes Wort sofort nach. Viertens darfst du nie schauen."
+        heard_c = [("Drittens", 0.0, 0.5), ("führt", 0.5, 0.8), ("jedes", 0.8, 1.1), ("Flüstern", 1.1, 1.7), ("direkt", 1.7, 2.1), ("in", 2.1, 2.2), ("die", 2.2, 2.35), ("Falle", 2.35, 2.9),
+                   ("Die", 6.0, 6.06), ("Wände", 6.06, 6.12), ("hören", 6.12, 6.18), ("mit", 6.18, 6.24), ("und", 6.24, 6.3), ("plappern", 6.3, 6.36), ("jedes", 6.36, 6.42),
+                   ("Wort", 6.45, 6.75), ("sofort", 6.75, 7.2), ("nach", 7.2, 7.6), ("Viertens", 8.0, 8.5), ("darfst", 8.5, 8.8), ("du", 8.8, 8.95), ("nie", 8.95, 9.2), ("schauen", 9.2, 9.7)]
+        out_c, ratio_c = _ai_c.match_words(txt_c, heard_c, 9.8)
+        assert out_c[8][1] < 3.6 and out_c[11][1] < 5.0 and out_c[14][1] > 5.0, f"gestauchter Satz nicht verteilt: {out_c[8:15]}"
+        assert abs(out_c[15][1] - 6.45) < 0.05 and abs(out_c[7][1] - 2.35) < 0.05 and abs(out_c[18][1] - 8.0) < 0.05, "sicher gehörte Wörter behalten ihre Zeit"
+        assert all(b_[1] >= a_[1] for a_, b_ in zip(out_c, out_c[1:])), "Wort-Zeiten nicht aufsteigend"
+        heard_p = [("Eins", 0.0, 0.4), ("zwei", 0.4, 0.8), ("drei", 2.2, 2.6), ("vier", 2.6, 3.0), ("fünf", 3.0, 3.4)]            # eine gewöhnliche Sprechpause bleibt, wie sie ist
+        out_p, _ = _ai_c.match_words("Eins zwei. Drei vier fünf.", heard_p, 3.5)
+        assert abs(out_p[2][1] - 2.2) < 0.01 and abs(out_p[1][1] - 0.4) < 0.01, f"Pause verändert: {out_p}"
+
+    check("Sprach-Abgleich: ans Satzende gestauchter Satz wird verteilt", _crammed_words)
+
     def _sea():                                                  # Meerestiere: das genannte Tier ist die Figur, allein und unter Wasser
         T = [("Ein winziger Krebs erzeugt unter Wasser rund viertausendfünfhundert Grad.", "livingroom", [{"id": "du", "action": "shocked", "hold": "phone"}], ["computer"], "close"),
              ("Der Pistolenkrebs knallt seine Schere zu.", "underwater", [], ["explosion"], "event"),

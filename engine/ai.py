@@ -510,6 +510,27 @@ def match_words(text, heard, total):
             e_h = min(e_h, s_h + 0.45 + 0.09 * len(a[blk.a + k]))
             times[blk.a + k] = (s_h, max(e_h, s_h + 0.06))
             hit += 1
+    # Die Spracherkennung staucht manchmal einen ganzen Satz an sein Ende („Die Wände hören mit und plappern jedes“ lag in 0,4 Sekunden vor „Wort sofort
+    # nach“, davor drei Sekunden Sprache ohne ein Wort): drei Sekunden ohne Untertitel, das Bild des Satzes kam erst zum letzten Wort (Prüfung 4.12.2026,
+    # Video 291). Steht neben einem Loch von über einer Sekunde eine Folge von mindestens drei Wörtern im Abstand unter 0,14 s, gelten sie als nicht
+    # gehört – die Lücken-Füllung unten verteilt sie dann gleichmäßig über das Loch.
+    idx = [i for i, t in enumerate(times) if t]
+    for n in range(len(idx) - 1):
+        i0, i1 = idx[n], idx[n + 1]
+        if not times[i0] or not times[i1] or times[i1][0] - times[i0][1] <= 1.0:
+            continue
+        run, m = [], n + 1
+        while m < len(idx) - 1 and times[idx[m + 1]] and times[idx[m + 1]][0] - times[idx[m]][0] < 0.14:
+            run.append(idx[m])
+            m += 1
+        if len(run) < 3:
+            run, m = [], n
+            while m > 0 and times[idx[m - 1]] and times[idx[m]][0] - times[idx[m - 1]][0] < 0.14:
+                run.append(idx[m])
+                m -= 1
+        if len(run) >= 3:
+            for g in run:
+                times[g] = None
     # zusammengezogene/getrennte Wörter: „supervulkan“ ↔ „super vulkan“ zählen als gehört
     ratio = hit / max(1, len(words))
     # Lücken zwischen sicheren Wörtern gleichmäßig nach Wortlänge füllen

@@ -6235,8 +6235,7 @@ def ghost_tint(im):
 
 
 PROPS.update({"spukhaus": p_spukhaus, "wall_eyes": p_wall_eyes, "footprints": p_footprints, "candle_out": p_candle_out})
-SPOOK_FLAT = ("spukhaus", "wall_eyes", "footprints")                           # stehen an ihrer Stelle im Bild, ohne Größen-Umrechnung
-FLOOR_FLAT = FLOOR_FLAT + SPOOK_FLAT
+SPOOK_FLAT = ("spukhaus", "wall_eyes", "footprints")                           # stehen an ihrer Stelle im Bild, ohne Größen-Umrechnung (stage._prop) – nicht in FLOOR_FLAT: sie liegen nicht flach am Boden
 
 
 def p_door_old(d, x, t, s=1.0):
