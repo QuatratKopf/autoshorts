@@ -1,5 +1,5 @@
 {
- "updated": 1796345092.102425,
+ "updated": 1796346887.6635149,
  "enough": true,
  "counted": 66,
  "total": 68,
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 11,
-   "avg_views": 1578,
+   "avg_views": 1576,
    "avg_likes": 41.6,
    "like_rate": 2.64,
-   "avg_score": 2224
+   "avg_score": 2222
   },
   {
    "slug": "storys",
@@ -83,7 +83,7 @@
    "n": 4,
    "avg_views": 1214,
    "avg_likes": 35.8,
-   "like_rate": 2.94,
+   "like_rate": 2.95,
    "avg_score": 1760
   },
   {
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 3,
-   "avg_views": 689,
+   "avg_views": 691,
    "avg_likes": 10.3,
    "like_rate": 1.5,
-   "avg_score": 844
+   "avg_score": 846
   }
  ],
  "weights": {
@@ -126,7 +126,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1965 Aufrufe, 2.13 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 689 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 691 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2064 zu 1350 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
@@ -159,11 +159,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2623,
+   "views": 2624,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3523
+   "score": 3524
   },
   {
    "id": 77,
