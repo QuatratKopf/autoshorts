@@ -11796,7 +11796,7 @@
   "id": 295,
   "category": "comedy",
   "topic": "Ich habe einen Roboter-Staubsauger mit 'AI-Persönlichkeit' gekauft – und jetzt führt er Krieg gegen mein Haustier",
-  "status": "review",
+  "status": "discarded",
   "created": 1796407834.3748987,
   "title": "KI-Staubsauger führt Krieg gegen Katze",
   "description": "Mein neuer KI-Staubsauger hat ein Revierproblem mit Kater Felix.\nStaubsauger oder Haustier: Wer gewinnt bei dir?",
@@ -11832,6 +11832,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-04 21:00",
-  "review_at": 1796408228.226023
+  "review_at": 1796408228.226023,
+  "error": "Bei der Prüfung verworfen: Prüfung: Saugroboter war ein Blechroboter neben einem Bodenstaubsauger, KI-Kästchen in jeder Szene"
  }
 ]
