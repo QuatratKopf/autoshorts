@@ -2953,7 +2953,7 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
         # Schattengestalt (Prüfung 30.11.2026, Video 251 „was nachts hinter dir im dunklen Flur steht“): hohe dunkle Gestalt ohne Gesicht,
         # nur zwei fahle Augen – steht still dicht hinter der Figur (um `fw` nach vorn versetzt: in der Großaufnahme stehen zwei Figuren so weit
         # auseinander, dass sie sonst am Bildrand abgeschnitten war). Kein Vorbild aus Film oder Spiel.
-        fw = 150
+        fw = 25 if action in ("grab", "reach") else 150                           # beim Zugreifen weiter hinten: der ausgestreckte Arm braucht den Platz nach vorn
         sway = math.sin(t * 1.3) * 5
         dk, rim = (9, 9, 16), (46, 48, 70)
         d.ellipse(B(fw - 150, -40, fw + 150, 26), fill=(0, 0, 0, 90))
@@ -2965,6 +2965,22 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
         for sx in (-32, 32):
             d.ellipse(B(fw + sx - 22 + sway, -512, fw + sx + 22 + sway, -468), fill=(226, 232, 255, 46))
             d.ellipse(B(fw + sx - 11 + sway, -501, fw + sx + 11 + sway, -479), fill=(232, 236, 255, glow) if not blink else dk)
+        if action in ("laugh", "kichern"):                                          # kichert in der Finsternis: fahles, breites Grinsen, die Schultern zucken
+            jig = math.sin(t * 15) * 4
+            d.chord(B(fw - 46 + sway, -476 + jig, fw + 46 + sway, -416 + jig), 8, 172, fill=(232, 236, 255, 225))
+            for zx in (-22, 0, 22):
+                d.line([P(fw + zx + sway, -446 + jig), P(fw + zx + sway, -418 + jig)], fill=dk, width=max(2, int(4 * k)))
+        elif action in ("grab", "reach"):                                          # greift nach vorn: langer dunkler Arm, fahle kalte Hand mit gespreizten Fingern
+            ext = min(1.0, _pop(t, 0.25, 0.35))
+            hx_, hy_ = fw + 120 + 100 * ext, -360 + 44 * ext
+            for col_, wd in (((84, 90, 128), 46), (dk, 32)):
+                d.line([P(fw + 60, -400), P(fw + 60 + (hx_ - fw - 60) * 0.55, hy_ - 40), P(hx_, hy_)], fill=col_, width=max(2, int(wd * k)), joint="curve")
+            d.ellipse(B(hx_ - 56, hy_ - 56, hx_ + 56, hy_ + 56), fill=(170, 220, 255, 70))
+            d.ellipse(B(hx_ - 30, hy_ - 27, hx_ + 24, hy_ + 27), fill=(214, 234, 250))
+            for n_f, ang in enumerate((-52, -22, 6, 34)):
+                fx2 = hx_ + math.cos(math.radians(ang)) * 56
+                fy2 = hy_ + math.sin(math.radians(ang)) * 56
+                d.line([P(hx_ + 6, hy_), P(fx2, fy2)], fill=(214, 234, 250), width=max(2, int(13 * k)))
     elif kind in ("alien", "außerirdischer"):
         col = (120, 206, 120)
         for lx in (-38, 18):
@@ -6055,3 +6071,192 @@ PROPS["stopbutton"] = p_stopbutton
 PROP_ALIASES.update({"halteknopf": "stopbutton", "halteknöpfe": "stopbutton", "haltetaste": "stopbutton", "stoppknopf": "stopbutton", "stopknopf": "stopbutton", "stopptaste": "stopbutton",
                      "haltewunschtaste": "stopbutton", "haltewunsch": "stopbutton", "busknopf": "stopbutton", "haltestange": "stopbutton", "stop button": "stopbutton"})
 SIZES["stopbutton"] = (2.3, 1240)
+
+
+# ------------------------------------------------------------------ Spukhaus (Prüfung 4.12.2026, Video 289 „Vier unheimliche Regeln für das verlassene Nachbarhaus“)
+# Das „verlassene Haus“ war ein freundliches helles Einfamilienhaus mit grünen Büschen, davor Passanten; im Flur lauerte nichts, die Wände hatten keine Augen,
+# die Kerze brannte weiter, Schritte und die eiskalte Hand gab es nicht. Diese Zeichnungen setzt nur die Regie (`stage._spook_house`).
+def p_spukhaus(d, x, t, s=1.0):
+    """Verlassenes Haus bei Nacht: hoch, schief, dunkel; Bretter vor den Fenstern, im Giebelfenster zwei fahle Augen, die Tür steht einen Spalt offen,
+    kahler Baum, schiefer Zaun, Fledermäuse. Kein Vorbild aus Film oder Spiel."""
+    g = GROUND - 30
+    wall, wall_d, roof, wood = (86, 80, 112), (62, 58, 86), (44, 40, 62), (70, 54, 50)
+    d.ellipse((x - 430, g - 34, x + 430, g + 40), fill=(0, 0, 0, 90))
+    tx = x + 440                                                                                    # kahler Baum rechts hinter dem Zaun
+    d.line([(tx, g), (tx + 14, g - 250), (tx - 10, g - 420)], fill=INK, width=30, joint="curve")
+    for (ax_, ay_), (bx_, by_) in (((tx + 12, g - 240), (tx + 110, g - 350)), ((tx + 4, g - 330), (tx - 96, g - 440)), ((tx - 10, g - 410), (tx + 60, g - 520)),
+                                   ((tx + 70, g - 306), (tx + 96, g - 420)), ((tx - 56, g - 396), (tx - 70, g - 500))):
+        d.line((ax_, ay_, bx_, by_), fill=INK, width=14)
+    sk = 16                                                                                         # das Haus neigt sich leicht nach rechts
+    body = [(x - 250, g), (x - 250 + sk, g - 520), (x + 250 + sk, g - 520), (x + 250, g)]
+    d.polygon(body, fill=wall, outline=INK, width=O)
+    d.polygon([(x + 90, g), (x + 90 + sk, g - 514), (x + 244 + sk, g - 514), (x + 244, g - 4)], fill=wall_d)             # Schattenseite
+    for i in range(1, 7):                                                                           # Bretterfugen
+        yy = g - i * 74
+        d.line((x - 244 + sk * i / 7, yy, x + 244 + sk * i / 7, yy), fill=wall_d, width=5)
+    tw_ = [(x + 60 + sk, g - 520), (x + 70 + sk, g - 760), (x + 230 + sk, g - 760), (x + 240 + sk, g - 520)]             # Turm
+    d.polygon(tw_, fill=wall, outline=INK, width=O)
+    d.polygon([(x + 160 + sk, g - 520), (x + 164 + sk, g - 754), (x + 226 + sk, g - 754), (x + 234 + sk, g - 520)], fill=wall_d)
+    d.polygon([(x + 40 + sk, g - 750), (x + 152 + sk, g - 960), (x + 262 + sk, g - 750)], fill=roof, outline=INK, width=O)  # Turmdach
+    d.line((x + 152 + sk, g - 960, x + 152 + sk, g - 1010), fill=INK, width=8)
+    d.polygon([(x + 152 + sk, g - 1010), (x + 196 + sk, g - 996), (x + 152 + sk, g - 982)], fill=(120, 40, 46), outline=INK, width=4)
+    d.polygon([(x - 300 + sk, g - 510), (x - 90 + sk, g - 740), (x + 120 + sk, g - 510)], fill=roof, outline=INK, width=O)  # Giebeldach
+    d.polygon([(x - 262 + sk, g - 520), (x - 90 + sk, g - 706), (x - 60 + sk, g - 676), (x - 190 + sk, g - 520)], fill=(64, 58, 88))
+    for hx_, hy_ in ((x - 150, g - 590), (x - 30, g - 600)):                                         # Löcher im Dach
+        d.polygon([(hx_, hy_), (hx_ + 44, hy_ - 14), (hx_ + 56, hy_ + 26), (hx_ + 10, hy_ + 34)], fill=(14, 12, 22))
+    gx_, gy_ = x + 152 + sk, g - 650                                                                 # Turmfenster: fahles Licht, zwei Augen
+    d.ellipse((gx_ - 110, gy_ - 110, gx_ + 110, gy_ + 110), fill=(190, 230, 150, 34))
+    d.rounded_rectangle((gx_ - 52, gy_ - 70, gx_ + 52, gy_ + 70), 50, fill=(170, 200, 110), outline=INK, width=O)
+    d.rounded_rectangle((gx_ - 40, gy_ - 56, gx_ + 40, gy_ + 62), 38, fill=(206, 228, 130))
+    d.line((gx_, gy_ - 70, gx_, gy_ + 70), fill=INK, width=6)
+    look = math.sin(t * 1.1) * 7
+    blink = (t % 3.4) > 3.2
+    d.ellipse((gx_ - 44, gy_ - 34, gx_ + 44, gy_ + 62), fill=(16, 14, 24))                           # Umriss einer Gestalt im Fenster
+    d.ellipse((gx_ - 32, gy_ - 60, gx_ + 32, gy_ + 0), fill=(16, 14, 24))
+    if not blink:
+        for ex in (-14, 14):
+            d.ellipse((gx_ + ex - 8 + look, gy_ - 38, gx_ + ex + 8 + look, gy_ - 22), fill=(250, 250, 220))
+    for wx_, wy_ in ((x - 190, g - 430), (x - 40, g - 430), (x - 190, g - 230)):                     # vernagelte Fenster
+        wx_ += sk * (g - wy_) / 520
+        d.rounded_rectangle((wx_, wy_, wx_ + 104, wy_ + 130), 6, fill=(18, 16, 28), outline=INK, width=O)
+        d.polygon([(wx_ - 14, wy_ + 20), (wx_ + 118, wy_ + 56), (wx_ + 114, wy_ + 84), (wx_ - 18, wy_ + 48)], fill=wood, outline=INK, width=5)
+        d.polygon([(wx_ - 12, wy_ + 104), (wx_ + 116, wy_ + 66), (wx_ + 120, wy_ + 94), (wx_ - 8, wy_ + 130)], fill=_dk(wood, 0.2), outline=INK, width=5)
+    dx_ = x + 10                                                                                     # Tür steht einen Spalt offen: dahinter schwarz
+    d.rounded_rectangle((dx_ - 14, g - 250, dx_ + 150, g), 8, fill=(40, 30, 30), outline=INK, width=O)
+    d.rectangle((dx_, g - 236, dx_ + 136, g - 4), fill=(8, 6, 12))
+    sw = 96 + math.sin(t * 0.9) * 10                                                                 # das Türblatt bewegt sich im Wind
+    d.polygon([(dx_, g - 236), (dx_ + sw, g - 222), (dx_ + sw, g - 12), (dx_, g - 4)], fill=(96, 62, 50), outline=INK, width=6)
+    d.ellipse((dx_ + sw - 26, g - 130, dx_ + sw - 10, g - 114), fill=(200, 170, 90), outline=INK, width=3)
+    d.polygon([(dx_ - 40, g), (dx_ + 176, g), (dx_ + 196, g + 26), (dx_ - 60, g + 26)], fill=(70, 66, 80), outline=INK, width=5)   # Stufe
+    for i in range(7):                                                                               # schiefer Lattenzaun rechts
+        fx_ = x + 290 + i * 44
+        tilt = (-10, 6, -4, 14, -8, 3, 10)[i]
+        if i == 3:
+            continue                                                                                 # eine Latte fehlt
+        d.polygon([(fx_, g + 30), (fx_ + tilt, g - 96), (fx_ + 15 + tilt, g - 122), (fx_ + 30 + tilt, g - 96), (fx_ + 30, g + 30)], fill=(92, 84, 92), outline=INK, width=5)
+    d.line((x + 280, g - 40, x + 600, g - 52), fill=INK, width=8)
+    for n_, (bx_, by_, ph) in enumerate(((x - 250, g - 880, 0.0), (x - 60, g - 950, 1.3), (x + 330, g - 820, 2.4))):   # Fledermäuse
+        bx_ += math.sin(t * 0.8 + ph) * 46
+        by_ += math.cos(t * 1.3 + ph) * 22
+        fl = math.sin(t * 11 + ph) * 16
+        d.polygon([(bx_ - 44, by_ - fl), (bx_ - 20, by_ + 6), (bx_, by_ - 6), (bx_ + 20, by_ + 6), (bx_ + 44, by_ - fl), (bx_ + 22, by_ + 16), (bx_, by_ + 10), (bx_ - 22, by_ + 16)], fill=(14, 12, 22))
+
+
+_WALL_EYES = ((-470, -640, 46, 0.0), (-250, -700, 58, 0.35), (-20, -660, 44, 0.2), (230, -710, 60, 0.5), (450, -630, 48, 0.1),
+              (-440, -330, 54, 0.45), (-270, -150, 40, 0.65), (300, -180, 42, 0.3), (455, -360, 56, 0.55), (-110, -820, 36, 0.75), (120, -830, 38, 0.6))
+
+
+def p_wall_eyes(d, x, t, s=1.0):
+    """„Die Wände hören mit“: in der Wand öffnen sich nacheinander fahle Augen und sehen zur Mitte; sie blinzeln versetzt."""
+    for n_, (dx_, dy_, r, at) in enumerate(_WALL_EYES):
+        k = min(1.0, _pop(t, at, 0.3))
+        if k <= 0:
+            continue
+        cx_, cy_ = x + dx_, GROUND + dy_
+        lid = k * (0.12 if ((t + n_ * 0.61) % 2.9) > 2.74 else 1.0)
+        h = r * 0.62 * lid
+        d.ellipse((cx_ - r - 16, cy_ - r * 0.62 - 16, cx_ + r + 16, cy_ + r * 0.62 + 16), fill=(230, 220, 140, 26))    # Schimmer
+        d.ellipse((cx_ - r - 7, cy_ - h - 7, cx_ + r + 7, cy_ + h + 7), fill=(12, 10, 18))
+        d.ellipse((cx_ - r, cy_ - h, cx_ + r, cy_ + h), fill=(236, 226, 150))
+        if lid > 0.5:
+            px_ = cx_ + max(-r * 0.42, min(r * 0.42, (x - cx_) * 0.07)) + math.sin(t * 1.7 + n_) * r * 0.1
+            py_ = cy_ + r * 0.12
+            pr = r * 0.4
+            d.ellipse((px_ - pr, py_ - pr, px_ + pr, py_ + pr), fill=(150, 40, 36))
+            d.ellipse((px_ - pr * 0.5, py_ - pr * 0.5, px_ + pr * 0.5, py_ + pr * 0.5), fill=(10, 8, 12))
+            d.ellipse((px_ - pr * 0.5, py_ - pr * 0.7, px_ - pr * 0.1, py_ - pr * 0.3), fill=(255, 255, 240))
+            d.arc((cx_ - r - 7, cy_ - h - 20, cx_ + r + 7, cy_ + h + 6), 200, 340, fill=(12, 10, 18), width=7)        # schweres Lid
+
+
+def p_footprints(d, x, t, s=1.0):
+    """„Kalte Schritte hinter dir“: fahle, eisig schimmernde Fußabdrücke erscheinen einer nach dem anderen auf dem Boden und kommen von links auf x zu;
+    die Spur läuft unter der Untertitel-Zeile, die letzten Abdrücke glimmen am hellsten."""
+    n = 7
+    step = 2.6
+    ph = (t % (step + 1.2)) / step
+    for i in range(n):
+        at = i / n
+        if ph < at:
+            continue
+        age = ph - at
+        a = int(max(120, 250 - age * 110))
+        fx_ = x - 700 + i * 104
+        fy_ = GROUND + 120 + (30 if i % 2 else -30) - i * 3
+        w_, h_ = 62, 27
+        col = (224, 244, 255, a)
+        d.ellipse((fx_ - w_ - 18, fy_ - h_ - 14, fx_ + w_ + 18, fy_ + h_ + 14), fill=(170, 220, 255, a // 5))        # kalter Schimmer
+        d.rounded_rectangle((fx_ - w_ * 0.25, fy_ - h_, fx_ + w_, fy_ + h_), int(h_), fill=col)                    # Sohle (Spitze zeigt nach rechts)
+        d.rounded_rectangle((fx_ - w_, fy_ - h_ * 0.82, fx_ - w_ * 0.42, fy_ + h_ * 0.82), int(h_ * 0.6), fill=col)  # Absatz
+        for j in range(3):                                                                                           # Profil
+            lx_ = fx_ + w_ * (0.05 + j * 0.3)
+            d.line((lx_, fy_ - h_ * 0.6, lx_, fy_ + h_ * 0.6), fill=(120, 170, 210, a), width=5)
+
+
+def p_candle_out(d, x, t, s=1.0):
+    """„Ein Windstoß bläst die Kerze aus“: die Flamme legt sich im Wind zur Seite, erlischt nach gut einer Sekunde, vom Docht steigt Rauch auf."""
+    d.rectangle((x - 130, GROUND - 390, x + 130, GROUND + 14), fill=(0, 0, 0, 1))                                          # feste Größe für die Großaufnahme
+    out_at = 1.1
+    lit = t < out_at
+    if lit:
+        for rr_, al in ((122, 46), (84, 70)):
+            d.ellipse((x - rr_, GROUND - 212 - rr_, x + rr_, GROUND - 212 + rr_), fill=(255, 190, 70, int(al * (1 - t / out_at * 0.6))))
+    d.ellipse((x - 70, GROUND - 16, x + 70, GROUND + 14), fill=(196, 150, 90), outline=INK, width=O)                  # Teller
+    _r(d, (x - 30, GROUND - 150, x + 30, GROUND - 4), (240, 232, 214), 8)
+    d.polygon([(x - 28, GROUND - 146), (x - 12, GROUND - 146), (x - 16, GROUND - 96), (x - 28, GROUND - 110)], fill=(250, 246, 236))   # Wachsnase
+    d.line((x, GROUND - 150, x + 3, GROUND - 174), fill=INK, width=6)
+    for i in range(3):                                                                                               # Windstoß von links
+        ph = (t * 1.5 + i * 0.33) % 1.0
+        wy_ = GROUND - 300 + i * 46
+        wx_ = x - 150 + ph * 260
+        d.arc((wx_ - 70, wy_ - 20, wx_ + 30, wy_ + 20), 200, 350, fill=(220, 232, 255, int(200 * (1 - abs(ph - 0.5) * 2))), width=7)
+    if lit:
+        bend = min(1.0, t / out_at) * 70 + math.sin(t * 16) * 8
+        sz = 1.0 - 0.55 * (t / out_at) ** 2
+        tip = (x + 3 + bend, GROUND - 174 - 120 * sz)
+        d.polygon([(x - 20 * sz, GROUND - 180), tip, (x + 26 * sz, GROUND - 184), (x + 3, GROUND - 166)], fill=(250, 170, 50), outline=INK, width=4)
+        d.polygon([(x - 8 * sz, GROUND - 182), (x + 3 + bend * 0.6, GROUND - 174 - 50 * sz), (x + 12 * sz, GROUND - 184)], fill=(255, 232, 140))
+    else:
+        d.ellipse((x - 3, GROUND - 182, x + 9, GROUND - 170), fill=(230, 90, 50))                                     # Docht glimmt nach
+        for i in range(4):                                                                                           # Rauchfaden
+            ph = ((t - out_at) * 0.5 + i * 0.25) % 1.0
+            sx_ = x + 6 + math.sin(ph * 5 + i) * 26 + ph * 40
+            sy_ = GROUND - 190 - ph * 190
+            rr_ = 10 + ph * 20
+            d.ellipse((sx_ - rr_, sy_ - rr_, sx_ + rr_, sy_ + rr_), fill=(206, 206, 220, int(150 * (1 - ph))))
+
+
+def ghost_tint(im):
+    """Figur als Teil des Hauses (stage `_ghost`): fahl, bläulich und halb durchsichtig – man sieht die Wand durch sie hindurch."""
+    a = im.getchannel("A").point(lambda v: int(v * 0.5))
+    pale = Image.new("RGB", im.size, (176, 206, 236))
+    out = Image.blend(im.convert("RGB"), pale, 0.55).convert("RGBA")
+    out.putalpha(a)
+    return out
+
+
+PROPS.update({"spukhaus": p_spukhaus, "wall_eyes": p_wall_eyes, "footprints": p_footprints, "candle_out": p_candle_out})
+SPOOK_FLAT = ("spukhaus", "wall_eyes", "footprints")                           # stehen an ihrer Stelle im Bild, ohne Größen-Umrechnung
+FLOOR_FLAT = FLOOR_FLAT + SPOOK_FLAT
+
+
+def p_door_old(d, x, t, s=1.0):
+    """Alte, dunkle Tür mit eiserner Klinke (Spukhaus, „Greifen nach der eisernen Türklinke“): geschlossen, Eisenbänder, die Klinke groß und kalt –
+    kein Licht fällt unter ihr durch (die gewöhnliche Tür leuchtete im dunklen Flur wie eine offene)."""
+    wood, wood_d, iron = (78, 58, 56), (56, 42, 44), (150, 158, 172)
+    _r(d, (x - 130, GROUND - 500, x + 130, GROUND), (44, 34, 38), 6)
+    _r(d, (x - 110, GROUND - 480, x + 110, GROUND), wood, 4, 5)
+    for px_ in (-56, 0, 56):                                                                        # Bretterfugen
+        d.line((x + px_, GROUND - 474, x + px_, GROUND - 6), fill=wood_d, width=5)
+    for by_ in (-400, -90):                                                                         # Eisenbänder mit Nieten
+        d.rounded_rectangle((x - 110, GROUND + by_, x + 60, GROUND + by_ + 26), 8, fill=(96, 100, 114), outline=INK, width=4)
+        for nx_ in (-90, -30, 30):
+            d.ellipse((x + nx_ - 6, GROUND + by_ + 7, x + nx_ + 6, GROUND + by_ + 19), fill=iron)
+    jit = math.sin(t * 30) * 2                                                                      # die Klinke bebt unter der zitternden Hand
+    d.rounded_rectangle((x + 52, GROUND - 290, x + 96, GROUND - 190), 10, fill=(96, 100, 114), outline=INK, width=5)   # Schild
+    d.ellipse((x + 66, GROUND - 222, x + 82, GROUND - 204), fill=(20, 18, 24))                       # Schlüsselloch
+    d.rounded_rectangle((x - 6, GROUND - 270 + jit, x + 84, GROUND - 244 + jit), 12, fill=iron, outline=INK, width=5)   # Klinke
+    d.ellipse((x - 2, GROUND - 266 + jit, x + 14, GROUND - 258 + jit), fill=(214, 220, 232))
+
+
+PROPS["door_old"] = p_door_old
+SIZES["door_old"] = SIZES["door"]

@@ -1525,6 +1525,60 @@ def main():
         assert not stage.ice_human(W, "Was passiert, wenn die Ostsee zufriert?") and not stage.ice_human(V, "Der Waldfrosch friert im Eis ein"), "Meer und Frosch sind kein Mensch im Gletscher"
         g_ = stage.graphics.clean({"type": "radio", "kicker": "BERGWACHT", "text": "EINSATZ AM GLETSCHER"})
         assert frame({"shot": "graphic", "graphic": g_, "place": "mountain"}, cast, 1.0).getbbox()
+    def _spuk289():                                              # Video 289 „Vier unheimliche Regeln für das verlassene Nachbarhaus“: freundliches Haus mit Passanten, im Flur lauerte nichts, Kerze brannte weiter, Schnee im Flur
+        A = lambda act="talk", **kw: {"id": "du", "action": act, "emotion": "scared", "emote": "", "pos": "center", "speaks": True, **kw}      # noqa: E731
+        H = lambda text, **kw: {"text": text, "place": "hallway", "time": "night", "mood": "scary", **kw}                                    # noqa: E731
+        V = [{"text": "Das verlassene Haus am Ende der Straße birgt vier tödliche Geheimnisse.", "place": "street", "time": "night", "props": ["house"], "actors": [A()], "mood": "scary",
+              "backdrop": {"sky": "night", "ground": "road", "elements": ["houses"]}, "overlay": {"type": "card", "text": "VIER REGELN"}},
+             H("Wer nachts die Tür öffnet, bricht die erste und wichtigste Regel.", props=["door"], actors=[A("point")], overlay={"type": "note", "title": "REGEL #1", "text": "Tür geschlossen lassen"}),
+             H("Du denkst, Licht schützt dich? Falsch, denn im Dunkeln lauert etwas auf den Schein.", props=["flashlight"], shot="event", weather="dark"),
+             H("Die Wände hören mit und plappern jedes Wort sofort nach.", props=["house"], shot="event"),
+             H("Viertens darfst du niemals vor Sonnenaufgang nach hinten schauen.", actors=[A("look_around", emote="?")], overlay={"type": "note", "title": "REGEL #4", "text": "Nicht umdrehen"}),
+             H("Egal wie nah die kalten Schritte hinter dir im Flur klingen.", actors=[A("cower")], shot="event"),
+             H("Wird Teil des Hauses und zieht niemals wieder aus.", props=["house"], actors=[A("freeze")], shot="event"),
+             H("Dunkle Schatten bewegen sich plötzlich in jeder Ecke.", shot="event"),
+             H("Ein kalter Windstoß bläst die Kerze sofort aus.", props=["candle"], shot="insert", mood="tense"),
+             H("Außer den Gestalten, die jetzt laut in der Finsternis kichern.", shot="event", weather="dark"),
+             H("Deine Hand zittert beim Greifen nach der eisernen Türklinke.", props=["door"], actors=[A("tremble")], shot="close"),
+             H("Plötzlich packt dich eine eiskalte Hand von hinten.", actors=[A("shocked")], weather="cold"),
+             H("Und jetzt hörst du leise Schritte hinter dir im Flur.", shot="event")]
+        topic = "Vier unheimliche Regeln für das Überleben im verlassenen Nachbarhaus, die du nachts niemals brechen darfst Vier unheimliche Regeln für das verlassene Nachbarhaus"
+        assert stage.spook_house(V, topic), "Spukhaus erkannt"
+        stage.direct(V, [(i * 3.8, i * 3.8 + 3.8) for i in range(len(V))], topic, "grusel")
+        pk = lambda n_: [stage._pkey(q) for q in V[n_].get("props") or []]                                                                   # noqa: E731
+        kinds = lambda n_: [str(a.get("kind") or "") for a in V[n_].get("actors") or []]                                                     # noqa: E731
+        assert pk(0) == ["spukhaus"] and not V[0].get("crowd") and V[0].get("_no_insert"), ("das verlassene Haus ist ein Spukhaus, ohne Passanten, ohne Schnitt auf ein Häuschen", V[0])
+        assert kinds(2) == ["", "shade"] and V[2]["actors"][0].get("hold") == "flashlight", ("im Dunkeln lauert die Gestalt, die Figur hält die Lampe", V[2]["actors"])
+        assert pk(3) == ["wall_eyes"], ("die Wände haben Augen – kein Haus im Flur", pk(3))
+        assert kinds(4) == ["shade", ""] and V[4]["actors"][0]["pos"] < V[4]["actors"][1]["pos"], ("hinter der Figur steht die Gestalt", V[4]["actors"])
+        assert pk(5) == ["footprints"] and V[5]["actors"][0]["pos"] > 700, ("Schritte hinter dir: Fußabdrücke kommen von links", V[5])
+        assert V[6]["actors"][0].get("_ghost") is True and pk(6) == [], ("Teil des Hauses: fahl und durchsichtig, kein Haus im Flur", V[6])
+        assert kinds(7).count("shade") == 2, ("Schatten in jeder Ecke", kinds(7))
+        assert pk(8) == ["candle_out"] and V[8]["shot"] == "insert" and V[8]["mood"] == "scary", ("die Kerze erlischt vor dunklem Grund", V[8])
+        assert kinds(9).count("shade") == 2 and all(a.get("action") == "laugh" for a in V[9]["actors"] if a.get("kind")), ("Gestalten kichern", V[9]["actors"])
+        assert pk(10) == ["door_old"] and V[10]["actors"][0]["action"] == "point" and V[10]["shot"] == "" and not V[10].get("_door_open"), ("die Hand greift nach der Klinke der geschlossenen Tür", V[10])
+        assert "shade" in kinds(11) and next(a for a in V[11]["actors"] if a.get("kind"))["action"] == "grab" and not V[11].get("weather"), ("eiskalte Hand von hinten – kein Schnee im Flur", V[11])
+        assert pk(12) == ["footprints"] and "shade" in kinds(12), ("Schluss: Schritte und Gestalt hinter der Figur", V[12])
+        assert kinds(1) == [""] and pk(1) == ["door"], ("Sätze ohne Spuk bleiben, wie sie sind", V[1])
+        cast = {"du": {"shirt": "schwarz", "hair": "kurz", "gender": "m"}}
+        for sc_ in V:
+            for t_ in (0.3, 1.6):
+                assert frame(sc_, cast, t_).getbbox()
+        a_ = frame(V[8], cast, 0.4).convert("RGB")
+        b_ = frame(V[8], cast, 2.0).convert("RGB")
+        fl = lambda im: sum(1 for px in im.resize((108, 192)).getdata() if px[0] > 220 and 120 < px[1] < 200 and px[2] < 110)                # noqa: E731
+        assert fl(a_) > 0 and fl(b_) == 0, ("die Flamme brennt erst und ist dann aus", fl(a_), fl(b_))
+        for act_ in ("idle", "laugh", "grab"):
+            for f_ in (1, -1):
+                im_ = extras.creature("shade", 1.0, f_, 0.0, "", 1.0, act_)[0]
+                bb_ = im_.getbbox()
+                assert bb_ and bb_[0] > 0 and bb_[2] < im_.width, ("Schattengestalt ganz auf der Zeichenfläche", act_, f_, bb_)
+        W = [{"text": "Das alte Haus meiner Oma ist gemütlich.", "place": "livingroom", "time": "day", "actors": [A()]}, {"text": "Im Flur hängen Bilder.", "place": "hallway", "time": "day"},
+             {"text": "Schatten spenden die Bäume im Garten.", "place": "park", "time": "day"}]
+        assert not stage.spook_house(W, "Besuch bei Oma"), "ein gewöhnliches Haus ist kein Spukhaus"
+        stage.direct(W, [(i * 3.0, i * 3.0 + 3.0) for i in range(3)], "Besuch bei Oma", "comedy")
+        assert not any(str(a.get("kind") or "") == "shade" for sc_ in W for a in sc_.get("actors") or [] if isinstance(a, dict)), "keine Schattengestalt bei Oma"
+    check("Prüfung 4.12. (Video 289): Spukhaus – verlassenes Haus, Gestalten, Augen in der Wand, Schritte, Kerze erlischt, Hand von hinten", _spuk289)
     check("Prüfung 3.12. (Video 287): Mensch im Gletscher – Figur im Eisblock, Stiefel im Eis, Wanderer als Finder", _eis287)
     check("Prüfung 3.12. (Video 284): Duell mit zwei Figuren, Euro ohne Europakarte, kein Regen im Büro", _duell284)
     check("Prüfung 3.12. (Video 282): Bus ohne Glasscheibe, Motor, Stuhl; Salami in der Hand des Mannes", _bus282)

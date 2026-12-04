@@ -208,6 +208,8 @@ def sanitize(sc):
                     c[k_g] = True
             if a.get("_iced") in ("block", "melt"):
                 c["_iced"] = a["_iced"]                    # im Eis eingefroren, von der Regie gesetzt (stage._ice_human)
+            if a.get("_ghost") is True:
+                c["_ghost"] = True                         # Teil des Hauses geworden, von der Regie gesetzt (stage._spook_house)
             if a.get("_doze") is True:
                 c["_doze"] = True                          # im Sitzen eingeschlafen, von der Regie gesetzt (stage._ride_story)
             if a.get("_awake") is True:
@@ -362,7 +364,7 @@ def _prepare(scene, cast):
                        "hold": extras.held_key(a.get("hold")),
                        "action": action, "emotion": str(a.get("emotion") or "").lower(), "emote": a.get("emote") or "", "giant": bool(scene.get("giant")), "small": bool(scene.get("_beside_bed") or a.get("small")), "hero": bool(a.get("hero")), "ksz": float(a["_ksz"]) if isinstance(a.get("_ksz"), (int, float)) and not isinstance(a.get("_ksz"), bool) and 0.2 <= a["_ksz"] <= 4.0 else 0.0, "say": str(a.get("say") or "") if isinstance(a.get("say"), str) else "",
                        "headshot": bool(a.get("_headshot")), "down": bool(a.get("_down")), "grow": bool(a.get("_grow")), "ground": bool(a.get("_ground")),   # Riesentiere (stage._giant_story): liegt auf dem Rücken / wächst im Bild / Flieger steht am Boden
-                       "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "doze": bool(a.get("_doze")), "iced": str(a.get("_iced") or "") if not kind else "", "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind, "incar": float(a["_incar"]) if isinstance(a.get("_incar"), (int, float)) and not kind else None,
+                       "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "doze": bool(a.get("_doze")), "iced": str(a.get("_iced") or "") if not kind else "", "ghost": bool(a.get("_ghost")) and not kind, "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind, "incar": float(a["_incar"]) if isinstance(a.get("_incar"), (int, float)) and not kind else None,
                        "teeth": TEETH_COLORS.get(str(a.get("teeth") or "").lower())})
     for i, a in enumerate(actors):     # zwei Figuren nie auf derselben Stelle
         for b in actors[:i]:
@@ -961,7 +963,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                     lo, hi = 30 + fx, W - 30 - (im.width - fx)
                     if bb_g:                               # Riesentier: nach dem sichtbaren Umriss begrenzen – die Zeichenfläche ist breiter als das Bild, das Tier stünde sonst immer in der Mitte auf dem Menschen
                         lo, hi = 10 + fx - bb_g[0], W - 10 - (bb_g[2] - fx)
-                    if a["kind"] == "brain" and im.getbbox():           # das Gehirn nach seinem sichtbaren Umriss begrenzen (die Zeichenfläche ist viel breiter): so kann es rechts neben dem Bett stehen
+                    if a["kind"] in ("brain", "shade") and im.getbbox():           # das Gehirn nach seinem sichtbaren Umriss begrenzen (die Zeichenfläche ist viel breiter): so kann es rechts neben dem Bett stehen
                         bb_ = im.getbbox()
                         lo, hi = 30 + fx - bb_[0], W - 30 - (bb_[2] - fx)
                     x = (lo + hi) / 2 if lo > hi else min(max(x, lo), hi)
@@ -1079,6 +1081,8 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 s_i = scale * a["look"].size
                 extras.draw_ice_block(frame, x, gy, s_i, t, "back", a["iced"] == "melt")
                 im = extras.ice_tint(im)
+            if a.get("ghost"):                                # Teil des Hauses geworden: fahl und halb durchsichtig
+                im = extras.ghost_tint(im)
             frame.paste(im, (int(x - fx), int(gy - fy)), im)
             if a.get("iced"):
                 extras.draw_ice_block(frame, x, gy, s_i, t, "front", a["iced"] == "melt")
@@ -2941,7 +2945,108 @@ def direct(scenes, times, topic="", style="", look=""):
     _cellar_story(scenes, topic, main_id)
     _candy_spill(scenes)
     _ride_story(scenes, main_id, topic)
+    _spook_house(scenes, topic, main_id)
     _never_empty(scenes, main_id)
+    return scenes
+
+
+# Spukhaus (Prüfung 4.12.2026, Video 289 „Vier unheimliche Regeln für das verlassene Nachbarhaus“): Das verlassene Haus war ein freundliches Einfamilienhaus
+# mit Passanten davor, danach schnitt das Bild auf ein Häuschen vor blauem Grund. Im Flur zeigte das Video 60 Sekunden lang fast nur die Figur allein: bei
+# „im Dunkeln lauert etwas“, „Schatten bewegen sich in jeder Ecke“ und „Gestalten kichern“ war nichts zu sehen, die Wände hatten keine Augen, bei „nach
+# hinten schauen“ und „Schritte hinter dir“ war hinter der Figur nichts, die Kerze brannte vor orangem Grund weiter, bei „Türklinke“ stand die Tür offen,
+# und zur „eiskalten Hand von hinten“ fielen Eiskristalle im Flur. Geht das Video um ein verlassenes Haus oder Spukhaus, setzt diese Regie je Satz das Bild.
+SPOOK_TOPIC_RE = (r"verlassen\w* (?:\w+ ){0,2}(?:\w*haus|villa|hütte|anwesen|gemäuer|hotel|schloss)\b|\bspuk(?:haus|villa|schloss)|\bgeister(?:haus|villa|schloss)|"
+                  r"\bgruselhaus|\bhorrorhaus|\bspukt\b")
+SPOOK_HOUSE_RE = r"(?:verlassen\w*|unheimlich\w*|alte[nrs]?|düster\w*) (?:\w+ ){0,2}\w*haus\b|\bspuk(?:haus|villa)|\bgeister(?:haus|villa)|\bgruselhaus"
+SPOOK_INDOOR = ("hallway", "basement", "attic", "livingroom", "bedroom", "kitchen", "bathroom", "diningroom", "room")
+SPOOK_GRAB_RE = r"\bhand\b[^.!?]{0,40}(?:von hinten|schulter|nacken|pack|greif)|(?:pack|greif|berühr)\w*\b[^.!?]{0,50}\bhand\b|pack\w* dich\b[^.!?]{0,40}von hinten"
+SPOOK_BACK_RE = r"nach hinten (?:\w+ ){0,2}(?:schau|seh|sieh|blick|guck)|\bumdreh|dreh\w* dich\b[^.!?]{0,20}\bum\b|(?:schau|blick|sieh)\w*\b[^.!?]{0,20}\bhinter dich|steht\b[^.!?]{0,30}hinter dir"
+SPOOK_STEPS_RE = r"\bschritte?n?\b|\bfußstapfen|\btapsen"
+SPOOK_LURK_RE = r"\blauer\w*|\bschatten\b|\bgestalt(?:en)?\b|\bwesen\b|\betwas\b[^.!?]{0,30}(?:im dunkeln|in der dunkelheit|in der finsternis)|beobachte\w*\b[^.!?]{0,20}\bdich"
+SPOOK_WALL_RE = r"\bwände\b[^.!?]{0,60}(?:hör|lausch|seh|beobacht|starr|flüster|plapper|augen|ohren|atme)|augen\b[^.!?]{0,20}\b(?:in|an) den wänden|\btapete\b[^.!?]{0,40}augen"
+SPOOK_PART_RE = r"teil des hauses|teil dieses hauses|für immer (?:hier|im haus|dort)|zieh\w*\b[^.!?]{0,20}nie(?:mals)? (?:wieder|mehr) aus|nie(?:mals)? wieder (?:raus|hinaus|heraus)|bleib\w* für immer"
+SPOOK_CANDLE_RE = r"kerze\w*\b[^.!?]{0,40}(?:\baus\b|erlisch|verlösch|erlosch)|(?:bläst|pustet|weht|lösch)\w*\b[^.!?]{0,40}kerze"
+SPOOK_HANDLE_RE = r"türklinke|\bklinke\b|türgriff|türknauf"
+
+
+def spook_house(scenes, topic=""):
+    low_t = str(topic or "").lower()
+    texts = " ".join(str(sc.get("text") or "").lower() for sc in scenes if isinstance(sc, dict))
+    if not re.search(SPOOK_TOPIC_RE, low_t + " " + texts):
+        return False
+    return sum(1 for sc in scenes if isinstance(sc, dict) and not isinstance(backdrop(sc), dict) and places.resolve(backdrop(sc)) in SPOOK_INDOOR
+               and str(sc.get("time") or "").lower() in ("night", "nacht", "")) >= 3
+
+
+def _spook_house(scenes, topic="", main_id="du"):
+    if not spook_house(scenes, topic):
+        return scenes
+    shade = lambda pos, facing, act="idle", n=0: {"id": f"_schatten{n or ''}", "kind": "shade", "pos": pos, "action": act, "emotion": "", "emote": "", "say": "", "hold": "",   # noqa: E731
+                                                  "speaks": False, "facing": facing}
+    run = 0
+    for i, sc in enumerate(scenes):
+        if not isinstance(sc, dict) or str(sc.get("shot") or "") in ("graphic", "mirror"):
+            continue
+        low = str(sc.get("text") or "").lower()
+        bd = backdrop(sc)
+        rp = "custom" if isinstance(bd, dict) else places.resolve(bd)
+        indoor = rp in SPOOK_INDOOR
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        me = next((dict(a) for a in acts if not a.get("kind") and str(a.get("id") or "") == main_id), None) or {"id": main_id, "speaks": False}
+        me.pop("to", None)
+        ov = sc.get("overlay") if isinstance(sc.get("overlay"), dict) else None
+        tall = bool(ov) and str(ov.get("type") or "") in TALL_OV
+        fix = dict(crowd="", float="", weather="", _no_cut=True, _no_punch=True, _no_insert=True)
+        if not indoor:
+            if re.search(SPOOK_HOUSE_RE, low) or any(_pkey(q) == "house" for q in (sc.get("props") or [])):
+                me.update(action="shocked" if i == 0 else "look_around", emotion="scared", emote="!" if i == 0 else "", say="", hold="", pos=140, facing="right", _ksz=0.7)
+                sc.update(fix, actors=[me], props=[{"type": "spukhaus", "pos": 560}], shot="", place="park", time="night", mood="scary",
+                          backdrop={"sky": "night", "ground": "soil", "elements": []}, cam_move="push")
+            continue
+        if isinstance(sc.get("props"), list):             # im Flur steht kein Haus, und drinnen fallen keine Eiskristalle („eiskalte Hand“)
+            sc["props"] = [q for q in sc["props"] if _pkey(q) not in ("house", "spukhaus")]
+        if str(sc.get("weather") or "") in ("cold", "snow", "rain", "wind", "storm"):
+            sc["weather"] = ""
+        if str(sc.get("time") or "").lower() not in ("day", "tag"):
+            sc["time"] = "night"
+        if re.search(SPOOK_CANDLE_RE, low):               # die Kerze erlischt wirklich – groß im Bild vor dunklem Grund
+            sc.update(fix, actors=[], props=[{"type": "candle_out"}], shot="insert", mood="scary", overlay=ov)
+            sc["_no_insert"] = False
+            continue
+        if re.search(SPOOK_HANDLE_RE, low):             # die Hand greift nach der Klinke: geschlossene Tür, die Figur steht davor und streckt den Arm aus
+            me.update(action="point", emotion="scared", emote="", say="", hold="", pos=545, facing="right")
+            sc.update(fix, actors=[me], props=[{"type": "door_old", "pos": 760}], shot="", cam_move="push")
+            sc.pop("_door_open", None)
+        elif re.search(SPOOK_GRAB_RE, low):                 # die Hand kommt von hinten: Schattengestalt dicht hinter der Figur, der Arm greift nach der Schulter
+            me.update(action="shocked", emotion="shocked", emote="!", say="", hold="", pos=660, facing="right", speaks=False)   # die Gestalt wird nach der Figur gezeichnet: die Hand liegt auf der Schulter
+            sc.update(fix, actors=[me, shade(420, "right", "grab")], props=[], shot="", mood="scary", cam_move="push")
+        elif re.search(SPOOK_WALL_RE, low):               # die Wände hören mit: überall in der Wand öffnen sich Augen
+            me.update(action="cower", emotion="scared", emote="", say="", hold="", pos="center", facing="right")
+            sc.update(fix, actors=[me], props=[{"type": "wall_eyes", "pos": 540}], shot="", mood="scary", cam_move="pull")
+        elif re.search(SPOOK_PART_RE, low):               # wird Teil des Hauses: die Figur steht fahl und durchsichtig im Flur
+            me.update(action="idle", emotion="sad", emote="", say="", hold="", pos="center", facing="right", _ghost=True, speaks=False)
+            sc.update(fix, actors=[me], props=[], shot="" if tall else "close", mood="scary", cam_move="pull")
+        elif re.search(SPOOK_STEPS_RE, low) and re.search(r"hinter (?:dir|mir|ihm|ihr)|näher|folg|komm", low):   # Schritte hinter dir: Fußabdrücke erscheinen auf dem Boden und kommen näher
+            last = i == len(scenes) - 1
+            me.update(action="freeze" if last else "cower", emotion="scared", emote="!" if last else "", say="", hold="", pos=820, facing="right")
+            sc.update(fix, actors=([shade(30, "right")] if last else []) + [me], props=[{"type": "footprints", "pos": 760}], shot="", mood="scary", cam_move="push" if last else "pan_r")
+        elif re.search(SPOOK_BACK_RE, low):               # nicht umdrehen: genau hinter der Figur steht die Gestalt
+            me.update(action="freeze", emotion="scared", emote="", say="", hold="", pos=660, facing="right")
+            sc.update(fix, actors=[shade(290, "right"), me], props=[], shot="", cam_move="push")
+        elif re.search(SPOOK_LURK_RE, low) and not denied(SPOOK_LURK_RE, low):
+            if re.search(r"kicher|lach|grins", low):      # Gestalten kichern in der Finsternis: sie stehen grinsend im Flur, die Figur duckt sich dazwischen
+                me.update(action="cower", emotion="scared", emote="", say="", hold="", pos="center", facing="right")
+                sc.update(fix, actors=[shade(90, "right", "laugh", 1), shade(990, "left", "laugh", 2), me], props=[], shot="", mood="scary", cam_move="pull")
+            elif re.search(r"\becken?\b|überall|ringsum|um dich", low):   # Schatten in jeder Ecke: links und rechts am Bildrand, die Figur schaut sich um
+                me.update(action="look_around", emotion="scared", emote="!", say="", hold="", pos="center", facing="right")
+                sc.update(fix, actors=[shade(0, "right", "idle", 1), shade(1080, "left", "idle", 2), me], props=[], shot="", mood="scary", cam_move="pan_l")
+            else:                                         # im Dunkeln lauert etwas: die Figur links mit der Lampe, rechts im Dunkeln wartet die Gestalt
+                lamp = bool(re.search(r"licht|schein|lampe|leucht", low))
+                me.update(action="hold" if lamp else "freeze", emotion="scared", emote="", say="", hold="flashlight" if lamp else "", pos=230, facing="right")
+                sc.update(fix, actors=[me, shade(970, "left")], props=[], shot="", mood="scary", cam_move="push")
+        else:
+            continue
+        run += 1
     return scenes
 
 

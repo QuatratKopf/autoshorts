@@ -1428,3 +1428,26 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   Halteknopf gedrückt“ zeigt den Knopf trotzdem blinkend. Die Haltestelle ist ein Bibliotheks-Gegenstand, kein Ort – „an der Haltestelle“ spielt auf der Straße mit dem
   Wartehäuschen im Bild, wartende Fahrgäste sitzen nicht auf der Bank. Popcorn steht im Kino auf einem Tischchen; eine Figur, die Popcorn isst, gibt es nicht.
   Hinweis: Das Drehbuch des Plans vom 3.12., 18 Uhr nennt eine Streaming-Plattform beim Namen – gezeichnet wurde nichts davon.
+
+## Prüfung 4.12.2026, 13-Uhr-Termin (Video 289 „Vier unheimliche Regeln für das verlassene Nachbarhaus“, Kategorie `grusel`)
+- Auslöser: Das „verlassene Haus“ war das freundliche helle Einfamilienhaus mit grünen Büschen, davor besorgte Passanten, dann ein Schnitt auf ein Häuschen
+  vor blauem Grund. Danach 60 Sekunden fast nur die Figur allein im Flur: bei „im Dunkeln lauert etwas“, „Schatten bewegen sich in jeder Ecke“ und „Gestalten
+  kichern“ war nichts zu sehen, die Wände hatten keine Augen, bei „nach hinten schauen“ und „Schritte hinter dir“ war hinter der Figur nichts, die Kerze
+  brannte vor orangem Grund weiter, bei „Türklinke“ leuchtete die Tür wie offen, zur „eiskalten Hand von hinten“ fielen Eiskristalle im Flur.
+- Regie `stage._spook_house` (am Ende von `direct`, vor `_never_empty`; erkannt von `spook_house`: verlassenes Haus/Spukhaus/Geisterhaus in Thema oder Sätzen
+  und mindestens drei Innen-Szenen bei Nacht). Je Satz:
+  - draußen „verlassenes/altes Haus“ → Requisite `spukhaus` allein auf dunklem Grund, die Figur klein davor, keine Passanten, kein Einschub;
+  - „lauert etwas / Schatten / Gestalten“ → Wesen `shade`: mit Lampe links die Figur, rechts im Dunkeln die Gestalt; „in jeder Ecke“ zwei am Bildrand;
+    „kichern/lachen/grinsen“ zwei grinsende Gestalten (`action` „laugh“);
+  - „Die Wände hören mit“ → `wall_eyes` (Augen öffnen sich in der Wand); „nach hinten schauen / umdrehen“ → Gestalt dicht hinter der Figur;
+  - „Schritte hinter dir“ → `footprints` (fahle Abdrücke kommen von links, unter der Untertitel-Zeile), im letzten Satz zusätzlich die Gestalt;
+  - „Teil des Hauses / zieht nie wieder aus“ → Figur fahl und halb durchsichtig (`_ghost`, `extras.ghost_tint`);
+  - „Kerze … aus“ → `candle_out` groß vor dunklem Grund (Flamme legt sich, erlischt nach 1,1 s, Rauch);
+  - „Türklinke“ → `door_old` (dunkle Tür mit Eisenklinke), die Figur streckt den Arm danach aus;
+  - „Hand … von hinten / packt dich“ → `shade` mit `action` „grab“ (Arm und fahle Hand auf der Figur), kein Kälte-Wetter drinnen.
+  Im Flur steht nie ein Haus als Requisite; Wetter (Kälte, Schnee) entfällt in allen Innen-Szenen des Spukhauses.
+- `_frame`: die Schattengestalt wird nach ihrem sichtbaren Umriss am Bildrand begrenzt (wie das Gehirn) – vorher rückte die breite Zeichenfläche sie in die Bildmitte.
+- Die neuen Requisiten setzt nur die Regie (`extras.SPOOK_FLAT`, ohne Größen-Umrechnung). Kein Vorbild aus Film oder Spiel.
+- Selbsttest: `_spuk289`.
+- Noch offen: Flüstern hat keine eigene Geste (die Figur redet), die Kerzen-Großaufnahme steht vor blauem Verlauf statt im Flur, Geräusche (Schritte, Kichern)
+  gibt es nicht als eigenen Klang. Das Drehbuch endet ohne Frage; die Frage steht nur in der Beschreibung.
