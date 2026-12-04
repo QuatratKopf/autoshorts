@@ -11875,5 +11875,45 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Bei der Prüfung verworfen: Prüfung: Hausschuh auf dem Tisch, Untertitel über Sauger und Katze"
+ },
+ {
+  "id": 297,
+  "category": "comedy",
+  "topic": "Ich habe einen Roboter-Staubsauger mit 'AI-Persönlichkeit' gekauft – und jetzt führt er Krieg gegen mein Haustier",
+  "status": "rendered",
+  "created": 1796412185.3399577,
+  "title": "KI-Staubsauger führt Krieg gegen Katze",
+  "description": "Mein neuer KI-Staubsauger hat ein Revierproblem mit Kater Felix.\nStaubsauger oder Haustier: Wer gewinnt bei dir?",
+  "hashtags": [
+   "#shorts",
+   "#ki",
+   "#haushalt",
+   "#katze",
+   "#comedy",
+   "#lustig",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "roboterstaubsauger",
+   "ki staubsauger",
+   "katze gegen staubsauger",
+   "haushalt ki",
+   "tech comedy",
+   "alltag eskaliert",
+   "roboter haut ab"
+  ],
+  "thumb_text": "KI SAUGER ESKALIERT",
+  "missing": null,
+  "cover_ms": 78915,
+  "duration": 78.8,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
