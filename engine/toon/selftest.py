@@ -28,7 +28,7 @@ def frame(scene, cast=None, t=1.3):
     opt = {"crowd": scene.get("crowd"), "mood": str(scene.get("mood") or "").lower(), "spec": places.spec_of(bd),
            "sky": places.sky_mask(bd, night, bool(scene.get("dark_city"))), "no_traffic": bool(scene.get("no_traffic")),
            "win": scene.get("_win"), "count": scene.get("_count"), "neon": scene.get("look") == "neon", "blocks": bool(scene.get("_blocks")),
-           "float": str(scene.get("float") or ""), "aloft": bool(scene.get("aloft")), "low": bool(scene.get("low"))}
+           "float": str(scene.get("float") or ""), "aloft": bool(scene.get("aloft")), "low": bool(scene.get("low")), "wall_cal": bool(scene.get("_wall_cal"))}
     shot = str(scene.get("shot") or "")
     if shot == "graphic" and graphics.clean(scene.get("graphic")):
         return graphics.frame(graphics.clean(scene["graphic"]), t, 3.0, opt["mood"])
@@ -4227,6 +4227,42 @@ def main():
         assert not stage.giant_story([], "Der Riesenkonzern und seine Zentrale")                     # „riesig“ ohne Tiere: keine Riesentier-Regie
     check("Riesentiere (Video 267): Tier überragt den Menschen in jeder Außen-Szene, wächst/liegt/steht am Boden nach dem Satz, Rudel ohne Menschen, kein Mond, kein Tier im Zimmer", _giant267)
     check("Motivation (Video 266): Karton-Träger bleibt im Bild, „Arme hoch“ hebt beide Arme", _speech266)
+
+    def _speech293():                                            # Prüfung 4.12.2026, Video 293 („Du hast Angst vor deinem Potenzial“): Bildplan in der dritten Person
+        def T(text, see, place, action="talk", **kw):
+            act = {"id": "du", "action": action, "emotion": kw.pop("emotion", ""), "emote": "none", "speaks": True, "pos": kw.pop("pos", "center"), "hold": kw.pop("hold", "")}
+            return {"text": text, "see": see, "place": place, "time": kw.pop("time", "day"), "actors": [act], **kw}
+        raw = [T("Du hast keine Angst vor dem Scheitern, sondern vor deinem eigenen Potenzial.", "Ein junger Mann liegt nachts im dunklen Bett und starrt hypnotisiert aufs Handy.", "zimmer", "idle", time="night", shot="close", hold="phone", props=[{"type": "phone"}]),
+               T("Du scrollst bis drei Uhr nachts, weil Stille dich nervös macht.", "Das Handy-Display flackert mit endlosen Social-Media-Meldungen.", "zimmer", "think", time="night", pos=750, props=[{"type": "phone"}]),
+               T("Nicht morgen. Nicht nächste Woche. Dein Leben passiert exakt jetzt.", "Der Mann sitzt verzweifelt am Schreibtisch vor geschlossenen Büchern.", "buero", "think", emotion="angry", props=[{"type": "computer"}]),
+               T("Denn wenn du alles gibst, gibt es keine Ausreden mehr.", "Ein riesiger Schatten der Figur wirft sich über eine Hauswand.", "flur", "idle", time="night", emotion="worried"),
+               T("Dein Kopf schützt dich vor der Arbeit, die dich verändern würde.", "Das Gehirn als rosa Figur schlägt verzweifelt Alarm.", "buero", "cower", emotion="scared", props=[{"type": "computer"}]),
+               T("Die meisten Ausreden entstehen durch einfaches Zögern.", "Zwei Balken steigen gegeneinander auf einer Grafik.", "zimmer", "point", pos=330),
+               T("Disziplin bedeutet einfach nur, deinem zukünftigen Ich zu vertrauen.", "Der Mann tippt fokussiert am Laptop und ignoriert das Handy.", "buero", "think", emotion="happy", hold="phone", props=[{"type": "computer"}, {"type": "phone"}])]
+        sc = stage.direct(raw, [(i * 4, i * 4 + 4) for i in range(len(raw))], "Du hast keine Angst vor dem Scheitern Du hast Angst vor deinem Potenzial", "motivation")
+        a0 = sc[0]["actors"][0]
+        assert places.resolve(stage.backdrop(sc[0])) == "bedroom" and a0["action"] == "sleep" and a0.get("_awake") and sc[0].get("shot") != "close", sc[0]   # liegt wach im Bett am Handy
+        a1 = sc[1]["actors"][0]
+        assert places.resolve(stage.backdrop(sc[1])) == "bedroom" and sc[1].get("shot") == "close" and a1.get("hold") == "phone" and a1["pos"] == "center", sc[1]   # scrollt weiter: Gesicht groß, nicht am Bildrand
+        assert sc[2]["actors"][0]["action"] == "sit", sc[2]["actors"]                                # „Der Mann sitzt am Schreibtisch“
+        a3 = sc[3]["actors"][0]
+        assert a3.get("_wallshadow") and a3["action"] == "idle", a3
+        _, _, _, ac3, _, _ = stage._prepare(dict(sc[3]), {"du": {}})
+        assert ac3[0].get("wallshadow"), ac3[0]
+        im = frame(dict(sc[3]), {"du": {}}, 2.0).convert("L")
+        a3b = dict(a3); a3b.pop("_wallshadow")
+        im0 = frame(dict(sc[3], actors=[a3b]), {"du": {}}, 2.0).convert("L")
+        from PIL import ImageChops as _IC2
+        box = _IC2.difference(im, im0).point(lambda v: 255 if v > 14 else 0).getbbox()
+        assert box and box[3] - box[1] > 700 and box[0] > 300, ("kein riesiger Schatten an der Wand", box)   # deutlich größer als die Figur, rechts hinter ihr
+        assert [a.get("kind") or "" for a in sc[4]["actors"]] == ["", "brain"], sc[4]["actors"]       # „Dein Kopf schützt dich“ + Gehirn im Bildplan
+        assert sc[5]["actors"][0]["action"] != "point", sc[5]["actors"]                              # zeigt nicht ins Leere
+        a6 = sc[6]["actors"][0]
+        assert a6["action"] == "sit" and not a6.get("hold"), a6                                      # tippt am Laptop, ignoriert das Handy
+        assert not any(stage._pkey(q) == "phone" for q in sc[6].get("props") or []), sc[6].get("props")
+        _, _, _, ac6, _, _ = stage._prepare(dict(sc[6]), {"du": {}})
+        assert not ac6[0]["hold"], ac6[0]
+    check("Motivation (Video 293): Bildplan in der dritten Person – im Bett, am Schreibtisch, Schatten an der Wand, Gehirn, Handy ignoriert", _speech293)
     check("Motivation (Video 264): Bildplan-Satz bestimmt Sitzen/Handy/Karton, Gehirn als Figur statt leerem Labor, Wanduhr an der Wand, Figur läuft nicht ins Ding", _speech264)
     raw_plan = [{"text": f"Satz {i}.", "see": "Du stehst da.", "place": "bad", "actors": [{"id": "du", "action": "talk", "speaks": True}]} for i in range(9)]
     check("Motivation (Video 237): Spiegel-Blick hell am Morgen, wach im Bett statt Armbanduhr, Schreibtisch nicht unter Wasser, Redewendung ohne Ding, „see“ allein ist kein Bildplan", _speech237)

@@ -1462,3 +1462,24 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
 - Selbsttest: `_spuk289`.
 - Noch offen: Flüstern hat keine eigene Geste (die Figur redet), die Kerzen-Großaufnahme steht vor blauem Verlauf statt im Flur, Geräusche (Schritte, Kichern)
   gibt es nicht als eigenen Klang. Das Drehbuch endet ohne Frage; die Frage steht nur in der Beschreibung.
+
+## Prüfung 4.12.2026, 18-Uhr-Termin (Video 293 „Du hast Angst vor deinem Potenzial! Die Wahrheit“, Kategorie `motivation`)
+- Auslöser: Der Bildplan der Text-KI stand in der dritten Person („Ein junger Mann liegt nachts im dunklen Bett und starrt aufs Handy“, „Der Mann sitzt
+  verzweifelt am Schreibtisch“, „tippt fokussiert am Laptop und ignoriert das Handy“) – die Regeln aus `_speech_see` suchten „du/Figur“. Ergebnis: 66 Sekunden
+  fast nur dieselbe stehende Figur im Wohnzimmer; im Bett lag niemand, am Schreibtisch saß niemand, zu „ignoriert das Handy“ hielt die Figur das Handy hoch,
+  der „riesige Schatten an der Wand“ und das Gehirn fehlten, der Kalender stand daumennagelgroß auf einem Tisch, der Stift balancierte auf der Spitze, zu
+  „Ausreden entstehen durch Zögern“ zeigte die Figur ins Leere, im zweiten Bild war das Handy am Bildrand abgeschnitten.
+- `stage._speech_see` (nur Rubrik `motivation`):
+  - `SPEECH_WHO`: „Mann/Frau/Junge/Mädchen/Typ/Person/er/sie“ zählen wie „du“ (`SPEECH_SIT_RE`); „tippt/arbeitet … am Laptop/Computer“ im Büro → `sit` (`SPEECH_DESK_RE`).
+  - `SPEECH_BED_RE` im Bildplan-Satz + Handy, Ort Wohn-/Schlafzimmer → Schlafzimmer, Figur liegt wach im Bett am Handy (`_awake`, Einstellung weit – die
+    Nahaufnahme trifft im Bett den Kopf nicht). Scrollt der Satz danach nachts weiter: dasselbe Schlafzimmer, Gesicht groß im Handy-Licht, Figur in der Mitte.
+  - `SPEECH_NOPHONE_RE` („ignoriert das Handy“, „Handy liegt weg“): kein Handy in der Hand und keins als Requisite (die Figur griff sonst danach).
+  - `SPEECH_SHADOW_RE` („riesiger Schatten … Wand“): Figur klein links (`pos` 330), `_wallshadow` → `stage._wall_shadow` zeichnet ihren eigenen Umriss
+    zweieinhalbfach (`WALL_SHADOW_F`) dunkel an die Wand, höchstens einmal je Video, nur drinnen.
+  - Gehirn als Figur auch, wenn der Satz nur „Kopf“ sagt; schlägt es laut Bildplan Alarm, springt es erschrocken.
+  - `point` ohne Requisite und ohne Zeige-Wort im Satz → `talk`; „Schreib …“ + Stift als Requisite → Stift in der Hand.
+  - Nennt der Bildplan-Satz den Kalender, hängt er groß an der Wand (`_wall_cal` → `_wall_clock(…, 250)`).
+- Selbsttest: `_speech293`.
+- Noch offen: „Kalenderblatt wird abgerissen“ und „hakt vier grüne Tage ab“ zeigen nur den Wandkalender (kein Abreißen, keine Haken); „hebt eine Hantel“ hält
+  sie vor dem Bauch; für Liegestütz und Schreiben am Tisch gibt es keine Haltung; am Schreibtisch sitzt die Figur auf einem Hocker vor dem Tisch. Grafiken
+  des Bildplans (Sperrbildschirm, Fragezeichen, Balken, Zähler) entfallen in Motivationsreden weiterhin (das große Wort läge darauf).

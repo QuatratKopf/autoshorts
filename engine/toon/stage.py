@@ -210,6 +210,8 @@ def sanitize(sc):
                 c["_iced"] = a["_iced"]                    # im Eis eingefroren, von der Regie gesetzt (stage._ice_human)
             if a.get("_ghost") is True:
                 c["_ghost"] = True                         # Teil des Hauses geworden, von der Regie gesetzt (stage._spook_house)
+            if a.get("_wallshadow") is True:
+                c["_wallshadow"] = True                    # riesiger Schatten an der Wand, von der Regie gesetzt (stage._speech_see)
             if a.get("_doze") is True:
                 c["_doze"] = True                          # im Sitzen eingeschlafen, von der Regie gesetzt (stage._ride_story)
             if a.get("_awake") is True:
@@ -364,7 +366,7 @@ def _prepare(scene, cast):
                        "hold": extras.held_key(a.get("hold")),
                        "action": action, "emotion": str(a.get("emotion") or "").lower(), "emote": a.get("emote") or "", "giant": bool(scene.get("giant")), "small": bool(scene.get("_beside_bed") or a.get("small")), "hero": bool(a.get("hero")), "ksz": float(a["_ksz"]) if isinstance(a.get("_ksz"), (int, float)) and not isinstance(a.get("_ksz"), bool) and 0.2 <= a["_ksz"] <= 4.0 else 0.0, "say": str(a.get("say") or "") if isinstance(a.get("say"), str) else "",
                        "headshot": bool(a.get("_headshot")), "down": bool(a.get("_down")), "grow": bool(a.get("_grow")), "ground": bool(a.get("_ground")),   # Riesentiere (stage._giant_story): liegt auf dem Rücken / wächst im Bild / Flieger steht am Boden
-                       "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "doze": bool(a.get("_doze")), "iced": str(a.get("_iced") or "") if not kind else "", "ghost": bool(a.get("_ghost")) and not kind, "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind, "incar": float(a["_incar"]) if isinstance(a.get("_incar"), (int, float)) and not kind else None,
+                       "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "doze": bool(a.get("_doze")), "iced": str(a.get("_iced") or "") if not kind else "", "ghost": bool(a.get("_ghost")) and not kind, "wallshadow": bool(a.get("_wallshadow")) and not kind, "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind, "incar": float(a["_incar"]) if isinstance(a.get("_incar"), (int, float)) and not kind else None,
                        "teeth": TEETH_COLORS.get(str(a.get("teeth") or "").lower())})
     for i, a in enumerate(actors):     # zwei Figuren nie auf derselben Stelle
         for b in actors[:i]:
@@ -660,6 +662,21 @@ def _wall_clock(frame, kind, x, t, size=180):
     frame.paste(cut, (x - cut.width // 2, WALL_CLOCK_Y - cut.height // 2), cut)
 
 
+WALL_SHADOW_F = 2.5                                       # der Schatten an der Wand ist zweieinhalbmal so groß wie die Figur
+
+
+def _wall_shadow(frame, im, x, fx, gy, fy, t=0.0):
+    """Riesiger Schatten der Figur an der Wand hinter ihr (stage `_wallshadow`): ihr eigener Umriss, vergrößert, dunkel und halb durchsichtig,
+    seitlich versetzt, die Füße auf Höhe der Figur – er wächst in der ersten halben Sekunde hoch."""
+    grow = 0.55 + 0.45 * min(1.0, max(0.0, t) / 0.5)
+    f = WALL_SHADOW_F * grow
+    al = im.getchannel("A").resize((max(1, int(im.width * f)), max(1, int(im.height * f))), Image.BILINEAR).point(lambda v: int(v * 0.62))
+    sh = Image.new("RGBA", al.size, (14, 10, 22, 0))
+    sh.putalpha(al)
+    side = 1 if x <= W / 2 else -1                        # zur freien Bildseite hin
+    frame.paste(sh, (int(x - fx * f + side * 250), int(gy - fy * f - 22)), sh)
+
+
 INK = (22, 22, 26)
 _lights = {}
 
@@ -879,6 +896,9 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
             if indoor and place in WALL_CLOCK_ROOMS and extras.PROP_ALIASES.get(kind, kind) == "clock" and extras.prop_fit(kind):
                 _wall_clock(frame, kind, x, t)               # eine Wanduhr hängt an der Wand – sie lag im Wohnzimmer auf dem Boden (Prüfung 1.12.2026, Video 264)
                 continue
+            if indoor and place in WALL_CLOCK_ROOMS and opt.get("wall_cal") and re.search(r"kalender|calendar", str(kind)) and extras.prop_fit(kind):
+                _wall_clock(frame, kind, x, t, 250)          # ein Kalender hängt groß an der Wand – er stand daumennagelgroß auf einem Tisch (Prüfung 4.12.2026, Video 293)
+                continue
             _prop_many(frame, kind, x, t, big, (opt.get("count") or {}).get(extras.PROP_ALIASES.get(kind, kind), 1), indoor and place != "underwater",
                        grow=max(0.02, extras._pop(t, 0.06 + 0.12 * pi, 0.32)) if opt.get("pop_in", True) else 1.0)
     if opt.get("crowd"):
@@ -1083,6 +1103,8 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 im = extras.ice_tint(im)
             if a.get("ghost"):                                # Teil des Hauses geworden: fahl und halb durchsichtig
                 im = extras.ghost_tint(im)
+            if a.get("wallshadow") and not pose.lying:        # „Ein riesiger Schatten der Figur wirft sich über die Wand“ (Prüfung 4.12.2026, Video 293)
+                _wall_shadow(frame, im, x, fx, gy, fy, t)
             frame.paste(im, (int(x - fx), int(gy - fy)), im)
             if a.get("iced"):
                 extras.draw_ice_block(frame, x, gy, s_i, t, "front", a["iced"] == "melt")
@@ -4174,7 +4196,12 @@ def _speech_places(scenes, style=""):
 # `see`, was zu sehen sein soll („sitzt am Schreibtisch und starrt aufs Handy“, „sitzt auf dem Sofa“, „Das Gehirn leuchtet auf“, „räumst dein Zimmer
 # auf“) – im Bild stand überall dieselbe Figur mitten im Raum, das „Gehirn“ war ein leeres Labor, und zu „formt dein neues Ich aus purem Stahl“ sah
 # sie besorgt aus.
-SPEECH_SIT_RE = r"\b(?:du|figur|hauptfigur)\b.{0,40}\bsitz\w*\b"
+SPEECH_WHO = r"(?:du|figur|hauptfigur|mann|frau|junge|mädchen|typ|person|teenager|er|sie)"   # der Bildplan der Text-KI schreibt „Der Mann sitzt …“ statt „Du sitzt …“ (Video 293)
+SPEECH_SIT_RE = r"\b" + SPEECH_WHO + r"\b.{0,40}\bsitz\w*\b"
+SPEECH_DESK_RE = r"\b(?:tipp|arbeit|schreib|lern)\w*\b.{0,40}\b(?:laptop|computer|rechner|tastatur|schreibtisch)\b"
+SPEECH_NOPHONE_RE = r"ignorier\w*\b.{0,30}\b(?:handy|smartphone)|(?:handy|smartphone)\b.{0,40}\b(?:ignorier|liegt\b.{0,20}\b(?:weg|umgedreht|daneben)|beiseite|weggelegt|bleibt (?:aus|liegen))"
+SPEECH_BED_RE = r"\blieg\w*\b.{0,40}\bim (?:\w+ )?bett\b|\bim (?:\w+ )?bett\b.{0,30}\blieg"
+SPEECH_SHADOW_RE = r"(?:riesig|gewaltig|groß|lang|mächtig)\w*\s+(?:\w+\s+)?schatten\b.{0,60}\b(?:wand|hauswand|mauer)|schatten\b.{0,40}\b(?:der|seiner|ihrer|deiner) (?:figur|selbst)?.{0,40}\b(?:wand|hauswand|mauer)"
 SPEECH_UP_RE = r"aufsteh|stehst\b.{0,30}\bauf\b|steh auf|spring\w* auf|erheb"
 SPEECH_PHONE_RE = r"(?:starr|schau|blick|guck|scroll|tipp|wisch)\w*\b.{0,40}\b(?:handy|smartphone|bildschirm)|(?:handy|smartphone)\b.{0,30}\b(?:starr|scroll|tipp|wisch)"
 SPEECH_BRAIN_RE = r"\bgehirn\b|\bhirn\b"
@@ -4188,12 +4215,14 @@ def _speech_see(scenes, style="", main_id="du"):
     als Figur neben ihr auf statt als leeres Labor, und starke Sätze sehen nicht besorgt aus."""
     if str(style or "").lower() != "motivation":
         return scenes
-    n_brain, last_brain, prev_room = 0, -9, None
+    n_brain, last_brain, prev_room, bed_i, n_shadow = 0, -9, None, -9, 0
     for i, sc in enumerate(scenes):
         if not isinstance(sc, dict):
             continue
         shot = str(sc.get("shot") or "")
         low, see = str(sc.get("text") or "").lower(), str(sc.get("see") or "").lower()
+        if re.search(r"kalender", see) and any(re.search(r"kalender|calendar", _pkey(q)) for q in (sc.get("props") or [])):
+            sc["_wall_cal"] = True                         # „Ein Kalenderblatt wird abgerissen“: der Kalender hängt groß an der Wand (Video 293)
         acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
         hum = [a for a in acts if not a.get("kind")]
         bd = backdrop(sc)
@@ -4204,7 +4233,48 @@ def _speech_see(scenes, style="", main_id="du"):
             continue
         me = hum[0]
         act = str(me.get("action") or "idle").lower()
-        if re.search(SPEECH_BRAIN_RE, see) and re.search(SPEECH_BRAIN_RE + r"|im kopf|verstand|gedanke|funke", low) and len(acts) == 1 \
+        # Prüfung 4.12.2026, Video 293 („Du hast Angst vor deinem Potenzial“): Der Bildplan stand in der dritten Person („Ein junger Mann liegt
+        # nachts im dunklen Bett und starrt aufs Handy“, „Der Mann sitzt am Schreibtisch“, „tippt am Laptop und ignoriert das Handy“, „Ein riesiger
+        # Schatten der Figur wirft sich über eine Hauswand“) – im Bild stand überall dieselbe Figur mitten im Wohnzimmer, hielt das Handy hoch, das
+        # sie ignorieren sollte, zeigte ins Leere, und den Schatten gab es nicht.
+        night = str(sc.get("time") or "") == "night"
+        room = pl in ("livingroom", "bedroom")
+        if len(acts) == 1 and room and shot in ("", "wide", "close") and act in ("", "idle", "talk", "walk", "sit", "think", "look_around", "shocked") \
+                and re.search(SPEECH_BED_RE, see) and re.search(r"handy|smartphone|scroll|bildschirm|wach", see + " " + low) \
+                and not re.search(r"schläf|eingeschlafen|aufsteh|stehst auf|steh auf", low + " " + see):
+            sc["place"], sc["backdrop"], sc["shot"], sc["_no_cut"] = "bedroom", None, "", True     # liegt wach im Bett am Handy (die Nahaufnahme träfe im Bett nicht den Kopf)
+            sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q) not in ("phone", "handy", "smartphone")]
+            me.update(action="sleep", pos="center", _awake=True, emote="none", emotion="", hold="")
+            if re.search(r"nachts|\bnacht\b|dunk", see):
+                sc["time"] = "night"
+            me.pop("to", None)
+            bed_i, prev_room = i, "bedroom"
+            continue
+        if i == bed_i + 1 and night and room and len(acts) == 1 and re.search(r"scroll|handy|smartphone|bildschirm", low + " " + see) \
+                and shot in ("", "wide", "close") and act in ("", "idle", "talk", "walk", "think", "look_around"):
+            sc["place"], sc["backdrop"], sc["shot"] = "bedroom", None, "close"                       # der Satz danach scrollt weiter: dasselbe Schlafzimmer, das Gesicht im Handy-Licht groß
+            sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q) not in ("phone", "handy", "smartphone")]
+            me.update(action="idle", pos="center", hold="phone")
+            me.pop("to", None)
+            prev_room = "bedroom"
+            continue
+        if re.search(SPEECH_SHADOW_RE, see) and len(acts) == 1 and n_shadow < 1 and pl not in places.OUTDOOR + SPEECH_FAR and pl:
+            sc["shot"], sc["_no_cut"], sc["_no_insert"] = "", True, True                              # riesiger Schatten an der Wand: Figur klein links, Schatten rechts hinter ihr
+            me.update(action="idle", pos=330, facing="right", hold="", _wallshadow=True)
+            me.pop("to", None)
+            n_shadow += 1
+            if pl not in ("plain", "lab"):
+                prev_room = sc.get("place")
+            continue
+        if act == "point" and len(acts) == 1 and not (sc.get("props") or []) and not str(me.get("hold") or "") \
+                and not re.search(r"\bzeig|\bdort\b|\bda drüben|\bschau\b|\bsieh\b|\bguck", low):
+            me["action"] = act = "talk"                    # zeigte mit ausgestrecktem Arm ins Leere (die Grafik, auf die er zeigen sollte, gibt es in der Rede nicht)
+        if re.search(r"schreib|notier", low) and re.search(r"schreib|schrieb|notiz|notier", see) and act in ("", "idle", "talk", "point", "think") \
+                and not str(me.get("hold") or "") and any(_pkey(q).endswith("stift") for q in (sc.get("props") or [])):
+            me.update(action="talk", hold="stift")         # „Schreib nur eine Zeile“: der Stift ist in der Hand – er stand auf der Spitze auf dem Tisch
+            act = "talk"
+            sc["props"] = [q for q in sc["props"] if not _pkey(q).endswith("stift")]
+        if re.search(SPEECH_BRAIN_RE, see) and re.search(SPEECH_BRAIN_RE + r"|im kopf|\bkopf\b|verstand|gedanke|funke", low) and len(acts) == 1 \
                 and n_brain < 2 and i - last_brain > 1:
             if pl == "lab" and not re.search(r"labor|forsch|experiment|studie|wissenschaft", low) and prev_room:
                 sc["place"], sc["backdrop"] = prev_room, None   # „Das Gehirn leuchtet auf“ spielte fünf Sekunden in einem leeren Labor
@@ -4212,7 +4282,8 @@ def _speech_see(scenes, style="", main_id="du"):
             me.update(action="think" if act in ("", "idle", "walk", "talk", "look_around") else act, pos=250)
             me.pop("to", None)
             spark = bool(re.search(r"funke|leuchte|idee|blitz|zünd|licht", low + " " + see))
-            sc["actors"] = acts = [me, {"id": "gehirn", "kind": "brain", "action": "jump" if spark else "talk", "emotion": "happy",
+            alarm = not spark and bool(re.search(r"alarm|panik|verzweifel|warn|schütz", see + " " + low))   # „Das Gehirn schlägt verzweifelt Alarm“
+            sc["actors"] = acts = [me, {"id": "gehirn", "kind": "brain", "action": "jump" if spark or alarm else "talk", "emotion": "scared" if alarm else "happy",
                                         "emote": "idea" if spark else "", "pos": 790, "_ksz": 0.8, "speaks": False}]
             sc["shot"], sc["_no_cut"], sc["_no_insert"] = "", True, True
             n_brain, last_brain = n_brain + 1, i
@@ -4221,8 +4292,13 @@ def _speech_see(scenes, style="", main_id="du"):
             continue
         if pl and pl not in SPEECH_FAR + ("plain", "lab"):
             prev_room = sc.get("place")
-        phone = bool(re.search(SPEECH_PHONE_RE, see)) and not re.search(r"leg\w*\b.{0,30}\bweg\b|ohne (?:dein |das )?(?:handy|smartphone)|lösch", low)
-        if re.search(SPEECH_SIT_RE, see) and not re.search(SPEECH_UP_RE, low + " " + see) and pl in ("office", "livingroom") \
+        nophone = bool(re.search(SPEECH_NOPHONE_RE, see + " " + low))
+        phone = bool(re.search(SPEECH_PHONE_RE, see)) and not nophone and not re.search(r"leg\w*\b.{0,30}\bweg\b|ohne (?:dein |das )?(?:handy|smartphone)|lösch", low)
+        if nophone and str(me.get("hold") or "").lower() in ("phone", "handy", "smartphone"):
+            me["hold"] = ""                                # „ignoriert das Handy“: dann hält er es nicht hoch
+        if nophone:                                        # … und greift auch nicht nach einem Handy, das als Requisite daneben läge
+            sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q) not in ("phone", "handy", "smartphone")]
+        if (re.search(SPEECH_SIT_RE, see) or (pl == "office" and re.search(r"\b" + SPEECH_WHO + r"\b.{0,30}" + SPEECH_DESK_RE, see))) and not re.search(SPEECH_UP_RE, low + " " + see) and pl in ("office", "livingroom") \
                 and act in ("", "idle", "talk", "think", "shocked", "look_around", "walk") and shot in ("", "wide", "close"):
             me.update(action="sit", pos=int(sum(SOFA_SEAT) / 2) if pl == "livingroom" else "center")
             me.pop("to", None)                             # „Du sitzt am Schreibtisch“ / „auf dem Sofa“: die Figur stand mitten im Raum
@@ -9514,7 +9590,7 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
     fx_opt = {"crowd": scene.get("crowd") if crowd_ok(scene) else "", "mood": mood_s, "confetti": party,   # Konfetti nur, wenn gefeiert wird – nicht in jeder fröhlichen Szene (Klinik, Büro) "spec": places.spec_of(backdrop(scene)), "sky": sky_m,
               "win": scene.get("_win"), "count": scene.get("_count"), "neon": neon_look, "float": str(scene.get("float") or ""), "blocks": bool(scene.get("_blocks")),
               "noir": str(scene.get("look") or "") == "noir",
-              "aloft": bool(scene.get("aloft")), "low": bool(scene.get("low")), "no_traffic": bool(scene.get("no_traffic") or scene.get("dark_city"))}
+              "aloft": bool(scene.get("aloft")), "low": bool(scene.get("low")), "wall_cal": bool(scene.get("_wall_cal")), "no_traffic": bool(scene.get("no_traffic") or scene.get("dark_city"))}
     gfx_cut = CHAPTER_MAX if gfx and str(gfx.get("type")) == "chapter" and dur > CHAPTER_MAX + 1.2 and actors and not hyper.handles(gfx) else 0.0   # Kapitel-Tafel („3 · TAG DREI“) über einem langen Satz: nach gut zwei Sekunden weiter mit der Figur am Ort – vorher stand die Zahl fünf Sekunden vor Schwarz (Video 219)
     if gfx_cut:
         scene["_sfx"] = scene["_sfx"] + [(round(gfx_cut, 3), "swish")]
