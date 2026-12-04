@@ -1,5 +1,5 @@
 {
- "updated": 1796390636.5476825,
+ "updated": 1796392431.1108785,
  "enough": true,
  "counted": 67,
  "total": 69,
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 6,
-   "avg_views": 1323,
+   "avg_views": 1321,
    "avg_likes": 31.5,
    "like_rate": 2.38,
-   "avg_score": 1812
+   "avg_score": 1810
   },
   {
    "slug": "motivation",
@@ -110,7 +110,7 @@
    "n": 3,
    "avg_views": 695,
    "avg_likes": 10.7,
-   "like_rate": 1.54,
+   "like_rate": 1.53,
    "avg_score": 855
   }
  ],
@@ -140,8 +140,8 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "eines",
   "scheibe",
+  "klassikers",
   "jede"
  ],
  "top": [
