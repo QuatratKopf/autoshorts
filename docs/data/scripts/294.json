@@ -1,0 +1,453 @@
+{
+ "title": "Du hast Angst vor deinem Potenzial! Die Wahrheit",
+ "scenes": [
+  {
+   "text": "Du hast keine Angst vor dem Scheitern, sondern vor deinem eigenen Potenzial.",
+   "see": "Ein junger Mann liegt nachts im dunklen Bett und starrt hypnotisiert aufs Handy.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du scrollst bis drei Uhr nachts, weil Stille dich nervös macht.",
+   "see": "Das Handy-Display flackert mit endlosen Social-Media-Meldungen.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "pos": "center",
+     "emotion": "worried",
+     "emote": "none",
+     "hold": "phone"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Nicht morgen. Nicht nächste Woche. Dein Leben passiert exakt jetzt.",
+   "see": "Der Mann sitzt verzweifelt am Schreibtisch vor geschlossenen Büchern.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    },
+    {
+     "type": "lehrbuch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "angry",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du denkst, du hast Angst vor dem Scheitern.",
+   "see": "Eine große Fragezeichen-Grafik pulsiert in knalligem Gelb.",
+   "place": "zimmer",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried",
+     "emote": "none"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Falsch. Du hast Angst vor deinem eigenen Potenzial.",
+   "see": "Der Mann steht vor einem dunklen Abgrund und schaut zurück.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Denn wenn du alles gibst, gibt es keine Ausreden mehr.",
+   "see": "Ein riesiger Schatten der Figur wirft sich über eine Hauswand.",
+   "place": "flur",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 330,
+     "_wallshadow": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Dein Kopf schützt dich vor der Arbeit, die dich verändern würde.",
+   "see": "Das Gehirn als rosa Figur schlägt verzweifelt Alarm.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 250
+    },
+    {
+     "id": "gehirn",
+     "kind": "brain",
+     "action": "jump",
+     "emotion": "scared",
+     "emote": "",
+     "pos": 790,
+     "_ksz": 0.8,
+     "speaks": false,
+     "hero": false
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Jeder Tag im Versteck kostet dich dein zweites Leben.",
+   "see": "Ein Kalenderblatt wird energisch abgerissen.",
+   "place": "zimmer",
+   "time": "day",
+   "props": [
+    {
+     "type": "kalender"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried",
+     "emote": "none"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Erfolg ist kein Zufall, sondern eine eiskalte Entscheidung.",
+   "see": "Der Mann blickt entschlossen in eine brennende Flamme.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Die meisten Ausreden entstehen durch einfaches Zögern.",
+   "see": "Zwei Balken steigen gegeneinander auf einer Grafik.",
+   "place": "zimmer",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": 330,
+     "emotion": "",
+     "emote": "none"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Mach den ersten Schritt so winzig, dass du nicht neinsagen kannst.",
+   "see": "Der Mann greift nach seinen Sportschuhen und zieht sie stramm.",
+   "place": "zimmer",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "schuh",
+     "facing": "left",
+     "say": "",
+     "pos": 800
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Schreib nur eine Zeile. Mach nur einen einzigen Liegestütz.",
+   "see": "Ein Notizbuch wird aufgeschlagen und stur ein Satz aufgeschrieben.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "lehrbuch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "stift",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Der Schwung entsteht immer erst nach der ersten Bewegung.",
+   "see": "Der Mann hebt im Fitnessstudio konzentriert eine Hantel an.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "hantel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "hantel",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Konsistenz schlägt Talent an jedem einzelnen Tag der Woche.",
+   "see": "Ein Monatskalender hakt schnell vier grüne Tage nacheinander ab.",
+   "place": "zimmer",
+   "time": "day",
+   "props": [
+    {
+     "type": "kalender"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "think",
+     "pos": 750,
+     "emotion": "happy",
+     "emote": "none"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Warte nicht auf Motivation, sie ist ein extrem schlechter Freund.",
+   "see": "Der Mann läuft zügig durch eine lange Türöffnung ins Licht.",
+   "place": "flur",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "right"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Disziplin bedeutet einfach nur, deinem zukünftigen Ich zu vertrauen.",
+   "see": "Der Mann tippt fokussiert am Laptop und ignoriert das Handy.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Sobald du anfängst, verwandelt sich deine Angst in pure Energie.",
+   "see": "Ein digitaler Zähler zählt die eigene Energie rasant nach oben.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "cheer",
+     "pos": "center",
+     "emotion": "happy",
+     "emote": "none"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Zeig der Welt endlich, wozu du wirklich fähig bist.",
+   "see": "Der Mann steht jubelnd auf dem Gipfel des Berges in der Sonne.",
+   "place": "berg",
+   "backdrop": {
+    "sky": "sunset",
+    "ground": "rock",
+    "elements": [
+     "mountains"
+    ]
+   },
+   "time": "day",
+   "weather": "wind",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Speicher dir das für die harten Tage.",
+   "see": "Ein roter Merkzettel klebt am Schreibtisch mit fettem Text.",
+   "place": "berg",
+   "backdrop": {
+    "sky": "sunset",
+    "ground": "rock",
+    "elements": [
+     "mountains"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "",
+     "pos": "center",
+     "speaks": true,
+     "emote": "none"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}

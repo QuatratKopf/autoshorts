@@ -11742,5 +11742,44 @@
   "slot": "2026-12-04 18:00",
   "review_at": 1796397397.4534905,
   "error": "Bei der Prüfung verworfen: Prüfung: Bildplan nicht umgesetzt (niemand im Bett/am Schreibtisch, Handy trotz ignorieren, kein Schatten, kein Gehirn); Neubau folgt"
+ },
+ {
+  "id": 294,
+  "category": "motivation",
+  "topic": "Du hast keine Angst vor dem Scheitern – du hast Angst vor deinem eigenen Potenzial.",
+  "status": "rendered",
+  "created": 1796399957.7374187,
+  "title": "Du hast Angst vor deinem Potenzial! Die Wahrheit",
+  "description": "Warum deine größte Angst nicht das Scheitern ist, sondern dein echter Erfolg.\nFaulheit oder Angst – was bremst dich mehr?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#mindset",
+   "#erfolg",
+   "#potenzial",
+   "#mindsetshift",
+   "#viral"
+  ],
+  "tags": [
+   "motivation deutsch",
+   "potenzial entfalten",
+   "keine lust",
+   "aufschieben stopp",
+   "mindset coach",
+   "prokrastination überwinden",
+   "erfolgreich werden"
+  ],
+  "thumb_text": "ANGST VOR ERFOLG",
+  "missing": null,
+  "cover_ms": 66435,
+  "duration": 66.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
