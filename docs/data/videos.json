@@ -11705,7 +11705,7 @@
   "id": 293,
   "category": "motivation",
   "topic": "Du hast keine Angst vor dem Scheitern – du hast Angst vor deinem eigenen Potenzial.",
-  "status": "review",
+  "status": "discarded",
   "created": 1796397061.1188703,
   "title": "Du hast Angst vor deinem Potenzial! Die Wahrheit",
   "description": "Warum deine größte Angst nicht das Scheitern ist, sondern dein echter Erfolg.\nFaulheit oder Angst – was bremst dich mehr?",
@@ -11740,6 +11740,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-04 18:00",
-  "review_at": 1796397397.4534905
+  "review_at": 1796397397.4534905,
+  "error": "Bei der Prüfung verworfen: Prüfung: Bildplan nicht umgesetzt (niemand im Bett/am Schreibtisch, Handy trotz ignorieren, kein Schatten, kein Gehirn); Neubau folgt"
  }
 ]
