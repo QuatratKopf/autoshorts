@@ -1,5 +1,5 @@
 {
- "updated": 1796388833.165859,
+ "updated": 1796390636.5476825,
  "enough": true,
  "counted": 67,
  "total": 69,
@@ -10,9 +10,9 @@
    "name": "🤪 Comedy",
    "n": 8,
    "avg_views": 1966,
-   "avg_likes": 41.9,
-   "like_rate": 2.13,
-   "avg_score": 2615
+   "avg_likes": 42.0,
+   "like_rate": 2.14,
+   "avg_score": 2617
   },
   {
    "slug": "liebe",
@@ -63,19 +63,19 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 5,
-   "avg_views": 1417,
+   "avg_views": 1450,
    "avg_likes": 30.8,
-   "like_rate": 2.17,
-   "avg_score": 1891
+   "like_rate": 2.12,
+   "avg_score": 1924
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 6,
-   "avg_views": 1321,
+   "avg_views": 1323,
    "avg_likes": 31.5,
    "like_rate": 2.38,
-   "avg_score": 1810
+   "avg_score": 1812
   },
   {
    "slug": "motivation",
@@ -110,7 +110,7 @@
    "n": 3,
    "avg_views": 695,
    "avg_likes": 10.7,
-   "like_rate": 1.53,
+   "like_rate": 1.54,
    "avg_score": 855
   }
  ],
@@ -120,14 +120,14 @@
   "tiere": 0.89,
   "whatif": 1.13,
   "comedy": 1.29,
-  "vergleich": 0.93,
+  "vergleich": 0.95,
   "motivation": 0.87,
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1966 Aufrufe, 2.13 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1966 Aufrufe, 2.14 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 695 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2066 zu 1350 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2069 zu 1350 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -141,8 +141,8 @@
   "countdown",
   "nummer",
   "eines",
-  "jede",
-  "scheibe"
+  "scheibe",
+  "jede"
  ],
  "top": [
   {
