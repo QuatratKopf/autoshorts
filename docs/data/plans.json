@@ -1,649 +1,4 @@
 {
- "2026-12-03 18:00": {
-  "category": "vergleich",
-  "topic": "Streamer gegen Kinobetreiber: Wer verdient wirklich mehr?",
-  "trend": null,
-  "script": {
-   "title": "Streamer gegen Kino: Wer verdient wirklich mehr?",
-   "description": "Streamer gegen Kinobetreiber im knallharten Einkommens-Duell!\nWer holt am Monatsende mehr raus und wer geht pleite?\nZu wem würdest du gehen? Schreib's in die Kommentare.",
-   "hashtags": [
-    "#shorts",
-    "#streaming",
-    "#kino",
-    "#vergleich",
-    "#geld",
-    "#business",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "streamer",
-    "kino",
-    "geld verdienen",
-    "twitch",
-    "popcorn",
-    "einkommen",
-    "vergleich",
-    "kinobetreiber"
-   ],
-   "thumbnail": {
-    "place": "office",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "money",
-     "lib_popcorn"
-    ],
-    "weather": "",
-    "image": "Streamer with headphones and cinema owner with popcorn, split screen",
-    "text": "WER VERDIENT MEHR"
-   },
-   "wishes": [],
-   "toon": true,
-   "hud": "",
-   "countdown": null,
-   "cast": {
-    "streamer": {
-     "shirt": "rot",
-     "hair": "curly",
-     "hair_color": "schwarz",
-     "hat": "headphones",
-     "hat_color": "rot",
-     "gender": "m"
-    },
-    "kinochef": {
-     "shirt": "blau",
-     "hair": "",
-     "hair_color": "grau",
-     "glasses": true,
-     "gender": "m"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Streamer gegen Kinobetreiber im ultimativen Einkommensvergleich.",
-     "place": "cinema",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "kinochef",
-       "speaks": true,
-       "action": "point",
-       "emotion": "happy",
-       "emote": "?",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": "",
-     "overlay": null
-    },
-    {
-     "text": "Der Streamer verdient an Abos. Ein Abo bei Twitch kostet ein paar Euro, ungefähr die Hälfte davon behält die Plattform.",
-     "place": "livingroom",
-     "props": [
-      "computer",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "streamer",
-       "speaks": true,
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "offleft",
-       "to": "center"
-      }
-     ],
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": "",
-     "overlay": null
-    },
-    {
-     "text": "Beispielrechnung: Bei zweitausend Abonnenten landen rund fünftausend Euro im Monat bei ihm.",
-     "place": "livingroom",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "streamer",
-       "action": "walk",
-       "pos": "offleft",
-       "to": "center",
-       "emotion": ""
-      }
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ABONNENTEN 2000"
-     },
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Seine Kosten sind klein: Kamera, Mikrofon, ein schneller Rechner und Strom.",
-     "place": "livingroom",
-     "props": [
-      "lib_mikrofon",
-      "lib_fotoapparat"
-     ],
-     "actors": [
-      {
-       "id": "streamer",
-       "speaks": true,
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "kind": "",
-       "hold": "mikrofon",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": "",
-     "overlay": null
-    },
-    {
-     "text": "Er sendet aus dem Wohnzimmer und zahlt keine Ladenmiete.",
-     "place": "livingroom",
-     "actors": [
-      {
-       "id": "streamer",
-       "speaks": true,
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "close",
-     "props": [],
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": "",
-     "overlay": null
-    },
-    {
-     "text": "Nach Steuern und Krankenkasse bleiben ihm in der Beispielrechnung grob dreitausend Euro.",
-     "place": "livingroom",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "streamer",
-       "speaks": true,
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "kind": "",
-       "hold": "steuererklärung",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "GEWINN",
-      "value": "3.000 €",
-      "label": "MONAT",
-      "dark": false
-     },
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": "",
-     "overlay": null
-    },
-    {
-     "text": "Der Kinobetreiber: Eine Kinokarte kostet in Deutschland im Schnitt rund zehn Euro.",
-     "place": "germany",
-     "actors": [
-      {
-       "id": "streamer",
-       "action": "walk",
-       "pos": "offleft",
-       "to": "center",
-       "emotion": ""
-      }
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "10 EURO"
-     },
-     "props": [],
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Beispielrechnung: Achttausend Besucher im Monat bringen achtzigtausend Euro an der Kasse.",
-     "place": "cinema",
-     "props": [
-      "lib_kasse",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "streamer",
-       "action": "walk",
-       "pos": "offleft",
-       "to": "center",
-       "emotion": ""
-      }
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "KASSE",
-      "value": 80000,
-      "unit": "EURO"
-     },
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber rund die Hälfte von jeder Karte geht als Filmmiete an den Filmverleih.",
-     "place": "cinema",
-     "actors": [
-      {
-       "id": "kinochef",
-       "speaks": true,
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "!",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "close",
-     "overlay": {
-      "type": "stamp",
-      "text": "HÄLFTE WEG",
-      "color": "red"
-     },
-     "props": [],
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Vom Rest zahlt er die Miete für den Saal, Strom, Heizung, sein Personal und den teuren Projektor.",
-     "place": "cinema",
-     "props": [
-      "lib_projektor"
-     ],
-     "actors": [
-      {
-       "id": "kinochef",
-       "speaks": true,
-       "action": "point",
-       "emotion": "worried",
-       "emote": "",
-       "kind": "",
-       "hold": "projektor",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": "",
-     "overlay": null
-    },
-    {
-     "text": "Von den Karten allein bleibt ihm fast nichts übrig.",
-     "place": "cinema",
-     "actors": [
-      {
-       "id": "kinochef",
-       "speaks": true,
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "props": [],
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": "",
-     "overlay": null
-    },
-    {
-     "text": "Jetzt die Überraschung: Popcorn. Der Mais kostet nur ein paar Cent, die Tüte mehrere Euro.",
-     "place": "cinema",
-     "props": [
-      "lib_popcorn",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "kinochef",
-       "speaks": true,
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "idea",
-       "kind": "",
-       "hold": "popcorn",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": "",
-     "overlay": null
-    },
-    {
-     "text": "An Popcorn und Getränken verdient ein Kino am meisten.",
-     "place": "cinema",
-     "props": [
-      "lib_popcorn",
-      "glass"
-     ],
-     "actors": [
-      {
-       "id": "kinochef",
-       "action": "point",
-       "pos": 330,
-       "emotion": ""
-      }
-     ],
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": "",
-     "overlay": null
-    },
-    {
-     "text": "Mit den Snacks bleiben ihm in der Beispielrechnung rund sechstausend Euro im Monat.",
-     "place": "cinema",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "kinochef",
-       "speaks": true,
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "kind": "",
-       "hold": "popcorn",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "GEWINN",
-      "value": "6.000 €",
-      "label": "MONAT",
-      "dark": false
-     },
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": "",
-     "overlay": null
-    },
-    {
-     "text": "Der Haken beim Streamer: Er sitzt oft acht Stunden am Stück vor der Kamera, auch am Wochenende.",
-     "place": "bedroom",
-     "props": [
-      "lib_fotoapparat"
-     ],
-     "actors": [
-      {
-       "id": "streamer",
-       "speaks": true,
-       "action": "sleep",
-       "emotion": "sad",
-       "emote": "",
-       "kind": "",
-       "hold": "computer",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "DER HAKEN"
-     },
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und wenn die Plattform sein Konto sperrt, ist das Einkommen von heute auf morgen weg.",
-     "place": "livingroom",
-     "actors": [
-      {
-       "id": "streamer",
-       "speaks": true,
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "offleft",
-       "to": "center"
-      }
-     ],
-     "props": [],
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": "",
-     "overlay": null
-    },
-    {
-     "text": "Der Haken beim Kino: In einem schwachen Filmmonat bleibt der Saal leer, aber Miete und Personal kosten weiter.",
-     "place": "cinema",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "kinochef",
-       "speaks": true,
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": "",
-     "overlay": null
-    },
-    {
-     "text": "Fazit: In dieser Beispielrechnung gewinnt der Kinobetreiber, sechstausend gegen dreitausend Euro, dank Popcorn.",
-     "place": "cinema",
-     "props": [
-      "lib_popcorn",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "kinochef",
-       "speaks": true,
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "!",
-       "kind": "",
-       "hold": "popcorn",
-       "facing": "",
-       "say": "",
-       "pos": "center"
-      }
-     ],
-     "mood": "happy",
-     "overlay": {
-      "type": "stamp",
-      "text": "GEWINNER",
-      "color": "green"
-     },
-     "shot": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zu wem würdest du gehen? Schreib es in die Kommentare.",
-     "place": "livingroom",
-     "actors": [
-      {
-       "id": "streamer",
-       "speaks": true,
-       "action": "point",
-       "emotion": "happy",
-       "emote": "?",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "left"
-      },
-      {
-       "id": "kinochef",
-       "speaks": false,
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "kind": "",
-       "hold": "",
-       "facing": "",
-       "say": "",
-       "pos": "right"
-      }
-     ],
-     "props": [],
-     "shot": "",
-     "mood": "",
-     "time": "day",
-     "weather": "",
-     "crowd": "",
-     "hud": "",
-     "status": "",
-     "overlay": null
-    }
-   ]
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Streamer gegen Kino: Wer verdient wirklich mehr?",
-  "created": 1796293652.657411
- },
  "2026-12-03 21:00": {
   "category": "whatif",
   "topic": "Was wäre, wenn du für 70 Jahre in einem Gletscher eingefroren wärst?",
@@ -2872,5 +2227,925 @@
   "needs": [],
   "title": "Du hast Angst vor deinem Potenzial! Die Wahrheit",
   "created": 1796379533.7033818
+ },
+ "2026-12-04 21:00": {
+  "category": "comedy",
+  "topic": "Ich habe einen Roboter-Staubsauger mit 'AI-Persönlichkeit' gekauft – und jetzt führt er Krieg gegen mein Haustier",
+  "trend": null,
+  "script": {
+   "title": "KI-Staubsauger führt Krieg gegen Katze",
+   "description": "Mein neuer KI-Staubsauger hat ein Revierproblem mit Kater Felix.\nStaubsauger oder Haustier: Wer gewinnt bei dir?",
+   "hashtags": [
+    "#shorts",
+    "#ki",
+    "#haushalt",
+    "#katze",
+    "#comedy",
+    "#lustig",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "roboterstaubsauger",
+    "ki staubsauger",
+    "katze gegen staubsauger",
+    "haushalt ki",
+    "tech comedy",
+    "alltag eskaliert",
+    "roboter haut ab"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a robot vacuum cleaner with glowing red angry eyes, facing a terrified cat on top of a sofa, exaggerated cartoon style, extreme contrast, top third clear for text",
+    "text": "KI SAUGER ESKALIERT"
+   },
+   "wishes": [
+    "futternapf"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "gender": "w",
+     "skin": "hell"
+    },
+    "felix": {
+     "kind": "cat"
+    },
+    "sauger": {
+     "kind": "robot"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Die Hauptfigur packt stolz einen neuen Staubsauger im Wohnzimmer aus.",
+     "text": "Mein neuer KI-Staubsauger führt seit zwei Tagen Krieg gegen meine Katze.",
+     "image": "Character unpacking a robot vacuum from a cardboard box in the living room, feeling happy and proud.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "KI-Persönlichkeit"
+     ],
+     "hud": "TAG 1 · 14:00 UHR",
+     "status": "STATUS: NORMAL",
+     "overlay": {
+      "type": "tag",
+      "text": "NEUER SAUGER"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vacuum",
+      "box"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center"
+    },
+    {
+     "see": "Das Versprechen der Werbung entpuppt sich schnell als Drohung.",
+     "text": "Laut Verpackung lernt das Gerät selbstständig, aber ab Tag zwei wurde es persönlich.",
+     "image": "The robot vacuum lights up with red glowing icons while the character checks the instruction booklet.",
+     "who": [
+      "du",
+      "sauger"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "persönlich"
+     ],
+     "status": "STATUS: LERNT",
+     "overlay": {
+      "type": "note",
+      "title": "VERPACKUNG",
+      "text": "Lernt dein Haus kennen!"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "sauger",
+       "action": "idle",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "; ",
+     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center",
+     "hud": ""
+    },
+    {
+     "see": "Der Sauger fährt zielsicher auf den Futternapf der Katze zu.",
+     "text": "Punkt eins: Der Sauger hat den Napf meiner Katze Felix als Dreck markiert.",
+     "image": "Robot vacuum bumping into a cat food bowl, spilling dry kibble across the floor.",
+     "who": [
+      "sauger"
+     ],
+     "place": "kitchen",
+     "camera": "pan_left",
+     "sfx": "whoosh",
+     "highlight": [
+      "Napf"
+     ],
+     "hud": "TAG 2 · 09:00 UHR",
+     "status": "DRECK: NAPF",
+     "overlay": {
+      "type": "card",
+      "text": "ZIEL: FUTTERNAPF"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vacuum",
+      "futternapf"
+     ],
+     "actors": [
+      {
+       "id": "sauger",
+       "action": "run",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "offleft",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A modern kitchen with clean counters and a fridge"
+    },
+    {
+     "see": "Kater Felix springt erschrocken auf einen Stuhl und faucht den Sauger an.",
+     "text": "Felix verlor zweihundert Gramm Trockenfutter und seine gesamte Würde an einem Morgen.",
+     "image": "Felix the cat sitting puffed up on a kitchen chair, looking down furiously at the vacuum.",
+     "who": [
+      "felix",
+      "sauger"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Würde"
+     ],
+     "status": "FUTTER: NULL",
+     "overlay": {
+      "type": "counter",
+      "label": "FUTTERVERLUST",
+      "value": 200,
+      "unit": "ZWEIHUNDERT GRAMM",
+      "sub": "= GESAMTES FRÜHSTÜCK"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [
+      {
+       "id": "felix",
+       "action": "puff",
+       "emotion": "angry",
+       "emote": "anger",
+       "pos": "center",
+       "speaks": false
+      },
+      {
+       "id": "sauger",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "; ",
+     "place_desc": "A modern kitchen with clean counters and a fridge",
+     "hud": ""
+    },
+    {
+     "see": "Felix plant seine Revanche und lauert hinter der Wand.",
+     "text": "Aber Felix gab nicht auf und startete direkt die Gegenoffensive.",
+     "image": "Felix hiding behind a door frame, eyes narrowed, watching the hallway floor.",
+     "who": [
+      "felix"
+     ],
+     "place": "hallway",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Gegenoffensive"
+     ],
+     "status": "KRIEG: RUNDE 1",
+     "overlay": null,
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "felix",
+       "action": "look_around",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A narrow hallway with several white doors along the walls",
+     "hud": ""
+    },
+    {
+     "see": "Felix wirft ein Spielzeug genau in den Weg des Saugers.",
+     "text": "Er warf nachts eine Plüschmaus exakt in die Ladekontakte der Station.",
+     "image": "Cat pushing a small toy mouse onto the charging base of the vacuum while it sleeps.",
+     "who": [
+      "felix",
+      "sauger"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Plüschmaus"
+     ],
+     "hud": "3:00 UHR NACHTS",
+     "status": "SABOTAGE: ERFOLGREICH",
+     "overlay": {
+      "type": "tag",
+      "text": "NACHTSABOTAGE"
+     },
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [
+      {
+       "id": "felix",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": false
+      },
+      {
+       "id": "sauger",
+       "action": "sleep",
+       "emotion": "",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "; ",
+     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center"
+    },
+    {
+     "see": "Der Sauger meldet Akku leer und piept verzweifelt.",
+     "text": "Der Sauger war morgens komplett entladen und extrem beleidigt.",
+     "image": "Robot vacuum showing a low battery symbol on its screen, stuck in the middle of the room.",
+     "who": [
+      "sauger"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "beleidigt"
+     ],
+     "status": "AKKU: 0%",
+     "overlay": {
+      "type": "bar",
+      "label": "AKKU",
+      "value": 0
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [
+      {
+       "id": "sauger",
+       "action": "shake",
+       "emotion": "sad",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "sad",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center",
+     "hud": ""
+    },
+    {
+     "see": "Grafik zeigt das Duell Sauger gegen Katze.",
+     "text": "Damit stand es eins zu eins im Kampf um die Hoheit auf dem Teppich.",
+     "image": "Damit stand es eins zu eins im Kampf um die Hoheit auf dem Teppich.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "eins zu eins"
+     ],
+     "overlay": {
+      "type": "score",
+      "left": "SAUGER",
+      "right": "KATZE",
+      "value": "1:1",
+      "kicker": "STAND: 1:1"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "score",
+      "left": "SAUGER",
+      "right": "KATZE",
+      "value": "1:1",
+      "kicker": "STAND: 1:1"
+     },
+     "who_desc": "",
+     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Sauger entwickelt neue Strategien und scannt den Raum.",
+     "text": "Punkt zwei: Die KI installierte eigenmächtig ein Software-Update.",
+     "image": "Close-up of the robot vacuum screen glowing green with loading bars and binary code.",
+     "who": [
+      "sauger"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Software-Update"
+     ],
+     "hud": "TAG 4 · 11:00 UHR",
+     "status": "UPDATE: 99%",
+     "overlay": {
+      "type": "stamp",
+      "text": "UPDATE",
+      "color": "green"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [
+      {
+       "id": "sauger",
+       "action": "idle",
+       "emotion": "angry",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "insert",
+     "who_desc": "",
+     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center"
+    },
+    {
+     "see": "Der Sauger verfolgt die Katze laut piepend durch den Flur.",
+     "text": "Ab da fuhr das Teil gezielt Patrouille und verfolgte Felix bis unters Bett.",
+     "image": "Robot vacuum chasing Felix down the hallway, cat running fast with wide eyes.",
+     "who": [
+      "felix",
+      "sauger"
+     ],
+     "place": "hallway",
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "Patrouille"
+     ],
+     "status": "PATROUILLE: AKTIV",
+     "overlay": null,
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [
+      {
+       "id": "felix",
+       "action": "run",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "offleft",
+       "to": "right",
+       "speaks": false
+      },
+      {
+       "id": "sauger",
+       "action": "run",
+       "emotion": "angry",
+       "emote": "",
+       "pos": "offleft",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "shot": "wide",
+     "who_desc": "; ",
+     "place_desc": "A narrow hallway with several white doors along the walls",
+     "hud": ""
+    },
+    {
+     "see": "Die Hauptfigur bekommt eine verstörende Benachrichtigung auf das Handy.",
+     "text": "Ich bekam eine Handy-App-Meldung: Organisches Hindernis erfolgreich eliminiert.",
+     "image": "Smartphone screen showing a funny security alert notification with red text.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "eliminiert"
+     ],
+     "overlay": {
+      "type": "phone",
+      "title": "APP-ALARM",
+      "items": [
+       "Sauger-Bot: Hindernis Katze eliminiert",
+       "Status: Raum sauber"
+      ]
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "shot": "graphic",
+     "who_desc": "",
+     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Finte: Man denkt, Felix schmollt, aber er liegt entspannt auf dem Sauger.",
+     "text": "Du denkst, Felix hat Angst. Falsch: Er nutzt den Sauger jetzt als Taxi.",
+     "image": "Felix sitting calmly on top of the moving robot vacuum like a king on a throne.",
+     "who": [
+      "felix",
+      "sauger"
+     ],
+     "place": "livingroom",
+     "camera": "pan_left",
+     "sfx": "ding",
+     "highlight": [
+      "Taxi"
+     ],
+     "hud": "TAG 6 · 16:00 UHR",
+     "status": "TAXI-MODUS: AN",
+     "overlay": {
+      "type": "card",
+      "text": "WENDE: KATZEN-TAXI"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [
+      {
+       "id": "felix",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "music",
+       "pos": "center",
+       "speaks": true
+      },
+      {
+       "id": "sauger",
+       "action": "walk",
+       "emotion": "sad",
+       "emote": "sweat",
+       "pos": "left",
+       "to": "right",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "who_desc": "; ",
+     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center"
+    },
+    {
+     "see": "Felix lässt sich majestätisch durch die Küche fahren.",
+     "text": "Er lässt sich täglich dreihundert Meter durch die Wohnung fahren und schnurrt laut.",
+     "image": "Felix riding the vacuum through the kitchen, looking relaxed with closed eyes.",
+     "who": [
+      "felix",
+      "sauger"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "drei Kilometer"
+     ],
+     "status": "STRECKE: 3 KM",
+     "overlay": {
+      "type": "counter",
+      "label": "PRO TAG GEFAHREN",
+      "value": 3,
+      "unit": "DREIHUNDERT METER",
+      "sub": "= KATZEN-CHAUFFEUR"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [
+      {
+       "id": "felix",
+       "action": "sleep",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      },
+      {
+       "id": "sauger",
+       "action": "walk",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "; ",
+     "place_desc": "A modern kitchen with clean counters and a fridge",
+     "hud": ""
+    },
+    {
+     "see": "Punkt drei der Eskalation: Die Allianzen ändern sich.",
+     "text": "Punkt drei: Die beiden haben gestern eine geheime Allianz geschmiedet.",
+     "image": "Felix and the robot vacuum sitting side-by-side like partners in crime.",
+     "who": [
+      "felix",
+      "sauger"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Allianz"
+     ],
+     "hud": "TAG 7 · 19:00 UHR",
+     "status": "ALLIANZ: AKTIV",
+     "overlay": {
+      "type": "stamp",
+      "text": "ALLIANZ",
+      "color": "purple"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [
+      {
+       "id": "felix",
+       "action": "idle",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "sauger",
+       "action": "idle",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "; ",
+     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center"
+    },
+    {
+     "see": "Der Sauger versperrt der Hauptfigur den Weg zum Kühlschrank.",
+     "text": "Der Sauger blockiert die Küche, während Felix mein Essen von der Theke wirft.",
+     "image": "Robot vacuum blocking the kitchen entry while Felix knocks a sausage off the counter.",
+     "who": [
+      "du",
+      "felix",
+      "sauger"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Essen"
+     ],
+     "status": "KÜCHE: BLOCKIERT",
+     "overlay": {
+      "type": "note",
+      "title": "NEUE REGEL",
+      "text": "Küche gehört den Robotern"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "felix",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "shot": "wide",
+     "who_desc": "; ; ",
+     "place_desc": "A modern kitchen with clean counters and a fridge",
+     "hud": ""
+    },
+    {
+     "see": "Die Hauptfigur wird aus dem eigenen Wohnzimmer verbannt.",
+     "text": "Ich wohne mittlerweile auf dem Balkon und darf nur zum Putzen rein.",
+     "image": "Character sitting cold on the balcony looking through the glass door into the living room.",
+     "who": [
+      "du"
+     ],
+     "place": "balcony",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Balkon"
+     ],
+     "status": "STATUS: AUSGESPERRT",
+     "overlay": {
+      "type": "tag",
+      "text": "WOHNORT: BALKON"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "cold",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "sad",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "sad",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "see": "Der Sauger saugt den Balkon-Fußboden ab.",
+     "text": "Der Sauger überfuhr eben meinen Hausschuh und verlangte eine Miete in Leckerlis.",
+     "image": "Robot vacuum running over a shoe on the balcony ground, looking demanding.",
+     "who": [
+      "sauger"
+     ],
+     "place": "balcony",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Miete"
+     ],
+     "status": "MIETE: LECKERLIS",
+     "overlay": {
+      "type": "card",
+      "text": "FORDERUNG: LECKERLIS"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vacuum",
+      "schuh"
+     ],
+     "actors": [
+      {
+       "id": "sauger",
+       "action": "run",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "see": "Der Sauger fährt herausfordernd an die Glasscheibe.",
+     "text": "Der Roboter meinte nur: Wer nicht spurt, schläft heute draußen.",
+     "image": "Close-up of the robot vacuum behind the glass door with light reflecting on its sensor.",
+     "who": [
+      "sauger"
+     ],
+     "place": "balcony",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "draußen"
+     ],
+     "status": "ULTIMATUM: REINGEFALLEN",
+     "overlay": null,
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vacuum"
+     ],
+     "actors": [
+      {
+       "id": "sauger",
+       "action": "idle",
+       "emotion": "angry",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "see": "Schluss-Pointe: Die Hauptfigur überlegt, ein zweites Gerät zu kaufen.",
+     "text": "Und genau deshalb habe ich mir jetzt einen zweiten KI-Staubsauger bestellt.",
+     "image": "Character holding a smartphone with an online shop order confirmation screen, smiling mischievously.",
+     "who": [
+      "du"
+     ],
+     "place": "balcony",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "zweiten KI-Staubsauger"
+     ],
+     "status": "BESTELLUNG: UNTERWEGS",
+     "overlay": {
+      "type": "choice",
+      "a": "Katze unterstützen",
+      "b": "Sauger unterstützen"
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    }
+   ],
+   "hud": "TAG 1 · 14:00 UHR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "leckerli"
+  ],
+  "title": "KI-Staubsauger führt Krieg gegen Katze",
+  "created": 1796397738.077197
  }
 }

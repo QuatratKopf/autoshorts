@@ -1,7 +1,7 @@
 {
- "updated": 1796396095.3091977,
+ "updated": 1796397758.258528,
  "enough": true,
- "counted": 67,
+ "counted": 68,
  "total": 69,
  "needed": 6,
  "categories": [
@@ -35,11 +35,11 @@
   {
    "slug": "whatif",
    "name": "🤯 What If",
-   "n": 15,
-   "avg_views": 1619,
-   "avg_likes": 44.7,
-   "like_rate": 2.76,
-   "avg_score": 2296
+   "n": 16,
+   "avg_views": 1625,
+   "avg_likes": 44.6,
+   "like_rate": 2.74,
+   "avg_score": 2299
   },
   {
    "slug": "fakten",
@@ -115,7 +115,7 @@
   }
  ],
  "weights": {
-  "fakten": 1.1,
+  "fakten": 1.09,
   "grusel": 0.64,
   "tiere": 0.89,
   "whatif": 1.13,
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1966 Aufrufe, 2.14 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 696 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2069 zu 1350 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2069 zu 1548 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "klassikers",
-  "eines",
-  "scheibe"
+  "jede",
+  "scheibe",
+  "eines"
  ],
  "top": [
   {
