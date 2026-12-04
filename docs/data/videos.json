@@ -11538,7 +11538,7 @@
   "id": 289,
   "category": "grusel",
   "topic": "Vier unheimliche Regeln für das Überleben im verlassenen Nachbarhaus, die du nachts niemals brechen darfst",
-  "status": "review",
+  "status": "discarded",
   "created": 1796379014.8418753,
   "title": "Vier unheimliche Regeln für das verlassene Nachbarhaus",
   "description": "Betritt niemals das verlassene Haus am Ende der Straße\nHier sind vier Regeln, die du nachts unbedingt befolgen musst\nGehst du rein oder bleibst du draußen?",
@@ -11572,6 +11572,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-04 13:00",
-  "review_at": 1796379397.2992606
+  "review_at": 1796379397.2992606,
+  "error": "Bei der Prüfung verworfen: Prüfung: freundliches Haus statt Spukhaus, im Flur lauert nichts, Kerze brennt weiter, Schnee im Flur"
  }
 ]
