@@ -1,5 +1,5 @@
 {
- "updated": 1796408690.5823934,
+ "updated": 1796410498.4576414,
  "enough": true,
  "counted": 68,
  "total": 70,
@@ -9,19 +9,19 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 8,
-   "avg_views": 1966,
+   "avg_views": 1967,
    "avg_likes": 42.0,
    "like_rate": 2.14,
-   "avg_score": 2617
+   "avg_score": 2618
   },
   {
    "slug": "liebe",
    "name": "💕 Liebe",
    "n": 1,
-   "avg_views": 1534,
+   "avg_views": 1533,
    "avg_likes": 65.0,
    "like_rate": 4.24,
-   "avg_score": 2509
+   "avg_score": 2508
   },
   {
    "slug": "mysterien",
@@ -36,10 +36,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 16,
-   "avg_views": 1626,
+   "avg_views": 1627,
    "avg_likes": 44.6,
    "like_rate": 2.74,
-   "avg_score": 2300
+   "avg_score": 2301
   },
   {
    "slug": "fakten",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 5,
-   "avg_views": 1458,
+   "avg_views": 1459,
    "avg_likes": 31.2,
    "like_rate": 2.14,
-   "avg_score": 1938
+   "avg_score": 1939
   },
   {
    "slug": "tiere",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 3,
-   "avg_views": 701,
+   "avg_views": 710,
    "avg_likes": 11.0,
-   "like_rate": 1.57,
-   "avg_score": 866
+   "like_rate": 1.55,
+   "avg_score": 875
   }
  ],
  "weights": {
@@ -125,9 +125,9 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1966 Aufrufe, 2.14 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 701 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2071 zu 1551 Punkte).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1967 Aufrufe, 2.14 % Likes).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 710 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2071 zu 1554 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "eines",
-  "klassikers",
-  "scheibe"
+  "scheibe",
+  "jede",
+  "klassikers"
  ],
  "top": [
   {
