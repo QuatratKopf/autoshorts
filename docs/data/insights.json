@@ -1,5 +1,5 @@
 {
- "updated": 1796343299.0051558,
+ "updated": 1796345092.102425,
  "enough": true,
  "counted": 66,
  "total": 68,
@@ -45,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 11,
-   "avg_views": 1575,
+   "avg_views": 1578,
    "avg_likes": 41.6,
    "like_rate": 2.64,
-   "avg_score": 2222
+   "avg_score": 2224
   },
   {
    "slug": "storys",
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "klassikers",
   "eines",
-  "scheibe"
+  "scheibe",
+  "jede"
  ],
  "top": [
   {
