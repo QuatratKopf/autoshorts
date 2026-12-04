@@ -11880,7 +11880,7 @@
   "id": 297,
   "category": "comedy",
   "topic": "Ich habe einen Roboter-Staubsauger mit 'AI-Persönlichkeit' gekauft – und jetzt führt er Krieg gegen mein Haustier",
-  "status": "rendered",
+  "status": "published",
   "created": 1796412185.3399577,
   "title": "KI-Staubsauger führt Krieg gegen Katze",
   "description": "Mein neuer KI-Staubsauger hat ein Revierproblem mit Kater Felix.\nStaubsauger oder Haustier: Wer gewinnt bei dir?",
@@ -11914,6 +11914,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b131a87981a201af155f53d",
+  "yt_status": "Zernio: published",
+  "yt_id": "p87_gUI5wqQ",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b131a87981a201af155f53d",
+  "error": null
  }
 ]
