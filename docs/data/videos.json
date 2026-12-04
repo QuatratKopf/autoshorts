@@ -11613,5 +11613,43 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Bei der Prüfung verworfen: Prüfung: Gestalten standen auf der Figur statt in den Ecken, Figur am Bildrand abgeschnitten"
+ },
+ {
+  "id": 291,
+  "category": "grusel",
+  "topic": "Vier unheimliche Regeln für das Überleben im verlassenen Nachbarhaus, die du nachts niemals brechen darfst",
+  "status": "rendered",
+  "created": 1796380741.459002,
+  "title": "Vier unheimliche Regeln für das verlassene Nachbarhaus",
+  "description": "Betritt niemals das verlassene Haus am Ende der Straße\nHier sind vier Regeln, die du nachts unbedingt befolgen musst\nGehst du rein oder bleibst du draußen?",
+  "hashtags": [
+   "#shorts",
+   "#grusel",
+   "#horror",
+   "#creepypasta",
+   "#geisterhaus",
+   "#foryou",
+   "#viral",
+   "#creepy"
+  ],
+  "tags": [
+   "verlassenes haus",
+   "gruselgeschichte",
+   "horror regeln",
+   "gruselig",
+   "nachbarhaus"
+  ],
+  "thumb_text": "NIEMALS REINGEHEN",
+  "missing": null,
+  "cover_ms": 66626,
+  "duration": 66.5,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
