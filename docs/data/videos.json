@@ -11656,7 +11656,7 @@
   "id": 292,
   "category": "grusel",
   "topic": "Vier unheimliche Regeln für das Überleben im verlassenen Nachbarhaus, die du nachts niemals brechen darfst",
-  "status": "rendered",
+  "status": "published",
   "created": 1796381285.8259828,
   "title": "Vier unheimliche Regeln für das verlassene Nachbarhaus",
   "description": "Betritt niemals das verlassene Haus am Ende der Straße\nHier sind vier Regeln, die du nachts unbedingt befolgen musst\nGehst du rein oder bleibst du draußen?",
@@ -11688,6 +11688,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b129f9d83f2c94ad4e86590",
+  "yt_status": "Zernio: uploading",
+  "yt_id": "zernio:6b129f9d83f2c94ad4e86590",
+  "tt_status": "Zernio: uploading",
+  "tt_publish_id": "zernio:6b129f9d83f2c94ad4e86590",
+  "error": null
  }
 ]
