@@ -1,5 +1,5 @@
 {
- "updated": 1796352290.799732,
+ "updated": 1796354086.9356928,
  "enough": true,
  "counted": 66,
  "total": 68,
@@ -46,9 +46,9 @@
    "name": "💡 Fakten",
    "n": 11,
    "avg_views": 1578,
-   "avg_likes": 41.6,
-   "like_rate": 2.64,
-   "avg_score": 2224
+   "avg_likes": 41.5,
+   "like_rate": 2.63,
+   "avg_score": 2223
   },
   {
    "slug": "storys",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 3,
-   "avg_views": 689,
+   "avg_views": 691,
    "avg_likes": 10.3,
    "like_rate": 1.5,
-   "avg_score": 844
+   "avg_score": 846
   }
  ],
  "weights": {
@@ -126,7 +126,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1966 Aufrufe, 2.13 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 689 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 691 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2064 zu 1350 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
+  "klassikers",
   "jede",
-  "scheibe",
-  "klassikers"
+  "scheibe"
  ],
  "top": [
   {
