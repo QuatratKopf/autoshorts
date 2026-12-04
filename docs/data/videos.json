@@ -11618,7 +11618,7 @@
   "id": 291,
   "category": "grusel",
   "topic": "Vier unheimliche Regeln für das Überleben im verlassenen Nachbarhaus, die du nachts niemals brechen darfst",
-  "status": "rendered",
+  "status": "discarded",
   "created": 1796380741.459002,
   "title": "Vier unheimliche Regeln für das verlassene Nachbarhaus",
   "description": "Betritt niemals das verlassene Haus am Ende der Straße\nHier sind vier Regeln, die du nachts unbedingt befolgen musst\nGehst du rein oder bleibst du draußen?",
@@ -11650,7 +11650,8 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "error": "Bei der Prüfung verworfen: Prüfung: drei Sekunden ohne Untertitel, Augen in der Wand nur eine halbe Sekunde (Sprach-Abgleich); 292 veröffentlicht"
  },
  {
   "id": 292,
