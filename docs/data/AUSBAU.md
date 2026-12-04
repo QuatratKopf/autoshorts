@@ -1408,3 +1408,23 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
 - Noch offen: bei „bis der Puls fast komplett stoppt“ lächelt die Figur in der Nahaufnahme (`freeze` mit Gefühl `worried`); die Stiefel im Eis sind neben dem Wanderer
   übergroß und er steht knapp am Bildrand; drei Eisblock-Bilder hintereinander (Szenen 8–10) sehen sich sehr ähnlich; zu „Experten bergen den Fund“ ist nur der Ring zu sehen.
   Drehbuch: kein Schlusssatz mit Frage, „nach zehn Tagen komplett konserviert“ ist nicht belegt, der Hook „plötzlich wieder da“ verspricht mehr als die Auflösung hält.
+
+## Ausbau 4.12.2026 (vorläufige Zeichnungen popcorn, projektor, halteknopf, haltestelle aus den Bus- und Kino-Videos; Wunsch ring)
+- Bibliothek von Hand neu gezeichnet statt der vorläufigen Fassung: `popcorn` (rot-weiß gestreifte Tüte mit umgeschlagenem Rand, oben quillt Popcorn heraus, drei Stück
+  liegen davor; auch Popcorntüte, Popcorneimer, Popcornbecher, Puffmais – als Bild 0,4 m), `projektor` (Kino-Filmprojektor auf Standfuß: zwei Spulen, Filmstreifen,
+  Gehäuse mit Drehknopf und Lüftungsschlitzen, Objektiv mit Lichtkegel, ohne Schriftzug; auch Filmprojektor, Kinoprojektor, Beamer, Videoprojektor – 1,6 m hoch, liegt
+  damit niemandem mehr „so klein wie eine Schachtel“ in der Hand), `haltestelle` (Wartehäuschen mit Glasrückwand, Bank und Fahrplan ohne Schrift, daneben das
+  Haltestellen-Schild am Mast – das allgemeine Verkehrszeichen, kein Zeichen eines Verkehrsbetriebs; auch Bushaltestelle, Wartehäuschen, Bushäuschen, Tramhaltestelle –
+  als Bild 3,4 m, steht damit weder im Bus noch im Zimmer).
+- Requisite `stopbutton` (`extras.p_stopbutton`): gelbe Haltestange vom Boden bis zur Decke, auf Handhöhe ein dunkles Gehäuse mit großem rotem Knopf; der Knopf wird
+  im Takt gedrückt (sinkt ein, Lämpchen leuchtet orange, Signal-Bögen) – ohne Schrift. Ersetzt die vorläufige Zeichnung `halteknopf` (handtellergroßer roter Kreis mit
+  weißem Kreuz, im Bus als Kleinkram entfallen; aus `shapes.json` entfernt). Wörter Halteknopf, Haltetaste, Stoppknopf, Haltewunsch, Haltestange (`PROP_ALIASES`,
+  `TEXT_PROPS`). Regie `stage._ride_story` (`RIDE_STOP_RE`, nach Tür und Automat): „Ich drücke den Halteknopf zwanzig Mal“ → Stange rechts (`pos` 720), die Hauptfigur
+  links daneben (`pos` 420) mit ausgestrecktem Arm am Knopf (`point`), keine Großaufnahme der Figur, kein Bild des Knopfs allein (ein `insert` des Drehbuchs wird zur
+  Szene, `_no_insert`); „keinen Halteknopf“ zählt nicht. Die Text-KI darf `stopbutton` setzen (`writer`).
+- Der Wunsch `ring` ist erledigt (schlichter Goldring seit der Prüfung vom 3.12.).
+- Selbsttest: `_ausbau0412`.
+- Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. Die Zahl im Satz („zwanzig Mal“) bestimmt nicht, wie oft der Knopf gedrückt wird; „Niemand hatte den
+  Halteknopf gedrückt“ zeigt den Knopf trotzdem blinkend. Die Haltestelle ist ein Bibliotheks-Gegenstand, kein Ort – „an der Haltestelle“ spielt auf der Straße mit dem
+  Wartehäuschen im Bild, wartende Fahrgäste sitzen nicht auf der Bank. Popcorn steht im Kino auf einem Tischchen; eine Figur, die Popcorn isst, gibt es nicht.
+  Hinweis: Das Drehbuch des Plans vom 3.12., 18 Uhr nennt eine Streaming-Plattform beim Namen – gezeichnet wurde nichts davon.

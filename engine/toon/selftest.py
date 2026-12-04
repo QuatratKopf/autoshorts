@@ -1278,6 +1278,54 @@ def main():
             assert (t_ == 0.0 and not bb_) or (bb_ and bb_[0] > 200 and bb_[2] < 880 and bb_[1] >= stage.places.GROUND - 60), ("Bonbons bleiben im Bild und am Boden", t_, bb_)
     check("Ausbau 3.12.: Bonbon und verstreute Bonbons, Wohnwagen statt Trailer, Passant bekannt", _ausbau0312)
 
+    def _ausbau0412():                                           # Ausbau 4.12.2026: popcorn, projektor, haltestelle von Hand gezeichnet; halteknopf → Requisite stopbutton; ring erledigt
+        from .. import main
+        from ..state import load
+        from . import library
+        sh = load("shapes.json", {})
+        library.load_all(sh)
+        words = ("popcorn", "projektor", "haltestelle", "halteknopf", "ring", "bushaltestelle", "kinoprojektor", "popcorntüte")
+        assert not [w for w in words if not main.known_thing(w)], ("Wörter der Pläne gelten als bekannt", [w for w in words if not main.known_thing(w)])
+        assert "halteknopf" not in sh and not [k for k in ("popcorn", "projektor", "haltestelle", "ring") if sh[k].get("auto")], "vorläufige Zeichnungen ersetzt"
+        assert extras.held_key("projektor") == "" and extras.PROP_ALIASES.get("halteknopf") == "stopbutton", "Kinoprojektor steht am Boden; Halteknopf ist die Haltestange mit Knopf"
+        for n_, pl_ in (("popcorn", "cinema"), ("projektor", "cinema"), ("haltestelle", "street")):
+            key_ = library.LIB[n_]["key"]
+            assert frame({"place": pl_, "actors": [{"id": "du", "pos": 300}], "props": [{"type": key_}]}).getbbox()
+            assert frame({"shot": "insert", "props": [{"type": key_}]}).getbbox()
+        for t_ in (0.0, 0.1, 0.5, 1.3):
+            lay_ = extras.Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
+            extras.draw_prop(lay_, "stopbutton", 540, t_)
+            bb_ = lay_.getbbox()
+            assert bb_ and bb_[0] > 300 and bb_[2] < 780 and bb_[3] <= stage.places.GROUND + 10, ("Haltestange mit Knopf steht schmal auf dem Boden", t_, bb_)
+        A = lambda i, act="idle", **kw: {"id": i, "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Meine kurze Busfahrt ist gerade komplett eskaliert.", "place": "transit", "time": "day", "actors": [A("du", "cower")]},
+             {"text": "Ich drücke den Halteknopf zwanzig Mal.", "place": "transit", "time": "day", "actors": [A("du", "talk")]},
+             {"text": "Ich drücke den Halteknopf noch einmal.", "place": "transit", "time": "day", "shot": "insert", "props": ["halteknopf"], "actors": [A("du", "talk")]},
+             {"text": "An meiner Haltestelle bleiben die Türen zu.", "place": "transit", "time": "day", "actors": [A("du", "point")]},
+             {"text": "Im ganzen Bus gab es keinen Halteknopf.", "place": "transit", "time": "day", "actors": [A("du", "idle"), A("oma", "sit", pos="right")]},
+             {"text": "Draußen an der Haltestelle wartet schon der nächste Bus.", "place": "street", "time": "day", "actors": [A("du", "idle")]}]
+        stage.direct(T, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T))], "Eine völlig eskalierende Busfahrt mit nervigen Mitmenschen", "comedy")
+        keys = lambda n: [stage._pkey(q) for q in T[n].get("props") or []]      # noqa: E731
+        act = lambda n, i: next((a for a in T[n].get("actors") or [] if a.get("id") == i), {})    # noqa: E731
+        for n in (1, 2):
+            assert keys(n) == ["stopbutton"] and T[n].get("shot") != "insert", ("Haltestange mit Knopf neben der Figur, kein Bild des Knopfs allein", n, keys(n), T[n].get("shot"))
+            assert act(n, "du").get("action") == "point" and act(n, "du").get("pos") == 420, ("die Figur drückt den Knopf", n, T[n].get("actors"))
+        assert keys(3) == ["busdoor"], ("im Bus steht kein Wartehäuschen, nur die Bustür", keys(3))
+        assert "stopbutton" not in keys(4), ("verneint: kein Knopf im Bild", keys(4))
+        assert "lib_haltestelle" in keys(5) and stage.places.resolve(stage.backdrop(T[5])) != "transit", ("draußen steht die Haltestelle", keys(5))
+        for sc_ in T:
+            for t_ in (0.1, 1.3):
+                assert frame(sc_, {"du": {"shirt": "blau"}}, t_).getbbox()
+        K = [{"text": "Vom Rest zahlt er die Miete für den Saal und den teuren Projektor.", "place": "cinema", "time": "day", "actors": [A("kinochef", "talk")]},
+             {"text": "Jetzt die Überraschung: Popcorn.", "place": "cinema", "time": "day", "actors": [A("kinochef", "point")]}]
+        stage.direct(K, [(0.0, 4.0), (4.0, 8.0)], "Streamer gegen Kinobetreiber: Wer verdient wirklich mehr?", "vergleich")
+        kk = lambda n: [stage._pkey(q) for q in K[n].get("props") or []]        # noqa: E731
+        assert "lib_projektor" in kk(0) and "lib_popcorn" in kk(1), ("Projektor und Popcorn stehen im Kino", kk(0), kk(1))
+        assert not [a for sc_ in K for a in sc_.get("actors") or [] if "projektor" in str(a.get("hold") or "")], "der Kinoprojektor liegt niemandem in der Hand"
+        for sc_ in K:
+            assert frame(sc_, {"kinochef": {"shirt": "rot"}}, 1.3).getbbox()
+    check("Ausbau 4.12.: Popcorn, Projektor, Haltestelle, Haltestange mit Halteknopf", _ausbau0412)
+
     def _bus280():                                               # Prüfung 3.12.2026, Video 280 „Die Kunst, im Bus komplett durchzudrehen“
         A = lambda i, act="idle", **kw: {"id": i, "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
         T = [{"text": "Aber der Sitznachbar atmete lauter als ein startender Jumbojet.", "place": "transit", "time": "day", "actors": [A("du", "shocked", pos="left"), A("mann", "pant", pos="right")]},

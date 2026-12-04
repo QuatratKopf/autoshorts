@@ -1101,18 +1101,22 @@
  },
  "popcorn": {
   "n": 1,
-  "last": "Streaming-Influencer gegen Kino-Betreiber: Wer verdient mehr?"
+  "last": "Streaming-Influencer gegen Kino-Betreiber: Wer verdient mehr?",
+  "done": true
  },
  "projektor": {
   "n": 1,
-  "last": "Streaming-Influencer gegen Kino-Betreiber: Wer verdient mehr?"
+  "last": "Streaming-Influencer gegen Kino-Betreiber: Wer verdient mehr?",
+  "done": true
  },
  "halteknopf": {
   "n": 1,
-  "last": "Völlig eskalierende Busfahrt mit nervigen Mitmenschen"
+  "last": "Völlig eskalierende Busfahrt mit nervigen Mitmenschen",
+  "done": true
  },
  "ring": {
   "n": 1,
-  "last": "Siebzig Jahre im Gletscher eingefroren"
+  "last": "Siebzig Jahre im Gletscher eingefroren",
+  "done": true
  }
 }

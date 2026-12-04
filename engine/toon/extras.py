@@ -6022,3 +6022,36 @@ PROP_ALIASES.update({"wurst": "salami", "salamis": "salami", "taschenmesser": "s
 SIZES["salami"] = (0.42, 1262)
 SIZES["ticketbox"] = (1.6, 1250)
 SIZES["busdoor"] = (2.2, 1238)
+
+
+# ------------------------------------------------------------------ Halteknopf (Ausbau 4.12.2026, Plan „Eine völlig eskalierende Busfahrt“: „Ich drücke den Halteknopf zwanzig Mal“)
+def p_stopbutton(d, x, t, s=1.0):
+    """Haltestange mit Halteknopf: Die vorläufige Zeichnung der Text-KI war ein handtellergroßer roter Kreis mit weißem Kreuz, der im Bus als Kleinkram entfiel.
+    Gelbe Haltestange vom Boden bis zur Decke, auf Handhöhe ein dunkles Gehäuse mit großem rotem Knopf. Der Knopf wird im Takt gedrückt: Er sinkt ein,
+    das Lämpchen darüber leuchtet orange auf und zwei Signal-Bögen springen vom Gehäuse weg – ohne Schrift."""
+    top, by = GROUND - 760, GROUND - 400                                                                                                   # Oberkante Stange, Mitte Knopf
+    _r(d, (x - 54, GROUND - 16, x + 54, GROUND + 6), (120, 126, 140), 8)                                                                  # Bodenplatte
+    d.line((x, top, x, GROUND - 10), fill=INK, width=44)                                                                                  # Stange
+    d.line((x, top + 6, x, GROUND - 12), fill=(250, 206, 60), width=30)
+    d.line((x + 9, top + 6, x + 9, GROUND - 12), fill=(214, 168, 40), width=10)                                                           # Schattenseite
+    d.line((x - 8, top + 30, x - 8, GROUND - 40), fill=(255, 236, 150), width=5)                                                          # Glanz
+    _r(d, (x - 48, top - 16, x + 48, top + 16), (120, 126, 140), 8)                                                                       # Deckenhalter
+    for yy in (by - 128, by + 128):                                                                                                       # Schellen
+        _r(d, (x - 30, yy - 12, x + 30, yy + 12), (90, 96, 110), 6, 5, shade=False)
+    _r(d, (x - 96, by - 116, x + 96, by + 116), (72, 78, 94), 30)                                                                         # Gehäuse
+    press = (t * 2.6) % 1.0 < 0.42                                                                                                        # gedrückt: rund 2,6-mal je Sekunde
+    d.rounded_rectangle((x - 44, by - 98, x + 44, by - 76), 9, fill=(255, 176, 60) if press else (58, 44, 40), outline=INK, width=5)       # Lämpchen „Wagen hält“
+    d.ellipse((x - 66, by - 58, x + 66, by + 74), fill=(40, 44, 56), outline=INK, width=6)                                                # Knopf-Mulde
+    off = 10 if press else 0
+    _o(d, (x - 54, by - 50 + off, x + 54, by + 58 + off), (196, 44, 40) if press else (232, 70, 58), 6)                                    # Knopf
+    d.ellipse((x - 30, by - 30 + off, x - 4, by - 12 + off), fill=(255, 190, 180) if not press else (226, 110, 100))
+    if press:
+        for i, r_ in enumerate((150, 190)):
+            for a0 in (150, -30):
+                d.arc((x - r_, by - r_ + 8, x + r_, by + r_ + 8), a0, a0 + 60, fill=(255, 176, 60), width=10 - i * 3)
+
+
+PROPS["stopbutton"] = p_stopbutton
+PROP_ALIASES.update({"halteknopf": "stopbutton", "halteknöpfe": "stopbutton", "haltetaste": "stopbutton", "stoppknopf": "stopbutton", "stopknopf": "stopbutton", "stopptaste": "stopbutton",
+                     "haltewunschtaste": "stopbutton", "haltewunsch": "stopbutton", "busknopf": "stopbutton", "haltestange": "stopbutton", "stop button": "stopbutton"})
+SIZES["stopbutton"] = (2.3, 1240)

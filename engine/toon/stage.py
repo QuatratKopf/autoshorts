@@ -2953,6 +2953,8 @@ def direct(scenes, times, topic="", style="", look=""):
 RIDE_SALAMI_RE = r"\bsalami|\bwurst\b|mettwurst|\bknacker"
 RIDE_DOOR_RE = r"\btür(?:en)?\b|bustür|ausstieg"
 RIDE_TICKET_RE = r"automat|entwerter|fahrkarte|fahrschein|\bticket"
+# Ausbau 4.12.2026: „Ich drücke den Halteknopf zwanzig Mal“ – die Haltestange mit dem roten Knopf steht neben der Figur, sie zeigt/drückt darauf.
+RIDE_STOP_RE = r"halteknopf|halteknöpfe|haltetaste|haltewunsch|stopp?[- ]?(?:knopf|taste)\w*|busknopf|drück\w*\b[^.!?]{0,30}\b(?:roten )?knopf\b|\bknopf\b[^.!?]{0,20}\bdrück"
 RIDE_BRAKE_RE = r"brems\w*|vollbremsung|ruck\w*\b[^.!?]{0,30}\b(?:an|los)\b"
 RIDE_TOPIC_RE = r"\bbusfahrt|\bim bus\b|\blinienbus|\bstadtbus|\bschulbus|straßenbahnfahrt|\bin der (?:straßenbahn|tram|u-bahn)\b"
 RIDE_OUT_RE = r"haltestelle|ausgestiegen|\bsteig\w*\b[^.!?]{0,30}\baus\b|aussteig|draußen|bürgersteig|gehweg|bahnsteig|\bpolizei|zu hause|daheim"
@@ -2987,7 +2989,9 @@ def _ride_story(scenes, main_id="du", topic=""):
             if str(a.get("wear") or "") == "headphones" and _re.search(r"kopfh|headphone", str(a.get("hold") or "").lower()):
                 a["hold"] = "phonemusic" if _re.search(r"musik|playlist|\blied|\bsong|lautstärke", low) else ""
         if str(sc.get("shot") or "") in ("graphic", "mirror", "insert") or isinstance(backdrop(sc), dict) or places.resolve(backdrop(sc)) != "transit":
-            if not (str(sc.get("shot") or "") == "insert" and places.resolve(backdrop(sc)) == "transit" and _re.search(RIDE_SALAMI_RE, low)
+            stop_ins = str(sc.get("shot") or "") == "insert" and not isinstance(backdrop(sc), dict) and places.resolve(backdrop(sc)) == "transit" \
+                and bool(_re.search(RIDE_STOP_RE, low)) and not denied(RIDE_STOP_RE, low)      # „Ich drücke den Halteknopf“ als Bild des Knopfs allein: die Figur drückt ihn (Ausbau 4.12.2026)
+            if not stop_ins and not (str(sc.get("shot") or "") == "insert" and places.resolve(backdrop(sc)) == "transit" and _re.search(RIDE_SALAMI_RE, low)
                     and [a for a in acts if not a.get("kind") and str(a.get("id") or "").lower() not in MAIN_IDS]):
                 continue
             sc["shot"] = ""                                   # „Ein Mann packt eine Salami aus“ als Bild der Wurst allein (Video 282): der Mann packt sie aus
@@ -3048,6 +3052,25 @@ def _ride_story(scenes, main_id="du", topic=""):
             if str(sc.get("shot") or "") == "close":
                 sc["shot"] = ""                               # Großaufnahme der Figur zeigte den Automaten nicht, von dem der Satz spricht
             sc["_no_insert"] = True
+        elif _re.search(RIDE_STOP_RE, low) and not denied(RIDE_STOP_RE, low):
+            props = [q for q in props if _pkey(q) not in ("stopbutton", "lib_halteknopf")]
+            props = props[:1] + [{"type": "stopbutton", "pos": 720}]
+            if not humans:                                    # nur Fahrgäste als Menge: die Hauptfigur drückt
+                me = {"id": main_id or "du", "action": "point", "emotion": "worried", "emote": "", "pos": 420, "speaks": False, "kind": "", "facing": "", "say": "", "hold": ""}
+                acts.append(me)
+                humans = [me]
+                sc["crowd"] = ""
+            presser = me if me is not None else humans[0]
+            for a in humans:
+                if a is presser:
+                    a["pos"], a["to"], a["facing"] = 420, "", "right"
+                    if str(a.get("action") or "") in ("", "idle", "talk", "walk", "run", "look_around", "wave", "think", "sit", "shake", "jump"):
+                        a["action"] = "point"                 # der ausgestreckte Arm reicht an den Knopf
+                elif str(a.get("pos") or "") in ("center", "right", "") or isinstance(a.get("pos"), (int, float)):
+                    a["pos"], a["to"] = 130, ""
+            if str(sc.get("shot") or "") == "close":
+                sc["shot"] = ""                               # Großaufnahme der Figur zeigte den Knopf nicht, von dem der Satz spricht
+            sc["_no_insert"] = True
         # Zweiter Durchgang nach dem ersten Neubau (Video 281, verworfen): Knoblauch und ein Bremspedal standen auf einem Tischchen im Bus, der Mann schnitt die Salami
         # ohne Salami in der Hand, die schnarchende Oma war hellwach, hinter der Bustür stand zusätzlich ein Türrahmen, und im ersten Bild stieg Dampf auf.
         low_prev = str(prev.get("text") or "").lower() if prev is not None else ""
@@ -3070,7 +3093,7 @@ def _ride_story(scenes, main_id="du", topic=""):
         # „setze mich hin“ einen Holzstuhl neben den Bussitz; beim Winken hielt der Mann die Salami vors Gesicht.
         def _big_r(q):
             k_ = _pkey(q)
-            if k_ in ("busdoor", "ticketbox", "candyspill") or _re.search(RIDE_CARRY_RE, k_):
+            if k_ in ("busdoor", "ticketbox", "candyspill", "stopbutton") or _re.search(RIDE_CARRY_RE, k_):
                 return False
             return (extras.REAL_M.get(k_) or extras.SIZES.get(k_, (0,))[0]) >= 0.6 or bool(_re.search(r"scheibe|stuhl|chair|engine|motor|tisch|table|sessel|sofa", k_))
         props = [q for q in props if not _big_r(q)]          # Möbel, Motoren, Glasscheiben stehen nicht im Gang – nur was Fahrgäste mitnehmen (Koffer, Kinderwagen, Fahrrad)
@@ -8612,7 +8635,8 @@ OUTDOOR_THINGS = ("drone", "cctv", "fire", "smoke", "volcano", "meteor", "tornad
                   "pile", "sandpile", "trash", "barrel", "generator")
 DULL = ("table", "shelf", "streetlamp", "rock", "box")          # allein als Großaufnahme langweilig
 INDOOR_THINGS = ("faucet", "glass", "candle", "cans", "clock", "door", "fridge", "tv", "computer", "shelf", "cart", "table", "money", "aquarium")
-TEXT_PROPS = [(r"friseurschere|haarschere|\bscheren?\b(?! (?:zwischen|geht|öffnet|klafft|von))|haarschnitt|haare (?:\w+ ){0,3}schneiden", "scissors"), (r"haarschneider|haarschneidemaschine|barttrimmer|bartschneider|maschinenschnitt", "clippers"),   # Ausbau 28.11.2026: Friseur-Werkzeug
+TEXT_PROPS = [(r"halteknopf|halteknöpfe|haltetaste|haltewunsch|stopp?[- ]?(?:knopf|taste)|busknopf|haltestange", "stopbutton"),   # Ausbau 4.12.2026: Haltestange mit Halteknopf
+              (r"friseurschere|haarschere|\bscheren?\b(?! (?:zwischen|geht|öffnet|klafft|von))|haarschnitt|haare (?:\w+ ){0,3}schneiden", "scissors"), (r"haarschneider|haarschneidemaschine|barttrimmer|bartschneider|maschinenschnitt", "clippers"),   # Ausbau 28.11.2026: Friseur-Werkzeug
               (r"rasiermesser|rasierpinsel|bartpflege|nassrasur|bartrasur", "razor"), (r"\bföhn|\bfön\b|haartrockner", "hairdryer"),
               (r"\bmini-?maps?\b|\bmini-?karten?\b|\bmini-?radar\b", "minimap"),       # Ausbau 25.11.2026: Mini-Karte und Karten-Markierungen schweben frei im Bild
               (r"kartensymbol|kartenmarkierung|quest-?marker|\bwegpunkt|symbole? .{0,40}(?:sichtfeld|in der luft|schweb|auf der karte)|zu (?:den|denselben|diesen|all den) symbolen", "markers"),
