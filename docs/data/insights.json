@@ -1,5 +1,5 @@
 {
- "updated": 1796423506.3915143,
+ "updated": 1796425386.4482222,
  "enough": true,
  "counted": 68,
  "total": 71,
@@ -36,7 +36,7 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 16,
-   "avg_views": 1627,
+   "avg_views": 1628,
    "avg_likes": 44.6,
    "like_rate": 2.74,
    "avg_score": 2302
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 3,
-   "avg_views": 710,
+   "avg_views": 721,
    "avg_likes": 11.0,
-   "like_rate": 1.55,
-   "avg_score": 875
+   "like_rate": 1.53,
+   "avg_score": 886
   }
  ],
  "weights": {
@@ -126,8 +126,8 @@
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1967 Aufrufe, 2.14 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 710 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2072 zu 1555 Punkte).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 721 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2072 zu 1556 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "eines",
-  "jede",
-  "klassikers"
+  "scheibe",
+  "klassikers",
+  "eines"
  ],
  "top": [
   {
@@ -169,11 +169,11 @@
    "id": 77,
    "title": "Was wenn wir Tier-Gene kreuzen könnten?",
    "category": "whatif",
-   "views": 2279,
+   "views": 2280,
    "likes": 62,
    "comments": 0,
    "shares": 0,
-   "score": 3209
+   "score": 3210
   },
   {
    "id": 124,
