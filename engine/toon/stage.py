@@ -551,6 +551,8 @@ ON_TABLE = ("cans", "candle", "money", "canister", "glass")           # Kleines 
 
 def _on_table(key):
     """Auch kleine gelernte Gegenstände (Tasse, Router, Mikroskop …) stehen drinnen auf dem Tisch statt auf dem Boden."""
+    if re.search(r"schuh|shoe|stiefel|pantoffel|sneaker|latschen|socke", key):
+        return False                                      # Schuhe stehen am Boden – der Hausschuh, den der Saugroboter „überfuhr“, lag auf einem Tisch (Prüfung 4.12.2026, Video 296)
     return key in ON_TABLE or (key.startswith("lib_") and extras.SIZES.get(key, (9,))[0] <= 0.5)
 PLACE_HAS = {"kitchen": ("fridge", "table"), "office": ("computer", "table"), "supermarket": ("shelf",), "supermarket_empty": ("shelf",),
              "livingroom": ("lib_sofa", "sofa", "couch"), "forest": ("tree",), "park": ("tree",), "camp": ("tent", "fire"), "street": ("streetlamp", "house"),
@@ -1003,7 +1005,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 if not fly:
                     _shadow(frame, int(x), int(gy - a_lift) if a["kind"] == "jelly" else gy, int(120 * scale * ksz))
                 frame.paste(im, (int(x - fx), int(py_g if py_g is not None else gy - fy - hop * ksz - a_lift)), im)
-                head_y = gy - (250 if a["kind"] == "robovac" else 430) * scale * ksz - a_lift   # flache Scheibe: Zeichen dicht über dem Deckel
+                head_y = gy - (215 if a["kind"] == "robovac" else 430) * scale * ksz - a_lift   # flache Scheibe: Zeichen dicht über dem Deckel
                 if a["kind"] == "angler":                  # der Köder ist die einzige Lichtquelle: Er beleuchtet das Maul; in der Finsternis bleibt nur der Lichtpunkt
                     sc_a = scale * 0.9 * ksz
                     far_a = a["action"] in ("far", "dark")
@@ -6379,6 +6381,11 @@ def _robovac_story(scenes, topic="", main_id="du", cast=None):
         vac["_ksz"] = 1.0 if solo else 0.74   # allein groß im Bild, neben der Katze im echten Verhältnis
         if solo and not vac.get("to") and str(vac.get("action") or "").lower() not in ("walk", "run"):
             vac["pos"] = "center"
+        shoes = [q for q in (sc.get("props") or []) if isinstance(q, dict) and re.search(r"schuh|shoe|pantoffel|latschen", str(q.get("type") or "").lower())]
+        if solo and shoes:                                    # „überfuhr meinen Hausschuh“: der Schuh liegt sichtbar neben ihm, nicht hinter ihm verdeckt
+            shoes[0]["pos"] = 850
+            vac.update(pos=400, facing="right")
+            vac.pop("to", None)
         sc["actors"] = acts
     return scenes
 
@@ -9669,7 +9676,7 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
                 cam["punch"] = None
         span = max(xs) - min(xs) + 420                                  # Breite der Gruppe samt Armen
         cam.update(tight=True, zt=max(1.0, min(1.14 if wide_f else 1.42, W / span)), fx=(max(xs) + min(xs)) / 2)
-    if actors and all(a_g["kind"] in LONG_KINDS for a_g in actors) and not scene.get("float") and place != "highsky" and \
+    if actors and (all(a_g["kind"] in LONG_KINDS for a_g in actors) or (any(a_g["kind"] in ("robovac", "robovac_cat") for a_g in actors) and all(a_g["kind"] in LONG_KINDS + ("cat", "dog") for a_g in actors))) and not scene.get("float") and place != "highsky" and \
             (place != "underwater" or all(a_g["kind"] in TINY_KINDS for a_g in actors)):
         cam["ay"] = 1450.0                                                  # nur Tiere am Boden: Die Kamera zoomt um einen Punkt unter der Bodenlinie, die Füße rücken dabei nach oben – der Fixpunkt oben schob Bärtierchen und Löwe sonst in die Untertitel (Video 137)
     if place == "cockpit" and any(a_g.get("action") == "sit" and not a_g["kind"] for a_g in actors):

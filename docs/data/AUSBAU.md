@@ -1505,5 +1505,8 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   Angaben nicht zurück. Titelbild: `poster_hero` → `robovac`, kein Gegenstand aus dem Text.
 - Drehbuch-Vorgabe (`writer.py`): `kind: robovac` für Saugroboter.
 - Selftest: `_robovac295`.
-- Noch offen: Die Katze sitzt nicht auf Stuhl oder Theke („springt auf einen Stuhl“, „wirft mein Essen von der Theke“ – sie steht am Boden); „überfuhr meinen
-  Hausschuh“ zeigt keinen Schuh; „packt aus“ ist Winken neben dem Karton.
+- Nach dem ersten Neubau (296): Schuhe stehen nie auf einem Tisch (`_on_table`) – der „überfahrene Hausschuh“ lag auf einem Tischchen; steht der Sauger allein
+  im Bild, liegt der Schuh sichtbar rechts neben ihm. Kamera: Sauger mit Katze/Hund zählen wie „nur Tiere am Boden“ (`cam["ay"]` 1450) – im näheren Gegenschnitt
+  lag die Untertitel-Zeile quer über Sauger und Katze.
+- Noch offen: Die Katze sitzt nicht auf Stuhl oder Theke („springt auf einen Stuhl“, „wirft mein Essen von der Theke“ – sie steht am Boden); „packt aus“ ist
+  Winken neben dem Karton.
