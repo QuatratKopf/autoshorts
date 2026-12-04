@@ -11747,7 +11747,7 @@
   "id": 294,
   "category": "motivation",
   "topic": "Du hast keine Angst vor dem Scheitern – du hast Angst vor deinem eigenen Potenzial.",
-  "status": "rendered",
+  "status": "published",
   "created": 1796399957.7374187,
   "title": "Du hast Angst vor deinem Potenzial! Die Wahrheit",
   "description": "Warum deine größte Angst nicht das Scheitern ist, sondern dein echter Erfolg.\nFaulheit oder Angst – was bremst dich mehr?",
@@ -11780,6 +11780,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b12e55e3ed45c99ed4c73d1",
+  "yt_status": "Zernio: published",
+  "yt_id": "_sCusmf2q-I",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b12e55e3ed45c99ed4c73d1",
+  "error": null
  }
 ]
