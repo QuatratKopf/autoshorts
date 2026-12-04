@@ -1455,6 +1455,9 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   „Wort sofort nach“ – drei Sekunden Sprache ohne Untertitel, die Augen in der Wand waren nur eine halbe Sekunde zu sehen. `ai.match_words`: Steht neben
   einem Loch von über einer Sekunde eine Folge von mindestens drei Wörtern im Abstand unter 0,14 s, gelten sie als nicht gehört und werden über das Loch
   verteilt (Selbsttest `_crammed_words`). Veröffentlicht wurde der dritte Neubau (292), bei dem der Abgleich 98 % erkannte.
+- Selbsttest „Video 242“ (Sitzen auf dem Sofa): Der Messpunkt am Boden traf im vollen Lauf den Schlagschatten der Figur auf dem Holzboden, der fast die
+  Farbe des Hockers hat (Fehlalarm, das Bild war richtig – einzeln lief der Test durch). Gemessen wird jetzt auf Höhe des Hockers gegen eine Gegenprobe
+  ohne Sofa-Ausnahme.
 - Die neuen Requisiten setzt nur die Regie (`extras.SPOOK_FLAT`, ohne Größen-Umrechnung). Kein Vorbild aus Film oder Spiel.
 - Selbsttest: `_spuk289`.
 - Noch offen: Flüstern hat keine eigene Geste (die Figur redet), die Kerzen-Großaufnahme steht vor blauem Verlauf statt im Flur, Geräusche (Schritte, Kichern)

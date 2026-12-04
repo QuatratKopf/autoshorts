@@ -4087,8 +4087,14 @@ def main():
                 im_ = extras.creature("vacuum", 1.1, f_, 0.6 if act_ == "talk" else 0.0, mood_, 1.0, act_)[0]
                 assert im_.getbbox() and im_.getbbox()[2] - im_.getbbox()[0] > 300, "Staubsauger-Figur wird gezeichnet"
         seat = frame(dict(scs[4], actors=[dict(a_) for a_ in scs[4]["actors"]], look="cartoon"), cast_s, 2.0).convert("RGB")
-        px = seat.getpixel((800, places.GROUND - 12))
-        assert not (abs(px[0] - 150) < 12 and abs(px[1] - 104) < 12 and abs(px[2] - 70) < 12), ("kein Hocker vor dem Sofa", px)
+        px = seat.getpixel((845, places.GROUND - 45))               # auf Höhe des Hockers, nicht am Boden: dort lag der Schlagschatten der Figur auf dem Holzboden fast in der Hockerfarbe (Fehlalarm im vollen Lauf, Prüfung 4.12.2026)
+        keep_seat = stage.SOFA_SEAT
+        try:                                                         # Gegenprobe: ohne Sofa-Ausnahme steht dort der Hocker
+            stage.SOFA_SEAT = (0, 0)
+            px_h = frame(dict(scs[4], actors=[dict(a_) for a_ in scs[4]["actors"]], look="cartoon"), cast_s, 2.0).convert("RGB").getpixel((845, places.GROUND - 45))
+        finally:
+            stage.SOFA_SEAT = keep_seat
+        assert sum(abs(px[i_] - px_h[i_]) for i_ in range(3)) > 60, ("kein Hocker vor dem Sofa", px, px_h)   # stünde der Hocker auch im echten Bild, wären beide Punkte gleich
     check("Video 242: Staubsauger als Figur, Sitzen auf dem Sofa, kein Schuh ohne Anlass", _pruef2911)
 
     def _speech237():                                            # Prüfung 28.11.2026, Video 237 („Dein größter Gegner schaut dich jeden Morgen im Spiegel an“)
