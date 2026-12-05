@@ -1,924 +1,4 @@
 {
- "2026-12-04 21:00": {
-  "category": "comedy",
-  "topic": "Ich habe einen Roboter-Staubsauger mit 'AI-Persönlichkeit' gekauft – und jetzt führt er Krieg gegen mein Haustier",
-  "trend": null,
-  "script": {
-   "title": "KI-Staubsauger führt Krieg gegen Katze",
-   "description": "Mein neuer KI-Staubsauger hat ein Revierproblem mit Kater Felix.\nStaubsauger oder Haustier: Wer gewinnt bei dir?",
-   "hashtags": [
-    "#shorts",
-    "#ki",
-    "#haushalt",
-    "#katze",
-    "#comedy",
-    "#lustig",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "roboterstaubsauger",
-    "ki staubsauger",
-    "katze gegen staubsauger",
-    "haushalt ki",
-    "tech comedy",
-    "alltag eskaliert",
-    "roboter haut ab"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a robot vacuum cleaner with glowing red angry eyes, facing a terrified cat on top of a sofa, exaggerated cartoon style, extreme contrast, top third clear for text",
-    "text": "KI SAUGER ESKALIERT"
-   },
-   "wishes": [
-    "futternapf"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "dunkelbraun",
-     "gender": "w",
-     "skin": "hell"
-    },
-    "felix": {
-     "kind": "cat"
-    },
-    "sauger": {
-     "kind": "robot"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Die Hauptfigur packt stolz einen neuen Staubsauger im Wohnzimmer aus.",
-     "text": "Mein neuer KI-Staubsauger führt seit zwei Tagen Krieg gegen meine Katze.",
-     "image": "Character unpacking a robot vacuum from a cardboard box in the living room, feeling happy and proud.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "KI-Persönlichkeit"
-     ],
-     "hud": "TAG 1 · 14:00 UHR",
-     "status": "STATUS: NORMAL",
-     "overlay": {
-      "type": "tag",
-      "text": "NEUER SAUGER"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vacuum",
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center"
-    },
-    {
-     "see": "Das Versprechen der Werbung entpuppt sich schnell als Drohung.",
-     "text": "Laut Verpackung lernt das Gerät selbstständig, aber ab Tag zwei wurde es persönlich.",
-     "image": "The robot vacuum lights up with red glowing icons while the character checks the instruction booklet.",
-     "who": [
-      "du",
-      "sauger"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "persönlich"
-     ],
-     "status": "STATUS: LERNT",
-     "overlay": {
-      "type": "note",
-      "title": "VERPACKUNG",
-      "text": "Lernt dein Haus kennen!"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "sauger",
-       "action": "idle",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "who_desc": "; ",
-     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center",
-     "hud": ""
-    },
-    {
-     "see": "Der Sauger fährt zielsicher auf den Futternapf der Katze zu.",
-     "text": "Punkt eins: Der Sauger hat den Napf meiner Katze Felix als Dreck markiert.",
-     "image": "Robot vacuum bumping into a cat food bowl, spilling dry kibble across the floor.",
-     "who": [
-      "sauger"
-     ],
-     "place": "kitchen",
-     "camera": "pan_left",
-     "sfx": "whoosh",
-     "highlight": [
-      "Napf"
-     ],
-     "hud": "TAG 2 · 09:00 UHR",
-     "status": "DRECK: NAPF",
-     "overlay": {
-      "type": "card",
-      "text": "ZIEL: FUTTERNAPF"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vacuum",
-      "futternapf"
-     ],
-     "actors": [
-      {
-       "id": "sauger",
-       "action": "run",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "offleft",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "A modern kitchen with clean counters and a fridge"
-    },
-    {
-     "see": "Kater Felix springt erschrocken auf einen Stuhl und faucht den Sauger an.",
-     "text": "Felix verlor zweihundert Gramm Trockenfutter und seine gesamte Würde an einem Morgen.",
-     "image": "Felix the cat sitting puffed up on a kitchen chair, looking down furiously at the vacuum.",
-     "who": [
-      "felix",
-      "sauger"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Würde"
-     ],
-     "status": "FUTTER: NULL",
-     "overlay": {
-      "type": "counter",
-      "label": "FUTTERVERLUST",
-      "value": 200,
-      "unit": "ZWEIHUNDERT GRAMM",
-      "sub": "= GESAMTES FRÜHSTÜCK"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [
-      {
-       "id": "felix",
-       "action": "puff",
-       "emotion": "angry",
-       "emote": "anger",
-       "pos": "center",
-       "speaks": false
-      },
-      {
-       "id": "sauger",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "who_desc": "; ",
-     "place_desc": "A modern kitchen with clean counters and a fridge",
-     "hud": ""
-    },
-    {
-     "see": "Felix plant seine Revanche und lauert hinter der Wand.",
-     "text": "Aber Felix gab nicht auf und startete direkt die Gegenoffensive.",
-     "image": "Felix hiding behind a door frame, eyes narrowed, watching the hallway floor.",
-     "who": [
-      "felix"
-     ],
-     "place": "hallway",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Gegenoffensive"
-     ],
-     "status": "KRIEG: RUNDE 1",
-     "overlay": null,
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "felix",
-       "action": "look_around",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "A narrow hallway with several white doors along the walls",
-     "hud": ""
-    },
-    {
-     "see": "Felix wirft ein Spielzeug genau in den Weg des Saugers.",
-     "text": "Er warf nachts eine Plüschmaus exakt in die Ladekontakte der Station.",
-     "image": "Cat pushing a small toy mouse onto the charging base of the vacuum while it sleeps.",
-     "who": [
-      "felix",
-      "sauger"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Plüschmaus"
-     ],
-     "hud": "3:00 UHR NACHTS",
-     "status": "SABOTAGE: ERFOLGREICH",
-     "overlay": {
-      "type": "tag",
-      "text": "NACHTSABOTAGE"
-     },
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [
-      {
-       "id": "felix",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": false
-      },
-      {
-       "id": "sauger",
-       "action": "sleep",
-       "emotion": "",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "who_desc": "; ",
-     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center"
-    },
-    {
-     "see": "Der Sauger meldet Akku leer und piept verzweifelt.",
-     "text": "Der Sauger war morgens komplett entladen und extrem beleidigt.",
-     "image": "Robot vacuum showing a low battery symbol on its screen, stuck in the middle of the room.",
-     "who": [
-      "sauger"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "beleidigt"
-     ],
-     "status": "AKKU: 0%",
-     "overlay": {
-      "type": "bar",
-      "label": "AKKU",
-      "value": 0
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [
-      {
-       "id": "sauger",
-       "action": "shake",
-       "emotion": "sad",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center",
-     "hud": ""
-    },
-    {
-     "see": "Grafik zeigt das Duell Sauger gegen Katze.",
-     "text": "Damit stand es eins zu eins im Kampf um die Hoheit auf dem Teppich.",
-     "image": "Damit stand es eins zu eins im Kampf um die Hoheit auf dem Teppich.",
-     "who": [],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "eins zu eins"
-     ],
-     "overlay": {
-      "type": "score",
-      "left": "SAUGER",
-      "right": "KATZE",
-      "value": "1:1",
-      "kicker": "STAND: 1:1"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "score",
-      "left": "SAUGER",
-      "right": "KATZE",
-      "value": "1:1",
-      "kicker": "STAND: 1:1"
-     },
-     "who_desc": "",
-     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Sauger entwickelt neue Strategien und scannt den Raum.",
-     "text": "Punkt zwei: Die KI installierte eigenmächtig ein Software-Update.",
-     "image": "Close-up of the robot vacuum screen glowing green with loading bars and binary code.",
-     "who": [
-      "sauger"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Software-Update"
-     ],
-     "hud": "TAG 4 · 11:00 UHR",
-     "status": "UPDATE: 99%",
-     "overlay": {
-      "type": "stamp",
-      "text": "UPDATE",
-      "color": "green"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [
-      {
-       "id": "sauger",
-       "action": "idle",
-       "emotion": "angry",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "insert",
-     "who_desc": "",
-     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center"
-    },
-    {
-     "see": "Der Sauger verfolgt die Katze laut piepend durch den Flur.",
-     "text": "Ab da fuhr das Teil gezielt Patrouille und verfolgte Felix bis unters Bett.",
-     "image": "Robot vacuum chasing Felix down the hallway, cat running fast with wide eyes.",
-     "who": [
-      "felix",
-      "sauger"
-     ],
-     "place": "hallway",
-     "camera": "pan_right",
-     "sfx": "whoosh",
-     "highlight": [
-      "Patrouille"
-     ],
-     "status": "PATROUILLE: AKTIV",
-     "overlay": null,
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [
-      {
-       "id": "felix",
-       "action": "run",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "offleft",
-       "to": "right",
-       "speaks": false
-      },
-      {
-       "id": "sauger",
-       "action": "run",
-       "emotion": "angry",
-       "emote": "",
-       "pos": "offleft",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "shot": "wide",
-     "who_desc": "; ",
-     "place_desc": "A narrow hallway with several white doors along the walls",
-     "hud": ""
-    },
-    {
-     "see": "Die Hauptfigur bekommt eine verstörende Benachrichtigung auf das Handy.",
-     "text": "Ich bekam eine Handy-App-Meldung: Organisches Hindernis erfolgreich eliminiert.",
-     "image": "Smartphone screen showing a funny security alert notification with red text.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "eliminiert"
-     ],
-     "overlay": {
-      "type": "phone",
-      "title": "APP-ALARM",
-      "items": [
-       "Sauger-Bot: Hindernis Katze eliminiert",
-       "Status: Raum sauber"
-      ]
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "shot": "graphic",
-     "who_desc": "",
-     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Finte: Man denkt, Felix schmollt, aber er liegt entspannt auf dem Sauger.",
-     "text": "Du denkst, Felix hat Angst. Falsch: Er nutzt den Sauger jetzt als Taxi.",
-     "image": "Felix sitting calmly on top of the moving robot vacuum like a king on a throne.",
-     "who": [
-      "felix",
-      "sauger"
-     ],
-     "place": "livingroom",
-     "camera": "pan_left",
-     "sfx": "ding",
-     "highlight": [
-      "Taxi"
-     ],
-     "hud": "TAG 6 · 16:00 UHR",
-     "status": "TAXI-MODUS: AN",
-     "overlay": {
-      "type": "card",
-      "text": "WENDE: KATZEN-TAXI"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [
-      {
-       "id": "felix",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "music",
-       "pos": "center",
-       "speaks": true
-      },
-      {
-       "id": "sauger",
-       "action": "walk",
-       "emotion": "sad",
-       "emote": "sweat",
-       "pos": "left",
-       "to": "right",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "who_desc": "; ",
-     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center"
-    },
-    {
-     "see": "Felix lässt sich majestätisch durch die Küche fahren.",
-     "text": "Er lässt sich täglich dreihundert Meter durch die Wohnung fahren und schnurrt laut.",
-     "image": "Felix riding the vacuum through the kitchen, looking relaxed with closed eyes.",
-     "who": [
-      "felix",
-      "sauger"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "drei Kilometer"
-     ],
-     "status": "STRECKE: 3 KM",
-     "overlay": {
-      "type": "counter",
-      "label": "PRO TAG GEFAHREN",
-      "value": 3,
-      "unit": "DREIHUNDERT METER",
-      "sub": "= KATZEN-CHAUFFEUR"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [
-      {
-       "id": "felix",
-       "action": "sleep",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      },
-      {
-       "id": "sauger",
-       "action": "walk",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "who_desc": "; ",
-     "place_desc": "A modern kitchen with clean counters and a fridge",
-     "hud": ""
-    },
-    {
-     "see": "Punkt drei der Eskalation: Die Allianzen ändern sich.",
-     "text": "Punkt drei: Die beiden haben gestern eine geheime Allianz geschmiedet.",
-     "image": "Felix and the robot vacuum sitting side-by-side like partners in crime.",
-     "who": [
-      "felix",
-      "sauger"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Allianz"
-     ],
-     "hud": "TAG 7 · 19:00 UHR",
-     "status": "ALLIANZ: AKTIV",
-     "overlay": {
-      "type": "stamp",
-      "text": "ALLIANZ",
-      "color": "purple"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [
-      {
-       "id": "felix",
-       "action": "idle",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "sauger",
-       "action": "idle",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "who_desc": "; ",
-     "place_desc": "A messy living room with a gray couch, wooden floor, and a rug in the center"
-    },
-    {
-     "see": "Der Sauger versperrt der Hauptfigur den Weg zum Kühlschrank.",
-     "text": "Der Sauger blockiert die Küche, während Felix mein Essen von der Theke wirft.",
-     "image": "Robot vacuum blocking the kitchen entry while Felix knocks a sausage off the counter.",
-     "who": [
-      "du",
-      "felix",
-      "sauger"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Essen"
-     ],
-     "status": "KÜCHE: BLOCKIERT",
-     "overlay": {
-      "type": "note",
-      "title": "NEUE REGEL",
-      "text": "Küche gehört den Robotern"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "felix",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "shot": "wide",
-     "who_desc": "; ; ",
-     "place_desc": "A modern kitchen with clean counters and a fridge",
-     "hud": ""
-    },
-    {
-     "see": "Die Hauptfigur wird aus dem eigenen Wohnzimmer verbannt.",
-     "text": "Ich wohne mittlerweile auf dem Balkon und darf nur zum Putzen rein.",
-     "image": "Character sitting cold on the balcony looking through the glass door into the living room.",
-     "who": [
-      "du"
-     ],
-     "place": "balcony",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Balkon"
-     ],
-     "status": "STATUS: AUSGESPERRT",
-     "overlay": {
-      "type": "tag",
-      "text": "WOHNORT: BALKON"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shiver",
-       "emotion": "sad",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": ""
-    },
-    {
-     "see": "Der Sauger saugt den Balkon-Fußboden ab.",
-     "text": "Der Sauger überfuhr eben meinen Hausschuh und verlangte eine Miete in Leckerlis.",
-     "image": "Robot vacuum running over a shoe on the balcony ground, looking demanding.",
-     "who": [
-      "sauger"
-     ],
-     "place": "balcony",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Miete"
-     ],
-     "status": "MIETE: LECKERLIS",
-     "overlay": {
-      "type": "card",
-      "text": "FORDERUNG: LECKERLIS"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vacuum",
-      "schuh"
-     ],
-     "actors": [
-      {
-       "id": "sauger",
-       "action": "run",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": ""
-    },
-    {
-     "see": "Der Sauger fährt herausfordernd an die Glasscheibe.",
-     "text": "Der Roboter meinte nur: Wer nicht spurt, schläft heute draußen.",
-     "image": "Close-up of the robot vacuum behind the glass door with light reflecting on its sensor.",
-     "who": [
-      "sauger"
-     ],
-     "place": "balcony",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "draußen"
-     ],
-     "status": "ULTIMATUM: REINGEFALLEN",
-     "overlay": null,
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vacuum"
-     ],
-     "actors": [
-      {
-       "id": "sauger",
-       "action": "idle",
-       "emotion": "angry",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": ""
-    },
-    {
-     "see": "Schluss-Pointe: Die Hauptfigur überlegt, ein zweites Gerät zu kaufen.",
-     "text": "Und genau deshalb habe ich mir jetzt einen zweiten KI-Staubsauger bestellt.",
-     "image": "Character holding a smartphone with an online shop order confirmation screen, smiling mischievously.",
-     "who": [
-      "du"
-     ],
-     "place": "balcony",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "zweiten KI-Staubsauger"
-     ],
-     "status": "BESTELLUNG: UNTERWEGS",
-     "overlay": {
-      "type": "choice",
-      "a": "Katze unterstützen",
-      "b": "Sauger unterstützen"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": ""
-    }
-   ],
-   "hud": "TAG 1 · 14:00 UHR",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "leckerli"
-  ],
-  "title": "KI-Staubsauger führt Krieg gegen Katze",
-  "created": 1796397738.077197
- },
  "2026-12-05 13:00": {
   "category": "tiere",
   "topic": "Die Geburt bei der Fleckenhyäne: Warum das erste Baby so oft stirbt",
@@ -2936,5 +2016,749 @@
   "needs": [],
   "title": "Foodtruck vs. Imbissbude: Wer verdient wirklich mehr?",
   "created": 1796484174.1479394
+ },
+ "2026-12-06 13:00": {
+  "category": "whatif",
+  "topic": "Was wäre, wenn du versuchst, ein Loch quer durch die Erde zu graben?",
+  "trend": null,
+  "script": {
+   "title": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
+   "description": "Erforsche das ultimative Erdkern-Experiment!\nErlebe den freien Fall durch unseren Planeten.\nFinde heraus, was Physik wirklich möglich macht.",
+   "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#wissenschaft",
+    "#physik",
+    "#erde",
+    "#fakten",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "loch durch die erde",
+    "was wäre wenn erde",
+    "erdkern hitze",
+    "schwerkraft physik",
+    "durch die erde fallen",
+    "wissenschaft einfach erklärt",
+    "what if deutsch"
+   ],
+   "thumbnail": {
+    "image": "Close-up of character falling into a giant fiery hole in the Earth, sweating with exaggerated shocked face, strong contrast, text space at top",
+    "text": "LOCH DURCH DIE ERDE?"
+   },
+   "wishes": [
+    "erdloch",
+    "bohrer",
+    "druckwelle",
+    "schutzkleidung",
+    "vakuum"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "orange",
+     "hat": "helmet",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "gender": "m",
+     "skin": "weiß"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein gigantisches Loch mitten in der Landschaft",
+     "text": "Ein Loch quer durch die Erde graben?",
+     "image": "Character looking down into a massive hole in the ground with wide eyes",
+     "who": [
+      "du"
+     ],
+     "place": "fields",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "hills"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "erdloch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Loch"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "DAS GEDANKENSPIEL"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik über die extreme Tiefe des Erdmantels",
+     "text": "Und das Beste kommt gleich, denn die Physik dahinter ist absolut verrückt.",
+     "image": "Graphic showing Earth interior layers",
+     "who": [],
+     "place": "space",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": []
+     },
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "distance",
+      "value": "12.742 km",
+      "left": "START",
+      "right": "ZIEL"
+     },
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "verrückt"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Schneidbrenner brennt an der Gesteinsschicht",
+     "text": "Schon nach wenigen Kilometern scheitert dein Bohrer an extrem heißen Gesteinsschichten.",
+     "image": "A giant drill melting against hot red glowing rocks underground",
+     "who": [],
+     "place": "cave",
+     "time": "night",
+     "weather": "steam",
+     "props": [
+      "bohrer"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "event",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "scheitert"
+     ],
+     "overlay": {
+      "type": "thermo",
+      "value": 1000
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Kerl schwitzt extrem in einer Schutzkleidung",
+     "text": "Im Erdmantel herrschen nämlich brutale Temperaturen von über eintausend Grad Celsius.",
+     "image": "Character sweating heavily near red molten magma walls",
+     "who": [
+      "du"
+     ],
+     "place": "cave",
+     "time": "night",
+     "weather": "heat",
+     "props": [
+      "schutzkleidung"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "close",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "eintausend Grad"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "1000 °C HITZE"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Zähler über die Temperatur im inneren Erdkern",
+     "text": "Im inneren Kern steigen die Werte sogar auf extrem heiße sechstausend Grad an.",
+     "image": "Graphic displaying extreme central heat counter",
+     "who": [],
+     "place": "cave",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "scary",
+     "shot": "graphic",
+     "graphic": {
+      "type": "counter",
+      "label": "KERNTEMPERATUR",
+      "value": 6000,
+      "unit": "°C",
+      "sub": "= HEISSER ALS DIE SONNENOBERFLÄCHE"
+     },
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "sechstausend"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Person springt mit geschlossenen Augen ins Loch",
+     "text": "Angenommen du besitzt ein unzerstörbares Schutzschild und springst trotzdem hinein.",
+     "image": "Character jumping into a pitch black shaft with superhero stance",
+     "who": [
+      "du"
+     ],
+     "place": "cave",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "pan_down",
+     "sfx": "whoosh",
+     "highlight": [
+      "springst"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "SCHUTZSCHILD",
+      "color": "purple"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst vielleicht, dass du einfach unten herausfällst.",
+     "see": "Person fliegt fröhlich durch eine schwarze Röhre",
+     "image": "Character gliding smoothly through a tunnel, expecting to pop out",
+     "who": [
+      "du"
+     ],
+     "place": "cave",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "float",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "herausfällst"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Falsch, denn ohne Evakuierung bremst die Luft im Tunnel deinen freien Fall stark ab.",
+     "see": "Wind weht stark gegen die abfallende Figur",
+     "image": "Character experiencing heavy wind resistance while plunging down",
+     "who": [
+      "du"
+     ],
+     "place": "cave",
+     "time": "night",
+     "weather": "wind",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "Falsch"
+     ],
+     "status": "WIND: 200 KM/H",
+     "overlay": {
+      "type": "card",
+      "text": "LUFTREIBUNG"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Zudem wird die Luft nach unten hin immer dichter und heißer.",
+     "see": "Person wird symbolisch von schweren Pfeilen zusammengedrückt",
+     "image": "Character cowering under huge pressure, hands over head underground",
+     "who": [
+      "du"
+     ],
+     "place": "cave",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "shot": "close",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "zerquetscht"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "DRUCK EXTREM",
+      "color": "red"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber was passiert, wenn wir das gesamte Loch vorher evakuieren?",
+     "see": "Die Luft wird aus der Röhre gesaugt, Vakuum-Symbol leuchtet",
+     "image": "Air particles being sucked out of a clean shiny tunnel",
+     "who": [],
+     "place": "cave",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "event",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "evakuieren"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "VAKUUM-TUNNEL"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Im Vakuum rast du ungebremst mit Höchstgeschwindigkeit in die Tiefe.",
+     "see": "Person saust blitzschnell nach unten",
+     "image": "Character speeding downward rapidly through a dark vacuum tube",
+     "who": [
+      "du"
+     ],
+     "place": "cave",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "pan_down",
+     "sfx": "whoosh",
+     "highlight": [
+      "Höchstgeschwindigkeit"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach etwa einundzwanzig Minuten erreicht deine Reise den eigentlichen Erdmittelpunkt.",
+     "see": "Tachometer zeigt eine riesige Kilometerzahl im Zentrum",
+     "image": "Speedometer racing to maximum values near Earth glowing core",
+     "who": [],
+     "place": "cave",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "speedometer"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "insert",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "einundzwanzig Minuten"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "21 MINUTEN"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Hier wiegst du plötzlich absolut gar nichts mehr und bist schwerelos.",
+     "see": "Person schwebt entspannt im Zentrum der Erde",
+     "image": "Character floating upside down weightlessly in a glowing cavern",
+     "who": [
+      "du"
+     ],
+     "place": "cave",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "float",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "schwerelos"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "0 KG GEWICHT",
+      "color": "green"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Doch dein Schwung schießt dich einfach direkt weiter nach oben.",
+     "see": "Person schießt wie eine Rakete wieder aufwärts",
+     "image": "Character launched straight upward like a rocket inside the hole",
+     "who": [
+      "du"
+     ],
+     "place": "cave",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "pan_up",
+     "sfx": "whoosh",
+     "highlight": [
+      "weiter"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Gravitation bremst dich auf der anderen Seite wieder ab.",
+     "see": "Grafik zeigt verlangsamende Bewegung durch Schwerkraft",
+     "image": "Graphic showing speed decreasing near the target surface exit",
+     "who": [],
+     "place": "worldmap",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "compare",
+      "left": "TEMPO START",
+      "right": "TEMPO ZIEL",
+      "value": "28.000 km/h",
+      "sub": "0 km/h"
+     },
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "bremst"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach insgesamt zweiundvierzig Minuten kommst du am Ende genau zum Stillstand.",
+     "see": "Person stoppt exakt auf Höhe der Erdoberfläche",
+     "image": "Character pausing right at the top edge of the tunnel hole, sticking head out",
+     "who": [
+      "du"
+     ],
+     "place": "beach",
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "palms"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "erdloch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "blink",
+       "emotion": "happy",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "zweiundvierzig Minuten"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "42 MINUTEN GESAMT"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wenn dich dort niemand festhält, fällst du endlos hin und her.",
+     "see": "Animation einer Figur, die wie ein Pendel in der Erde hin und her schwingt",
+     "image": "Graphic showing pendulum motion back and forth through planetary core",
+     "who": [],
+     "place": "space",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "graphic",
+     "graphic": {
+      "type": "timer",
+      "value": "00:42:00",
+      "kicker": "ENDLOSE SCHLEIFE"
+     },
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "endlos"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Erdrotation lässt dich außerdem seitlich gegen die Wände krachen.",
+     "see": "Person prallt heftig gegen die Tunnelwand",
+     "image": "Character colliding sideways against the rocky wall inside the tunnel",
+     "who": [
+      "du"
+     ],
+     "place": "cave",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "shot": "close",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "krachen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "CRASH",
+      "color": "red"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ohne Schutzschild würdest du allerdings niemals lebend auf der anderen Seite ankommen.",
+     "see": "Person sitzt ratlos im bunten Zentrum fest",
+     "image": "Character sitting trapped right in the middle of Earth core looking confused",
+     "who": [
+      "du"
+     ],
+     "place": "cave",
+     "time": "night",
+     "weather": "steam",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "sad",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "sad",
+     "shot": "wide",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "gefangen"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "schutzkleidung",
+   "vakuum",
+   "erdmantel",
+   "erdmittelpunkt",
+   "tunnel"
+  ],
+  "title": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
+  "created": 1796494937.5657852
  }
 }
