@@ -1,18 +1,18 @@
 {
- "updated": 1796483151.985191,
+ "updated": 1796485853.1599915,
  "enough": true,
- "counted": 70,
+ "counted": 71,
  "total": 72,
  "needed": 6,
  "categories": [
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
-   "n": 8,
-   "avg_views": 1967,
-   "avg_likes": 42.0,
-   "like_rate": 2.13,
-   "avg_score": 2618
+   "n": 9,
+   "avg_views": 1935,
+   "avg_likes": 42.6,
+   "like_rate": 2.2,
+   "avg_score": 2592
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 16,
-   "avg_views": 1630,
+   "avg_views": 1631,
    "avg_likes": 44.6,
-   "like_rate": 2.73,
-   "avg_score": 2304
+   "like_rate": 2.74,
+   "avg_score": 2306
   },
   {
    "slug": "fakten",
@@ -72,10 +72,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 5,
-   "avg_views": 1292,
+   "avg_views": 1291,
    "avg_likes": 36.8,
    "like_rate": 2.85,
-   "avg_score": 1852
+   "avg_score": 1851
   },
   {
    "slug": "tiere",
@@ -119,15 +119,15 @@
   "grusel": 0.72,
   "tiere": 0.89,
   "whatif": 1.13,
-  "comedy": 1.28,
+  "comedy": 1.27,
   "vergleich": 0.97,
-  "motivation": 0.91,
+  "motivation": 0.9,
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1967 Aufrufe, 2.13 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1935 Aufrufe, 2.2 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 722 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2077 zu 1559 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2083 zu 1559 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
+  "eines",
   "klassikers",
-  "scheibe",
-  "jede"
+  "scheibe"
  ],
  "top": [
   {
@@ -189,11 +189,11 @@
    "id": 139,
    "title": "Dieses winzige Tier ist zäher als ein Löwe",
    "category": "tiere",
-   "views": 2189,
+   "views": 2188,
    "likes": 56,
    "comments": 0,
    "shares": 1,
-   "score": 3069
+   "score": 3068
   }
  ],
  "flop": [
