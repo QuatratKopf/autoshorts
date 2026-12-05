@@ -1,5 +1,5 @@
 {
- "updated": 1796477749.24268,
+ "updated": 1796479551.249851,
  "enough": true,
  "counted": 70,
  "total": 72,
@@ -36,10 +36,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 16,
-   "avg_views": 1629,
+   "avg_views": 1630,
    "avg_likes": 44.6,
-   "like_rate": 2.74,
-   "avg_score": 2303
+   "like_rate": 2.73,
+   "avg_score": 2304
   },
   {
    "slug": "fakten",
@@ -54,10 +54,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 5,
-   "avg_views": 1477,
+   "avg_views": 1489,
    "avg_likes": 32.0,
-   "like_rate": 2.17,
-   "avg_score": 1969
+   "like_rate": 2.15,
+   "avg_score": 1981
   },
   {
    "slug": "storys",
@@ -72,10 +72,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 5,
-   "avg_views": 1291,
+   "avg_views": 1292,
    "avg_likes": 36.8,
    "like_rate": 2.85,
-   "avg_score": 1851
+   "avg_score": 1852
   },
   {
    "slug": "tiere",
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 4,
-   "avg_views": 1084,
+   "avg_views": 1085,
    "avg_likes": 25.0,
-   "like_rate": 2.31,
-   "avg_score": 1474
+   "like_rate": 2.3,
+   "avg_score": 1475
   },
   {
    "slug": "musik",
@@ -127,13 +127,12 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1967 Aufrufe, 2.14 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 722 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2076 zu 1558 Punkte).",
-  "Wörter in starken Titeln: vier, gänsehaut, verschwindet."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2077 zu 1559 Punkte).",
+  "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
   "vier",
-  "gänsehaut",
-  "verschwindet"
+  "gänsehaut"
  ],
  "words_bad": [
   "spiegel",
@@ -141,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "scheibe",
+  "klassikers",
   "eines",
-  "jede"
+  "scheibe"
  ],
  "top": [
   {
