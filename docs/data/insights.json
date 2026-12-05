@@ -1,18 +1,18 @@
 {
- "updated": 1796485853.1599915,
+ "updated": 1796487714.3584163,
  "enough": true,
  "counted": 71,
- "total": 72,
+ "total": 73,
  "needed": 6,
  "categories": [
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 9,
-   "avg_views": 1935,
+   "avg_views": 1947,
    "avg_likes": 42.6,
-   "like_rate": 2.2,
-   "avg_score": 2592
+   "like_rate": 2.19,
+   "avg_score": 2604
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 16,
-   "avg_views": 1631,
+   "avg_views": 1633,
    "avg_likes": 44.6,
-   "like_rate": 2.74,
-   "avg_score": 2306
+   "like_rate": 2.73,
+   "avg_score": 2308
   },
   {
    "slug": "fakten",
@@ -72,10 +72,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 5,
-   "avg_views": 1291,
+   "avg_views": 1292,
    "avg_likes": 36.8,
    "like_rate": 2.85,
-   "avg_score": 1851
+   "avg_score": 1852
   },
   {
    "slug": "tiere",
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 4,
-   "avg_views": 1085,
+   "avg_views": 1086,
    "avg_likes": 25.0,
    "like_rate": 2.3,
-   "avg_score": 1475
+   "avg_score": 1476
   },
   {
    "slug": "musik",
@@ -125,9 +125,9 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1935 Aufrufe, 2.2 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1947 Aufrufe, 2.19 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 722 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2083 zu 1559 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2085 zu 1560 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "eines",
-  "klassikers",
-  "scheibe"
+  "scheibe",
+  "jede",
+  "eines"
  ],
  "top": [
   {
@@ -189,11 +189,11 @@
    "id": 139,
    "title": "Dieses winzige Tier ist zäher als ein Löwe",
    "category": "tiere",
-   "views": 2188,
+   "views": 2189,
    "likes": 56,
    "comments": 0,
    "shares": 1,
-   "score": 3068
+   "score": 3069
   }
  ],
  "flop": [
