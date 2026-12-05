@@ -1,0 +1,570 @@
+{
+ "title": "Hyänen-Geburt: Warum das erste Baby fast immer tödlich ist",
+ "scenes": [
+  {
+   "text": "Die Geburt bei Fleckenhyänen ist ein absoluter Albtraum.",
+   "see": "Ein weiblicher Hyänen-Kopf blickt geschockt in die Kamera in der Savanne",
+   "place": "savannah",
+   "time": "day",
+   "weather": "heat",
+   "actors": [
+    {
+     "id": "hyena",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "hyena",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Besonders das erste Baby kostet in der Natur oft Mutter und Kind das Leben.",
+   "see": "Das Mädchen deutet schockiert auf eine Warnung",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_hyena",
+     "kind": "hyena",
+     "action": "idle",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 350,
+     "hero": true,
+     "_ksz": 1.0
+    },
+    {
+     "id": "_hyena_cub1",
+     "kind": "hyena_cub",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 840,
+     "hero": true,
+     "_ksz": 0.46
+    }
+   ]
+  },
+  {
+   "text": "Nummer eins: Weibliche Fleckenhyänen haben einen extrem hohen Testosteronspiegel im Blut.",
+   "see": "Große Einblendung der Nummer Eins",
+   "place": "lab",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "chart",
+    "kicker": "KURS",
+    "label": "TESTOSTERON",
+    "dark": false
+   }
+  },
+  {
+   "text": "Dadurch sind sie viel größer, aggressiver und dominieren das gesamte Rudel ohne Gnade.",
+   "see": "Hyäne wirkt riesig und muskulös im Vergleich zur Hauptfigur",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "hyena",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "angry",
+     "emote": "",
+     "kind": "hyena",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 290,
+     "hero": false,
+     "_ksz": 0.9
+    },
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "left",
+     "say": "",
+     "pos": 840
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Aber dieser Hormonschub hat eine völlig verrückte anatomische Auswirkung auf den Körper.",
+   "see": "Das Mädchen untersucht ein Anatomie-Poster verwirrt",
+   "place": "lab",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "ANATOMIE"
+   }
+  },
+  {
+   "text": "Sie bilden einen sogenannten Pseudopenis aus, der sechzehn Zentimeter lang werden kann.",
+   "see": "Grafik zeigt das äußere Merkmal des Weibchens",
+   "place": "lab",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "distance",
+    "value": "16 cm",
+    "left": "BASIS",
+    "right": "SPITZE",
+    "dark": false
+   }
+  },
+  {
+   "text": "Du denkst, das ist nur eine optische Besonderheit der Natur?",
+   "see": "Mädchen hält sich geschockt den Kopf",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Falsch – denn durch genau dieses enge Organ müssen sie ihre Babys gebären.",
+   "see": "Mädchen schüttelt den Kopf als Finte",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_hyena",
+     "kind": "hyena",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 740,
+     "hero": true,
+     "_ksz": 1.0
+    },
+    {
+     "id": "_hyena_cub1",
+     "kind": "hyena_cub",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 250,
+     "hero": true,
+     "_ksz": 0.46
+    }
+   ],
+   "overlay": {
+    "type": "stamp",
+    "text": "ENG",
+    "color": "orange"
+   }
+  },
+  {
+   "text": "Nummer zwei: Ein Neugeborenes wiegt bereits über ein Kilogramm bei der Geburt.",
+   "see": "Vergleichs-Grafik mit dem Gewicht des Babys",
+   "place": "lab",
+   "time": "day",
+   "props": [
+    {
+     "type": "scale"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "number",
+    "kicker": "BABY-GEWICHT",
+    "value": "2 KG",
+    "label": "BEI GEBURT",
+    "dark": false
+   }
+  },
+  {
+   "text": "Das entspricht etwa zehn Prozent des gesamten Körpergewichts der Mutter.",
+   "see": "Hyänen-Baby knurrt sofort aggressiv",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_hyena",
+     "kind": "hyena",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 350,
+     "hero": true,
+     "_ksz": 1.0
+    },
+    {
+     "id": "_hyena_cub1",
+     "kind": "hyena_cub",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 840,
+     "hero": true,
+     "_ksz": 0.46
+    }
+   ],
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 10,
+    "unit": "%"
+   }
+  },
+  {
+   "text": "Rechne das mal auf den Menschen um: Das wäre ein sechs Kilo schweres Baby.",
+   "see": "Mädchen rechnet verzweifelt an einer Notiz",
+   "place": "lab",
+   "time": "day",
+   "props": [
+    {
+     "type": "scale"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "= 6 KG BABY"
+   }
+  },
+  {
+   "text": "Beim ersten Baby reißt der Geburtskanal deshalb fast immer vollständig auf.",
+   "see": "Zähler zeigt die extrem hohe Sterberate bei Erstgebärenden",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_hyena",
+     "kind": "hyena",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 740,
+     "hero": true,
+     "_ksz": 1.0
+    },
+    {
+     "id": "_hyena_cub1",
+     "kind": "hyena_cub",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 250,
+     "hero": true,
+     "_ksz": 0.46
+    }
+   ]
+  },
+  {
+   "text": "Rund sechzig Prozent aller erstgeborenen Welpen ersticken noch während der Geburt.",
+   "see": "Mädchen hält besorgt ein Stoppschild",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_hyena",
+     "kind": "hyena",
+     "action": "idle",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 520,
+     "hero": true,
+     "_ksz": 1.15
+    }
+   ],
+   "overlay": {
+    "type": "counter",
+    "label": "TODESRATE WELPEN",
+    "value": 60,
+    "unit": "PROZENT"
+   }
+  },
+  {
+   "text": "Und fast zehn Prozent der Mütter überleben ihren allerersten Nachwuchs nicht.",
+   "see": "Prozentzahl der Mütter sterben auf roter Grafik",
+   "place": "lab",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "number",
+    "kicker": "MÜTTER-STERBLICHKEIT",
+    "value": "10 %",
+    "label": "TÖDLICH",
+    "dark": false
+   }
+  },
+  {
+   "text": "Bleibt die Frage, warum Welpen direkt nach der Geburt miteinander kämpfen.",
+   "see": "Mädchen stellt eine verwirrte Frage an die Kamera",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_hyena_cub1",
+     "kind": "hyena_cub",
+     "action": "roar",
+     "emotion": "angry",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 350,
+     "hero": true,
+     "_ksz": 0.74
+    },
+    {
+     "id": "_hyena_cub2",
+     "kind": "hyena_cub",
+     "action": "roar",
+     "emotion": "angry",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 740,
+     "hero": true,
+     "_ksz": 0.74
+    }
+   ]
+  },
+  {
+   "text": "Nummer drei: Hyänen werden mit voll entwickelten, messerscharfen Zähnen geboren.",
+   "see": "Zwei kleine Welpen fauchende Pose",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_hyena_cub1",
+     "kind": "hyena_cub",
+     "action": "roar",
+     "emotion": "angry",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 520,
+     "hero": true,
+     "_ksz": 1.25
+    }
+   ],
+   "overlay": {
+    "type": "card",
+    "text": "SCHARFE ZÄHNE"
+   }
+  },
+  {
+   "text": "Gleichgeschlechtliche Zwillinge führen im Bau sofort einen tödlichen Kampf um Muttermilch.",
+   "see": "Geschwisterkampf symbolisiert auf dem Schirm",
+   "place": "lab",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "versus",
+    "kicker": "KAMPF UM MILCH",
+    "left": "WELPE 1",
+    "right": "WELPE 2",
+    "dark": false
+   }
+  },
+  {
+   "text": "Das schwächere Baby verhungert oft, weil das stärkere alle Ressourcen alleine beansprucht.",
+   "see": "Mädchen weicht entsetzt einen Schritt zurück",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_hyena_cub1",
+     "kind": "hyena_cub",
+     "action": "idle",
+     "emotion": "angry",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "pos": 760,
+     "hero": true,
+     "_ksz": 0.82
+    },
+    {
+     "id": "_hyena_cub2",
+     "kind": "hyena_cub",
+     "action": "idle",
+     "emotion": "sad",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "speaks": false,
+     "pos": 330,
+     "hero": true,
+     "_ksz": 0.56
+    }
+   ]
+  },
+  {
+   "text": "Die Hyäne meinte nur: Willkommen in der brutalsten Familie des Tierreichs.",
+   "see": "Mädchen schaut auf eine Wanduhr in der Savanne",
+   "place": "savannah",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 250
+    },
+    {
+     "kind": "hyena",
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "id": "_tier",
+     "pos": 800,
+     "hero": false,
+     "speaks": true,
+     "_ksz": 0.9
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}

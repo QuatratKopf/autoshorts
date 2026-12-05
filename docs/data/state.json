@@ -1,7 +1,6 @@
 {
- "last_category": "comedy",
+ "last_category": "tiere",
  "done_slots": [
-  "2026-11-15 13:00",
   "2026-11-15 18:00",
   "2026-11-15 21:00",
   "2026-11-16 13:00",
@@ -60,7 +59,8 @@
   "2026-12-03 21:00",
   "2026-12-04 13:00",
   "2026-12-04 18:00",
-  "2026-12-04 21:00"
+  "2026-12-04 21:00",
+  "2026-12-05 13:00"
  ],
  "used_queue": [
   "qkv0cbgez",
@@ -78,20 +78,20 @@
   "qa5v1ywsb"
  ],
  "last_stats": 1796465033.8139179,
- "next_id": 298,
+ "next_id": 299,
  "connected": {
   "youtube": {
    "name": "Wissens Wert 💬",
    "since": "2026-11-10"
   }
  },
- "voice_wps": 2.723,
+ "voice_wps": 2.567,
  "last_trends": 1796454240.8430374,
  "tiktok_handle": "wissens..wert",
  "last_poster": {
-  "hero": "robovac",
-  "palette": 3,
-  "video": 297
+  "hero": "hyena",
+  "palette": 4,
+  "video": 298
  },
  "cat_credit": {
   "fakten": 4.390000000000005,

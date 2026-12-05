@@ -11925,5 +11925,47 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7715539840258936103?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 298,
+  "category": "tiere",
+  "topic": "Der Horrormuttermund der Fleckenhyäne: Warum die Geburt des ersten Babys fast immer ein Todesurteil ist",
+  "status": "review",
+  "created": 1796465386.7025137,
+  "title": "Hyänen-Geburt: Warum das erste Baby fast immer tödlich ist",
+  "description": "Das wohl schmerzhafteste Wunder der Natur!\nWarum die Fortpflanzung bei Weibchen der Fleckenhyäne ein echtes Lebensrisiko ist.\nWürdest du lieber Hyäne oder Känguru sein?",
+  "hashtags": [
+   "#shorts",
+   "#tierfakten",
+   "#hyäne",
+   "#biologie",
+   "#naturwunder",
+   "#viral",
+   "#wissen",
+   "#tiere"
+  ],
+  "tags": [
+   "fleckenhyäne",
+   "hyäne geburt",
+   "tierfakten",
+   "biologie fakten",
+   "schmerzhafteste geburt",
+   "pseudopenis hyäne",
+   "wildtiere afrika"
+  ],
+  "thumb_text": "TÖDLICHE GEBURT!",
+  "missing": null,
+  "cover_ms": 90465,
+  "duration": 90.4,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-05 13:00",
+  "review_at": 1796465817.923211
  }
 ]
