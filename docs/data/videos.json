@@ -12236,5 +12236,44 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Bei der Prüfung verworfen: Kamera schnitt Tom am linken Bildrand und das Fahrerhaus des Foodtrucks ab"
+ },
+ {
+  "id": 305,
+  "category": "vergleich",
+  "topic": "Foodtruck gegen Imbissbude – Wer verdient wirklich mehr?",
+  "status": "rendered",
+  "created": 1796499851.670892,
+  "title": "Foodtruck gegen Imbissbude: Wer verdient mehr?",
+  "description": "Foodtruck oder Imbissbude – wer hat am Monatsende mehr in der Kasse?\nBeispielrechnung mit angenommenen Zahlen. Einsatztage laut einer Umfrage unter Foodtruck-Betreibern.\nWelchen Laden würdest du aufmachen?",
+  "hashtags": [
+   "#shorts",
+   "#foodtruck",
+   "#imbiss",
+   "#currywurst",
+   "#burger",
+   "#vergleich",
+   "#geld",
+   "#wissen"
+  ],
+  "tags": [
+   "foodtruck gewinn",
+   "imbissbude umsatz",
+   "wer verdient mehr",
+   "foodtruck gegen imbiss",
+   "beispielrechnung",
+   "gastronomie"
+  ],
+  "thumb_text": "WER VERDIENT MEHR?",
+  "missing": null,
+  "cover_ms": 90284,
+  "duration": 90.2,
+  "providers": {
+   "text": "pruefung",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
