@@ -1,7 +1,6 @@
 {
- "last_category": "tiere",
+ "last_category": "fakten",
  "done_slots": [
-  "2026-11-15 18:00",
   "2026-11-15 21:00",
   "2026-11-16 13:00",
   "2026-11-16 18:00",
@@ -60,7 +59,8 @@
   "2026-12-04 13:00",
   "2026-12-04 18:00",
   "2026-12-04 21:00",
-  "2026-12-05 13:00"
+  "2026-12-05 13:00",
+  "2026-12-05 18:00"
  ],
  "used_queue": [
   "qkv0cbgez",
@@ -78,20 +78,20 @@
   "qa5v1ywsb"
  ],
  "last_stats": 1796483151.9823463,
- "next_id": 301,
+ "next_id": 302,
  "connected": {
   "youtube": {
    "name": "Wissens Wert 💬",
    "since": "2026-11-10"
   }
  },
- "voice_wps": 2.595,
+ "voice_wps": 2.666,
  "last_trends": 1796477749.2445478,
  "tiktok_handle": "wissens..wert",
  "last_poster": {
-  "hero": "hyena",
-  "palette": 2,
-  "video": 300
+  "hero": "",
+  "palette": 4,
+  "video": 301
  },
  "cat_credit": {
   "fakten": -1.9699999999999953,

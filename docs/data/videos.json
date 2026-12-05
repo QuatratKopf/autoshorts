@@ -12061,5 +12061,47 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7715777873503669537?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 301,
+  "category": "fakten",
+  "topic": "Was in deinem Körper passiert, wenn du vier Tage nicht schläfst",
+  "status": "review",
+  "created": 1796483373.4035974,
+  "title": "Vier Tage ohne Schlaf: Das passiert mit deinem Körper!",
+  "description": "Was passiert nach 96 Stunden ohne Schlaf?\nDu denkst, du bist nur etwas müde? Ab Tag drei spielt dein Gehirn komplett verrückt.",
+  "hashtags": [
+   "#shorts",
+   "#fakten",
+   "#schlaf",
+   "#gesundheit",
+   "#körper",
+   "#biologie",
+   "#wissen",
+   "#fyp"
+  ],
+  "tags": [
+   "schlafentzug",
+   "was passiert wenn",
+   "körper fakten",
+   "biologie erklärt",
+   "gehirn",
+   "gesundheitsfakten",
+   "schlafmangel"
+  ],
+  "thumb_text": "4 TAGE OHNE SCHLAF",
+  "missing": null,
+  "cover_ms": 74630,
+  "duration": 74.5,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-05 18:00",
+  "review_at": 1796483814.2065322
  }
 ]
