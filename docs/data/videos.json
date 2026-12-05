@@ -12201,7 +12201,7 @@
   "id": 304,
   "category": "vergleich",
   "topic": "Foodtruck gegen Imbissbude – Wer verdient wirklich mehr?",
-  "status": "rendered",
+  "status": "discarded",
   "created": 1796497228.4287465,
   "title": "Foodtruck gegen Imbissbude: Wer verdient mehr?",
   "description": "Foodtruck oder Imbissbude – wer hat am Monatsende mehr in der Kasse?\nBeispielrechnung mit angenommenen Zahlen. Einsatztage laut einer Umfrage unter Foodtruck-Betreibern.\nWelchen Laden würdest du aufmachen?",
@@ -12234,6 +12234,7 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "error": "Bei der Prüfung verworfen: Kamera schnitt Tom am linken Bildrand und das Fahrerhaus des Foodtrucks ab"
  }
 ]
