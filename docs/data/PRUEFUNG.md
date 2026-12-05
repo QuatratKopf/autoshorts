@@ -67,6 +67,11 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    was nicht zu beheben war. Nur noch Kleinigkeiten offen: die beste Fassung hochladen und die Kleinigkeiten im Bericht nennen.
 8. Kurzer Bericht am Ende: Titel, Link (`https://www.youtube.com/watch?v=<yt_id>`), was gefunden und behoben wurde, was offen ist.
 
+   Eigenes Drehbuch als Plan (5.12.2026, Videos 301 → 302): Die Regie behält Stempel und Großaufnahmen nur, wenn ihr Wort im Satz fällt
+   (Stempel „KEIN ERSATZ“ braucht „Ersatz“ im Satz, Großaufnahme der Tasse braucht „Tasse“, des Buchs „Buch“); Angst-Gesichter brauchen
+   `mood` (`tense`/`scary`) oder ein Schreck-Wort. Vor dem Bau lokal mit `stage.direct` nachstellen und ansehen. Neue Aktionen: `sway`
+   (schwankt wie betrunken), `sleep` beim Gehirn (Augen zu), `sleep` außerhalb des Betts mit „im Stehen“/„nickt weg“ = im Stehen eingenickt.
+
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt
 durch keine hindurch; nichts ragt in die Überschrift; kein leeres Bild am Schluss (Video endet kurz nachdem die Kugel weg ist, oben steht die
