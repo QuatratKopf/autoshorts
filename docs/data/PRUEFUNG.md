@@ -37,6 +37,8 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
      Gezeichnet werden die Spiele weiterhin nicht (keine Spielfiguren, Logos oder nachgemalten Spielszenen). Ebenso Firmen-, Marken- und
      App-Namen: beim echten Namen nennen (Wunsch des Inhabers 18.11.2026: „Firmen Namen auch“), nur belegbare Fakten, nie ein Logo oder
      Markenschriftzug im Bild. Personennamen bleiben wie bisher draußen.
+   - Fakten stimmen: Zahlen und Behauptungen des Sprechertexts vor dem Upload gegen eine Quelle gegenlesen (Websuche) – auch Titel und Tafeln.
+     Falsche oder übertriebene Angaben („zehn Prozent des Körpergewichts“, „fast immer tödlich“; 5.12.2026, Video 298) → Neubau mit vorgegebenen, geprüften Punkten.
    - Länge über 60 Sekunden; Untertitel laufen bis zum Schluss mit.
    - Fesselnd? Alle drei bis vier Sekunden ein neues Bild, Kamera springt auf das Schlüsselwort, keine zwei Szenen hintereinander mit
      demselben Aufbau, kein Satz ohne neuen Inhalt. Der Fortschrittsbalken oben läuft bis zum Ende durch.

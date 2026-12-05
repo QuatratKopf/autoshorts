@@ -1702,33 +1702,33 @@
  },
  "2026-12-05 13:00": {
   "category": "tiere",
-  "topic": "Der Horrormuttermund der Fleckenhyäne: Warum die Geburt des ersten Babys fast immer ein Todesurteil ist",
+  "topic": "Die Geburt bei der Fleckenhyäne: Warum das erste Baby so oft stirbt",
   "trend": null,
   "script": {
-   "title": "Hyänen-Geburt: Warum das erste Baby fast immer tödlich ist",
-   "description": "Das wohl schmerzhafteste Wunder der Natur!\nWarum die Fortpflanzung bei Weibchen der Fleckenhyäne ein echtes Lebensrisiko ist.\nWürdest du lieber Hyäne oder Känguru sein?",
+   "title": "Hyänen-Geburt: Warum das erste Baby so oft stirbt",
+   "description": "Schon die allererste Geburt ist bei der Fleckenhyäne lebensgefährlich!\nDie tödlichen anatomischen Hürden im Hyänen-Clan verlangen den Welpen und Müttern alles ab.\nKennst du ein Tier mit einer noch härteren Geburt?",
    "hashtags": [
     "#shorts",
     "#tierfakten",
     "#hyäne",
     "#biologie",
-    "#naturwunder",
-    "#viral",
+    "#tiere",
     "#wissen",
-    "#tiere"
+    "#viral",
+    "#fyp"
    ],
    "tags": [
     "fleckenhyäne",
-    "hyäne geburt",
-    "tierfakten",
-    "biologie fakten",
-    "schmerzhafteste geburt",
-    "pseudopenis hyäne",
-    "wildtiere afrika"
+    "hyänengeburt",
+    "tierfakten deutsch",
+    "biologiewissen",
+    "gefährliche geburt",
+    "tiere fakten",
+    "hyänenclan"
    ],
    "thumbnail": {
     "image": "Close-up cartoon spotted hyena looking shocked with eyes wide open, dramatic yellow wild lighting, blurred savanna background, high contrast, text space at top",
-    "text": "TÖDLICHE GEBURT!"
+    "text": "TÖDLICHE GEBURT"
    },
    "wishes": [],
    "toon": true,
@@ -1742,234 +1742,22 @@
      "skin": "weiß"
     },
     "hyena": {
-     "kind": "dog",
-     "speaks": true
+     "kind": "hyena",
+     "speaks": false
     }
    },
    "scenes": [
     {
-     "see": "Ein weiblicher Hyänen-Kopf blickt geschockt in die Kamera in der Savanne",
-     "text": "Die Geburt bei Fleckenhyänen ist ein absoluter Albtraum.",
-     "image": "Hyena looking directly at camera with shocked expression in African savanna",
-     "who": [
-      "hyena"
-     ],
+     "text": "Die allererste Geburt ist für eine Fleckenhyäne extrem lebensgefährlich.",
+     "see": "Die Hauptfigur blickt erschrocken in der Savanne auf eine Hyäne.",
      "place": "savannah",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Drei Tierfakten",
-      "Albtraum"
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "weather": "heat",
-     "time": "day",
-     "actors": [
-      {
-       "id": "hyena",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center"
-      }
-     ],
-     "crowd": "",
-     "overlay": null,
-     "props": [],
-     "who_desc": "",
-     "place_desc": "African savanna with golden grass, dry trees under a dramatic hot sky",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Mädchen deutet schockiert auf eine Warnung",
-     "text": "Besonders das erste Baby kostet in der Natur oft Mutter und Kind das Leben.",
-     "image": "Female character pointing nervously at a giant red warning sign",
-     "who": [
-      "du"
-     ],
-     "place": "savannah",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "viele Mütter",
-      "das Leben"
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "weather": "",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center"
-      }
-     ],
-     "crowd": "",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "African savanna with golden grass, dry trees under a dramatic hot sky",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Große Einblendung der Nummer Eins",
-     "text": "Nummer eins: Weibliche Fleckenhyänen haben einen extrem hohen Testosteronspiegel im Blut.",
-     "image": "Anatomical display of hormone levels shooting up dramatically",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Nummer eins",
-      "Testosteronspiegel"
-     ],
-     "shot": "graphic",
-     "mood": "calm",
-     "weather": "",
-     "time": "day",
-     "actors": [],
-     "crowd": "",
-     "graphic": {
-      "type": "chart",
-      "kicker": "HORMONE",
-      "value": "100%",
-      "label": "TESTOSTERON"
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "mountains"
+      ]
      },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Modern scientific lab with neon anatomical diagrams and blue glowing screens",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Hyäne wirkt riesig und muskulös im Vergleich zur Hauptfigur",
-     "text": "Dadurch sind sie viel größer, aggressiver und dominieren das gesamte Rudel ohne Gnade.",
-     "image": "Hyena standing tall and imposing next to character trembling in fear",
-     "who": [
-      "hyena",
-      "du"
-     ],
-     "place": "savannah",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "größer",
-      "dominieren"
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "weather": "",
-     "time": "day",
-     "actors": [
-      {
-       "id": "hyena",
-       "action": "idle",
-       "emotion": "angry",
-       "pos": "left"
-      },
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "scared",
-       "pos": "right"
-      }
-     ],
-     "crowd": "",
-     "overlay": null,
-     "who_desc": "; ",
-     "place_desc": "African savanna with golden grass, dry trees under a dramatic hot sky",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Mädchen untersucht ein Anatomie-Poster verwirrt",
-     "text": "Aber dieser Hormonschub hat eine völlig verrückte anatomische Auswirkung auf den Körper.",
-     "image": "Character looking through a magnifying glass at a medical poster in confusion",
-     "who": [
-      "du"
-     ],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "verrückte",
-      "Auswirkung"
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "weather": "",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center"
-      }
-     ],
-     "crowd": "",
-     "overlay": {
-      "type": "tag",
-      "text": "ANATOMIE"
-     },
-     "who_desc": "",
-     "place_desc": "Modern scientific lab with neon anatomical diagrams and blue glowing screens",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zeigt das äußere Merkmal des Weibchens",
-     "text": "Sie bilden einen sogenannten Pseudopenis aus, der sechzehn Zentimeter lang werden kann.",
-     "image": "Diagram showing measuring scale of sixteen centimeters",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Pseudopenis",
-      "sechzehn Zentimeter"
-     ],
-     "shot": "graphic",
-     "mood": "calm",
-     "weather": "",
-     "time": "day",
-     "actors": [],
-     "crowd": "",
-     "graphic": {
-      "type": "distance",
-      "value": "16 cm",
-      "left": "BASIS",
-      "right": "SPITZE"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Modern scientific lab with neon anatomical diagrams and blue glowing screens",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Mädchen hält sich geschockt den Kopf",
-     "text": "Du denkst, das ist nur eine optische Besonderheit der Natur?",
-     "image": "Character holding head in total disbelief with mouth wide open",
-     "who": [
-      "du"
-     ],
-     "place": "savannah",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "optische",
-      "Besonderheit"
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "weather": "",
      "time": "day",
      "actors": [
       {
@@ -1977,418 +1765,412 @@
        "action": "shocked",
        "emotion": "shocked",
        "emote": "!",
-       "pos": "center"
-      }
-     ],
-     "crowd": "",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "African savanna with golden grass, dry trees under a dramatic hot sky",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Mädchen schüttelt den Kopf als Finte",
-     "text": "Falsch – denn durch genau dieses enge Organ müssen sie ihre Babys gebären.",
-     "image": "Character shaking head in disagreement then pointing down in horror",
-     "who": [
-      "du"
-     ],
-     "place": "savannah",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Falsch",
-      "Babys gebären"
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "weather": "",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "pos": "center"
-      }
-     ],
-     "crowd": "",
-     "overlay": {
-      "type": "stamp",
-      "text": "ENG",
-      "color": "orange"
-     },
-     "who_desc": "",
-     "place_desc": "African savanna with golden grass, dry trees under a dramatic hot sky",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Vergleichs-Grafik mit dem Gewicht des Babys",
-     "text": "Nummer zwei: Ein Neugeborenes wiegt bereits über ein Kilogramm bei der Geburt.",
-     "image": "Scale graphic weighing two kilograms clearly",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Nummer zwei",
-      "zwei Kilogramm"
-     ],
-     "shot": "graphic",
-     "mood": "calm",
-     "weather": "",
-     "time": "day",
-     "actors": [],
-     "crowd": "",
-     "graphic": {
-      "type": "number",
-      "kicker": "BABY-GEWICHT",
-      "value": "2 KG",
-      "label": "BEI GEBURT"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Modern scientific lab with neon anatomical diagrams and blue glowing screens",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Hyänen-Baby knurrt sofort aggressiv",
-     "text": "Das entspricht etwa zehn Prozent des gesamten Körpergewichts der Mutter.",
-     "image": "Small baby hyena looking unusually tough and heavy",
-     "who": [],
-     "place": "savannah",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zehn Prozent",
-      "Körpergewichts"
-     ],
-     "shot": "graphic",
-     "mood": "calm",
-     "weather": "",
-     "time": "day",
-     "actors": [],
-     "crowd": "",
-     "graphic": {
-      "type": "compare",
-      "left": "MUTTER",
-      "right": "BABY",
-      "value": "100%",
-      "sub": "10%"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "African savanna with golden grass, dry trees under a dramatic hot sky",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Mädchen rechnet verzweifelt an einer Notiz",
-     "text": "Rechne das mal auf den Menschen um: Das wäre ein sechs Kilo schweres Baby.",
-     "image": "Character holding a notepad writing math equations while sweating",
-     "who": [
-      "du"
-     ],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "zwanzig Kilo",
-      "Kleinkind"
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "weather": "",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "center"
-      }
-     ],
-     "crowd": "",
-     "overlay": {
-      "type": "card",
-      "text": "= 6 KG BABY"
-     },
-     "who_desc": "",
-     "place_desc": "Modern scientific lab with neon anatomical diagrams and blue glowing screens",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Zähler zeigt die extrem hohe Sterberate bei Erstgebärenden",
-     "text": "Beim ersten Baby reißt der Geburtskanal deshalb fast immer vollständig auf.",
-     "image": "Warning counter displaying critical biological tear status",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "reißt",
-      "vollständig"
-     ],
-     "shot": "graphic",
-     "mood": "scary",
-     "weather": "",
-     "time": "day",
-     "actors": [],
-     "crowd": "",
-     "graphic": {
-      "type": "badge",
-      "kicker": "RISIKO",
-      "text": "MAXIMAL"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Modern scientific lab with neon anatomical diagrams and blue glowing screens",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Mädchen hält besorgt ein Stoppschild",
-     "text": "Rund sechzig Prozent aller erstgeborenen Welpen ersticken noch während der Geburt.",
-     "image": "Character looking sorrowful while holding a red percent sign",
-     "who": [
-      "du"
-     ],
-     "place": "savannah",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "sechzig Prozent",
-      "ersticken"
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "weather": "",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "pos": "center"
-      }
-     ],
-     "crowd": "",
-     "overlay": {
-      "type": "counter",
-      "label": "TODESRATE WELPEN",
-      "value": 60,
-      "unit": "PROZENT"
-     },
-     "who_desc": "",
-     "place_desc": "African savanna with golden grass, dry trees under a dramatic hot sky",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Prozentzahl der Mütter sterben auf roter Grafik",
-     "text": "Und fast zehn Prozent der Mütter überleben ihren allerersten Nachwuchs nicht.",
-     "image": "Graphic showing red mortality stat for mothers",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "zehn Prozent",
-      "überleben"
-     ],
-     "shot": "graphic",
-     "mood": "scary",
-     "weather": "",
-     "time": "day",
-     "actors": [],
-     "crowd": "",
-     "graphic": {
-      "type": "number",
-      "kicker": "MÜTTER-STERBLICHKEIT",
-      "value": "10 %",
-      "label": "TÖDLICH"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Modern scientific lab with neon anatomical diagrams and blue glowing screens",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Mädchen stellt eine verwirrte Frage an die Kamera",
-     "text": "Bleibt die Frage, warum Welpen direkt nach der Geburt miteinander kämpfen.",
-     "image": "Character looking curious with hands raised asking question",
-     "who": [
-      "du"
-     ],
-     "place": "savannah",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "warum",
-      "kämpfen"
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "weather": "",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center"
-      }
-     ],
-     "crowd": "",
-     "overlay": {
-      "type": "note",
-      "title": "REHOOK",
-      "text": "Geschwisterkampf?"
-     },
-     "who_desc": "",
-     "place_desc": "African savanna with golden grass, dry trees under a dramatic hot sky",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Zwei kleine Welpen fauchende Pose",
-     "text": "Nummer drei: Hyänen werden mit voll entwickelten, messerscharfen Zähnen geboren.",
-     "image": "Baby hyena displaying extremely sharp teeth aggressively",
-     "who": [],
-     "place": "savannah",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Nummer drei",
-      "messerscharfen Zähnen"
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "weather": "",
-     "time": "day",
-     "actors": [],
-     "crowd": "",
-     "overlay": {
-      "type": "card",
-      "text": "SCHARFE ZÄHNE"
-     },
-     "who_desc": "",
-     "place_desc": "African savanna with golden grass, dry trees under a dramatic hot sky",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Geschwisterkampf symbolisiert auf dem Schirm",
-     "text": "Gleichgeschlechtliche Zwillinge führen im Bau sofort einen tödlichen Kampf um Muttermilch.",
-     "image": "Battle graphic illustration of two baby icons",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "tödlichen Kampf",
-      "Muttermilch"
-     ],
-     "shot": "graphic",
-     "mood": "scary",
-     "weather": "",
-     "time": "day",
-     "actors": [],
-     "crowd": "",
-     "graphic": {
-      "type": "versus",
-      "left": "WELPE 1",
-      "right": "WELPE 2",
-      "kicker": "KAMPF UM MILCH"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Modern scientific lab with neon anatomical diagrams and blue glowing screens",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Mädchen weicht entsetzt einen Schritt zurück",
-     "text": "Das schwächere Baby verhungert oft, weil das stärkere alle Ressourcen alleine beansprucht.",
-     "image": "Character stepping back scared with hands on face",
-     "who": [
-      "du"
-     ],
-     "place": "savannah",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "verhungert",
-      "Ressourcen"
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "weather": "",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "pos": "center"
-      }
-     ],
-     "crowd": "",
-     "overlay": {
-      "type": "stamp",
-      "text": "HART",
-      "color": "purple"
-     },
-     "who_desc": "",
-     "place_desc": "African savanna with golden grass, dry trees under a dramatic hot sky",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Mädchen schaut auf eine Wanduhr in der Savanne",
-     "text": "Die Hyäne meinte nur: Willkommen in der brutalsten Familie des Tierreichs.",
-     "image": "Character listening to hyena standing beside her with confident smirk",
-     "who": [
-      "du",
-      "hyena"
-     ],
-     "place": "savannah",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "brutalsten Familie",
-      "Tierreichs"
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "weather": "",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "shocked",
-       "pos": "right"
-      },
-      {
-       "id": "hyena",
-       "action": "talk",
-       "emotion": "happy",
-       "pos": "left",
+       "pos": "center",
        "speaks": true
       }
      ],
+     "mood": "tense",
+     "overlay": {
+      "type": "stamp",
+      "text": "LEBENSGEFÄHRLICH",
+      "color": "red"
+     },
+     "weather": "",
+     "props": [],
      "crowd": "",
-     "overlay": null,
-     "who_desc": "; ",
-     "place_desc": "African savanna with golden grass, dry trees under a dramatic hot sky",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Bei den Hyänen haben nämlich die Weibchen das Sagen im ganzen Rudel.",
+     "see": "Eine große Hyänenmutter steht stolz im Zentrum der Savanne.",
+     "place": "savannah",
+     "actors": [
+      {
+       "id": "hyena",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "mood": "calm",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie sind etwas größer als die Männchen und führen den Clan an.",
+     "see": "Die Hauptfigur zeigt in der Savanne auf die Hyäne, die den Clan anführt.",
+     "place": "savannah",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "trees"
+      ]
+     },
+     "time": "day",
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hyena",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "mood": "calm",
+     "overlay": {
+      "type": "tag",
+      "text": "CHEF-WEIBCHEN"
+     },
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Grund: Schon im Mutterleib bekommen sie eine hohe Dosis männlicher Hormone ab.",
+     "see": "Im Labor denkt die Figur du über Hormonwerte nach.",
+     "place": "lab",
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "calm",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das führt zu einem Pseudopenis von über fünfzehn Zentimetern Länge.",
+     "see": "Eine Grafik zeigt die genaue Entfernungsangabe von 15 CM.",
+     "place": "lab",
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "distance",
+      "value": "15 cm",
+      "left": "0",
+      "right": "15 CM",
+      "dark": false
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und genau durch dieses enge Organ muss das Baby geboren werden.",
+     "see": "Die Figur du zeigt erstaunt auf die Savannenlandschaft.",
+     "place": "savannah",
+     "time": "day",
+     "actors": [],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Geburtskanal misst darin gerade einmal rund zweieinhalb Zentimeter.",
+     "see": "Im Labor staunt du über einen sehr kleinen Durchmesser.",
+     "place": "lab",
+     "time": "day",
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "shocked",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "tense",
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das ist tatsächlich kaum breiter als dein eigener Daumen.",
+     "see": "Nahaufnahme von du, wie sie ungläubig auf ihren Daumen blickt.",
+     "place": "lab",
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein Neugeborenes bringt aber bereits rund anderthalb Kilo auf die Waage.",
+     "see": "Eine Mutterhyäne steht in der Savanne bei ihrem kleinen Welpen.",
+     "place": "savannah",
+     "time": "day",
+     "actors": [],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dazu ist der Weg nach draußen rund sechzig Zentimeter lang.",
+     "see": "Eine Grafik zeigt eine lange Strecke von 60 Zentimetern.",
+     "place": "lab",
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "distance",
+      "value": "60 cm",
+      "left": "START",
+      "right": "60 CM",
+      "dark": false
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Weil die Nabelschnur kürzer ist, reißt die Sauerstoffversorgung unterwegs plötzlich ab.",
+     "see": "Im Labor schüttelt die Figur du besorgt den Kopf.",
+     "place": "lab",
+     "time": "day",
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "tense",
+     "overlay": {
+      "type": "stamp",
+      "text": "KEIN SAUERSTOFF",
+      "color": "red"
+     },
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Rund sechzig Prozent der Welpen aus dem ersten Wurf ersticken deshalb bei der Geburt.",
+     "see": "Zähler schießt auf 60 PROZENT hoch.",
+     "place": "savannah",
+     "shot": "graphic",
+     "mood": "sad",
+     "graphic": {
+      "type": "number",
+      "value": "60 %",
+      "dark": false
+     },
+     "actors": [],
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Auch für das Weibchen ist es gefährlich: Schätzungen zufolge überlebt etwa jede zehnte Mutter die erste Geburt nicht.",
+     "see": "Du steht traurig in der Savanne und blickt zu den Hyänen.",
+     "place": "savannah",
+     "time": "day",
+     "actors": [],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEFAHR",
+      "color": "orange"
+     },
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Danach weitet sich das Gewebe, weshalb alle folgenden Geburten deutlich leichter fallen.",
+     "see": "In der Savanne wirkt die Hyäne erleichtert.",
+     "place": "savannah",
+     "actors": [
+      {
+       "id": "hyena",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "mood": "calm",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Überlebende Welpen kommen mit offenen Augen und fertigen, spitzen Zähnen zur Welt.",
+     "see": "Ein kleines Hyänen-Junges knurrt sofort kampfbereit.",
+     "place": "savannah",
+     "time": "day",
+     "actors": [],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Schon in den ersten Lebensstunden beginnen heftige Kämpfe um die Rangordnung.",
+     "see": "Zwei kleine Hyänenwelpen stehen sich drohend gegenüber.",
+     "place": "savannah",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": []
+     },
+     "time": "day",
+     "actors": [
+      {
+       "id": "hyena_cub",
+       "action": "roar",
+       "emotion": "angry",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "mood": "tense",
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Bei Futterknappheit kann das schwächere Geschwisterkind dabei sogar verhungern.",
+     "see": "Du schaut besorgt auf ein schwaches Welpen-Junges.",
+     "place": "savannah",
+     "time": "day",
+     "actors": [],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dominante Weibchen sichern ihrem Nachwuchs dafür die besten Plätze am Futter.",
+     "see": "Stolze Mutterhyäne steht schützend vor dem Fressen in der Savanne.",
+     "place": "savannah",
+     "time": "day",
+     "actors": [],
+     "overlay": {
+      "type": "stamp",
+      "text": "DOMINANZ",
+      "color": "green"
+     },
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "crowd": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Kennst du ein Tier mit einer noch härteren Geburt?",
+     "see": "Du blickt direkt in die Kamera und stellt die finale Frage.",
+     "place": "savannah",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "question",
+      "text": "WELCHES TIER?",
+      "dark": false
+     },
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "crowd": "",
      "hud": "",
      "status": ""
     }
@@ -2398,15 +2180,9 @@
   },
   "provider": "gemini",
   "remake": false,
-  "needs": [
-   "hyäne",
-   "testosteron",
-   "pseudopenis",
-   "baby",
-   "geburtskanal"
-  ],
-  "title": "Hyänen-Geburt: Warum das erste Baby fast immer tödlich ist",
-  "created": 1796408425.189221
+  "needs": [],
+  "title": "Hyänen-Geburt: Warum das erste Baby so oft stirbt",
+  "created": 1796468881.7972639
  },
  "2026-12-05 18:00": {
   "category": "fakten",

@@ -801,6 +801,11 @@ def pose_at(action, t, dur, emotion="", mouth=0.0, seed=0, gest=None, shape="a")
     elif a == "point":
         p.arm_r, p.fore_r = 95, 0
         p.lean = 4
+    elif a == "thumb":                                     # zeigt den eigenen Daumen: Faust neben dem Kopf hochgehalten, Blick darauf („kaum breiter als dein Daumen“, Video 299)
+        k = min(1.0, t / 0.25)
+        p.arm_r, p.fore_r = 62 * k, 112 * k + 5 * s(t * 5)
+        p.head = 5 * k
+        p.look = 0.6
     elif a in ("shocked", "scared"):
         j = max(0.0, 1 - t / 0.35)
         p.lift = 60 * s(min(1, t / 0.35) * math.pi) if t < 0.35 else 0

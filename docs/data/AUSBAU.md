@@ -1535,3 +1535,21 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   (Löwenjunges, Kalb …) haben kein eigenes Bild. Im Hyänen-Plan zeigen vier Sätze Mutter und Junges (Abwechslung nur durch die Seite); der Bau („im Bau“) und das Säugen
   haben kein Bild; wütende Welpen tragen das rote Wut-Zeichen der Regie. Das Drehbuch des Plans prüft niemand auf Zahlen („über ein Kilogramm“ gesprochen, die Grafik
   des Plans sagt „2 KG“ – solche ungesagten Zahlen streicht die Regie beim Bau).
+
+## Prüfung 5.12.2026, 13-Uhr-Termin (Videos 298–300 „Hyänen-Geburt“, Kategorie `tiere`)
+Gefunden in 298 (Drehbuch des Plans): falsche Zahlen – das Neugeborene sollte „zehn Prozent des Körpergewichts der Mutter“ wiegen (richtig: rund 1,5 kg bei
+55–70 kg, also 2–3 %), daraus der Vergleich „sechs Kilo schweres Menschenbaby“; Tafel „2 KG“ zu gesprochen „über ein Kilogramm“; Titel „fast immer tödlich“
+(belegt: rund 60 % der Welpen des ersten Wurfs); Beschreibung fragte nach dem Känguru. Dazu: Testosteron-Kurve mit der Überschrift „KURS“, Balkenwaage allein
+vor braunem Grund. Neubau 299 mit vorgegebenen, geprüften Punkten: Hyäne vor Alpengipfeln und im grünen Park (die Text-KI setzte neben `place: savannah` eine
+Baukasten-Landschaft `backdrop`), „Kämpfe um die Rangordnung“ zeigte eine ausgewachsene Hyäne allein (Figur `hyena_cub` galt als `hyena`), beim „Daumen“ zeigte
+die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
+- `stage.CHART_KICKERS`: Hormone, Temperatur, Puls, Bevölkerung, Preis; der Rückfall „KURS“ gilt nur noch bei Geld-Wörtern im Satz (`CHART_MONEY_RE`), sonst bleibt
+  die Überschrift leer. Der Eintrag `\bkurs` war durch einen doppelten Rückstrich wirkungslos – berichtigt.
+- `stage._hyena_story`: keine Balkenwaage (`scale`) im Hyänen-Video; draußen gilt immer die Savanne (ein `backdrop` der Text-KI wird verworfen); eine Figur mit
+  „cub/welpe/baby/jung“ in der Kennung ist das Junge (`hyena_cub`); Kampf-Sätze mit Rangordnung/Lebensstunden/„im Bau“ und jede Szene mit einem Jungen als
+  Figur zeigen die Jungen (zwei kämpfende Welpen), nicht eine ausgewachsene Hyäne.
+- Neue Aktion `thumb` (`rig.pose_at`): Faust mit Daumen neben dem Kopf hochgehalten. Die Regie setzt sie, wenn der Satz vom Daumen spricht („kaum breiter als
+  dein eigener Daumen“) und die Figur sonst nur zeigt, redet oder nachdenkt.
+- Selbsttest: `_hyena298`. Das berichtigte Drehbuch steht als Plan unter dem Termin (`plan:2026-12-05 13:00`).
+- Noch offen: Die Zahlen eines vorbereiteten Plans prüft weiterhin niemand vor dem Bau – die Prüf-Sitzung muss sie gegen Quellen gegenlesen. Mutter und Junges
+  stehen in vier Sätzen gleich da; „Plätze am Futter“ zeigt kein Futter.

@@ -1381,6 +1381,46 @@ def main():
         assert not [a for a in D[0].get("actors") or [] if str(a.get("kind") or "").startswith("hyena")], "ohne Hyäne im Thema bleibt der Welpe ein Hund"
     check("Ausbau 5.12.: Fleckenhyäne, Hyänen-Junges, Hyänen-Regie, Leckerli", _ausbau0512)
 
+    def _hyena298():                                             # Prüfung 5.12.2026, Video 298 „Hyänen-Geburt“: „KURS“ über der Testosteron-Kurve, Balkenwaage allein vor braunem Grund
+        A = lambda i, act="idle", **kw: {"id": i, "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Die Geburt bei Fleckenhyänen ist ein absoluter Albtraum.", "place": "savannah", "actors": [A("hyena", "shocked")]},
+             {"text": "Nummer eins: Weibliche Fleckenhyänen haben einen extrem hohen Testosteronspiegel im Blut.", "place": "lab", "shot": "graphic", "actors": [],
+              "graphic": {"type": "chart", "kicker": "WERTE", "value": "100%", "label": "TESTOSTERON"}},
+             {"text": "Ein neugeborenes Hyänenbaby wiegt schon rund anderthalb Kilo.", "place": "savannah", "actors": []},
+             {"text": "Rechne das mal auf den Menschen um: Das wäre ein sechs Kilo schweres Baby.", "place": "lab", "actors": [A("du", "think")]},
+             {"text": "Kennst du ein Tier mit einer noch härteren Geburt?", "place": "savannah", "actors": [A("du", "point")]}]
+        cast_ = {"du": {"shirt": "lila", "gender": "w", "hair": "ponytail"}, "hyena": {"kind": "hyena"}}
+        stage.direct(T, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T))], "Die Geburt bei der Fleckenhyäne: Warum das erste Baby so oft stirbt", "tiere", "", cast_)
+        assert T[1].get("shot") == "graphic" and T[1]["graphic"].get("kicker") == "HORMONE", ("Hormon-Kurve heißt nicht KURS", T[1].get("graphic"))
+        for sc_ in T:
+            assert not [q for q in sc_.get("props") or [] if stage._pkey(q) == "scale"], ("keine Balkenwaage im Hyänen-Video", sc_.get("text"), sc_.get("props"))
+            assert frame(sc_, cast_, 1.0).getbbox()
+        H = [{"text": "Die allererste Geburt ist für eine Fleckenhyäne extrem lebensgefährlich.", "place": "savannah", "backdrop": {"sky": "day", "ground": "grass", "elements": ["mountains"]},
+              "actors": [A("du", "shocked", pos="left"), A("hyena", pos="right")]},
+             {"text": "Schon in den ersten Lebensstunden beginnen heftige Kämpfe um die Rangordnung.", "place": "savannah", "backdrop": {"sky": "day", "ground": "grass", "elements": []},
+              "actors": [A("hyena_cub", "roar", pos="left")]},
+             {"text": "Danach weitet sich das Gewebe, weshalb alle folgenden Geburten deutlich leichter fallen.", "place": "savannah", "actors": [A("hyena", "walk")]}]
+        stage.direct(H, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(H))], "Die Geburt bei der Fleckenhyäne: Warum das erste Baby so oft stirbt", "tiere", "", cast_)
+        assert all(stage.backdrop(h_) == "savannah" for h_ in H), ("Hyänen-Video spielt in der Savanne, nicht vor Bergen oder auf der Wiese", [stage.backdrop(h_) for h_ in H])
+        k1_ = [str(a_.get("kind") or "") for a_ in H[1]["actors"]]
+        assert k1_ == ["hyena_cub", "hyena_cub"] and all(a_.get("action") == "roar" for a_ in H[1]["actors"]), ("Kämpfe um die Rangordnung: zwei Junge", H[1]["actors"])
+        for h_ in H:
+            assert frame(h_, cast_, 1.0).getbbox()
+        Dm = [{"text": "Das ist kaum breiter als dein eigener Daumen.", "place": "lab", "actors": [A("du", "point")]},
+              {"text": "Ich drückte den Knopf zwanzig Mal.", "place": "lab", "actors": [A("du", "point")]}]
+        stage.direct(Dm, [(0.0, 4.0), (4.0, 8.0)], "Die Geburt bei der Fleckenhyäne: Warum das erste Baby so oft stirbt", "tiere", "", cast_)
+        assert Dm[0]["actors"][0]["action"] == "thumb" and Dm[1]["actors"][0]["action"] != "thumb", ("Daumen im Satz: die Figur hält den Daumen hoch", Dm[0]["actors"], Dm[1]["actors"])
+        for t_ in (0.0, 0.3, 2.0):
+            assert frame(Dm[0], cast_, t_).getbbox()
+        B = [{"text": "Alles begann ganz harmlos.", "place": "livingroom", "actors": [A("du", "talk")]},
+             {"text": "Die Temperatur im Zimmer stieg immer weiter an.", "place": "livingroom", "shot": "graphic", "actors": [], "graphic": {"type": "chart", "kicker": "DAX"}},
+             {"text": "Der Kurs der Aktie schoss nach oben.", "place": "office", "shot": "graphic", "actors": [], "graphic": {"type": "chart", "kicker": "DAX"}},
+             {"text": "Am Ende war alles gut.", "place": "livingroom", "actors": [A("du", "talk")]}]
+        stage.direct(B, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(B))], "Ein heißer Tag", "fakten")
+        ks_ = [(b.get("graphic") or {}).get("kicker") for b in B if b.get("shot") == "graphic"]
+        assert "KURS" not in ks_[:1] and "DAX" not in ks_, ("Kurve ohne Geld-Bezug heißt nicht KURS", ks_)
+    check("Prüfung 5.12.: Hormon-Kurve ohne KURS, keine Balkenwaage im Hyänen-Video", _hyena298)
+
     def _bus280():                                               # Prüfung 3.12.2026, Video 280 „Die Kunst, im Bus komplett durchzudrehen“
         A = lambda i, act="idle", **kw: {"id": i, "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
         T = [{"text": "Aber der Sitznachbar atmete lauter als ein startender Jumbojet.", "place": "transit", "time": "day", "actors": [A("du", "shocked", pos="left"), A("mann", "pant", pos="right")]},

@@ -344,6 +344,8 @@ def _prepare(scene, cast):
             kind = "mammoth"                              # „mammut“ als Figur: das Wollhaarmammut, kein Dinosaurier (Ausbau 2.12.2026 – der Plan besetzte es als dino)
         if re.search(r"hy[äa]e?ne|hyena", aid.lower()) and kind in ("", "dog", "cat", "lion", "monster", "dino"):
             kind = "hyena"                                # „hyena“ als Figur: die Fleckenhyäne, kein Hund (Ausbau 5.12.2026 – der Plan besetzte sie als dog)
+        if kind == "hyena" and re.search(r"cub|welpe|baby|jung|kind", aid.lower()):
+            kind = "hyena_cub"                            # „hyena_cub“ als Figur: das Junge, keine ausgewachsene Hyäne (Prüfung 5.12.2026, Video 299)
         if re.search(r"saug-?roboter|robovac|saugbot", aid.lower()) and kind in ("", "agent", "robot", "vacuum"):
             kind = "robovac"                              # „saugroboter“ als Figur: die flache Scheibe mit Gesicht (Video 295)
         elif re.search(r"staubsauger|vacuum", aid.lower()) and kind in ("", "agent", "robot"):
@@ -2352,7 +2354,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
                 sc["graphic"]["dark"] = bool(_re0.search(CHART_DOWN_RE, low_c))   # „Die Börsenkurse stürzen ab“ mit steigender grüner Kurve (Video 156): die Richtung bestimmt der Satz
                 kick_c = str(sc["graphic"].get("kicker") or "").strip().lower()
                 if kick_c and not all(w[:5] in low_c for w in _re0.findall(r"[a-zäöüß0-9]{3,}", kick_c)):
-                    sc["graphic"]["kicker"] = next((k for pat, k in CHART_KICKERS if _re0.search(pat, low_c)), "KURS")   # „DAX“, wenn niemand vom DAX spricht
+                    sc["graphic"]["kicker"] = next((k for pat, k in CHART_KICKERS if _re0.search(pat, low_c)), "KURS" if _re0.search(CHART_MONEY_RE, low_c) else "")   # „DAX“, wenn niemand vom DAX spricht
                 lab_c = str(sc["graphic"].get("label") or "").strip().lower()
                 if lab_c and not any(w[:5] in low_c for w in _re0.findall(r"[a-zäöüß]{3,}", lab_c)):
                     sc["graphic"]["label"] = ""
@@ -2360,7 +2362,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
                 and not sc.get("float") and not (scenes[i - 1].get("shot") == "graphic" and (scenes[i - 1].get("graphic") or {}).get("type") == "chart"):
             fig_c = find_figure(sc.get("text"))             # nur Zahlen, die der Sprecher auch sagt
             g_c = {"type": "chart", "dark": bool(_re0.search(CHART_DOWN_RE, low_c)),
-                   "kicker": next((k for pat, k in CHART_KICKERS if _re0.search(pat, low_c)), "KURS")}
+                   "kicker": next((k for pat, k in CHART_KICKERS if _re0.search(pat, low_c)), "KURS" if _re0.search(CHART_MONEY_RE, low_c) else "")}
             if fig_c:
                 parts_c = str(fig_c["unit"]).split()
                 sc_c = parts_c[0] if parts_c and parts_c[0] in _SCALE.values() else ""
@@ -2921,6 +2923,12 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
     _mammoth_story(scenes, topic, main_id)
     _hyena_story(scenes, topic, main_id)
     _ice_human(scenes, topic, main_id)
+    for sc in scenes:                                     # „kaum breiter als dein eigener Daumen“: die Figur hält den Daumen hoch, statt ins Leere zu zeigen (Prüfung 5.12.2026, Video 299)
+        if isinstance(sc, dict) and _re0.search(r"\b(?:dein|mein|ein|der|den|einen|deinen|meinen)\w* (?:\w+ )?daumen\b", str(sc.get("text") or "").lower()):
+            hum_d = [a_ for a_ in (sc.get("actors") or []) if isinstance(a_, dict) and not a_.get("kind")]
+            if len(hum_d) == 1 and str(hum_d[0].get("action") or "idle").lower() in ("idle", "talk", "point", "think", "") and not hum_d[0].get("hold"):
+                hum_d[0]["action"] = "thumb"
+                hum_d[0].pop("to", None)
     for sc in scenes:                                     # „Du sitzt auf dem Sofa“: die Figur sitzt AUF dem Sofa, nicht auf einem Hocker davor (Prüfung 29.11.2026, Video 242)
         if isinstance(sc, dict) and not isinstance(backdrop(sc), dict) and places.resolve(backdrop(sc)) == "livingroom" and str(sc.get("shot") or "") in ("", "wide", "event"):
             acts_s = [a_ for a_ in (sc.get("actors") or []) if isinstance(a_, dict)]
@@ -5842,6 +5850,11 @@ def _hyena_story(scenes, topic="", main_id="du"):
             continue
         low = str(sc.get("text") or "").lower()
         shot = str(sc.get("shot") or "")
+        if isinstance(sc.get("backdrop"), dict) and places.resolve(sc.get("place")) not in INDOOR:
+            sc["backdrop"] = None                         # Hyäne vor Alpengipfeln und im grünen Park (Baukasten-Landschaft der Text-KI neben place savannah): die Savanne gilt (Prüfung 5.12.2026, Video 299)
+            sc["place"] = "savannah"
+        if isinstance(sc.get("props"), list):             # „Das wäre ein sechs Kilo schweres Baby“: keine Balkenwaage allein vor braunem Grund (Prüfung 5.12.2026, Video 298)
+            sc["props"] = [q for q in sc["props"] if _pkey(q) != "scale"]
         if shot == "graphic" and graphics.clean(sc.get("graphic")):
             continue
         acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
@@ -5870,6 +5883,9 @@ def _hyena_story(scenes, topic="", main_id="du"):
             hu_a[0].pop("to", None)
             sc["_no_cut"] = True
         cub = bool(re.search(HY_CUB_RE, low)) and not (re.search(r"\bmensch(?:en)?\b", low) and not re.search(HYENA_RE + r"|welpe", low))
+        if not cub and acts and all(str(a.get("kind") or "") in ("hyena", "hyena_cub") for a in acts) and (any(str(a.get("kind") or "") == "hyena_cub" for a in acts)
+                                    or (re.search(HY_FIGHT_RE, low) and re.search(r"rangordnung|lebensstunde|lebenstag|lebensminute|\bim bau\b", low))):
+            cub = True                                    # „Schon in den ersten Lebensstunden beginnen heftige Kämpfe um die Rangordnung“: die Jungen kämpfen, nicht eine ausgewachsene Hyäne allein (Video 299)
         if cub:
             flip = run % 2 == 1
             lx, rx, fl, fr = (330, 760, "right", "left")
@@ -9024,8 +9040,11 @@ CHART_RE = (r"aktienkurs|börsenkurs|börsenwert|marktwert|börsengang|aktie\w*\
 CHART_DOWN_RE = r"fällt|fiel|stürz|brach\b|bricht|crash|einbr|\bsinkt|\bsank|halbier|verlier|verlor|in den keller|abwärts"
 TRAILER_VEHICLE_RE = r"anhänger|wohnwagen|camping|\blkw\b|lastwagen|sattelzug|kupplung|abschlepp|\bzieh\w*|\bzog\b|gezogen|\bfähr\w*|\bfuhr\w*|\bpark\w*"
 CHART_KICKERS = ((r"aufrufe|\bklicks?\b|\bviews\b|zuschauerzahl|abrufe", "AUFRUFE"),   # „93 Millionen Aufrufe“ unter der Überschrift „KURS“ (Video 277)
-                 (r"aktie|börsenkurs|\\bkurs", "AKTIENKURS"), (r"marktwert|börsenwert", "MARKTWERT"), (r"umsatz|umsätze", "UMSATZ"), (r"gewinn", "GEWINN"),
-                 (r"verkaufszahlen", "VERKÄUFE"), (r"nutzerzahlen", "NUTZER"), (r"nachfrage", "NACHFRAGE"), (r"bedarf", "BEDARF"), (r"börsengang", "BÖRSE"))
+                 (r"aktie|börsenkurs|\bkurs", "AKTIENKURS"), (r"marktwert|börsenwert", "MARKTWERT"), (r"umsatz|umsätze", "UMSATZ"), (r"gewinn", "GEWINN"),
+                 (r"verkaufszahlen", "VERKÄUFE"), (r"nutzerzahlen", "NUTZER"), (r"nachfrage", "NACHFRAGE"), (r"bedarf", "BEDARF"), (r"börsengang", "BÖRSE"),
+                 (r"testosteron|östrogen|adrenalin|cortisol|kortisol|dopamin|insulin|hormon", "HORMONE"), (r"temperatur|\bgrad\b", "TEMPERATUR"), (r"\bpuls\b|herzschlag", "PULS"),
+                 (r"bevölkerung|einwohner", "BEVÖLKERUNG"), (r"\bpreis", "PREIS"))   # „KURS“ über der Testosteron-Kurve (Prüfung 5.12.2026, Video 298)
+CHART_MONEY_RE = r"\bkurs|börse|aktie|\bdax\b|anleger|bitcoin|krypto|\bwert\b|dollar|euro\b|milliard|million"   # nur dann heißt eine Kurve ohne passendes Wort „KURS“
 # Wörter, die die Engine als Grafik zeigt (für die Gegenprobe „kann die Engine das?“)
 GRAPHIC_WORDS = [(r"aktien|börse|kurve|chart|diagramm|kursverlauf|wachstumskurve", "chart")]
 # Schwerelosigkeit: Sätze, in denen etwas schwebt / abhebt / durch die Luft treibt – und Sätze, in denen alles wieder herunterkracht
