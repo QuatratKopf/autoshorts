@@ -72,6 +72,11 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    `mood` (`tense`/`scary`) oder ein Schreck-Wort. Vor dem Bau lokal mit `stage.direct` nachstellen und ansehen. Neue Aktionen: `sway`
    (schwankt wie betrunken), `sleep` beim Gehirn (Augen zu), `sleep` außerhalb des Betts mit „im Stehen“/„nickt weg“ = im Stehen eingenickt.
 
+   Kamera vor dem Bau prüfen (5.12.2026, Videos 304 → 305): `selftest.frame` zeigt das ganze Bild ohne Kamera – die Halbnahe schnitt im fertigen Video die Figur
+   am Bildrand und das Fahrerhaus des Foodtrucks ab. Breite Requisiten deshalb zusätzlich mit `stage.render_scene(szene, cast, 3.0, Path("x.mp4"))` rendern und ein
+   Bild herausziehen. Der Selbsttest braucht inzwischen rund 30 Minuten – früh starten. Rubrik „Wer verdient mehr?“ mit Läden (Foodtruck, Imbiss): Die Text-KI
+   erfindet Gewinne (303: „über 24.000 Euro Profit“ im Monat) – als Beispielrechnung mit angenommenen Zahlen neu schreiben, Vergleiche als `compare` (Balken), nicht `score`.
+
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt
 durch keine hindurch; nichts ragt in die Überschrift; kein leeres Bild am Schluss (Video endet kurz nachdem die Kugel weg ist, oben steht die
