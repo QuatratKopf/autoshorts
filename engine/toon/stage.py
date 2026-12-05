@@ -1045,6 +1045,13 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
             if a.get("awake") and action == "sleep":          # liegt wach im Bett am Handy (Prüfung 26.11.2026, Video 216): Augen offen, kein „zzz“
                 pose.eyes, pose.squash = "normal", 1.0
                 pose.extra.pop("zzz", None)
+            if a.get("doze") and a["action"] == "idle" and action in ("idle", "talk"):   # im Stehen eingenickt: der Kopf sackt langsam nach vorn und zuckt wieder hoch, die Arme hängen
+                nod = (t * 0.55) % 1.0
+                pose.head = 26 * min(1.0, nod / 0.7) if nod < 0.78 else 26 * (1.0 - (nod - 0.78) / 0.22)
+                pose.lean = 4 + 0.25 * pose.head
+                pose.arm_l, pose.fore_l, pose.arm_r, pose.fore_r = -4, -2, 6, 2
+                pose.eyes, pose.mouth = "closed", 0.0
+                pose.extra["zzz"] = True
             if a.get("doze") and action == "sit":             # im Sitzen eingeschlafen (Bus, Prüfung 3.12.2026, Video 281): Augen zu, Mund zu, „zzz“ über dem Kopf
                 pose.eyes = "closed"
                 pose.extra["zzz"] = True
@@ -2129,6 +2136,12 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
                     sc["place"] = place = "bedroom"
                     sc["backdrop"] = None
                     sc["crowd"], sc["props"] = "", []
+                elif not a.get("kind") and _re0.search(STAND_DOZE_RE, str(sc.get("text") or "").lower()):
+                    a.update(action="idle", _doze=True, emotion="", emote="", speaks=False)   # „dein Kopf nickt kurz weg, sogar im Stehen“ (Prüfung 5.12.2026, Video 301): im Stehen eingenickt – sie saß auf einer Kiste im Flur
+                    a.pop("to", None)
+                    sc["_no_cut"] = True
+                elif a.get("kind"):
+                    pass                                  # das Gehirn, der Roboter: nicken im Stehen ein (Augen zu), niemand stellt ihnen einen Hocker hin
                 else:
                     a["action"] = "sit"
         if places.resolve(backdrop(sc)) in ("space", "underwater", "cave"):
@@ -2229,13 +2242,17 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
             sc["crowd"] = "panic"
         if sc.get("crowd") == "walk" and mood in ("tense", "panic"):
             sc["crowd"] = "worried" if mood == "tense" else "panic"
+        spooked = bool(_re.search(SPOOK_RE, txt)) and (any(str(q.get("kind") or ((cast or {}).get(str(q.get("id") or "")) or {}).get("kind") or "") in ("ghost", "shade", "monster") for q in acts) or bool(_re.search(r"halluzin", txt)))
         for a in acts:                                    # Gefühle der Figuren passen zur Stimmung der Szene
             emo = str(a.get("emotion") or "").lower()
+            if spooked and not a.get("kind") and emo in ("shocked", "scared", "worried"):
+                continue
             if emo not in EMOTION_OK.get(mood, EMOTION_OK[""]):
                 a["emotion"] = MOOD_EMOTION.get(mood, "")
                 if str(a.get("emote") or "") in ("!", "sweat", "anger") and mood in ("", "calm", "happy"):
                     a["emote"] = ""
-            if str(a.get("action") or "").lower() in ("shocked", "fall") and mood in ("", "calm", "happy") and not _re.search(r"plötzlich|schock|erschr|auf einmal|unglaublich|krass|wow", txt):
+            if str(a.get("action") or "").lower() in ("shocked", "fall") and mood in ("", "calm", "happy") and not _re.search(r"plötzlich|schock|erschr|auf einmal|unglaublich|krass|wow", txt) \
+                    and not (str(a.get("action") or "").lower() == "shocked" and spooked):   # ein Geist im Zimmer, „Halluzinationen“: der Schreck gehört ins Bild (Prüfung 5.12.2026, Video 301: die Figur lächelte den Geist an)
                 a["action"] = "talk" if a.get("speaks") else "idle"
             if str(a.get("action") or "").lower() in ("dance", "jump") and mood in ("panic", "tense", "scary", "sad"):
                 a["action"] = "look_around"
@@ -2298,7 +2315,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
         if place != prev_place:
             same = 0
             changes += 1
-            if i > 0 and lone and changes % 2 == 0 and (e0 - s0) > 2.6:     # bei jedem zweiten Ortswechsel hereinkommen
+            if i > 0 and lone and changes % 2 == 0 and (e0 - s0) > 2.6 and not acts[0].get("_doze"):     # bei jedem zweiten Ortswechsel hereinkommen (wer im Stehen einnickt, kommt nicht hereinspaziert)
                 acts[0].update(action="walk", pos="offleft" if changes % 4 else "offright", to=acts[0].get("pos") or "center")
         else:
             same += 1
@@ -2400,6 +2417,17 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
             m_k = _re0.search(r"\b[Ee]in(?:e|en)? (?:einzige[srn]? )?([A-ZÄÖÜ][a-zäöüß]{2,13}) kostet\b", str(sc.get("text") or ""))
             if m_k:                                      # „ein einziges Brot kostet eine Million Euro“: über der Zahl steht, was so viel kostet (Video 249: nur „1 MIO. EURO“)
                 g_auto["kicker"] = f"1 {m_k.group(1).upper()} KOSTET"
+        g_k = g_auto or (sc.get("graphic") if sc.get("shot") == "graphic" and isinstance(sc.get("graphic"), dict) else None)
+        if g_k and g_k.get("type") == "number" and cur_hud and str(g_k.get("kicker") or "").strip() == str(cur_hud)[:36].strip():
+            v_k = _re0.sub(r"\D", "", str(g_k.get("value") or ""))   # Ecken-Zeile „TAG 4 · 96 STUNDEN WACH“ als Überschrift über „264 STUNDEN“ (Weltrekord): zwei Stundenzahlen
+            hud_n = _re0.findall(r"(\d+)\s*([A-ZÄÖÜ]{3,})", str(cur_hud).upper())   # übereinander widersprechen sich (Prüfung 5.12.2026, Video 301)
+            lab_k = str(g_k.get("label") or "").upper().split()
+            if _re0.search(r"rekord", low_c):
+                g_k["kicker"] = "WELTREKORD" if "weltrekord" in low_c else "REKORD"
+            elif any(u_ in lab_k and n_ != v_k for n_, u_ in hud_n):
+                g_k["kicker"] = ""
+            elif any(u_ in lab_k and n_ == v_k for n_, u_ in hud_n):
+                g_k["kicker"] = str(cur_hud).split("·")[0].strip()[:36]   # dieselbe Zahl zweimal: oben bleibt nur „TAG 4“
         if g_auto:                                       # Zahl, Frist oder Warum-Frage als bewegte Grafik statt redender Figur
             sc["shot"], sc["graphic"], gfx = "graphic", g_auto, gfx + 1
             sc["overlay"] = None
@@ -2424,7 +2452,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
                 if step == 1 and topic_any and topic_ins < 2:                 # das Ding, um das sich das Video dreht, groß im Bild
                     sc["props"] = [{"type": topic_any[topic_ins % len(topic_any)]}]
                     sc["shot"], topic_ins = "insert", topic_ins + 1
-                elif step == 2 and str(style or "").lower() not in STORY_STYLES and not _re0.search(r"\b(?:du|dich|dir|dein\w*|ich|mich|mir|mein\w*)\b|" + BODY_BRAIN_RE + "|" + BODY_PARTS_RE, str(sc.get("text") or "").lower()):   # Blick nach draußen: Straße, Menschen, das Thema am Himmel – nicht, wenn der Satz von „dir“, deinem Körper oder dem Gehirn spricht („Dann ziehst du den Kopf ein“ zeigte Passanten)
+                elif step == 2 and str(style or "").lower() not in STORY_STYLES and not _re0.search(r"\b(?:du|dich|dir|dein\w*|ich|mich|mir|mein\w*)\b|" + BODY_BRAIN_RE + "|" + BODY_PARTS_RE + "|" + INNER_RE, str(sc.get("text") or "").lower()):   # (auch nicht bei Stimmen im Kopf, Halluzinationen, Schlaf: „Manche hören sogar Stimmen“ spielte nachts auf der Straße, Prüfung 5.12.2026, Video 301) Blick nach draußen: Straße, Menschen, das Thema am Himmel – nicht, wenn der Satz von „dir“, deinem Körper oder dem Gehirn spricht („Dann ziehst du den Kopf ein“ zeigte Passanten)
                     sc["place"], sc["backdrop"] = "street", None
                     sc["actors"], sc["shot"] = [], "event"
                     sc["props"] = [{"type": k} for k in topic_any[:1]]
@@ -2501,7 +2529,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
                 fl, kept = "float", True                  # die Schwerkraft ist noch weg: wer im Bild ist, schwebt weiter
         if not fl:                                        # das Drehbuch lässt die Figur schweben, der Satz handelt aber gar nicht davon: sie bleibt am Boden
             for a_f in acts_f:
-                if str(a_f.get("action") or "") in ("float", "schweben"):
+                if str(a_f.get("action") or "") in ("float", "schweben") and str(a_f.get("kind") or "") != "ghost":   # ein Geist schwebt immer
                     a_f["action"] = "shocked" if str(a_f.get("emotion") or "") in ("scared", "shocked") else "talk"
         seen_before = float_seen
         if fl == "drop":
@@ -2985,6 +3013,20 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
     _ride_story(scenes, main_id, topic)
     _spook_house(scenes, topic, main_id)
     _never_empty(scenes, main_id)
+    for sc in scenes:                                     # das Gehirn zittert oder duckt sich und lächelt dabei (Prüfung 5.12.2026, Video 301: „Schäden für das Gehirn“ mit fröhlichem Gehirn):
+        if not isinstance(sc, dict):                      # wer zittert, schaut besorgt – und zu „gefährlich“, „Schäden“, „falsch“ grinst die Gehirn-Figur nicht
+            continue
+        low_b = str(sc.get("text") or "").lower()
+        for a_b in sc.get("actors") or []:
+            if not isinstance(a_b, dict) or str(a_b.get("kind") or ((cast or {}).get(str(a_b.get("id") or "")) or {}).get("kind") or "") != "brain":
+                continue
+            if str(a_b.get("emotion") or "") in ("", "happy") and (str(a_b.get("action") or "") in ("tremble", "cower", "shiver")
+                                                                    or _re0.search(BRAIN_HARM_RE, low_b)) and not denied(BRAIN_HARM_RE, low_b):
+                a_b["emotion"] = "worried"
+            if str(a_b.get("action") or "") in ("sleep", "schlafen"):
+                a_b.update(emotion="", emote="", speaks=False)
+        if any(isinstance(a_b, dict) and a_b.get("_doze") and str(a_b.get("action") or "") == "idle" for a_b in sc.get("actors") or []) and sc.get("shot") in ("close", "event"):
+            sc["shot"] = ""                               # im Stehen eingenickt: die ganze Figur, damit man den Kopf wegsacken sieht
     return scenes
 
 
@@ -5683,6 +5725,10 @@ BG_EAT_RE = (r"\bfrisst|\bfressen|verspeis|verschling|\bsnack|mahlzeit|frühstü
 BG_BITE_RE = r"gebissen|\bbiss\b|schlangenbiss|beißt (?:\w+ ){0,3}zu\b|zubeiß|zuschnapp|giftzähne|giftzahn|\bzubiss"
 BG_OUT_RE = r"ohnmächtig|ohnmacht|bricht (?:\w+ ){0,6}zusammen|zusammenbr|kippt (?:\w+ ){0,3}um\b|bewusstlos|fällt (?:\w+ ){0,3}um\b|regungslos|wie tot|\bkoma\b|gelähmt"
 AWAKE_SIT_RE = r"\bsitzt\b|\bsitzen\b|\bsaß\b|vor der kamera|am rechner|am computer|am schreibtisch|\barbeitet\b|\bstreamt\b"   # nur dann: der Satz sagt ausdrücklich, dass die Figur wach sitzt oder arbeitet
+SPOOK_RE = r"halluzin|geist|gespenst|spuk|monster|schatten|stimmen|dinge, die (?:gar )?nicht da sind|psychose|wahn|paranoi"
+BRAIN_HARM_RE = r"schäd|schaden|gefährlich|gefahr|giftig|abfall|\bmüll|stirbt|sterben|kaputt|verlier|\bfalsch\b|psychose|belüg"
+INNER_RE = r"halluzin|stimmen|psychose|wahn|schl[aä]f|träum|\bmüde|wach\b|schwindel|übel|kopfschmerz"
+STAND_DOZE_RE = r"im stehen|sekundenschl|mikroschl|nick\w*\b[^.!?]{0,30}\b(?:weg|ein)\b|wegnick|einnick|wegdös|eindös|selbst wenn du (?:\w+ ){0,2}(?:läufst|gehst|stehst)"
 SLEEP_OK_RE = r"schl[aä]f|schlief|nickerchen|\bdös|schlummer|\bbett|müde|träum|schnarch|gähn|nachts|\bnacht\b|aufwach|wach\b|wecker|erschöpf|ausruh|\bruh|\bliegt|\blag\b|pause|ohnmächt|bewusstlos|umkipp|umgekippt|narkose|koma|\btot\b|stirbt|starb"
 BG_SLEEP_RE = r"schläft|schlaf\b|schlafen|verschl[aä]f|nickerchen|\bdöst|ausgeschlafen|\bschlummer"
 BG_WAKE_RE = r"steht (?:\w+ ){0,4}auf\b|wacht (?:\w+ ){0,3}auf\b|erwacht|aufwach|rappelt|schüttelt sich|wieder (?:auf den beinen|fit|wach)"

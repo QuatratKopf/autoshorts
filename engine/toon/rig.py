@@ -890,6 +890,16 @@ def pose_at(action, t, dur, emotion="", mouth=0.0, seed=0, gest=None, shape="a")
         p.look = 0.0
         p.eyes = "normal"
         p.extra["dots"] = int(t * 2.5) % 4
+    elif a in ("sway", "dizzy", "stagger", "torkeln", "schwanken"):   # schwankt wie betrunken (Prüfung 5.12.2026, Video 301: „du bist eigentlich betrunken“ – die Figur stand kerzengerade da)
+        w = s(t * 2.3 + seed)                                  # der ganze Körper pendelt langsam hin und her, die Arme rudern zum Ausgleich, die Beine setzen nach
+        p.lean = 13 * w
+        p.head = 9 * s(t * 2.3 + seed - 0.9)
+        p.arm_l, p.fore_l = -34 - 22 * w, -14
+        p.arm_r, p.fore_r = 34 - 22 * w, 14
+        p.leg_l, p.leg_r = 9 + 7 * w, -9 + 7 * w
+        p.knee_l, p.knee_r = max(0.0, -12 * w), max(0.0, 12 * w)
+        p.eyes = "worried"
+        p.look = 0.5 * s(t * 1.1 + seed)
     elif a == "sit":
         p.leg_l, p.knee_l, p.leg_r, p.knee_r = 84, 84, 76, 76      # Oberschenkel nach vorn, Unterschenkel senkrecht nach unten (Knie positiv = nach hinten beugen)
         p.lift = -80                 # Hüfte auf Sitzhöhe, Füße stehen auf dem Boden (die Bühne stellt einen Hocker darunter)

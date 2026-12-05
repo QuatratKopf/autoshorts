@@ -1421,6 +1421,37 @@ def main():
         assert "KURS" not in ks_[:1] and "DAX" not in ks_, ("Kurve ohne Geld-Bezug heißt nicht KURS", ks_)
     check("Prüfung 5.12.: Hormon-Kurve ohne KURS, keine Balkenwaage im Hyänen-Video", _hyena298)
 
+    def _sleep301():                                             # Prüfung 5.12.2026, Video 301 „Vier Tage ohne Schlaf“: „96 STUNDEN WACH“ über dem Rekord „264 STUNDEN“, Figur saß zum Einnicken im Stehen auf einer Kiste,
+        A = lambda i, act="idle", **kw: {"id": i, "action": act, "emotion": "", **kw}      # noqa: E731 – lächelte den Geist an, das Gehirn grinste zu „Schäden für das Gehirn“
+        cast_ = {"du": {"shirt": "lila", "gender": "m", "hair": "curly"}, "gehirn": {"kind": "brain"}, "geist": {"kind": "ghost"}}
+        T = [{"text": "Am vierten Tag verlierst du den Kontakt zur realen Welt komplett.", "place": "bedroom", "actors": [A("du", "look_around", speaks=True)], "hud": "TAG 4 · 96 STUNDEN WACH"},
+             {"text": "Der Weltrekord liegt übrigens bei zweihundertvierundsechzig Stunden ohne Schlaf.", "place": "bedroom", "shot": "graphic", "actors": [],
+              "graphic": {"type": "number", "kicker": "WELTREKORD", "value": "266h", "label": "OHNE SCHLAF"}},
+             {"text": "Dein Kopf nickt einfach kurz weg, selbst wenn du gerade läufst.", "place": "hallway", "actors": [A("du", "sleep", speaks=True)]},
+             {"text": "Jetzt beginnt der Sekundenschlaf: Dein Gehirn schaltet sich für wenige Sekunden einfach ab.", "place": "bedroom", "actors": [A("gehirn", "sleep")]},
+             {"text": "Am dritten Tag siehst du Dinge, die gar nicht da sind: echte Halluzinationen.", "place": "bedroom",
+              "actors": [A("du", "shocked", emotion="shocked", speaks=True), A("geist", "float", kind="ghost")]},
+             {"text": "Du fühlst dich also wie betrunken, obwohl du keinen Schluck getrunken hast.", "place": "bedroom", "actors": [A("du", "sway", emotion="worried", speaks=True)]},
+             {"text": "Weil die gesundheitlichen Schäden für das Gehirn einfach viel zu gefährlich sind.", "place": "bedroom", "actors": [A("du", "idle"), A("gehirn", "tremble", speaks=True)]}]
+        stage.direct(T, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T))], "Was in deinem Körper passiert, wenn du vier Tage nicht schläfst", "fakten", "", cast_)
+        g1 = T[1].get("graphic") if T[1].get("shot") == "graphic" else None
+        assert not g1 or "96" not in str(g1.get("kicker") or ""), ("über dem Rekord steht nicht die Ecken-Zeile mit einer anderen Stundenzahl", g1)
+        d2 = T[2]["actors"][0]
+        assert d2.get("action") == "idle" and d2.get("_doze") is True and T[2].get("shot") in ("", None), ("im Stehen eingenickt, nicht auf eine Kiste gesetzt", T[2])
+        assert [a_.get("action") for a_ in T[3]["actors"] if a_.get("id") == "gehirn"] == ["sleep"], ("das Gehirn schläft ein", T[3]["actors"])
+        acts4 = {a_.get("id"): a_ for a_ in T[4]["actors"]}
+        assert acts4["du"].get("action") == "shocked" and acts4["du"].get("emotion") in ("shocked", "scared") and acts4["geist"].get("action") == "float", ("Schreck vor dem schwebenden Geist", T[4]["actors"])
+        assert T[5]["actors"][0].get("action") == "sway", ("wie betrunken: die Figur schwankt", T[5]["actors"])
+        assert [a_.get("emotion") for a_ in T[6]["actors"] if a_.get("id") == "gehirn"] == ["worried"], ("das Gehirn grinst nicht zu Schäden und Gefahr", T[6]["actors"])
+        for sc_ in T:
+            for t_ in (0.0, 0.6, 1.9):
+                assert frame(sc_, cast_, t_).getbbox()
+        l_ = [rig.pose_at("sway", t_, 4.0)[0].lean for t_ in (0.0, 0.4, 0.8, 1.2, 1.6, 2.0)]
+        assert max(l_) > 8 and min(l_) < -8, ("Schwanken pendelt nach beiden Seiten", l_)
+        a_im, b_im = frame(T[3], cast_, 1.0), frame({**T[3], "actors": [A("gehirn", "talk")]}, cast_, 1.0)
+        assert a_im.tobytes() != b_im.tobytes(), "schlafendes Gehirn sieht anders aus als das wache"
+    check("Prüfung 5.12.: Einnicken im Stehen, schlafendes Gehirn, Schreck vor dem Geist, Rekord ohne falsche Überschrift", _sleep301)
+
     def _bus280():                                               # Prüfung 3.12.2026, Video 280 „Die Kunst, im Bus komplett durchzudrehen“
         A = lambda i, act="idle", **kw: {"id": i, "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
         T = [{"text": "Aber der Sitznachbar atmete lauter als ein startender Jumbojet.", "place": "transit", "time": "day", "actors": [A("du", "shocked", pos="left"), A("mann", "pant", pos="right")]},

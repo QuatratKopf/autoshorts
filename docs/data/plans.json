@@ -1409,7 +1409,7 @@
   "trend": null,
   "script": {
    "title": "Vier Tage ohne Schlaf: Das passiert mit deinem Körper!",
-   "description": "Was passiert nach 96 Stunden ohne Schlaf?\nDu denkst, du bist nur etwas müde? Ab Tag drei spielt dein Gehirn komplett verrückt.",
+   "description": "Was passiert nach 96 Stunden ohne Schlaf?\nAb Tag drei spielt dein Gehirn verrückt – und Kaffee rettet dich dann auch nicht mehr.\nWie lange warst du schon mal wach?",
    "hashtags": [
     "#shorts",
     "#fakten",
@@ -1446,45 +1446,57 @@
     },
     "gehirn": {
      "kind": "brain"
+    },
+    "freund": {
+     "shirt": "orange",
+     "hat": "cap",
+     "hair": "short",
+     "hair_color": "braun",
+     "skin": "hell",
+     "gender": "m"
+    },
+    "geist": {
+     "kind": "ghost"
     }
    },
    "scenes": [
     {
-     "see": "Ein junger Mann sitzt nachts im Bett und starrt mit großen Augen auf die Uhr.",
-     "text": "Was passiert wirklich, wenn du vier Tage nicht schläfst?",
-     "image": "Young man sitting on bed at night, staring at a glowing alarm clock",
+     "see": "Ein junger Mann steht nachts hellwach in seinem Schlafzimmer und reißt die Augen auf.",
+     "text": "Was passiert wirklich in deinem Körper, wenn du vier Tage nicht schläfst?",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "zimmer",
+     "place": "bedroom",
      "camera": "zoom_in",
      "sfx": "whoosh",
      "highlight": [
-      "Vier Tage"
+      "vier Tage"
      ],
-     "hud": "TAG 1 · 24 STUNDEN WACH",
      "overlay": {
       "type": "card",
       "text": "4 TAGE WACH"
      },
-     "who_desc": "",
      "actors": [
       {
        "id": "du",
-       "action": "talk",
-       "emotion": "",
+       "action": "shocked",
+       "emotion": "shocked",
        "emote": "",
        "speaks": true,
        "pos": "center"
       }
      ],
-     "place_desc": "bedroom",
-     "status": ""
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "TAG 1 · 24 STUNDEN WACH",
+     "status": "",
+     "time": "night"
     },
     {
-     "see": "Das Gehirn als Figur droht dem Mann mit einem erhobenen Zeigefinger.",
-     "text": "Schon nach wenigen Tagen beginnt dein eigenes Gehirn, dich komplett zu belügen.",
-     "image": "Brain character standing next to young man, pointing angrily at him",
+     "see": "Das Gehirn als Figur zeigt drohend auf den Mann, der sich duckt.",
+     "text": "Schon nach wenigen Tagen beginnt dein eigenes Gehirn, dich zu belügen.",
+     "image": "",
      "who": [
       "du",
       "gehirn"
@@ -1496,72 +1508,72 @@
       "Gehirn"
      ],
      "overlay": null,
-     "props": [],
      "actors": [
       {
        "id": "du",
        "action": "cower",
        "emotion": "scared",
+       "emote": "",
        "speaks": true
       },
       {
        "id": "gehirn",
        "action": "point",
-       "emotion": "angry"
+       "emotion": "angry",
+       "emote": "",
+       "speaks": false
       }
      ],
-     "who_desc": "; ",
+     "who_desc": "",
      "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Eine Grafik zeigt zwei Promille-Balken auf einem Display.",
-     "text": "Nach vierundzwanzig Stunden entspricht dein Reaktionsvermögen bereits null Komma acht Promille Alkohol.",
-     "image": "Graphic comparison of sleepless reaction time and alcohol level",
+     "see": "Eine Grafik zeigt groß die Zahl ein Promille.",
+     "text": "Nach vierundzwanzig Stunden reagierst du so langsam wie mit einem Promille Alkohol im Blut.",
+     "image": "",
      "who": [],
-     "place": "zimmer",
+     "place": "bedroom",
      "camera": "still",
      "sfx": "ding",
      "highlight": [
-      "null Komma acht Promille"
+      "einem Promille"
      ],
+     "overlay": null,
+     "actors": [],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": "",
      "shot": "graphic",
      "graphic": {
-      "type": "compare",
-      "left": "24h WACH",
-      "right": "ALKOHOL",
-      "value": "0,8‰",
-      "sub": "0,8‰"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
+      "type": "number",
+      "kicker": "24 STUNDEN WACH",
+      "value": "1 ‰",
+      "label": "WIE BETRUNKEN"
+     }
     },
     {
-     "see": "Der Mann versucht vergeblich, einen Kaffeebecher zu greifen und zittert.",
-     "text": "Du bist also eigentlich betrunken, obwohl du nur wach geblieben bist.",
-     "image": "Young man shakingly reaching for a coffee cup on his desk",
+     "see": "Der Mann schwankt benommen durch sein Zimmer.",
+     "text": "Du fühlst dich also wie betrunken, obwohl du keinen Schluck getrunken hast.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
+     "camera": "still",
+     "sfx": "pop",
      "highlight": [
       "betrunken"
      ],
-     "overlay": {
-      "type": "tag",
-      "text": "24 STUNDEN"
-     },
+     "overlay": null,
      "actors": [
       {
        "id": "du",
-       "action": "fall",
+       "action": "sway",
        "emotion": "worried",
+       "emote": "",
        "speaks": true
       }
      ],
@@ -1571,8 +1583,9 @@
      "status": ""
     },
     {
-     "text": "Nach achtundvierzig Stunden schüttet dein Körper massenhaft das Stresshormon Cortisol aus.",
-     "image": "Close-up of cortisol hormone drops flowing into a fast beating heart",
+     "see": "Nahaufnahme: Die Nebennieren schütten Stresshormone aus, das Herz schlägt schnell.",
+     "text": "Nach achtundvierzig Stunden steigt dein Stresshormon Cortisol deutlich an.",
+     "image": "",
      "who": [],
      "place": "bedroom",
      "camera": "still",
@@ -1580,11 +1593,6 @@
      "highlight": [
       "Cortisol"
      ],
-     "shot": "insert",
-     "props": [
-      "adrenaline"
-     ],
-     "hud": "TAG 2 · 48 STUNDEN WACH",
      "overlay": {
       "type": "card",
       "text": "STRESSHORMON"
@@ -1592,12 +1600,17 @@
      "actors": [],
      "who_desc": "",
      "place_desc": "",
-     "status": ""
+     "hud": "TAG 2 · 48 STUNDEN WACH",
+     "status": "",
+     "shot": "insert",
+     "props": [
+      "adrenaline"
+     ]
     },
     {
-     "see": "Der Mann sitzt schweigend am Tisch, während sein Puls extrem hoch schlägt.",
-     "text": "Dein Blutdruck steigt rapide an und dein Immunsystem bricht spürbar ein.",
-     "image": "Young man sitting sweating at desk, pulse meter overlay showing high rate",
+     "see": "Der Mann steht schwitzend da und atmet schwer.",
+     "text": "Dein Blutdruck klettert nach oben und dein Immunsystem wird schwächer.",
+     "image": "",
      "who": [
       "du"
      ],
@@ -1613,7 +1626,40 @@
        "id": "du",
        "action": "pant",
        "emotion": "scared",
+       "emote": "",
        "speaks": true
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": "",
+     "mood": "tense"
+    },
+    {
+     "see": "Das Gehirn als Figur schläft im Stehen ein.",
+     "text": "Jetzt beginnt der Sekundenschlaf: Dein Gehirn schaltet sich für wenige Sekunden einfach ab.",
+     "image": "",
+     "who": [
+      "gehirn"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Sekundenschlaf"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "SEKUNDENSCHLAF"
+     },
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "sleep",
+       "emotion": "",
+       "emote": "",
+       "speaks": false
       }
      ],
      "who_desc": "",
@@ -1622,47 +1668,25 @@
      "status": ""
     },
     {
-     "see": "Grafik mit einem Mikro-Schlaf-Countdown von drei Sekunden.",
-     "text": "Jetzt beginnen sogenannte Mikroschläfe von zwei bis drei Sekunden Dauer.",
-     "image": "Graphic showing a short timer counting down from 3 seconds",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Mikroschläfe"
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "timer",
-      "value": "00:00:03",
-      "kicker": "MIKROSCHLAF"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann schläft im Stehen ein und fällt fast nach vorne um.",
-     "text": "Dein Kopf nickt einfach kurz weg, selbst wenn du gerade läufst.",
-     "image": "Young man falling forward while walking because he nodded off",
+     "see": "Der Mann steht im Flur und nickt im Stehen ein.",
+     "text": "Dein Kopf nickt kurz weg, sogar im Stehen, und du merkst es nicht einmal.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "hallway",
-     "camera": "shake",
-     "sfx": "boom",
+     "camera": "still",
+     "sfx": "pop",
      "highlight": [
-      "nickt einfach"
+      "nickt"
      ],
      "overlay": null,
      "actors": [
       {
        "id": "du",
        "action": "sleep",
-       "emotion": "sad",
+       "emotion": "",
+       "emote": "",
        "speaks": true
       }
      ],
@@ -1672,98 +1696,102 @@
      "status": ""
     },
     {
-     "see": "Der Mann schaut erschrocken auf einen Schatten an der Zimmerwand.",
-     "text": "Du denkst, Koffein rettet dich jetzt noch.",
-     "image": "Young man staring terrified at a shadowy figure on his wall",
+     "see": "Der Mann hält in der Küche zitternd eine Kaffeetasse.",
+     "text": "Du denkst, Kaffee rettet dich jetzt noch?",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "kitchen",
-     "camera": "pan_left",
-     "sfx": "none",
+     "camera": "still",
+     "sfx": "pop",
      "highlight": [
       "Kaffee"
      ],
-     "hud": "TAG 3 · 72 STUNDEN WACH",
      "overlay": null,
      "actors": [
       {
        "id": "du",
        "action": "shake",
-       "hold": "cup",
        "emotion": "worried",
-       "speaks": true
+       "emote": "",
+       "speaks": true,
+       "hold": "cup"
       }
      ],
      "who_desc": "",
      "place_desc": "",
+     "hud": "TAG 3 · 72 STUNDEN WACH",
      "status": ""
     },
     {
-     "see": "Falsch-Stempel knallt auf das Bild mit einer Kaffeetasse.",
-     "text": "Falsch: Kaffee kann die Müllabfuhr im Gehirn nicht ersetzen – was droht Tag drei?",
-     "image": "Red rejected stamp over a glowing coffee cup illustration",
+     "see": "Nahaufnahme einer Kaffeetasse mit rotem Stempel.",
+     "text": "Falsch: Der Kaffee in deiner Tasse blockiert nur das Müdigkeitssignal, ein Ersatz für Schlaf ist er nicht.",
+     "image": "",
      "who": [],
-     "place": "zimmer",
+     "place": "kitchen",
      "camera": "still",
-     "sfx": "boom",
+     "sfx": "pop",
      "highlight": [
-      "Falsch"
-     ],
-     "shot": "insert",
-     "props": [
-      "kaffeetasse"
+      "Kaffee"
      ],
      "overlay": {
       "type": "stamp",
-      "text": "WIRKUNGSLOS",
+      "text": "KEIN ERSATZ",
       "color": "red"
      },
+     "actors": [],
      "who_desc": "",
-     "place_desc": "bedroom",
+     "place_desc": "",
      "hud": "",
-     "status": ""
+     "status": "",
+     "shot": "insert",
+     "props": [
+      "kaffeetasse"
+     ]
     },
     {
-     "see": "Ein Strom von Eiweiß-Müll sammelt sich symbolisch im Gehirn an.",
-     "text": "Ohne Schlaf sammeln sich giftige Stoffwechselabfälle in deinem Nervensystem an.",
-     "image": "Brain character covered in glowing trash and green slime droplets",
+     "see": "Das Gehirn als Figur steht traurig neben einem vollen Mülleimer.",
+     "text": "Denn vor allem im Schlaf spült dein Gehirn seine Abfallstoffe aus.",
+     "image": "",
      "who": [
       "gehirn"
      ],
      "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
+     "camera": "still",
+     "sfx": "pop",
      "highlight": [
-      "Stoffwechselabfälle"
+      "Abfallstoffe"
      ],
      "overlay": null,
-     "props": [
-      "trash"
-     ],
      "actors": [
       {
        "id": "gehirn",
        "action": "cower",
        "emotion": "sad",
+       "emote": "",
        "speaks": true
       }
      ],
      "who_desc": "",
      "place_desc": "",
      "hud": "",
-     "status": ""
+     "status": "",
+     "props": [
+      "trash"
+     ]
     },
     {
-     "see": "Der Mann zeigt entsetzt auf eine schwebende Schattenfigur mitten im Raum.",
-     "text": "Am dritten Tag setzen deshalb echte visuelle Halluzinationen bei dir ein.",
-     "image": "Young man pointing in terror at a mysterious shadow floating in his room",
+     "see": "Der Mann erschrickt vor einem Geist, der durch sein Zimmer schwebt.",
+     "text": "Am dritten Tag siehst du Dinge, die gar nicht da sind: echte Halluzinationen.",
+     "image": "",
      "who": [
-      "du"
+      "du",
+      "geist"
      ],
      "place": "bedroom",
-     "camera": "shake",
-     "sfx": "whoosh",
+     "camera": "still",
+     "sfx": "pop",
      "highlight": [
       "Halluzinationen"
      ],
@@ -1775,13 +1803,17 @@
       {
        "id": "du",
        "action": "shocked",
-       "emotion": "scared",
+       "emotion": "shocked",
+       "emote": "",
        "speaks": true
       },
       {
        "id": "geist",
-       "kind": "ghost",
-       "action": "float"
+       "action": "float",
+       "emotion": "",
+       "emote": "",
+       "speaks": false,
+       "kind": "ghost"
       }
      ],
      "who_desc": "",
@@ -1790,87 +1822,103 @@
      "status": ""
     },
     {
-     "see": "Schattenmonster bewegen sich an der Wand des dunklen Zimmers.",
-     "text": "Stimmen flüstern deinen Namen, aber was geschieht am vierten Tag ohne Pause?",
-     "image": "Creepy shadows moving on room wall with dark atmospheric glow",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Stimmen"
-     ],
-     "shot": "event",
-     "mood": "scary",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann hält sich verzweifelt die Hände an den Kopf.",
-     "text": "Am vierten Tag verlierst du den Kontakt zur realen Welt komplett.",
-     "image": "Young man holding his head in panic, eyes wide with horror",
+     "see": "Der Mann sieht sich nachts ängstlich im dunklen Zimmer um.",
+     "text": "Manche hören sogar Stimmen. Und was geschieht am vierten Tag?",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
+     "camera": "still",
+     "sfx": "pop",
      "highlight": [
-      "reale Welt"
+      "Stimmen"
      ],
-     "hud": "TAG 4 · 96 STUNDEN WACH",
      "overlay": null,
      "actors": [
       {
        "id": "du",
        "action": "look_around",
        "emotion": "scared",
+       "emote": "",
        "speaks": true
       }
      ],
-     "mood": "scary",
      "who_desc": "",
      "place_desc": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Anzeige läuft bis auf 96 Stunden hoch.",
-     "text": "Nach sechsundneunzig Stunden ohne Pause droht eine temporäre Psychose.",
-     "image": "Graphic clock timer reaching exactly 96 hours with red flashing light",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Psychose"
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "timer",
-      "value": "96:00:00",
-      "kicker": "GEFAHR"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "bedroom",
      "hud": "",
-     "status": ""
+     "status": "",
+     "time": "night",
+     "mood": "scary"
     },
     {
-     "see": "Der Mann schaut völlig paranoid durch die Türritze nach draußen.",
-     "text": "Du wirst extrem paranoid und hältst Freunde für gefährliche Feinde.",
-     "image": "Young man peeking suspiciously through a door crack in horror",
+     "see": "Der Mann steht verwirrt und ängstlich im dunklen Zimmer.",
+     "text": "Am vierten Tag verschwimmt die Grenze zwischen Traum und Wirklichkeit.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "bedroom",
      "camera": "still",
-     "sfx": "none",
+     "sfx": "pop",
      "highlight": [
-      "paranoid"
+      "vierten Tag"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "",
+       "speaks": true
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "TAG 4 · 96 STUNDEN WACH",
+     "status": "",
+     "time": "night",
+     "mood": "scary"
+    },
+    {
+     "see": "Eine Grafik zeigt groß 96 Stunden.",
+     "text": "Nach sechsundneunzig Stunden ähnelt dein Zustand einer akuten Psychose.",
+     "image": "",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Psychose"
+     ],
+     "overlay": null,
+     "actors": [],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": "",
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "TAG 4",
+      "value": "96",
+      "label": "STUNDEN WACH"
+     }
+    },
+    {
+     "see": "Der Mann duckt sich ängstlich vor einem Freund, der ihm freundlich winkt.",
+     "text": "Du wirst misstrauisch und hältst sogar Freunde für Feinde.",
+     "image": "",
+     "who": [
+      "du",
+      "freund"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Feinde"
      ],
      "overlay": {
       "type": "note",
@@ -1882,81 +1930,114 @@
        "id": "du",
        "action": "cower",
        "emotion": "scared",
+       "emote": "",
        "speaks": true
       },
       {
        "id": "freund",
-       "shirt": "grün",
-       "gender": "m",
-       "action": "wave"
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "speaks": false
       }
      ],
-     "mood": "scary",
      "who_desc": "",
      "place_desc": "",
      "hud": "",
-     "status": ""
+     "status": "",
+     "mood": "tense"
     },
     {
-     "see": "Ein Zähler stellt den Weltrekord von zweihundertsechsundsechzig Stunden dar.",
-     "text": "Der Weltrekord liegt übrigens bei zweihundertvierundsechzig Stunden ohne Schlaf.",
-     "image": "Graphic displaying world record of 266 hours in glowing numbers",
-     "who": [],
-     "place": "zimmer",
+     "see": "Der Mann liegt endlich im Bett und schläft tief.",
+     "text": "Die gute Nachricht: Nach ausgiebigem Schlaf verschwindet das meistens wieder.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
      "camera": "still",
      "sfx": "pop",
      "highlight": [
-      "zweihundertsechsundsechzig"
+      "Schlaf"
      ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "",
+       "emote": "",
+       "speaks": false
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": "",
+     "time": "night"
+    },
+    {
+     "see": "Eine Grafik zeigt groß 264 Stunden.",
+     "text": "Der bekannteste Rekord: Ein Schüler blieb neunzehnhundertvierundsechzig ganze zweihundertvierundsechzig Stunden wach, also elf Tage.",
+     "image": "",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "elf Tage"
+     ],
+     "overlay": null,
+     "actors": [],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": "",
      "shot": "graphic",
      "graphic": {
       "type": "number",
-      "kicker": "WELTREKORD",
-      "value": "266h",
-      "label": "OHNE SCHLAF"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
+      "kicker": "REKORD 1964",
+      "value": "264",
+      "label": "STUNDEN WACH"
+     }
     },
     {
-     "see": "Das Guiness-Buch-Symbol bekommt einen roten Stempel VERBOTEN verpasst.",
-     "text": "Das Guinness-Buch der Rekorde führt diese Kategorie heute gar nicht mehr.",
-     "image": "Record book icon stamped with red forbidden symbol",
+     "see": "Nahaufnahme eines dicken Rekordbuchs mit rotem Stempel.",
+     "text": "Das Guinness-Buch der Rekorde hat diese Kategorie neunzehnhundertsiebenundneunzig gestrichen.",
+     "image": "",
      "who": [],
      "place": "office",
      "camera": "still",
-     "sfx": "boom",
+     "sfx": "pop",
      "highlight": [
-      "gar nicht mehr"
-     ],
-     "shot": "insert",
-     "props": [
-      "gesetzbuch"
+      "Guinness"
      ],
      "overlay": {
       "type": "stamp",
-      "text": "VERBOTEN",
+      "text": "GESTRICHEN",
       "color": "red"
      },
      "actors": [],
      "who_desc": "",
      "place_desc": "",
      "hud": "",
-     "status": ""
+     "status": "",
+     "shot": "insert",
+     "props": [
+      "buch"
+     ]
     },
     {
-     "see": "Der Mann liegt endlich im Bett und schläft sofort tief ein.",
-     "text": "Weil die gesundheitlichen Schäden für das Gehirn einfach viel zu gefährlich sind.",
-     "image": "Young man sleeping peacefully in bed with Zzz icons floating up",
+     "see": "Der Mann und das Gehirn stehen besorgt nebeneinander.",
+     "text": "Weil Schlafentzug für Körper und Gehirn einfach zu gefährlich ist. Wie lange warst du schon mal wach?",
+     "image": "",
      "who": [
-      "du"
+      "du",
+      "gehirn"
      ],
      "place": "bedroom",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
+     "camera": "still",
+     "sfx": "pop",
      "highlight": [
       "gefährlich"
      ],
@@ -1964,14 +2045,17 @@
      "actors": [
       {
        "id": "du",
-       "action": "idle",
-       "emotion": "worried"
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "speaks": true
       },
       {
        "id": "gehirn",
        "action": "tremble",
-       "emotion": "scared",
-       "speaks": true
+       "emotion": "worried",
+       "emote": "",
+       "speaks": false
       }
      ],
      "who_desc": "",

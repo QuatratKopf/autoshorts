@@ -3463,18 +3463,27 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
             d.arc(B(s_ * 70, by - 96, s_ * 132, by - 44), 180, 360, fill=fold, width=wl)
             d.arc(B(s_ * 36, by + 36, s_ * 100, by + 84), 0, 180, fill=fold, width=wl)
         ex, ey = 8, by - 22                                                      # großes Augenpaar
-        eye(ex - 40, ey, 27)
-        eye(ex + 40, ey, 27)
+        dozing = action in ("sleep", "schlafen")                                 # „dein Gehirn schaltet sich kurz ab“ (Prüfung 5.12.2026, Video 301): Augen zu, „z z z“ – es stand hellwach lächelnd da
+        eye(ex - 40, ey, 27, "closed" if dozing else None)
+        eye(ex + 40, ey, 27, "closed" if dozing else None)
+        if dozing:
+            for i_z in range(3):
+                ph_ = (t * 0.5 + i_z / 3) % 1.0
+                s_ = 22 + 22 * ph_
+                zx, zy = 120 + ph_ * 70, by - 150 - ph_ * 170
+                d.line([P(zx, zy), P(zx + s_, zy), P(zx, zy + s_), P(zx + s_, zy + s_)], fill=(255, 255, 255, int(255 * (1 - ph_ * 0.8))), width=max(2, int(8 * k)), joint="curve")
         if mood in ("sad", "angry", "worried", "scared"):
             dy = 10 if mood == "angry" else -10
             for s_ in (-1, 1):
                 d.line((*P(ex + s_ * 40 - 26, ey - 48 + dy * s_), *P(ex + s_ * 40 + 26, ey - 48 - dy * s_)), fill=INK, width=max(2, int(9 * k)))
         cheek(ex - 80, ey + 34, 15)
         cheek(ex + 84, ey + 34, 15)
-        if mouth > 0.1:
+        if mouth > 0.1 and not dozing:
             mouthf(ex, ey + 50, 18)
         elif wide:                                                               # erschrocken: kleiner offener Mund
             d.ellipse(B(ex - 12, ey + 40, ex + 12, ey + 68), fill=(110, 36, 46), outline=INK, width=max(2, int(4 * k)))
+        elif dozing:
+            d.line((*P(ex - 12, ey + 50), *P(ex + 12, ey + 50)), fill=INK, width=max(2, int(6 * k)))
         else:
             d.arc(B(ex - 20, ey + 30, ex + 20, ey + 62), *((200, 340) if mood in ("sad", "worried", "scared", "angry") else (20, 160)), fill=INK, width=max(2, int(6 * k)))
     elif kind in ("agent", "virus", "cell"):
