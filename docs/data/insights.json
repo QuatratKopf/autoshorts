@@ -1,5 +1,5 @@
 {
- "updated": 1796507750.5945733,
+ "updated": 1796509557.7513964,
  "enough": true,
  "counted": 71,
  "total": 74,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 9,
-   "avg_views": 1951,
+   "avg_views": 1950,
    "avg_likes": 42.6,
    "like_rate": 2.18,
-   "avg_score": 2608
+   "avg_score": 2607
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 16,
-   "avg_views": 1635,
+   "avg_views": 1634,
    "avg_likes": 44.6,
-   "like_rate": 2.72,
-   "avg_score": 2310
+   "like_rate": 2.73,
+   "avg_score": 2308
   },
   {
    "slug": "fakten",
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 4,
-   "avg_views": 1087,
+   "avg_views": 1088,
    "avg_likes": 25.0,
    "like_rate": 2.3,
-   "avg_score": 1477
+   "avg_score": 1478
   },
   {
    "slug": "musik",
@@ -125,9 +125,9 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1951 Aufrufe, 2.18 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1950 Aufrufe, 2.18 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 722 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2086 zu 1562 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2086 zu 1560 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "klassikers",
-  "jede",
-  "scheibe"
+  "eines",
+  "scheibe",
+  "jede"
  ],
  "top": [
   {
@@ -159,21 +159,21 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2625,
+   "views": 2627,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3525
+   "score": 3527
   },
   {
    "id": 77,
    "title": "Was wenn wir Tier-Gene kreuzen könnten?",
    "category": "whatif",
-   "views": 2280,
+   "views": 2281,
    "likes": 62,
    "comments": 0,
    "shares": 0,
-   "score": 3210
+   "score": 3211
   },
   {
    "id": 124,
