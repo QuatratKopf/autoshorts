@@ -1,5 +1,5 @@
 {
- "updated": 1796511352.693194,
+ "updated": 1796513169.410021,
  "enough": true,
  "counted": 71,
  "total": 74,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 9,
-   "avg_views": 1954,
+   "avg_views": 1951,
    "avg_likes": 42.6,
    "like_rate": 2.18,
-   "avg_score": 2611
+   "avg_score": 2608
   },
   {
    "slug": "liebe",
@@ -39,7 +39,7 @@
    "avg_views": 1636,
    "avg_likes": 44.6,
    "like_rate": 2.72,
-   "avg_score": 2311
+   "avg_score": 2310
   },
   {
    "slug": "fakten",
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 4,
-   "avg_views": 1088,
+   "avg_views": 1087,
    "avg_likes": 25.0,
    "like_rate": 2.3,
-   "avg_score": 1478
+   "avg_score": 1477
   },
   {
    "slug": "musik",
@@ -125,7 +125,7 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1954 Aufrufe, 2.18 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1951 Aufrufe, 2.18 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 722 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2086 zu 1562 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
