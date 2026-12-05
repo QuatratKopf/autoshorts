@@ -4444,6 +4444,57 @@ def main():
             extras.draw_prop(lay, k_, 540, 1.0)
             assert lay.getbbox(), k_
     check("Video 295: Saugroboter als flache Scheibe mit Gesicht, Katze fährt Taxi, Ladestation und Plüschmaus, kein KI-Kästchen", _robovac295)
+    def _stall303():
+        """Prüfung 5.12.2026 (Video 303 „Foodtruck vs. Imbissbude“): jeder steht an seinem Stand, Burger und Currywurst sind zu sehen, „Gewinn“ ist kein Jubel."""
+        A = lambda i, act="talk", emo="happy", **k: dict({"id": i, "action": act, "emotion": emo, "pos": "center"}, **k)   # noqa: E731
+        T = [("Foodtruck oder Imbissbude: Wer hat am Monatsende mehr Geld in der Kasse?", [A("tom"), A("lisa")], ["foodtruck", "pommesbude"], "street", ""),
+             ("Rechnen wir ein Beispiel: Foodtruck-Chef Tom gegen Imbiss-Besitzerin Lisa.", [A("tom"), A("lisa")], [], "restaurant", ""),
+             ("Tom verkauft seinen Burger für zwölf Euro.", [A("tom", "sit")], ["pizza"], "gasstation", ""),
+             ("An einem Festivaltag gehen bei ihm hundert Burger über die Theke.", [A("tom")], ["foodtruck"], "street", "queue"),
+             ("Aber nach Abzug der Standgebühr bleiben ihm nur drei Euro Gewinn.", [A("tom", "think", "worried")], ["money"], "street", ""),
+             ("Lisa nimmt für ihre Currywurst mit Pommes nur sechs Euro.", [A("lisa")], ["döner"], "supermarket", ""),
+             ("Bei Regen bleiben die Gäste weg.", [], ["foodtruck"], "street", ""),
+             ("Am Monatsende gewinnt also die Imbissbude.", [A("lisa", "jump")], ["pommesbude"], "restaurant", "cheer"),
+             ("Mehr Geld oder mehr freie Tage: Welchen Laden würdest du aufmachen?", [A("tom"), A("lisa")], [], "office", "")]
+        cast_ = {"tom": {"shirt": "schwarz", "hat": "cap", "gender": "m"}, "lisa": {"shirt": "rot", "hair": "ponytail", "gender": "w"}}
+        sc = [{"text": x, "actors": a_, "props": list(p_), "place": pl, "crowd": cr, "mood": "calm", "time": "day", "weather": "rain" if "Regen" in x else ""} for x, a_, p_, pl, cr in T]
+        tm, t0 = [], 0.0
+        for s_ in sc:
+            tm.append((t0, t0 + 4.0))
+            t0 += 4.0
+        topic_ = "Foodtruck gegen Imbissbude Foodtruck gegen Imbissbude: Wer verdient mehr?"
+        assert stage.stall_story(sc, topic_) == ["truck", "booth"]
+        assert not stage.stall_story([{"text": "Im Imbiss um die Ecke gibt es Pommes."}], "Fünf Fakten über Pommes"), "ein Imbiss allein ist kein Stand-Duell"
+        stage.direct(sc, tm, topic_, "vergleich", "cartoon", cast_)
+        pk = lambda s_: [stage._pkey(q).replace("lib_", "") for q in s_.get("props") or []]   # noqa: E731
+        ids = lambda s_: [str(a_.get("id")) for a_ in s_.get("actors") or [] if isinstance(a_, dict)]   # noqa: E731
+        hold = lambda s_, i: next((str(a_.get("hold") or "") for a_ in s_["actors"] if a_.get("id") == i), "")   # noqa: E731
+        for n_ in (0, 1, 8):
+            assert sc[n_].get("shot") == "graphic" or (ids(sc[n_]) == ["tom", "lisa"] and hold(sc[n_], "tom") == "burger" and hold(sc[n_], "lisa") == "currywurst"
+                                                       and stage.places.resolve(stage.backdrop(sc[n_])) == "street"), (n_, sc[n_].get("place"), ids(sc[n_]))
+        for n_ in (2, 3, 4, 6):
+            assert pk(sc[n_])[0] == "foodtruck" and ids(sc[n_])[0] == "tom" and stage.places.resolve(stage.backdrop(sc[n_])) == "street", (n_, pk(sc[n_]), ids(sc[n_]), sc[n_].get("place"))
+        assert hold(sc[2], "tom") == "burger" and "pizza" not in pk(sc[2]) and sc[2]["actors"][0]["action"] != "sit", "Tom hält am Foodtruck den Burger hoch"
+        assert ids(sc[3])[1:] == ["_kunde1", "_kunde2"], "Kunden stehen am Foodtruck an"
+        assert not sc[4].get("crowd") and ids(sc[4]) == ["tom"] and sc[4]["actors"][0]["emotion"] == "worried", ("„nur drei Euro Gewinn“: niemand jubelt", sc[4].get("crowd"), sc[4]["actors"])
+        assert pk(sc[5])[0] == "pommesbude" and hold(sc[5], "lisa") == "currywurst" and "döner" not in pk(sc[5]) and stage.places.resolve(stage.backdrop(sc[5])) == "street"
+        assert ids(sc[6]) == ["tom"] and sc[6]["actors"][0]["emotion"] in ("sad", "worried") and sc[6].get("weather") == "rain", "bei Regen steht Tom allein und traurig am Stand"
+        assert pk(sc[7])[0] == "pommesbude" and ids(sc[7]) == ["lisa"] and stage.places.resolve(stage.backdrop(sc[7])) == "street", "die Bude steht nicht im Gastraum"
+        import re as _re
+        rx_ = stage.MOOD_HINTS[1][0]
+        assert not _re.search(rx_, "bleiben ihm nur drei euro gewinn netto") and not _re.search(rx_, "umsatz ist kein gewinn") and _re.search(rx_, "am ende gewinnt die bude") and _re.search(rx_, "sie hat gewonnen")
+        for n_ in (0, 2, 3, 5, 6, 7):
+            assert frame(sc[n_], cast_, 1.5).size == (1080, 1920)
+        from PIL import Image as Image_
+        for k_ in ("foodtruck", "foodtruck_closed", "burger", "currywurst"):
+            lay2 = Image_.new("RGBA", (1080, 1920), (0, 0, 0, 0))
+            extras.draw_prop(lay2, k_, 540, 1.0)
+            bb_ = lay2.getbbox()
+            assert bb_ and bb_[0] > 0 and bb_[2] < 1080, (k_, bb_, "ganz gezeichnet")
+        assert extras.held_key("burger") == "prop:burger" and extras.held_key("currywurst") == "prop:currywurst"
+        g_ = graphics.clean({"type": "compare", "kicker": "GEWINN IM MONAT", "left": "TOM", "right": "LISA", "value": "3000 €", "sub": "4500 €"})
+        assert g_ and graphics.frame(g_, 2.0, 4.0, "").size == (1080, 1920)
+    check("Video 303: Foodtruck und Imbissbude – jeder an seinem Stand, Burger und Currywurst in der Hand, Kunden stehen an, Gewinn ist kein Jubel", _stall303)
     print(f"{count[0]} Prüfungen, {len(errors)} Fehler")
     import collections
     for line, n in collections.Counter(e.strip().splitlines()[-1] + "  @ " + e.strip().splitlines()[-3].strip()[:90] for e in errors).most_common(30):

@@ -1160,28 +1160,28 @@
   "topic": "Foodtruck gegen Imbissbude – Wer verdient wirklich mehr?",
   "trend": null,
   "script": {
-   "title": "Foodtruck vs. Imbissbude: Wer verdient wirklich mehr?",
-   "description": "Foodtruck oder Imbissbude – wer holt den Sieg?\nErfahre den Vergleich von Umsatz, Kosten und Gewinn beider Konzepte.\nWo würdest du lieber essen gehen?",
+   "title": "Foodtruck gegen Imbissbude: Wer verdient mehr?",
+   "description": "Foodtruck oder Imbissbude – wer hat am Monatsende mehr in der Kasse?\nBeispielrechnung mit angenommenen Zahlen. Einsatztage laut einer Umfrage unter Foodtruck-Betreibern.\nWelchen Laden würdest du aufmachen?",
    "hashtags": [
     "#shorts",
     "#foodtruck",
     "#imbiss",
+    "#currywurst",
+    "#burger",
     "#vergleich",
     "#geld",
-    "#finanzen",
-    "#viral",
-    "#fyp"
+    "#wissen"
    ],
    "tags": [
     "foodtruck gewinn",
     "imbissbude umsatz",
     "wer verdient mehr",
-    "gastronomie kosten",
-    "foodtruck vs imbiss",
-    "business vergleich"
+    "foodtruck gegen imbiss",
+    "beispielrechnung",
+    "gastronomie"
    ],
    "thumbnail": {
-    "image": "Close-up of a shocked male foodtruck chef and a smiling female snack bar owner standing side by side with large earnings counters behind them, vibrant style, clear framing",
+    "image": "A food truck owner and a snack bar owner side by side",
     "text": "WER VERDIENT MEHR?"
    },
    "wishes": [],
@@ -1208,9 +1208,9 @@
    },
    "scenes": [
     {
-     "see": "Tom am Foodtruck und Lisa an der Imbissbude stehen sich gegenüber",
-     "text": "Foodtruck oder Imbissbude: Welches Geschäft bringt dir am Ende wirklich mehr Gewinn?",
-     "image": "Tom and Lisa standing outdoors next to their food venues in a showdown pose",
+     "see": "Tom vor dem Foodtruck, Lisa vor der Imbissbude",
+     "text": "Foodtruck oder Imbissbude: Wer hat am Monatsende wirklich mehr Geld in der Kasse?",
+     "image": "",
      "who": [
       "tom",
       "lisa"
@@ -1219,14 +1219,14 @@
      "camera": "still",
      "sfx": "whoosh",
      "highlight": [
-      "Tom",
-      "Lisa"
+      "Foodtruck",
+      "Imbissbude"
      ],
      "overlay": {
       "type": "versus",
       "left": "FOODTRUCK",
       "right": "IMBISS",
-      "kicker": "BATTLE"
+      "kicker": "DUELL"
      },
      "shot": "wide",
      "actors": [
@@ -1236,7 +1236,8 @@
        "emotion": "happy",
        "emote": "",
        "pos": "left",
-       "speaks": true
+       "speaks": false,
+       "hold": ""
       },
       {
        "id": "lisa",
@@ -1244,31 +1245,84 @@
        "emotion": "happy",
        "emote": "",
        "pos": "right",
-       "speaks": false
+       "speaks": false,
+       "hold": ""
       }
      ],
      "props": [
-      "lieferwagen",
+      "foodtruck",
       "pommesbude"
      ],
-     "crowd": "walk",
-     "mood": "calm",
+     "crowd": "",
+     "mood": "happy",
      "time": "day",
      "weather": "",
-     "who_desc": "; ",
-     "place_desc": "A busy city street with pavement and modern buildings",
+     "who_desc": "",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Ein moderner Burger wird riesig gezeigt",
-     "text": "Tom verlangt für seinen Gourmet-Burger satte zwölf Euro pro Kunden.",
-     "image": "Close-up of a giant gourmet burger held up",
+     "see": "Beide stellen sich vor",
+     "text": "Rechnen wir ein Beispiel mit angenommenen Zahlen: Foodtruck-Chef Tom gegen Imbiss-Besitzerin Lisa.",
+     "image": "",
+     "who": [
+      "tom",
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Beispiel"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "BEISPIELRECHNUNG"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": false,
+       "hold": ""
+      },
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": false,
+       "hold": ""
+      }
+     ],
+     "props": [
+      "foodtruck",
+      "pommesbude"
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Burger groß im Bild",
+     "text": "Tom verkauft seinen Burger für zwölf Euro.",
+     "image": "",
      "who": [
       "tom"
      ],
      "place": "street",
-     "camera": "zoom_in",
+     "camera": "still",
      "sfx": "pop",
      "highlight": [
       "zwölf Euro"
@@ -1280,21 +1334,21 @@
      "shot": "insert",
      "actors": [],
      "props": [
-      "pizza"
+      "burger"
      ],
      "crowd": "",
      "mood": "calm",
      "time": "day",
      "weather": "",
      "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Tom zieht Kosten ab und blickt nachdenklich auf eine Münze",
-     "text": "Aber nach Abzug von Edel-Fleisch und Standgebühr bleiben ihm nur drei Euro Gewinn netto.",
-     "image": "Tom checking money while holding food ingredients",
+     "see": "Schlange vor Toms Foodtruck",
+     "text": "An einem Festivaltag gehen bei ihm hundert Burger über die Theke.",
+     "image": "",
      "who": [
       "tom"
      ],
@@ -1302,53 +1356,131 @@
      "camera": "still",
      "sfx": "none",
      "highlight": [
-      "drei Euro"
+      "hundert Burger"
      ],
      "overlay": {
       "type": "counter",
-      "label": "NETTO PRO BURGER",
-      "value": 3,
+      "label": "BURGER / TAG",
+      "value": 100,
+      "unit": ""
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": false,
+       "hold": ""
+      }
+     ],
+     "props": [
+      "foodtruck"
+     ],
+     "crowd": "queue",
+     "mood": "happy",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Tom freut sich über die Tageskasse",
+     "text": "Das sind eintausendzweihundert Euro Umsatz an nur einem Tag.",
+     "image": "",
+     "who": [
+      "tom"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "eintausendzweihundert Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "UMSATZ / TAG",
+      "value": 1200,
       "unit": "EURO"
      },
      "shot": "wide",
      "actors": [
       {
        "id": "tom",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
        "pos": "center",
-       "speaks": true
+       "speaks": false,
+       "hold": ""
       }
      ],
      "props": [
+      "foodtruck",
       "money"
      ],
      "crowd": "",
-     "mood": "tense",
+     "mood": "happy",
      "time": "day",
      "weather": "",
      "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Lisa serviert schnell eine Wurst",
-     "text": "Lisa nimmt für ihre Currywurst mit Pommes dagegen nur sechs Euro.",
-     "image": "Lisa handing over a snack meal with a smile",
+     "see": "Eine Currywurst mit Pommes groß im Bild",
+     "text": "Lisa nimmt für ihre Currywurst mit Pommes nur sechs Euro.",
+     "image": "",
      "who": [
       "lisa"
      ],
      "place": "street",
      "camera": "still",
-     "sfx": "ding",
+     "sfx": "pop",
      "highlight": [
       "sechs Euro"
      ],
      "overlay": {
       "type": "card",
       "text": "6 EURO / PORTION"
+     },
+     "shot": "insert",
+     "actors": [],
+     "props": [
+      "currywurst"
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Stammkunden stehen an Lisas Bude an",
+     "text": "Dafür kommen ihre Stammkunden jeden Tag: Sie verkauft hundertzwanzig Portionen.",
+     "image": "",
+     "who": [
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "hundertzwanzig Portionen"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "PORTIONEN / TAG",
+      "value": 120,
+      "unit": ""
      },
      "shot": "wide",
      "actors": [
@@ -1358,291 +1490,122 @@
        "emotion": "happy",
        "emote": "",
        "pos": "center",
-       "speaks": true
-      }
-     ],
-     "props": [
-      "döner"
-     ],
-     "crowd": "walk",
-     "mood": "calm",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Lisa lacht laut an der Fritteuse",
-     "text": "Ihr Geheimnis ist der billige Großeinkauf: Ihr bleiben pro Teller zweieinhalb Euro Gewinn.",
-     "image": "Lisa laughing cheerfully next to kitchen equipment",
-     "who": [
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zweieinhalb Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "NETTO PRO TELLER",
-      "value": 2.5,
-      "unit": "EURO"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "laugh",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "props": [
-      "friteuse"
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zeigt den aktuellen Zwischenstand",
-     "text": "Beim Gewinn pro Verkauf führt Tom also knapp mit fünfzig Cent.",
-     "image": "Comparison bar chart of earnings per portion",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "fünfzig Cent"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "graphic": {
-      "type": "compare",
-      "left": "FOODTRUCK",
-      "right": "IMBISS",
-      "value": "3,00 €",
-      "sub": "3,00 € VS. 2,50 €"
-     },
-     "actors": [
-      {
-       "id": "tom",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "props": [],
-     "crowd": "",
-     "mood": "calm",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "A minimalist office space with counters and clear lighting",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Tom fährt motiviert im Truck an",
-     "text": "Tom schafft am Festival-Standort rund zweihundert Kunden pro Tag.",
-     "image": "Tom driving his foodtruck enthusiastically",
-     "who": [
-      "tom"
-     ],
-     "place": "street",
-     "camera": "pan_right",
-     "sfx": "whoosh",
-     "highlight": [
-      "zweihundert Kunden"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "KUNDEN / TAG",
-      "value": 200,
-      "unit": "LEUTE"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "run",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "props": [
-      "lieferwagen"
-     ],
-     "crowd": "cheer",
-     "mood": "happy",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Uhr-Grafik läuft schnell durch",
-     "text": "Das macht geschätzte sechshundert Euro Tagesgewinn an guten Wochenenden.",
-     "image": "Timer graphic spinning rapidly",
-     "who": [],
-     "place": "street",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "sechshundert Euro"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "graphic": {
-      "type": "timer",
-      "value": "06:00:00",
-      "kicker": "TAGESGEWINN"
-     },
-     "actors": [
-      {
-       "id": "tom",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "props": [
-      "lieferwagen",
-      "money"
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Lisa bedient im Sekundentakt am festen Imbiss",
-     "text": "Lisa hat Stammkundschaft und schafft locker vierhundert Kunden täglich.",
-     "image": "Lisa serving customers continuously at her counter",
-     "who": [
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "vierhundert Kunden"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "KUNDEN / TAG",
-      "value": 400,
-      "unit": "LEUTE"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
+       "speaks": false,
+       "hold": ""
       }
      ],
      "props": [
       "pommesbude"
      ],
-     "crowd": "walk",
+     "crowd": "queue",
      "mood": "happy",
      "time": "day",
      "weather": "",
      "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Ein Geldstapel wächst neben Lisa",
-     "text": "So kommt sie jeden Tag auf etwa eintausend Euro Reingewinn.",
-     "image": "Stack of money appearing next to a confident Lisa",
+     "see": "Lisa schaut auf ihre kleinere Tageskasse",
+     "text": "Das macht siebenhundertzwanzig Euro Umsatz am Tag, also deutlich weniger.",
+     "image": "",
      "who": [
       "lisa"
      ],
      "place": "street",
-     "camera": "zoom_in",
-     "sfx": "boom",
+     "camera": "still",
+     "sfx": "none",
      "highlight": [
-      "eintausend Euro"
+      "siebenhundertzwanzig Euro"
      ],
      "overlay": {
       "type": "counter",
-      "label": "REINGEWINN / TAG",
-      "value": 1000,
+      "label": "UMSATZ / TAG",
+      "value": 720,
       "unit": "EURO"
      },
      "shot": "wide",
      "actors": [
       {
        "id": "lisa",
-       "action": "dance",
-       "emotion": "happy",
-       "emote": "!",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
        "pos": "center",
-       "speaks": true
+       "speaks": false,
+       "hold": ""
       }
      ],
      "props": [
+      "pommesbude",
       "money"
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Tom jubelt vor seinem Foodtruck",
+     "text": "Runde eins geht also klar an den Foodtruck.",
+     "image": "",
+     "who": [
+      "tom"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Foodtruck"
+     ],
+     "overlay": {
+      "type": "score",
+      "kicker": "RUNDE 1",
+      "left": "FOODTRUCK",
+      "right": "IMBISS",
+      "value": "1 : 0"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "dance",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": false,
+       "hold": ""
+      }
+     ],
+     "props": [
+      "foodtruck"
      ],
      "crowd": "",
      "mood": "happy",
      "time": "day",
      "weather": "",
      "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Stimmungswechsel: Schlechtes Wetter setzt ein",
-     "text": "Du denkst, Tom holt das mit Flexibilität wieder rein?",
-     "image": "Tom standing in front of his foodtruck under rainy skies",
+     "see": "Tom steht ratlos vor dem geschlossenen Foodtruck",
+     "text": "Doch jetzt kommt der Haken: Tom steht nicht jeden Tag auf einem Fest.",
+     "image": "",
      "who": [
       "tom"
      ],
      "place": "street",
      "camera": "still",
-     "sfx": "none",
+     "sfx": "whoosh",
      "highlight": [
-      "Flexibilität"
+      "Haken"
      ],
      "overlay": {
       "type": "tag",
@@ -1656,133 +1619,12 @@
        "emotion": "worried",
        "emote": "?",
        "pos": "center",
-       "speaks": true
+       "speaks": false,
+       "hold": ""
       }
      ],
      "props": [
-      "lieferwagen"
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "time": "day",
-     "weather": "rain",
-     "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Tom repariert verzweifelt seinen Truck",
-     "text": "Falsch: Hohe Benzinkosten und Reparaturen fressen seine Marge auf.",
-     "image": "Tom looking stressed with engine problems under the hood",
-     "who": [
-      "tom"
-     ],
-     "place": "street",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Reparaturen"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "color": "red",
-      "text": "KOSTEN-FALLE"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "props": [
-      "engine"
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Tom sitzt mürrisch im stehenden Truck im Stau",
-     "text": "Zusätzlich zahlt er Standgebühren und verliert viel Zeit bei der Anfahrt.",
-     "image": "Tom sitting frustrated in traffic with his truck",
-     "who": [
-      "tom"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Standgebühren"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "HOHE FIXKOSTEN"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "sit",
-       "emotion": "angry",
-       "emote": "anger",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "props": [
-      "trafficlight"
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Kalenderblatt zeigt begrenzte Arbeitstage",
-     "text": "Sein Foodtruck bringt effektiv nur an drei Tagen in der Woche echtes Geld.",
-     "image": "Calendar illustration showing active work days",
-     "who": [],
-     "place": "garage",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "drei Tagen"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "graphic": {
-      "type": "calendar",
-      "kicker": "EFFEKTIV",
-      "label": "TAGE / WOCHE",
-      "value": "3"
-     },
-     "actors": [
-      {
-       "id": "tom",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "props": [
-      "engine"
+      "foodtruck_closed"
      ],
      "crowd": "",
      "mood": "tense",
@@ -1794,24 +1636,106 @@
      "status": ""
     },
     {
-     "see": "Monatsrechnung zeigt Toms echten Gewinn",
-     "text": "Hochgerechnet kommt Tom so auf rund siebentausend Euro Gewinn im Monat.",
-     "image": "Monthly financial statement counter for Tom",
-     "who": [],
+     "see": "Kalender mit wenigen markierten Tagen",
+     "text": "In einer Umfrage unter Foodtruck-Betreibern kamen die meisten nur auf fünf bis fünfzehn Einsatztage im Monat.",
+     "image": "",
+     "who": [
+      "tom"
+     ],
      "place": "street",
      "camera": "still",
-     "sfx": "pop",
+     "sfx": "none",
      "highlight": [
-      "dreitausend Euro"
+      "fünf bis fünfzehn Einsatztage"
+     ],
+     "overlay": {
+      "type": "calendar",
+      "kicker": "IM MONAT",
+      "value": "5 BIS 15",
+      "label": "EINSATZTAGE"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": false,
+       "hold": ""
+      }
+     ],
+     "props": [
+      "foodtruck_closed"
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Tom steht im Regen allein am offenen Foodtruck, kein Gast",
+     "text": "Feste gibt es vor allem am Wochenende, und bei Regen bleiben die Gäste weg.",
+     "image": "",
+     "who": [
+      "tom"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Regen"
      ],
      "overlay": null,
      "shot": "wide",
-     "graphic": {
-      "type": "number",
-      "kicker": "7.200 EURO NETTO",
-      "label": "GEWINN / MONAT",
-      "value": "3.000 €"
+     "actors": [
+      {
+       "id": "tom",
+       "action": "idle",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": false,
+       "hold": ""
+      }
+     ],
+     "props": [
+      "foodtruck"
+     ],
+     "crowd": "",
+     "mood": "sad",
+     "time": "day",
+     "weather": "rain",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Tom rechnet vor dem Foodtruck",
+     "text": "Rechnen wir mit zehn solchen Tagen, dann macht Tom zwölftausend Euro Umsatz im Monat.",
+     "image": "",
+     "who": [
+      "tom"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zwölftausend Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "UMSATZ / MONAT",
+      "value": 12000,
+      "unit": "EURO"
      },
+     "shot": "wide",
      "actors": [
       {
        "id": "tom",
@@ -1819,49 +1743,95 @@
        "emotion": "happy",
        "emote": "",
        "pos": "center",
-       "speaks": true
+       "speaks": false,
+       "hold": ""
       }
      ],
      "props": [
-      "lieferwagen",
+      "foodtruck",
       "money"
      ],
      "crowd": "",
-     "mood": "happy",
+     "mood": "calm",
      "time": "day",
      "weather": "",
      "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Monatsrechnung zeigt Lisas Gewinn",
-     "text": "Lisa arbeitet sechs Tage durch und macht über vierundzwanzigtausend Euro Profit.",
-     "image": "Monthly financial statement counter for Lisa showing higher profit",
-     "who": [],
+     "see": "Lisa bedient an ihrer Bude, Kunden stehen an",
+     "text": "Lisas Bude ist dagegen sechs Tage die Woche offen, also rund fünfundzwanzig Tage im Monat.",
+     "image": "",
+     "who": [
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "fünfundzwanzig Tage"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "OFFEN / MONAT",
+      "value": 25,
+      "unit": "TAGE"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": false,
+       "hold": ""
+      }
+     ],
+     "props": [
+      "pommesbude"
+     ],
+     "crowd": "queue",
+     "mood": "happy",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Lisa freut sich neben einem Geldstapel",
+     "text": "So kommt sie auf achtzehntausend Euro Umsatz im Monat.",
+     "image": "",
+     "who": [
+      "lisa"
+     ],
      "place": "street",
      "camera": "still",
      "sfx": "ding",
      "highlight": [
-      "achttausend Euro"
+      "achtzehntausend Euro"
      ],
-     "overlay": null,
-     "shot": "wide",
-     "graphic": {
-      "type": "number",
-      "kicker": "24.000 EURO NETTO",
-      "label": "GEWINN / MONAT",
-      "value": "8.000 €"
+     "overlay": {
+      "type": "counter",
+      "label": "UMSATZ / MONAT",
+      "value": 18000,
+      "unit": "EURO"
      },
+     "shot": "wide",
      "actors": [
       {
        "id": "lisa",
-       "action": "laugh",
+       "action": "jump",
        "emotion": "happy",
        "emote": "!",
        "pos": "center",
-       "speaks": true
+       "speaks": false,
+       "hold": ""
       }
      ],
      "props": [
@@ -1873,22 +1843,132 @@
      "time": "day",
      "weather": "",
      "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Lisa hebt stolz den Sieger-Pokal vor ihrem Laden",
-     "text": "Die klassische Imbissbude gewinnt das Duell bei den Einnahmen meilenweit.",
-     "image": "Lisa triumphantly holding a trophy in front of her snack bar",
+     "see": "Beide schauen besorgt auf ihre Kosten",
+     "text": "Aber Umsatz ist kein Gewinn: Ware, Standgebühr, Miete, Strom und Sprit gehen noch ab.",
+     "image": "",
+     "who": [
+      "tom",
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "kein Gewinn"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "color": "red",
+      "text": "KEIN GEWINN"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "left",
+       "speaks": false,
+       "hold": ""
+      },
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "right",
+       "speaks": false,
+       "hold": ""
+      }
+     ],
+     "props": [
+      "foodtruck",
+      "pommesbude"
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Beide nebeneinander, darüber der Gewinn im Monat",
+     "text": "Angenommen, beiden bleibt ein Viertel: Dann hat Tom dreitausend Euro Gewinn, Lisa viertausendfünfhundert.",
+     "image": "",
+     "who": [
+      "tom",
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "dreitausend Euro",
+      "viertausendfünfhundert"
+     ],
+     "overlay": {
+      "type": "compare",
+      "kicker": "GEWINN IM MONAT",
+      "left": "TOM",
+      "right": "LISA",
+      "value": "3000 €",
+      "sub": "4500 €"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "left",
+       "speaks": false,
+       "hold": ""
+      },
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": false,
+       "hold": ""
+      }
+     ],
+     "props": [
+      "foodtruck",
+      "pommesbude"
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Lisa hebt vor ihrer Imbissbude einen Pokal hoch",
+     "text": "Am Monatsende gewinnt also die Imbissbude.",
+     "image": "",
      "who": [
       "lisa"
      ],
      "place": "street",
-     "camera": "zoom_in",
-     "sfx": "boom",
+     "camera": "still",
+     "sfx": "ding",
      "highlight": [
-      "gewinnt"
+      "Imbissbude"
      ],
      "overlay": {
       "type": "stamp",
@@ -1901,120 +1981,177 @@
        "id": "lisa",
        "action": "jump",
        "emotion": "happy",
-       "emote": "heart",
+       "emote": "",
        "pos": "center",
-       "speaks": true
+       "speaks": false,
+       "hold": "pokal"
       }
      ],
      "props": [
-      "pokal",
       "pommesbude"
      ],
-     "crowd": "cheer",
+     "crowd": "",
      "mood": "happy",
      "time": "day",
      "weather": "",
      "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Lisa lächelt selbstbewusst in die Kamera",
-     "text": "Beständigkeit schlägt Trend-Design beim Reingewinn eben fast immer vollkommen.",
-     "image": "Lisa smirking confidently at the camera",
-     "who": [
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Beständigkeit"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "FAZIT: IMBISS SIEGT"
-     },
-     "shot": "close",
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "props": [],
-     "crowd": "",
-     "mood": "calm",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "A busy city street with pavement and modern buildings",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Tom und Lisa schauen gespannt aufs Publikum",
-     "text": "Foodtruck-Chef Tom tritt gegen Imbiss-Besitzerin Lisa an: Wer macht am Ende mehr Gewinn?",
-     "image": "Tom and Lisa standing together looking closely towards the viewer",
+     "see": "Beide nebeneinander, darüber der Gewinn pro Einsatztag",
+     "text": "Aber pro Einsatztag verdient Tom dreihundert Euro, Lisa nur hundertachtzig.",
+     "image": "",
      "who": [
       "tom",
       "lisa"
      ],
      "place": "street",
      "camera": "still",
-     "sfx": "whoosh",
+     "sfx": "none",
      "highlight": [
-      "Gewinn"
+      "dreihundert Euro",
+      "hundertachtzig"
      ],
      "overlay": {
-      "type": "score",
-      "kicker": "ENDSTAND",
-      "left": "FOODTRUCK",
-      "right": "IMBISS",
-      "value": "3k : 8k"
+      "type": "compare",
+      "kicker": "GEWINN PRO EINSATZTAG",
+      "left": "TOM",
+      "right": "LISA",
+      "value": "300 €",
+      "sub": "180 €"
      },
      "shot": "wide",
      "actors": [
       {
        "id": "tom",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "?",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
        "pos": "left",
-       "speaks": true
+       "speaks": false,
+       "hold": ""
       },
       {
        "id": "lisa",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
        "pos": "right",
-       "speaks": false
+       "speaks": false,
+       "hold": ""
       }
      ],
-     "props": [],
+     "props": [
+      "foodtruck",
+      "pommesbude"
+     ],
      "crowd": "",
      "mood": "calm",
      "time": "day",
      "weather": "",
-     "who_desc": "; ",
-     "place_desc": "A busy city street with pavement and modern buildings",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Tom bringt Burger vom Foodtruck zu einer Feier",
+     "text": "Und an freien Tagen kann Tom Caterings annehmen, in der Umfrage das Geschäft mit den höchsten Gewinnen.",
+     "image": "",
+     "who": [
+      "tom"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Caterings"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "EXTRA: CATERING"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": false,
+       "hold": "burger"
+      }
+     ],
+     "props": [
+      "foodtruck"
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Tom und Lisa schauen fragend zum Publikum",
+     "text": "Mehr Geld am Monatsende oder mehr freie Tage: Welchen Laden würdest du aufmachen?",
+     "image": "",
+     "who": [
+      "tom",
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Welchen Laden"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": false,
+       "hold": ""
+      },
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": false,
+       "hold": ""
+      }
+     ],
+     "props": [
+      "foodtruck",
+      "pommesbude"
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "",
      "hud": "",
      "status": ""
     }
-   ],
-   "hud": "",
-   "countdown": null
+   ]
   },
-  "provider": "gemini",
+  "provider": "pruefung",
   "remake": false,
   "needs": [],
-  "title": "Foodtruck vs. Imbissbude: Wer verdient wirklich mehr?",
+  "title": "Foodtruck gegen Imbissbude: Wer verdient mehr?",
   "created": 1796484174.1479394
  },
  "2026-12-06 13:00": {

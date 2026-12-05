@@ -274,7 +274,7 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
                   solarpanel, cctv (Überwachungskamera am Mast)
            Werkstatt/Technik: engine (V8-Motor), enginehoist (Motorkran hebt Motor – Ein-/Ausbau), enginestand (Motor auf Montageständer),
                   crane (Motorkran leer), tire, tires (Reifenstapel), radiator (Kühler), gearbox (Getriebe), piston (Kolben, bewegt sich),
-                  toolbox (Werkzeugwagen), wrench, speedometer (Tacho, Zeiger steigt), scale (Waage, kippt), carlift (Hebebühne), oilcan, drill (Akku-Bohrmaschine, rattert), tattoomachine (Tätowiermaschine), nailfile (Nagelfeile), nailpolish (Nagellack-Fläschchen), scissors (Friseurschere), clippers (Haarschneidemaschine), razor (Rasiermesser mit Pinsel, Bartpflege), hairdryer (Föhn) – klein, am besten als "hold" in der Hand der Figur, vacuum (Staubsauger; vacuum_broken: Deckel aufgesprungen, Staubwolke), display (Handy-Display groß, flackert – für „das Display leuchtet/flackert“, am besten mit "shot": "insert"),
+                  foodtruck (Verkaufswagen mit offener Klappe und Markise), foodtruck_closed (derselbe, Klappe zu), burger, currywurst (Schale mit Currywurst und Pommes; beide auch in "hold" und als "insert"), toolbox (Werkzeugwagen), wrench, speedometer (Tacho, Zeiger steigt), scale (Waage, kippt), carlift (Hebebühne), oilcan, drill (Akku-Bohrmaschine, rattert), tattoomachine (Tätowiermaschine), nailfile (Nagelfeile), nailpolish (Nagellack-Fläschchen), scissors (Friseurschere), clippers (Haarschneidemaschine), razor (Rasiermesser mit Pinsel, Bartpflege), hairdryer (Föhn) – klein, am besten als "hold" in der Hand der Figur, vacuum (Staubsauger; vacuum_broken: Deckel aufgesprungen, Staubwolke), display (Handy-Display groß, flackert – für „das Display leuchtet/flackert“, am besten mit "shot": "insert"),
                   markers (bunte Karten-Markierungen/Stecknadeln schweben in der Luft – für „Symbole ploppen im Sichtfeld auf“, Wegpunkte, Kartensymbole), minimap (runde Mini-Karte mit Richtungspfeil, schwebt frei – für Minimap/Mini-Karte), candyspill (verstreute bunte Bonbons auf dem Boden – wenn Bonbons herausfallen, sich verteilen oder kullern)
            Himmel/Natur (Schaubilder, groß): drone (Drohne mit Kamera), plane, satellite, ship, ufo, meteor, explosion, earth, sun, moon, tornado, wave,
                   flood, ice, volcano, cloud, stormcloud, lightning, crack, smoke, aurora, eclipse
@@ -392,6 +392,12 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
 - DUELL-FORMAT: Vergleicht das Thema zwei Dinge („X oder Y“, „X gegen Y“, „Was ist besser/gesünder/schneller?“), bau das Video als Duell:
   zuerst "versus", dann 3 bis 5 Runden – jede beginnt mit "round", zeigt den Vergleich (gern "compare" mit echten Zahlen) und endet mit
   "score". Am Schluss steht der Sieger fest. Bei „Top 3“ oder „Platz 1“ passt "podium".
+  GESCHÄFTE IM VERGLEICH („Foodtruck gegen Imbissbude“, „Spätkauf gegen Supermarkt“): Es gibt keine belegten Durchschnittsgewinne – rechne deshalb EIN
+  Beispiel und sag das im zweiten Satz („Rechnen wir ein Beispiel mit angenommenen Zahlen“). Preis mal Verkäufe = Umsatz am Tag, mal Öffnungstage =
+  Umsatz im Monat, davon bleibt nur ein Teil als Gewinn (Ware, Miete/Standgebühr, Strom, Sprit) – jede Zahl muss sich aus den vorigen ergeben. Kleine
+  Läden: Gewinn im Monat im niedrigen vierstelligen Bereich, NIE „24.000 Euro Profit“. Ein Foodtruck steht meist nur 5 bis 15 Tage im Monat. Jede
+  Person steht an IHREM Stand ("props": ["foodtruck"] bzw. ["pommesbude"], "place": "street"), nicht im Büro, Supermarkt, Restaurant oder an der
+  Tankstelle. Der letzte Satz ist eine Frage an die Zuschauer – nie die Wiederholung des ersten Satzes.
   BERUFE IM VERGLEICH („wer verdient mehr?“): nur übliche Größenordnungen für Deutschland, immer mit „rund“ oder „etwa“. Angestellte bekommen
   ein Monatsgehalt (brutto) – kein „Umsatz“, kein „Honorar pro Auftrag“. Jede Ausbildung kostet Geld und Zeit: nie „fast nichts“, nie
   „ohne Ausbildung“, wenn du es nicht sicher weißt. Jede Runde zeigt die Arbeit (Figur an ihrem Arbeitsplatz), nicht nur Zahlen-Tafeln;

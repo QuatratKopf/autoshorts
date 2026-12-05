@@ -3001,6 +3001,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
                     sc["crowd"] = "walk"                    # kein leerer Strand: Urlauber gehen vorbei
     _studio_money(scenes)
     _job_story(scenes, topic)
+    _stall_story(scenes, topic)
     _balcony(scenes)
     _coffee_talk(scenes, main_id)
     _plug_pull(scenes)
@@ -8138,6 +8139,133 @@ def _job_story(scenes, topic=""):
                     sc["shot"] = "wide"
 
 
+# Foodtruck und Imbissbude (Prüfung 5.12.2026, Video 303 „Foodtruck vs. Imbissbude: Wer verdient wirklich mehr?“): Im ganzen Video stand kein Foodtruck
+# (ein weißer Lieferwagen), der Einstieg spielte mit erschrockenem Tom an der Tankstelle, „Großeinkauf“ im Supermarkt, der Zwischenstand im Büro, der
+# Sieg im Restaurant mit der Bude im Gastraum; Burger und Currywurst waren nie zu sehen. Jetzt: Wer im Text „Foodtruck-Chef Tom“ / „Imbiss-Besitzerin Lisa“
+# heißt, steht in seinen Sätzen draußen neben seinem Stand (`foodtruck` bzw. die Bude aus der Bibliothek) und hält, wenn der Satz es nennt, Burger oder
+# Currywurst; `crowd: queue` (oder Kunden/Gäste/Schlange im Satz) stellt zwei Kunden an den Stand. Sätze über beide zeigen beide nebeneinander mit ihrem
+# Essen in der Hand (zwei Stände passen nicht nebeneinander ins Hochformat). Bleiben die Gäste weg, steht niemand an, und niemand jubelt.
+STALL_TRUCK_RE = r"food-?\s?trucks?\b|imbisswagen|verkaufswagen|burgerwagen"
+STALL_BOOTH_RE = r"imbiss(?!wagen)|pommesbude|frittenbude|würstchenbude|wurstbude|\bbude\b"
+STALL_GUEST_RE = r"\bkund(?:e|en|in|innen|schaft)\b|stammkund|\bgäste?n?\b|\bschlange\b|über die theke|\bansturm|\bandrang"
+STALL_NOGUEST_RE = r"(?:gäste|kunden|kundschaft|leute)\b[^.!?]{0,30}\b(?:weg|aus|fern)\b|kein(?:e|en)? (?:gäste|kunden|gast|kunde)|\bleer\b|niemand"
+STALL_OWNER_RX = (("truck", r"\b(?:Food-?\s?[Tt]ruck|Imbisswagen)[- ]?(?:Chef|Besitzer|Betreiber|Inhaber|Fahrer|Koch)(?:in)?\s+([A-ZÄÖÜ][a-zäöüß]+)"),
+                  ("booth", r"\b(?:Imbiss(?:buden)?|Pommesbuden|Buden)[- ]?(?:Chef|Besitzer|Betreiber|Inhaber|Wirt|Verkäufer)(?:in)?\s+([A-ZÄÖÜ][a-zäöüß]+)"))
+STALL_INDOOR_OK = ("bedroom", "kitchen", "bathroom", "hospital", "classroom", "livingroom")
+
+
+def stall_story(scenes, topic=""):
+    import re as _re
+    all_t = (str(topic or "") + " " + " ".join(str(sc.get("text") or "") for sc in scenes if isinstance(sc, dict))).lower()
+    return [k for k, rx in (("truck", STALL_TRUCK_RE), ("booth", STALL_BOOTH_RE)) if _re.search(rx, all_t)] if _re.search(STALL_TRUCK_RE, all_t) else []
+
+
+def _stall_story(scenes, topic=""):
+    import re as _re
+    kinds = stall_story(scenes, topic)
+    if not kinds:
+        return
+    sc_l = [sc for sc in scenes if isinstance(sc, dict)]
+    raw_t = str(topic or "") + " " + " ".join(str(sc.get("text") or "") for sc in sc_l)
+    ids = {str(a.get("id")).lower() for sc in sc_l for a in (sc.get("actors") or []) if isinstance(a, dict) and a.get("id") and not a.get("kind")}
+    owner = {}                                            # Kennung der Figur → "truck" | "booth"
+    for kind, rx in STALL_OWNER_RX:
+        if kind in kinds:
+            for m in _re.finditer(rx, raw_t):
+                if m.group(1).lower() in ids:
+                    owner.setdefault(m.group(1).lower(), kind)
+    pk = lambda q: _pkey(q).replace("lib_", "")           # noqa: E731
+    for kind, names in (("truck", ("foodtruck", "foodtruck_closed")), ("booth", ("pommesbude",))):   # kein Name im Text: wer zuerst allein an diesem Stand steht
+        if kind in kinds and kind not in owner.values():
+            for sc in sc_l:
+                hs = [a for a in (sc.get("actors") or []) if isinstance(a, dict) and a.get("id") and not a.get("kind")]
+                if len(hs) == 1 and str(hs[0]["id"]).lower() not in owner and any(pk(q) in names for q in sc.get("props") or []):
+                    owner[str(hs[0]["id"]).lower()] = kind
+                    break
+    if not owner:
+        return
+    by = {v: k for k, v in owner.items()}
+    word = {"truck": STALL_TRUCK_RE, "booth": STALL_BOOTH_RE}
+    food = {"truck": ("burger", r"burger"), "booth": ("currywurst", r"currywurst|\bwurst\b|pommes|portion")}
+    n_q = 0
+    for i, sc in enumerate(sc_l):
+        low = str(sc.get("text") or "").lower()
+        if sc.get("shot") in ("graphic", "mirror") or isinstance(backdrop(sc), dict):
+            continue
+        rp = places.resolve(backdrop(sc))
+        if rp in STALL_INDOOR_OK and _said_place(low):
+            continue                                      # der Satz spielt ausdrücklich woanders
+        if sc.get("shot") == "insert" and [pk(q) for q in sc.get("props") or []][:1] in (["burger"], ["currywurst"]) and _re.search(food["truck" if pk(sc["props"][0]) == "burger" else "booth"][1], low):
+            sc["props"] = sc["props"][:1]                 # Großaufnahme des Essens, von dem der Satz spricht
+            continue
+        named = [k for k in owner if _re.search(r"\b" + _re.escape(k) + r"s?\b", low)]
+        by_word = [by[kd] for kd in ("truck", "booth") if kd in by and _re.search(word[kd], low)]
+        humans = [a for a in (sc.get("actors") or []) if isinstance(a, dict) and a.get("id") and not a.get("kind") and not str(a.get("id")).startswith("_")]
+        here = [str(a["id"]).lower() for a in humans if str(a["id"]).lower() in owner]
+        who = list(dict.fromkeys(named + [k for k in by_word if k not in named])) or list(dict.fromkeys(here))
+        if not who:                                       # niemand genannt, aber der Stand steht im Bild („bei Regen bleiben die Gäste weg“): sein Besitzer steht daneben
+            st_k = [kd for kd, names in (("truck", ("foodtruck", "foodtruck_closed")), ("booth", ("pommesbude",))) if kd in by and any(pk(q) in names for q in sc.get("props") or [])]
+            who = [by[st_k[0]]] if len(st_k) == 1 else []
+        if not who:
+            if len(owner) >= 2 and (i == 0 or _re.search(JOB_BOTH_RE, low)):
+                who = list(owner)
+            else:
+                continue
+        if len(who) >= 2 or (len(owner) >= 2 and i == 0):
+            pair = [by.get("truck"), by.get("booth")]
+            pair = [k for k in pair if k] + [k for k in owner if k not in pair]
+            old = {str(a["id"]).lower(): a for a in humans}
+            sc.update(place="street", time="day", crowd="", weather="", props=[], shot="wide")
+            sc["no_traffic"] = True
+            sc["actors"] = []
+            for n, k in enumerate(pair[:2]):
+                emo = str((old.get(k) or {}).get("emotion") or "happy")
+                sc["actors"].append({"id": k, "pos": (270, 810)[n], "action": "talk" if n == 0 else "idle", "emotion": emo, "emote": "", "speaks": False,
+                                     "facing": ("right", "left")[n], "hold": food[owner[k]][0]})
+            if str(sc.get("mood") or "") in ("panic", "scary"):
+                sc["mood"] = "tense"
+            sc["_no_cut"] = True
+            continue
+        me_id = who[0]
+        kind = owner[me_id]
+        me = next((a for a in humans if str(a["id"]).lower() == me_id), None) or {"id": me_id, "action": "talk", "emotion": "happy", "emote": "", "speaks": False}
+        closed = kind == "truck" and (any(pk(q) == "foodtruck_closed" for q in sc.get("props") or []) or bool(_re.search(r"geschlossen|\bzu\b|steht still|pause|kein(?:e|en)? (?:fest|auftrag|einsatz)", low)))
+        noguest = bool(_re.search(STALL_NOGUEST_RE, low)) or closed
+        queue = not noguest and (str(sc.get("crowd") or "").lower() in ("queue", "schlange", "wait") or bool(_re.search(STALL_GUEST_RE, low)))
+        rain = str(sc.get("weather") or "")
+        extra = [q for q in (sc.get("props") or []) if pk(q) == "money"][:1]
+        sx = 600 if kind == "truck" else 730
+        stall = {"type": ("foodtruck_closed" if closed else "foodtruck") if kind == "truck" else "pommesbude", "pos": sx}
+        sc.update(place="street", time="day", crowd="", weather=rain if rain in ("rain", "storm", "snow") else "", shot="wide")
+        sc["no_traffic"] = True
+        sc["props"] = [stall] + [dict(q, pos=90) if isinstance(q, dict) else {"type": q, "pos": 90} for q in extra]
+        me.pop("to", None)
+        me.update(pos=(230 if extra else 150) if kind == "truck" else (270 if extra else 230), facing="right")
+        if str(me.get("action") or "") in ("sit", "sleep", "run", "walk", "shocked") and not _re.search(r"renn|läuft|lauf|bringt|liefert|fährt", low):
+            me["action"] = "think" if str(me.get("emotion") or "") in ("worried", "sad", "angry") else "talk"
+        want = food[kind][0] if _re.search(food[kind][1], low) else ""
+        cur = extras.PROP_ALIASES.get(str(me.get("hold") or "").lower(), str(me.get("hold") or "").lower()).replace("lib_", "")
+        if want:
+            me["hold"] = want
+        elif cur in ("burger", "currywurst") and cur != food[kind][0]:
+            me["hold"] = ""
+        if not str(me.get("emotion") or "") and str(me.get("action") or "") == "think" and _re.search(r"\bnur\b|weniger|\bhaken\b|kosten|gebühr|abzug", low):
+            me["emotion"] = "worried"                     # „bleiben ihm nur drei Euro“: er rechnet besorgt nach
+        if noguest and str(me.get("emotion") or "") in ("", "happy"):
+            me["emotion"] = "sad" if rain else "worried"
+        sc["actors"] = [me]
+        if queue:
+            n_q += 1
+            for n in range(2):
+                fem = (n + n_q) % 2 == 0
+                sc["actors"].append({"id": f"_kunde{n + 1}", "look": {"shirt": ("gelb", "grün", "blau", "orange")[(n + n_q * 2) % 4], "gender": "w" if fem else "m",
+                                                                      "hair": "bob" if fem else "", "hair_color": ("braun", "schwarz", "rot")[(n + n_q) % 3]},
+                                     "action": "idle", "emotion": "happy", "emote": "", "speaks": False, "pos": (440 if kind == "truck" else 480) + n * 190, "facing": "left"})
+        if str(sc.get("mood") or "") in ("panic", "scary"):
+            sc["mood"] = "tense"
+        sc["_no_cut"] = True
+
+
 def _studio_money(scenes):
     """Barbershop und Friseursalon (Prüfung 28.11.2026, Plan „Barbershop gegen Friseursalon“): Der Tisch mit dem Geldstapel stand mitten im
     Barbierstuhl bzw. im Waschplatz, bei „Davon gehen Miete, Material … ab“ gleich dreimal nebeneinander. Die festen Möbel stehen dort rechts –
@@ -9114,7 +9242,7 @@ PANIC_RE = r"panik|flieh|flücht|rennen (weg|davon|los|um)|rennen .{0,50}(?:läd
 CALM_RE = r"\bruhig|friedlich|entspannt|gemütlich|ganz normal|wie immer|alltag|idyll|\bstille\b"
 MOOD_HINTS = [
     (PANIC_RE, ("panic", "panic")),
-    (r"feiern|jubel|freude|party|gewinn|gerettet|endlich wieder|erleichter|glücklich", ("happy", "cheer")),
+    (r"feiern|jubel|freude|party|\bgewinn(?:t|st|en|er|erin|ern)\b|gewonnen|hauptgewinn|lottogewinn|gerettet|endlich wieder|erleichter|glücklich", ("happy", "cheer")),   # „drei Euro Gewinn“, „kein Gewinn“ sind Geld, kein Jubel (Video 303: jubelnde Menge zu „bleiben nur drei Euro Gewinn“)
     (r"verhunger|sterben|\btod\b|trauer|verzweifel|leiden|elend|verlieren alles|einsam|vermiss", ("sad", "sad")),
     (r"unheimlich|grusel|\bangst|dunkelheit|finster|schatten|lauert|monster|geist", ("scary", "")),
     (DISASTER_RE, ("tense", "worried")),

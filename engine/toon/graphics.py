@@ -622,7 +622,9 @@ def _num(s):
 def _g_compare(frame, g, t, dur):
     _split(frame, t)
     d = ImageDraw.Draw(frame, "RGBA")
-    _kicker(d, 330, g.get("kicker"), t, 0.0)
+    kick_c = str(g.get("kicker") or "").upper()[:28]
+    if kick_c:                                   # als Schild über Krone und Zahlen: die dünne Zeile auf Höhe 330 lag quer unter der Krone und hinter der Zahl des höchsten Balkens (Prüfung 5.12.2026, Plan „Foodtruck gegen Imbissbude“)
+        _pill(d, W / 2, 104, kick_c, _fit(d, kick_c, 54, 860, "Bold"), GOLD + (255,))
     va, vb = _num(g.get("value")), _num(g.get("sub"))
     top = max(va or 0, vb or 0) or 1
     base, full = 1040, 560

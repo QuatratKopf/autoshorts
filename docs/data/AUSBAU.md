@@ -1553,3 +1553,28 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
 - Selbsttest: `_hyena298`. Das berichtigte Drehbuch steht als Plan unter dem Termin (`plan:2026-12-05 13:00`).
 - Noch offen: Die Zahlen eines vorbereiteten Plans prüft weiterhin niemand vor dem Bau – die Prüf-Sitzung muss sie gegen Quellen gegenlesen. Mutter und Junges
   stehen in vier Sätzen gleich da; „Plätze am Futter“ zeigt kein Futter.
+
+## Prüfung 5.12.2026, 21-Uhr-Termin (Videos 303–304 „Foodtruck gegen Imbissbude: Wer verdient mehr?“, Kategorie `vergleich`)
+- Befund 303 (aus `review_make`, verworfen): erfundene Zahlen (400 Kunden täglich, 1.000 Euro Reingewinn am Tag, „über 24.000 Euro Profit“ im Monat, Endstand „3k : 8k“
+  passte nicht zu 7.000 gegen 24.000), nirgends als Beispiel gekennzeichnet; der letzte Satz wiederholte den Einstieg. Bild: Einstieg mit erschrockenem Tom an der
+  Tankstelle neben einem Motor, kein Foodtruck (weißer Lieferwagen), nie ein Burger oder eine Currywurst, jubelnde Menge zu „bleiben ihm nur drei Euro Gewinn“
+  (`MOOD_HINTS`: „gewinn“ galt als Jubel), „Großeinkauf“ im Supermarkt, Zwischenstand im Büro, Sieg im Restaurant mit der Bude im Gastraum, Tom auf einer Kiste an der Ampel.
+- Requisiten (`extras`): `foodtruck` (Verkaufsseite: offene Klappe, gestreifte Markise, Theke mit Burger, Tafel ohne Schrift, Fahrerhaus rechts), `foodtruck_closed`
+  (Klappe zu), `burger`, `currywurst` (Pappschale mit Wurst in Soße, Pommes, Gabel) – die beiden letzten auch in der Hand (`held_key` → `prop:…`) und als `insert`.
+  Alias: Food Truck, Imbisswagen, Verkaufswagen, Hamburger, Cheeseburger. „Pommes“ allein ist bewusst kein Alias der Currywurst.
+- Regie `stage._stall_story` (nach `_job_story`; greift nur, wenn Thema oder Text einen Foodtruck nennt – `stage.stall_story`): „Foodtruck-Chef Tom“ /
+  „Imbiss-Besitzerin Lisa“ legen fest, wem welcher Stand gehört (sonst: wer zuerst allein neben dem Stand steht). Satz über eine Person (Name, „Foodtruck“,
+  „Bude/Imbiss“ oder nur der Stand in `props`): Straße bei Tag, ihr Stand rechts, sie links daneben; nennt der Satz Burger bzw. Currywurst/Pommes/Portion, hält sie
+  es in der Hand; `crowd: queue` oder Kunden/Gäste/Schlange/„über die Theke“ stellt zwei Kunden (`_kunde1/2`) an den Stand; bleiben die Gäste weg oder ist der Wagen
+  zu, steht niemand an und die Person schaut besorgt (im Regen traurig). Ein Geldstapel aus `props` bleibt links liegen. Satz über beide (beide Namen/Stände, erster
+  Satz, Frage an die Zuschauer): beide nebeneinander mit Burger und Currywurst in der Hand, ohne Stände (zwei Stände passen nicht nebeneinander ins Hochformat).
+  `insert` mit Burger/Currywurst bleibt, wenn der Satz das Essen nennt.
+- `MOOD_HINTS`: nur „gewinnt/gewinnen/gewonnen/Gewinner“ sind Jubel, „Gewinn“ (Geld) nicht. `graphics._g_compare`: die Überschrift steht als Schild oben (Höhe 104);
+  die dünne Zeile auf Höhe 330 lag hinter Krone und Zahl des höchsten Balkens.
+- Drehbuch-Anleitung (`writer`): Absatz „Geschäfte im Vergleich“ (Beispielrechnung ansagen, Zahlen bauen aufeinander auf, kleine Gewinne, jede Person an ihrem Stand,
+  Schlussfrage statt Wiederholung). Selbsttest: `_stall303`.
+- Drehbuch 304: von der Prüf-Sitzung neu geschrieben und als Plan `2026-12-05 21:00` gespeichert. Belegt ist nur: Umfrage unter 142 Foodtruck-Betreibern (Frühjahr 2026,
+  Selbstauskünfte): 63 % haben 5–15 Einsatztage im Monat, Catering ist das Modell mit den höchsten Gewinnklassen, 58 % machen unter 40.000 Euro Gewinn im Jahr.
+  Preise, Stückzahlen und „ein Viertel bleibt“ sind angenommene Werte und im Text so benannt.
+- Offen: Die Kunden stehen vor der Verkaufsklappe und sehen zur Person neben dem Stand – niemand steht IM Wagen oder hinter der Theke. Fahrt, Stau und Anfahrt des
+  Foodtrucks haben kein eigenes Bild. Andere Stände (Eiswagen, Dönerbude, Marktstand) kennt die Regie nicht.

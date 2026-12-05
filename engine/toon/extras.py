@@ -6511,3 +6511,125 @@ def p_door_old(d, x, t, s=1.0):
 
 PROPS["door_old"] = p_door_old
 SIZES["door_old"] = SIZES["door"]
+
+
+# ------------------------------------------------------------------ Prüfung 5.12.2026 (Video 303 „Foodtruck gegen Imbissbude“)
+# Im ganzen Video kein Foodtruck (ein weißer Lieferwagen), kein Burger, keine Currywurst – der Einstieg spielte an der Tankstelle.
+# Neu: `foodtruck` (Verkaufswagen von der Verkaufsseite: offene Klappe mit Markise, Theke, Tafel ohne Schrift), `foodtruck_closed`
+# (Klappe zu), `burger` und `currywurst` (Schale mit Wurststücken, Soße und Pommes) – beide auch in der Hand und als Großaufnahme.
+def _foodtruck(d, x, t, closed=False):
+    g = GROUND
+    body, dark, stripe = (88, 196, 186), (58, 150, 144), (250, 246, 232)
+    d.ellipse((x - 470, g - 22, x + 470, g + 22), fill=(0, 0, 0, 60))
+    _r(d, (x - 440, g - 400, x + 250, g - 70), body, 26)                                    # Aufbau
+    d.rectangle((x - 434, g - 150, x + 244, g - 118), fill=stripe)                           # Zierstreifen
+    d.rectangle((x - 434, g - 118, x + 244, g - 78), fill=dark)
+    _poly(d, [(x + 250, g - 330), (x + 372, g - 330), (x + 440, g - 200), (x + 452, g - 70), (x + 250, g - 70)], body)      # Fahrerhaus
+    d.polygon([(x + 268, g - 306), (x + 360, g - 306), (x + 410, g - 204), (x + 268, g - 204)], fill=(170, 220, 250), outline=INK, width=6)
+    d.polygon([(x + 282, g - 298), (x + 310, g - 298), (x + 296, g - 212), (x + 276, g - 212)], fill=(222, 242, 255))
+    d.line((x + 262, g - 190, x + 262, g - 84), fill=dark, width=5)                          # Türfuge
+    _o(d, (x + 420, g - 150, x + 450, g - 116), (255, 236, 150), 4)                          # Scheinwerfer
+    _r(d, (x + 396, g - 96, x + 462, g - 62), (70, 74, 86), 8, 5)                            # Stoßstange
+    _r(d, (x - 100, g - 440, x - 20, g - 396), (150, 156, 170), 8, 5)                        # Dachlüfter
+    d.line((x - 60, g - 470, x - 60, g - 440), fill=INK, width=8)
+    _r(d, (x - 84, g - 486, x - 36, g - 464), (150, 156, 170), 6, 5)
+    wx0, wx1, wy0, wy1 = x - 380, x + 150, g - 350, g - 190                                  # Verkaufsklappe
+    if closed:
+        _r(d, (wx0, wy0, wx1, wy1), (236, 232, 220), 10)
+        for ly in range(int(wy0) + 30, int(wy1) - 10, 30):
+            d.line((wx0 + 12, ly, wx1 - 12, ly), fill=(200, 196, 184), width=5)
+        _r(d, ((wx0 + wx1) / 2 - 26, wy1 - 34, (wx0 + wx1) / 2 + 26, wy1 - 16), (120, 124, 136), 6, 4)
+    else:
+        d.rounded_rectangle((wx0, wy0, wx1, wy1), 10, fill=(64, 52, 60), outline=INK, width=O)
+        d.rectangle((wx0 + 8, wy0 + 8, wx1 - 8, wy0 + 60), fill=(92, 76, 84))                 # Rückwand oben
+        d.line((wx0 + 20, wy0 + 64, wx1 - 20, wy0 + 64), fill=(180, 150, 110), width=8)      # Regalbrett
+        for i, col in enumerate(((226, 70, 60), (250, 200, 70), (120, 190, 100), (250, 246, 232), (226, 70, 60))):
+            bx = wx0 + 50 + i * 54
+            _r(d, (bx - 14, wy0 + 22, bx + 14, wy0 + 62), col, 6, 4, False)                  # Soßenflaschen
+            d.rectangle((bx - 5, wy0 + 10, bx + 5, wy0 + 24), fill=INK)
+        _r(d, (wx1 - 190, wy0 + 14, wx1 - 22, wy0 + 110), (40, 44, 52), 8, 5, False)         # Tafel: Bildchen und Striche, keine Schrift
+        for i, col in enumerate(((236, 170, 80), (226, 70, 60), (120, 190, 100))):
+            cy = wy0 + 34 + i * 28
+            d.ellipse((wx1 - 176, cy - 9, wx1 - 158, cy + 9), fill=col)
+            d.line((wx1 - 146, cy, wx1 - 84, cy), fill=(236, 236, 240), width=5)
+            d.line((wx1 - 66, cy, wx1 - 38, cy), fill=(250, 210, 90), width=5)
+        st = [(wx0 - 26, wy0 - 6), (wx1 + 26, wy0 - 6), (wx1 + 50, wy0 + 44 + math.sin(t * 2) * 2), (wx0 - 50, wy0 + 44 + math.sin(t * 2) * 2)]
+        d.polygon(st, fill=(250, 246, 232), outline=INK, width=O)                            # gestreifte Markise
+        n = 9
+        for i in range(0, n, 2):
+            a0, a1 = i / n, (i + 1) / n
+            d.polygon([(st[0][0] + (st[1][0] - st[0][0]) * a0, st[0][1] + 4), (st[0][0] + (st[1][0] - st[0][0]) * a1, st[0][1] + 4),
+                       (st[3][0] + (st[2][0] - st[3][0]) * a1, st[3][1] - 4), (st[3][0] + (st[2][0] - st[3][0]) * a0, st[3][1] - 4)], fill=(226, 70, 60))
+        d.line([st[3], st[2]], fill=INK, width=O)
+        for i in range(n):                                                                   # Zackenkante
+            a = st[3][0] + (st[2][0] - st[3][0]) * (i + 0.5) / n
+            d.pieslice((a - 30, st[3][1] - 22, a + 30, st[3][1] + 22), 0, 180, fill=(226, 70, 60) if i % 2 == 0 else (250, 246, 232), outline=INK, width=5)
+    _r(d, (wx0 - 22, wy1 - 6, wx1 + 22, wy1 + 20), (236, 200, 150), 8, 6)                     # Theke
+    if not closed:
+        bx, by = wx0 + 120, wy1 - 6                                                          # ein Burger steht bereit
+        d.chord((bx - 36, by - 52, bx + 36, by + 8), 180, 360, fill=(232, 160, 80), outline=INK, width=5)
+        d.rectangle((bx - 38, by - 24, bx + 38, by - 14), fill=(120, 190, 100), outline=INK, width=3)
+        d.rounded_rectangle((bx - 36, by - 16, bx + 36, by - 2), 5, fill=(120, 70, 50), outline=INK, width=3)
+        _r(d, (wx0 + 250, by - 44, wx0 + 300, by), (250, 250, 246), 6, 4, False)             # Serviettenspender
+    for wx in (-300, 320):                                                                   # Räder
+        _o(d, (x + wx - 60, g - 114, x + wx + 60, g + 6), (40, 40, 46))
+        _o(d, (x + wx - 24, g - 78, x + wx + 24, g - 30), (200, 200, 206), 4)
+
+
+def p_foodtruck(d, x, t, s=1.0):
+    _foodtruck(d, x, t)
+
+
+def p_foodtruck_closed(d, x, t, s=1.0):
+    _foodtruck(d, x, t, True)
+
+
+def p_burger(d, x, t, s=1.0):
+    g = GROUND
+    d.ellipse((x - 200, g - 16, x + 200, g + 16), fill=(0, 0, 0, 60))
+    _r(d, (x - 180, g - 70, x + 180, g - 4), (226, 150, 76), 30)                              # Boden
+    _r(d, (x - 196, g - 132, x + 196, g - 62), (112, 64, 46), 28)                             # Fleisch
+    d.polygon([(x - 200, g - 150), (x + 200, g - 150), (x + 200, g - 126), (x + 150, g - 126), (x + 120, g - 84), (x + 84, g - 126), (x - 60, g - 126),
+               (x - 96, g - 96), (x - 130, g - 126), (x - 200, g - 126)], fill=(250, 200, 70), outline=INK, width=O)      # Käse läuft herunter
+    for i in range(7):                                                                        # Salat
+        cx = x - 186 + i * 62
+        d.ellipse((cx - 40, g - 196, cx + 40, g - 142), fill=(120, 196, 96), outline=INK, width=O)
+    d.rectangle((x - 186, g - 186, x + 186, g - 160), fill=(120, 196, 96))
+    for cx in (-110, 0, 110):                                                                 # Tomate
+        _r(d, (x + cx - 52, g - 212, x + cx + 52, g - 182), (226, 70, 60), 12, 6, False)
+    d.chord((x - 196, g - 400, x + 196, g - 40), 180, 360, fill=_dk((236, 164, 84)), outline=INK, width=O)      # Deckel
+    d.chord((x - 184, g - 392, x + 168, g - 56), 180, 360, fill=(236, 164, 84))
+    d.line((x - 196, g - 220, x + 196, g - 220), fill=INK, width=O)
+    d.ellipse((x - 120, g - 360, x - 50, g - 322), fill=_lt((236, 164, 84), 0.4))
+    for sx, sy in ((-90, -290), (-20, -340), (60, -310), (120, -262), (-140, -256), (0, -272)):
+        d.ellipse((x + sx - 13, g + sy - 7, x + sx + 13, g + sy + 7), fill=(252, 240, 206), outline=INK, width=3)       # Sesam
+
+
+def p_currywurst(d, x, t, s=1.0):
+    g = GROUND
+    d.ellipse((x - 250, g - 16, x + 250, g + 16), fill=(0, 0, 0, 60))
+    rnd = random.Random(5)
+    for i in range(9):                                                                        # Pommes ragen rechts aus der Schale
+        fx = x + 20 + i * 24
+        tilt = (rnd.random() - 0.5) * 60
+        top = g - 250 - rnd.random() * 60
+        d.polygon([(fx - 13, g - 90), (fx + 13, g - 90), (fx + 13 + tilt, top), (fx - 13 + tilt, top)], fill=(250, 206, 90), outline=INK, width=5)
+        d.line((fx + 6 + tilt * 0.2, g - 110, fx + 6 + tilt * 0.9, top + 14), fill=(232, 176, 60), width=4)
+    for i, (sx, sy) in enumerate(((-170, -196), (-104, -226), (-40, -196), (-140, -160), (-70, -156))):   # Wurststücke
+        _o(d, (x + sx - 44, g + sy - 34, x + sx + 44, g + sy + 34), (176, 84, 56), 6)
+        d.ellipse((x + sx - 22, g + sy - 16, x + sx + 22, g + sy + 16), fill=(214, 130, 96))
+    d.polygon([(x - 214, g - 196), (x - 150, g - 246), (x - 96, g - 220), (x - 30, g - 240), (x + 6, g - 186), (x - 20, g - 104), (x - 200, g - 104)],
+              fill=(206, 60, 40), outline=INK, width=5)                                       # Currysoße
+    for sx, sy in ((-150, -206), (-100, -196), (-60, -212), (-124, -170), (-40, -176)):
+        d.ellipse((x + sx - 6, g + sy - 6, x + sx + 6, g + sy + 6), fill=(250, 206, 90))      # Currypulver
+    d.line((x - 88, g - 190, x - 60, g - 330), fill=INK, width=14)                            # Pommesgabel
+    d.line((x - 88, g - 190, x - 60, g - 330), fill=(236, 200, 150), width=7)
+    _poly(d, [(x - 250, g - 120), (x + 250, g - 120), (x + 200, g - 4), (x - 200, g - 4)], (250, 250, 246))     # Pappschale
+    d.line((x - 232, g - 84, x + 232, g - 84), fill=(220, 220, 214), width=6)
+
+
+PROPS.update({"foodtruck": p_foodtruck, "foodtruck_closed": p_foodtruck_closed, "burger": p_burger, "currywurst": p_currywurst})
+PROP_ALIASES.update({"food truck": "foodtruck", "food-truck": "foodtruck", "foodtrucks": "foodtruck", "imbisswagen": "foodtruck", "verkaufswagen": "foodtruck",
+                     "burgerwagen": "foodtruck", "hamburger": "burger", "cheeseburger": "burger", "gourmet-burger": "burger",
+                     "gourmetburger": "burger", "burgers": "burger", "currywürste": "currywurst", "curry wurst": "currywurst"})
+SIZES.update({"foodtruck": (2.9, 1150), "foodtruck_closed": (2.9, 1150), "burger": (0.2, 1262), "currywurst": (0.2, 1262)})
