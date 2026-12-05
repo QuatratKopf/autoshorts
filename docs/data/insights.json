@@ -1,5 +1,5 @@
 {
- "updated": 1796479551.249851,
+ "updated": 1796481358.5123746,
  "enough": true,
  "counted": 70,
  "total": 72,
@@ -36,10 +36,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 16,
-   "avg_views": 1630,
+   "avg_views": 1629,
    "avg_likes": 44.6,
    "like_rate": 2.73,
-   "avg_score": 2304
+   "avg_score": 2303
   },
   {
    "slug": "fakten",
@@ -72,10 +72,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 5,
-   "avg_views": 1292,
+   "avg_views": 1291,
    "avg_likes": 36.8,
    "like_rate": 2.85,
-   "avg_score": 1852
+   "avg_score": 1851
   },
   {
    "slug": "tiere",
@@ -141,7 +141,7 @@
   "countdown",
   "nummer",
   "klassikers",
-  "eines",
+  "jede",
   "scheibe"
  ],
  "top": [
