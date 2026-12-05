@@ -1,7 +1,7 @@
 {
- "updated": 1796452428.8746216,
+ "updated": 1796454240.8415747,
  "enough": true,
- "counted": 68,
+ "counted": 69,
  "total": 71,
  "needed": 6,
  "categories": [
@@ -87,6 +87,15 @@
    "avg_score": 1759
   },
   {
+   "slug": "grusel",
+   "name": "👻 Grusel",
+   "n": 4,
+   "avg_views": 1082,
+   "avg_likes": 25.0,
+   "like_rate": 2.31,
+   "avg_score": 1472
+  },
+  {
    "slug": "musik",
    "name": "🎵 Musik-Kugel",
    "n": 6,
@@ -94,15 +103,6 @@
    "avg_likes": 11.5,
    "like_rate": 0.93,
    "avg_score": 1442
-  },
-  {
-   "slug": "grusel",
-   "name": "👻 Grusel",
-   "n": 3,
-   "avg_views": 932,
-   "avg_likes": 23.0,
-   "like_rate": 2.47,
-   "avg_score": 1297
   },
   {
    "slug": "nachricht",
@@ -116,7 +116,7 @@
  ],
  "weights": {
   "fakten": 1.09,
-  "grusel": 0.64,
+  "grusel": 0.72,
   "tiere": 0.89,
   "whatif": 1.13,
   "comedy": 1.29,
@@ -127,12 +127,13 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1967 Aufrufe, 2.14 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 722 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2073 zu 1558 Punkte).",
-  "Wörter in starken Titeln: vier, gänsehaut."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2072 zu 1558 Punkte).",
+  "Wörter in starken Titeln: vier, gänsehaut, verschwindet."
  ],
  "words_good": [
   "vier",
-  "gänsehaut"
+  "gänsehaut",
+  "verschwindet"
  ],
  "words_bad": [
   "spiegel",
@@ -140,7 +141,7 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "jede",
+  "klassikers",
   "scheibe",
   "eines"
  ],
