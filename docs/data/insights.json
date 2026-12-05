@@ -1,5 +1,5 @@
 {
- "updated": 1796481358.5123746,
+ "updated": 1796483151.985191,
  "enough": true,
  "counted": 70,
  "total": 72,
@@ -11,7 +11,7 @@
    "n": 8,
    "avg_views": 1967,
    "avg_likes": 42.0,
-   "like_rate": 2.14,
+   "like_rate": 2.13,
    "avg_score": 2618
   },
   {
@@ -36,10 +36,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 16,
-   "avg_views": 1629,
+   "avg_views": 1630,
    "avg_likes": 44.6,
    "like_rate": 2.73,
-   "avg_score": 2303
+   "avg_score": 2304
   },
   {
    "slug": "fakten",
@@ -72,10 +72,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 5,
-   "avg_views": 1291,
+   "avg_views": 1292,
    "avg_likes": 36.8,
    "like_rate": 2.85,
-   "avg_score": 1851
+   "avg_score": 1852
   },
   {
    "slug": "tiere",
@@ -125,7 +125,7 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1967 Aufrufe, 2.14 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1967 Aufrufe, 2.13 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 722 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2077 zu 1559 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
@@ -141,8 +141,8 @@
   "countdown",
   "nummer",
   "klassikers",
-  "jede",
-  "scheibe"
+  "scheibe",
+  "jede"
  ],
  "top": [
   {
@@ -189,11 +189,11 @@
    "id": 139,
    "title": "Dieses winzige Tier ist zäher als ein Löwe",
    "category": "tiere",
-   "views": 2188,
+   "views": 2189,
    "likes": 56,
    "comments": 0,
    "shares": 1,
-   "score": 3068
+   "score": 3069
   }
  ],
  "flop": [
