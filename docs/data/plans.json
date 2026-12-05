@@ -1,785 +1,4 @@
 {
- "2026-12-04 18:00": {
-  "category": "motivation",
-  "topic": "Du hast keine Angst vor dem Scheitern – du hast Angst vor deinem eigenen Potenzial.",
-  "trend": null,
-  "script": {
-   "title": "Du hast Angst vor deinem Potenzial! Die Wahrheit",
-   "description": "Warum deine größte Angst nicht das Scheitern ist, sondern dein echter Erfolg.\nFaulheit oder Angst – was bremst dich mehr?",
-   "hashtags": [
-    "#shorts",
-    "#motivation",
-    "#mindset",
-    "#erfolg",
-    "#potenzial",
-    "#mindsetshift",
-    "#viral"
-   ],
-   "tags": [
-    "motivation deutsch",
-    "potenzial entfalten",
-    "keine lust",
-    "aufschieben stopp",
-    "mindset coach",
-    "prokrastination überwinden",
-    "erfolgreich werden"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a young man staring in shock at his own glowing shadow on a wall, high contrast, wide open eyes, dynamic lighting",
-    "text": "ANGST VOR ERFOLG",
-    "place": "zimmer",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "phone"
-    ],
-    "weather": ""
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "schwarz",
-     "hat": "",
-     "hair": "curly",
-     "gender": "m",
-     "hair_color": "dunkelbraun",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Ein junger Mann liegt nachts im dunklen Bett und starrt hypnotisiert aufs Handy.",
-     "text": "Du hast keine Angst vor dem Scheitern, sondern vor deinem eigenen Potenzial.",
-     "image": "Young man lying in bed at night, face illuminated only by his smartphone screen",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "abgelenkt"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NICHT FAUL"
-     },
-     "shot": "close",
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Handy-Display flackert mit endlosen Social-Media-Meldungen.",
-     "text": "Du scrollst bis drei Uhr nachts, weil Stille dich nervös macht.",
-     "image": "Hand holds a glowing phone in the dark with notifications popping up continuously",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Stille"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "graphic": {
-      "type": "phone",
-      "mode": "lock",
-      "value": "03:00",
-      "kicker": "NACHRICHTEN",
-      "text": "Noch ein Video ansehen?"
-     },
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [
-      "phone"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann sitzt verzweifelt am Schreibtisch vor geschlossenen Büchern.",
-     "text": "Nicht morgen. Nicht nächste Woche. Dein Leben passiert exakt jetzt.",
-     "image": "Young man sitting at desk looking frustated at his closed notebooks",
-     "who": [
-      "du"
-     ],
-     "place": "buero",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "jetzt"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "EXAKT JETZT"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer",
-      "lehrbuch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Clean office setup with double monitors glowing in the dark",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine große Fragezeichen-Grafik pulsiert in knalligem Gelb.",
-     "text": "Du denkst, du hast Angst vor dem Scheitern.",
-     "image": "Glowing stylized question mark suspended in dark dramatic space",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Scheitern"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "graphic": {
-      "type": "question",
-      "text": "ANGST VOR DEM SCHEITERN?"
-     },
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann steht vor einem dunklen Abgrund und schaut zurück.",
-     "text": "Falsch. Du hast Angst vor deinem eigenen Potenzial.",
-     "image": "Young man standing on the edge of a cliff facing a huge glowing aura",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Potenzial"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "FALSCH",
-      "color": "red"
-     },
-     "shot": "close",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein riesiger Schatten der Figur wirft sich über eine Hauswand.",
-     "text": "Denn wenn du alles gibst, gibt es keine Ausreden mehr.",
-     "image": "Massive heroic shadow projected onto a wall while man stands small in front",
-     "who": [
-      "du"
-     ],
-     "place": "flur",
-     "camera": "pan_up",
-     "sfx": "none",
-     "highlight": [
-      "keine Ausreden"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Long dark hallway with one bright open door at the end",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Gehirn als rosa Figur schlägt verzweifelt Alarm.",
-     "text": "Dein Kopf schützt dich vor der Arbeit, die dich verändern würde.",
-     "image": "Brain character wearing hard hat and pulling emergency alarms frantically",
-     "who": [
-      "du"
-     ],
-     "place": "buero",
-     "camera": "shake",
-     "sfx": "ding",
-     "highlight": [
-      "Kopf schützt dich"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "SCHUTZ-MODUS"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Clean office setup with double monitors glowing in the dark",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Kalenderblatt wird energisch abgerissen.",
-     "text": "Jeder Tag im Versteck kostet dich dein zweites Leben.",
-     "image": "Calendar pages flipping rapidly in high speed motion",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "zweites Leben"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "graphic": {
-      "type": "calendar",
-      "kicker": "VERLORENE ZEIT",
-      "value": "365",
-      "label": "TAGE"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "kalender"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann blickt entschlossen in eine brennende Flamme.",
-     "text": "Erfolg ist kein Zufall, sondern eine eiskalte Entscheidung.",
-     "image": "Man holding a small glowing spark in his hands with intense focus",
-     "who": [
-      "du"
-     ],
-     "place": "buero",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Entscheidung"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "ENTSCHEIDUNG",
-      "color": "purple"
-     },
-     "shot": "close",
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Clean office setup with double monitors glowing in the dark",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Zwei Balken steigen gegeneinander auf einer Grafik.",
-     "text": "Die meisten Ausreden entstehen durch einfaches Zögern.",
-     "image": "Bar chart showing massive difference between waiting and taking action",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Zögern"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "graphic": {
-      "type": "compare",
-      "left": "HANDELN",
-      "right": "ZÖGERN",
-      "value": "12 %",
-      "sub": "AUSREDEN"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann greift nach seinen Sportschuhen und zieht sie stramm.",
-     "text": "Mach den ersten Schritt so winzig, dass du nicht neinsagen kannst.",
-     "image": "Close up of hands tying running shoe laces with firm grip",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "winzig"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "REGEL #1",
-      "text": "Mach den Schritt winzig"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "schuh"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "schuh"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Notizbuch wird aufgeschlagen und stur ein Satz aufgeschrieben.",
-     "text": "Schreib nur eine Zeile. Mach nur einen einzigen Liegestütz.",
-     "image": "Hand writing just one bold line on a blank notebook page",
-     "who": [
-      "du"
-     ],
-     "place": "buero",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "eine Zeile"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "stift",
-      "lehrbuch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Clean office setup with double monitors glowing in the dark",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann hebt im Fitnessstudio konzentriert eine Hantel an.",
-     "text": "Der Schwung entsteht immer erst nach der ersten Bewegung.",
-     "image": "Man lifting dumbbell with determined gaze in futuristic gym",
-     "who": [
-      "du"
-     ],
-     "place": "gym",
-     "camera": "pan_up",
-     "sfx": "whoosh",
-     "highlight": [
-      "Schwung"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "SCHWUNG NUTZEN"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "hantel"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "hantel"
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "Modern minimalist gym with heavy weights and neon lights",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Monatskalender hakt schnell vier grüne Tage nacheinander ab.",
-     "text": "Konsistenz schlägt Talent an jedem einzelnen Tag der Woche.",
-     "image": "Calendar with green checkmarks appearing quickly on consecutive days",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Konsistenz"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "graphic": {
-      "type": "days",
-      "text": "DISZIPLIN",
-      "value": "7",
-      "sub": "30",
-      "label": "TÄGLICH"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "kalender"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "Modern bedroom at night with RGB light strips and a messy desk",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann läuft zügig durch eine lange Türöffnung ins Licht.",
-     "text": "Warte nicht auf Motivation, sie ist ein extrem schlechter Freund.",
-     "image": "Young man stepping boldly through a doorway into a glowing room",
-     "who": [
-      "du"
-     ],
-     "place": "flur",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Motivation"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "DISZIPLIN > MOTIVATION"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "Long dark hallway with one bright open door at the end",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann tippt fokussiert am Laptop und ignoriert das Handy.",
-     "text": "Disziplin bedeutet einfach nur, deinem zukünftigen Ich zu vertrauen.",
-     "image": "Man working attentively at laptop while pushing glowing phone away",
-     "who": [
-      "du"
-     ],
-     "place": "buero",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Disziplin"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer",
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Clean office setup with double monitors glowing in the dark",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein digitaler Zähler zählt die eigene Energie rasant nach oben.",
-     "text": "Sobald du anfängst, verwandelt sich deine Angst in pure Energie.",
-     "image": "Energy counter skyrocketing with glowing sparks and blue aura",
-     "who": [],
-     "place": "gym",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "pure Energie"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "graphic": {
-      "type": "counter",
-      "label": "ENERGIE-LEVEL",
-      "value": 100,
-      "unit": "%",
-      "sub": "MAXIMALER FOKUS"
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "Modern minimalist gym with heavy weights and neon lights",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann steht jubelnd auf dem Gipfel des Berges in der Sonne.",
-     "text": "Zeig der Welt endlich, wozu du wirklich fähig bist.",
-     "image": "Man standing victorious on top of mountain with arms raised to sunrise",
-     "who": [
-      "du"
-     ],
-     "place": "berg",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "fähig bist"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "JETZT STARTEN",
-      "color": "green"
-     },
-     "shot": "wide",
-     "backdrop": {
-      "sky": "sunset",
-      "ground": "rock",
-      "elements": [
-       "mountains"
-      ]
-     },
-     "time": "day",
-     "weather": "wind",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "High mountain peak overlooking a cloud ocean at sunrise",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein roter Merkzettel klebt am Schreibtisch mit fettem Text.",
-     "text": "Speicher dir das für die harten Tage.",
-     "image": "Glowing sticky note on desk screen with bold motivation message",
-     "who": [],
-     "place": "buero",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Speicher dir das"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "MERKEN",
-      "text": "Speicher das für harte Tage."
-     },
-     "shot": "insert",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "post-it"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Clean office setup with double monitors glowing in the dark",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Du hast Angst vor deinem Potenzial! Die Wahrheit",
-  "created": 1796379533.7033818
- },
  "2026-12-04 21:00": {
   "category": "comedy",
   "topic": "Ich habe einen Roboter-Staubsauger mit 'AI-Persönlichkeit' gekauft – und jetzt führt er Krieg gegen mein Haustier",
@@ -2771,5 +1990,867 @@
   ],
   "title": "Vier Tage ohne Schlaf: Das passiert mit deinem Körper!",
   "created": 1796466210.3399377
+ },
+ "2026-12-05 21:00": {
+  "category": "vergleich",
+  "topic": "Foodtruck gegen Imbissbude – Wer verdient wirklich mehr?",
+  "trend": null,
+  "script": {
+   "title": "Foodtruck vs. Imbissbude: Wer verdient wirklich mehr?",
+   "description": "Foodtruck oder Imbissbude – wer holt den Sieg?\nErfahre den Vergleich von Umsatz, Kosten und Gewinn beider Konzepte.\nWo würdest du lieber essen gehen?",
+   "hashtags": [
+    "#shorts",
+    "#foodtruck",
+    "#imbiss",
+    "#vergleich",
+    "#geld",
+    "#finanzen",
+    "#viral",
+    "#fyp"
+   ],
+   "tags": [
+    "foodtruck gewinn",
+    "imbissbude umsatz",
+    "wer verdient mehr",
+    "gastronomie kosten",
+    "foodtruck vs imbiss",
+    "business vergleich"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a shocked male foodtruck chef and a smiling female snack bar owner standing side by side with large earnings counters behind them, vibrant style, clear framing",
+    "text": "WER VERDIENT MEHR?"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "tom": {
+     "shirt": "schwarz",
+     "hat": "cap",
+     "hair": "",
+     "glasses": false,
+     "skin": "hell",
+     "gender": "m",
+     "hair_color": "dunkelbraun"
+    },
+    "lisa": {
+     "shirt": "rot",
+     "hat": "",
+     "hair": "ponytail",
+     "glasses": false,
+     "skin": "hell",
+     "gender": "w",
+     "hair_color": "blond"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Tom am Foodtruck und Lisa an der Imbissbude stehen sich gegenüber",
+     "text": "Foodtruck oder Imbissbude: Welches Geschäft bringt dir am Ende wirklich mehr Gewinn?",
+     "image": "Tom and Lisa standing outdoors next to their food venues in a showdown pose",
+     "who": [
+      "tom",
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Tom",
+      "Lisa"
+     ],
+     "overlay": {
+      "type": "versus",
+      "left": "FOODTRUCK",
+      "right": "IMBISS",
+      "kicker": "BATTLE"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "props": [
+      "lieferwagen",
+      "pommesbude"
+     ],
+     "crowd": "walk",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "who_desc": "; ",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein moderner Burger wird riesig gezeigt",
+     "text": "Tom verlangt für seinen Gourmet-Burger satte zwölf Euro pro Kunden.",
+     "image": "Close-up of a giant gourmet burger held up",
+     "who": [
+      "tom"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "zwölf Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "12 EURO / BURGER"
+     },
+     "shot": "insert",
+     "actors": [],
+     "props": [
+      "pizza"
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Tom zieht Kosten ab und blickt nachdenklich auf eine Münze",
+     "text": "Aber nach Abzug von Edel-Fleisch und Standgebühr bleiben ihm nur drei Euro Gewinn netto.",
+     "image": "Tom checking money while holding food ingredients",
+     "who": [
+      "tom"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "drei Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "NETTO PRO BURGER",
+      "value": 3,
+      "unit": "EURO"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "money"
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Lisa serviert schnell eine Wurst",
+     "text": "Lisa nimmt für ihre Currywurst mit Pommes dagegen nur sechs Euro.",
+     "image": "Lisa handing over a snack meal with a smile",
+     "who": [
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "sechs Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "6 EURO / PORTION"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "döner"
+     ],
+     "crowd": "walk",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Lisa lacht laut an der Fritteuse",
+     "text": "Ihr Geheimnis ist der billige Großeinkauf: Ihr bleiben pro Teller zweieinhalb Euro Gewinn.",
+     "image": "Lisa laughing cheerfully next to kitchen equipment",
+     "who": [
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zweieinhalb Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "NETTO PRO TELLER",
+      "value": 2.5,
+      "unit": "EURO"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "laugh",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "friteuse"
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik zeigt den aktuellen Zwischenstand",
+     "text": "Beim Gewinn pro Verkauf führt Tom also knapp mit fünfzig Cent.",
+     "image": "Comparison bar chart of earnings per portion",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "fünfzig Cent"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "graphic": {
+      "type": "compare",
+      "left": "FOODTRUCK",
+      "right": "IMBISS",
+      "value": "3,00 €",
+      "sub": "3,00 € VS. 2,50 €"
+     },
+     "actors": [
+      {
+       "id": "tom",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "props": [],
+     "crowd": "",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A minimalist office space with counters and clear lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Tom fährt motiviert im Truck an",
+     "text": "Tom schafft am Festival-Standort rund zweihundert Kunden pro Tag.",
+     "image": "Tom driving his foodtruck enthusiastically",
+     "who": [
+      "tom"
+     ],
+     "place": "street",
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "zweihundert Kunden"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "KUNDEN / TAG",
+      "value": 200,
+      "unit": "LEUTE"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "run",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "lieferwagen"
+     ],
+     "crowd": "cheer",
+     "mood": "happy",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Uhr-Grafik läuft schnell durch",
+     "text": "Das macht geschätzte sechshundert Euro Tagesgewinn an guten Wochenenden.",
+     "image": "Timer graphic spinning rapidly",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "sechshundert Euro"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "graphic": {
+      "type": "timer",
+      "value": "06:00:00",
+      "kicker": "TAGESGEWINN"
+     },
+     "actors": [
+      {
+       "id": "tom",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "lieferwagen",
+      "money"
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Lisa bedient im Sekundentakt am festen Imbiss",
+     "text": "Lisa hat Stammkundschaft und schafft locker vierhundert Kunden täglich.",
+     "image": "Lisa serving customers continuously at her counter",
+     "who": [
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "vierhundert Kunden"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "KUNDEN / TAG",
+      "value": 400,
+      "unit": "LEUTE"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "pommesbude"
+     ],
+     "crowd": "walk",
+     "mood": "happy",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Geldstapel wächst neben Lisa",
+     "text": "So kommt sie jeden Tag auf etwa eintausend Euro Reingewinn.",
+     "image": "Stack of money appearing next to a confident Lisa",
+     "who": [
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "eintausend Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "REINGEWINN / TAG",
+      "value": 1000,
+      "unit": "EURO"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "dance",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "money"
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Stimmungswechsel: Schlechtes Wetter setzt ein",
+     "text": "Du denkst, Tom holt das mit Flexibilität wieder rein?",
+     "image": "Tom standing in front of his foodtruck under rainy skies",
+     "who": [
+      "tom"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Flexibilität"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "DER HAKEN"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "lieferwagen"
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "time": "day",
+     "weather": "rain",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Tom repariert verzweifelt seinen Truck",
+     "text": "Falsch: Hohe Benzinkosten und Reparaturen fressen seine Marge auf.",
+     "image": "Tom looking stressed with engine problems under the hood",
+     "who": [
+      "tom"
+     ],
+     "place": "street",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Reparaturen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "color": "red",
+      "text": "KOSTEN-FALLE"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "engine"
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Tom sitzt mürrisch im stehenden Truck im Stau",
+     "text": "Zusätzlich zahlt er Standgebühren und verliert viel Zeit bei der Anfahrt.",
+     "image": "Tom sitting frustrated in traffic with his truck",
+     "who": [
+      "tom"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Standgebühren"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "HOHE FIXKOSTEN"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "sit",
+       "emotion": "angry",
+       "emote": "anger",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "trafficlight"
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Kalenderblatt zeigt begrenzte Arbeitstage",
+     "text": "Sein Foodtruck bringt effektiv nur an drei Tagen in der Woche echtes Geld.",
+     "image": "Calendar illustration showing active work days",
+     "who": [],
+     "place": "garage",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "drei Tagen"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "graphic": {
+      "type": "calendar",
+      "kicker": "EFFEKTIV",
+      "label": "TAGE / WOCHE",
+      "value": "3"
+     },
+     "actors": [
+      {
+       "id": "tom",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "engine"
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Monatsrechnung zeigt Toms echten Gewinn",
+     "text": "Hochgerechnet kommt Tom so auf rund siebentausend Euro Gewinn im Monat.",
+     "image": "Monthly financial statement counter for Tom",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "dreitausend Euro"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "graphic": {
+      "type": "number",
+      "kicker": "7.200 EURO NETTO",
+      "label": "GEWINN / MONAT",
+      "value": "3.000 €"
+     },
+     "actors": [
+      {
+       "id": "tom",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "lieferwagen",
+      "money"
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Monatsrechnung zeigt Lisas Gewinn",
+     "text": "Lisa arbeitet sechs Tage durch und macht über vierundzwanzigtausend Euro Profit.",
+     "image": "Monthly financial statement counter for Lisa showing higher profit",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "achttausend Euro"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "graphic": {
+      "type": "number",
+      "kicker": "24.000 EURO NETTO",
+      "label": "GEWINN / MONAT",
+      "value": "8.000 €"
+     },
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "laugh",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "pommesbude",
+      "money"
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Lisa hebt stolz den Sieger-Pokal vor ihrem Laden",
+     "text": "Die klassische Imbissbude gewinnt das Duell bei den Einnahmen meilenweit.",
+     "image": "Lisa triumphantly holding a trophy in front of her snack bar",
+     "who": [
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "gewinnt"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "color": "green",
+      "text": "GEWINNER"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "pokal",
+      "pommesbude"
+     ],
+     "crowd": "cheer",
+     "mood": "happy",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Lisa lächelt selbstbewusst in die Kamera",
+     "text": "Beständigkeit schlägt Trend-Design beim Reingewinn eben fast immer vollkommen.",
+     "image": "Lisa smirking confidently at the camera",
+     "who": [
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Beständigkeit"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "FAZIT: IMBISS SIEGT"
+     },
+     "shot": "close",
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "crowd": "",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Tom und Lisa schauen gespannt aufs Publikum",
+     "text": "Foodtruck-Chef Tom tritt gegen Imbiss-Besitzerin Lisa an: Wer macht am Ende mehr Gewinn?",
+     "image": "Tom and Lisa standing together looking closely towards the viewer",
+     "who": [
+      "tom",
+      "lisa"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Gewinn"
+     ],
+     "overlay": {
+      "type": "score",
+      "kicker": "ENDSTAND",
+      "left": "FOODTRUCK",
+      "right": "IMBISS",
+      "value": "3k : 8k"
+     },
+     "shot": "wide",
+     "actors": [
+      {
+       "id": "tom",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "lisa",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "props": [],
+     "crowd": "",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "who_desc": "; ",
+     "place_desc": "A busy city street with pavement and modern buildings",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Foodtruck vs. Imbissbude: Wer verdient wirklich mehr?",
+  "created": 1796484174.1479394
  }
 }
