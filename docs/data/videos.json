@@ -12158,7 +12158,7 @@
   "id": 303,
   "category": "vergleich",
   "topic": "Foodtruck gegen Imbissbude – Wer verdient wirklich mehr?",
-  "status": "review",
+  "status": "discarded",
   "created": 1796494173.749381,
   "title": "Foodtruck vs. Imbissbude: Wer verdient wirklich mehr?",
   "description": "Foodtruck oder Imbissbude – wer holt den Sieg?\nErfahre den Vergleich von Umsatz, Kosten und Gewinn beider Konzepte.\nWo würdest du lieber essen gehen?",
@@ -12193,6 +12193,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-05 21:00",
-  "review_at": 1796494687.5851867
+  "review_at": 1796494687.5851867,
+  "error": "Bei der Prüfung verworfen: Erfundene, unrealistische Zahlen (24.000 Euro Monatsgewinn), Einstieg an der Tankstelle, kein Foodtruck/Burger im Bild, Schlusssatz wiederholt den Einstieg"
  }
 ]
