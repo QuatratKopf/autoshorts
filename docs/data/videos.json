@@ -11968,5 +11968,47 @@
   "slot": "2026-12-05 13:00",
   "review_at": 1796465817.923211,
   "error": "Bei der Prüfung verworfen: Prüfung: Zahlen falsch (Baby = 10 % des Muttergewichts, 6-Kilo-Vergleich, Tafel 2 KG statt gesprochen über ein Kilo), Kurve mit Überschrift KURS"
+ },
+ {
+  "id": 299,
+  "category": "tiere",
+  "topic": "Die Geburt bei der Fleckenhyäne: Warum das erste Baby so oft stirbt – sachlich und spannend erzählt, nur geprüfte Fakten, mindestens 20 Sätze, gut 75 Sekunden, jeder Satz bringt etwas Neues. In \"cast\" stehen \"du\" (Mädchen, lila Pulli, blonder Pferdeschwanz) und \"hyena\" (kind \"hyena\", nie dog). Punkte in dieser Reihenfolge, jeder Punkt ein bis zwei kurze Sätze: 1) Hook: Bei der Fleckenhyäne ist schon die erste Geburt lebensgefährlich – für Mutter und Kind. 2) Bei Fleckenhyänen haben die Weibchen das Sagen: Sie sind etwas größer als die Männchen und ein Weibchen führt den ganzen Clan. 3) Der Grund: Schon im Mutterleib bekommen sie ungewöhnlich viele männliche Hormone ab, Verwandte des Testosterons. 4) Das hat eine verrückte Folge: Die Weibchen haben einen sogenannten Pseudopenis, der fast genauso aussieht wie beim Männchen und über 15 Zentimeter lang wird (Grafik distance mit 15 CM). 5) Und genau durch dieses Organ muss das Baby auf die Welt. 6) Der Geburtskanal ist darin nur rund zweieinhalb Zentimeter weit – kaum breiter als dein Daumen. 7) Ein neugeborenes Hyänenbaby bringt aber schon rund anderthalb Kilo mit. 8) Dazu ist der Weg nach draußen rund 60 Zentimeter lang und macht einen scharfen Knick. 9) Die Nabelschnur ist viel kürzer – unterwegs reißt die Sauerstoffversorgung ab. 10) Rund 60 Prozent der Welpen aus dem ersten Wurf ersticken deshalb bei der Geburt (Zähler 60 PROZENT). 11) Bei der ersten Geburt reißt das Gewebe ein; Forscher schätzen, dass etwa jede zehnte Mutter das nicht überlebt. 12) Die gute Nachricht: Danach bleibt der Weg weiter und alle späteren Geburten sind deutlich leichter. 13) Wer es schafft, kommt kampfbereit zur Welt: mit offenen Augen und fertigen spitzen Zähnen. 14) Schon in den ersten Stunden kämpfen die Geschwister um die Rangordnung. 15) Ist das Futter knapp, kann das schwächere Junge dabei sogar verhungern. 16) Warum hält sich so ein riskanter Körperbau? Forscher vermuten: Starke, durchsetzungsfähige Weibchen sichern sich und ihren Jungen den besten Platz am Futter. 17) Der allerletzte Satz ist die Frage an die Zuschauer: Kennst du ein Tier mit einer noch härteren Geburt? Schreib es in die Kommentare. Danach kommt kein weiterer Satz. Geprüfte Zahlen: über 15 Zentimeter, rund zweieinhalb Zentimeter, rund anderthalb Kilo, rund 60 Zentimeter, rund 60 Prozent, etwa jede zehnte Mutter. Keine anderen Zahlen, keine Jahreszahlen, kein Vergleich mit dem Körpergewicht der Mutter, keine Umrechnung auf den Menschen, nicht „fast immer“ und nicht „immer“, keine Aufzählung „Nummer eins, zwei, drei“, kein Känguru, keine Personennamen. Bilder: Sätze über Hyänen spielen in der Savanne (place savannah, Tag, kein Wetter) mit der Hyäne bzw. Mutter und Jungem; Erklärungen zu Hormonen und Körperbau im Labor (place lab) mit \"du\", die nachdenkt, zeigt oder staunt; keine Passanten, keine Waage, kein Geld. Einblendungen zeigen nur die Zahl, von der der Satz gerade spricht, mit ihrer Einheit; keine feste Orts- oder Zeitangabe in der Ecke (hud leer). Beschreibung handelt nur von der Hyänen-Geburt und endet mit der Frage nach einer noch härteren Geburt. Hashtags nur auf Deutsch. Titelbild-Text: TÖDLICHE GEBURT. Titel: Hyänen-Geburt: Warum das erste Baby so oft stirbt",
+  "status": "rendered",
+  "created": 1796466291.3086455,
+  "title": "Hyänen-Geburt: Warum das erste Baby so oft stirbt",
+  "description": "Schon die allererste Geburt ist bei der Fleckenhyäne lebensgefährlich!\nDie tödlichen anatomischen Hürden im Hyänen-Clan verlangen den Welpen und Müttern alles ab.\nKennst du ein Tier mit einer noch härteren Geburt?",
+  "hashtags": [
+   "#shorts",
+   "#tierfakten",
+   "#hyäne",
+   "#biologie",
+   "#tiere",
+   "#wissen",
+   "#viral",
+   "#fyp"
+  ],
+  "tags": [
+   "fleckenhyäne",
+   "hyänengeburt",
+   "tierfakten deutsch",
+   "biologiewissen",
+   "gefährliche geburt",
+   "tiere fakten",
+   "hyänenclan"
+  ],
+  "thumb_text": "TÖDLICHE GEBURT",
+  "missing": [
+   "daumen"
+  ],
+  "cover_ms": 80039,
+  "duration": 79.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
