@@ -1,7 +1,7 @@
 {
- "updated": 1796470555.991637,
+ "updated": 1796472349.967847,
  "enough": true,
- "counted": 69,
+ "counted": 70,
  "total": 72,
  "needed": 6,
  "categories": [
@@ -54,10 +54,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 5,
-   "avg_views": 1488,
+   "avg_views": 1477,
    "avg_likes": 32.0,
-   "like_rate": 2.15,
-   "avg_score": 1980
+   "like_rate": 2.17,
+   "avg_score": 1969
   },
   {
    "slug": "storys",
@@ -69,6 +69,15 @@
    "avg_score": 1952
   },
   {
+   "slug": "motivation",
+   "name": "🔥 Motivation",
+   "n": 5,
+   "avg_views": 1291,
+   "avg_likes": 36.8,
+   "like_rate": 2.85,
+   "avg_score": 1851
+  },
+  {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 6,
@@ -76,15 +85,6 @@
    "avg_likes": 31.5,
    "like_rate": 2.38,
    "avg_score": 1814
-  },
-  {
-   "slug": "motivation",
-   "name": "🔥 Motivation",
-   "n": 4,
-   "avg_views": 1212,
-   "avg_likes": 35.8,
-   "like_rate": 2.95,
-   "avg_score": 1759
   },
   {
    "slug": "grusel",
@@ -121,18 +121,19 @@
   "whatif": 1.13,
   "comedy": 1.28,
   "vergleich": 0.97,
-  "motivation": 0.86,
+  "motivation": 0.91,
   "nachricht": 0.5
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1967 Aufrufe, 2.14 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 722 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2075 zu 1558 Punkte).",
-  "Wörter in starken Titeln: vier, gänsehaut."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2076 zu 1558 Punkte).",
+  "Wörter in starken Titeln: vier, gänsehaut, verschwindet."
  ],
  "words_good": [
   "vier",
-  "gänsehaut"
+  "gänsehaut",
+  "verschwindet"
  ],
  "words_bad": [
   "spiegel",
@@ -140,9 +141,9 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "eines",
-  "jede",
-  "scheibe"
+  "klassikers",
+  "scheibe",
+  "eines"
  ],
  "top": [
   {
