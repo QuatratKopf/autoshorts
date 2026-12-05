@@ -1,5 +1,5 @@
 {
- "updated": 1796454240.8415747,
+ "updated": 1796456031.3873658,
  "enough": true,
  "counted": 69,
  "total": 71,
@@ -64,9 +64,9 @@
    "name": "💰 Wer verdient mehr?",
    "n": 5,
    "avg_views": 1462,
-   "avg_likes": 31.2,
-   "like_rate": 2.13,
-   "avg_score": 1942
+   "avg_likes": 31.4,
+   "like_rate": 2.15,
+   "avg_score": 1945
   },
   {
    "slug": "tiere",
@@ -120,7 +120,7 @@
   "tiere": 0.89,
   "whatif": 1.13,
   "comedy": 1.29,
-  "vergleich": 0.95,
+  "vergleich": 0.96,
   "motivation": 0.86,
   "nachricht": 0.5
  },
@@ -141,9 +141,9 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "klassikers",
+  "eines",
   "scheibe",
-  "eines"
+  "klassikers"
  ],
  "top": [
   {
