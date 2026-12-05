@@ -12011,5 +12011,45 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Bei der Prüfung verworfen: Prüfung: Hyäne vor Bergen und im Park statt in der Savanne, ausgewachsene Hyäne statt kämpfender Welpen, Wortfehler Nachwuchsbaby"
+ },
+ {
+  "id": 300,
+  "category": "tiere",
+  "topic": "Die Geburt bei der Fleckenhyäne: Warum das erste Baby so oft stirbt",
+  "status": "rendered",
+  "created": 1796468964.0511296,
+  "title": "Hyänen-Geburt: Warum das erste Baby so oft stirbt",
+  "description": "Schon die allererste Geburt ist bei der Fleckenhyäne lebensgefährlich!\nDie tödlichen anatomischen Hürden im Hyänen-Clan verlangen den Welpen und Müttern alles ab.\nKennst du ein Tier mit einer noch härteren Geburt?",
+  "hashtags": [
+   "#shorts",
+   "#tierfakten",
+   "#hyäne",
+   "#biologie",
+   "#tiere",
+   "#wissen",
+   "#viral",
+   "#fyp"
+  ],
+  "tags": [
+   "fleckenhyäne",
+   "hyänengeburt",
+   "tierfakten deutsch",
+   "biologiewissen",
+   "gefährliche geburt",
+   "tiere fakten",
+   "hyänenclan"
+  ],
+  "thumb_text": "TÖDLICHE GEBURT",
+  "missing": null,
+  "cover_ms": 82350,
+  "duration": 82.2,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
