@@ -12066,7 +12066,7 @@
   "id": 301,
   "category": "fakten",
   "topic": "Was in deinem Körper passiert, wenn du vier Tage nicht schläfst",
-  "status": "review",
+  "status": "discarded",
   "created": 1796483373.4035974,
   "title": "Vier Tage ohne Schlaf: Das passiert mit deinem Körper!",
   "description": "Was passiert nach 96 Stunden ohne Schlaf?\nDu denkst, du bist nur etwas müde? Ab Tag drei spielt dein Gehirn komplett verrückt.",
@@ -12102,6 +12102,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-05 18:00",
-  "review_at": 1796483814.2065322
+  "review_at": 1796483814.2065322,
+  "error": "Bei der Prüfung verworfen: Prüfung: falsche Zahlen (0,8 statt 1 Promille, Rekord 264/266), Rekord-Zahl unter „96 Stunden wach“, Einnicken auf Kiste"
  }
 ]
