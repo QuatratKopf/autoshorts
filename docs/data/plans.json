@@ -1,684 +1,4 @@
 {
- "2026-12-04 13:00": {
-  "category": "grusel",
-  "topic": "Vier unheimliche Regeln für das Überleben im verlassenen Nachbarhaus, die du nachts niemals brechen darfst",
-  "trend": null,
-  "script": {
-   "title": "Vier unheimliche Regeln für das verlassene Nachbarhaus",
-   "description": "Betritt niemals das verlassene Haus am Ende der Straße\nHier sind vier Regeln, die du nachts unbedingt befolgen musst\nGehst du rein oder bleibst du draußen?",
-   "hashtags": [
-    "#shorts",
-    "#grusel",
-    "#horror",
-    "#creepypasta",
-    "#geisterhaus",
-    "#foryou",
-    "#viral",
-    "#creepy"
-   ],
-   "tags": [
-    "verlassenes haus",
-    "gruselgeschichte",
-    "horror regeln",
-    "gruselig",
-    "nachbarhaus"
-   ],
-   "thumbnail": {
-    "place": "hallway",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "scared",
-    "props": [
-     "door"
-    ],
-    "weather": "dark",
-    "image": "Close-up of a terrified person holding a flashlight inside a dark creepy room, dramatic lighting, empty space in upper third",
-    "text": "NIEMALS REINGEHEN"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "schwarz",
-     "hat": "",
-     "hair": "kurz",
-     "hair_color": "schwarz",
-     "gender": "m",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Das verlassene Haus am Ende der Straße birgt vier tödliche Geheimnisse.",
-     "image": "A dark spooky abandoned house at night under a full moon, wide shot",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "vier",
-      "tödliche",
-      "Geheimnisse"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "VIER REGELN"
-     },
-     "see": "Das verlassene Haus am Ende der Straße steht im Dunkeln.",
-     "backdrop": {
-      "sky": "night",
-      "ground": "road",
-      "elements": [
-       "houses"
-      ]
-     },
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "house"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wer nachts die Tür öffnet, bricht die erste und wichtigste Regel.",
-     "image": "A hand slowly opening a creaky old wooden door in the dark",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "pan_left",
-     "sfx": "creak",
-     "highlight": [
-      "erste",
-      "wichtigste",
-      "Regel"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "REGEL #1",
-      "text": "Tür geschlossen lassen"
-     },
-     "see": "Du öffnest nachts die Haustür des verlassenen Hauses.",
-     "time": "night",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zweitens darfst du niemals das Licht einer Taschenlampe einschalten.",
-     "image": "A person standing in pitch black darkness holding a flashlight that flickers",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "shake",
-     "sfx": "tick",
-     "highlight": [
-      "niemals",
-      "Licht",
-      "einschalten"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "REGEL #2",
-      "text": "Kein Licht"
-     },
-     "see": "Du schaltest im dunklen Flur eine Taschenlampe ein.",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "hold",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "flashlight"
-      }
-     ],
-     "shot": "close",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, Licht schützt dich? Falsch, denn im Dunkeln lauert etwas auf den Schein.",
-     "image": "Shadowy figures moving silently in the dark corners of a room",
-     "who": [],
-     "place": "hallway",
-     "camera": "slow_zoom",
-     "sfx": "none",
-     "highlight": [
-      "im Dunkeln",
-      "lauert",
-      "etwas"
-     ],
-     "overlay": null,
-     "see": "Im Dunkeln lauert etwas auf den Lichtschein der Taschenlampe.",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "flashlight"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Drittens führt jedes Flüstern im Flur direkt in die Falle.",
-     "image": "Close up of a mouth whispering with a finger over lips",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Flüstern",
-      "direkt",
-      "Falle"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "REGEL #3",
-      "text": "Absolut stumm bleiben"
-     },
-     "see": "Du flüsterst leise im dunklen Flur.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Wände hören mit und plappern jedes Wort sofort nach.",
-     "image": "Wallpaper peeling off to reveal dozens of painted eyes watching",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Wände",
-      "hören",
-      "nach"
-     ],
-     "overlay": null,
-     "see": "Die Wände im Flur hören zu und plappern nach.",
-     "time": "night",
-     "props": [
-      "house"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Viertens darfst du niemals vor Sonnenaufgang nach hinten schauen.",
-     "image": "A frightened person walking forward while something lurks right behind them",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "niemals",
-      "nach hinten",
-      "schauen"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "REGEL #4",
-      "text": "Nicht umdrehen"
-     },
-     "see": "Du schaust im Flur nach hinten.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Egal wie nah die kalten Schritte hinter dir im Flur klingen.",
-     "image": "Footsteps leaving muddy prints on the wooden floor by themselves",
-     "who": [],
-     "place": "hallway",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "kalten",
-      "Schritte",
-      "im Flur"
-     ],
-     "overlay": null,
-     "see": "Kalte Schritte nähern sich hinter dir im Flur.",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wer auch nur eine dieser vier Regeln jemals bricht.",
-     "image": "A hand hesitating over a glowing red door handle",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "vier",
-      "Regeln",
-      "bricht"
-     ],
-     "overlay": null,
-     "see": "Du brichst eine der vier Regeln.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wird Teil des Hauses und zieht niemals wieder aus.",
-     "image": "Silhouettes trapped behind glass windows fading into the dark",
-     "who": [],
-     "place": "hallway",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Teil",
-      "des Hauses",
-      "nie wieder"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "FÜR IMMER",
-      "color": "red"
-     },
-     "see": "Du wirst Teil des verlassenen Hauses.",
-     "time": "night",
-     "props": [
-      "house"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dunkle Schatten bewegen sich plötzlich in jeder Ecke.",
-     "image": "Dark shadowy shapes stretching across the walls towards the center",
-     "who": [],
-     "place": "hallway",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Dunkle",
-      "Schatten",
-      "jeder Ecke"
-     ],
-     "overlay": null,
-     "see": "Dunkle Schatten bewegen sich in jeder Ecke.",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein kalter Windstoß bläst die Kerze sofort aus.",
-     "image": "A single candle flame being snuffed out by an invisible gust",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "kalter",
-      "Windstoß",
-      "Kerze aus"
-     ],
-     "overlay": null,
-     "see": "Ein kalter Windstoß bläst die Kerze aus.",
-     "time": "night",
-     "weather": "wind",
-     "props": [
-      "candle"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Niemand weiß genau, was damals in diesen Räumen geschah.",
-     "image": "An old dusty portrait hanging crooked on a blood-red wall",
-     "who": [],
-     "place": "hallway",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Niemand",
-      "weiß",
-      "damals"
-     ],
-     "overlay": null,
-     "see": "Niemand weiß, was in diesen Räumen geschah.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Außer den Gestalten, die jetzt laut in der Finsternis kichern.",
-     "image": "Glowing white eyes appearing in the pitch black hallway",
-     "who": [],
-     "place": "hallway",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Gestalten",
-      "Finsternis",
-      "kichern"
-     ],
-     "overlay": null,
-     "see": "Gestalten kichern laut in der Finsternis.",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deine Hand zittert beim Greifen nach der eisernen Türklinke.",
-     "image": "Close up of a trembling hand reaching for a rusty doorknob",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Hand",
-      "zittert",
-      "Türklinke"
-     ],
-     "overlay": null,
-     "see": "Deine Hand zittert beim Greifen nach der Türklinke.",
-     "time": "night",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Plötzlich packt dich eine eiskalte Hand von hinten.",
-     "image": "An invisible hand grabbing a frightened person by the shoulder",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "packt dich",
-      "eiskalte Hand",
-      "von hinten"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEFANGEN",
-      "color": "red"
-     },
-     "see": "Eine eiskalte Hand packt dich von hinten.",
-     "time": "night",
-     "weather": "cold",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du hast soeben die vierte und letzte Regel gebrochen.",
-     "image": "Eyes wide open in pure terror staring directly ahead",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "vierte",
-      "letzte Regel",
-      "gebrochen"
-     ],
-     "overlay": null,
-     "see": "Du hast die letzte Regel gebrochen.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und jetzt hörst du leise Schritte hinter dir im Flur.",
-     "image": "Long dark shadows creeping closer across the wooden floor",
-     "who": [],
-     "place": "hallway",
-     "camera": "slow_zoom",
-     "sfx": "none",
-     "highlight": [
-      "leise",
-      "Schritte",
-      "hinter dir"
-     ],
-     "overlay": null,
-     "see": "Leise Schritte sind hinter dir im Flur zu hören.",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "NACHT · 3:00 UHR",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Vier unheimliche Regeln für das verlassene Nachbarhaus",
-  "created": 1796322128.6180444
- },
  "2026-12-04 18:00": {
   "category": "motivation",
   "topic": "Du hast keine Angst vor dem Scheitern – du hast Angst vor deinem eigenen Potenzial.",
@@ -3087,5 +2407,593 @@
   ],
   "title": "Hyänen-Geburt: Warum das erste Baby fast immer tödlich ist",
   "created": 1796408425.189221
+ },
+ "2026-12-05 18:00": {
+  "category": "fakten",
+  "topic": "Was in deinem Körper passiert, wenn du vier Tage nicht schläfst",
+  "trend": null,
+  "script": {
+   "title": "Vier Tage ohne Schlaf: Das passiert mit deinem Körper!",
+   "description": "Was passiert nach 96 Stunden ohne Schlaf?\nDu denkst, du bist nur etwas müde? Ab Tag drei spielt dein Gehirn komplett verrückt.",
+   "hashtags": [
+    "#shorts",
+    "#fakten",
+    "#schlaf",
+    "#gesundheit",
+    "#körper",
+    "#biologie",
+    "#wissen",
+    "#fyp"
+   ],
+   "tags": [
+    "schlafentzug",
+    "was passiert wenn",
+    "körper fakten",
+    "biologie erklärt",
+    "gehirn",
+    "gesundheitsfakten",
+    "schlafmangel"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a young man with dark circles under his pale eyes, looking completely shocked and exhausted in a dark room, glowing brain overlay",
+    "text": "4 TAGE OHNE SCHLAF"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "lila",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "schwarz",
+     "skin": "hell",
+     "gender": "m"
+    },
+    "gehirn": {
+     "kind": "brain"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein junger Mann sitzt nachts im Bett und starrt mit großen Augen auf die Uhr.",
+     "text": "Was passiert wirklich, wenn du vier Tage nicht schläfst?",
+     "image": "Young man sitting on bed at night, staring at a glowing alarm clock",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Vier Tage"
+     ],
+     "hud": "TAG 1 · 24 STUNDEN WACH",
+     "overlay": {
+      "type": "card",
+      "text": "4 TAGE WACH"
+     },
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "bedroom",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn als Figur droht dem Mann mit einem erhobenen Zeigefinger.",
+     "text": "Schon nach wenigen Tagen beginnt dein eigenes Gehirn, dich komplett zu belügen.",
+     "image": "Brain character standing next to young man, pointing angrily at him",
+     "who": [
+      "du",
+      "gehirn"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Gehirn"
+     ],
+     "overlay": null,
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "speaks": true
+      },
+      {
+       "id": "gehirn",
+       "action": "point",
+       "emotion": "angry"
+      }
+     ],
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Grafik zeigt zwei Promille-Balken auf einem Display.",
+     "text": "Nach vierundzwanzig Stunden entspricht dein Reaktionsvermögen bereits null Komma acht Promille Alkohol.",
+     "image": "Graphic comparison of sleepless reaction time and alcohol level",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "null Komma acht Promille"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "compare",
+      "left": "24h WACH",
+      "right": "ALKOHOL",
+      "value": "0,8‰",
+      "sub": "0,8‰"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann versucht vergeblich, einen Kaffeebecher zu greifen und zittert.",
+     "text": "Du bist also eigentlich betrunken, obwohl du nur wach geblieben bist.",
+     "image": "Young man shakingly reaching for a coffee cup on his desk",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "betrunken"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "24 STUNDEN"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "worried",
+       "speaks": true
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach achtundvierzig Stunden schüttet dein Körper massenhaft das Stresshormon Cortisol aus.",
+     "image": "Close-up of cortisol hormone drops flowing into a fast beating heart",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Cortisol"
+     ],
+     "shot": "insert",
+     "props": [
+      "adrenaline"
+     ],
+     "hud": "TAG 2 · 48 STUNDEN WACH",
+     "overlay": {
+      "type": "card",
+      "text": "STRESSHORMON"
+     },
+     "actors": [],
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann sitzt schweigend am Tisch, während sein Puls extrem hoch schlägt.",
+     "text": "Dein Blutdruck steigt rapide an und dein Immunsystem bricht spürbar ein.",
+     "image": "Young man sitting sweating at desk, pulse meter overlay showing high rate",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Blutdruck"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "scared",
+       "speaks": true
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik mit einem Mikro-Schlaf-Countdown von drei Sekunden.",
+     "text": "Jetzt beginnen sogenannte Mikroschläfe von zwei bis drei Sekunden Dauer.",
+     "image": "Graphic showing a short timer counting down from 3 seconds",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Mikroschläfe"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "timer",
+      "value": "00:00:03",
+      "kicker": "MIKROSCHLAF"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann schläft im Stehen ein und fällt fast nach vorne um.",
+     "text": "Dein Kopf nickt einfach kurz weg, selbst wenn du gerade läufst.",
+     "image": "Young man falling forward while walking because he nodded off",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "nickt einfach"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "sad",
+       "speaks": true
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann schaut erschrocken auf einen Schatten an der Zimmerwand.",
+     "text": "Du denkst, Koffein rettet dich jetzt noch.",
+     "image": "Young man staring terrified at a shadowy figure on his wall",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Kaffee"
+     ],
+     "hud": "TAG 3 · 72 STUNDEN WACH",
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "hold": "cup",
+       "emotion": "worried",
+       "speaks": true
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "see": "Falsch-Stempel knallt auf das Bild mit einer Kaffeetasse.",
+     "text": "Falsch: Kaffee kann die Müllabfuhr im Gehirn nicht ersetzen – was droht Tag drei?",
+     "image": "Red rejected stamp over a glowing coffee cup illustration",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Falsch"
+     ],
+     "shot": "insert",
+     "props": [
+      "kaffeetasse"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "WIRKUNGSLOS",
+      "color": "red"
+     },
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Strom von Eiweiß-Müll sammelt sich symbolisch im Gehirn an.",
+     "text": "Ohne Schlaf sammeln sich giftige Stoffwechselabfälle in deinem Nervensystem an.",
+     "image": "Brain character covered in glowing trash and green slime droplets",
+     "who": [
+      "gehirn"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Stoffwechselabfälle"
+     ],
+     "overlay": null,
+     "props": [
+      "trash"
+     ],
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "cower",
+       "emotion": "sad",
+       "speaks": true
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann zeigt entsetzt auf eine schwebende Schattenfigur mitten im Raum.",
+     "text": "Am dritten Tag setzen deshalb echte visuelle Halluzinationen bei dir ein.",
+     "image": "Young man pointing in terror at a mysterious shadow floating in his room",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "Halluzinationen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "HALLUZINATIONEN"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "speaks": true
+      },
+      {
+       "id": "geist",
+       "kind": "ghost",
+       "action": "float"
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Schattenmonster bewegen sich an der Wand des dunklen Zimmers.",
+     "text": "Stimmen flüstern deinen Namen, aber was geschieht am vierten Tag ohne Pause?",
+     "image": "Creepy shadows moving on room wall with dark atmospheric glow",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Stimmen"
+     ],
+     "shot": "event",
+     "mood": "scary",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann hält sich verzweifelt die Hände an den Kopf.",
+     "text": "Am vierten Tag verlierst du den Kontakt zur realen Welt komplett.",
+     "image": "Young man holding his head in panic, eyes wide with horror",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "reale Welt"
+     ],
+     "hud": "TAG 4 · 96 STUNDEN WACH",
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "speaks": true
+      }
+     ],
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Anzeige läuft bis auf 96 Stunden hoch.",
+     "text": "Nach sechsundneunzig Stunden ohne Pause droht eine temporäre Psychose.",
+     "image": "Graphic clock timer reaching exactly 96 hours with red flashing light",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Psychose"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "timer",
+      "value": "96:00:00",
+      "kicker": "GEFAHR"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann schaut völlig paranoid durch die Türritze nach draußen.",
+     "text": "Du wirst extrem paranoid und hältst Freunde für gefährliche Feinde.",
+     "image": "Young man peeking suspiciously through a door crack in horror",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "paranoid"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "TAG 4",
+      "text": "PARANOIA"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "speaks": true
+      },
+      {
+       "id": "freund",
+       "shirt": "grün",
+       "gender": "m",
+       "action": "wave"
+      }
+     ],
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Zähler stellt den Weltrekord von zweihundertsechsundsechzig Stunden dar.",
+     "text": "Der Weltrekord liegt übrigens bei zweihundertvierundsechzig Stunden ohne Schlaf.",
+     "image": "Graphic displaying world record of 266 hours in glowing numbers",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "zweihundertsechsundsechzig"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "WELTREKORD",
+      "value": "266h",
+      "label": "OHNE SCHLAF"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Guiness-Buch-Symbol bekommt einen roten Stempel VERBOTEN verpasst.",
+     "text": "Das Guinness-Buch der Rekorde führt diese Kategorie heute gar nicht mehr.",
+     "image": "Record book icon stamped with red forbidden symbol",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "gar nicht mehr"
+     ],
+     "shot": "insert",
+     "props": [
+      "gesetzbuch"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "VERBOTEN",
+      "color": "red"
+     },
+     "actors": [],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann liegt endlich im Bett und schläft sofort tief ein.",
+     "text": "Weil die gesundheitlichen Schäden für das Gehirn einfach viel zu gefährlich sind.",
+     "image": "Young man sleeping peacefully in bed with Zzz icons floating up",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "gefährlich"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "worried"
+      },
+      {
+       "id": "gehirn",
+       "action": "tremble",
+       "emotion": "scared",
+       "speaks": true
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "TAG 1 · 24 STUNDEN WACH",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "pokal"
+  ],
+  "title": "Vier Tage ohne Schlaf: Das passiert mit deinem Körper!",
+  "created": 1796466210.3399377
  }
 }
