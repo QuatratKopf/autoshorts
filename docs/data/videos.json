@@ -12196,5 +12196,44 @@
   "slot": "2026-12-05 21:00",
   "review_at": 1796494687.5851867,
   "error": "Bei der Prüfung verworfen: Erfundene, unrealistische Zahlen (24.000 Euro Monatsgewinn), Einstieg an der Tankstelle, kein Foodtruck/Burger im Bild, Schlusssatz wiederholt den Einstieg"
+ },
+ {
+  "id": 304,
+  "category": "vergleich",
+  "topic": "Foodtruck gegen Imbissbude – Wer verdient wirklich mehr?",
+  "status": "rendered",
+  "created": 1796497228.4287465,
+  "title": "Foodtruck gegen Imbissbude: Wer verdient mehr?",
+  "description": "Foodtruck oder Imbissbude – wer hat am Monatsende mehr in der Kasse?\nBeispielrechnung mit angenommenen Zahlen. Einsatztage laut einer Umfrage unter Foodtruck-Betreibern.\nWelchen Laden würdest du aufmachen?",
+  "hashtags": [
+   "#shorts",
+   "#foodtruck",
+   "#imbiss",
+   "#currywurst",
+   "#burger",
+   "#vergleich",
+   "#geld",
+   "#wissen"
+  ],
+  "tags": [
+   "foodtruck gewinn",
+   "imbissbude umsatz",
+   "wer verdient mehr",
+   "foodtruck gegen imbiss",
+   "beispielrechnung",
+   "gastronomie"
+  ],
+  "thumb_text": "WER VERDIENT MEHR?",
+  "missing": null,
+  "cover_ms": 93829,
+  "duration": 93.7,
+  "providers": {
+   "text": "pruefung",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
