@@ -1,5 +1,5 @@
 {
- "updated": 1796463229.541675,
+ "updated": 1796465033.8171995,
  "enough": true,
  "counted": 69,
  "total": 71,
@@ -54,10 +54,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 5,
-   "avg_views": 1477,
+   "avg_views": 1486,
    "avg_likes": 32.0,
-   "like_rate": 2.17,
-   "avg_score": 1969
+   "like_rate": 2.15,
+   "avg_score": 1978
   },
   {
    "slug": "storys",
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 4,
-   "avg_views": 1082,
+   "avg_views": 1083,
    "avg_likes": 25.0,
    "like_rate": 2.31,
-   "avg_score": 1472
+   "avg_score": 1473
   },
   {
    "slug": "musik",
@@ -127,13 +127,12 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1967 Aufrufe, 2.14 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 722 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2074 zu 1558 Punkte).",
-  "Wörter in starken Titeln: vier, gänsehaut, verschwindet."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2075 zu 1558 Punkte).",
+  "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
   "vier",
-  "gänsehaut",
-  "verschwindet"
+  "gänsehaut"
  ],
  "words_bad": [
   "spiegel",
@@ -142,8 +141,8 @@
   "countdown",
   "nummer",
   "klassikers",
-  "jede",
-  "scheibe"
+  "scheibe",
+  "jede"
  ],
  "top": [
   {
