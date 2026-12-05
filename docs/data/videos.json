@@ -12016,7 +12016,7 @@
   "id": 300,
   "category": "tiere",
   "topic": "Die Geburt bei der Fleckenhyäne: Warum das erste Baby so oft stirbt",
-  "status": "rendered",
+  "status": "published",
   "created": 1796468964.0511296,
   "title": "Hyänen-Geburt: Warum das erste Baby so oft stirbt",
   "description": "Schon die allererste Geburt ist bei der Fleckenhyäne lebensgefährlich!\nDie tödlichen anatomischen Hürden im Hyänen-Clan verlangen den Welpen und Müttern alles ab.\nKennst du ein Tier mit einer noch härteren Geburt?",
@@ -12050,6 +12050,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b13f309ae5efa53194d20dc",
+  "yt_status": "Zernio: published",
+  "yt_id": "xU_z5A5NseM",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b13f309ae5efa53194d20dc",
+  "error": null
  }
 ]
