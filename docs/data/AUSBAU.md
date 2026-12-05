@@ -1510,3 +1510,28 @@ Handy-Einblendungen fehlten ganz, statt der Kaffeemaschine gab es eine Tasse, de
   lag die Untertitel-Zeile quer über Sauger und Katze.
 - Noch offen: Die Katze sitzt nicht auf Stuhl oder Theke („springt auf einen Stuhl“, „wirft mein Essen von der Theke“ – sie steht am Boden); „packt aus“ ist
   Winken neben dem Karton.
+
+## Ausbau 5.12.2026 (Plan „Hyänen-Geburt: Warum das erste Baby fast immer tödlich ist“: hyäne, baby, testosteron, pseudopenis, geburtskanal; dazu die vorläufige Zeichnung leckerli)
+- Wesen `hyena` (`extras.creature`): Fleckenhyäne – hohe Schultern, stark abfallender Rücken, dicker Hals mit kurzem Mähnenkamm, große runde Ohren, dunkle stumpfe
+  Schnauze, sandfarbenes Fell mit dunklen Flecken, dunkle Läufe, kurzer Schwanz mit schwarzer Spitze. `action`: „walk“/„run“ (trabt), „roar“ (fletscht die Zähne),
+  „laugh“ (Kopf im Nacken, Schall-Bögen); traurig/besorgt senkt sie den Kopf. Wesen `hyena_cub`: das Junge – dunkelbraun, großer runder Kopf, kurze Beine; „roar“
+  zeigt die spitzen Zähne. Größen in `HERO_SIZE`/`CREATURE_SIZE` (Hyäne 0,9 – Schulter etwa auf Hüfthöhe des Menschen; Junges 0,42), beide in `LONG_KINDS`;
+  `NAMED_ANIMALS`, `TOPIC_CREATURES` (Titelbild: die Hyäne). Eine Figur mit Kennung „hyena/hyäne“ ist dieses Wesen, auch wenn die Besetzung `dog` sagt (`_prepare`).
+  Kein Vorbild aus Film oder Spiel.
+- Regie `stage._hyena_story` (nach `_mammoth_story`; greift, wenn Thema oder ein Satz „Hyäne“ nennt – `stage.hyena_story`): Jede Hunde-Figur des Videos wird zur Hyäne
+  (die „Welpen“ des Satzes brachten über `NAMED_ANIMALS` sonst einen Haushund). Sätze über den Nachwuchs (`HY_CUB_RE`: Baby, Welpe, geboren, Nachwuchs, Zwillinge,
+  Geschwister, Mutter) spielen ohne Menschen in der Savanne: Mutter und Junges nebeneinander (Seiten wechseln); „kämpfen“ → zwei Welpen mit gefletschten Zähnen
+  gegenüber; „Zähne“ → ein Welpe groß mit offenem Maul; „schwächer/stärker/verhungert“ → ein kräftiges und ein kleines trauriges Junges; „ersticken/sterben“ ohne
+  Mutter im Satz → die Mutter allein mit gesenktem Kopf (kein totes Tier im Bild). „Rechne das auf den Menschen um … Baby“ bleibt beim Menschen. Nennt ein Satz die
+  Hyäne oder das Rudel und fehlt sie, kommt sie dazu; Mensch und Hyäne stehen sich mit Abstand gegenüber (als große Hauptfigur hing ihr Kopf über dem Menschen);
+  „Die Hyäne meinte nur …“ → sie redet. Die Hyäne als „Ding des Themas“ steht nicht doppelt neben der Hyäne des Drehbuchs und nicht im Labor. Schaubilder bleiben.
+- `main.NO_THINGS`: Testosteron, Hormon(e), Hormonspiegel, Östrogen (Stoffe im Blut) sowie Pseudopenis, Geburtskanal, Muttermund, Gebärmutter, Organ(e) (Körperteile und
+  Geschlechtsorgane – nie als loses Ding im Bild; dafür stehen im Plan die Schaubilder des Drehbuchs). `main.known_thing` kennt Hyäne, Fleckenhyäne, Baby, Neugeborenes,
+  Welpe, Jungtier – der Plan ist damit nicht mehr blockiert.
+- Bibliothek von Hand neu gezeichnet statt der vorläufigen Fassung: `leckerli` (Hundekeks in Knochenform mit Backlöchern, davor drei kleine Happen; auch Leckerlis,
+  Leckerchen, Hunde-/Katzenleckerli, Hundekeks – ohne die Aliasse „knochen“ (das ist der gezeichnete Knochen) und das englische „treat“).
+- Drehbuch-Anleitung (`writer`): hyena, hyena_cub. Selbsttest: `_ausbau0512`.
+- Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. Ein Menschen-Baby gibt es nicht als eigene Figur (nur das Kind aus `_family`); Tierbabys anderer Arten
+  (Löwenjunges, Kalb …) haben kein eigenes Bild. Im Hyänen-Plan zeigen vier Sätze Mutter und Junges (Abwechslung nur durch die Seite); der Bau („im Bau“) und das Säugen
+  haben kein Bild; wütende Welpen tragen das rote Wut-Zeichen der Regie. Das Drehbuch des Plans prüft niemand auf Zahlen („über ein Kilogramm“ gesprochen, die Grafik
+  des Plans sagt „2 KG“ – solche ungesagten Zahlen streicht die Regie beim Bau).

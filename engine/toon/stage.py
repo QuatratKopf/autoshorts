@@ -342,6 +342,8 @@ def _prepare(scene, cast):
             kind = "wecker"                               # „wecker“ als Figur: der Wecker selbst mit Gesicht, kein Roboter (Video 225)
         if re.search(r"mammut|mammoth", aid.lower()) and kind in ("", "dino", "monster", "cow", "dog", "lion"):
             kind = "mammoth"                              # „mammut“ als Figur: das Wollhaarmammut, kein Dinosaurier (Ausbau 2.12.2026 – der Plan besetzte es als dino)
+        if re.search(r"hy[äa]e?ne|hyena", aid.lower()) and kind in ("", "dog", "cat", "lion", "monster", "dino"):
+            kind = "hyena"                                # „hyena“ als Figur: die Fleckenhyäne, kein Hund (Ausbau 5.12.2026 – der Plan besetzte sie als dog)
         if re.search(r"saug-?roboter|robovac|saugbot", aid.lower()) and kind in ("", "agent", "robot", "vacuum"):
             kind = "robovac"                              # „saugroboter“ als Figur: die flache Scheibe mit Gesicht (Video 295)
         elif re.search(r"staubsauger|vacuum", aid.lower()) and kind in ("", "agent", "robot"):
@@ -2917,6 +2919,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
     _fridge_open(scenes)
     _badger_story(scenes, topic, main_id)
     _mammoth_story(scenes, topic, main_id)
+    _hyena_story(scenes, topic, main_id)
     _ice_human(scenes, topic, main_id)
     for sc in scenes:                                     # „Du sitzt auf dem Sofa“: die Figur sitzt AUF dem Sofa, nicht auf einem Hocker davor (Prüfung 29.11.2026, Video 242)
         if isinstance(sc, dict) and not isinstance(backdrop(sc), dict) and places.resolve(backdrop(sc)) == "livingroom" and str(sc.get("shot") or "") in ("", "wide", "event"):
@@ -5090,6 +5093,7 @@ NAMED_ANIMALS = ((r"\bkuh\b|\bkühen?\b|\brind(?:er|ern|es)?\b|\bkalb\b|\bkälbe
                  (r"\bmücken?\b|stechmücke|moskito", "mosquito", r"mücken|moskitos"),
                  (r"\b(?:eine|die|jede|der|einer) fliege\b|stubenfliege", "fly", r"$^"),
                  (r"\bmammuts?\b|wollhaarmammut", "mammoth", r"\bmammuts\b|mammutherde"),
+                 (r"hyänen?\b|fleckenhyäne|tüpfelhyäne", "hyena", r"hyänen\b|hyänenrudel"),
                  (r"\blöwen?\b|\blöwin", "lion", r"(?:\b(?:die|viele|alle|zwei|drei|mehrere|ganze[ns]?) |-)löwen\b|\blöwen (?:sind|haben|jagen|leben|töten|brüllen)|löwenrudel"),
                  (r"spinne|tarantel", "spider", r"spinnen|taranteln"), (r"(?<!säbelzahn)katze|kater\b|kätzchen", "cat", r"(?<!säbelzahn)katzen"), (r"\bhund(?:e|es|en|chen)?\b|welpe", "dog", r"\bhunde[n]?\b|welpen"))
 ANIMAL_IDIOM_RE = (r"schwein gehabt|armes schwein|kein schwein|schweinehund|sparschwein|glücksschwein|schweineteuer|affenhitze|affenzahn|laust der affe|heilige kuh|"
@@ -5800,6 +5804,115 @@ def _badger_story(scenes, topic="", main_id="du"):
         if isinstance(ov, dict) and str(ov.get("type") or "") == "stamp" and lying:
             sc["overlay"] = None
         sc["_cute"] = "badger"
+    return scenes
+
+
+# Hyänen-Video (Ausbau 5.12.2026, Plan „Hyänen-Geburt: Warum das erste Baby fast immer tödlich ist“): Die Text-KI besetzte die Hyäne als Hund, die „Welpen“
+# des Satzes brachten über `NAMED_ANIMALS` einen Haushund, und zu „Babys gebären“, „Welpen kämpfen“, „messerscharfe Zähne“ stand nur der Mensch in der Savanne.
+# Die Regie macht in einem Hyänen-Video aus jeder Hunde-/Hyänen-Figur die Fleckenhyäne (`extras.creature("hyena")`) und zeigt in Sätzen über den Nachwuchs
+# die Jungen (`hyena_cub`): Mutter mit Jungem, zwei kämpfende Welpen, ein Welpe groß mit Zähnen, starkes und schwaches Junges. Sätze, die weder Hyäne noch
+# Nachwuchs nennen, und Schaubilder bleiben, wie das Drehbuch sie will.
+HYENA_RE = r"hyäne|hyaene"
+HY_CUB_RE = r"\bbabys?\b|\bwelpen?\b|geboren|jungtier|nachwuchs|zwilling|geschwister|\bjungen? (?:hyäne|tier)|\bmutter\b|\bmütter\b|muttertier"
+HY_HUMAN_RE = r"\bmensch(?:en)?\b|\bfrau(?:en)?\b|\bdu\b|\bdein\w*\b"
+HY_FIGHT_RE = r"kämpf|kampf|\bbeiß|attackier|greif\w* (?:\w+ ){0,3}an\b|rival|gehen (?:\w+ ){0,3}aufeinander"
+HY_TEETH_RE = r"\bzähnen?\b|\bzahn\b|gebiss|reißzähne"
+HY_WEAK_RE = r"schwächer|stärker|verhunger"
+HY_DEATH_RE = r"erstick|\bstirbt|\bsterben|\btot\b|überleb\w* (?:\w+ ){0,6}nicht|kostet (?:\w+ ){0,8}leben|todesurteil"
+HY_MOTHER_RE = r"\bmutter\b|\bmütter\b|weibchen|\bsie\b (?:\w+ ){0,6}gebären"
+HY_PACK_RE = r"\brudel\b|\bclan\b|dominier"
+
+
+def hyena_story(scenes, topic=""):
+    texts = " ".join(str(sc.get("text") or "").lower() for sc in scenes if isinstance(sc, dict))
+    return bool(re.search(HYENA_RE, str(topic or "").lower() + " " + texts))
+
+
+def _hyena_story(scenes, topic="", main_id="du"):
+    if not hyena_story(scenes, topic):
+        return scenes
+    run = 0
+
+    def beast(kind="hyena", n="", **kw):
+        a = {"id": "_" + kind + str(n), "kind": kind, "action": "idle", "emotion": "", "emote": "", "say": "", "hold": "", "facing": "right", "speaks": False, "pos": "center", "hero": True}
+        a.update(kw)
+        return a
+    for sc in scenes:
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        shot = str(sc.get("shot") or "")
+        if shot == "graphic" and graphics.clean(sc.get("graphic")):
+            continue
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        for a in acts:                                    # die Hyäne ist kein Hund: jede Hunde-Figur dieses Videos und jede Kennung „hyena/hyäne“ ist die Fleckenhyäne
+            if str(a.get("kind") or "").lower() == "dog" or (re.search(r"hy[äa]e?ne|hyena", str(a.get("id") or "").lower()) and not a.get("kind")):
+                a["kind"] = "hyena"
+                if str(a.get("action") or "") in ("shocked", "scared"):
+                    a["action"] = "idle"
+        if any(str(a.get("kind") or "") == "hyena" and str(a.get("id") or "") != "_thema" for a in acts) or places.resolve(backdrop(sc)) in INDOOR:
+            # die Hyäne als „Ding des Themas“ steht nicht ein zweites Mal neben der Hyäne des Drehbuchs und nicht im Labor neben dem Menschen
+            acts = [a for a in acts if not (str(a.get("id") or "") == "_thema" and str(a.get("kind") or "") == "hyena")]
+            sc["actors"] = acts
+        if re.search(r"hyäne (?:meint|sagt|antwortet|ruft|grinst|lacht|kichert)", low):   # „Die Hyäne meinte nur: …“: sie redet bzw. lacht, der Mensch hört zu
+            for a in acts:
+                if str(a.get("kind") or "") == "hyena":
+                    a.update(action="laugh" if re.search(r"lacht|kichert", low) else "talk", speaks=True, emotion="happy")
+                else:
+                    a["speaks"] = False
+        hy_a = [a for a in acts if str(a.get("kind") or "") == "hyena"]
+        hu_a = [a for a in acts if not a.get("kind")]
+        if len(hy_a) == 1 and len(hu_a) == 1 and len(acts) == 2:   # Mensch und Hyäne: mit Abstand gegenüber – als große Hauptfigur hing ihr Kopf über dem Menschen
+            left = str(hy_a[0].get("pos")) == "left" or (isinstance(hy_a[0].get("pos"), (int, float)) and hy_a[0]["pos"] < 540)
+            hy_a[0].update(pos=290 if left else 800, facing="right" if left else "left", hero=False, _ksz=0.9)
+            hy_a[0].pop("to", None)
+            hu_a[0].update(pos=840 if left else 250, facing="left" if left else "right")
+            hu_a[0].pop("to", None)
+            sc["_no_cut"] = True
+        cub = bool(re.search(HY_CUB_RE, low)) and not (re.search(r"\bmensch(?:en)?\b", low) and not re.search(HYENA_RE + r"|welpe", low))
+        if cub:
+            flip = run % 2 == 1
+            lx, rx, fl, fr = (330, 760, "right", "left")
+            if re.search(HY_WEAK_RE, low):                # „Das schwächere Baby verhungert, weil das stärkere alles beansprucht“: ein kräftiges und ein kleines, trauriges Junges
+                new = [beast("hyena_cub", 1, pos=rx if flip else lx, facing=fr if flip else fl, emotion="angry", _ksz=0.82),
+                       beast("hyena_cub", 2, pos=lx if flip else rx, facing=fl if flip else fr, emotion="sad", _ksz=0.56)]
+            elif re.search(HY_FIGHT_RE, low):             # „Welpen kämpfen direkt nach der Geburt“: zwei Junge stehen sich mit gefletschten Zähnen gegenüber
+                new = [beast("hyena_cub", 1, pos=lx + 20, facing=fl, action="roar", emotion="angry", _ksz=0.74),
+                       beast("hyena_cub", 2, pos=rx - 20, facing=fr, action="roar", emotion="angry", _ksz=0.74)]
+            elif re.search(HY_TEETH_RE, low):             # „mit messerscharfen Zähnen geboren“: ein Junges groß im Bild, Maul auf
+                new = [beast("hyena_cub", 1, pos=560 if flip else 520, facing="left" if flip else "right", action="roar", emotion="angry", _ksz=1.25)]
+            elif re.search(HY_DEATH_RE, low) and not re.search(HY_MOTHER_RE, low):   # „… Welpen ersticken während der Geburt“: die Mutter allein, mit gesenktem Kopf – kein totes Tier im Bild
+                new = [beast("hyena", pos=560 if flip else 520, facing="left" if flip else "right", emotion="sad", _ksz=1.15)]
+            else:                                         # Geburt, erstes Baby, Mutter und Kind: die Mutter und ihr Junges nebeneinander
+                emo = "sad" if re.search(HY_DEATH_RE, low) else "worried" if str(sc.get("mood") or "") in ("scary", "tense", "sad") else ""
+                new = [beast("hyena", pos=rx - 20 if flip else lx + 20, facing=fr if flip else fl, emotion=emo, _ksz=1.0),
+                       beast("hyena_cub", 1, pos=250 if flip else 840, facing=fl if flip else fr, emotion="worried" if emo else "", _ksz=0.46)]
+            run += 1
+            sc.update(actors=new, crowd="", float="", place="savannah", backdrop=None, weather="", props=[], mood="", _no_cut=True, _cute="hyena")
+            if str(sc.get("time") or "") not in ("night",):
+                sc["time"] = "day"
+            if shot in ("event", "insert", "close", "mirror"):
+                sc["shot"] = ""
+            ov = sc.get("overlay")
+            if isinstance(ov, dict) and str(ov.get("type") or "") in ("note", "list", "phone", "choice"):
+                sc["overlay"] = None                      # hohe Einblendungen lägen auf den Tieren
+            continue
+        if (re.search(HYENA_RE, low) or (re.search(HY_PACK_RE, low) and not re.search(HY_HUMAN_RE, low))) and not any(a.get("kind") for a in acts) \
+                and shot not in ("insert", "mirror") and not denied(r"hyänen?", low):
+            humans = [a for a in acts if not a.get("kind")][:1]
+            if humans and places.resolve(backdrop(sc)) not in INDOOR:   # Mensch und Hyäne nebeneinander: der Mensch links, die Hyäne rechts mit Blick zu ihm
+                humans[0].pop("to", None)
+                humans[0].update(pos=290, facing="right")
+                sc["actors"] = [humans[0], beast("hyena", pos=780, facing="left", hero=False, _ksz=0.95,
+                                                 emotion="angry" if re.search(r"aggressiv|dominier|gnade|brutal|gefährlich", low) else "")]
+                sc["_no_cut"] = True
+            elif not humans:
+                sc.update(actors=[beast("hyena", pos=540, facing="left" if run % 2 else "right", _ksz=1.15,
+                                        action="walk" if run % 2 else "idle", emotion="angry" if re.search(r"aggressiv|dominier|gnade|brutal|gefährlich", low) else "")],
+                          crowd="", place="savannah", backdrop=None, _cute="hyena")
+                run += 1
+                if shot in ("event", "close"):
+                    sc["shot"] = ""
     return scenes
 
 
@@ -7330,7 +7443,7 @@ def _lake_story(scenes, topic="", main_id="du"):
 
 
 # Tier/Wesen im Titel → es wird die Hauptfigur des Videos (wie in den Vorbild-Shorts: die Spinne ist fast in jeder Szene, mit Gefühl)
-TOPIC_CREATURES = [(r"honigdachs", "badger"), (r"\bmammuts?\b|wollhaarmammut|mammutherde|mammutbulle", "mammoth"), (r"ki-agent|\bagent|\bbots?\b|chatbot|\bassistent|\bki\b|künstliche intelligenz|\bclaude\b|chatgpt|sprachmodell", "agent"),
+TOPIC_CREATURES = [(r"honigdachs", "badger"), (r"hyäne", "hyena"), (r"\bmammuts?\b|wollhaarmammut|mammutherde|mammutbulle", "mammoth"), (r"ki-agent|\bagent|\bbots?\b|chatbot|\bassistent|\bki\b|künstliche intelligenz|\bclaude\b|chatgpt|sprachmodell", "agent"),
                    (r"\bvirus|\bviren|bakterie|\bkeim|erreger|grippe|infektion", "virus"), (r"\bzelle|zellen|blutkörperchen|immunsystem", "cell"),
                    (r"spinne|tarantel|vogelspinne|weberknecht|kreuzspinne", "spider"), (r"(?<!säbelzahn)katze|kater|kätzchen", "cat"), (r"\bhund(e|es|en|chen)?\b|\bhunde(?!rt)\w|welpe", "dog"),
                    (r"biene", "bee"), (r"wespe|hornisse", "wasp"), (r"\bhai\b|haie|weißer hai", "shark"), (r"\bfisch|goldfisch", "fish"),
@@ -7373,7 +7486,7 @@ SEA_HUMAN_RE = r"\bmensch\w*|\bforscher\w*|wissenschaftler\w*|\bdein\w*|\bdu\b|\
 SEA_PEOPLE_RE = r"^(?:wir )?menschen (?:haben|besitzen|sehen|können|brauchen|schaffen)\b|ein(?:es)? menschliche[rsn]? (?:wimpernschlag|auge|hand)|\bals ein wimpernschlag"   # der Satz handelt von Menschen – auch wenn das Drehbuch dort das Tier hinstellt
 TANK_RE = r"\bbecken\b|plastikbecken|kunststoffbecken|acrylbecken|acrylglas|aquarium\b|aquarien\b"
 CAVI_RE = r"dampfblase|gasblase|kavitation|blasen? (?:kollabier|implodier|platz|fall\w* zusammen)|(?:kollabier|implodier|platz)\w* (?:die|diese) blase|druckwelle"
-LONG_KINDS = ("shrimp", "mantis", "axolotl", "tardigrade", "jelly", "cheetah", "eagle", "flea", "dolphin", "cow", "pig", "lion", "whale", "chimera", "frog", "woodfrog", "platypus", "puffer", "angler", "sabertooth", "badger", "cobra", "snake", "mammoth", "robovac", "robovac_cat")          # breiter als hoch: keine Großaufnahme, Kamera lässt sie ganz im Bild
+LONG_KINDS = ("shrimp", "mantis", "axolotl", "tardigrade", "jelly", "cheetah", "eagle", "flea", "dolphin", "cow", "pig", "lion", "whale", "chimera", "frog", "woodfrog", "platypus", "puffer", "angler", "sabertooth", "badger", "cobra", "snake", "mammoth", "robovac", "robovac_cat", "hyena", "hyena_cub")          # breiter als hoch: keine Großaufnahme, Kamera lässt sie ganz im Bild
 # Winzlinge, die überall vorkommen (Moos, Eis, Weltall): als Figur an dem Ort, von dem der Satz spricht
 ANY_CREATURES = [(r"bärtierchen|wasserbär|tardigrad", "tardigrade"), (r"\bgepard", "cheetah"), (r"\badler|greifvogel|greifvögel", "eagle"), (r"\bfloh|\bflöhe", "flea")]
 # Landtiere und Vögel als Figur der Szene: bleiben nur einen Folgesatz, und nur, wenn er sichtbar weiter vom Tier handelt
@@ -7416,7 +7529,7 @@ def _sea_default(scenes, topic):
     return next(iter(kinds)) if len(kinds) == 1 else None
 
 
-HERO_SIZE = {"cheetah": 1.45, "eagle": 1.5, "flea": 1.35, "shrimp": 1.6, "mantis": 1.6, "jelly": 1.4, "axolotl": 1.6, "tardigrade": 1.5, "agent": 0.8, "brain": 1.6, "virus": 0.75, "cell": 0.75, "spider": 1.15, "cat": 0.95, "dog": 1.0, "bee": 1.0, "wasp": 1.0, "bird": 1.0, "fish": 0.8, "shark": 0.9, "diver": 1.3, "dolphin": 1.5, "cow": 1.25, "pig": 1.1, "chimp": 1.2, "mosquito": 1.0, "fly": 1.0, "lion": 1.3, "whale": 1.75, "chimera": 1.35, "frog": 1.25, "woodfrog": 1.25, "platypus": 1.45, "puffer": 1.35, "angler": 1.5, "sabertooth": 1.3, "badger": 1.25, "cobra": 1.1, "snake": 1.1, "mammoth": 1.6}   # Hauptfigur: etwa halb so hoch wie ein Mensch
+HERO_SIZE = {"cheetah": 1.45, "eagle": 1.5, "flea": 1.35, "shrimp": 1.6, "mantis": 1.6, "jelly": 1.4, "axolotl": 1.6, "tardigrade": 1.5, "agent": 0.8, "brain": 1.6, "virus": 0.75, "cell": 0.75, "spider": 1.15, "cat": 0.95, "dog": 1.0, "bee": 1.0, "wasp": 1.0, "bird": 1.0, "fish": 0.8, "shark": 0.9, "diver": 1.3, "dolphin": 1.5, "cow": 1.25, "pig": 1.1, "chimp": 1.2, "mosquito": 1.0, "fly": 1.0, "lion": 1.3, "whale": 1.75, "chimera": 1.35, "frog": 1.25, "woodfrog": 1.25, "platypus": 1.45, "puffer": 1.35, "angler": 1.5, "sabertooth": 1.3, "badger": 1.25, "cobra": 1.1, "snake": 1.1, "mammoth": 1.6, "hyena": 1.2, "hyena_cub": 0.95}   # Hauptfigur: etwa halb so hoch wie ein Mensch
 
 
 def _topic_creature(scenes, topic):
@@ -8981,7 +9094,7 @@ TEXT_PROPS = [(r"halteknopf|halteknöpfe|haltetaste|haltewunsch|stopp?[- ]?(?:kn
 MAP_HINTS = ((r"ganz deutschland|in deutschland|deutschlandweit|bundesweit|bundesländer|jeder deutsche|alle deutschen", "germany"),
              (r"weltweit|auf der ganzen welt|alle länder|rund um den globus|weltbevölkerung|alle kontinente|die ganze erde|die ganze welt", "worldmap"))
 # Tiere neben Menschen: Größe im Verhältnis zur Figur (1.0 = menschengroß). „Riesen…“-Themen heben das auf (giant).
-CREATURE_SIZE = {"cheetah": 1.0, "eagle": 0.8, "flea": 0.4, "shrimp": 0.5, "mantis": 0.5, "jelly": 0.6, "axolotl": 0.5, "tardigrade": 0.5, "brain": 1.6, "spider": 0.38, "cat": 0.42, "dog": 0.55, "bird": 0.45, "bee": 0.45, "wasp": 0.45, "diver": 1.1, "dolphin": 1.0, "cow": 0.9, "pig": 0.6, "chimp": 0.75, "mosquito": 0.45, "fly": 0.45, "lion": 1.15, "whale": 1.4, "chimera": 1.05, "frog": 0.34, "woodfrog": 0.34, "platypus": 0.55, "puffer": 0.6, "angler": 0.9, "wecker": 0.72, "coffeemaker": 0.95, "vacuum": 1.1, "robovac": 0.74, "robovac_cat": 0.9, "sabertooth": 1.1, "badger": 0.6, "cobra": 0.7, "snake": 0.6, "mammoth": 1.6}
+CREATURE_SIZE = {"cheetah": 1.0, "eagle": 0.8, "flea": 0.4, "shrimp": 0.5, "mantis": 0.5, "jelly": 0.6, "axolotl": 0.5, "tardigrade": 0.5, "brain": 1.6, "spider": 0.38, "cat": 0.42, "dog": 0.55, "bird": 0.45, "bee": 0.45, "wasp": 0.45, "diver": 1.1, "dolphin": 1.0, "cow": 0.9, "pig": 0.6, "chimp": 0.75, "mosquito": 0.45, "fly": 0.45, "lion": 1.15, "whale": 1.4, "chimera": 1.05, "frog": 0.34, "woodfrog": 0.34, "platypus": 0.55, "puffer": 0.6, "angler": 0.9, "wecker": 0.72, "coffeemaker": 0.95, "vacuum": 1.1, "robovac": 0.74, "robovac_cat": 0.9, "sabertooth": 1.1, "badger": 0.6, "cobra": 0.7, "snake": 0.6, "mammoth": 1.6, "hyena": 0.9, "hyena_cub": 0.42}
 GIANT_RE = r"riesen|riesig|gigant|monströs|so groß wie|meterhoh|haushoh|mutier"
 # Nur hier laufen Passanten durchs Bild – auf dem Feld, im Wald, im Keller ist niemand unterwegs
 CROWD_PLACES = ("headquarters", "street", "park", "village", "beach", "icesea", "harbor", "gasstation", "station", "transit", "supermarket", "supermarket_empty", "hospital", "office",

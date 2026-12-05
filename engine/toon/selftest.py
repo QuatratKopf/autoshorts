@@ -1326,6 +1326,61 @@ def main():
             assert frame(sc_, {"kinochef": {"shirt": "rot"}}, 1.3).getbbox()
     check("Ausbau 4.12.: Popcorn, Projektor, Haltestelle, Haltestange mit Halteknopf", _ausbau0412)
 
+    def _ausbau0512():                                           # Ausbau 5.12.2026: Fleckenhyäne und Hyänen-Junges als Wesen, Regie für Hyänen-Videos; leckerli von Hand gezeichnet
+        from .. import main
+        from ..state import load
+        from . import library
+        sh = load("shapes.json", {})
+        library.load_all(sh)
+        words = ("hyäne", "testosteron", "pseudopenis", "baby", "geburtskanal", "leckerli", "fleckenhyänen", "welpen")
+        assert not [w for w in words if not main.known_thing(w)], ("Wörter der Pläne gelten als bekannt", [w for w in words if not main.known_thing(w)])
+        assert not sh["leckerli"].get("auto") and "knochen" not in sh["leckerli"]["aliases"], "Leckerli von Hand gezeichnet, ohne den Alias knochen"
+        key_ = library.LIB["leckerli"]["key"]
+        assert frame({"place": "livingroom", "actors": [{"id": "du", "pos": 300}], "props": [{"type": key_}]}).getbbox() and frame({"shot": "insert", "props": [{"type": key_}]}).getbbox()
+        for k_ in ("hyena", "hyena_cub"):
+            assert k_ in extras.CREATURES and k_ in stage.CREATURE_SIZE and k_ in stage.HERO_SIZE and k_ in stage.LONG_KINDS, k_
+            for act_, mood_ in (("", ""), ("walk", ""), ("run", "happy"), ("roar", "angry"), ("laugh", "happy"), ("", "sad"), ("", "shocked"), ("talk", "worried")):
+                for f_ in (1, -1):
+                    for t_ in (0.0, 0.05, 1.3, 3.1):
+                        im_, fx_, fy_, fly_ = extras.creature(k_, t_, f_, 0.6 if act_ == "talk" else 0.0, mood_, 1.0, act_)
+                        bb_ = im_.getbbox()
+                        assert bb_ and not fly_ and bb_[0] > 2 and bb_[2] < im_.width - 2 and bb_[1] > 2 and bb_[3] <= fy_ + 22, ("Wesen ganz im Bild und auf dem Boden", k_, act_, mood_, f_, t_, bb_)
+        A = lambda i, act="idle", **kw: {"id": i, "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Die Geburt bei Fleckenhyänen ist ein absoluter Albtraum.", "place": "savannah", "actors": [A("hyena", "shocked", emotion="shocked")]},
+             {"text": "Besonders das erste Baby kostet in der Natur oft Mutter und Kind das Leben.", "place": "savannah", "mood": "scary", "actors": [A("du", "point")]},
+             {"text": "Dadurch sind sie viel größer, aggressiver und dominieren das gesamte Rudel ohne Gnade.", "place": "savannah", "actors": [A("hyena", pos="left", emotion="angry"), A("du", "tremble", pos="right")]},
+             {"text": "Aber dieser Hormonschub hat eine völlig verrückte anatomische Auswirkung auf den Körper.", "place": "lab", "actors": [A("du", "think")]},
+             {"text": "Rechne das mal auf den Menschen um: Das wäre ein sechs Kilo schweres Baby.", "place": "lab", "actors": [A("du", "think")]},
+             {"text": "Rund sechzig Prozent aller erstgeborenen Welpen ersticken noch während der Geburt.", "place": "savannah", "mood": "sad", "actors": [A("du", "sad")]},
+             {"text": "Bleibt die Frage, warum Welpen direkt nach der Geburt miteinander kämpfen.", "place": "savannah", "actors": [A("du", "point")]},
+             {"text": "Nummer drei: Hyänen werden mit voll entwickelten, messerscharfen Zähnen geboren.", "place": "savannah", "actors": []},
+             {"text": "Das schwächere Baby verhungert oft, weil das stärkere alle Ressourcen alleine beansprucht.", "place": "savannah", "actors": [A("du", "cower")]},
+             {"text": "Die Hyäne meinte nur: Willkommen in der brutalsten Familie des Tierreichs.", "place": "savannah", "actors": [A("du", pos="right"), A("hyena", "talk", pos="left", speaks=True)]}]
+        cast_ = {"du": {"shirt": "lila", "gender": "w", "hair": "ponytail"}, "hyena": {"kind": "dog", "speaks": True}}
+        stage.direct(T, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T))], "Der Horrormuttermund der Fleckenhyäne Hyänen-Geburt: Warum das erste Baby fast immer tödlich ist", "tiere", "", cast_)
+        kinds = lambda n: [str(a.get("kind") or "") for a in T[n].get("actors") or [] if isinstance(a, dict)]      # noqa: E731
+        allk = [k for n in range(len(T)) for k in kinds(n)] + [stage._prepare(sc_, cast_)[3][i]["kind"] for sc_ in T for i in range(len(stage._prepare(sc_, cast_)[3]))]
+        assert "dog" not in allk and "cat" not in allk, ("in einem Hyänen-Video steht kein Hund", allk)
+        assert kinds(0) == ["hyena"], ("erstes Bild: genau eine Hyäne", kinds(0))
+        assert sorted(kinds(1)) == ["hyena", "hyena_cub"], ("Mutter und Junges", kinds(1))
+        assert sorted(kinds(2)) == ["", "hyena"] and abs(float(T[2]["actors"][0]["pos"]) - float(T[2]["actors"][1]["pos"])) >= 450, ("Mensch und Hyäne mit Abstand", T[2]["actors"])
+        for n in (3, 4):
+            assert "hyena" not in kinds(n) and "hyena_cub" not in kinds(n) and "" in kinds(n), ("im Labor und beim Vergleich mit dem Menschen: nur der Mensch", n, kinds(n))
+        assert kinds(5) == ["hyena"] and T[5]["actors"][0].get("emotion") == "sad", ("Welpen ersticken: die Mutter allein und traurig", T[5]["actors"])
+        assert kinds(6) == ["hyena_cub", "hyena_cub"] and all(a.get("action") == "roar" for a in T[6]["actors"]), ("zwei kämpfende Welpen", T[6]["actors"])
+        assert kinds(7) == ["hyena_cub"] and T[7]["actors"][0].get("action") == "roar", ("ein Welpe zeigt die Zähne", T[7]["actors"])
+        assert kinds(8) == ["hyena_cub", "hyena_cub"] and T[8]["actors"][0]["_ksz"] > T[8]["actors"][1]["_ksz"], ("starkes und schwaches Junges", T[8]["actors"])
+        hy_ = [a for a in T[9]["actors"] if a.get("kind") == "hyena"]
+        assert len(hy_) == 1 and hy_[0].get("speaks") and len(T[9]["actors"]) == 2, ("die Hyäne redet neben dem Menschen", T[9]["actors"])
+        assert stage.poster_hero("Hyänen-Geburt: Warum das erste Baby fast immer tödlich ist", T, cast_) == "hyena", "Titelbild: die Hyäne"
+        for sc_ in T:
+            for t_ in (0.1, 1.3):
+                assert frame(sc_, cast_, t_).getbbox()
+        D = [{"text": "Mein Hund hat heute sechs Welpen bekommen.", "place": "livingroom", "actors": [A("du", "talk")]}]
+        stage.direct(D, [(0.0, 4.0)], "Mein Hund bekommt Welpen", "comedy")
+        assert not [a for a in D[0].get("actors") or [] if str(a.get("kind") or "").startswith("hyena")], "ohne Hyäne im Thema bleibt der Welpe ein Hund"
+    check("Ausbau 5.12.: Fleckenhyäne, Hyänen-Junges, Hyänen-Regie, Leckerli", _ausbau0512)
+
     def _bus280():                                               # Prüfung 3.12.2026, Video 280 „Die Kunst, im Bus komplett durchzudrehen“
         A = lambda i, act="idle", **kw: {"id": i, "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
         T = [{"text": "Aber der Sitznachbar atmete lauter als ein startender Jumbojet.", "place": "transit", "time": "day", "actors": [A("du", "shocked", pos="left"), A("mann", "pant", pos="right")]},

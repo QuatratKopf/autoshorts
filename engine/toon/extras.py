@@ -4485,6 +4485,134 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
                 _stroke(d, [P(hx + 92, hy + 10), P(hx + 106, hy + 2)], 3 * k, (214, 60, 70))
                 _stroke(d, [P(hx + 92, hy + 10), P(hx + 106, hy + 18)], 3 * k, (214, 60, 70))
             eye(hx + 22, hy - 8, 11, "angry" if mood not in ("scared", "shocked", "sad") and not blink else None)
+    elif kind in ("hyena", "hyäne", "hyaene", "fleckenhyäne", "hyena_cub"):
+        # Fleckenhyäne (Ausbau 5.12.2026, Plan „Hyänen-Geburt: Warum das erste Baby fast immer tödlich ist“ – besetzt war ein Hund): hohe Schultern, stark
+        # abfallender Rücken, dicker Hals mit kurzem Mähnenkamm, große runde Ohren, dunkle stumpfe Schnauze, sandfarbenes Fell mit dunklen Flecken, dunkle Läufe,
+        # kurzer buschiger Schwanz mit schwarzer Spitze. action "walk"/"run": trabt; "roar": fletscht die Zähne; "laugh": Kopf im Nacken, „lacht“ (Schall-Bögen).
+        # Traurig/besorgt senkt sie den Kopf. `hyena_cub`: das Junge – dunkelbraun bis schwarz, großer Kopf, kurze Beine; "roar" zeigt die spitzen Zähne.
+        dkc = (62, 50, 48)
+        ivory = (250, 248, 236)
+        roar = action in ("roar", "attack")
+        laugh = action == "laugh"
+        walk = action in ("walk", "run")
+        sw = math.sin(t * (11 if action == "run" else 6.5)) if walk else 0.0
+        if kind == "hyena_cub":
+            col = (86, 68, 60)
+            face = (122, 98, 84)
+            oy = bob * 0.2 - (abs(sw) * 5 if walk else 0)
+            wag = math.sin(t * 7) * 8
+            stroke([(-112, -104 + oy), (-150, -112 + oy + wag * 0.5), (-166, -92 + oy + wag)], 20, _dark(col, 0.3))   # Stummelschwanz
+            for lx, e in ((56, -sw), (-84, sw)):                                 # Beine der abgewandten Seite
+                stroke([(lx, -70 + oy), (lx + 4 + e * 20, -14)], 34, _dark(col, 0.3))
+                ell(lx - 20 + e * 20, -24, lx + 30 + e * 20, 4, _dark(col, 0.3), shade=0)
+            ell(-132, -158 + oy, 96, -40 + oy, col)                              # rundlicher Rumpf, vorn etwas höher
+            ell(-70, -84 + oy, 60, -44 + oy, _light(col, 0.18), shade=0, line=False)
+            for lx, e in ((78, sw), (-62, -sw)):
+                stroke([(lx, -70 + oy), (lx + 4 + e * 20, -14)], 38, col)
+                ell(lx - 22 + e * 20, -26, lx + 34 + e * 20, 4, _dark(col, 0.12), shade=0)
+            hx, hy = 104, -176 + oy + (26 if mood in ("sad", "worried") else 0)
+            ell(40, -190 + oy, 130, -90 + oy, col, shade=0, line=False)          # Hals: der Kopf sitzt ohne Naht am Rumpf
+            for ex_ in (-52, 30):                                                # große runde Ohren
+                ell(hx + ex_ - 26, hy - 104, hx + ex_ + 26, hy - 50, col, shade=0)
+                ell(hx + ex_ - 13, hy - 92, hx + ex_ + 13, hy - 60, (150, 110, 104), shade=0, line=False)
+            ell(hx - 80, hy - 78, hx + 80, hy + 70, col)                         # großer runder Kopf
+            ell(hx - 30, hy - 30, hx + 70, hy + 56, face, shade=0, line=False)   # helleres Gesicht
+            mh_ = (16 + 4 * math.sin(t * 14)) if roar else 0
+            if roar:                                                             # Maul auf: eine Reihe spitzer Zähne oben und unten
+                ell(hx + 18, hy + 28, hx + 92, hy + 56 + 2 * mh_, dkc, shade=0)
+                d.ellipse(B(hx + 26, hy + 34, hx + 84, hy + 48 + 2 * mh_), fill=(150, 40, 50))
+                for tx_ in (36, 50, 64, 76):
+                    poly([(hx + tx_ - 6, hy + 46 + 2 * mh_), (hx + tx_ + 6, hy + 46 + 2 * mh_), (hx + tx_, hy + 30 + 2 * mh_)], ivory, shade=0, line=False)
+            ell(hx + 22, hy + 2, hx + 98, hy + 48, dkc, shade=0)                 # kurze dunkle Schnauze
+            ell(hx + 74, hy + 6, hx + 100, hy + 28, INK, shade=0, line=False)    # Nase
+            d.ellipse(B(hx + 82, hy + 10, hx + 90, hy + 16), fill=(255, 255, 255, 190))
+            if roar:
+                for tx_ in (40, 54, 68, 80):
+                    poly([(hx + tx_ - 6, hy + 42), (hx + tx_ + 6, hy + 42), (hx + tx_, hy + 60)], ivory, shade=0, line=False)
+            elif mouth > 0.1:
+                d.ellipse(B(hx + 40, hy + 40, hx + 76, hy + 50 + mouth * 16), fill=(150, 40, 50), outline=INK, width=max(2, int(4 * k)))
+            fierce = "angry" if roar and not blink else None
+            eye(hx - 12, hy - 14, 17, fierce)
+            eye(hx + 40, hy - 14, 17, fierce)
+            brow(hx - 12, hy - 42, 15, 1)
+            brow(hx + 40, hy - 42, 15, -1)
+            cheek(hx - 44, hy + 22, 13)
+        else:
+            col = (206, 178, 130)
+            belly = _light(col, 0.4)
+            spot = (104, 78, 58)
+            mane = (150, 120, 84)
+            low = mood in ("sad", "worried")
+            cx -= 30 * k * f                                                     # die Zeichnung sitzt etwas weiter hinten: die Schnauze ragte sonst über den Rand der Zeichenfläche (der Fußpunkt `ax` bleibt)
+            oy = bob * 0.22 - (abs(sw) * 5 if walk else 0)
+            wag = math.sin(t * 3.0) * 8
+            stroke([(-196, -196 + oy), (-232, -170 + oy + wag * 0.4), (-244, -120 + oy + wag)], 24, col)       # kurzer buschiger Schwanz, hängt
+            ell(-266, -140 + oy + wag, -224, -84 + oy + wag, dkc, shade=0)       # schwarze Spitze
+
+            def leg(front, e, c2, c3):
+                top = (96, -170 + oy) if front else (-150, -150 + oy)
+                paw = (top[0] + 6 + 44 * e, -12 - 8 * max(0.0, e))
+                knee = ((top[0] + paw[0]) / 2 + (8 if front else -22), (top[1] + paw[1]) / 2 + (0 if front else 6))
+                stroke([top, knee, paw], 38 if front else 34, c2)
+                stroke([knee, paw], 30 if front else 28, c3)                      # dunkle Läufe
+                ell(paw[0] - 24, paw[1] - 14, paw[0] + 34, paw[1] + 12, c3, shade=0)
+            leg(True, -sw * 0.9 - 0.25, _dark(col, 0.22), _dark(dkc, 0.2))        # Beine der abgewandten Seite
+            leg(False, sw * 0.9 - 0.3, _dark(col, 0.22), _dark(dkc, 0.2))
+            ell(-216, -232 + oy, 40, -112 + oy, col)                             # niedrige Kruppe
+            ell(-60, -306 + oy, 160, -118 + oy, col)                             # hohe Schultern, tiefe Brust
+            poly([(-190, -214 + oy), (-60, -292 + oy), (60, -300 + oy), (40, -130 + oy), (-150, -124 + oy)], col, shade=0, line=False)   # der Rücken fällt gerade nach hinten ab
+            _stroke(d, [P(-186, -222 + oy), P(-40, -296 + oy)], o, INK)
+            ell(-140, -170 + oy, 110, -120 + oy, belly, shade=0, line=False)
+            for sx_, sy_, r_ in ((-150, -196, 13), (-112, -220, 15), (-70, -244, 14), (-124, -170, 11), (-78, -196, 13), (-30, -222, 15), (-36, -176, 12),
+                                 (10, -250, 13), (16, -200, 14), (60, -232, 13), (62, -184, 11), (-170, -160, 10), (100, -210, 11)):   # dunkle Flecken
+                d.ellipse(B(sx_ - r_, sy_ + oy - r_ * 0.85, sx_ + r_, sy_ + oy + r_ * 0.85), fill=spot)
+            leg(True, sw * 0.9, col, dkc)
+            leg(False, -sw * 0.9, col, dkc)
+            hx = 196 + (10 if low else 0) - (16 if laugh else 0)
+            hy = -312 + oy + (74 if low else 0) - (26 if laugh else 0) - (8 if roar else 0)
+            stroke([(96, -262 + oy), (hx - 34, hy + 26)], 104, col)              # dicker Hals
+            ell(-30, -300 + oy, 150, -150 + oy, col, shade=0, line=False)        # … geht ohne Naht in die Schulter über
+            for i_m in range(6):                                                 # kurzer Mähnenkamm vom Scheitel über den Nacken bis zum Widerrist
+                u_ = i_m / 5
+                mx_, my_ = (hx - 62) + ((-36) - (hx - 62)) * u_, (hy - 52) + ((-300 + oy) - (hy - 52)) * u_
+                poly([(mx_ - 18, my_ + 14), (mx_ - 12, my_ - 22 + math.sin(t * 3 + i_m) * 2), (mx_ + 16, my_ + 10)], mane, shade=0)
+            for sx_, sy_, r_ in ((-30, -222, 15), (-36, -176, 12), (10, -250, 13), (16, -200, 14), (60, -232, 13), (100, -210, 11), (62, -184, 11)):
+                d.ellipse(B(sx_ - r_, sy_ + oy - r_ * 0.85, sx_ + r_, sy_ + oy + r_ * 0.85), fill=spot)
+            for ex_ in (-50, 20):                                                # große runde Ohren
+                ell(hx + ex_ - 26, hy - 100, hx + ex_ + 26, hy - 44, col, shade=0)
+                ell(hx + ex_ - 13, hy - 88, hx + ex_ + 13, hy - 54, (150, 110, 104), shade=0, line=False)
+            ell(hx - 70, hy - 66, hx + 66, hy + 62, col)                         # breiter Kopf
+            mh_ = (24 + 6 * math.sin(t * (18 if laugh else 14))) if (roar or laugh) else 0
+            if roar or laugh:                                                    # Unterkiefer klappt auf: kräftiges Gebiss
+                ell(hx + 12, hy + 22, hx + 104, hy + 54 + 2 * mh_, dkc, shade=0)
+                d.ellipse(B(hx + 22, hy + 30, hx + 96, hy + 44 + 2 * mh_), fill=(150, 40, 50))
+                d.chord(B(hx + 36, hy + 36 + mh_, hx + 84, hy + 42 + 2 * mh_), 0, 180, fill=(240, 120, 130))
+                for tx_ in (34, 60, 84):
+                    poly([(hx + tx_ - 7, hy + 42 + 2 * mh_), (hx + tx_ + 7, hy + 42 + 2 * mh_), (hx + tx_, hy + 24 + 2 * mh_)], ivory, shade=0, line=False)
+            ell(hx + 8, hy - 6, hx + 112, hy + 50, dkc, shade=0)                 # dunkle, stumpfe Schnauze
+            ell(hx + 84, hy - 2, hx + 114, hy + 22, INK, shade=0, line=False)    # Nase
+            d.ellipse(B(hx + 94, hy + 2, hx + 102, hy + 9), fill=(255, 255, 255, 190))
+            if roar or laugh:
+                for tx_ in (40, 64, 88):
+                    poly([(hx + tx_ - 7, hy + 44), (hx + tx_ + 7, hy + 44), (hx + tx_, hy + 64)], ivory, shade=0, line=False)
+            elif mouth > 0.1:
+                d.ellipse(B(hx + 36, hy + 42, hx + 84, hy + 52 + mouth * 18), fill=(150, 40, 50), outline=INK, width=max(2, int(4 * k)))
+            elif mood == "happy":
+                d.arc(B(hx + 30, hy + 26, hx + 90, hy + 58), 20, 150, fill=INK, width=max(2, int(5 * k)))
+            fierce = "angry" if (roar or mood == "angry") and not blink else "closed" if laugh else None
+            eye(hx - 8, hy - 20, 15, fierce)
+            eye(hx + 38, hy - 20, 15, fierce)
+            if roar or mood == "angry":
+                d.line((*P(hx - 24, hy - 48), *P(hx + 6, hy - 38)), fill=INK, width=max(2, int(7 * k)))
+                d.line((*P(hx + 26, hy - 38), *P(hx + 54, hy - 48)), fill=INK, width=max(2, int(7 * k)))
+            else:
+                brow(hx - 8, hy - 46, 14, 1)
+                brow(hx + 38, hy - 46, 14, -1)
+            cheek(hx - 36, hy + 20, 12)
+            if laugh:                                                            # Schall-Bögen vor dem Maul: das „Lachen“ der Hyäne
+                for i_ in range(3):
+                    r_ = 14 + i_ * 12 + (t * 30) % 12
+                    d.arc(B(hx + 96 - r_, hy + 50 - r_, hx + 96 + r_, hy + 50 + r_), -50 if f > 0 else 130, 50 if f > 0 else 230, fill=(255, 255, 255, 220 - i_ * 60), width=max(2, int(6 * k)))
     elif kind in ("lion", "löwe", "loewe"):
         # Löwe (Prüfung 17.11.2026, „zäher als ein Löwe“): kräftige Raubkatze mit dunkler Mähne, breiter Brust, dicken Pranken und Schwanzquaste;
         # action = "roar": Maul weit offen, Kopf gehoben; action = "walk": schreitet
@@ -5004,7 +5132,7 @@ def creature(kind, t, facing=1, mouth=0.0, mood="", scale=1.0, action=""):
     return out, ax / S, gy / S, fly
 
 
-CREATURES = ("coffeemaker", "woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum", "robovac", "robovac_cat", "sabertooth", "shade", "badger", "cobra", "snake", "mammoth")
+CREATURES = ("coffeemaker", "woodfrog", "cat", "dog", "spider", "ghost", "alien", "robot", "bird", "dino", "monster", "fish", "shark", "bee", "wasp", "agent", "virus", "cell", "brain", "shrimp", "mantis", "jelly", "axolotl", "tardigrade", "cheetah", "eagle", "flea", "diver", "fridge", "cow", "pig", "chimp", "mosquito", "fly", "dolphin", "lion", "whale", "chimera", "frog", "platypus", "puffer", "angler", "wecker", "vacuum", "robovac", "robovac_cat", "sabertooth", "shade", "badger", "cobra", "snake", "mammoth", "hyena", "hyena_cub")
 
 
 # ------------------------------------------------------------------ Werkstatt & Technik (Motor, Kran, Reifen, Getriebe …)

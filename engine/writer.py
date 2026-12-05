@@ -192,6 +192,9 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
   badger (Honigdachs – schwarz mit grauweißem Rückenmantel; action "roar" = faucht, "eat" = Schlange im Maul, "out" = ohnmächtig, "sleep" = schläft,
   "twist" = dreht den Kopf nach hinten), cobra (Kobra mit Nackenschild; "strike" = stößt zu, "limp" = liegt schlaff), snake (Giftschlange ohne Schild, Puffotter).
   In einem Video über den Honigdachs zeigt die Regie Dachs, Schlange und Löwen von selbst passend zum Satz – besetze ihn NIE als chimp, die Schlange nie als spider.
+  hyena (Fleckenhyäne – sandfarben mit dunklen Flecken, abfallender Rücken, runde Ohren; action "walk" = trabt, "roar" = fletscht die Zähne,
+  "laugh" = „lacht“ mit Kopf im Nacken; Ort "savannah"), hyena_cub (Hyänen-Junges, dunkelbraun; "roar" = zeigt die spitzen Zähne). In einem Video über
+  Hyänen zeigt die Regie bei Baby/Welpen/Nachwuchs von selbst Mutter und Junges bzw. kämpfende Welpen – besetze die Hyäne NIE als dog.
   mammoth (Wollhaarmammut der Eiszeit – action "walk" = schreitet, "graze" = Kopf gesenkt, der Rüssel sucht am Boden, "pant" = atmet schwer mit Atemwolken,
   "trumpet" = Rüssel hoch, "down" = liegt im Schnee; Ort "snow"). In einem Video über Mammuts zeigt die Regie das Tier von selbst in jedem Satz
   (Herde, allein, liegend) – besetze es NIE als dino, stelle keinen Menschen von heute daneben; Stoßzähne und Knochen als "shot": "insert" sind möglich.
