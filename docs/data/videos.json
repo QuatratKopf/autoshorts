@@ -12109,7 +12109,7 @@
   "id": 302,
   "category": "fakten",
   "topic": "Was in deinem Körper passiert, wenn du vier Tage nicht schläfst",
-  "status": "rendered",
+  "status": "published",
   "created": 1796486211.6509724,
   "title": "Vier Tage ohne Schlaf: Das passiert mit deinem Körper!",
   "description": "Was passiert nach 96 Stunden ohne Schlaf?\nAb Tag drei spielt dein Gehirn verrückt – und Kaffee rettet dich dann auch nicht mehr.\nWie lange warst du schon mal wach?",
@@ -12143,6 +12143,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b1436c502459eb481a167b7",
+  "yt_status": "Zernio: published",
+  "yt_id": "UYWzOpNPnkk",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b1436c502459eb481a167b7",
+  "error": null
  }
 ]
