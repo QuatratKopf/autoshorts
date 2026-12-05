@@ -8234,13 +8234,13 @@ def _stall_story(scenes, topic=""):
         queue = not noguest and (str(sc.get("crowd") or "").lower() in ("queue", "schlange", "wait") or bool(_re.search(STALL_GUEST_RE, low)))
         rain = str(sc.get("weather") or "")
         extra = [q for q in (sc.get("props") or []) if pk(q) == "money"][:1]
-        sx = 600 if kind == "truck" else 730
+        sx = 620 if kind == "truck" else 730
         stall = {"type": ("foodtruck_closed" if closed else "foodtruck") if kind == "truck" else "pommesbude", "pos": sx}
         sc.update(place="street", time="day", crowd="", weather=rain if rain in ("rain", "storm", "snow") else "", shot="wide")
         sc["no_traffic"] = True
         sc["props"] = [stall] + [dict(q, pos=90) if isinstance(q, dict) else {"type": q, "pos": 90} for q in extra]
         me.pop("to", None)
-        me.update(pos=(230 if extra else 150) if kind == "truck" else (270 if extra else 230), facing="right")
+        me.update(pos=(260 if extra else 190) if kind == "truck" else (270 if extra else 230), facing="right")
         if str(me.get("action") or "") in ("sit", "sleep", "run", "walk", "shocked") and not _re.search(r"renn|läuft|lauf|bringt|liefert|fährt", low):
             me["action"] = "think" if str(me.get("emotion") or "") in ("worried", "sad", "angry") else "talk"
         want = food[kind][0] if _re.search(food[kind][1], low) else ""
@@ -9973,6 +9973,9 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
                 cam["punch"] = None
             elif extras.PROP_ALIASES.get(k_b, k_b) == "schoolcar_parked":
                 xs += [x_b - 110, x_b + 170]
+                cam["punch"] = None
+            elif extras.PROP_ALIASES.get(k_b, k_b) in ("foodtruck", "foodtruck_closed"):
+                xs += [210, W - 210]                                    # Foodtruck (stage._stall_story): so breit wie das Bild – nah dran schnitt die Kamera das Fahrerhaus und die Figur am linken Rand ab (Video 304)
                 cam["punch"] = None
         wide_f = [x_b for k_b, x_b in props if extras.PROP_ALIASES.get(k_b, k_b) in extras.FLOOR_WIDE]
         for k_b, x_b in props:                                          # Falltür, Teppich, Napf, Handy am Boden: liegen unter der Fußlinie – ganz im Bild lassen, kein Sprung auf den Kopf (Prüfung 2.12.2026, Video 274: die Falltür lag abgeschnitten am unteren Bildrand)

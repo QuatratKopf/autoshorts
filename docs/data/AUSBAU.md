@@ -1576,5 +1576,8 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
 - Drehbuch 304: von der Prüf-Sitzung neu geschrieben und als Plan `2026-12-05 21:00` gespeichert. Belegt ist nur: Umfrage unter 142 Foodtruck-Betreibern (Frühjahr 2026,
   Selbstauskünfte): 63 % haben 5–15 Einsatztage im Monat, Catering ist das Modell mit den höchsten Gewinnklassen, 58 % machen unter 40.000 Euro Gewinn im Jahr.
   Preise, Stückzahlen und „ein Viertel bleibt“ sind angenommene Werte und im Text so benannt.
+- Video 304 (1. Neubau, verworfen): Die Halbnahe schnitt Tom am linken Bildrand halb ab und das Fahrerhaus des Foodtrucks weg. `render_scene`: `foodtruck`/`foodtruck_closed`
+  zählen mit voller Bildbreite (kein Zoom, kein Sprung ins Bild); Wagen bei 620, Figur bei 190 (mit Geldstapel 260). Lokal mit `stage.render_scene` prüfen – `selftest.frame`
+  zeigt die Kamera nicht.
 - Offen: Die Kunden stehen vor der Verkaufsklappe und sehen zur Person neben dem Stand – niemand steht IM Wagen oder hinter der Theke. Fahrt, Stau und Anfahrt des
   Foodtrucks haben kein eigenes Bild. Andere Stände (Eiswagen, Dönerbude, Marktstand) kennt die Regie nicht.

@@ -4491,6 +4491,15 @@ def main():
             extras.draw_prop(lay2, k_, 540, 1.0)
             bb_ = lay2.getbbox()
             assert bb_ and bb_[0] > 0 and bb_[2] < 1080, (k_, bb_, "ganz gezeichnet")
+        import tempfile
+        from pathlib import Path as Path_
+        with tempfile.TemporaryDirectory() as td_:                 # Video 304: die Kamera schnitt Tom am linken Rand und das Fahrerhaus ab
+            still_ = Path_(td_) / "s.png"
+            stage.render_scene(dict(sc[4]), cast_, 1.2, Path_(td_) / "s.mp4", (), 0.0, still_)
+            if still_.exists():
+                px_ = Image_.open(still_).convert("RGB")
+                edge_ = sum(1 for y_ in range(900, 1250, 10) if sum(px_.getpixel((2, y_))) < 150)
+                assert edge_ < 6, ("Figur am linken Bildrand angeschnitten", edge_)
         assert extras.held_key("burger") == "prop:burger" and extras.held_key("currywurst") == "prop:currywurst"
         g_ = graphics.clean({"type": "compare", "kicker": "GEWINN IM MONAT", "left": "TOM", "right": "LISA", "value": "3000 €", "sub": "4500 €"})
         assert g_ and graphics.frame(g_, 2.0, 4.0, "").size == (1080, 1920)
