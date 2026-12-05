@@ -12153,5 +12153,46 @@
   "yt_thumb_at": 1796487712.2517877,
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
+ },
+ {
+  "id": 303,
+  "category": "vergleich",
+  "topic": "Foodtruck gegen Imbissbude – Wer verdient wirklich mehr?",
+  "status": "review",
+  "created": 1796494173.749381,
+  "title": "Foodtruck vs. Imbissbude: Wer verdient wirklich mehr?",
+  "description": "Foodtruck oder Imbissbude – wer holt den Sieg?\nErfahre den Vergleich von Umsatz, Kosten und Gewinn beider Konzepte.\nWo würdest du lieber essen gehen?",
+  "hashtags": [
+   "#shorts",
+   "#foodtruck",
+   "#imbiss",
+   "#vergleich",
+   "#geld",
+   "#finanzen",
+   "#viral",
+   "#fyp"
+  ],
+  "tags": [
+   "foodtruck gewinn",
+   "imbissbude umsatz",
+   "wer verdient mehr",
+   "gastronomie kosten",
+   "foodtruck vs imbiss",
+   "business vergleich"
+  ],
+  "thumb_text": "WER VERDIENT MEHR?",
+  "missing": null,
+  "cover_ms": 74318,
+  "duration": 74.2,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-05 21:00",
+  "review_at": 1796494687.5851867
  }
 ]
