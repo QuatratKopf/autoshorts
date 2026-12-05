@@ -1,5 +1,5 @@
 {
- "updated": 1796456031.3873658,
+ "updated": 1796457831.0721936,
  "enough": true,
  "counted": 69,
  "total": 71,
@@ -51,6 +51,15 @@
    "avg_score": 2226
   },
   {
+   "slug": "vergleich",
+   "name": "💰 Wer verdient mehr?",
+   "n": 5,
+   "avg_views": 1462,
+   "avg_likes": 32.0,
+   "like_rate": 2.19,
+   "avg_score": 1954
+  },
+  {
    "slug": "storys",
    "name": "🔥 Spannende Storys",
    "n": 3,
@@ -58,15 +67,6 @@
    "avg_likes": 39.7,
    "like_rate": 2.92,
    "avg_score": 1952
-  },
-  {
-   "slug": "vergleich",
-   "name": "💰 Wer verdient mehr?",
-   "n": 5,
-   "avg_views": 1462,
-   "avg_likes": 31.4,
-   "like_rate": 2.15,
-   "avg_score": 1945
   },
   {
    "slug": "tiere",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1967 Aufrufe, 2.14 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 722 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2072 zu 1558 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2073 zu 1558 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut, verschwindet."
  ],
  "words_good": [
@@ -141,9 +141,9 @@
   "unbekannte",
   "countdown",
   "nummer",
+  "klassikers",
   "eines",
-  "scheibe",
-  "klassikers"
+  "jede"
  ],
  "top": [
   {
