@@ -12290,7 +12290,7 @@
   "id": 306,
   "category": "whatif",
   "topic": "Was wäre, wenn du versuchst, ein Loch quer durch die Erde zu graben?",
-  "status": "review",
+  "status": "discarded",
   "created": 1796551774.9648879,
   "title": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
   "description": "Erforsche das ultimative Erdkern-Experiment!\nErlebe den freien Fall durch unseren Planeten.\nFinde heraus, was Physik wirklich möglich macht.",
@@ -12326,6 +12326,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-06 13:00",
-  "review_at": 1796552259.003641
+  "review_at": 1796552259.003641,
+  "error": "Bei der Prüfung verworfen: Schaubild-Zeilen hinter den Untertiteln, Stempel über dem Kopf, Wort evakuieren"
  }
 ]
