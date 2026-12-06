@@ -6178,6 +6178,8 @@ def _shaft_sense(scenes):
         sc["time"] = "day"
         sc["_no_cut"], sc["_no_insert"] = True, True
         if isinstance(sc.get("overlay"), dict) and str(sc["overlay"].get("type") or "") in ("card", "tag", "stamp") and sc.get("float"):
+            if str(sc["overlay"].get("type") or "") == "stamp":
+                sc["overlay"] = {"type": "card", "text": str(sc["overlay"].get("text") or "")}   # ganz oben wird flach eingepasst: der Stempel (mit seinem großen Aufschlag-Rahmen) schrumpfte dabei auf Briefmarkengröße (Video 307) – als Karte bleibt das Wort lesbar
             sc["_ov_low"] = 3                                 # wer im Schacht schwebt, hängt höher im Bild als eine stehende Figur: Stempel „SCHUTZSCHILD“ lag quer über Haaren und Ausrufezeichen, die Karten stießen an den Helm (Prüfung 6.12.2026, Video 306) – Einblendung ganz nach oben
     return scenes
 
@@ -6266,6 +6268,8 @@ def _earth_story(scenes, topic="", main_id="du"):
         me.update(action="float", pos="center", emotion="happy" if mode == "still" and place == "earthcore" and emo in ("", "happy") else emo or "shocked")
         if re.search(EH_SUIT_RE, low + " " + see) or any(re.search(EH_SUIT_RE, _pkey(q)) for q in sc.get("props") or []):
             me.update(_outfit="heatsuit", emote="sweat", emotion="worried")      # „schwitzt in einer Schutzkleidung“: silberner Hitzeschutzanzug statt Kapuzenpulli
+        if re.search(r"niemals lebend|nicht lebend|nicht überleb|\btödlich|\bstirbst|verglüh|verbrenn", low):
+            me.update(emotion="scared", emote="")                                # „ohne Schutzschild niemals lebend ankommen“: kein Lächeln mit Fragezeichen (Prüfung 6.12.2026, Video 307)
         if re.search(EH_CRASH_RE, low):
             me.update(pos=330 if len(run) % 2 else 750, emotion="scared", emote="!")   # kracht gegen die Wand: dicht an der Schachtwand
             close = False

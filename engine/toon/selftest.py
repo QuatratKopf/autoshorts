@@ -4613,7 +4613,12 @@ def main():
         assert not T[1].get("weather"), ("kein Dampf quer über dem Gesicht, wenn der Bohrer scheitert", T[1].get("weather"))
         for n in (2, 3):
             assert not T[n].get("overlay") or T[n].get("_ov_low") == 3, ("im Schacht steht die Einblendung ganz oben, über der schwebenden Figur", n, T[n].get("overlay"), T[n].get("_ov_low"))
-        assert T[2].get("overlay") and T[2].get("_ov_low") == 3, ("Stempel SCHUTZSCHILD bleibt und steht oben", T[2].get("overlay"), T[2].get("_ov_low"))
+        assert T[2].get("overlay") and T[2].get("_ov_low") == 3 and T[2]["overlay"].get("type") == "card" and "SCHUTZSCHILD" in str(T[2]["overlay"].get("text")).upper(), ("SCHUTZSCHILD bleibt, steht oben und ist dort eine Karte (der Stempel schrumpfte auf Briefmarkengröße, Video 307)", T[2].get("overlay"), T[2].get("_ov_low"))
+        E = [dict(T0) for T0 in ({"text": "Ein Loch quer durch die Erde graben?", "place": "fields", "props": ["erdloch"], "actors": [A("look_around")]},
+                                 {"text": "Angenommen du springst trotzdem hinein.", "place": "cave", "actors": [A("fall")]},
+                                 {"text": "Ohne Schutzschild würdest du allerdings niemals lebend auf der anderen Seite ankommen.", "place": "cave", "actors": [A("float", emotion="sad", emote="?")]})]
+        stage.direct(E, [(i * 4.5, i * 4.5 + 4.5) for i in range(len(E))], topic_, "whatif", "", {"du": {"shirt": "orange"}})
+        assert E[2]["actors"] and E[2]["actors"][0].get("emotion") == "scared" and E[2]["actors"][0].get("emote") != "?", ("niemals lebend ankommen: erschrocken, kein Fragezeichen", E[2]["actors"])
         assert [q for q in T[4].get("props") or [] if stage._pkey(q) == "airpump"], ("„Luft aus dem Loch absaugen“: Vakuumpumpe am Loch", T[4].get("props"))
         assert T[5].get("_shaft") == "fast", ("nach dem Absaugen: ungebremst", T[5].get("_shaft"))
         assert stage._card_lines("42 MINUTEN GESAMT") == 2 and stage._card_lines("LUFTREIBUNG") == 1

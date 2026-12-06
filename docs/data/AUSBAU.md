@@ -1623,6 +1623,8 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
   (endet bei 1286); mit Zeile rückt die Erde nach oben und wird etwas kleiner (Mitte 748, Radius 380).
 - Einblendung im Schacht: Wer schwebt, hängt höher im Bild als eine stehende Figur – der Stempel „SCHUTZSCHILD“ lag quer über Haaren und Ausrufezeichen, die Karten stießen an Kopf
   und Helm. `stage._shaft_sense` setzt bei Karte, Schild und Stempel `_ov_low` = 3 (ganz oben, flach).
+  Ein Stempel wird dort zur Karte: flach eingepasst schrumpfte er in Video 307 (1. Neubau) auf Briefmarkengröße, weil sein Aufschlag-Rahmen viel größer ist als das fertige Bild.
+- „Ohne Schutzschild niemals lebend ankommen“: die Figur lächelte mit Fragezeichen – bei „niemals lebend / nicht überleben / tödlich / verglühen“ schaut sie erschrocken, ohne Zeichen.
 - Zweizeilige Karte („42 MINUTEN GESAMT“) über einer einzelnen Figur in der Halbnahen: kein Kamerasprung auf den Kopf (`stage._card_lines`), die Haare steckten sonst hinter der Karte.
 - „Dein Bohrer scheitert an heißen Gesteinsschichten“ mit Wetter `steam`: Die Dampfblasen lagen quer über dem Gesicht – in der Erd-Regie entfällt der Dampf, wenn der Satz ihn nicht nennt.
 - Drehbuch des Plans: „ohne Evakuierung“ / „das Loch evakuieren“ (Fachwort fürs Luftleer-Pumpen, im Alltag „Menschen in Sicherheit bringen“) ersetzt durch „die Luft im Tunnel bremst“ und
