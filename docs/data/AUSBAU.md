@@ -1581,3 +1581,39 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
   zeigt die Kamera nicht.
 - Offen: Die Kunden stehen vor der Verkaufsklappe und sehen zur Person neben dem Stand – niemand steht IM Wagen oder hinter der Theke. Fahrt, Stau und Anfahrt des
   Foodtrucks haben kein eigenes Bild. Andere Stände (Eiswagen, Dönerbude, Marktstand) kennt die Regie nicht.
+
+## Ausbau 6.12.2026 (Plan „Erde durchbohren: Was passiert, wenn du durch die Erde fällst?“: schutzkleidung, vakuum, erdmantel, erdmittelpunkt, tunnel; dazu die vorläufige Zeichnung pokal und der Wunsch daumen)
+- Auslöser: Der Plan spielte 13 von 19 Sätzen im Ort `cave` – die Figur stand zwischen Kristallen am Höhlenboden, während der Sprecher vom freien Fall, vom Vakuum, vom
+  Erdmittelpunkt und vom Pendeln sprach; zu „schwerelos“ trieben Stuhl und Kaffeetasse durch die Höhle, vier Schaubilder fielen weg (ungesagte Zahlen).
+- Orte (`places.py`, gemeinsamer Baustein `_shaft`, Innenkanten `SHAFT_X`): `earthtunnel` (senkrechter Schacht durch die Kruste: Felswände im Anschnitt mit Gesteinsschichten, Glut
+  aus der Tiefe), `earthmantle` (derselbe Schacht im glühenden Gestein mit hellen Adern), `earthcore` (weißgelber Schein mit Strahlen am Erdmittelpunkt). Alias: Erdtunnel,
+  Erdschacht, „Tunnel durch die Erde“ / Erdmantel / Erdmittelpunkt, Erdkern, „Zentrum der Erde“. Ein bloßes „Tunnel“ ist absichtlich kein Alias (U-Bahn-, Straßentunnel).
+  `stage.SHAFTS`: dort gibt es keinen Boden und keinen Bodenschatten. Bewegung (`extras._shaft_motion`, Schalter `extras.SHAFT` aus dem Szenen-Feld `_shaft`): Marken an der
+  Wand rasen vorbei – `fall` (freier Fall), `fast` (im Vakuum, doppelt so schnell), `air` (langsamer, weiße Bögen stauen sich unter der Figur), `up` (die Wand läuft nach
+  unten), `still` (nur treibende Funken); im Mantel und am Kern steigen Glutfunken auf.
+- Schaubild `earth` (`graphics._g_earth`, `EARTH_SUBS`): Schnitt durch die Erde mit Kruste, Erdmantel, äußerem und innerem Kern (Radien maßstäblich). `sub`: `mantle` / `core`
+  (Schicht leuchtet, Rest tritt zurück, Schild „ERDMANTEL“ / „ERDKERN“), `tunnel` (Schacht von Pol zu Pol), `fall` (ein Punkt fällt hindurch, in der Mitte am schnellsten,
+  drüben Stillstand), `center` (bis zum Mittelpunkt, Schild „ERDMITTELPUNKT“), `swing` (pendelt endlos). `text` = Zeile darunter. Keine eigenen Zahlen im Bild.
+- Requisite `airpump` (`extras.p_airpump`): Vakuumpumpe – blauer Motor, Stahlzylinder, Manometer (Zeiger fällt in zwei Sekunden auf null), gerippter Saugschlauch zum Boden,
+  Auspuff-Wölkchen; ohne Schrift, als Bild 1,5 m. Wörter Vakuumpumpe, „Luft … abgesaugt/abgepumpt“ (`TEXT_PROPS`); ein bloßes „Vakuum“ zeigt nichts (Zustand, kein Ding).
+- Kleidung `heatsuit` (`rig.Look.outfit`, über `_outfit` der Regie; `_prepare` setzt den Helm dazu): silberner Hitzeschutzanzug mit Stehkragen, Reißverschluss, zwei gelben
+  Reflexstreifen, dunklen Handschuhen und Stiefeln.
+- Regie `stage._earth_story` (nach `_ice_human`; greift bei `EARTH_HOLE_RE` – Loch/Tunnel durch die Erde, Erde durchbohren, „durch die Erde fallen“ – im Thema oder in zwei
+  Sätzen; `stage.earth_story`): Szenen an der Oberfläche (Baukasten-Landschaft) und alles vor dem Sprung bleiben („dein Bohrer scheitert“ spielt in der Höhle). Ab dem Sprung
+  (`EH_IN_RE`) schwebt die Figur im Schacht: Ort aus dem Satz (Erdmantel/heiß → `earthmantle`, Erdmittelpunkt/schwerelos → `earthcore`, sonst `earthtunnel`, nie dreimal
+  dieselbe Wand), `_shaft` aus dem Satz (`EH_UP_RE`, `EH_STILL_RE`, `EH_AIR_RE`, nach dem Vakuum `fast`). „Schutzkleidung/Schutzanzug“ in Satz, Bildsatz oder Requisiten →
+  Hitzeschutzanzug und Schweißtropfen. „evakuieren / Luft absaugen“ (`EH_PUMP_RE`, „ohne Evakuierung“ zählt nicht) → an der Oberfläche: Erdloch, Vakuumpumpe, die Figur zeigt
+  darauf. „gegen die Wände krachen“ → Figur dicht an der Schachtwand. Schaubilder: eine Zahl-Grafik zu Kern/Mantel wird zum Erd-Schnitt mit der Zahl darunter; Sätze, deren
+  Schaubild wegfiel, bekommen den Erd-Schnitt – Satz 2/3 mit „Physik“ → `tunnel`, „erreicht … Erdmittelpunkt“ → `center` (Karte als Zeile darunter), „Gravitation bremst“ →
+  `fall`, „hin und her“ → `swing`; jede Fassung einmal, nie zwei hintereinander. Kein Gegenschnitt, kein Kamerasprung, kein Wetter, keine losen Dinge im Schacht.
+  `stage._shaft_sense` gilt in jedem Video: Wer an einem Schacht-Ort steht, schwebt (kein Laufen, Sitzen, keine Dinge am „Boden“).
+- Bibliothek von Hand neu gezeichnet statt der vorläufigen Fassung: `pokal` (goldener Pokal mit zwei Henkeln, Stern, Holzsockel mit leerem Schildchen; auch Pokale, Trophäe,
+  Siegerpokal – ohne die englischen Aliasse „cup“ (das ist der Kaffeebecher in der Hand) und „trophy“).
+- `main.NO_THINGS`: Daumen, Finger, Faust (Körperteile der Figur – den Daumen hält sie seit dem 5.12. selbst hoch, Haltung `thumb`). `main.known_thing` kennt Schutzkleidung,
+  Schutzanzug, Vakuum, Erdmantel, Erdmittelpunkt, Erdkern, Tunnel – der Plan ist nicht mehr blockiert.
+- Drehbuch-Anleitung (`writer`): Orte earthtunnel/earthmantle/earthcore, Requisite airpump, Grafik earth. Selbsttest: `_ausbau0612`.
+- Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. Das Titelbild des Plans zeigt nur die Figur vor Strahlen (kein Loch, keine Erde). Einen Straßen-, Bahn-
+  oder Bergwerkstunnel gibt es nicht als Ort. Im Schacht ersetzt die Schwebe-Haltung alle anderen (zusammenzucken, zittern sieht man nur in der Nahaufnahme); der Aufprall an
+  der Wand ist kein eigenes Bild (Figur dicht an der Wand, Stempel des Drehbuchs). Die Pumpe steht neben dem Loch, der Schlauch endet am Boden davor. Der „Bohrer“ ist die
+  Akku-Bohrmaschine in der Höhle – ein Bohrturm oder eine Tunnelbohrmaschine fehlt. Zahlen des Plans (21 und 42 Minuten, rund 28.000 km/h, 6.000 Grad) sind die üblichen
+  Lehrbuchwerte für eine gleichmäßig dichte Erde; „über 1.000 Grad im Erdmantel“ ist grob – die Prüf-Sitzung sollte das Drehbuch gegenlesen.

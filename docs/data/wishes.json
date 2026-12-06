@@ -1151,30 +1151,37 @@
  },
  "pokal": {
   "n": 1,
-  "last": "Vier Tage ohne Schlaf: Das passiert mit deinem Körper!"
+  "last": "Vier Tage ohne Schlaf: Das passiert mit deinem Körper!",
+  "done": true
  },
  "daumen": {
   "n": 1,
-  "last": "Hyänen-Geburt: Warum das erste Baby so oft stirbt"
+  "last": "Hyänen-Geburt: Warum das erste Baby so oft stirbt",
+  "done": true
  },
  "schutzkleidung": {
   "n": 1,
-  "last": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?"
+  "last": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
+  "done": true
  },
  "vakuum": {
   "n": 1,
-  "last": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?"
+  "last": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
+  "done": true
  },
  "erdmantel": {
   "n": 1,
-  "last": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?"
+  "last": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
+  "done": true
  },
  "erdmittelpunkt": {
   "n": 1,
-  "last": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?"
+  "last": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
+  "done": true
  },
  "tunnel": {
   "n": 1,
-  "last": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?"
+  "last": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
+  "done": true
  }
 }

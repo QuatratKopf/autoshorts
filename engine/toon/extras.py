@@ -2716,6 +2716,8 @@ def draw_ambient(layer, place, night, t):
             y = (b * 1100 + 200 - t * (8 + c * 14)) % 1200 + 100
             r = 3 + c * 4
             d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 250, 230, int(70 + 60 * math.sin(t * 1.3 + i) ** 2)))
+    if place in ("earthtunnel", "earthmantle", "earthcore"):      # Tunnel durch die Erde: die Wand rast vorbei – daran sieht man Fall, Vakuum, Luftwiderstand, Aufstieg (SHAFT, gesetzt von stage._prepare)
+        _shaft_motion(d, place, t)
     if place in ("basement", "cave"):
         fl = int(18 + 16 * math.sin(t * 9) * math.sin(t * 2.3))    # flackerndes Licht
         d.rectangle((0, 0, W, H), fill=(0, 0, 0, max(0, fl)))
@@ -6633,3 +6635,113 @@ PROP_ALIASES.update({"food truck": "foodtruck", "food-truck": "foodtruck", "food
                      "burgerwagen": "foodtruck", "hamburger": "burger", "cheeseburger": "burger", "gourmet-burger": "burger",
                      "gourmetburger": "burger", "burgers": "burger", "currywürste": "currywurst", "curry wurst": "currywurst"})
 SIZES.update({"foodtruck": (2.9, 1150), "foodtruck_closed": (2.9, 1150), "burger": (0.2, 1262), "currywurst": (0.2, 1262)})
+
+
+# ------------------------------------------------------------------ Tunnel durch die Erde (Ausbau 6.12.2026, Plan „Erde durchbohren: Was passiert, wenn du durch die Erde fällst?“)
+# Der Plan spielte 13 von 19 Sätzen in der Tropfsteinhöhle: Die Figur stand am Boden, während der Sprecher vom freien Fall, vom Vakuum und vom Erdmittelpunkt sprach.
+# Die Orte earthtunnel/earthmantle/earthcore (places.py) zeigen den Schacht; hier kommt die Bewegung dazu und die Vakuumpumpe.
+SHAFT = [""]             # "" langsam nach unten | fall (freier Fall) | fast (im Vakuum: ungebremst) | air (Luft bremst: Schlieren drücken von unten gegen die Figur)
+                         # up (der Schwung trägt nach oben: die Wand läuft nach unten) | still (Stillstand/schwerelos: nur Funken) – setzt stage._prepare aus dem Szenen-Feld „_shaft“
+_SHAFT_SPEED = {"": 620.0, "fall": 1700.0, "fast": 3400.0, "air": 760.0, "up": -1900.0, "still": 0.0}
+
+
+def _shaft_motion(d, place, t):
+    from .places import SHAFT_X
+    mode = SHAFT[0] if SHAFT[0] in _SHAFT_SPEED else ""
+    v = _SHAFT_SPEED[mode]
+    x0, x1 = SHAFT_X
+    hot = place != "earthtunnel"
+    col = (255, 236, 190) if hot else (236, 226, 214)
+    span = H + 400
+    if v:
+        ln = min(520.0, 40 + abs(v) * 0.13)                      # je schneller, desto länger der Strich
+        for i, (a, b, c) in enumerate(_DROPS[:34]):               # Marken an beiden Wänden und blasse Striche im Schacht
+            wall = i % 3 != 2
+            if wall:
+                x = (x0 + 26 + a * 74) if i % 2 == 0 else (x1 - 26 - a * 74)
+            else:
+                x = x0 + 120 + a * (x1 - x0 - 240)
+            y = (b * span - t * v * (0.8 + 0.4 * c)) % span - 200
+            al = int((170 if wall else 70) * (0.6 + 0.4 * c))
+            d.line((x, y, x, y + ln * (0.6 + 0.6 * c)), fill=col + (al,), width=8 if wall else 5)
+    else:                                                        # Stillstand: Funken treiben träge nach allen Seiten
+        for i, (a, b, c) in enumerate(_DROPS[:22]):
+            x = x0 + 60 + a * (x1 - x0 - 120) + math.sin(t * 0.8 + i) * 26
+            y = 200 + b * 1300 + math.cos(t * 0.6 + i * 1.7) * 30
+            r = 4 + c * 5
+            d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 230, 150, int(120 + 100 * math.sin(t * 1.5 + i) ** 2)))
+    if mode == "air":                                            # Luftwiderstand: helle Bögen stauen sich unter der Figur und strömen seitlich nach oben weg
+        cx, cy = W / 2, GROUND - 120
+        for k in range(5):
+            ph = (t * 1.5 + k / 5) % 1
+            r = 150 + ph * 230
+            al = int(210 * (1 - ph))
+            d.arc((cx - r * 1.25, cy - r * 0.5 - ph * 380, cx + r * 1.25, cy + r * 0.5 - ph * 380), 20, 160, fill=(255, 255, 255, al), width=max(3, int(13 * (1 - ph * 0.6))))
+        for sgn in (-1, 1):
+            for k in range(3):
+                ph = (t * 1.2 + k / 3) % 1
+                xx = cx + sgn * (250 + k * 34)
+                yy = cy - 160 - ph * 620
+                d.line((xx, yy, xx + sgn * 16, yy - 150), fill=(255, 255, 255, int(170 * (1 - ph))), width=8)
+    if hot:                                                      # Glutfunken steigen auf
+        for i, (a, b, c) in enumerate(_DROPS[60:74]):
+            x = x0 + 40 + a * (x1 - x0 - 80) + math.sin(t * 1.3 + i) * 18
+            y = (b * span - t * (150 + c * 170)) % span - 200
+            r = 4 + c * 6
+            d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 214, 110, 200))
+
+
+def p_airpump(d, x, t, s=1.0):
+    """Vakuumpumpe: blauer Motor mit Kühlrippen, Stahlzylinder, darüber das Manometer, dessen Zeiger in den ersten zwei Sekunden auf null fällt.
+    Links führt ein gerippter Saugschlauch im Bogen zum Boden (in das Loch), rechts stößt der Auspuff die abgesaugte Luft als Wölkchen aus – ohne Schrift."""
+    g = GROUND
+    d.ellipse((x - 250, g - 14, x + 250, g + 14), fill=(0, 0, 0, 60))
+    hose = [(x - 150, g - 150), (x - 250, g - 250), (x - 340, g - 200), (x - 372, g - 70), (x - 372, g + 4)]   # Saugschlauch
+    d.line(hose, fill=INK, width=50, joint="curve")
+    d.line(hose, fill=(92, 98, 116), width=36, joint="curve")
+    pulse = (t * 2.2) % 1.0
+    for i in range(len(hose) - 1):                                              # Rippen; eine helle Welle läuft zum Motor (es wird gesaugt)
+        (ax, ay), (bx, by) = hose[i], hose[i + 1]
+        for q in (0.25, 0.6, 0.95):
+            mx, my = ax + (bx - ax) * q, ay + (by - ay) * q
+            lit = abs(((len(hose) - 1 - i - q) / (len(hose) - 1)) - pulse) < 0.12
+            d.ellipse((mx - 20, my - 20, mx + 20, my + 20), outline=(190, 214, 240) if lit else (60, 64, 80), width=7 if lit else 5)
+    _r(d, (x - 230, g - 30, x + 230, g), (70, 74, 90), 8)                       # Grundrahmen
+    for wx in (-170, 170):
+        _o(d, (x + wx - 34, g - 34, x + wx + 34, g + 20), (40, 42, 52), 6, shade=False)
+        d.ellipse((x + wx - 12, g - 14, x + wx + 12, g + 4), fill=(150, 156, 170))
+    shake = math.sin(t * 38) * 2.5                                              # der Motor rüttelt
+    _r(d, (x - 200 + shake, g - 210, x - 6 + shake, g - 30), (60, 110, 190), 22)   # Motor
+    for i in range(5):
+        fx = x - 176 + i * 36 + shake
+        d.line((fx, g - 190, fx, g - 50), fill=(40, 78, 140), width=9)
+    _r(d, (x - 6, g - 250, x + 196, g - 30), (186, 196, 210), 26)               # Pumpenzylinder
+    d.line((x + 10, g - 176, x + 180, g - 176), fill=(128, 138, 156), width=7)
+    d.line((x + 10, g - 96, x + 180, g - 96), fill=(128, 138, 156), width=7)
+    for bx in (30, 160):
+        for by in (-216, -62):
+            d.ellipse((x + bx - 9, g + by - 9, x + bx + 9, g + by + 9), fill=(110, 118, 136), outline=INK, width=3)
+    _r(d, (x + 150, g - 330, x + 186, g - 240), (120, 126, 140), 8, 6)          # Auspuffrohr
+    for k in range(4):                                                          # abgesaugte Luft tritt aus
+        ph = (t * 0.9 + k / 4) % 1
+        r = 16 + ph * 34
+        d.ellipse((x + 168 + ph * 70 - r, g - 350 - ph * 230 - r, x + 168 + ph * 70 + r, g - 350 - ph * 230 + r), fill=(255, 255, 255, int(200 * (1 - ph))))
+    _r(d, (x + 60, g - 284, x + 90, g - 244), (120, 126, 140), 6, 5)            # Stutzen des Manometers
+    cx, cy, r = x + 75, g - 372, 96
+    _o(d, (cx - r, cy - r, cx + r, cy + r), (52, 56, 70), shade=False)
+    d.ellipse((cx - r + 14, cy - r + 14, cx + r - 14, cy + r - 14), fill=(250, 250, 246), outline=INK, width=4)
+    d.arc((cx - r + 26, cy - r + 26, cx + r - 26, cy + r - 26), 150, 215, fill=(226, 78, 66), width=14)       # roter Bereich links: kein Druck mehr
+    d.arc((cx - r + 26, cy - r + 26, cx + r - 26, cy + r - 26), 325, 390, fill=(88, 176, 110), width=14)      # grün rechts: normaler Luftdruck
+    for i in range(9):
+        a = math.radians(150 + i * 30)
+        d.line((cx + math.cos(a) * (r - 44), cy + math.sin(a) * (r - 44), cx + math.cos(a) * (r - 28), cy + math.sin(a) * (r - 28)), fill=INK, width=5)
+    fall = min(1.0, max(0.0, (t - 0.3) / 1.7))
+    fall = 1 - (1 - fall) ** 2
+    ang = math.radians(385 - 215 * fall + (math.sin(t * 9) * 4 if fall >= 1 else 0))                          # Zeiger fällt von „normal“ auf „leer“
+    d.line((cx, cy, cx + math.cos(ang) * (r - 34), cy + math.sin(ang) * (r - 34)), fill=(226, 78, 66), width=10)
+    d.ellipse((cx - 13, cy - 13, cx + 13, cy + 13), fill=INK)
+
+
+PROPS["airpump"] = p_airpump                               # Vakuumpumpe (Regie: stage._earth_story; TEXT_PROPS „Vakuumpumpe“, „Luft absaugen“)
+PROP_ALIASES.update({"vakuumpumpe": "airpump", "vakuumpumpen": "airpump", "vakuum": "airpump", "vacuum pump": "airpump", "vacuumpump": "airpump", "saugpumpe": "airpump", "unterdruckpumpe": "airpump"})
+SIZES["airpump"] = (1.5, 1250)

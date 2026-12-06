@@ -41,7 +41,7 @@ ORANGE = (255, 138, 31)
 THEMES = {"": ((58, 40, 150), (14, 10, 46)), "scary": ((40, 30, 96), (6, 6, 22)), "panic": ((120, 34, 70), (26, 8, 30)),
           "tense": ((110, 60, 120), (22, 10, 40)), "sad": ((40, 60, 130), (10, 14, 40)), "happy": ((90, 70, 190), (30, 16, 80)),
           "calm": ((58, 40, 150), (14, 10, 46))}
-TYPES = ("number", "timer", "calendar", "question", "houses", "badge", "map", "city", "versus", "round", "score", "compare", "podium", "share", "news", "pulse", "radio", "distance", "days", "phone", "game", "chart", "radar", "size", "message", "chapter", "echo", "voice", "primes", "zeros")
+TYPES = ("number", "timer", "calendar", "question", "houses", "badge", "map", "city", "versus", "round", "score", "compare", "podium", "share", "news", "pulse", "radio", "distance", "days", "phone", "game", "chart", "radar", "size", "message", "chapter", "echo", "voice", "primes", "zeros", "earth")
 LEFT, RIGHT = (150, 110, 255), (255, 150, 40)                # Farben der beiden Seiten im Duell
 GREEN = (120, 230, 90)
 
@@ -2203,6 +2203,120 @@ def _g_voice(frame, g, t, dur):
 DRAW["voice"] = _g_voice
 
 
+EARTH_SUBS = ("layers", "mantle", "core", "tunnel", "fall", "center", "swing")
+_EARTH_R = (1.0, 0.975, 0.546, 0.19)                            # Oberfläche, Unterkante der Kruste (überzeichnet), äußerer Kern, innerer Kern – Anteile am Erdradius
+
+
+def _g_earth(frame, g, t, dur):
+    """Schnitt durch die Erde: Kruste, Erdmantel, äußerer und innerer Kern. sub: "mantle" bzw. "core" hebt die Schicht hervor (die anderen treten zurück),
+    "tunnel" zeigt den Schacht von Pol zu Pol, "fall" lässt einen Punkt hindurchfallen (schnell in der Mitte, drüben kommt er zum Stillstand),
+    "center" lässt ihn bis zum Mittelpunkt fallen, "swing" lässt ihn endlos hin- und herpendeln. Keine Zahlen im Bild – die nennt der Sprecher."""
+    k = _pop(t, 0.0, 0.35)
+    if k <= 0:
+        return
+    sub = str(g.get("sub") or "").lower()
+    sub = sub if sub in EARTH_SUBS else "layers"
+    cx, cy = W // 2, 820
+    R = int(400 * min(1.04, k))
+    ink = (10, 8, 22, 255)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay, "RGBA")
+    for i in range(5):                                                         # Lufthülle
+        rr = R + 46 - i * 9
+        d.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), fill=(120, 180, 255, 20 + i * 7))
+    dim_m, dim_c = sub == "core", sub == "mantle"
+
+    def tone(col, dim):
+        return tuple(int(c * 0.5 + 24) for c in col) + (255,) if dim else col + (255,)
+    d.ellipse((cx - R - 8, cy - R - 8, cx + R + 8, cy + R + 8), fill=ink)
+    d.ellipse((cx - R, cy - R, cx + R, cy + R), fill=tone((78, 150, 96), dim_m or dim_c))                    # Oberfläche: Land
+    for a0, a1 in ((200, 262), (300, 20), (70, 150)):                                                       # … und Meere als Bögen am Rand
+        d.arc((cx - R, cy - R, cx + R, cy + R), a0, a1, fill=tone((70, 140, 220), dim_m or dim_c), width=int(R * 0.03) + 2)
+    r1 = R * 0.955
+    d.ellipse((cx - r1, cy - r1, cx + r1, cy + r1), fill=tone((120, 88, 62), dim_m or dim_c), outline=ink, width=4)       # Kruste
+    r2 = R * 0.9
+    d.ellipse((cx - r2, cy - r2, cx + r2, cy + r2), fill=tone((196, 74, 44), dim_m), outline=ink, width=5)                 # Erdmantel (außen dunkler)
+    r2b = R * 0.74
+    d.ellipse((cx - r2b, cy - r2b, cx + r2b, cy + r2b), fill=tone((226, 104, 50), dim_m))
+    rnd = random.Random(4)
+    for _ in range(26):                                                                                      # Schlieren im Mantel: zähes Gestein in Bewegung
+        a = rnd.random() * math.tau
+        rr = R * (0.6 + rnd.random() * 0.27)
+        a2 = a + 0.16 + rnd.random() * 0.2 + 0.03 * math.sin(t * 0.8 + a * 3)
+        d.line((cx + math.cos(a) * rr, cy + math.sin(a) * rr, cx + math.cos(a2) * rr, cy + math.sin(a2) * rr), fill=tone((240, 132, 66), dim_m), width=9)
+    r3 = R * _EARTH_R[2]
+    d.ellipse((cx - r3, cy - r3, cx + r3, cy + r3), fill=tone((250, 170, 60), dim_c), outline=ink, width=5)               # äußerer Kern
+    d.ellipse((cx - r3 * 0.8, cy - r3 * 0.8, cx + r3 * 0.8, cy + r3 * 0.8), fill=tone((252, 190, 78), dim_c))
+    r4 = R * _EARTH_R[3] * (1 + (0.06 * math.sin(t * 5) if sub in ("core", "center") else 0))
+    d.ellipse((cx - r4, cy - r4, cx + r4, cy + r4), fill=tone((255, 240, 170), dim_c), outline=ink, width=5)              # innerer Kern
+    d.ellipse((cx - r4 * 0.6, cy - r4 * 0.7, cx + r4 * 0.2, cy - r4 * 0.05), fill=tone((255, 252, 226), dim_c))
+    pul = 0.5 + 0.5 * math.sin(t * 5)
+    if sub == "mantle":                                                                                      # die hervorgehobene Schicht bekommt einen pulsierenden Rand
+        for rr in (r2, r3):
+            d.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), outline=(255, 244, 190, int(150 + 100 * pul)), width=9)
+    elif sub == "core":
+        rr = r3 + 6
+        d.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), outline=(255, 250, 214, int(150 + 100 * pul)), width=9)
+        for i in range(3):
+            ph = (t * 0.7 + i / 3) % 1
+            rr = r4 + ph * (r3 - r4)
+            d.ellipse((cx - rr, cy - rr, cx + rr, cy + rr), outline=(255, 252, 226, int(200 * (1 - ph))), width=6)
+    d.ellipse((cx - R, cy - R, cx + R, cy + R), outline=ink, width=8)
+    if sub in ("tunnel", "fall", "center", "swing"):                                                         # Schacht von oben nach unten quer durch den Mittelpunkt
+        tw = 22
+        d.rectangle((cx - tw - 5, cy - R + 4, cx + tw + 5, cy + R - 4), fill=ink)
+        d.rectangle((cx - tw, cy - R + 4, cx + tw, cy + R - 4), fill=(36, 30, 52, 255))
+        for sy in (-1, 1):                                                                                   # Öffnungen an der Oberfläche
+            d.ellipse((cx - tw - 16, cy + sy * R - 14, cx + tw + 16, cy + sy * R + 14), fill=(36, 30, 52, 255), outline=ink, width=6)
+        pos = None
+        if sub == "fall":                                                                                    # einmal hindurch: wie ein Pendel – in der Mitte am schnellsten, drüben Stillstand
+            u = min(1.0, max(0.0, (t - 0.4) / max(1.6, dur - 1.2)))
+            pos = -math.cos(math.pi * u)
+        elif sub == "center":                                                                                # bis zum Mittelpunkt
+            u = min(1.0, max(0.0, (t - 0.4) / max(1.2, dur * 0.5)))
+            pos = -math.cos(math.pi * 0.5 * u)
+        elif sub == "swing":                                                                                 # endlos hin und her
+            pos = -math.cos(math.tau * max(0.0, t - 0.3) / 2.6)
+        if pos is not None:
+            py = cy + pos * (R - 6)
+            vel = abs(math.sin(math.acos(max(-1.0, min(1.0, -pos)))))                                        # Tempo: in der Mitte am größten
+            if sub != "center" or abs(pos) > 0.02:
+                tail = 150 * vel
+                dirn = 1 if (sub != "swing" or math.sin(math.tau * max(0.0, t - 0.3) / 2.6) >= 0) else -1
+                d.line((cx, py - dirn * tail, cx, py), fill=(255, 190, 90, 170), width=18)
+            else:
+                for i in range(2):                                                                           # angekommen: Ringe um den Mittelpunkt
+                    ph = (t * 0.9 + i / 2) % 1
+                    rr = 30 + ph * 90
+                    d.ellipse((cx - rr, py - rr, cx + rr, py + rr), outline=(255, 255, 255, int(220 * (1 - ph))), width=7)
+            d.ellipse((cx - 30, py - 30, cx + 30, py + 30), fill=ink)                                        # die Figur als Punkt: orange wie der Helm, kleines Gesicht
+            d.ellipse((cx - 24, py - 24, cx + 24, py + 24), fill=(255, 150, 40, 255))
+            d.ellipse((cx - 16, py - 18, cx + 2, py - 4), fill=(255, 206, 130, 255))
+    frame.paste(lay, (0, 0), lay)
+    d = ImageDraw.Draw(frame, "RGBA")
+    _kicker(d, 300, g.get("kicker"), t, 0.0)
+    lab = str(g.get("label") or "").upper()[:20]
+    if not lab:
+        lab = {"mantle": "ERDMANTEL", "core": "ERDKERN", "center": "ERDMITTELPUNKT"}.get(sub, "")
+    if lab and t > 0.45:                                                                                     # Schild an der Schicht, mit Strich zur Stelle
+        f1 = _fit(d, lab, 54, 520, "Bold")
+        ang = math.radians(-38)
+        tr = R * (0.72 if sub == "mantle" else 0.0 if sub == "center" else 0.3 if sub == "core" else 0.9)
+        ax, ay = cx + math.cos(ang) * tr, cy + math.sin(ang) * tr
+        lx, ly = cx + 250, cy - R - 96
+        if sub != "center" or t > 0.4 + max(1.2, dur * 0.5):
+            d.line((ax, ay, lx, ly + 70), fill=(8, 8, 14, 255), width=12)
+            d.line((ax, ay, lx, ly + 70), fill=WHITE, width=6)
+            d.ellipse((ax - 13, ay - 13, ax + 13, ay + 13), fill=WHITE, outline=(8, 8, 14, 255), width=5)
+            _pill(d, lx, ly, lab, f1, (255, 200, 70, 255), INK)
+    txt = str(g.get("text") or "").upper()[:28]
+    if txt and t > 0.5:
+        _pill(d, W / 2, 1300, txt, _fit(d, txt, 64, 900, "Bold"), (40, 60, 130, 255), WHITE)
+
+
+DRAW["earth"] = _g_earth
+
+
 _EMOJI_RE = re.compile("[\U0001F000-\U0001FAFF\u2300-\u23FF\u2600-\u27BF\u2B00-\u2BFF\uFE0E\uFE0F\u200D\u20E3]")
 
 
@@ -2228,7 +2342,7 @@ def clean(g):
         out["tv"] = True                          # Eilmeldung im Fernsehen statt auf der Zeitungsseite
     need = {"number": "value", "timer": "value", "calendar": "value", "houses": "value", "badge": "text", "question": None,
             "map": None, "city": None, "versus": "left", "round": "text", "score": "value", "compare": "value", "podium": "text",
-            "share": "value", "news": "text", "pulse": "value", "radio": "text", "distance": "value", "days": "value", "phone": "text", "chart": None, "game": None, "radar": None, "size": "value", "message": None, "chapter": "value", "echo": None, "voice": None, "primes": None, "zeros": None}[out["type"]]
+            "share": "value", "news": "text", "pulse": "value", "radio": "text", "distance": "value", "days": "value", "phone": "text", "chart": None, "game": None, "radar": None, "size": "value", "message": None, "chapter": "value", "echo": None, "voice": None, "primes": None, "zeros": None, "earth": None}[out["type"]]
     mode = str(g.get("mode") or "").lower()
     if out["type"] == "phone":
         out["mode"] = mode if mode in ("alert", "lock", "chat") else "alert"

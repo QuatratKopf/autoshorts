@@ -137,7 +137,8 @@ def find_trend(trend_id):
 
 
 # Begriffe, die kein Gegenstand sind: Dafür wird nichts „gelernt“ (aus „Bug“ wurde sonst ein Käfer in jeder Szene).
-NO_THINGS = {"trailer", "teaser", "gameplay",   # der Trailer eines Spiels ist ein Video – gelernt wurde ein Wohnanhänger (Prüfung 2.12.2026, Video 277)
+NO_THINGS = {"daumen", "finger", "faust",   # Körperteile der Figur: den Daumen hält sie selbst hoch (rig: thumb) – nie als loses Ding im Bild (Ausbau 6.12.2026)
+             "trailer", "teaser", "gameplay",   # der Trailer eines Spiels ist ein Video – gelernt wurde ein Wohnanhänger (Prüfung 2.12.2026, Video 277)
              "wohnung", "wohnungen",   # jede Zimmer-Szene spielt in der Wohnung – kein Ding (Ausbau 2.12.2026)
              "tetris", "tetrisblock", "tetrisblöcke", "tetris-block", "tetris-blöcke", "tetrisstein", "tetrissteine", "tetris-stein", "tetris-steine",   # die Bausteine fallen als Effekt durchs Bild (extras.fallblocks) – kein einzelner gelernter Klotz am Boden (Video 232)
              "bug", "bugs", "glitch", "glitches", "fehler", "regel", "regeln", "spielregel", "spielregeln", "physik", "schwerkraft", "zeit",
@@ -173,6 +174,8 @@ def known_thing(word):
                "frosch", "frösche", "pfeilgiftfrosch", "pfeilgiftfrösche", "giftfrosch", "schnabeltier", "schnabeltiere", "kugelfisch", "kugelfische", "fugu", "giftsporn", "sporn",
                "schimpanse", "schimpansen", "affe", "affen", "honigdachs", "honigdachse", "dachs", "dachse", "kobra", "kobras", "königskobra", "königskobras", "schlange", "schlangen", "giftschlange", "giftschlangen", "puffotter", "puffottern", "mücke", "mücken", "stechmücke", "fliege", "löwe", "löwen", "löwin", "raubkatze", "raubtier", "raubtiere", "säbelzahnkatze", "säbelzahntiger", "säbelzahn", "mammut", "mammuts", "mammute", "wollhaarmammut", "mammutherde", "hyäne", "hyänen", "fleckenhyäne", "fleckenhyänen", "tüpfelhyäne", "tüpfelhyänen", "baby", "babys", "neugeborenes", "neugeborene", "welpe", "welpen", "jungtier", "jungtiere", "fratze", "fratzen", "grimasse", "grimassen",   # Raubtier der Urzeit = Wesen sabertooth (stage._predator); die Fratze ist der Spiegel-Zustand „monster“ (Ausbau 30.11.2026)
                "atemloch", "atemlöcher", "eisloch", "eislöcher", "armee", "soldaten", "truppen", "heer",
+               "schutzkleidung", "schutzanzug", "schutzanzüge", "hitzeschutzanzug", "hitzeschutz",   # Kleidung der Figur (rig: outfit heatsuit), kein Ding am Boden (Ausbau 6.12.2026)
+               "vakuum", "erdmantel", "erdmittelpunkt", "erdkern", "tunnel", "erdtunnel",                      # Vakuumpumpe airpump; Orte earthmantle, earthcore, earthtunnel; Schaubild earth
                "gehirn", "hirn", "himmel", "boden", "licht", "dunkelheit", "nacht", "regen", "schnee", "sturm", "wind", "nebel", "erdbeben", "hitze", "kälte", "kaelte", "frost"})
     forms = {w, w.rstrip("n"), w.rstrip("en"), w.rstrip("e"), w.rstrip("s"), w + "e", w + "n", w + "en"}
     if forms & pool:

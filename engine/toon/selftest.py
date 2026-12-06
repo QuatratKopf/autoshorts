@@ -4504,6 +4504,94 @@ def main():
         g_ = graphics.clean({"type": "compare", "kicker": "GEWINN IM MONAT", "left": "TOM", "right": "LISA", "value": "3000 €", "sub": "4500 €"})
         assert g_ and graphics.frame(g_, 2.0, 4.0, "").size == (1080, 1920)
     check("Video 303: Foodtruck und Imbissbude – jeder an seinem Stand, Burger und Currywurst in der Hand, Kunden stehen an, Gewinn ist kein Jubel", _stall303)
+
+    def _ausbau0612():                                           # Ausbau 6.12.2026: Tunnel durch die Erde (Orte, Schaubild, Vakuumpumpe, Hitzeschutzanzug, Regie); pokal von Hand gezeichnet
+        from .. import main
+        from ..state import load
+        from . import library
+        sh = load("shapes.json", {})
+        library.load_all(sh)
+        words = ("schutzkleidung", "vakuum", "erdmantel", "erdmittelpunkt", "tunnel", "pokal", "daumen", "erdkern", "vakuumpumpe")
+        assert not [w for w in words if not main.known_thing(w)], ("Wörter der Pläne gelten als bekannt", [w for w in words if not main.known_thing(w)])
+        assert not sh["pokal"].get("auto") and "cup" not in sh["pokal"]["aliases"], "Pokal von Hand gezeichnet, ohne den Alias cup (das ist der Kaffeebecher in der Hand)"
+        key_ = library.LIB["pokal"]["key"]
+        assert frame({"place": "livingroom", "actors": [{"id": "du", "pos": 300}], "props": [{"type": key_}]}).getbbox() and frame({"shot": "insert", "props": [{"type": key_}]}).getbbox()
+        for pl_ in stage.SHAFTS:
+            assert pl_ in places.PLACES and places.background(pl_).size == (1080, 1920), pl_
+            for md_ in ("", "fall", "fast", "air", "up", "still", "unsinn"):
+                for t_ in (0.0, 1.3, 7.7):
+                    assert frame({"place": pl_, "_shaft": md_, "float": "float", "aloft": True, "actors": [{"id": "du", "action": "float"}]}, None, t_).size == (1080, 1920)
+        assert places.resolve("erdmantel") == "earthmantle" and places.resolve("Erdmittelpunkt") == "earthcore" and places.resolve("tunnel durch die erde") == "earthtunnel"
+        assert places.resolve("u-bahn-tunnel") != "earthtunnel", "ein beliebiger Tunnel ist nicht der Schacht durch die Erde"
+        for sub_ in graphics.EARTH_SUBS + ("", "quatsch"):
+            g_ = graphics.clean({"type": "earth", "sub": sub_, "text": "6000 Grad", "kicker": "Im Inneren"})
+            assert g_, sub_
+            for t_ in (0.0, 0.2, 1.0, 2.6, 6.0):
+                assert graphics.frame(g_, t_, 4.5, "").size == (1080, 1920)
+        assert "airpump" in extras.PROPS and extras.prop_fit("vakuumpumpe") and extras.PROP_ALIASES.get("vakuum") == "airpump"
+        for t_ in (0.0, 0.4, 1.3, 5.0):
+            assert frame({"place": "park", "actors": [{"id": "du", "pos": 250}], "props": [{"type": "airpump", "pos": 700}]}, None, t_).getbbox()
+        assert frame({"shot": "insert", "props": [{"type": "airpump"}]}).getbbox()
+        lk_ = rig.Look.from_spec({"shirt": "orange", "outfit": "heatsuit", "skin": "hell"})
+        assert lk_.outfit == "heatsuit"
+        a_ = stage._prepare({"place": "earthmantle", "actors": [{"id": "du", "action": "float", "_outfit": "heatsuit"}]}, {"du": {"shirt": "orange"}})[3][0]
+        assert a_["look"].outfit == "heatsuit" and a_["look"].hat == "helmet", ("Hitzeschutzanzug mit Helm", a_["look"])
+        im_a = rig.draw(lk_, rig.pose_at("idle", 0.5, 3.0, "", 0.0, 0.0)[0], 1, 1.0)[0].convert("RGB")
+        im_b = rig.draw(rig.Look.from_spec({"shirt": "orange", "skin": "hell"}), rig.pose_at("idle", 0.5, 3.0, "", 0.0, 0.0)[0], 1, 1.0)[0].convert("RGB")
+        silver_ = lambda im: sum(1 for p in im.resize((90, 160)).getdata() if abs(p[0] - p[1]) < 14 and abs(p[1] - p[2]) < 22 and 140 < p[0] < 245)      # noqa: E731
+        assert silver_(im_a) > silver_(im_b) + 150, ("der Anzug ist silbern, kein oranger Pulli", silver_(im_a), silver_(im_b))
+        A = lambda act="idle", **kw: {"id": "du", "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Ein Loch quer durch die Erde graben?", "place": "fields", "backdrop": {"sky": "day", "ground": "grass", "elements": ["hills"]}, "props": ["erdloch"], "actors": [A("look_around", emotion="shocked")]},
+             {"text": "Und das Beste kommt gleich, denn die Physik dahinter ist absolut verrückt.", "place": "space", "shot": "graphic", "graphic": {"type": "distance", "value": "12.742 km", "left": "START", "right": "ZIEL"}, "actors": []},
+             {"text": "Schon nach wenigen Kilometern scheitert dein Bohrer an extrem heißen Gesteinsschichten.", "place": "cave", "props": ["bohrer"], "shot": "event", "actors": []},
+             {"text": "Im Erdmantel herrschen nämlich brutale Temperaturen von über eintausend Grad Celsius.", "see": "Der Kerl schwitzt extrem in einer Schutzkleidung", "place": "cave", "props": ["schutzkleidung"], "shot": "close", "weather": "heat", "actors": [A("shiver", emotion="scared")]},
+             {"text": "Im inneren Kern steigen die Werte sogar auf extrem heiße sechstausend Grad an.", "place": "cave", "shot": "graphic", "graphic": {"type": "counter", "label": "KERNTEMPERATUR", "value": 6000, "unit": "°C"}, "actors": []},
+             {"text": "Angenommen du besitzt ein unzerstörbares Schutzschild und springst trotzdem hinein.", "place": "cave", "actors": [A("fall", emotion="happy")]},
+             {"text": "Falsch, denn ohne Evakuierung bremst die Luft im Tunnel deinen freien Fall stark ab.", "place": "cave", "weather": "wind", "actors": [A("shake", emotion="scared")]},
+             {"text": "Aber was passiert, wenn wir das gesamte Loch vorher evakuieren?", "place": "cave", "shot": "event", "actors": []},
+             {"text": "Im Vakuum rast du ungebremst mit Höchstgeschwindigkeit in die Tiefe.", "place": "cave", "actors": [A("fall", emotion="shocked")]},
+             {"text": "Nach etwa einundzwanzig Minuten erreicht deine Reise den eigentlichen Erdmittelpunkt.", "place": "cave", "shot": "insert", "props": ["speedometer"], "overlay": {"type": "card", "text": "21 MINUTEN"}, "actors": []},
+             {"text": "Hier wiegst du plötzlich absolut gar nichts mehr und bist schwerelos.", "place": "cave", "actors": [A("float", emotion="happy")]},
+             {"text": "Doch dein Schwung schießt dich einfach direkt weiter nach oben.", "place": "cave", "actors": [A("jump", emotion="shocked")]},
+             {"text": "Die Gravitation bremst dich auf der anderen Seite wieder ab.", "place": "worldmap", "shot": "graphic", "graphic": {"type": "compare", "left": "TEMPO START", "right": "TEMPO ZIEL", "value": "28.000 km/h", "sub": "0 km/h"}, "actors": []},
+             {"text": "Nach insgesamt zweiundvierzig Minuten kommst du am Ende genau zum Stillstand.", "place": "beach", "backdrop": {"sky": "day", "ground": "sand", "elements": ["palms"]}, "props": ["erdloch"], "actors": [A("blink", emotion="happy")]},
+             {"text": "Wenn dich dort niemand festhält, fällst du endlos hin und her.", "place": "space", "shot": "graphic", "graphic": {"type": "timer", "value": "00:42:00", "kicker": "ENDLOSE SCHLEIFE"}, "actors": []},
+             {"text": "Die Erdrotation lässt dich außerdem seitlich gegen die Wände krachen.", "place": "cave", "shot": "close", "actors": [A("shocked", emotion="scared")]}]
+        cast_ = {"du": {"shirt": "orange", "hat": "helmet", "hair": "curly", "gender": "m", "skin": "weiß"}}
+        topic_ = "Was wäre, wenn du versuchst, ein Loch quer durch die Erde zu graben? Erde durchbohren: Was passiert, wenn du durch die Erde fällst?"
+        assert stage.earth_story(T, topic_)
+        stage.direct(T, [(i * 4.5, i * 4.5 + 4.5) for i in range(len(T))], topic_, "whatif", "", cast_)
+        pl = lambda n: "bd" if isinstance(stage.backdrop(T[n]), dict) else places.resolve(stage.backdrop(T[n]))      # noqa: E731
+        gf = lambda n: (T[n].get("graphic") or {}).get("sub") if T[n].get("shot") == "graphic" and (T[n].get("graphic") or {}).get("type") == "earth" else None      # noqa: E731
+        assert pl(0) == "bd" and gf(0) is None, "erstes Bild: die Wiese mit dem Loch bleibt"
+        assert gf(1) == "tunnel", ("Satz 2: Schnitt durch die Erde mit Schacht statt der weggefallenen Entfernungs-Grafik", T[1].get("shot"), T[1].get("graphic"))
+        assert pl(2) == "cave", ("der Bohrer scheitert in der Höhle, wie das Drehbuch es will", pl(2))
+        assert pl(3) == "earthmantle" and T[3]["actors"][0].get("_outfit") == "heatsuit" and not T[3].get("props"), ("Erdmantel: Figur im Hitzeschutzanzug, kein loses Ding", pl(3), T[3]["actors"], T[3].get("props"))
+        assert gf(4) == "core" and "6000" in str(T[4]["graphic"].get("text")), ("Kern-Temperatur am Schnitt durch die Erde", T[4].get("graphic"))
+        assert pl(5) == "earthtunnel" and T[5].get("float") == "float" and T[5].get("_shaft") == "fall", ("Sprung: freier Fall im Schacht", pl(5), T[5].get("_shaft"))
+        assert pl(6) in stage.SHAFTS and T[6].get("_shaft") == "air" and not T[6].get("weather"), ("Luft bremst", pl(6), T[6].get("_shaft"))
+        assert pl(7) == "bd" and sorted(stage._pkey(q) for q in T[7]["props"])[0] == "airpump" and len(T[7]["props"]) == 2 and not T[7].get("float"), ("Evakuieren: Vakuumpumpe am Loch an der Oberfläche", pl(7), T[7].get("props"))
+        assert pl(8) in stage.SHAFTS and T[8].get("_shaft") == "fast" and not T[8].get("props"), ("im Vakuum ungebremst", T[8].get("_shaft"), T[8].get("props"))
+        assert gf(9) == "center" and "21" in str(T[9]["graphic"].get("text")), ("Erdmittelpunkt erreicht: Punkt fällt bis zur Mitte", T[9].get("graphic"))
+        assert pl(10) == "earthcore" and T[10].get("_shaft") == "still" and not T[10].get("props"), ("schwerelos am Erdmittelpunkt, ohne Stuhl und Kaffeetasse", pl(10), T[10].get("props"))
+        assert pl(11) in stage.SHAFTS and T[11].get("_shaft") == "up", ("Schwung nach oben", T[11].get("_shaft"))
+        assert gf(12) == "fall" and gf(14) == "swing", ("Abbremsen und Pendeln als Schaubild", gf(12), gf(14))
+        assert pl(13) == "bd", "Ankunft am Strand bleibt"
+        assert pl(15) in stage.SHAFTS and T[15]["actors"][0].get("pos") in (330, 750), ("kracht gegen die Wand: dicht an der Schachtwand", T[15]["actors"])
+        for n in range(len(T)):
+            assert not (n and gf(n) and gf(n - 1)), ("nie zwei Erd-Schaubilder hintereinander", n)
+            for a in T[n].get("actors") or []:
+                assert pl(n) not in stage.SHAFTS or str(a.get("action")) == "float", ("im Schacht steht und läuft niemand", n, a)
+            for t_ in (0.1, 1.3):
+                assert frame(T[n], cast_, t_).getbbox()
+        N = [{"text": "Im Erdmantel ist das Gestein zäh wie Honig.", "place": "erdmantel", "actors": [A("walk", to="offright")], "props": ["box"]},
+             {"text": "Der Tunnel unter der Stadt ist zehn Kilometer lang.", "place": "street", "actors": [A("talk")]},
+             {"text": "Im Vakuum des Weltalls hört dich niemand.", "place": "space", "actors": [A("talk")]}]
+        stage.direct(N, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(N))], "Fünf Fakten über unseren Planeten", "fakten")
+        assert not stage.earth_story(N, "Fünf Fakten über unseren Planeten")
+        assert places.resolve(stage.backdrop(N[0])) == "earthmantle" and N[0].get("float") == "float" and all(a.get("action") == "float" and not a.get("to") for a in N[0]["actors"]) and not N[0].get("props"), ("auch ohne Erd-Regie: im Schacht schwebt die Figur", N[0])
+        assert places.resolve(stage.backdrop(N[1])) not in stage.SHAFTS and not [q for q in N[2].get("props") or [] if stage._pkey(q) == "airpump"], "Straßentunnel und Vakuum des Alls bleiben, wie sie sind"
+    check("Ausbau 6.12.: Tunnel durch die Erde (Schacht, Erdmantel, Erdmittelpunkt, Schaubild, Vakuumpumpe, Hitzeschutzanzug), Pokal", _ausbau0612)
     print(f"{count[0]} Prüfungen, {len(errors)} Fehler")
     import collections
     for line, n in collections.Counter(e.strip().splitlines()[-1] + "  @ " + e.strip().splitlines()[-3].strip()[:90] for e in errors).most_common(30):

@@ -2763,6 +2763,108 @@ def plain(night):
     return p.vignette()
 
 
+# ------------------------------------------------------------------ Tunnel quer durch die Erde (Ausbau 6.12.2026, Plan „Erde durchbohren: Was passiert, wenn du durch die Erde fällst?“)
+# Blick von der Seite in einen senkrechten Schacht: links und rechts die Felswand im Anschnitt, dazwischen der Schacht, aus der Tiefe steigt Glut auf.
+# Drei Fassungen: earthtunnel (Gestein der Kruste), earthmantle (glühendes Gestein des Erdmantels), earthcore (weißglühender Erdmittelpunkt).
+# Die vorbeirasenden Marken an der Wand zeichnet extras.draw_ambient (extras.SHAFT: Fall, Vakuum, Luftwiderstand, Aufstieg, Stillstand).
+SHAFT_X = (176, 904)       # Innenkanten der Schachtwände – dazwischen fällt die Figur
+
+
+def _shaft(p, layers, inner_top, inner_bot, glow, veins=(), seed=3, rings=(34, 30, 44)):
+    rnd = random.Random(seed)
+    x0, x1 = SHAFT_X
+    p.grad((0, 0, W, H), inner_top, inner_bot, raw=True)                         # Schacht: oben dunkel, unten die Glut der Tiefe
+    for y in range(120, H, 250):                                                # hintere Schachtwand: flache Bögen zeigen die Röhre
+        p.d.arc((x0 - 30, y - 70, x1 + 30, y + 70), 0, 180, fill=_mix(inner_bot if y > H * 0.55 else inner_top, 0.45, rings), width=9)
+    p.veil((x0 - 220, H - 620, x1 + 220, H + 420), glow, 150, 150)               # Schein aus der Tiefe
+    edges = {}
+    for side in (0, 1):                                                         # gezackte Innenkante je Seite, von oben nach unten
+        xs = []
+        for y in range(-40, H + 81, 80):
+            off = rnd.randint(-26, 30)
+            xs.append(((x0 + off) if side == 0 else (x1 - off), y))
+        edges[side] = xs
+    n = len(layers)
+    for side in (0, 1):
+        ed = edges[side]
+        outer = 0 if side == 0 else W
+        p.d.polygon([(outer, -40)] + ed + [(outer, H + 80)], fill=INK)
+        for li, col in enumerate(layers):                                       # Gesteinsschichten als Bänder
+            ya, yb = -40 + (H + 120) * li / n, -40 + (H + 120) * (li + 1) / n
+            band = [q for q in ed if ya - 80 <= q[1] <= yb + 80]
+            pts = [(outer, ya)] + [(q[0] - (7 if side == 0 else -7), max(ya, min(yb, q[1]))) for q in band] + [(outer, yb)]
+            if len(pts) >= 3:
+                p.d.polygon(pts, fill=col)
+            sh = [(q[0] - (7 if side == 0 else -7), max(ya, min(yb, q[1]))) for q in band]
+            sh2 = [(q[0] - (54 if side == 0 else -54), max(ya, min(yb, q[1]))) for q in band][::-1]
+            if len(sh) >= 2:
+                p.d.polygon(sh + sh2, fill=_mix(col, 0.22, (255, 236, 200)) if side == 0 else _mix(col, 0.3, (10, 8, 20)))   # Kante: links im Licht, rechts im Schatten
+            wy = yb + rnd.randint(-10, 10)
+            if li < n - 1:
+                p.d.line([(outer, wy), ((outer + (x0 if side == 0 else x1)) / 2, wy + rnd.randint(-16, 16)), (ed[0][0] if False else (x0 - 20 if side == 0 else x1 + 20), wy + rnd.randint(-12, 12))],
+                         fill=_mix(col, 0.4, (10, 8, 20)), width=6)
+        for _ in range(16):                                                     # Brocken und Risse in der Wand
+            cx = rnd.randint(14, x0 - 60) if side == 0 else rnd.randint(x1 + 60, W - 14)
+            cy = rnd.randint(30, H - 30)
+            col = layers[min(n - 1, int((cy + 40) * n / (H + 120)))]
+            r = rnd.randint(10, 26)
+            p.d.ellipse((cx - r, cy - r * 0.7, cx + r, cy + r * 0.7), fill=_mix(col, 0.2, (10, 8, 20)))
+            p.d.ellipse((cx - r * 0.8, cy - r * 0.66, cx + r * 0.5, cy + r * 0.3), fill=_mix(col, 0.1, (255, 240, 220)))
+        p.d.line(ed, fill=INK, width=8, joint="curve")
+    for vx, vy, ln, col in veins:                                               # glühende Adern im Gestein
+        pts = [(vx, vy)]
+        for k in range(4):
+            pts.append((pts[-1][0] + rnd.randint(-34, 34), pts[-1][1] + ln / 4))
+        p.d.line(pts, fill=_mix(col, 0.5, (40, 10, 10)), width=16, joint="curve")
+        p.d.line(pts, fill=col, width=8, joint="curve")
+    return edges
+
+
+def earthtunnel(night=False):
+    """Schacht durch die Erdkruste: Erde, Lehm, grauer Fels, dunkler Basalt – aus der Tiefe glimmt es orange."""
+    p = P(False)
+    _shaft(p, ((122, 88, 62), (146, 110, 78), (128, 122, 126), (104, 100, 112), (82, 76, 92), (70, 58, 70)), (22, 20, 34), (96, 50, 34), (255, 150, 60), seed=3)
+    p.night = True
+    return p.vignette()
+
+
+def earthmantle(night=False):
+    """Schacht im Erdmantel: das Gestein glüht dunkelrot bis orange, helle Adern ziehen durch die Wand, Hitze steigt auf."""
+    p = P(False)
+    veins = [(60, 180, 420, (255, 190, 80)), (120, 760, 380, (255, 214, 110)), (50, 1300, 420, (255, 190, 80)), (1010, 90, 400, (255, 214, 110)),
+             (960, 640, 420, (255, 190, 80)), (1030, 1180, 460, (255, 214, 110)), (100, 1640, 260, (255, 226, 140)), (990, 1660, 240, (255, 226, 140))]
+    _shaft(p, ((112, 50, 44), (140, 58, 42), (168, 70, 40), (192, 86, 40), (214, 104, 44), (232, 126, 52)), (62, 22, 26), (226, 110, 40), (255, 208, 110), veins, seed=5, rings=(255, 150, 80))
+    p.veil((SHAFT_X[0], -200, SHAFT_X[1], 500), (255, 130, 60), 46, 90)
+    p.night = True
+    return p.vignette()
+
+
+def earthcore(night=False):
+    """Erdmittelpunkt: der Schacht führt mitten durch die Glut – in der Bildmitte ein weißgelber Schein mit Strahlen, die Wände leuchten gelb-orange."""
+    p = P(False)
+    veins = [(70, 120, 520, (255, 244, 190)), (110, 900, 520, (255, 244, 190)), (1000, 300, 560, (255, 244, 190)), (980, 1200, 520, (255, 244, 190))]
+    _shaft(p, ((206, 96, 40), (228, 122, 44), (244, 150, 52), (250, 176, 66), (244, 150, 52), (228, 122, 44), (206, 96, 40)), (188, 78, 32), (188, 78, 32), (255, 190, 90), veins, seed=8, rings=(255, 214, 130))
+    cx, cy = W // 2, 820
+    rays = Image.new("L", (W, H), 0)
+    rd = ImageDraw.Draw(rays)
+    for k in range(18):
+        a = math.radians(k * 20 + 6)
+        b = math.radians(k * 20 + 14)
+        rd.polygon([(cx, cy), (cx + math.cos(a) * 1500, cy + math.sin(a) * 1500), (cx + math.cos(b) * 1500, cy + math.sin(b) * 1500)], fill=70)
+    clip = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(clip).rectangle((SHAFT_X[0] + 34, 0, SHAFT_X[1] - 34, H), fill=255)
+    rays = ImageChops.multiply(rays.filter(ImageFilter.GaussianBlur(10)), clip)
+    p.im.paste(Image.new("RGB", (W, H), (255, 236, 160)), (0, 0), rays)
+    p.d = ImageDraw.Draw(p.im)
+    for r, al in ((620, 70), (430, 110), (270, 150), (150, 200)):
+        m = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(m).ellipse((cx - r, cy - r, cx + r, cy + r), fill=al)
+        m = ImageChops.multiply(m.filter(ImageFilter.GaussianBlur(60)), clip)
+        p.im.paste(Image.new("RGB", (W, H), (255, 250, 214)), (0, 0), m)
+    p.d = ImageDraw.Draw(p.im)
+    return p.vignette()
+
+
 def highsky(night):
     """Hoch in der Luft (Ballonfahrt): nur Himmel, Wolkenfetzen ziehen vorbei, tief unten das Land mit ein paar Lichtern."""
     p = P(night)
@@ -2925,7 +3027,8 @@ PLACES = {"bedroom": bedroom, "livingroom": livingroom, "street": street, "basem
           "mountain": mountain, "hospital": hospital, "cave": cave, "supermarket": supermarket,
           "supermarket_empty": supermarket_empty, "bathroom": bathroom, "station": station, "restaurant": restaurant, "germany": germany, "worldmap": worldmap, "hallway": hallway, "attic": attic,
           "serverroom": serverroom, "cinema": cinema, "diningroom": diningroom, "highsky": highsky, "garage": garage, "transit": transit, "chapel": chapel, "tattoostudio": tattoostudio, "nailstudio": nailstudio, "barbershop": barbershop, "hairsalon": hairsalon,
-          "controlroom": controlroom, "throneroom": throneroom, "royalmuseum": royalmuseum, "cockpit": cockpit, "balcony": balcony}
+          "controlroom": controlroom, "throneroom": throneroom, "royalmuseum": royalmuseum, "cockpit": cockpit, "balcony": balcony,
+          "earthtunnel": earthtunnel, "earthmantle": earthmantle, "earthcore": earthcore}
 OUTDOOR = tuple(OUTDOOR_SPECS) + ("custom",)
 ALIASES = {"wohnung": "livingroom", "mietwohnung": "livingroom", "apartment": "livingroom", "appartement": "livingroom", "balkon": "balcony", "balkone": "balcony", "dachterrasse": "balcony", "loggia": "balcony", "thronsaal": "throneroom", "thron": "throneroom", "palast": "throneroom", "königshof": "throneroom", "throne room": "throneroom", "throne_room": "throneroom",
            "museum": "royalmuseum", "vitrine": "royalmuseum", "kabinett": "royalmuseum", "schatzkammer": "royalmuseum", "kunstkammer": "royalmuseum",
@@ -2965,7 +3068,10 @@ ALIASES = {"wohnung": "livingroom", "mietwohnung": "livingroom", "apartment": "l
            "hafen": "harbor", "häfen": "harbor", "containerhafen": "harbor", "hafenbecken": "harbor", "frachthafen": "harbor", "seehafen": "harbor", "kai": "harbor",
            "containerterminal": "harbor", "port": "harbor", "harbour": "harbor",
            "flugzeugcockpit": "cockpit", "flugdeck": "cockpit", "pilotenkanzel": "cockpit", "kanzel": "cockpit", "flight deck": "cockpit", "airplane cockpit": "cockpit",
-           "flugzeug_cockpit": "cockpit", "im cockpit": "cockpit"}
+           "flugzeug_cockpit": "cockpit", "im cockpit": "cockpit",
+           "erdtunnel": "earthtunnel", "erdschacht": "earthtunnel", "bohrschacht": "earthtunnel", "tunnel durch die erde": "earthtunnel", "loch durch die erde": "earthtunnel", "earth tunnel": "earthtunnel",
+           "erdmantel": "earthmantle", "mantelgestein": "earthmantle", "earth mantle": "earthmantle",
+           "erdmittelpunkt": "earthcore", "erdkern": "earthcore", "erdinneres": "earthcore", "erdinnere": "earthcore", "mittelpunkt der erde": "earthcore", "zentrum der erde": "earthcore", "earth core": "earthcore"}
 
 
 def resolve(place):

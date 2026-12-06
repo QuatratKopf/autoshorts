@@ -234,6 +234,9 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
            balcony (Balkon: Geländer, Balkontür, Dächer der Stadt – „ich wohne auf dem Balkon“; kein "backdrop" daneben setzen),
            cockpit (Cockpit eines Verkehrsflugzeugs: Frontscheiben mit Wolken, Instrumente, Pilotensitz – für Piloten; NIE controlroom für ein Cockpit.
            Heißt eine Figur im Text „Pilot Max“ oder „Fahrlehrer Ben“, zeigt die Regie sie automatisch in Uniform im Cockpit bzw. im Fahrschulwagen)
+           earthtunnel (senkrechter Schacht quer durch die Erde: Felswände links und rechts, Glut aus der Tiefe – wer dort ist, fällt oder schwebt, "action": "float"),
+           earthmantle (derselbe Schacht im glühenden Gestein des Erdmantels), earthcore (der Schacht am weißglühenden Erdmittelpunkt) – nur für „Loch/Tunnel durch die Erde“;
+           die Regie setzt sie in solchen Videos selbst und lässt die Wand passend vorbeirasen (freier Fall, Vakuum, Luft bremst, Schwung nach oben, schwerelos)
            garage (Autowerkstatt mit Werkzeugwand – für Autos, Motoren, Tuning, Umbauten, Reparaturen)
            diningroom (Esszimmer mit gedeckter Festtafel – Familienessen, Feiertage; bei Weihnachts-Themen sind Wohn- und Esszimmer
            automatisch geschmückt). Verwandte (oma, opa, onkel, tante, mama, papa, cousin, cousine, schwester, bruder) unter genau dieser
@@ -275,7 +278,7 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
            Werkstatt/Technik: engine (V8-Motor), enginehoist (Motorkran hebt Motor – Ein-/Ausbau), enginestand (Motor auf Montageständer),
                   crane (Motorkran leer), tire, tires (Reifenstapel), radiator (Kühler), gearbox (Getriebe), piston (Kolben, bewegt sich),
                   foodtruck (Verkaufswagen mit offener Klappe und Markise), foodtruck_closed (derselbe, Klappe zu), burger, currywurst (Schale mit Currywurst und Pommes; beide auch in "hold" und als "insert"), toolbox (Werkzeugwagen), wrench, speedometer (Tacho, Zeiger steigt), scale (Waage, kippt), carlift (Hebebühne), oilcan, drill (Akku-Bohrmaschine, rattert), tattoomachine (Tätowiermaschine), nailfile (Nagelfeile), nailpolish (Nagellack-Fläschchen), scissors (Friseurschere), clippers (Haarschneidemaschine), razor (Rasiermesser mit Pinsel, Bartpflege), hairdryer (Föhn) – klein, am besten als "hold" in der Hand der Figur, vacuum (Staubsauger; vacuum_broken: Deckel aufgesprungen, Staubwolke), display (Handy-Display groß, flackert – für „das Display leuchtet/flackert“, am besten mit "shot": "insert"),
-                  markers (bunte Karten-Markierungen/Stecknadeln schweben in der Luft – für „Symbole ploppen im Sichtfeld auf“, Wegpunkte, Kartensymbole), minimap (runde Mini-Karte mit Richtungspfeil, schwebt frei – für Minimap/Mini-Karte), candyspill (verstreute bunte Bonbons auf dem Boden – wenn Bonbons herausfallen, sich verteilen oder kullern)
+                  markers (bunte Karten-Markierungen/Stecknadeln schweben in der Luft – für „Symbole ploppen im Sichtfeld auf“, Wegpunkte, Kartensymbole), minimap (runde Mini-Karte mit Richtungspfeil, schwebt frei – für Minimap/Mini-Karte), candyspill (verstreute bunte Bonbons auf dem Boden – wenn Bonbons herausfallen, sich verteilen oder kullern), airpump (Vakuumpumpe mit Saugschlauch und Manometer, dessen Zeiger auf null fällt – wenn Luft abgesaugt/ein Vakuum erzeugt wird)
            Himmel/Natur (Schaubilder, groß): drone (Drohne mit Kamera), plane, satellite, ship, ufo, meteor, explosion, earth, sun, moon, tornado, wave,
                   flood, ice, volcano, cloud, stormcloud, lightning, crack, smoke, aurora, eclipse
            (meteor fällt und schlägt ein, rocket startet, wave/flood steigen, crack reißt den Boden auf, eclipse verdunkelt
@@ -376,6 +379,9 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
     {"type": "phone", "mode": "lock", "value": "07:49", "kicker": "UNBEKANNT", "text": "Wir wissen, wo du bist."}   Sperrbildschirm mit Uhrzeit, eine Nachricht rutscht herein
     {"type": "phone", "mode": "chat", "kicker": "Oma", "text": "Junge, stimmt das mit den 10 Millionen?", "sub": "Oma, bitte nicht."}
                                                                                                      Nachrichten-Verlauf: text = Nachricht der anderen Person, sub = eigene Antwort
+    {"type": "earth", "sub": "mantle"}                                                              Schnitt durch die Erde (Kruste, Erdmantel, äußerer und innerer Kern): "sub" = "mantle" bzw. "core" hebt die Schicht hervor,
+                                                                                                     "tunnel" zeigt einen Schacht von Pol zu Pol, "fall" lässt einen Punkt hindurchfallen, "center" bis zum Mittelpunkt,
+                                                                                                     "swing" lässt ihn endlos hin- und herpendeln; "text" = Zeile darunter (nur gesprochene Zahlen)
     {"type": "voice", "kicker": "SO HÖRST DU DICH SELBST"}                                         eigene Stimme: Kopf, Schall läuft außen durch die Luft und innen durch die Knochen zum Ohr; mit "sub": "air" nur der Luftweg (so hören dich andere)
     {"type": "echo", "kicker": "SO ENTSTEHT DAS ECHO"}                                             Telefon-Echo: zwei Handys, deine Stimme läuft hinüber und kommt blasser zurück; mit "sub": "filter" hält eine Sperre das Echo auf
     {"type": "message", "kicker": "UNBEKANNT", "lines": ["In sieben Tagen", "beginnt es.", "Vertrau niemandem.", "!Öffne nicht die Tür."]}

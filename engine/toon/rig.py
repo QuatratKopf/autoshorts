@@ -127,6 +127,7 @@ class Look:
     fem: bool = False        # weibliches Gesicht: Wimpern, feinere Brauen, Lippenfarbe, eigener Pony (automatisch bei Frauen-Frisuren)
     male: bool = False       # ausdrücklich ein Mann (gender "m"): nie Wimpern/Lippen, Locken nur als kurzer Schopf (Video 190: „Max“ mit Lockenwolke sah aus wie eine Frau)
     outfit: str = ""         # "" Kapuzenpulli | period (Bürger um 1800: Rock mit Knöpfen bzw. langes Kleid mit Schürze) | king (Mantel mit Hermelin) | guard (Uniformrock mit weißen Gurten)
+                             # heatsuit (Hitzeschutzanzug: silberner Overall mit gelben Reflexstreifen, Stehkragen, dunkle Handschuhe und Stiefel – Ausbau 6.12.2026)
                              # exo | exo_off (Exoskelett über dem Pulli: Metallschienen an Armen und Beinen, Gelenkmotoren, Brustgurt mit Leuchtkern, Akku auf dem Rücken; _off = Akku leer, nichts leuchtet)
 
     @staticmethod
@@ -143,7 +144,7 @@ class Look:
                     fem=str(spec.get("gender") or "").lower() in ("w", "f", "female", "frau", "weiblich", "girl", "mädchen")
                     or (str(spec.get("hair") or "").lower() in FEM_HAIR and str(spec.get("gender") or "").lower() not in MALE_WORDS),
                     male=str(spec.get("gender") or "").lower() in MALE_WORDS,
-                    outfit=str(spec.get("outfit") or "").lower() if str(spec.get("outfit") or "").lower() in ("period", "king", "guard", "exo", "exo_off", "pilot") else "")
+                    outfit=str(spec.get("outfit") or "").lower() if str(spec.get("outfit") or "").lower() in ("period", "king", "guard", "exo", "exo_off", "pilot", "heatsuit") else "")
 
 
 @dataclass
@@ -275,6 +276,10 @@ def draw(look: Look, pose: Pose, facing=1, scale=1.0, ss=None):
     hair = hair_color(look)
     hair_d, hair_l = _dark(hair, 0.3), _light(hair, 0.22)
     sole = (244, 242, 236)
+    heat = look.outfit == "heatsuit" and not mask         # Hitzeschutzanzug: alles Silber, Hände in dunklen Handschuhen
+    glove, glove_d = (84, 88, 104), (62, 66, 82)
+    if heat:
+        shirt, shirt_d, shirt_l = (204, 210, 220), (150, 158, 176), (238, 242, 248)
 
     exo = look.outfit if (look.outfit in ("exo", "exo_off") and look.skin != SKINS["schwarz"]) else ""
     metal, metal_d = (186, 196, 210), (118, 128, 148)
@@ -327,6 +332,8 @@ def draw(look: Look, pose: Pose, facing=1, scale=1.0, ss=None):
         pants = (236, 230, 216) if outfit == "guard" else (30, 38, 74) if outfit == "pilot" else (104, 86, 70) if look.pants == (40, 40, 48) else look.pants
         if outfit == "pilot":                            # Pilotenuniform: schwarze Schuhe
             shoe_col, sole = (36, 36, 44), (20, 20, 26)
+        if heat:                                         # Hitzeschutzanzug: silberne Hose, dunkle Stiefel mit dicker Sohle
+            pants, shoe_col, sole = (188, 194, 206), (70, 74, 90), (38, 40, 50)
         pants_d = _dark(pants, 0.3)
     # Haar hinten (lang, Bob, Pferdeschwanz, Locken): VOR dem Körper gezeichnet, liegt also hinter Hals, Kapuze und Schultern
     if not mask and look.hat not in ("helmet", "army", "chef") and look.hair in ("long", "bob", "ponytail", "curly") and not (look.male and look.hair == "curly"):   # Mann mit Locken: kurzer Schopf, keine Wolke hinter dem Kopf
@@ -336,7 +343,7 @@ def draw(look: Look, pose: Pose, facing=1, scale=1.0, ss=None):
     # hinterer Arm, Beine
     sh_b = (shoulder[0] - 36 * k * f, shoulder[1] + 6 * k)      # hintere / vordere Schulter (leicht frontal gezeichnet)
     sh_f = (shoulder[0] + 36 * k * f, shoulder[1] + 6 * k)
-    limb(sh_b, pose.arm_l * f + lean, arm1, pose.fore_l * f, arm2, aw, shirt_d, hand=skin_d, cuff=(196, 158, 66) if outfit == "pilot" else _dark(shirt_d, 0.2), rail=-1)
+    limb(sh_b, pose.arm_l * f + lean, arm1, pose.fore_l * f, arm2, aw, shirt_d, hand=glove_d if heat else skin_d, cuff=(196, 158, 66) if outfit == "pilot" else (214, 168, 44) if heat else _dark(shirt_d, 0.2), rail=-1)
     hl = (hip[0] - 20 * k * f, hip[1] - 8 * k)
     hr_ = (hip[0] + 20 * k * f, hip[1] - 8 * k)
     if exo:                                               # Akku-Tornister auf dem Rücken: ragt hinter dem Rumpf hervor
@@ -352,7 +359,7 @@ def draw(look: Look, pose: Pose, facing=1, scale=1.0, ss=None):
     limb(hr_, pose.leg_r * f, leg1, -pose.knee_r * f, leg2, lw, pants, shoe=shoe_col, rail=1)
 
     long_robe = outfit == "king" or (outfit == "period" and look.fem)
-    if outfit:                                                                # langes Kleid / Königsmantel bis zu den Knöcheln bzw. Rockschöße – über den Beinen, unter dem Rumpf
+    if outfit and not heat:                                                   # langes Kleid / Königsmantel bis zu den Knöcheln bzw. Rockschöße – über den Beinen, unter dem Rumpf
         hem_y = hip[1] + ((leg1 + leg2) * pose.squash - 22 * k if long_robe else 62 * k)
         half_t, half_b = bw * 0.52, (78 * k if long_robe else bw * 0.66)
         hx = hip[0] + (foot_x - hip[0]) * 0.0
@@ -400,6 +407,17 @@ def draw(look: Look, pose: Pose, facing=1, scale=1.0, ss=None):
             d.rounded_rectangle((c_top[0] - 34 * k - o, c_top[1] - 14 * k - o, c_top[0] + 34 * k + o, c_top[1] + 12 * k + o), 10 * k, fill=INK)
             d.rounded_rectangle((c_top[0] - 34 * k, c_top[1] - 14 * k, c_top[0] + 34 * k, c_top[1] + 12 * k), 9 * k, fill=(190, 52, 52))
             d.ellipse((c_mid[0] - 9 * k + fx_, c_mid[1] + 8 * k, c_mid[0] + 9 * k + fx_, c_mid[1] + 26 * k), fill=gold, outline=INK, width=max(2, int(o * 0.5)))
+        elif heat:                                                            # Hitzeschutzanzug (Ausbau 6.12.2026): Stehkragen, Reißverschluss, zwei gelbe Reflexstreifen quer über Brust und Bauch
+            stripe, stripe_d = (250, 204, 64), (214, 168, 44)
+            for cq, hw in ((c_mid, bw * 0.47), (c_low, bw * 0.47)):
+                yy = cq[1] + (2 * k if cq is c_mid else -6 * k)
+                d.rectangle((cq[0] - hw - 1, yy - 11 * k - o * 0.5, cq[0] + hw + 1, yy + 11 * k + o * 0.5), fill=INK)
+                d.rectangle((cq[0] - hw, yy - 11 * k, cq[0] + hw, yy + 11 * k), fill=stripe_d)
+                d.rectangle((cq[0] - hw + (0 if f < 0 else 16 * k), yy - 11 * k, cq[0] + hw - (16 * k if f < 0 else 0), yy + 5 * k), fill=stripe)
+            d.line((c_top[0] + fx_, c_top[1] + 4 * k, c_low[0] + fx_, c_low[1] + 14 * k), fill=(110, 118, 138), width=max(2, int(5 * k)))
+            d.rounded_rectangle((c_top[0] - 40 * k - o, c_top[1] - 20 * k - o, c_top[0] + 40 * k + o, c_top[1] + 14 * k + o), 12 * k, fill=INK)
+            d.rounded_rectangle((c_top[0] - 40 * k, c_top[1] - 20 * k, c_top[0] + 40 * k, c_top[1] + 14 * k), 11 * k, fill=shirt_d)
+            d.rounded_rectangle((c_top[0] - 40 * k + (10 * k if f > 0 else 0), c_top[1] - 20 * k, c_top[0] + 40 * k - (0 if f > 0 else 10 * k), c_top[1] + 6 * k), 11 * k, fill=shirt_l)
         elif outfit == "pilot":                                               # Pilotenuniform (Prüfung 30.11.2026, Video 257): weißes Hemd im Ausschnitt, dunkle Krawatte, Goldknöpfe, Streifen auf den Schultern – kein Abzeichen
             d.polygon([(c_top[0] - 32 * k + fx_, c_top[1] - 10 * k), (c_top[0] + 32 * k + fx_, c_top[1] - 10 * k), (c_top[0] + fx_, c_top[1] + 58 * k)],
                       fill=(250, 250, 252), outline=INK, width=max(2, int(o * 0.6)))
@@ -692,7 +710,7 @@ def draw(look: Look, pose: Pose, facing=1, scale=1.0, ss=None):
             d.ellipse((hcx + gx * u - 7 * u, y0 - 18 * u, hcx + gx * u + 7 * u, y0 - 4 * u), fill=gc)
 
     # vorderer Arm
-    hp = limb(sh_f, pose.arm_r * f + lean, arm1, pose.fore_r * f, arm2, aw, shirt, hand=skin, cuff=(232, 190, 84) if outfit == "pilot" else shirt_d, rail=1)
+    hp = limb(sh_f, pose.arm_r * f + lean, arm1, pose.fore_r * f, arm2, aw, shirt, hand=glove if heat else skin, cuff=(232, 190, 84) if outfit == "pilot" else (250, 204, 64) if heat else shirt_d, rail=1)
     if exo:
         motor(sh_f, 16 * k)
     pose.extra["hand"] = (hp[0] / SS, hp[1] / SS)          # Handpunkt im fertigen Bild (für Gegenstände in der Hand)

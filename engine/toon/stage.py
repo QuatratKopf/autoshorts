@@ -19,6 +19,7 @@ POS = {"left": 250, "center": 540, "right": 830, "offleft": -260, "offright": 13
        "links": 250, "mitte": 540, "rechts": 830}
 CALL_ARM = (106, 70)    # Oberarm/Unterarm für „Handy am Ohr“
 TALL_OV = ("phone", "checklist", "note")
+SHAFTS = ("earthtunnel", "earthmantle", "earthcore")      # Schacht quer durch die Erde: kein Boden, wer dort ist, fällt oder schwebt (Ausbau 6.12.2026)
 NO_FURNITURE = ("restaurant", "diningroom", "bathroom", "hallway", "supermarket", "supermarket_empty", "station", "transit", "basement", "attic", "hospital", "serverroom", "chapel", "tattoostudio", "nailstudio", "barbershop", "hairsalon", "controlroom", "throneroom", "royalmuseum", "cockpit")
 MAIN_IDS = ("du", "ich", "held", "hero", "main", "erzähler", "narrator", "a0")
 ROLE_MALE_RE = r"(?:^|_)(?:mann|herr|opa|kerl|typ|junge|vater|papa|onkel|bruder|sohn|sitznachbar|nachbar|busfahrer|fahrer|kontrolleur|schaffner|rentner)(?:$|_|\d)|mann$"
@@ -220,7 +221,7 @@ def sanitize(sc):
                 c["_jog"] = True                           # Dauerlauf, von der Regie gesetzt (stage._jogging)
             if isinstance(a.get("_incar"), (int, float)) and not isinstance(a.get("_incar"), bool):
                 c["_incar"] = float(a["_incar"])           # sitzt im Fahrschulwagen (Abstand zur Wagenmitte), von der Regie gesetzt (stage._job_story)
-            if a.get("_outfit") in ("modern", "period", "king", "guard", "exo", "exo_off", "pilot"):
+            if a.get("_outfit") in ("modern", "period", "king", "guard", "exo", "exo_off", "pilot", "heatsuit"):
                 c["_outfit"] = a["_outfit"]                # Kleidung der Zeit, von der Regie gesetzt (stage._past_story); exo = Exoskelett (stage._exo_story)
             if a.get("_lift") == "barbell":
                 c["_lift"] = "barbell"                     # stemmt eine Langhantel über den Kopf, von der Regie gesetzt (stage._exo_story)
@@ -269,6 +270,7 @@ def _prepare(scene, cast):
     place = places.resolve(backdrop(scene))
     _PROP_MIN[0] = 300 if scene.get("_near") else MIN_PROP_PX
     extras.CLOCK_AT[0] = clock_time(scene.get("text"))
+    extras.SHAFT[0] = str(scene.get("_shaft") or "")      # Tunnel durch die Erde: wie die Wand vorbeirast (stage._earth_story)
     extras.DOOR_OPEN[0] = bool(scene.get("_door_open"))
     MOURN[0] = bool(scene.get("_mourn"))                  # Beerdigung: Trauergäste und Verwandte tragen Schwarz (stage._funeral_story)
     ERA[0] = bool(scene.get("_era"))                      # Geschichte spielt um 1800 oder früher: Passanten tragen die Kleidung der Zeit (stage._past_story)
@@ -331,6 +333,8 @@ def _prepare(scene, cast):
             spec = dict(spec, outfit="pilot", hat="pilot", shirt="marine", hat_color="marine", hair="" if str(spec.get("gender") or "").lower() in rig.MALE_WORDS else spec.get("hair") or "")
         if fit_a in ("exo", "exo_off") and not kind:         # Exoskelett über der Alltagskleidung (stage._exo_story)
             spec = dict(spec, outfit=fit_a)
+        if fit_a == "heatsuit" and not kind:                 # Hitzeschutzanzug mit Helm (stage._earth_story, „Schutzkleidung“)
+            spec = dict(spec, outfit="heatsuit", hat="helmet")
         if not kind and not spec and aid.lower() not in MAIN_IDS:   # „vogel“ im Bildplan, in der Besetzung heißt er „truthahn“ (kind bird): das Tier, kein Mensch im Pulli (Video 148)
             kind = next((k for pat, k in TOPIC_CREATURES if k not in ("agent", "virus", "cell") and re.search(pat, aid.lower())), "")
             if not kind:
@@ -1109,7 +1113,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 x, gy = 300, places.GROUND - 108             # Kopf auf dem Kissen, Körper auf der Matratze (nicht darüber)
             elif pose.lying:                                   # sonst liegt sie auf dem Boden auf, nicht darüber
                 fy -= 62 * scale
-            if not (pose.lying and in_bed and not close and action == "sleep"):   # im Bett kein Bodenschatten (er lag als Fleck auf der Decke)
+            if not (pose.lying and in_bed and not close and action == "sleep") and place not in SHAFTS:   # im Bett kein Bodenschatten (er lag als Fleck auf der Decke); im Schacht durch die Erde gibt es keinen Boden
                 _shadow(frame, int(x), gy, int(72 * scale * (1 - min(0.5, max(0, pose.lift + a_lift) / 400))))
             gy0, gy = gy, gy - int(a_lift)
             if a.get("iced"):                                 # Eisblock: massiv hinter der Figur, die Figur blass-blau, darüber die halb durchsichtige Eisschicht
@@ -2951,6 +2955,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
     _mammoth_story(scenes, topic, main_id)
     _hyena_story(scenes, topic, main_id)
     _ice_human(scenes, topic, main_id)
+    _earth_story(scenes, topic, main_id)
     for sc in scenes:                                     # „kaum breiter als dein eigener Daumen“: die Figur hält den Daumen hoch, statt ins Leere zu zeigen (Prüfung 5.12.2026, Video 299)
         if isinstance(sc, dict) and _re0.search(r"\b(?:dein|mein|ein|der|den|einen|deinen|meinen)\w* (?:\w+ )?daumen\b", str(sc.get("text") or "").lower()):
             hum_d = [a_ for a_ in (sc.get("actors") or []) if isinstance(a_, dict) and not a_.get("kind")]
@@ -6119,6 +6124,152 @@ def _ice_human(scenes, topic="", main_id="du"):
     return scenes
 
 
+# Tunnel quer durch die Erde (Ausbau 6.12.2026, Plan „Erde durchbohren: Was passiert, wenn du durch die Erde fällst?“): Der Plan spielte 13 von 19 Sätzen in der
+# Tropfsteinhöhle – die Figur stand am Boden zwischen Kristallen, während der Sprecher vom freien Fall, vom Vakuum, vom Erdmittelpunkt und vom Pendeln sprach;
+# zu „schwerelos“ trieben Stuhl und Kaffeetasse durch die Höhle, die Schaubilder mit ungesagten Zahlen fielen weg, „Schutzkleidung“ war ein Kapuzenpulli.
+EARTH_HOLE_RE = (r"(?:loch|tunnel|schacht|röhre)\b[^.!?]{0,40}\bdurch die (?:ganze |gesamte )?erde|durch die (?:ganze |gesamte )?erde (?:\w+ ){0,3}(?:f[aä]ll|gr[aä]b|bohr|spring|stürz|reis)|"
+                 r"erde durchbohr|quer durch die erde|durch den erdkern (?:\w+ ){0,3}(?:f[aä]ll|gr[aä]b|bohr|spring)|zum (?:erdmittelpunkt|mittelpunkt der erde) (?:\w+ ){0,3}(?:f[aä]ll|gr[aä]b|bohr|spring)")
+EH_UNDER = ("cave", "basement", "space", "plain", "worldmap") + SHAFTS       # dort meint das Drehbuch „unter der Erde“ – Landschaften an der Oberfläche bleiben
+EH_IN_RE = r"spring\w*\b[^.!?]{0,30}\b(?:hinein|rein|ins loch|in das loch|in den tunnel)|hineinspring|(?:unten|drüben) (?:\w+ ){0,2}heraus|freie[rnm]? fall|\bfällst\b|\bstürzt\b|rast du"
+EH_PUMP_RE = (r"(?<!ohne )(?<!keine )\bevakuier|luft (?:\w+ ){0,5}(?:absaug|abgesaugt|abpump|abgepumpt|heraus(?:ge)?pump|heraus(?:ge)?saug)|luftleer (?:\w+ ){0,2}(?:pump|mach|gepumpt)|"
+              r"vakuumpumpe|vakuum (?:\w+ ){0,3}(?:erzeug|herstell|schaff)")
+EH_VAC_RE = r"\bim vakuum|vakuum-?(?:tunnel|röhre|schacht)|luftleer|ohne luft\b"
+EH_MANTLE_RE = r"erdmantel|gesteinsschicht|glühend|magma|\blava|flüssige[sn]? gestein"
+EH_CORE_RE = r"erdmittelpunkt|mittelpunkt der erde|zentrum der erde|erdkern|inneren? kern|\bim kern\b"
+EH_UP_RE = r"nach oben|aufwärts|hinauf|wieder hoch|empor"
+EH_AIR_RE = r"luft\w*\b[^.!?]{0,40}(?:brems|dichter|widerstand)|brems\w*\b[^.!?]{0,30}\bluft|luftwiderstand|luftreibung"
+EH_STILL_RE = r"schwerelos|wiegst (?:\w+ ){0,5}nichts|stillstand|\bschwebst|gewichtslos|steckst (?:\w+ ){0,3}fest|sitzt (?:\w+ ){0,3}fest"
+EH_SWING_RE = r"hin und her|pendel|immer wieder (?:hin|zurück|durch)|endlos\w* (?:\w+ ){0,3}(?:f[aä]ll|schwing)|wie ein jo-?jo"
+EH_BRAKE_RE = r"(?:gravitation|schwerkraft|erdanziehung|anziehungskraft)\b[^.!?]{0,40}brems|andere[nr]? seite (?:\w+ ){0,4}(?:brems|langsamer)|wirst (?:\w+ ){0,4}langsamer"
+EH_ARRIVE_RE = r"erreich\w*\b[^.!?]{0,60}(?:erdmittelpunkt|mittelpunkt der erde|erdkern|zentrum)|(?:erdmittelpunkt|mittelpunkt der erde|erdkern)\b[^.!?]{0,30}(?:erreich|angekommen|ankomm)"
+EH_SUIT_RE = r"schutzkleidung|schutzanzug|hitzeschutz|hitzeanzug|schutzausrüstung"
+EH_CRASH_RE = r"(?:gegen|an) die (?:wand|wände|tunnelwand|tunnelwände)|\bkrach|\bprall"
+
+
+def earth_story(scenes, topic=""):
+    low_t = str(topic or "").lower()
+    texts = [str(sc.get("text") or "").lower() for sc in scenes if isinstance(sc, dict)]
+    return bool(re.search(EARTH_HOLE_RE, low_t)) or sum(1 for x in texts if re.search(EARTH_HOLE_RE, x)) >= 2
+
+
+def _shaft_sense(scenes):
+    """Jedes Video: In den Schacht-Orten (earthtunnel, earthmantle, earthcore) gibt es keinen Boden – Menschen schweben dort, niemand läuft herein,
+    und es steht kein Ding am „Boden“ (außer in der Hand)."""
+    for sc in scenes:
+        if not isinstance(sc, dict) or isinstance(backdrop(sc), dict) or places.resolve(backdrop(sc)) not in SHAFTS or str(sc.get("shot") or "") in ("graphic", "insert", "mirror"):
+            continue
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        for a in acts:
+            a.pop("to", None)
+            if str(a.get("pos") or "") in ("offleft", "offright"):
+                a["pos"] = "center"
+            if str(a.get("action") or "").lower() in ("walk", "run", "sit", "sleep", "fall", "jump", "dance", "lie"):
+                a["action"] = "float"
+        sc["crowd"], sc["weather"] = "", ""
+        sc["props"] = [q for q in (sc.get("props") or []) if not extras.prop_fit(_pkey(q))]       # Stuhl, Kiste, Tacho: nichts steht im freien Fall
+        if str(sc.get("shot") or "") == "close" and len(acts) == 1 and not sc.get("props"):
+            sc["float"], sc["aloft"] = "", False              # Nahaufnahme: Kopf und Schultern, die Wand rast dahinter vorbei
+        else:
+            sc["float"], sc["aloft"] = "float", True
+            if str(sc.get("shot") or "") in ("close", "event"):
+                sc["shot"] = ""
+        if str(sc.get("mood") or "").lower() in ("tense", "scary", "sad", "dark"):
+            sc["mood"] = ""                                   # kein Halbdunkel mit Lichtkegel: die Glut der Tiefe ist das Licht
+        sc["time"] = "day"
+        sc["_no_cut"], sc["_no_insert"] = True, True
+    return scenes
+
+
+def _earth_story(scenes, topic="", main_id="du"):
+    if not earth_story(scenes, topic):
+        return _shaft_sense(scenes)
+    inside, vac, used, prev_g, run = False, False, set(), False, []
+    surf = next((dict(backdrop(sc)) for sc in scenes if isinstance(sc, dict) and isinstance(backdrop(sc), dict)), None) or {"sky": "day", "ground": "grass", "elements": ["hills"]}
+
+    def earth_g(sc, sub, **kw):
+        ov = sc.get("overlay") if isinstance(sc.get("overlay"), dict) else {}
+        txt = str(ov.get("text") or "").strip() if str(ov.get("type") or "") in ("card", "tag") else ""
+        sc.update(shot="graphic", graphic=graphics.clean({"type": "earth", "sub": sub, **({"text": txt} if txt else {}), **kw}), overlay=None, actors=[], props=[], crowd="", weather="", float="", aloft=False)
+        used.add(sub)
+    for i, sc in enumerate(scenes):
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        see = str(sc.get("see") or "").lower()
+        shot = str(sc.get("shot") or "")
+        bd = backdrop(sc)
+        under = not isinstance(bd, dict) and places.resolve(bd) in EH_UNDER
+        g = graphics.clean(sc.get("graphic")) if shot == "graphic" else None
+        was_g, prev_g = prev_g, False
+        if re.search(EH_IN_RE, low) and i > 0:
+            inside = True
+        if g and str(g.get("type") or "") == "earth":
+            prev_g = True
+            continue
+        if g and str(g.get("type") or "") in ("number", "calendar") and re.search(EH_CORE_RE + "|" + EH_MANTLE_RE, low) and not was_g:
+            # „Im inneren Kern … sechstausend Grad“ als nackte Zahl vor Sternenhimmel: der Schnitt durch die Erde zeigt, wo das ist – die Zahl steht darunter
+            core_g = bool(re.search(EH_CORE_RE, low))
+            sc["graphic"] = graphics.clean({"type": "earth", "sub": "core" if core_g else "mantle", "text": (str(g.get("value") or "") + " " + str(g.get("label") or "")).strip()})
+            prev_g = True
+            continue
+        if g:
+            prev_g = True
+            continue
+        if shot in ("insert", "mirror") and not under:
+            continue
+        me = next((dict(a) for a in (sc.get("actors") or []) if isinstance(a, dict) and not a.get("kind")), None) or {"id": main_id, "emotion": "shocked", "emote": "", "speaks": False}
+        me.pop("to", None)
+        me.update(hold="", say="")
+        if re.search(EH_PUMP_RE, low) and not denied(EH_PUMP_RE, low):           # „… wenn wir das gesamte Loch vorher evakuieren?“: oben am Loch saugt die Vakuumpumpe die Luft heraus
+            me.update(pos=930, facing="left", action="point", emotion="happy" if str(me.get("emotion") or "") in ("", "happy") else me.get("emotion"), emote="")
+            sc.update(place="", backdrop=dict(surf), actors=[me], props=[{"type": "erdloch", "pos": 250}, {"type": "airpump", "pos": 600}], shot="", graphic=None, crowd="", weather="",
+                      float="", aloft=False, time="day", mood="", _no_cut=True, _no_insert=True, _no_punch=True, cam_move="pull", _cam_flat=True)
+            vac, inside = True, False
+            continue
+        if re.search(EH_VAC_RE, low) and not denied(EH_VAC_RE, low):
+            vac = True
+        empty = not [q for q in (sc.get("props") or []) if _pkey(q).replace("lib_", "") in ("erdloch", "airpump")]
+        if not was_g and empty and shot != "close":                              # Sätze, deren Schaubild wegfiel (ungesagte Zahlen): der Schnitt durch die Erde erklärt sie
+            if re.search(EH_SWING_RE, low) and "swing" not in used:
+                earth_g(sc, "swing")
+                prev_g = True
+                continue
+            if re.search(EH_BRAKE_RE, low) and "fall" not in used:
+                earth_g(sc, "fall")
+                prev_g = True
+                continue
+            if re.search(EH_ARRIVE_RE, low) and "center" not in used:
+                earth_g(sc, "center")
+                prev_g = True
+                continue
+            if i in (1, 2) and not inside and "tunnel" not in used and not sc.get("props") and not isinstance(sc.get("overlay"), dict) and re.search(r"physik|gedankenspiel|gedankenexperiment|theor|rechn", low):
+                earth_g(sc, "tunnel")
+                prev_g = True
+                continue
+        deep = re.search(EH_MANTLE_RE + "|" + EH_CORE_RE, low)
+        if not under and not (inside and not isinstance(bd, dict)) and not deep:
+            continue                                                             # an der Oberfläche (Wiese mit Loch, Strand am Ziel) bleibt das Drehbuch
+        if not inside and (re.search(r"\bbohr", low) or (not deep and not re.search(r"schwerelos|tunnel|schacht|röhre", low))):
+            continue                                                             # vor dem Sprung: „dein Bohrer scheitert“ spielt, wo das Drehbuch es will
+        place = "earthcore" if re.search(EH_CORE_RE + "|schwerelos|wiegst", low) else "earthmantle" if re.search(EH_MANTLE_RE + r"|heiß|hitze|\bgrad\b", low) else "earthtunnel"
+        if place == "earthtunnel" and run[-2:] == ["earthtunnel", "earthtunnel"]:
+            place = "earthmantle"                                                # nie dreimal dieselbe Wand: tiefer unten glüht das Gestein
+        run.append(place)
+        mode = "up" if re.search(EH_UP_RE, low) else "still" if re.search(EH_STILL_RE, low) else "air" if re.search(EH_AIR_RE, low) \
+            else "fast" if vac and inside else "fall" if inside else "still"
+        close = shot == "close" and not isinstance(sc.get("overlay"), dict)
+        emo = str(me.get("emotion") or "")
+        me.update(action="float", pos="center", emotion="happy" if mode == "still" and place == "earthcore" and emo in ("", "happy") else emo or "shocked")
+        if re.search(EH_SUIT_RE, low + " " + see) or any(re.search(EH_SUIT_RE, _pkey(q)) for q in sc.get("props") or []):
+            me.update(_outfit="heatsuit", emote="sweat", emotion="worried")      # „schwitzt in einer Schutzkleidung“: silberner Hitzeschutzanzug statt Kapuzenpulli
+        if re.search(EH_CRASH_RE, low):
+            me.update(pos=330 if len(run) % 2 else 750, emotion="scared", emote="!")   # kracht gegen die Wand: dicht an der Schachtwand
+            close = False
+        sc.update(place=place, backdrop=None, actors=[me], props=[], crowd="", weather="", mood="", time="day", graphic=None, shot="close" if close else "",
+                  float="" if close else "float", aloft=not close, _shaft=mode, _no_cut=True, _no_insert=True, _no_punch=True)
+    return _shaft_sense(scenes)
+
+
 def _mammoth_story(scenes, topic="", main_id="du"):
     if not mammoth_story(scenes, topic):
         return scenes
@@ -9047,6 +9198,7 @@ def backdrop(scene):
 # Wörter im Sprechertext → passender Hintergrund (greift nur, wenn das Drehbuch einen unpassenden Allerwelts-Ort nennt)
 HARBOR_RE = r"\bhafen(?!t)|\bhäfen|hafenbecken|hafenstadt|containerterminal|containerhafen|\bkai\b|kaimauer|\bwerft"    # „Hafen“, nicht „haften“
 HINTS = [
+    (r"\bim erdmantel|\bdurch den erdmantel|\bin den erdmantel", "earthmantle"), (r"\bim erdmittelpunkt|\bam erdmittelpunkt|im mittelpunkt der erde|im zentrum der erde|\bim erdkern", "earthcore"),   # Ausbau 6.12.2026: Schacht durch die Erde
     (r"kontrollraum|kontrollräum|kontrollzentr|leitwarte|leitstand|leitstelle|bodenstation|flugleitung|missionskontrolle|mission control|bodenkontrolle", "controlroom"),
     (r"rechenzentr|serverfarm|serverraum|serverräume|\bserver\b|\bservern\b|rechenleistung|rechenpower|ki-modell|supercomputer|datenzentr|des (gesamten |ganzen )?internets|datenström", "serverroom"),
     (r"konzern|firmenzentrale|hauptsitz|hauptquartier|firmensitz|tech-gigant|tech-riese|techriese|wolkenkratzer|weltfirma|weltmarktführer|milliardenfirma|billionenfirma", "headquarters"),
@@ -9260,7 +9412,8 @@ OUTDOOR_THINGS = ("drone", "cctv", "fire", "smoke", "volcano", "meteor", "tornad
                   "pile", "sandpile", "trash", "barrel", "generator")
 DULL = ("table", "shelf", "streetlamp", "rock", "box")          # allein als Großaufnahme langweilig
 INDOOR_THINGS = ("faucet", "glass", "candle", "cans", "clock", "door", "fridge", "tv", "computer", "shelf", "cart", "table", "money", "aquarium")
-TEXT_PROPS = [(r"halteknopf|halteknöpfe|haltetaste|haltewunsch|stopp?[- ]?(?:knopf|taste)|busknopf|haltestange", "stopbutton"),   # Ausbau 4.12.2026: Haltestange mit Halteknopf
+TEXT_PROPS = [(r"vakuumpumpe|saugpumpe|luft (?:\w+ ){0,3}(?:abgesaugt|absaug|abgepumpt|abpump|herausgepumpt|herauspump)", "airpump"),   # Ausbau 6.12.2026: Vakuumpumpe (ein bloßes „Vakuum“ zeigt nichts – das ist ein Zustand, kein Ding)
+              (r"halteknopf|halteknöpfe|haltetaste|haltewunsch|stopp?[- ]?(?:knopf|taste)|busknopf|haltestange", "stopbutton"),   # Ausbau 4.12.2026: Haltestange mit Halteknopf
               (r"friseurschere|haarschere|\bscheren?\b(?! (?:zwischen|geht|öffnet|klafft|von))|haarschnitt|haare (?:\w+ ){0,3}schneiden", "scissors"), (r"haarschneider|haarschneidemaschine|barttrimmer|bartschneider|maschinenschnitt", "clippers"),   # Ausbau 28.11.2026: Friseur-Werkzeug
               (r"rasiermesser|rasierpinsel|bartpflege|nassrasur|bartrasur", "razor"), (r"\bföhn|\bfön\b|haartrockner", "hairdryer"),
               (r"\bmini-?maps?\b|\bmini-?karten?\b|\bmini-?radar\b", "minimap"),       # Ausbau 25.11.2026: Mini-Karte und Karten-Markierungen schweben frei im Bild
