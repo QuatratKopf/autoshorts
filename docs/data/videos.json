@@ -12333,7 +12333,7 @@
   "id": 307,
   "category": "whatif",
   "topic": "Was wäre, wenn du versuchst, ein Loch quer durch die Erde zu graben?",
-  "status": "rendered",
+  "status": "discarded",
   "created": 1796555072.4272087,
   "title": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
   "description": "Was passiert, wenn du in ein Loch quer durch die Erde springst?\nMit Luft im Tunnel kommst du nicht weit. Im luftleeren Schacht dauert die Reise rund zweiundvierzig Minuten.\nEin Gedankenspiel der Physik, gerechnet für eine gleichmäßig dichte Erde.",
@@ -12367,6 +12367,7 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "error": "Bei der Prüfung verworfen: Stempel SCHUTZSCHILD winzig, lächelnde Figur zum Schlusssatz"
  }
 ]
