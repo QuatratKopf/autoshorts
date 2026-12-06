@@ -1,1003 +1,4 @@
 {
- "2026-12-05 21:00": {
-  "category": "vergleich",
-  "topic": "Foodtruck gegen Imbissbude – Wer verdient wirklich mehr?",
-  "trend": null,
-  "script": {
-   "title": "Foodtruck gegen Imbissbude: Wer verdient mehr?",
-   "description": "Foodtruck oder Imbissbude – wer hat am Monatsende mehr in der Kasse?\nBeispielrechnung mit angenommenen Zahlen. Einsatztage laut einer Umfrage unter Foodtruck-Betreibern.\nWelchen Laden würdest du aufmachen?",
-   "hashtags": [
-    "#shorts",
-    "#foodtruck",
-    "#imbiss",
-    "#currywurst",
-    "#burger",
-    "#vergleich",
-    "#geld",
-    "#wissen"
-   ],
-   "tags": [
-    "foodtruck gewinn",
-    "imbissbude umsatz",
-    "wer verdient mehr",
-    "foodtruck gegen imbiss",
-    "beispielrechnung",
-    "gastronomie"
-   ],
-   "thumbnail": {
-    "image": "A food truck owner and a snack bar owner side by side",
-    "text": "WER VERDIENT MEHR?"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "tom": {
-     "shirt": "schwarz",
-     "hat": "cap",
-     "hair": "",
-     "glasses": false,
-     "skin": "hell",
-     "gender": "m",
-     "hair_color": "dunkelbraun"
-    },
-    "lisa": {
-     "shirt": "rot",
-     "hat": "",
-     "hair": "ponytail",
-     "glasses": false,
-     "skin": "hell",
-     "gender": "w",
-     "hair_color": "blond"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Tom vor dem Foodtruck, Lisa vor der Imbissbude",
-     "text": "Foodtruck oder Imbissbude: Wer hat am Monatsende wirklich mehr Geld in der Kasse?",
-     "image": "",
-     "who": [
-      "tom",
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Foodtruck",
-      "Imbissbude"
-     ],
-     "overlay": {
-      "type": "versus",
-      "left": "FOODTRUCK",
-      "right": "IMBISS",
-      "kicker": "DUELL"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": false,
-       "hold": ""
-      },
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "foodtruck",
-      "pommesbude"
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Beide stellen sich vor",
-     "text": "Rechnen wir ein Beispiel mit angenommenen Zahlen: Foodtruck-Chef Tom gegen Imbiss-Besitzerin Lisa.",
-     "image": "",
-     "who": [
-      "tom",
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Beispiel"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "BEISPIELRECHNUNG"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": false,
-       "hold": ""
-      },
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "foodtruck",
-      "pommesbude"
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Burger groß im Bild",
-     "text": "Tom verkauft seinen Burger für zwölf Euro.",
-     "image": "",
-     "who": [
-      "tom"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "zwölf Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "12 EURO / BURGER"
-     },
-     "shot": "insert",
-     "actors": [],
-     "props": [
-      "burger"
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Schlange vor Toms Foodtruck",
-     "text": "An einem Festivaltag gehen bei ihm hundert Burger über die Theke.",
-     "image": "",
-     "who": [
-      "tom"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "hundert Burger"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "BURGER / TAG",
-      "value": 100,
-      "unit": ""
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "foodtruck"
-     ],
-     "crowd": "queue",
-     "mood": "happy",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Tom freut sich über die Tageskasse",
-     "text": "Das sind eintausendzweihundert Euro Umsatz an nur einem Tag.",
-     "image": "",
-     "who": [
-      "tom"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "eintausendzweihundert Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "UMSATZ / TAG",
-      "value": 1200,
-      "unit": "EURO"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "foodtruck",
-      "money"
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Currywurst mit Pommes groß im Bild",
-     "text": "Lisa nimmt für ihre Currywurst mit Pommes nur sechs Euro.",
-     "image": "",
-     "who": [
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "sechs Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "6 EURO / PORTION"
-     },
-     "shot": "insert",
-     "actors": [],
-     "props": [
-      "currywurst"
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Stammkunden stehen an Lisas Bude an",
-     "text": "Dafür kommen ihre Stammkunden jeden Tag: Sie verkauft hundertzwanzig Portionen.",
-     "image": "",
-     "who": [
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "hundertzwanzig Portionen"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "PORTIONEN / TAG",
-      "value": 120,
-      "unit": ""
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "pommesbude"
-     ],
-     "crowd": "queue",
-     "mood": "happy",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Lisa schaut auf ihre kleinere Tageskasse",
-     "text": "Das macht siebenhundertzwanzig Euro Umsatz am Tag, also deutlich weniger.",
-     "image": "",
-     "who": [
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "siebenhundertzwanzig Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "UMSATZ / TAG",
-      "value": 720,
-      "unit": "EURO"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "pommesbude",
-      "money"
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Tom jubelt vor seinem Foodtruck",
-     "text": "Runde eins geht also klar an den Foodtruck.",
-     "image": "",
-     "who": [
-      "tom"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Foodtruck"
-     ],
-     "overlay": {
-      "type": "score",
-      "kicker": "RUNDE 1",
-      "left": "FOODTRUCK",
-      "right": "IMBISS",
-      "value": "1 : 0"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "dance",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "foodtruck"
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Tom steht ratlos vor dem geschlossenen Foodtruck",
-     "text": "Doch jetzt kommt der Haken: Tom steht nicht jeden Tag auf einem Fest.",
-     "image": "",
-     "who": [
-      "tom"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Haken"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DER HAKEN"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "foodtruck_closed"
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Kalender mit wenigen markierten Tagen",
-     "text": "In einer Umfrage unter Foodtruck-Betreibern kamen die meisten nur auf fünf bis fünfzehn Einsatztage im Monat.",
-     "image": "",
-     "who": [
-      "tom"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "fünf bis fünfzehn Einsatztage"
-     ],
-     "overlay": {
-      "type": "calendar",
-      "kicker": "IM MONAT",
-      "value": "5 BIS 15",
-      "label": "EINSATZTAGE"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "foodtruck_closed"
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Tom steht im Regen allein am offenen Foodtruck, kein Gast",
-     "text": "Feste gibt es vor allem am Wochenende, und bei Regen bleiben die Gäste weg.",
-     "image": "",
-     "who": [
-      "tom"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Regen"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "idle",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "foodtruck"
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "time": "day",
-     "weather": "rain",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Tom rechnet vor dem Foodtruck",
-     "text": "Rechnen wir mit zehn solchen Tagen, dann macht Tom zwölftausend Euro Umsatz im Monat.",
-     "image": "",
-     "who": [
-      "tom"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zwölftausend Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "UMSATZ / MONAT",
-      "value": 12000,
-      "unit": "EURO"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "foodtruck",
-      "money"
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Lisa bedient an ihrer Bude, Kunden stehen an",
-     "text": "Lisas Bude ist dagegen sechs Tage die Woche offen, also rund fünfundzwanzig Tage im Monat.",
-     "image": "",
-     "who": [
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "fünfundzwanzig Tage"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "OFFEN / MONAT",
-      "value": 25,
-      "unit": "TAGE"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "pommesbude"
-     ],
-     "crowd": "queue",
-     "mood": "happy",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Lisa freut sich neben einem Geldstapel",
-     "text": "So kommt sie auf achtzehntausend Euro Umsatz im Monat.",
-     "image": "",
-     "who": [
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "achtzehntausend Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "UMSATZ / MONAT",
-      "value": 18000,
-      "unit": "EURO"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "pommesbude",
-      "money"
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Beide schauen besorgt auf ihre Kosten",
-     "text": "Aber Umsatz ist kein Gewinn: Ware, Standgebühr, Miete, Strom und Sprit gehen noch ab.",
-     "image": "",
-     "who": [
-      "tom",
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "kein Gewinn"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "color": "red",
-      "text": "KEIN GEWINN"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "left",
-       "speaks": false,
-       "hold": ""
-      },
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "right",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "foodtruck",
-      "pommesbude"
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Beide nebeneinander, darüber der Gewinn im Monat",
-     "text": "Angenommen, beiden bleibt ein Viertel: Dann hat Tom dreitausend Euro Gewinn, Lisa viertausendfünfhundert.",
-     "image": "",
-     "who": [
-      "tom",
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dreitausend Euro",
-      "viertausendfünfhundert"
-     ],
-     "overlay": {
-      "type": "compare",
-      "kicker": "GEWINN IM MONAT",
-      "left": "TOM",
-      "right": "LISA",
-      "value": "3000 €",
-      "sub": "4500 €"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "left",
-       "speaks": false,
-       "hold": ""
-      },
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "foodtruck",
-      "pommesbude"
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Lisa hebt vor ihrer Imbissbude einen Pokal hoch",
-     "text": "Am Monatsende gewinnt also die Imbissbude.",
-     "image": "",
-     "who": [
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Imbissbude"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "color": "green",
-      "text": "GEWINNER"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": "pokal"
-      }
-     ],
-     "props": [
-      "pommesbude"
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Beide nebeneinander, darüber der Gewinn pro Einsatztag",
-     "text": "Aber pro Einsatztag verdient Tom dreihundert Euro, Lisa nur hundertachtzig.",
-     "image": "",
-     "who": [
-      "tom",
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dreihundert Euro",
-      "hundertachtzig"
-     ],
-     "overlay": {
-      "type": "compare",
-      "kicker": "GEWINN PRO EINSATZTAG",
-      "left": "TOM",
-      "right": "LISA",
-      "value": "300 €",
-      "sub": "180 €"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": false,
-       "hold": ""
-      },
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "right",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "foodtruck",
-      "pommesbude"
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Tom bringt Burger vom Foodtruck zu einer Feier",
-     "text": "Und an freien Tagen kann Tom Caterings annehmen, in der Umfrage das Geschäft mit den höchsten Gewinnen.",
-     "image": "",
-     "who": [
-      "tom"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Caterings"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "EXTRA: CATERING"
-     },
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false,
-       "hold": "burger"
-      }
-     ],
-     "props": [
-      "foodtruck"
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Tom und Lisa schauen fragend zum Publikum",
-     "text": "Mehr Geld am Monatsende oder mehr freie Tage: Welchen Laden würdest du aufmachen?",
-     "image": "",
-     "who": [
-      "tom",
-      "lisa"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Welchen Laden"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "actors": [
-      {
-       "id": "tom",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": false,
-       "hold": ""
-      },
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "props": [
-      "foodtruck",
-      "pommesbude"
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "time": "day",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ]
-  },
-  "provider": "pruefung",
-  "remake": false,
-  "needs": [],
-  "title": "Foodtruck gegen Imbissbude: Wer verdient mehr?",
-  "created": 1796484174.1479394
- },
  "2026-12-06 13:00": {
   "category": "whatif",
   "topic": "Was wäre, wenn du versuchst, ein Loch quer durch die Erde zu graben?",
@@ -3228,5 +2229,873 @@
   ],
   "title": "Diese unheimliche Nummer schickt dir einen Countdown",
   "created": 1796570677.0922112
+ },
+ "2026-12-07 13:00": {
+  "category": "fakten",
+  "topic": "Wie Frauen früher ihre Periode überlebt haben: 3 bizarre historische Fakten",
+  "trend": null,
+  "script": {
+   "title": "Perioden-Fakten: Wie Frauen früher blutige Tage überlebten",
+   "description": "3 bizarre Fakten: So heftig war die Periode in der Geschichte!\nVon echten Moos-Binden bis zu extremen Mythen der Antike.\nWürdest du lieber Moos oder Stoffreste als Binde nutzen?",
+   "hashtags": [
+    "#shorts",
+    "#geschichtsbeitrag",
+    "#frauenheilkunde",
+    "#wissen",
+    "#fakten",
+    "#mittelalter",
+    "#geschichte",
+    "#viral"
+   ],
+   "tags": [
+    "periode früher",
+    "geschichte der periode",
+    "frauen im mittelalter",
+    "bizarre fakten",
+    "historische fakten",
+    "frauenheilkunde",
+    "aufklärung",
+    "geschichte"
+   ],
+   "thumbnail": {
+    "image": "Close-up cartoon shot of a woman in medieval clothing looking shocked at a handful of green moss, highly dramatic lighting, simple strong composition.",
+    "text": "BIZARRE PERIODEN-FAKTEN",
+    "place": "oldtown",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "moos"
+    ],
+    "weather": ""
+   },
+   "wishes": [
+    "moos"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "lila",
+     "hat": "",
+     "hair": "ponytail",
+     "hair_color": "blond",
+     "gender": "w",
+     "skin": "weiß"
+    },
+    "roemer": {
+     "shirt": "rot",
+     "hat": "crown",
+     "hair": "short",
+     "hair_color": "schwarz",
+     "gender": "m",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein Mädchen steht in einer alten Stadt und schaut ungläubig in die Kamera.",
+     "text": "Drei bizarre Dinge, wie Frauen früher ihre Periode überlebten.",
+     "image": "A young woman in purple shirt stands in a medieval old town, looking directly into camera with wide eyes.",
+     "who": [
+      "du"
+     ],
+     "place": "altstadt",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "drei"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "3 BIZARRE FAKTEN"
+     },
+     "shot": "wide",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": [
+       "village"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "oldtown",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Mädchen zeigt im Wald erschrocken auf eine feuchte Moosfläche am Boden.",
+     "text": "Und Punkt drei zeigt, wie gefährlich falsche Mythen damals waren.",
+     "image": "The woman points down at a patch of green moss in a misty forest, looking concerned.",
+     "who": [
+      "du"
+     ],
+     "place": "wald",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "gefährlich"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "MYTHEN",
+      "color": "red"
+     },
+     "shot": "wide",
+     "backdrop": {
+      "sky": "day",
+      "ground": "soil",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "moos"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Mädchen hebt im Wald ein Stück grünes Moos in der Hand auf Augenhöhe.",
+     "text": "Nummer eins: Im Mittelalter nutzten viele Frauen feuchtes Waldmoos als Binde.",
+     "image": "Close-up of woman holding a chunk of green moss, evaluating it with a skeptical look.",
+     "who": [
+      "du"
+     ],
+     "place": "wald",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Waldmoos"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "FAKT 1"
+     },
+     "shot": "close",
+     "backdrop": {
+      "sky": "day",
+      "ground": "soil",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "moos"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "hold": "moos",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Mädchen hält das Moos fest umklammert und drückt es leicht zusammen.",
+     "text": "Das Moos saugte zwar Flüssigkeit auf, war aber extrem unhygienisch.",
+     "image": "The woman squeezes the moss slightly, looking disgusted by the moisture.",
+     "who": [
+      "du"
+     ],
+     "place": "wald",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "unhygienisch"
+     ],
+     "overlay": null,
+     "shot": "insert",
+     "backdrop": {
+      "sky": "day",
+      "ground": "soil",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "moos"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "hold": "moos",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein vergrößertes Moosbüschel steht groß im Mittelpunkt des Bildes.",
+     "text": "Bakterien und kleine Insekten führten deshalb oft zu schmerzhaften Entzündungen.",
+     "image": "Detailed close-up insert of a clump of green moss with a tiny beetle on it.",
+     "who": [],
+     "place": "wald",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Entzündungen"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "GEFAHR",
+      "text": "Bakterien im Moos"
+     },
+     "shot": "insert",
+     "backdrop": {
+      "sky": "day",
+      "ground": "soil",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "moos",
+      "insekt"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein großes rotes Notizblatt zeigt die Überschrift Vorläufer des Tampons.",
+     "text": "Aber gab es damals eigentlich schon so etwas wie echte Tampons?",
+     "image": "A question graphic with a big question mark appearing in bright yellow.",
+     "who": [],
+     "place": "altstadt",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Tampons"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "question",
+      "text": "TAMPONS FRÜHER?"
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": [
+       "village"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "oldtown",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Römer im Thronsaal zeigt stolz auf ein Holzstäbchen mit aufgewickelter Wolle.",
+     "text": "Nummer zwei: Ja, die alten Römer wickelten bereits weiche Wolle um Holzstäbchen.",
+     "image": "A Roman man in red toga stands in a throne room, holding a small wooden stick wrapped in wool.",
+     "who": [
+      "roemer"
+     ],
+     "place": "altstadt",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Wolle"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "FAKT 2"
+     },
+     "shot": "wide",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": [
+       "village"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "roemer",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "oldtown",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Mädchen schaut schockiert auf die Erfindung des Römers.",
+     "text": "Im alten Ägypten nutzten Frauen dafür sogar weichklopftes Papier aus Papyrus.",
+     "image": "The young woman stands in a museum-like room, holding a sheet of papyrus with a puzzled look.",
+     "who": [
+      "du"
+     ],
+     "place": "museum",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Papyrus"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ÄGYPTEN: PAPYRUS"
+     },
+     "shot": "wide",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "royalmuseum",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Mädchen wischt sich erleichtert den Schweiß von der Stirn.",
+     "text": "Das klingt schon cleverer, also eigentlich eine ziemlich moderne Lösung.",
+     "image": "The woman smiles slightly and wipes her forehead in relief.",
+     "who": [
+      "du"
+     ],
+     "place": "museum",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "cleverer"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "royalmuseum",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein altes Buch über Medizin liegt geöffnet auf einem Holztisch.",
+     "text": "Du denkst, Medizin war damals rein praktisch? Falsch, hier kommt der Aberglaube.",
+     "image": "An ancient open book with weird drawings lies on a dark wooden table.",
+     "who": [],
+     "place": "museum",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Aberglaube"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FALSCH",
+      "color": "red"
+     },
+     "shot": "insert",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "lehrbuch"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "royalmuseum",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Mädchen hält sich erschrocken beide Hände vor den Mund.",
+     "text": "Nummer drei: Antike Gelehrte glaubten ernsthaft, Periodenblut könne Ernten vernichten.",
+     "image": "The woman looks shocked with her hands over her mouth in front of an empty farm field.",
+     "who": [
+      "du"
+     ],
+     "place": "altstadt",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Ernten vernichten"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "FAKT 3"
+     },
+     "shot": "wide",
+     "backdrop": {
+      "sky": "day",
+      "ground": "soil",
+      "elements": [
+       "farm",
+       "fields"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "oldtown",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Feld mit vertrockneten, verkümmerten Pflanzen im trüben Dunst.",
+     "text": "Der römische Forscher Plinius behauptete sogar, dass dadurch stürmisches Wetter entsteht.",
+     "image": "A dark stormy landscape with dead crops and dark clouds in the sky.",
+     "who": [],
+     "place": "oldtown",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "stürmisches Wetter"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "MYTHOS: STURM"
+     },
+     "shot": "event",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "dry",
+      "elements": [
+       "fields"
+      ]
+     },
+     "time": "day",
+     "weather": "storm",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Grafik zeigt ein Thermometer und Wetter-Symbole mit rotem Ausrufezeichen.",
+     "text": "Blitze sollten einschlagen und Messer stumpf werden, sobald blutende Frauen vorbeigingen.",
+     "image": "A pulse graphic showing an intense spike line with flash symbol.",
+     "who": [],
+     "place": "altstadt",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Messer stumpf"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "pulse",
+      "value": "1",
+      "label": "MYTHEN-ALARM"
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "oldtown",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Mädchen zuckt mit den Schultern und zieht eine Augenbraue hoch.",
+     "text": "Das war für damalige Landwirte absolut suboptimal.",
+     "image": "The young woman shrugs her shoulders with a smirk on her face.",
+     "who": [
+      "du"
+     ],
+     "place": "altstadt",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "suboptimal"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": [
+       "village"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "oldtown",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Mädchen schüttelt ungläubig den Kopf und lacht kurz trocken.",
+     "text": "Frauen wurden wegen dieser komischen Märchen oft tagelang komplett isoliert.",
+     "image": "The woman looks sad and lowers her head in front of a closed wooden door.",
+     "who": [
+      "du"
+     ],
+     "place": "altstadt",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "isoliert"
+     ],
+     "overlay": {
+      "type": "bar",
+      "label": "ISOLATION",
+      "value": 100
+     },
+     "shot": "wide",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": [
+       "village"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sad",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "oldtown",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Kalenderblatt wird eingeblendet, auf dem Tage rot durchgestrichen sind.",
+     "text": "Erst vor rund hundert Jahren entstanden die ersten hygienischen Einwegbinden.",
+     "image": "Calendar display graphic showing past days checked off.",
+     "who": [],
+     "place": "altstadt",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Einwegbinden"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "calendar",
+      "kicker": "SEIT FAST",
+      "value": "100",
+      "label": "JAHREN MODERN"
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "oldtown",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Mädchen atmet tief aus und nickt dankbar in die Kamera.",
+     "text": "Zum Glück leben wir heute in deutlich entspannteren Zeiten.",
+     "image": "The woman smiles happily, leaning back in relief.",
+     "who": [
+      "du"
+     ],
+     "place": "altstadt",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "entspannteren"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GELÖST",
+      "color": "green"
+     },
+     "shot": "wide",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": [
+       "village"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "oldtown",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Mädchen deutet mit dem Finger wieder nach oben, als würde sie die Liste von vorn beginnen.",
+     "text": "Aber das war noch längst nicht alles über verrückte historische Bräuche.",
+     "image": "The woman winks and points back up at the top of the frame.",
+     "who": [
+      "du"
+     ],
+     "place": "altstadt",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "verrückte Bräuche"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": [
+       "village"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "oldtown",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Mädchen beugt sich neugierig nach vorn und flüstert der Kamera die Wende zu.",
+     "text": "Genauso verrückt sind nämlich auch diese drei bizarre Dinge.",
+     "image": "The woman leans closer into the camera with an intriguing look, ready to loop the video.",
+     "who": [
+      "du"
+     ],
+     "place": "altstadt",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "drei"
+     ],
+     "overlay": null,
+     "shot": "close",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": [
+       "village"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "oldtown",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "1800 · MITTELALTER",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "holzstäbchen",
+   "papyrus",
+   "binde"
+  ],
+  "title": "Perioden-Fakten: Wie Frauen früher blutige Tage überlebten",
+  "created": 1796581338.2607846
  }
 }
