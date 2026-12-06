@@ -77,6 +77,11 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    Bild herausziehen. Der Selbsttest braucht inzwischen rund 30 Minuten – früh starten. Rubrik „Wer verdient mehr?“ mit Läden (Foodtruck, Imbiss): Die Text-KI
    erfindet Gewinne (303: „über 24.000 Euro Profit“ im Monat) – als Beispielrechnung mit angenommenen Zahlen neu schreiben, Vergleiche als `compare` (Balken), nicht `score`.
 
+   Lokal nachstellen wie die echte Pipeline (6.12.2026, Videos 306 → 307): vor `stage.direct` erst `library.load_all(load("shapes.json", {}))`, `writer.polish`, `ai._shape`,
+   `stage.balance_cast(cast, <neue Video-Nummer>, szenen)` und die echten Szenenzeiten – mit gleich langen Szenen und ohne Bibliothek wurde das erste Bild zur Höhle.
+   Zeilen der Beschreibung mit Ziffern, die der Sprecher als Wort sagt („42 Minuten“), streicht `writer.polish` – Zahlen dort ausschreiben. Fachwörter mit anderer
+   Alltagsbedeutung („evakuieren“ für luftleer pumpen) im Drehbuch ersetzen.
+
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt
 durch keine hindurch; nichts ragt in die Überschrift; kein leeres Bild am Schluss (Video endet kurz nachdem die Kugel weg ist, oben steht die

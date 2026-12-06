@@ -1676,7 +1676,7 @@
   "trend": null,
   "script": {
    "title": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
-   "description": "Erforsche das ultimative Erdkern-Experiment!\nErlebe den freien Fall durch unseren Planeten.\nFinde heraus, was Physik wirklich möglich macht.",
+   "description": "Was passiert, wenn du in ein Loch quer durch die Erde springst?\nMit Luft im Tunnel kommst du nicht weit. Im luftleeren Schacht dauert die Reise rund zweiundvierzig Minuten.\nEin Gedankenspiel der Physik, gerechnet für eine gleichmäßig dichte Erde.",
    "hashtags": [
     "#shorts",
     "#whatif",
@@ -1976,7 +1976,7 @@
      "status": ""
     },
     {
-     "text": "Falsch, denn ohne Evakuierung bremst die Luft im Tunnel deinen freien Fall stark ab.",
+     "text": "Falsch, denn die Luft im Tunnel bremst deinen freien Fall stark ab.",
      "see": "Wind weht stark gegen die abfallende Figur",
      "image": "Character experiencing heavy wind resistance while plunging down",
      "who": [
@@ -2053,8 +2053,8 @@
      "status": ""
     },
     {
-     "text": "Aber was passiert, wenn wir das gesamte Loch vorher evakuieren?",
-     "see": "Die Luft wird aus der Röhre gesaugt, Vakuum-Symbol leuchtet",
+     "text": "Aber was passiert, wenn wir vorher die gesamte Luft aus dem Loch absaugen?",
+     "see": "Eine Vakuumpumpe saugt die Luft aus dem Loch",
      "image": "Air particles being sucked out of a clean shiny tunnel",
      "who": [],
      "place": "cave",
@@ -2068,7 +2068,7 @@
      "camera": "still",
      "sfx": "pop",
      "highlight": [
-      "evakuieren"
+      "absaugen"
      ],
      "overlay": {
       "type": "tag",

@@ -4592,6 +4592,32 @@ def main():
         assert places.resolve(stage.backdrop(N[0])) == "earthmantle" and N[0].get("float") == "float" and all(a.get("action") == "float" and not a.get("to") for a in N[0]["actors"]) and not N[0].get("props"), ("auch ohne Erd-Regie: im Schacht schwebt die Figur", N[0])
         assert places.resolve(stage.backdrop(N[1])) not in stage.SHAFTS and not [q for q in N[2].get("props") or [] if stage._pkey(q) == "airpump"], "Straßentunnel und Vakuum des Alls bleiben, wie sie sind"
     check("Ausbau 6.12.: Tunnel durch die Erde (Schacht, Erdmantel, Erdmittelpunkt, Schaubild, Vakuumpumpe, Hitzeschutzanzug), Pokal", _ausbau0612)
+
+    def _pruef306():                                             # Prüfung 6.12.2026, Video 306 „Erde durchbohren“: Zeile des Schaubilds hinter den Untertiteln, Stempel quer über dem Kopf der schwebenden Figur
+        from PIL import ImageChops
+        for g_ in ({"type": "earth", "sub": "core", "text": "6000 Grad"}, {"type": "earth", "sub": "center", "text": "21 Minuten"}):
+            a_ = graphics.frame(graphics.clean(g_), 2.6, 4.5, "").convert("RGB")
+            b_ = graphics.frame(graphics.clean({k: v for k, v in g_.items() if k != "text"}), 2.6, 4.5, "").convert("RGB")
+            box = ImageChops.difference(a_.crop((0, 1150, 1080, 1920)), b_.crop((0, 1150, 1080, 1920))).getbbox()
+            assert box and 1150 + box[3] <= 1306, ("die Zeile unter der Erde endet über den Untertiteln (ab etwa 1310)", g_["text"], box and 1150 + box[3])
+        assert graphics.TEXT_Y + 64 + 26 <= 1306
+        A = lambda act="idle", **kw: {"id": "du", "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Ein Loch quer durch die Erde graben?", "place": "fields", "props": ["erdloch"], "actors": [A("look_around")]},
+             {"text": "Schon nach wenigen Kilometern scheitert dein Bohrer an extrem heißen Gesteinsschichten.", "place": "cave", "weather": "steam", "props": ["bohrer"], "actors": [A("think")]},
+             {"text": "Angenommen du besitzt ein unzerstörbares Schutzschild und springst trotzdem hinein.", "place": "cave", "actors": [A("fall")], "overlay": {"type": "stamp", "text": "SCHUTZSCHILD", "color": "purple"}},
+             {"text": "Falsch, denn die Luft im Tunnel bremst deinen freien Fall stark ab.", "place": "cave", "actors": [A("shake")], "overlay": {"type": "card", "text": "LUFTREIBUNG"}},
+             {"text": "Aber was passiert, wenn wir vorher die gesamte Luft aus dem Loch absaugen?", "place": "cave", "actors": []},
+             {"text": "Im Vakuum rast du ungebremst mit Höchstgeschwindigkeit in die Tiefe.", "place": "cave", "actors": [A("fall")]}]
+        topic_ = "Was wäre, wenn du versuchst, ein Loch quer durch die Erde zu graben?"
+        stage.direct(T, [(i * 4.5, i * 4.5 + 4.5) for i in range(len(T))], topic_, "whatif", "", {"du": {"shirt": "orange"}})
+        assert not T[1].get("weather"), ("kein Dampf quer über dem Gesicht, wenn der Bohrer scheitert", T[1].get("weather"))
+        for n in (2, 3):
+            assert not T[n].get("overlay") or T[n].get("_ov_low") == 3, ("im Schacht steht die Einblendung ganz oben, über der schwebenden Figur", n, T[n].get("overlay"), T[n].get("_ov_low"))
+        assert T[2].get("overlay") and T[2].get("_ov_low") == 3, ("Stempel SCHUTZSCHILD bleibt und steht oben", T[2].get("overlay"), T[2].get("_ov_low"))
+        assert [q for q in T[4].get("props") or [] if stage._pkey(q) == "airpump"], ("„Luft aus dem Loch absaugen“: Vakuumpumpe am Loch", T[4].get("props"))
+        assert T[5].get("_shaft") == "fast", ("nach dem Absaugen: ungebremst", T[5].get("_shaft"))
+        assert stage._card_lines("42 MINUTEN GESAMT") == 2 and stage._card_lines("LUFTREIBUNG") == 1
+    check("Prüfung 6.12. (306): Zeile unter dem Erd-Schnitt über den Untertiteln, Einblendung im Schacht ganz oben, kein Dampf vor dem Gesicht", _pruef306)
     print(f"{count[0]} Prüfungen, {len(errors)} Fehler")
     import collections
     for line, n in collections.Counter(e.strip().splitlines()[-1] + "  @ " + e.strip().splitlines()[-3].strip()[:90] for e in errors).most_common(30):

@@ -6177,6 +6177,8 @@ def _shaft_sense(scenes):
             sc["mood"] = ""                                   # kein Halbdunkel mit Lichtkegel: die Glut der Tiefe ist das Licht
         sc["time"] = "day"
         sc["_no_cut"], sc["_no_insert"] = True, True
+        if isinstance(sc.get("overlay"), dict) and str(sc["overlay"].get("type") or "") in ("card", "tag", "stamp") and sc.get("float"):
+            sc["_ov_low"] = 3                                 # wer im Schacht schwebt, hängt höher im Bild als eine stehende Figur: Stempel „SCHUTZSCHILD“ lag quer über Haaren und Ausrufezeichen, die Karten stießen an den Helm (Prüfung 6.12.2026, Video 306) – Einblendung ganz nach oben
     return scenes
 
 
@@ -6249,6 +6251,8 @@ def _earth_story(scenes, topic="", main_id="du"):
         deep = re.search(EH_MANTLE_RE + "|" + EH_CORE_RE, low)
         if not under and not (inside and not isinstance(bd, dict)) and not deep:
             continue                                                             # an der Oberfläche (Wiese mit Loch, Strand am Ziel) bleibt das Drehbuch
+        if not inside and re.search(r"\bbohr", low) and str(sc.get("weather") or "") in ("steam", "smoke", "fog") and not re.search(r"dampf|qualm|rauch|nebel", low):
+            sc["weather"] = ""                                                   # „dein Bohrer scheitert an heißen Gesteinsschichten“: die Dampfblasen lagen quer über dem Gesicht (Prüfung 6.12.2026, Video 306)
         if not inside and (re.search(r"\bbohr", low) or (not deep and not re.search(r"schwerelos|tunnel|schacht|röhre", low))):
             continue                                                             # vor dem Sprung: „dein Bohrer scheitert“ spielt, wo das Drehbuch es will
         place = "earthcore" if re.search(EH_CORE_RE + "|schwerelos|wiegst", low) else "earthmantle" if re.search(EH_MANTLE_RE + r"|heiß|hitze|\bgrad\b", low) else "earthtunnel"
@@ -9983,6 +9987,15 @@ def _camera(frame, t, dur, cam):
     return frame.transform((W, H), Image.EXTENT, (x0, y0, x0 + w, y0 + h), Image.BILINEAR)
 
 
+def _card_lines(text):
+    """Zeilenzahl einer Karte, wie overlays.card sie umbricht (höchstens zwei)."""
+    try:
+        from .. import overlays
+        return len(overlays._wrap(str(text or "").upper(), overlays.font(92), 820)[:2])
+    except Exception:  # noqa: BLE001
+        return 2 if len(str(text or "")) > 14 else 1
+
+
 def _punch_time(scene, words, t0, dur):
     """Zeitpunkt (s ab Szenenbeginn) für den Kamerasprung: wenn das erste Schlüsselwort gesprochen wird, sonst zur Szenenmitte."""
     keys = [str(h).lower().strip(" .,!?") for h in (scene.get("highlight") or []) if str(h).strip()]
@@ -10145,6 +10158,8 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
         cam["ay"] = 1180.0                                                  # sitzt im Pilotensitz: Der Kopf ist tiefer als bei einer stehenden Figur – mit dem Fixpunkt oben lag die Untertitel-Zeile quer über dem Gesicht (Video 258)
     if (scene.get("_balloon") and isinstance(scene.get("overlay"), dict)) or scene.get("_probe"):
         cam["punch"] = None                                                 # kein Sprung ins Bild: der Ballon wüchse sonst unter das Schild
+    if ov_kind == "card" and cam.get("tight") and len(actors) == 1 and not actors[0]["kind"] and _card_lines((scene.get("overlay") or {}).get("text")) > 1:
+        cam["punch"] = None                                                 # zweizeilige Karte („42 MINUTEN GESAMT“) reicht tiefer: nach dem Sprung auf den Kopf steckten die Haare dahinter (Prüfung 6.12.2026, Video 306)
     if scene.get("_cam_flat"):
         cam.update(flat=True, tight=False, punch=None)
     cam["opener"] = index == 0

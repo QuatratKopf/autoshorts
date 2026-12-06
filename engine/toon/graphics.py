@@ -523,6 +523,9 @@ def _split(frame, t, k=1.0):
     frame.paste(lay, (0, 0), lay)
 
 
+TEXT_Y = 1196             # Zeile unter einem Schaubild: endet bei 1286 – die Untertitel stehen bei etwa 1310–1440 (Prüfung 6.12.2026, Video 306)
+
+
 def _pill(d, cx, y, text, f, fill, ink=INK, pad=28):
     w = d.textlength(text, font=f)
     box = (cx - w / 2 - pad, y, cx + w / 2 + pad, y + f.size + 26)
@@ -2216,8 +2219,10 @@ def _g_earth(frame, g, t, dur):
         return
     sub = str(g.get("sub") or "").lower()
     sub = sub if sub in EARTH_SUBS else "layers"
-    cx, cy = W // 2, 820
-    R = int(400 * min(1.04, k))
+    txt = str(g.get("text") or "").upper()[:28]
+    # mit Zeile darunter rückt die Erde nach oben und wird etwas kleiner: bei 1300 lag „6000 GRAD“ / „21 MINUTEN“ genau hinter den Untertiteln (Prüfung 6.12.2026, Video 306)
+    cx, cy = W // 2, (748 if txt else 820)
+    R = int((380 if txt else 400) * min(1.04, k))
     ink = (10, 8, 22, 255)
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(lay, "RGBA")
@@ -2309,9 +2314,8 @@ def _g_earth(frame, g, t, dur):
             d.line((ax, ay, lx, ly + 70), fill=WHITE, width=6)
             d.ellipse((ax - 13, ay - 13, ax + 13, ay + 13), fill=WHITE, outline=(8, 8, 14, 255), width=5)
             _pill(d, lx, ly, lab, f1, (255, 200, 70, 255), INK)
-    txt = str(g.get("text") or "").upper()[:28]
     if txt and t > 0.5:
-        _pill(d, W / 2, 1300, txt, _fit(d, txt, 64, 900, "Bold"), (40, 60, 130, 255), WHITE)
+        _pill(d, W / 2, TEXT_Y, txt, _fit(d, txt, 64, 900, "Bold"), (40, 60, 130, 255), WHITE)
 
 
 DRAW["earth"] = _g_earth

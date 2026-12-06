@@ -1617,3 +1617,16 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
   der Wand ist kein eigenes Bild (Figur dicht an der Wand, Stempel des Drehbuchs). Die Pumpe steht neben dem Loch, der Schlauch endet am Boden davor. Der „Bohrer“ ist die
   Akku-Bohrmaschine in der Höhle – ein Bohrturm oder eine Tunnelbohrmaschine fehlt. Zahlen des Plans (21 und 42 Minuten, rund 28.000 km/h, 6.000 Grad) sind die üblichen
   Lehrbuchwerte für eine gleichmäßig dichte Erde; „über 1.000 Grad im Erdmantel“ ist grob – die Prüf-Sitzung sollte das Drehbuch gegenlesen.
+
+## Prüfung 6.12.2026, 13-Uhr-Termin (Video 306 „Erde durchbohren“)
+- Schaubild-Zeile hinter den Untertiteln: `_g_earth` schrieb `text` („6000 GRAD“, „21 MINUTEN“) bei y = 1300 – genau in die Untertitel-Zeile (1310–1440). Neu `graphics.TEXT_Y` = 1196
+  (endet bei 1286); mit Zeile rückt die Erde nach oben und wird etwas kleiner (Mitte 748, Radius 380).
+- Einblendung im Schacht: Wer schwebt, hängt höher im Bild als eine stehende Figur – der Stempel „SCHUTZSCHILD“ lag quer über Haaren und Ausrufezeichen, die Karten stießen an Kopf
+  und Helm. `stage._shaft_sense` setzt bei Karte, Schild und Stempel `_ov_low` = 3 (ganz oben, flach).
+- Zweizeilige Karte („42 MINUTEN GESAMT“) über einer einzelnen Figur in der Halbnahen: kein Kamerasprung auf den Kopf (`stage._card_lines`), die Haare steckten sonst hinter der Karte.
+- „Dein Bohrer scheitert an heißen Gesteinsschichten“ mit Wetter `steam`: Die Dampfblasen lagen quer über dem Gesicht – in der Erd-Regie entfällt der Dampf, wenn der Satz ihn nicht nennt.
+- Drehbuch des Plans: „ohne Evakuierung“ / „das Loch evakuieren“ (Fachwort fürs Luftleer-Pumpen, im Alltag „Menschen in Sicherheit bringen“) ersetzt durch „die Luft im Tunnel bremst“ und
+  „die gesamte Luft aus dem Loch absaugen“ (`EH_PUMP_RE` greift weiter). Beschreibung neu (vorher drei Zeilen ohne Inhalt).
+- Selbsttest: `_pruef306`.
+- Noch offen: Die Zeilen der Schaubilder `echo` und `voice` stehen weiter bei 1250 und ragen rund 30 Pixel in die Untertitel-Zeile – höher lägen sie auf den Schildern
+  „DU / FREUND“ und „KNOCHEN / LUFT“; dafür müssten beide Schaubilder nach oben rücken. Der „Bohrer“ ist weiter die Akku-Bohrmaschine in der Höhle; das „Schutzschild“ ist nur ein Stempel (keine Schutzblase um die Figur); im freien Fall steht die Figur aufrecht.
