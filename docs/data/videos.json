@@ -12419,5 +12419,48 @@
   "yt_thumb_tries": 2,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7716159075314158887?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 309,
+  "category": "comedy",
+  "topic": "Ich habe mir einen Wecker gekauft, der mir jeden Morgen meine Browser-Verlauf vorliest",
+  "status": "review",
+  "created": 1796569758.738722,
+  "title": "Mein Wecker liest meinen Browserverlauf vor",
+  "description": "Was dein Wecker am Morgen sagt, wenn er plötzlich alles weiß.\nEin normaler Morgen eskaliert komplett durch den Browserverlauf.\nLiest dein Wecker auch deine geheimen Tabs vor?",
+  "hashtags": [
+   "#shorts",
+   "#comedy",
+   "#wecker",
+   "#verlauf",
+   "#foryou",
+   "#viral",
+   "#humor",
+   "#escalation"
+  ],
+  "tags": [
+   "browserverlauf",
+   "wecker",
+   "morgengruppe",
+   "comedy",
+   "eskalation",
+   "lustige geschichten",
+   "gen z",
+   "internet kultur"
+  ],
+  "thumb_text": "MEIN WECKER WEISS ALLES",
+  "missing": null,
+  "cover_ms": 78019,
+  "duration": 77.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-06 18:00",
+  "review_at": 1796570181.0206025
  }
 ]

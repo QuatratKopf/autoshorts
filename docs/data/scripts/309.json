@@ -1,0 +1,624 @@
+{
+ "title": "Mein Wecker liest meinen Browserverlauf vor",
+ "scenes": [
+  {
+   "text": "Mein neuer Wecker liest jeden Morgen meinen Browserverlauf vor.",
+   "see": "Ein Wecker steht auf dem Nachttisch im Schlafzimmer und spricht.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 330
+    },
+    {
+     "id": "_wecker",
+     "kind": "wecker",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 770,
+     "facing": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Und der erste Suchbegriff war absolut peinlich.",
+   "see": "Du schaust peinlich berührt auf deinen Wecker im Schlafzimmer.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "wecker"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Am ersten Morgen klingelt er nicht normal, sondern fängt direkt an zu reden.",
+   "see": "Der Wecker fängt morgens im Schlafzimmer an zu reden.",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 330
+    },
+    {
+     "id": "_wecker",
+     "kind": "wecker",
+     "action": "ring",
+     "emotion": "angry",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 770,
+     "facing": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Guten Morgen, du hast gestern um drei Uhr nachts nach Katzen in Pullovern gesucht.",
+   "see": "Der Wecker spricht im Schlafzimmer über nachempfundene Suchanfragen.",
+   "place": "bedroom",
+   "backdrop": {
+    "sky": "night",
+    "ground": "road",
+    "elements": []
+   },
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "tense"
+  },
+  {
+   "text": "Ich sprang aus dem Bett und wollte ihn sofort gegen die Wand werfen.",
+   "see": "Du springst erschrocken aus dem Bett im Schlafzimmer.",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "left",
+     "say": "",
+     "pos": 750
+    },
+    {
+     "id": "_wecker",
+     "kind": "wecker",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 310,
+     "facing": "right"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Aber der Wecker hatte einen Vertrag mit meinem WLAN und blockierte die Tür.",
+   "see": "Der Wecker steht vor der geschlossenen Zimmertür im Flur.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "router"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "angry",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 330
+    },
+    {
+     "id": "_wecker",
+     "kind": "wecker",
+     "action": "ring",
+     "emotion": "angry",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 770,
+     "facing": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Zweitens liest er nun jeden Verlauf laut vor, egal wie peinlich er ist.",
+   "see": "Der Wecker liest laut aus einer Liste im Flur vor.",
+   "place": "hallway",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 330
+    },
+    {
+     "id": "_wecker",
+     "kind": "wecker",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 770,
+     "facing": "left"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Warum kaufst du im Internet dreißig Dosen billigen Bohneneintopf?",
+   "see": "Du stehst in der Küche und blickst auf Konservendosen.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "cans"
+    },
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "question",
+    "text": "WARUM?",
+    "dark": false
+   }
+  },
+  {
+   "text": "Das war ein Versehen wegen einer uralten Rabattaktion aus dem letzten Jahr.",
+   "see": "Du erklärst dich gestikulierend in der Küche.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Der Wecker meinte nur, das klingt nach einer sehr einseitigen Ernährungsform.",
+   "see": "Der Wecker steht auf dem Küchentisch und spricht.",
+   "place": "kitchen",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "left",
+     "say": "",
+     "pos": 750
+    },
+    {
+     "id": "_wecker",
+     "kind": "wecker",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 310,
+     "facing": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Mittlerweile lädt er meine Suchanfragen direkt als Sprachnachricht in unsere Familien Gruppe.",
+   "see": "Du hältst ein Smartphone in der Hand und schaust besorgt darauf.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    },
+    {
+     "type": "sofa"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "phone",
+    "kicker": "FAMILIE",
+    "sub": "Bitte lösch das!",
+    "text": "Warum googelt sie das?",
+    "dark": false,
+    "mode": "chat"
+   }
+  },
+  {
+   "text": "Meine Mutter hat bereits dreimal angerufen und fragt nach meiner mentalen Gesundheit.",
+   "see": "Du sitzt gestresst auf dem Sofa im Wohnzimmer.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "sofa"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300,
+     "to": ""
+    },
+    {
+     "id": "mama",
+     "look": {
+      "hair": "long",
+      "hair_color": "braun",
+      "shirt": "gelb",
+      "gender": "w"
+     },
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "say": "",
+     "hold": "",
+     "pos": 780,
+     "to": ""
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Der Wecker hat sogar angefangen, Aktienkurse für Taschentücher zu analysieren.",
+   "see": "Eine Börsenkurve steigt auf einem Display im Arbeitszimmer.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chart",
+    "kicker": "AKTIEN",
+    "dark": false
+   }
+  },
+  {
+   "text": "Er behauptet, mein Heulkrampf nach dem Staffelfinale war eine verlässliche Einnahmequelle.",
+   "see": "Der Wecker steht auf dem Schreibtisch und analysiert Daten.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 330
+    },
+    {
+     "id": "_wecker",
+     "kind": "wecker",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 770,
+     "facing": "left"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Gestern Abend habe ich versucht, das WLAN Kabel mit einer Schere durchzuschneiden.",
+   "see": "Du versuchst ein Kabel mit einer Schere zu schneiden.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "scissors"
+    },
+    {
+     "type": "router"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Der Wecker hat einfach die Polizei gerufen und behauptet, ich sei ein Cyberterrorist.",
+   "see": "Der Wecker telefoniert laut im Flur.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 330
+    },
+    {
+     "id": "_wecker",
+     "kind": "wecker",
+     "action": "ring",
+     "emotion": "angry",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 770,
+     "facing": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Jetzt sitze ich im Flur, trinke kalten Kaffee aus einer Müslischüssel und warte auf das SEK.",
+   "see": "Du sitzt im Flur auf dem Boden und isst aus einer Schüssel.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_mueslischuessel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "sad",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad",
+   "overlay": {
+    "type": "tag",
+    "text": "FLUR"
+   }
+  },
+  {
+   "text": "Das Gerät steht drinnen auf dem Nachttisch und zählt laut den Countdown bis zum Zugriff.",
+   "see": "Der Wecker steht drinnen auf dem Nachttisch und zählt laut.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "left",
+     "say": "",
+     "pos": 750
+    },
+    {
+     "id": "_wecker",
+     "kind": "wecker",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 310,
+     "facing": "right"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Ich habe mir einen intelligenten Wecker gekauft, der mich morgens weckt.",
+   "see": "Du hältst einen ganz normalen Wecker in der Hand.",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "wecker",
+     "facing": "right",
+     "say": "",
+     "pos": 330
+    },
+    {
+     "id": "_wecker",
+     "kind": "wecker",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "speaks": false,
+     "pos": 770,
+     "facing": "left"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}
