@@ -1,676 +1,4 @@
 {
- "2026-12-05 18:00": {
-  "category": "fakten",
-  "topic": "Was in deinem Körper passiert, wenn du vier Tage nicht schläfst",
-  "trend": null,
-  "script": {
-   "title": "Vier Tage ohne Schlaf: Das passiert mit deinem Körper!",
-   "description": "Was passiert nach 96 Stunden ohne Schlaf?\nAb Tag drei spielt dein Gehirn verrückt – und Kaffee rettet dich dann auch nicht mehr.\nWie lange warst du schon mal wach?",
-   "hashtags": [
-    "#shorts",
-    "#fakten",
-    "#schlaf",
-    "#gesundheit",
-    "#körper",
-    "#biologie",
-    "#wissen",
-    "#fyp"
-   ],
-   "tags": [
-    "schlafentzug",
-    "was passiert wenn",
-    "körper fakten",
-    "biologie erklärt",
-    "gehirn",
-    "gesundheitsfakten",
-    "schlafmangel"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a young man with dark circles under his pale eyes, looking completely shocked and exhausted in a dark room, glowing brain overlay",
-    "text": "4 TAGE OHNE SCHLAF"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "lila",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "schwarz",
-     "skin": "hell",
-     "gender": "m"
-    },
-    "gehirn": {
-     "kind": "brain"
-    },
-    "freund": {
-     "shirt": "orange",
-     "hat": "cap",
-     "hair": "short",
-     "hair_color": "braun",
-     "skin": "hell",
-     "gender": "m"
-    },
-    "geist": {
-     "kind": "ghost"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Ein junger Mann steht nachts hellwach in seinem Schlafzimmer und reißt die Augen auf.",
-     "text": "Was passiert wirklich in deinem Körper, wenn du vier Tage nicht schläfst?",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "vier Tage"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "4 TAGE WACH"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "TAG 1 · 24 STUNDEN WACH",
-     "status": "",
-     "time": "night"
-    },
-    {
-     "see": "Das Gehirn als Figur zeigt drohend auf den Mann, der sich duckt.",
-     "text": "Schon nach wenigen Tagen beginnt dein eigenes Gehirn, dich zu belügen.",
-     "image": "",
-     "who": [
-      "du",
-      "gehirn"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Gehirn"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "",
-       "speaks": true
-      },
-      {
-       "id": "gehirn",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "",
-       "speaks": false
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Grafik zeigt groß die Zahl ein Promille.",
-     "text": "Nach vierundzwanzig Stunden reagierst du so langsam wie mit einem Promille Alkohol im Blut.",
-     "image": "",
-     "who": [],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "einem Promille"
-     ],
-     "overlay": null,
-     "actors": [],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "24 STUNDEN WACH",
-      "value": "1 ‰",
-      "label": "WIE BETRUNKEN"
-     }
-    },
-    {
-     "see": "Der Mann schwankt benommen durch sein Zimmer.",
-     "text": "Du fühlst dich also wie betrunken, obwohl du keinen Schluck getrunken hast.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "betrunken"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "sway",
-       "emotion": "worried",
-       "emote": "",
-       "speaks": true
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Nahaufnahme: Die Nebennieren schütten Stresshormone aus, das Herz schlägt schnell.",
-     "text": "Nach achtundvierzig Stunden steigt dein Stresshormon Cortisol deutlich an.",
-     "image": "",
-     "who": [],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Cortisol"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "STRESSHORMON"
-     },
-     "actors": [],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "TAG 2 · 48 STUNDEN WACH",
-     "status": "",
-     "shot": "insert",
-     "props": [
-      "adrenaline"
-     ]
-    },
-    {
-     "see": "Der Mann steht schwitzend da und atmet schwer.",
-     "text": "Dein Blutdruck klettert nach oben und dein Immunsystem wird schwächer.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Blutdruck"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "pant",
-       "emotion": "scared",
-       "emote": "",
-       "speaks": true
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "mood": "tense"
-    },
-    {
-     "see": "Das Gehirn als Figur schläft im Stehen ein.",
-     "text": "Jetzt beginnt der Sekundenschlaf: Dein Gehirn schaltet sich für wenige Sekunden einfach ab.",
-     "image": "",
-     "who": [
-      "gehirn"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Sekundenschlaf"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "SEKUNDENSCHLAF"
-     },
-     "actors": [
-      {
-       "id": "gehirn",
-       "action": "sleep",
-       "emotion": "",
-       "emote": "",
-       "speaks": false
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann steht im Flur und nickt im Stehen ein.",
-     "text": "Dein Kopf nickt kurz weg, sogar im Stehen, und du merkst es nicht einmal.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "nickt"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "sleep",
-       "emotion": "",
-       "emote": "",
-       "speaks": true
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann hält in der Küche zitternd eine Kaffeetasse.",
-     "text": "Du denkst, Kaffee rettet dich jetzt noch?",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Kaffee"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "worried",
-       "emote": "",
-       "speaks": true,
-       "hold": "cup"
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "TAG 3 · 72 STUNDEN WACH",
-     "status": ""
-    },
-    {
-     "see": "Nahaufnahme einer Kaffeetasse mit rotem Stempel.",
-     "text": "Falsch: Der Kaffee in deiner Tasse blockiert nur das Müdigkeitssignal, ein Ersatz für Schlaf ist er nicht.",
-     "image": "",
-     "who": [],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Kaffee"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "KEIN ERSATZ",
-      "color": "red"
-     },
-     "actors": [],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "shot": "insert",
-     "props": [
-      "kaffeetasse"
-     ]
-    },
-    {
-     "see": "Das Gehirn als Figur steht traurig neben einem vollen Mülleimer.",
-     "text": "Denn vor allem im Schlaf spült dein Gehirn seine Abfallstoffe aus.",
-     "image": "",
-     "who": [
-      "gehirn"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Abfallstoffe"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "gehirn",
-       "action": "cower",
-       "emotion": "sad",
-       "emote": "",
-       "speaks": true
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "props": [
-      "trash"
-     ]
-    },
-    {
-     "see": "Der Mann erschrickt vor einem Geist, der durch sein Zimmer schwebt.",
-     "text": "Am dritten Tag siehst du Dinge, die gar nicht da sind: echte Halluzinationen.",
-     "image": "",
-     "who": [
-      "du",
-      "geist"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Halluzinationen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "HALLUZINATIONEN"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "",
-       "speaks": true
-      },
-      {
-       "id": "geist",
-       "action": "float",
-       "emotion": "",
-       "emote": "",
-       "speaks": false,
-       "kind": "ghost"
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann sieht sich nachts ängstlich im dunklen Zimmer um.",
-     "text": "Manche hören sogar Stimmen. Und was geschieht am vierten Tag?",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Stimmen"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "scared",
-       "emote": "",
-       "speaks": true
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "time": "night",
-     "mood": "scary"
-    },
-    {
-     "see": "Der Mann steht verwirrt und ängstlich im dunklen Zimmer.",
-     "text": "Am vierten Tag verschwimmt die Grenze zwischen Traum und Wirklichkeit.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "vierten Tag"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "",
-       "speaks": true
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "TAG 4 · 96 STUNDEN WACH",
-     "status": "",
-     "time": "night",
-     "mood": "scary"
-    },
-    {
-     "see": "Eine Grafik zeigt groß 96 Stunden.",
-     "text": "Nach sechsundneunzig Stunden ähnelt dein Zustand einer akuten Psychose.",
-     "image": "",
-     "who": [],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Psychose"
-     ],
-     "overlay": null,
-     "actors": [],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "TAG 4",
-      "value": "96",
-      "label": "STUNDEN WACH"
-     }
-    },
-    {
-     "see": "Der Mann duckt sich ängstlich vor einem Freund, der ihm freundlich winkt.",
-     "text": "Du wirst misstrauisch und hältst sogar Freunde für Feinde.",
-     "image": "",
-     "who": [
-      "du",
-      "freund"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Feinde"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "TAG 4",
-      "text": "PARANOIA"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "",
-       "speaks": true
-      },
-      {
-       "id": "freund",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "speaks": false
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "mood": "tense"
-    },
-    {
-     "see": "Der Mann liegt endlich im Bett und schläft tief.",
-     "text": "Die gute Nachricht: Nach ausgiebigem Schlaf verschwindet das meistens wieder.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Schlaf"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "sleep",
-       "emotion": "",
-       "emote": "",
-       "speaks": false
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "time": "night"
-    },
-    {
-     "see": "Eine Grafik zeigt groß 264 Stunden.",
-     "text": "Der bekannteste Rekord: Ein Schüler blieb neunzehnhundertvierundsechzig ganze zweihundertvierundsechzig Stunden wach, also elf Tage.",
-     "image": "",
-     "who": [],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "elf Tage"
-     ],
-     "overlay": null,
-     "actors": [],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "REKORD 1964",
-      "value": "264",
-      "label": "STUNDEN WACH"
-     }
-    },
-    {
-     "see": "Nahaufnahme eines dicken Rekordbuchs mit rotem Stempel.",
-     "text": "Das Guinness-Buch der Rekorde hat diese Kategorie neunzehnhundertsiebenundneunzig gestrichen.",
-     "image": "",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Guinness"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GESTRICHEN",
-      "color": "red"
-     },
-     "actors": [],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "shot": "insert",
-     "props": [
-      "buch"
-     ]
-    },
-    {
-     "see": "Der Mann und das Gehirn stehen besorgt nebeneinander.",
-     "text": "Weil Schlafentzug für Körper und Gehirn einfach zu gefährlich ist. Wie lange warst du schon mal wach?",
-     "image": "",
-     "who": [
-      "du",
-      "gehirn"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "gefährlich"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "speaks": true
-      },
-      {
-       "id": "gehirn",
-       "action": "tremble",
-       "emotion": "worried",
-       "emote": "",
-       "speaks": false
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "TAG 1 · 24 STUNDEN WACH",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "pokal"
-  ],
-  "title": "Vier Tage ohne Schlaf: Das passiert mit deinem Körper!",
-  "created": 1796466210.3399377
- },
  "2026-12-05 21:00": {
   "category": "vergleich",
   "topic": "Foodtruck gegen Imbissbude – Wer verdient wirklich mehr?",
@@ -3200,5 +2528,710 @@
   ],
   "title": "Mein Wecker liest meinen Browserverlauf vor",
   "created": 1796552508.5369835
+ },
+ "2026-12-06 21:00": {
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, jede Lampe in deiner Wohnung herauszuschrauben – bis am letzten Tag ein helles Licht von unter deinem Fußboden leuchtet.",
+  "trend": null,
+  "script": {
+   "title": "Diese unheimliche Nummer schickt dir einen Countdown",
+   "description": "Was würdest du tun, wenn dein Handy um drei Uhr nachts vibriert?\nEine unbekannte Nummer zwingt dich zu verrückten Dingen in deiner Wohnung.\nWürdest du die Nachrichten löschen oder den Befehlen gehorchen?",
+   "hashtags": [
+    "#shorts",
+    "#fyp",
+    "#viral",
+    "#mystery",
+    "#grusel",
+    "#storytime",
+    "#creepy",
+    "#horror"
+   ],
+   "tags": [
+    "unbekannte nummer",
+    "mystery geschichte",
+    "gruselgeschichte deutsch",
+    "creepy story",
+    "countdown",
+    "creepypasta deutsch",
+    "handy nachricht"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a terrified young person in a dark bedroom, glowing light coming from beneath the floorboards, holding a smartphone, bold striking cinematic lighting, top space empty for text",
+    "text": "ANTWORTE NICHT"
+   },
+   "wishes": [
+    "schraubenzieher"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grau",
+     "hat": "",
+     "hair": "",
+     "hair_color": "schwarz",
+     "gender": "m",
+     "skin": "hell"
+    },
+    "nachbar": {
+     "shirt": "braun",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "grau",
+     "gender": "m",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Du schläfst im dunklen Schlafzimmer, als das Handy plötzlich hell aufleuchtet.",
+     "text": "Eine fremde Nummer schickt dir einen unheimlichen Countdown auf dein Handy.",
+     "image": "Main character sleeping in bed, phone on nightstand lights up brightly in dark room",
+     "who": [
+      "du"
+     ],
+     "place": "schlafzimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "display",
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "vibriert"
+     ],
+     "hud": "TAG 1 · 3:12 UHR",
+     "overlay": {
+      "type": "tag",
+      "text": "3:12 UHR"
+     },
+     "who_desc": "",
+     "place_desc": "Dark cozy bedroom at night, bed, bedside lamp, window with moonlight",
+     "status": ""
+    },
+    {
+     "see": "Eine unheimliche Textnachricht tippt sich auf dem dunklen Bildschirm ein.",
+     "text": "Eine unbekannte Nummer schickt dir eine Nachricht, die du niemals lesen wolltest.",
+     "image": "Graphic overlay showing incoming message from unknown number",
+     "who": [],
+     "place": "schlafzimmer",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "unbekannte Nummer"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "message",
+      "kicker": "UNBEKANNT",
+      "lines": [
+       "Schraube jede Glühbirne raus.",
+       "Du hast sieben Tage.",
+       "Sag es niemandem.",
+       "!Schau nicht unters Bett."
+      ]
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "Dark cozy bedroom at night, bed, bedside lamp, window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du sitzt verwirrt im Bett und hälst das Handy erschrocken fest.",
+     "text": "Du hältst es für einen dummen Streich und willst die Zeilen sofort löschen.",
+     "image": "Main character sits up in bed holding phone, looking confused and annoyed",
+     "who": [
+      "du"
+     ],
+     "place": "schlafzimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "display"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "hold": "phone",
+       "speaks": true
+      }
+     ],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Streich"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "GELÖSCHT?"
+     },
+     "who_desc": "",
+     "place_desc": "Dark cozy bedroom at night, bed, bedside lamp, window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Handy piept erneut mit einer extrem spezifischen Information über deinen Kühlschrank.",
+     "text": "Aber die nächste Nachricht beweist, dass der Absender in deiner Wohnung steht.",
+     "image": "Phone screen flashes another message, character looks terrified",
+     "who": [
+      "du"
+     ],
+     "place": "schlafzimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "display"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "hold": "phone",
+       "speaks": true
+      }
+     ],
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "in deiner Wohnung"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "Dark cozy bedroom at night, bed, bedside lamp, window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst vor dem offenen Kühlschrank und starrst schockiert auf die Pizza und den Schirm.",
+     "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
+     "image": "Character standing in front of open fridge, looking inside with shock",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "fridge",
+      "pizza",
+      "umbrella"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "halbe Pizza"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Kapitelkarte schlägt um auf Noch 7 Tage.",
+     "text": "Sieben Tage bleiben dir, um alle Befehle exakt zu befolgen.",
+     "image": "Chapter graphic showing 7 days remaining",
+     "who": [],
+     "place": "flur",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Sieben Tage"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "chapter",
+      "value": "7",
+      "text": "7 TAGE ÜBRIG"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du drehst auf einem Stuhl stehend eine Glühbirne aus der Deckenlampe.",
+     "text": "Anweisung eins: Schraube sofort jede Lampe heraus, doch was lauert danach im Schatten?",
+     "image": "Character standing on a chair, unscrewing a lightbulb from ceiling lamp in living room",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "chair"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "jede einzelne Lampe"
+     ],
+     "status": "LAMPEN: 0/8",
+     "overlay": {
+      "type": "note",
+      "title": "BEFEHL #1",
+      "text": "Alle Lampen raus!"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "see": "Kapitelkarte schlägt um auf Noch 5 Tage.",
+     "text": "Fünf Tage noch. Die Räume hüllen sich langsam in völlige Dunkelheit.",
+     "image": "Chapter graphic showing 5 days remaining",
+     "who": [],
+     "place": "flur",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Fünf Tage"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "chapter",
+      "value": "5",
+      "text": "5 TAGE ÜBRIG"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schüttest Vorratsdosen aus einer Kiste auf den Küchentisch.",
+     "text": "Der nächste Text befiehlt dir, genau dreihundert Konservendosen aufzustapeln.",
+     "image": "Character stacking tin cans rapidly on kitchen table in dark room",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "cans",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "dreihundert Konservendosen"
+     ],
+     "status": "DOSEN: 300",
+     "overlay": {
+      "type": "counter",
+      "label": "KONSERVEN",
+      "value": 300
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "see": "Kapitelkarte schlägt um auf Noch 3 Tage.",
+     "text": "Drei Tage verbleiben. Aber warum musst du alles im Dunkeln tun?",
+     "image": "Chapter graphic showing 3 days remaining",
+     "who": [],
+     "place": "flur",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "warum"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "chapter",
+      "value": "3",
+      "text": "3 TAGE ÜBRIG"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst im düsteren Keller vor einer alten, verbarrikadierten Holztür.",
+     "text": "Im tiefen Keller findest du eine alte Tür, die dort nie existiert hat.",
+     "image": "Character holding flashlight, looking terrified at a mysterious wooden door in dark basement",
+     "who": [
+      "du"
+     ],
+     "place": "keller",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "hold": "flashlight",
+       "speaks": true
+      }
+     ],
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "alte Tür"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "KELLERGESCHOSS"
+     },
+     "who_desc": "",
+     "place_desc": "Creepy dusty basement with exposed pipes, concrete walls, dark corners",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der ältere Nachbar steht im Flur und schaut dich misstrauisch durch die Türspalte an.",
+     "text": "Dein Nachbar wird langsam misstrauisch und beobachtet dich auf dem Flur.",
+     "image": "Older neighbor looking suspiciously through doorway in hallway",
+     "who": [
+      "nachbar"
+     ],
+     "place": "flur",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "nachbar",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "?",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "misstrauisch"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Nachrichten im Fernsehen zeigen eine unheimliche Störungssendung.",
+     "text": "Plötzlich läuft im Fernsehen eine rätselhafte Eilmeldung ohne jeden Ton.",
+     "image": "TV broadcast overlay with mysterious alert message and static screen",
+     "who": [],
+     "place": "schlafzimmer",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Eilmeldung"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "news",
+      "kicker": "EILMELDUNG",
+      "text": "RÄTSELHAFTES LICHT UNTER DER ERDE",
+      "sub": "Behörden raten zur Ruhe"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "Dark cozy bedroom at night, bed, bedside lamp, window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Kapitelkarte schlägt um auf Noch 1 Tag.",
+     "text": "Tag eins. Die Frist ist abgelaufen und die Spannung zerreißt dich.",
+     "image": "Chapter graphic showing 1 day remaining",
+     "who": [],
+     "place": "flur",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Frist ist abgelaufen"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "chapter",
+      "value": "1",
+      "text": "1 TAG ÜBRIG"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du kniest am Boden im dunklen Zimmer und hebelst eine Holzdiele hoch.",
+     "text": "Mit zitternden Händen hebelst du eine knarzende Dielenplanke im Flur hoch.",
+     "image": "Character on knees in pitch dark hallway using screwdriver to pry up floorboard",
+     "who": [
+      "du"
+     ],
+     "place": "flur",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "schraubenzieher"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Dielenplanke"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein blendend helles, überirdisches Licht strahlt plötzlich aus dem Bodenspalt.",
+     "text": "Ein blendend helles Licht bricht plötzlich von ganz tief unten hervor.",
+     "image": "Blinding magical light rays bursting out from underneath pulled-up floorboards in dark hallway",
+     "who": [
+      "du"
+     ],
+     "place": "flur",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "blendend helles Licht"
+     ],
+     "shot": "event",
+     "overlay": {
+      "type": "card",
+      "text": "HELLER ALS SONNE"
+     },
+     "who_desc": "",
+     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schaust ins helle Licht am Boden und dein Handy blinkt mit der finalen Nachricht.",
+     "text": "Du blickst in den Spalt und auf dem Handy erscheint eine letzte Zeile.",
+     "image": "Character staring down into glowing hole, phone screen glowing in hand",
+     "who": [
+      "du"
+     ],
+     "place": "flur",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "display"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pupils",
+       "emotion": "shocked",
+       "emote": "",
+       "pos": "center",
+       "hold": "phone",
+       "speaks": true
+      }
+     ],
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "letzte Zeile"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Handy zeigt die unheimliche Auflösung: Nachricht von dir selbst aus dem Jahr 2035.",
+     "text": "Danke für die Hilfe, ich aus der Zukunft. Du hast uns gerettet.",
+     "image": "Graphic showing text message: Danke für die Hilfe, ich aus der Vergangenheit. Du hast uns gerettet.",
+     "who": [],
+     "place": "flur",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "aus der Vergangenheit"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "phone",
+      "mode": "lock",
+      "value": "03:12",
+      "kicker": "ICH (JAHR 2035)",
+      "text": "Danke für die Hilfe. Du hast uns gerettet."
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schaust ungläubig auf das Handy in deiner Hand, während die Zeitschleife von vorne beginnt.",
+     "text": "Erschrocken starrst du auf den Bildschirm und hörst wieder ein bekanntes Geräusch.",
+     "image": "Character staring wide-eyed at glowing phone in dark room, looping back to start",
+     "who": [
+      "du"
+     ],
+     "place": "schlafzimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "display",
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "center",
+       "hold": "phone",
+       "speaks": true
+      }
+     ],
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "bekanntes Geräusch"
+     ],
+     "overlay": {
+      "type": "choice",
+      "a": "Tür im Keller öffnen",
+      "b": "Handy ins Wasser werfen"
+     },
+     "who_desc": "",
+     "place_desc": "Dark cozy bedroom at night, bed, bedside lamp, window with moonlight",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "TAG 1 · 3:12 UHR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "schraubenzieher",
+   "glühbirne",
+   "dielenbrett"
+  ],
+  "title": "Diese unheimliche Nummer schickt dir einen Countdown",
+  "created": 1796570677.0922112
  }
 }
