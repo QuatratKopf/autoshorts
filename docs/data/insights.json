@@ -1,5 +1,5 @@
 {
- "updated": 1796551007.1275284,
+ "updated": 1796553231.2799876,
  "enough": true,
  "counted": 72,
  "total": 74,
@@ -36,10 +36,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 16,
-   "avg_views": 1637,
+   "avg_views": 1633,
    "avg_likes": 44.6,
-   "like_rate": 2.72,
-   "avg_score": 2311
+   "like_rate": 2.73,
+   "avg_score": 2308
   },
   {
    "slug": "fakten",
@@ -72,19 +72,19 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 7,
-   "avg_views": 1373,
+   "avg_views": 1374,
    "avg_likes": 33.9,
-   "like_rate": 2.47,
-   "avg_score": 1911
+   "like_rate": 2.46,
+   "avg_score": 1912
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 5,
-   "avg_views": 1309,
+   "avg_views": 1310,
    "avg_likes": 36.8,
    "like_rate": 2.81,
-   "avg_score": 1869
+   "avg_score": 1870
   },
   {
    "slug": "grusel",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1960 Aufrufe, 2.18 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 722 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2095 zu 1562 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2095 zu 1564 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -140,8 +140,8 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "jede",
   "eines",
+  "jede",
   "klassikers"
  ],
  "top": [
