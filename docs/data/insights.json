@@ -1,5 +1,5 @@
 {
- "updated": 1796596677.7758665,
+ "updated": 1796598478.9809563,
  "enough": true,
  "counted": 74,
  "total": 77,
@@ -72,7 +72,7 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 7,
-   "avg_views": 1377,
+   "avg_views": 1378,
    "avg_likes": 34.7,
    "like_rate": 2.52,
    "avg_score": 1928
@@ -90,7 +90,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 4,
-   "avg_views": 1118,
+   "avg_views": 1119,
    "avg_likes": 25.5,
    "like_rate": 2.28,
    "avg_score": 1516
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 3,
-   "avg_views": 723,
+   "avg_views": 724,
    "avg_likes": 11.0,
    "like_rate": 1.52,
-   "avg_score": 888
+   "avg_score": 889
   }
  ],
  "weights": {
@@ -126,7 +126,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1976 Aufrufe, 2.16 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 723 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 724 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2104 zu 1566 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "jede",
+  "klassikers",
   "eines",
-  "scheibe"
+  "jede"
  ],
  "top": [
   {
