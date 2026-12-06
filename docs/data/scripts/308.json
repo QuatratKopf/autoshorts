@@ -1,0 +1,424 @@
+{
+ "title": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
+ "scenes": [
+  {
+   "text": "Ein Loch quer durch die Erde graben?",
+   "see": "Ein gigantisches Loch mitten in der Landschaft",
+   "place": "fields",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "hills"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "erdloch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Und das Beste kommt gleich, denn die Physik dahinter ist absolut verrückt.",
+   "see": "Grafik über die extreme Tiefe des Erdmantels",
+   "place": "fields",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "hills"
+    ]
+   },
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "earth",
+    "sub": "tunnel",
+    "dark": false
+   }
+  },
+  {
+   "text": "Schon nach wenigen Kilometern scheitert dein Bohrer an extrem heißen Gesteinsschichten.",
+   "see": "Schneidbrenner brennt an der Gesteinsschicht",
+   "place": "cave",
+   "time": "day",
+   "props": [
+    {
+     "type": "bohrer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "think",
+     "pos": "center",
+     "hold": "bohrer",
+     "emotion": "worried"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Im Erdmantel herrschen nämlich brutale Temperaturen von über eintausend Grad Celsius.",
+   "see": "Der Kerl schwitzt extrem in einer Schutzkleidung",
+   "place": "earthmantle",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "float",
+     "emotion": "worried",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_outfit": "heatsuit"
+    }
+   ],
+   "overlay": {
+    "type": "card",
+    "text": "1000 °C HITZE"
+   }
+  },
+  {
+   "text": "Im inneren Kern steigen die Werte sogar auf extrem heiße sechstausend Grad an.",
+   "see": "Zähler über die Temperatur im inneren Erdkern",
+   "place": "cave",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "earth",
+    "sub": "core",
+    "text": "6000 GRAD",
+    "dark": false
+   }
+  },
+  {
+   "text": "Angenommen du besitzt ein unzerstörbares Schutzschild und springst trotzdem hinein.",
+   "see": "Person springt mit geschlossenen Augen ins Loch",
+   "place": "earthtunnel",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "float",
+     "emotion": "worried",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "overlay": {
+    "type": "card",
+    "text": "SCHUTZSCHILD"
+   }
+  },
+  {
+   "text": "Du denkst vielleicht, dass du einfach unten herausfällst.",
+   "see": "Person fliegt fröhlich durch eine schwarze Röhre",
+   "place": "earthtunnel",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "float",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ]
+  },
+  {
+   "text": "Falsch, denn die Luft im Tunnel bremst deinen freien Fall stark ab.",
+   "see": "Wind weht stark gegen die abfallende Figur",
+   "place": "earthmantle",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "float",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "overlay": {
+    "type": "card",
+    "text": "LUFTREIBUNG"
+   }
+  },
+  {
+   "text": "Zudem wird die Luft nach unten hin immer dichter und heißer.",
+   "see": "Person wird symbolisch von schweren Pfeilen zusammengedrückt",
+   "place": "earthmantle",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "float",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close"
+  },
+  {
+   "text": "Aber was passiert, wenn wir vorher die gesamte Luft aus dem Loch absaugen?",
+   "see": "Eine Vakuumpumpe saugt die Luft aus dem Loch",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "hills"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "erdloch",
+     "pos": 250
+    },
+    {
+     "type": "airpump",
+     "pos": 600
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "emotion": "shocked",
+     "emote": "",
+     "speaks": false,
+     "hold": "",
+     "say": "",
+     "pos": 930,
+     "facing": "left",
+     "action": "point"
+    }
+   ],
+   "overlay": {
+    "type": "tag",
+    "text": "VAKUUM-TUNNEL"
+   }
+  },
+  {
+   "text": "Im Vakuum rast du ungebremst mit Höchstgeschwindigkeit in die Tiefe.",
+   "see": "Person saust blitzschnell nach unten",
+   "place": "earthtunnel",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "float",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ]
+  },
+  {
+   "text": "Nach etwa einundzwanzig Minuten erreicht deine Reise den eigentlichen Erdmittelpunkt.",
+   "see": "Tachometer zeigt eine riesige Kilometerzahl im Zentrum",
+   "place": "cave",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "earth",
+    "sub": "center",
+    "text": "21 MINUTEN",
+    "dark": false
+   }
+  },
+  {
+   "text": "Hier wiegst du plötzlich absolut gar nichts mehr und bist schwerelos.",
+   "see": "Person schwebt entspannt im Zentrum der Erde",
+   "place": "earthcore",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "float",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ]
+  },
+  {
+   "text": "Doch dein Schwung schießt dich einfach direkt weiter nach oben.",
+   "see": "Person schießt wie eine Rakete wieder aufwärts",
+   "place": "earthtunnel",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "float",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close"
+  },
+  {
+   "text": "Die Gravitation bremst dich auf der anderen Seite wieder ab.",
+   "see": "Grafik zeigt verlangsamende Bewegung durch Schwerkraft",
+   "place": "cave",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "earth",
+    "sub": "fall",
+    "dark": false
+   }
+  },
+  {
+   "text": "Nach insgesamt zweiundvierzig Minuten kommst du am Ende genau zum Stillstand.",
+   "see": "Person stoppt exakt auf Höhe der Erdoberfläche",
+   "place": "beach",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "palms"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "erdloch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "blink",
+     "emotion": "happy",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "card",
+    "text": "42 MINUTEN GESAMT"
+   }
+  },
+  {
+   "text": "Wenn dich dort niemand festhält, fällst du endlos hin und her.",
+   "see": "Animation einer Figur, die wie ein Pendel in der Erde hin und her schwingt",
+   "place": "space",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "earth",
+    "sub": "swing",
+    "dark": false
+   }
+  },
+  {
+   "text": "Die Erdrotation lässt dich außerdem seitlich gegen die Wände krachen.",
+   "see": "Person prallt heftig gegen die Tunnelwand",
+   "place": "earthtunnel",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "float",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 330
+    }
+   ]
+  },
+  {
+   "text": "Ohne Schutzschild würdest du allerdings niemals lebend auf der anderen Seite ankommen.",
+   "see": "Person sitzt ratlos im bunten Zentrum fest",
+   "place": "earthmantle",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "float",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ]
+  }
+ ]
+}
