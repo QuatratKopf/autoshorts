@@ -12463,5 +12463,46 @@
   "slot": "2026-12-06 18:00",
   "review_at": 1796570181.0206025,
   "error": "Bei der Prüfung verworfen: Prüfung: Nachtstraße statt Schlafzimmer, Wecker fehlt bei wörtlicher Rede, Mutter im Zimmer, Schere am Boden"
+ },
+ {
+  "id": 310,
+  "category": "comedy",
+  "topic": "Ich habe mir einen Wecker gekauft, der mir jeden Morgen meine Browser-Verlauf vorliest",
+  "status": "rendered",
+  "created": 1796573558.0052025,
+  "title": "Mein Wecker liest meinen Browserverlauf vor",
+  "description": "Was dein Wecker am Morgen sagt, wenn er plötzlich alles weiß.\nEin normaler Morgen eskaliert komplett durch den Browserverlauf.\nLiest dein Wecker auch deine geheimen Tabs vor?",
+  "hashtags": [
+   "#shorts",
+   "#comedy",
+   "#wecker",
+   "#verlauf",
+   "#foryou",
+   "#viral",
+   "#humor",
+   "#eskalation"
+  ],
+  "tags": [
+   "browserverlauf",
+   "wecker",
+   "smarter wecker",
+   "comedy",
+   "eskalation",
+   "lustige geschichten",
+   "gen z",
+   "internet kultur"
+  ],
+  "thumb_text": "MEIN WECKER WEISS ALLES",
+  "missing": null,
+  "cover_ms": 83919,
+  "duration": 83.8,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
