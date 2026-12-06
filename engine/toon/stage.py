@@ -1313,7 +1313,7 @@ def auto_graphic(text, hud=""):
     kick = str(hud or "")[:36]
     if not _re.search(r"\d|\bTAG\b|\bJAHR", kick.upper()):
         kick = ""                                         # ein bloßer Ort („WALD“) ist keine Überschrift für eine Zahl
-    if "?" in raw and _re.search(r"\b(warum|wieso|weshalb)\b", low):
+    if "?" in raw and _re.search(r"\b(warum|wieso|weshalb)\b", low) and len(raw.split()) <= 7:   # lange Frage mit Dingen („Warum kaufst du im Internet dreißig Dosen billigen Bohneneintopf?“): die Dinge zeigen, kein Fragezeichen vor leerem Grund (Prüfung 6.12.2026, Video 309)
         return {"type": "question", "text": _re.search(r"\b(warum|wieso|weshalb)\b", low).group(1).upper() + "?"}
     if _re.search(r"ganz europa|in europa|europaweit|europäisch|\beu\b|eu-staaten|quer durch europa", low):
         hot = sorted({v for k, v in graphics.REGION_WORDS.items() if k in low})
@@ -2941,6 +2941,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
     _angler_story(scenes, topic)
     _door_people(scenes, main_id)
     _wecker_story(scenes, topic, main_id)
+    _hand_work(scenes)
     _robovac_story(scenes, topic, main_id, cast)
     _vacuum_story(scenes, topic, main_id)
     _exo_story(scenes, topic, main_id)
@@ -6402,6 +6403,9 @@ WECKER_ANGRY_RE = (r"schrie|schrei|brüll|droh|terror|befahl|befiehl|zwing|bestr
                    r"kommandier|verbiet|verbot|verlang|forder|snooze|schlummer|heult|piept|gnade")
 WECKER_HAPPY_RE = r"\blob|motivier|lieblings|kompliment|freundlich|fröhlich|gratulier|nett\b|charmant|lächel|summt"
 WECKER_SOFT_RE = r"sanft|leise|flüster|säusel|zuckersüß|ganz ruhig|ruhiger stimme"
+WECKER_QUOTE_RE = r"\bguten morgen\b|\bdu\b|\bdir\b|\bdich\b|\bdein\w*\b"
+WECKER_APART_RE = r"\bdrinnen\b|\bnebenan\b|im (?:anderen|nächsten) (?:zimmer|raum)|hinter der (?:\w+ )?tür"
+WECKER_CALLS_RE = r"(?:wecker|\ber\b|gerät) (?:\w+ ){0,5}(?:polizei|notruf|feuerwehr|\bsek\b) (?:\w+ ){0,2}(?:gerufen|angerufen|alarmiert|verständigt)|ruft (?:\w+ ){0,3}(?:polizei|notruf)"
 WECKER_REF_RE = r"wecker|\b(?:er|ihm|ihn)\b|\bgerät|\bkiste\b|\bding\b|snooze|schlummer"
 
 
@@ -6517,6 +6521,46 @@ def _barbell(frame, cx, y, k):
         d.rounded_rectangle((px - 8 * k, y - 20 * k, px + 8 * k, y + 20 * k), 5 * k, fill=(150, 158, 174))
 
 
+PLACE_TAGS = {"hallway": r"flur|diele|gang", "bedroom": r"schlafzimmer", "kitchen": r"küche", "livingroom": r"wohnzimmer", "office": r"büro|arbeitszimmer",
+              "bathroom": r"bad|badezimmer", "street": r"straße", "park": r"park", "classroom": r"klassenzimmer|schule", "supermarket": r"supermarkt", "forest": r"wald"}
+CUT_WORK_RE = r"schneid\w*|geschnitten|schnipp\w*|zerschn\w*"
+SIP_FROM_RE = r"\b(?:trink\w*|schlürf\w*|löffel\w*|esse?\b|isst|nipp\w*)\b (?:\w+ ){0,5}aus (?:einer|der|meiner|seiner|ihrer|dem|einem|meinem) "
+
+
+def _hand_work(scenes):
+    """Prüfung 6.12.2026 (Video 309 „Mein Wecker liest meinen Browserverlauf vor“): „… das WLAN Kabel mit einer Schere durchzuschneiden“ zeigte die Figur
+    mit leeren Händen, die Schere lag klein am Boden; „trinke kalten Kaffee aus einer Müslischüssel“ stellte die Schüssel auf einen Tisch neben den Kopf
+    der Sitzenden. Wer mit der Schere schneidet oder aus einer Schüssel trinkt, hält sie in der Hand. Ein Schild, das nur den Ort des Bilds
+    wiederholt („FLUR“ im Flur), entfällt."""
+    for sc in scenes:
+        if not isinstance(sc, dict) or str(sc.get("shot") or "") in ("graphic", "mirror"):
+            continue
+        low = str(sc.get("text") or "").lower()
+        ov = sc.get("overlay")
+        rp = places.resolve(backdrop(sc)) if not isinstance(backdrop(sc), dict) else ""
+        if isinstance(ov, dict) and str(ov.get("type") or "") == "tag" and rp in PLACE_TAGS and re.fullmatch(r"(?:im |in der |am |auf der )?(?:" + PLACE_TAGS[rp] + r")", str(ov.get("text") or "").lower().strip()):
+            sc["overlay"] = None
+        humans = [a for a in (sc.get("actors") or []) if isinstance(a, dict) and not a.get("kind")]
+        if not humans or humans[0].get("hold") or not isinstance(sc.get("props"), list):
+            continue
+        me = humans[0]
+        if re.search(CUT_WORK_RE, low) and re.search(r"\bschere\b", low) and extras.held_key("scissors").startswith("prop:"):
+            sc["props"] = [q for q in sc["props"] if _pkey(q) != "scissors"]
+            me["hold"] = "scissors"
+            if str(me.get("action") or "").lower() in ("", "idle", "talk", "think", "look_around", "shocked"):
+                me["action"] = "point"
+            if str(sc.get("shot") or "") in ("insert", "event"):
+                sc["shot"] = ""
+        elif re.search(SIP_FROM_RE, low):
+            dish = next((q for q in sc["props"] if extras.held_key(_pkey(q)) and re.search(r"sch(?:ü|ue)ssel|schale|tasse|becher|glas|bowl|cup|mug|dose|topf|eimer|flasche|teller", _pkey(q))), None)
+            if dish is not None:
+                me["hold"] = _pkey(dish)
+                sc["props"] = [q for q in sc["props"] if q is not dish]
+                sc["_no_insert"] = True
+                if str(sc.get("shot") or "") in ("insert", "event"):
+                    sc["shot"] = ""
+
+
 def wecker_story(scenes, topic=""):
     texts = [str(sc.get("text") or "").lower() for sc in scenes if isinstance(sc, dict)]
     if "wecker" not in str(topic or "").lower() and sum("wecker" in x for x in texts) < 3:
@@ -6529,14 +6573,21 @@ def _wecker_story(scenes, topic="", main_id="du"):
     if not wecker_story(scenes, topic):
         return scenes
     n_side, prev_solo = 0, False
+    all_w = [str(sc.get("text") or "").lower() for sc in scenes if isinstance(sc, dict)]
+    first_person = sum(1 for x in all_w if re.search(r"\b(?:ich|mich|mir|mein\w*)\b", x)) * 3 >= len(all_w)
     for i, sc in enumerate(scenes):
         if not isinstance(sc, dict):
             continue
         low = str(sc.get("text") or "").lower()
         shot = str(sc.get("shot") or "")
-        if shot in ("graphic", "mirror") or not re.search(WECKER_REF_RE, low):
+        # Wörtliche Rede des Weckers (Prüfung 6.12.2026, Video 309): Die Geschichte wird in der Ich-Form erzählt, also spricht in Sätzen mit „du“ der Wecker
+        # („Guten Morgen, du hast gestern um drei Uhr nachts nach Katzen in Pullovern gesucht.“ zeigte die Figur allein nachts auf der Straße).
+        quote = first_person and bool(re.search(WECKER_QUOTE_RE, low)) and not re.search(r"\b(?:ich|mich|mir|mein\w*)\b", low)
+        if shot in ("graphic", "mirror") or not (re.search(WECKER_REF_RE, low) or quote):
             prev_solo = False
             continue
+        if quote and re.search(r"guten morgen|\bgestern\b|\bletzte nacht\b", low) and str(sc.get("time") or "") == "night":
+            sc["time"] = "day"                             # der Wecker erzählt am Morgen von gestern Nacht: es ist hell
         acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
         if any(not a.get("kind") and str(a.get("id") or "").lower() not in MAIN_IDS + (str(main_id).lower(),) and not str(a.get("id") or "").startswith("_")
                for a in acts) and "wecker" not in low:
@@ -6545,6 +6596,19 @@ def _wecker_story(scenes, topic="", main_id="du"):
         had_id = any("wecker" in str(a.get("id") or "").lower() and not a.get("kind") for a in acts)
         acts = [a for a in acts if str(a.get("kind") or "").lower() not in ("robot", "agent", "wecker") and "wecker" not in str(a.get("id") or "").lower()]
         human = next((a for a in acts if not a.get("kind")), None)
+        if human is not None and re.search(WECKER_APART_RE, low) and not re.search(r"\b(?:ich|mich|mir)\b", low):
+            human = None                                  # „Das Gerät steht drinnen auf dem Nachttisch“ (die Figur sitzt im Flur): der Wecker allein (Video 309)
+        if human is not None and extras.PROP_ALIASES.get(str(human.get("hold") or "").replace("prop:", "").lower(), str(human.get("hold") or "").replace("prop:", "").lower()) in ("lib_wecker", "clock", "lib_stoppuhr", "wecker"):
+            human["hold"] = ""                            # der Wecker steht als Figur da – kein zweiter kleiner Wecker in der Hand (Video 309, Schlussbild)
+        if human is not None and re.search(WECKER_CALLS_RE, low):
+            if extras.held_key(human.get("hold")) in ("phone", "call"):
+                human["hold"] = ""                        # „Der Wecker hat einfach die Polizei gerufen“: nicht die Figur hält das Handy (Video 309)
+            if isinstance(sc.get("props"), list):
+                sc["props"] = [q for q in sc["props"] if extras.held_key(_pkey(q)) not in ("phone", "call")]
+        if quote and human is not None:
+            human.update(action="shocked" if str(human.get("action") or "").lower() in ("", "idle", "talk", "think", "look_around", "walk", "shocked") else human.get("action"),
+                         emotion=str(human.get("emotion") or "") or "shocked", speaks=False)
+            human.pop("to", None)
         if human is None and had_id and "wecker" not in str(topic or "").lower():
             # Nebenrolle: das Drehbuch besetzt nur „wecker“ (ohne kind) – sonst standen zwei Wecker da und kein Mensch (Video 262)
             human = {"id": main_id, "action": "shiver", "emotion": "scared", "emote": "", "say": "", "hold": "", "speaks": False}
@@ -6554,7 +6618,7 @@ def _wecker_story(scenes, topic="", main_id="du"):
         happy = bool(re.search(WECKER_HAPPY_RE, low)) and not angry and not soft and not lol
         press = bool(re.search(r"drück\w* (?:\w+ ){0,3}(?:snooze|schlummer|den wecker|die taste|den knopf)|(?:snooze|schlummer)\w*[- ]?(?:taste|knopf)?\w* (?:\w+ ){0,2}(?:gedrückt|drück)", low))
         w = {"id": "_wecker", "kind": "wecker", "action": "laugh" if lol else "soft" if soft else "ring" if angry else "idle",
-             "emotion": "angry" if angry else "happy" if (happy or lol) else "", "emote": "", "say": "", "hold": "", "speaks": False}
+             "emotion": "angry" if angry else "happy" if (happy or lol) else "", "emote": "", "say": "", "hold": "", "speaks": bool(quote)}
         solo = lol and not prev_solo and bool(re.search(r"lach|kicher", low)) and not isinstance(sc.get("overlay"), dict)   # „antwortete mit einem eiskalten Roboterlachen“: der Wecker allein, groß, lacht
         if isinstance(sc.get("props"), list):
             sc["props"] = [q for q in sc["props"] if _pkey(q) not in ("lib_wecker", "clock", "lib_stoppuhr")]
@@ -7877,6 +7941,8 @@ RELATIVES = [(r"\b(?:oma|omas|omi|omis|großmutter)\b", "oma", {"hair": "bun", "
              (r"\b(?:schwester|schwesterchen)\b", "schwester", {"hair": "ponytail", "hair_color": "braun", "shirt": "pink", "gender": "w", "size": 0.9}),
              (r"\b(?:bruder|brüderchen)\b", "bruder", {"hair": "short", "hair_color": "braun", "hat": "cap", "shirt": "orange", "size": 0.9})]
 SELF_RE = r"\b(?:du|dich|dir|dein\w*|ich|mich|mir|mein\w*|wir|uns|unser\w*)\b"
+RELATIVE_REMOTE_RE = (r"\b(?:hat|haben|hatte) (?:\w+ ){0,5}angerufen|\bruf(?:t|en) (?:\w+ ){0,4}an\b|\brief(?:en)? (?:\w+ ){0,4}an\b|\bam telefon\b|"
+                      r"\bschreib(?:t|en) (?:mir|dir|uns)\b|\bhat (?:mir|dir|uns) (?:\w+ ){0,3}geschrieben|\bschickt (?:mir|dir|uns) (?:\w+ ){0,3}(?:nachricht|sprachnachricht)")
 RELATIVE_IDIOM_RE = r"vater staat|mutter natur|mutter erde|vater unser|großer bruder sieht|big brother|mutter aller|vater aller|mutter(?:sprache|land|mal|schiff|boden|kuchen|leib)|vater(?:land|schaft)"
 
 
@@ -8475,6 +8541,13 @@ def _relatives(scenes):
         found = sorted(((m.start(), key, look) for pat, key, look in RELATIVES for m in [_re.search(pat, low)] if m), key=lambda x: x[0])[:2]
         found = [(pos, key, look) for pos, key, look in found if not any(key in str(a.get("id") or "").lower() for a in acts)]
         if not found or any(a.get("kind") for a in acts):  # Tier-Szenen bleiben, wie sie sind („die Mutter säugt ihre Jungen“)
+            continue
+        if _re.search(RELATIVE_REMOTE_RE, low) and any(not a.get("kind") for a in acts):
+            # „Meine Mutter hat bereits dreimal angerufen“: sie ist am Telefon, nicht im Zimmer – die Hauptfigur hält das Handy ans Ohr (Prüfung 6.12.2026, Video 309: Mama stand lachend im Wohnzimmer)
+            lead_r = next(a for a in acts if not a.get("kind"))
+            if not lead_r.get("hold") and _re.search(r"angerufen|\bruft|\brief|anruf|telefon", low):
+                lead_r["hold"] = "call"
+            sc["_no_insert"] = True
             continue
         creature = [a for a in acts if a.get("kind")][:1]
         humans = [a for a in acts if not a.get("kind")]
@@ -9195,9 +9268,15 @@ def _auto_tags(scenes):
         prev = bool(has and str(sc["overlay"].get("type")) == "tag")
 
 
+INDOOR_ROOMS = ("bedroom", "livingroom", "kitchen", "hallway", "office", "bathroom", "classroom", "diningroom", "basement", "attic")
+
+
 def backdrop(scene):
     """Was als Hintergrund gezeichnet wird: Baukasten-Landschaft (backdrop) oder ein fester Ort."""
     b = scene.get("backdrop")
+    if isinstance(b, dict) and not b.get("elements") and isinstance(scene.get("place"), str) and scene.get("place") \
+            and places.resolve(scene.get("place")) in INDOOR_ROOMS:
+        return scene.get("place")                         # Baukasten ohne Bausteine (nur Himmel/Boden) zu einem Zimmer: das Zimmer gilt – „Guten Morgen …“ im Schlafzimmer spielte auf einer leeren Nachtstraße (Prüfung 6.12.2026, Video 309)
     if isinstance(b, dict) and (b.get("elements") or b.get("ground") or b.get("sky")):
         return b
     return scene.get("place")
@@ -10067,6 +10146,8 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
     moving = any(a["x0"] != a["x1"] for a in actors)
     big = 1.5 if shot == "event" else 1.15
     ins = [k for k, _ in props if extras.PROP_ALIASES.get(k, k) in extras.PROPS][:2] if shot == "insert" else []
+    if shot == "insert" and not ins:
+        shot = ""                                         # Großaufnahme ohne Ding (die Regie hat es später gestrichen): normale Einstellung – sonst stand die Figur vor leerem Grund (Prüfung 6.12.2026, Video 309)
     gfx = graphics.clean(scene.get("graphic")) if shot == "graphic" else None
     mir = str(scene.get("mirror") or "") if shot == "mirror" and str(scene.get("mirror") or "") in MIRROR_STATES else ""   # Blick in den Spiegel: eigenes Bild (_mirror_frame)
     if gfx and hyper.handles(gfx) and hyper.render(gfx, dur, out, str(scene.get("mood") or "").lower(), still):
@@ -10160,6 +10241,8 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
         cam["ay"] = 1450.0                                                  # nur Tiere am Boden: Die Kamera zoomt um einen Punkt unter der Bodenlinie, die Füße rücken dabei nach oben – der Fixpunkt oben schob Bärtierchen und Löwe sonst in die Untertitel (Video 137)
     if place == "cockpit" and any(a_g.get("action") == "sit" and not a_g["kind"] for a_g in actors):
         cam["ay"] = 1180.0                                                  # sitzt im Pilotensitz: Der Kopf ist tiefer als bei einer stehenden Figur – mit dem Fixpunkt oben lag die Untertitel-Zeile quer über dem Gesicht (Video 258)
+    if actors and place != "cockpit" and not cam.get("ay") and cam.get("tight") and all(a_g.get("action") == "sit" and not a_g["kind"] for a_g in actors):
+        cam["ay"] = 1180.0                                                  # alle sitzen (im Flur auf der Kiste, auf dem Sofa): Kopf tiefer als im Stehen – die Untertitel lagen quer über Mund und Schüssel (Prüfung 6.12.2026, Video 309)
     if (scene.get("_balloon") and isinstance(scene.get("overlay"), dict)) or scene.get("_probe"):
         cam["punch"] = None                                                 # kein Sprung ins Bild: der Ballon wüchse sonst unter das Schild
     if ov_kind == "card" and cam.get("tight") and len(actors) == 1 and not actors[0]["kind"] and _card_lines((scene.get("overlay") or {}).get("text")) > 1:

@@ -1757,12 +1757,12 @@
     "#foryou",
     "#viral",
     "#humor",
-    "#escalation"
+    "#eskalation"
    ],
    "tags": [
     "browserverlauf",
     "wecker",
-    "morgengruppe",
+    "smarter wecker",
     "comedy",
     "eskalation",
     "lustige geschichten",
@@ -1923,7 +1923,7 @@
       "text": "3:00 UHR"
      },
      "see": "Der Wecker spricht im Schlafzimmer über nachempfundene Suchanfragen.",
-     "time": "night",
+     "time": "day",
      "props": [
       "wecker"
      ],
@@ -1939,11 +1939,6 @@
      ],
      "shot": "wide",
      "mood": "tense",
-     "backdrop": {
-      "sky": "night",
-      "ground": "road",
-      "elements": []
-     },
      "who_desc": "",
      "place_desc": "cozy bedroom with a bed, a bedside table, and a window with morning light",
      "hud": "",
@@ -2026,7 +2021,7 @@
      "status": ""
     },
     {
-     "text": "Zweitens liest er nun jeden Verlauf laut vor, egal wie peinlich er ist.",
+     "text": "Seitdem liest er jeden Verlauf laut vor, egal wie peinlich er ist.",
      "image": "Du sits on the floor holding her head while the clock reads from a long paper scroll",
      "who": [
       "du",

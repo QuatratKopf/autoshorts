@@ -82,6 +82,11 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    Zeilen der Beschreibung mit Ziffern, die der Sprecher als Wort sagt („42 Minuten“), streicht `writer.polish` – Zahlen dort ausschreiben. Fachwörter mit anderer
    Alltagsbedeutung („evakuieren“ für luftleer pumpen) im Drehbuch ersetzen.
 
+   Sprechende Dinge und leere Baukästen (6.12.2026, Videos 309 → 310): Die Text-KI gab einer Schlafzimmer-Szene einen Baukasten-Hintergrund ohne Bausteine
+   (`backdrop: {sky: night, ground: road}`) – die Figur stand auf einer leeren Nachtstraße. Im Bildplan auf `backdrop` bei Zimmer-Szenen achten. Wörtliche Rede
+   eines Geräts („Guten Morgen, du hast gestern …“) nennt das Gerät nicht: prüfen, dass es im Bild spricht. Wer anruft, steht nicht im Zimmer; wer schneidet
+   oder trinkt, hält Schere oder Tasse in der Hand; ein Schild, das nur den Ort wiederholt („FLUR“), ist überflüssig.
+
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt
 durch keine hindurch; nichts ragt in die Überschrift; kein leeres Bild am Schluss (Video endet kurz nachdem die Kugel weg ist, oben steht die

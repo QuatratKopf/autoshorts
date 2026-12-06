@@ -51966,10 +51966,9 @@
  "müslischüssel": {
   "name": "müslischüssel",
   "aliases": [
-   "schüssel",
-   "müsli",
-   "schale",
-   "cerealienschüssel"
+   "müslischale",
+   "cerealienschüssel",
+   "müslischüsseln"
   ],
   "height_m": 0.1,
   "sky": false,

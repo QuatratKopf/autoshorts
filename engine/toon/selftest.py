@@ -4623,6 +4623,34 @@ def main():
         assert T[5].get("_shaft") == "fast", ("nach dem Absaugen: ungebremst", T[5].get("_shaft"))
         assert stage._card_lines("42 MINUTEN GESAMT") == 2 and stage._card_lines("LUFTREIBUNG") == 1
     check("Prüfung 6.12. (306): Zeile unter dem Erd-Schnitt über den Untertiteln, Einblendung im Schacht ganz oben, kein Dampf vor dem Gesicht", _pruef306)
+
+    def _pruef309():                                             # Prüfung 6.12.2026, Video 309 „Mein Wecker liest meinen Browserverlauf vor“
+        A = lambda act="idle", **kw: {"id": "du", "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Mein neuer Wecker liest jeden Morgen meinen Browserverlauf vor.", "place": "bedroom", "props": ["wecker", "table"], "actors": [A("shocked")]},
+             {"text": "Guten Morgen, du hast gestern um drei Uhr nachts nach Katzen in Pullovern gesucht.", "place": "bedroom", "time": "night", "props": ["wecker"],
+              "backdrop": {"sky": "night", "ground": "road", "elements": []}, "actors": [A("shocked", emotion="shocked")]},
+             {"text": "Warum kaufst du im Internet dreißig Dosen billigen Bohneneintopf?", "place": "kitchen", "props": ["cans", "table"], "actors": [A("talk")]},
+             {"text": "Meine Mutter hat bereits dreimal angerufen und fragt nach meiner mentalen Gesundheit.", "place": "livingroom", "props": ["sofa"], "actors": [A("sit", emotion="worried")]},
+             {"text": "Gestern Abend habe ich versucht, das WLAN Kabel mit einer Schere durchzuschneiden.", "place": "office", "props": ["scissors", "router"], "actors": [A("talk", emotion="angry")]},
+             {"text": "Der Wecker hat einfach die Polizei gerufen und behauptet, ich sei ein Cyberterrorist.", "place": "hallway", "props": ["wecker", "phone"], "actors": [A("shocked")]},
+             {"text": "Jetzt sitze ich im Flur, trinke kalten Kaffee aus einer Tasse und warte auf das SEK.", "place": "hallway", "props": ["cup"], "actors": [A("sit", emotion="sad")], "overlay": {"type": "tag", "text": "FLUR"}},
+             {"text": "Das Gerät steht drinnen auf dem Nachttisch und zählt laut den Countdown bis zum Zugriff.", "place": "bedroom", "props": ["wecker", "table"], "actors": [A("cower", emotion="scared")]},
+             {"text": "Ich habe mir einen intelligenten Wecker gekauft, der mich morgens weckt.", "place": "bedroom", "props": ["wecker"], "actors": [A("talk", emotion="happy")]}]
+        stage.direct(T, [(i * 4.2, i * 4.2 + 4.2) for i in range(len(T))], "Ich habe mir einen Wecker gekauft, der mir jeden Morgen meinen Browser-Verlauf vorliest Mein Wecker liest meinen Browserverlauf vor", "comedy", "cartoon", {"du": {"shirt": "blau"}, "wecker": {"kind": "wecker"}})
+        kinds = lambda sc: [str(a.get("kind") or "") for a in sc.get("actors") or [] if isinstance(a, dict)]      # noqa: E731
+        me = lambda sc: next((a for a in sc.get("actors") or [] if isinstance(a, dict) and not a.get("kind")), {})      # noqa: E731
+        assert stage.backdrop(T[1]) == "bedroom" and T[1].get("time") != "night" and T[1].get("shot") != "insert" and "wecker" in kinds(T[1]), ("„Guten Morgen, du hast gestern …“: der Wecker spricht am Morgen im Schlafzimmer", T[1].get("time"), T[1].get("shot"), kinds(T[1]), stage.backdrop(T[1]))
+        assert T[2].get("shot") != "graphic" or (T[2].get("graphic") or {}).get("type") != "question", ("lange Warum-Frage mit Dosen: kein Fragezeichen-Schaubild", T[2].get("graphic"))
+        assert stage.auto_graphic("Warum ist das so?")["type"] == "question"
+        assert not any(str(a.get("id")) == "mama" for a in T[3]["actors"]) and me(T[3]).get("hold") == "call", ("Mutter hat angerufen: sie steht nicht im Zimmer, die Figur telefoniert", T[3]["actors"])
+        assert me(T[4]).get("hold") == "scissors" and not [q for q in T[4].get("props") or [] if stage._pkey(q) == "scissors"], ("mit der Schere schneiden: Schere in der Hand", T[4].get("actors"), T[4].get("props"))
+        assert extras.held_key(me(T[5]).get("hold")) not in ("phone", "call") and not [q for q in T[5].get("props") or [] if extras.held_key(stage._pkey(q)) in ("phone", "call")], ("der Wecker ruft die Polizei: die Figur hält kein Handy", T[5].get("actors"), T[5].get("props"))
+        assert not T[6].get("overlay"), ("Schild FLUR im Flur entfällt", T[6].get("overlay"))
+        assert me(T[6]).get("hold"), ("trinkt aus der Tasse: Tasse in der Hand", T[6].get("actors"), T[6].get("props"))
+        assert kinds(T[7]) == ["wecker"], ("„steht drinnen auf dem Nachttisch“: der Wecker allein", T[7].get("actors"))
+        assert "wecker" in kinds(T[8]) and "wecker" not in str(me(T[8]).get("hold") or "") and str(me(T[8]).get("hold") or "") != "clock", ("kein zweiter Wecker in der Hand", T[8].get("actors"))
+        frame({"place": "bedroom", "shot": "", "props": [], "actors": [A("shocked")]})
+    check("Prüfung 6.12. (309): Wecker spricht in wörtlicher Rede, Mutter am Telefon, Schere/Tasse in der Hand, kein Schild mit dem Ort, kein leerer Baukasten im Zimmer", _pruef309)
     print(f"{count[0]} Prüfungen, {len(errors)} Fehler")
     import collections
     for line, n in collections.Counter(e.strip().splitlines()[-1] + "  @ " + e.strip().splitlines()[-3].strip()[:90] for e in errors).most_common(30):

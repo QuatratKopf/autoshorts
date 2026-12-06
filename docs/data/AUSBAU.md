@@ -1632,3 +1632,14 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
 - Selbsttest: `_pruef306`.
 - Noch offen: Die Zeilen der Schaubilder `echo` und `voice` stehen weiter bei 1250 und ragen rund 30 Pixel in die Untertitel-Zeile – höher lägen sie auf den Schildern
   „DU / FREUND“ und „KNOCHEN / LUFT“; dafür müssten beide Schaubilder nach oben rücken. Der „Bohrer“ ist weiter die Akku-Bohrmaschine in der Höhle; das „Schutzschild“ ist nur ein Stempel (keine Schutzblase um die Figur); im freien Fall steht die Figur aufrecht.
+
+## Prüfung 6.12.2026, Video 309 „Mein Wecker liest meinen Browserverlauf vor“
+- `stage.backdrop`: Baukasten ohne `elements` zu einem Zimmer (`INDOOR_ROOMS`) zählt nicht – das Zimmer wird gezeichnet (vorher: leere Nachtstraße im „Schlafzimmer“).
+- `stage._wecker_story`: In Ich-Geschichten spricht in Sätzen mit „du/dir/dein/Guten Morgen“ der Wecker (`WECKER_QUOTE_RE`) – er steht im Bild, die Figur erschrickt;
+  „Guten Morgen … gestern … nachts“ bleibt Tag. „steht drinnen/nebenan“ (`WECKER_APART_RE`) zeigt den Wecker allein. Ruft der Wecker die Polizei
+  (`WECKER_CALLS_RE`), hält die Figur kein Handy. Kein zweiter kleiner Wecker in der Hand, wenn der Wecker als Figur dasteht.
+- `stage._relatives`: Verwandte, die anrufen oder schreiben (`RELATIVE_REMOTE_RE`), stehen nicht im Zimmer; die Hauptfigur hält das Handy ans Ohr (`hold: call`).
+- `stage._hand_work`: Schere beim Schneiden und Schüssel/Tasse beim Trinken „aus einer …“ liegen in der Hand; ein Schild, das nur den Ort wiederholt (`PLACE_TAGS`), entfällt.
+- `stage.auto_graphic`: Warum-Frage nur bis sieben Wörter als Fragezeichen-Schaubild – längere Fragen zeigen ihre Dinge.
+- `stage.render_scene`: Großaufnahme (`insert`) ohne Ding wird zur normalen Einstellung; sitzen alle Figuren, liegt der Kamera-Fixpunkt tiefer (`ay` 1180), damit die
+  Untertitel nicht über dem Gesicht liegen.
