@@ -12562,7 +12562,7 @@
   "id": 312,
   "category": "nachricht",
   "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, jede Lampe in deiner Wohnung herauszuschrauben – bis am letzten Tag ein helles Licht von unter deinem Fußboden leuchtet.",
-  "status": "rendered",
+  "status": "published",
   "created": 1796584545.76243,
   "title": "Diese unheimliche Nummer schickt dir einen Countdown",
   "description": "Was würdest du tun, wenn dein Handy um drei Uhr nachts vibriert?\nEine unbekannte Nummer zwingt dich zu verrückten Dingen in deiner Wohnung.\nWürdest du die Nachrichten löschen oder den Befehlen gehorchen?",
@@ -12596,6 +12596,12 @@
   },
   "thumb": true,
   "look": "noir",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b15bd31c82f1344dac38111",
+  "yt_status": "Zernio: published",
+  "yt_id": "K_dOBPvNiQA",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b15bd31c82f1344dac38111",
+  "error": null
  }
 ]
