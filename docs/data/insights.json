@@ -1,5 +1,5 @@
 {
- "updated": 1796516754.4675791,
+ "updated": 1796518551.534209,
  "enough": true,
  "counted": 71,
  "total": 74,
@@ -12,7 +12,7 @@
    "avg_views": 1956,
    "avg_likes": 42.7,
    "like_rate": 2.18,
-   "avg_score": 2614
+   "avg_score": 2615
   },
   {
    "slug": "liebe",
@@ -54,10 +54,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 5,
-   "avg_views": 1489,
+   "avg_views": 1490,
    "avg_likes": 32.0,
    "like_rate": 2.15,
-   "avg_score": 1981
+   "avg_score": 1982
   },
   {
    "slug": "storys",
@@ -140,9 +140,9 @@
   "unbekannte",
   "countdown",
   "nummer",
-  "scheibe",
+  "jede",
   "klassikers",
-  "eines"
+  "scheibe"
  ],
  "top": [
   {
