@@ -1665,3 +1665,6 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
 - Selbsttest: `_pruef311`.
 - Noch offen: Die Figur hebelt nicht sichtbar (sie steht zitternd neben dem Spalt); die Großaufnahme der Kellertür liegt auf blauem Grund statt im Keller; die Birne wird
   aus einer Tischlampe gedreht, nicht aus einer Deckenlampe (Stehen auf dem Stuhl gibt es nicht).
+- Nach dem Neubau (Video 312, hochgeladen) gesehen, noch nicht behoben: Die Untertitel-Zeile liegt in der weiten Einstellung quer über dem aufgestellten Brett und dem Spalt
+  (wie bei allen Dingen unter der Fußlinie); die Karte „HELLER ALS SONNE“ ist mit `_ov_low` = 3 sehr klein; das vibrierende Handy neben dem Bett liegt auf Höhe der Untertitel;
+  die Lampen-Szene ist unter dem Befehls-Zettel klein und dunkel; im Flur tauschen Nachbar und Hauptfigur beim Gegenschnitt die Seiten.
