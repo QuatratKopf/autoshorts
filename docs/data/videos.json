@@ -12424,7 +12424,7 @@
   "id": 309,
   "category": "comedy",
   "topic": "Ich habe mir einen Wecker gekauft, der mir jeden Morgen meine Browser-Verlauf vorliest",
-  "status": "review",
+  "status": "discarded",
   "created": 1796569758.738722,
   "title": "Mein Wecker liest meinen Browserverlauf vor",
   "description": "Was dein Wecker am Morgen sagt, wenn er plötzlich alles weiß.\nEin normaler Morgen eskaliert komplett durch den Browserverlauf.\nLiest dein Wecker auch deine geheimen Tabs vor?",
@@ -12461,6 +12461,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-06 18:00",
-  "review_at": 1796570181.0206025
+  "review_at": 1796570181.0206025,
+  "error": "Bei der Prüfung verworfen: Prüfung: Nachtstraße statt Schlafzimmer, Wecker fehlt bei wörtlicher Rede, Mutter im Zimmer, Schere am Boden"
  }
 ]
