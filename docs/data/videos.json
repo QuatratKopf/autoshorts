@@ -12285,5 +12285,47 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7715910759942753575?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 306,
+  "category": "whatif",
+  "topic": "Was wäre, wenn du versuchst, ein Loch quer durch die Erde zu graben?",
+  "status": "review",
+  "created": 1796551774.9648879,
+  "title": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
+  "description": "Erforsche das ultimative Erdkern-Experiment!\nErlebe den freien Fall durch unseren Planeten.\nFinde heraus, was Physik wirklich möglich macht.",
+  "hashtags": [
+   "#shorts",
+   "#whatif",
+   "#wissenschaft",
+   "#physik",
+   "#erde",
+   "#fakten",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "loch durch die erde",
+   "was wäre wenn erde",
+   "erdkern hitze",
+   "schwerkraft physik",
+   "durch die erde fallen",
+   "wissenschaft einfach erklärt",
+   "what if deutsch"
+  ],
+  "thumb_text": "LOCH DURCH DIE ERDE?",
+  "missing": null,
+  "cover_ms": 71999,
+  "duration": 71.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-06 13:00",
+  "review_at": 1796552259.003641
  }
 ]
