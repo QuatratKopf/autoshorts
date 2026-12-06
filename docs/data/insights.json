@@ -1,5 +1,5 @@
 {
- "updated": 1796549213.6506245,
+ "updated": 1796551007.1275284,
  "enough": true,
  "counted": 72,
  "total": 74,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 9,
-   "avg_views": 1957,
+   "avg_views": 1960,
    "avg_likes": 42.7,
    "like_rate": 2.18,
-   "avg_score": 2616
+   "avg_score": 2619
   },
   {
    "slug": "liebe",
@@ -73,9 +73,9 @@
    "name": "🐾 Tierwelt",
    "n": 7,
    "avg_views": 1373,
-   "avg_likes": 34.0,
-   "like_rate": 2.48,
-   "avg_score": 1913
+   "avg_likes": 33.9,
+   "like_rate": 2.47,
+   "avg_score": 1911
   },
   {
    "slug": "motivation",
@@ -125,7 +125,7 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1957 Aufrufe, 2.18 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1960 Aufrufe, 2.18 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 722 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2095 zu 1562 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
@@ -141,8 +141,8 @@
   "countdown",
   "nummer",
   "jede",
-  "klassikers",
-  "eines"
+  "eines",
+  "klassikers"
  ],
  "top": [
   {
