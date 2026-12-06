@@ -1,27 +1,27 @@
 {
- "updated": 1796585871.1884658,
+ "updated": 1796587682.3526566,
  "enough": true,
  "counted": 74,
- "total": 76,
+ "total": 77,
  "needed": 6,
  "categories": [
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 9,
-   "avg_views": 1974,
+   "avg_views": 1975,
    "avg_likes": 42.7,
    "like_rate": 2.16,
-   "avg_score": 2633
+   "avg_score": 2634
   },
   {
    "slug": "liebe",
    "name": "💕 Liebe",
    "n": 1,
-   "avg_views": 1534,
+   "avg_views": 1535,
    "avg_likes": 65.0,
-   "like_rate": 4.24,
-   "avg_score": 2509
+   "like_rate": 4.23,
+   "avg_score": 2510
   },
   {
    "slug": "mysterien",
@@ -54,10 +54,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 6,
-   "avg_views": 1503,
+   "avg_views": 1505,
    "avg_likes": 31.0,
    "like_rate": 2.06,
-   "avg_score": 1978
+   "avg_score": 1980
   },
   {
    "slug": "storys",
@@ -75,7 +75,7 @@
    "avg_views": 1377,
    "avg_likes": 34.4,
    "like_rate": 2.5,
-   "avg_score": 1923
+   "avg_score": 1924
   },
   {
    "slug": "motivation",
@@ -125,9 +125,9 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1974 Aufrufe, 2.16 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1975 Aufrufe, 2.16 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 723 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2102 zu 1566 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2103 zu 1566 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -141,8 +141,8 @@
   "countdown",
   "nummer",
   "klassikers",
-  "scheibe",
-  "eines"
+  "eines",
+  "jede"
  ],
  "top": [
   {
