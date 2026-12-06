@@ -1,5 +1,5 @@
 {
- "updated": 1796562293.412777,
+ "updated": 1796564097.0665061,
  "enough": true,
  "counted": 73,
  "total": 75,
@@ -47,8 +47,8 @@
    "n": 12,
    "avg_views": 1587,
    "avg_likes": 41.8,
-   "like_rate": 2.63,
-   "avg_score": 2240
+   "like_rate": 2.64,
+   "avg_score": 2242
   },
   {
    "slug": "vergleich",
@@ -73,9 +73,9 @@
    "name": "🐾 Tierwelt",
    "n": 7,
    "avg_views": 1374,
-   "avg_likes": 34.0,
-   "like_rate": 2.47,
-   "avg_score": 1914
+   "avg_likes": 34.1,
+   "like_rate": 2.48,
+   "avg_score": 1916
   },
   {
    "slug": "motivation",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1963 Aufrufe, 2.17 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 722 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2101 zu 1564 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2102 zu 1564 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -141,8 +141,8 @@
   "countdown",
   "nummer",
   "klassikers",
-  "eines",
-  "scheibe"
+  "scheibe",
+  "jede"
  ],
  "top": [
   {
