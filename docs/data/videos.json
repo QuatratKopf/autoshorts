@@ -12468,7 +12468,7 @@
   "id": 310,
   "category": "comedy",
   "topic": "Ich habe mir einen Wecker gekauft, der mir jeden Morgen meine Browser-Verlauf vorliest",
-  "status": "rendered",
+  "status": "published",
   "created": 1796573558.0052025,
   "title": "Mein Wecker liest meinen Browserverlauf vor",
   "description": "Was dein Wecker am Morgen sagt, wenn er plötzlich alles weiß.\nEin normaler Morgen eskaliert komplett durch den Browserverlauf.\nLiest dein Wecker auch deine geheimen Tabs vor?",
@@ -12503,6 +12503,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b158bac5990f4b4547896cc",
+  "yt_status": "Zernio: published",
+  "yt_id": "t69dm9mNTKs",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b158bac5990f4b4547896cc",
+  "error": null
  }
 ]
