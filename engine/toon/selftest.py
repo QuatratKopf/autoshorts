@@ -4651,6 +4651,42 @@ def main():
         assert "wecker" in kinds(T[8]) and "wecker" not in str(me(T[8]).get("hold") or "") and str(me(T[8]).get("hold") or "") != "clock", ("kein zweiter Wecker in der Hand", T[8].get("actors"))
         frame({"place": "bedroom", "shot": "", "props": [], "actors": [A("shocked")]})
     check("Prüfung 6.12. (309): Wecker spricht in wörtlicher Rede, Mutter am Telefon, Schere/Tasse in der Hand, kein Schild mit dem Ort, kein leerer Baukasten im Zimmer", _pruef309)
+
+    def _pruef311():                                             # Prüfung 6.12.2026, Video 311 „Diese unheimliche Nummer schickt dir einen Countdown“
+        A = lambda act="idle", **kw: {"id": "du", "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Drei Uhr zwölf. Dein Handy vibriert. Eine fremde Nummer schickt dir einen unheimlichen Countdown.", "place": "schlafzimmer", "time": "night", "props": ["display", "clock"], "actors": [A("sleep")]},
+             {"text": "Du hältst es für einen dummen Streich und willst die Zeilen sofort löschen.", "place": "schlafzimmer", "time": "night", "props": ["display"], "actors": [A("think", emotion="worried", hold="phone")]},
+             {"text": "Aber die nächste Nachricht beweist, dass der Absender in deiner Wohnung steht.", "place": "schlafzimmer", "time": "night", "props": ["display"], "actors": [A("shocked", emotion="scared", emote="!", hold="phone")]},
+             {"text": "Anweisung eins: Schraube sofort jede Lampe heraus, doch was lauert danach im Schatten?", "place": "livingroom", "time": "night", "props": ["chair"], "actors": [A("point", emotion="worried")]},
+             {"text": "Der nächste Text befiehlt dir, genau dreihundert Konservendosen aufzustapeln.", "place": "kitchen", "time": "night", "props": ["cans", "table"], "actors": [A("shake")],
+              "status": "DOSEN: 300", "overlay": {"type": "counter", "label": "KONSERVEN", "value": 300}},
+             {"text": "Dein Nachbar wird langsam misstrauisch und beobachtet dich auf dem Flur.", "place": "flur", "time": "night", "actors": [{"id": "nachbar", "action": "think", "emotion": "angry", "pos": "left"}]},
+             {"text": "Der letzte Tag. Die Frist läuft ab und die Spannung zerreißt dich.", "place": "flur", "time": "night", "shot": "graphic", "graphic": {"type": "chapter", "value": "1", "text": "1 TAG ÜBRIG"}, "actors": []},
+             {"text": "Mit zitternden Händen hebelst du eine knarzende Dielenplanke im Flur hoch.", "place": "flur", "time": "night", "props": ["schraubenzieher"], "actors": [A("tremble", emotion="scared")]},
+             {"text": "Ein blendend helles Licht bricht plötzlich von ganz tief unten hervor.", "place": "flur", "time": "night", "shot": "event", "actors": [A("shocked", emotion="shocked")], "overlay": {"type": "card", "text": "HELLER ALS SONNE"}},
+             {"text": "Du blickst in den Spalt und auf dem Handy erscheint eine letzte Zeile.", "place": "flur", "time": "night", "props": ["display"], "actors": [A("pupils", emotion="shocked", hold="phone")]},
+             {"text": "Erschrocken starrst du auf den Bildschirm und hörst wieder ein bekanntes Geräusch.", "place": "schlafzimmer", "time": "night", "props": ["display"], "actors": [A("freeze", emotion="shocked", hold="phone")]}]
+        stage.direct(T, [(i * 4.6, i * 4.6 + 4.6) for i in range(len(T))], "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, jede Lampe in deiner Wohnung herauszuschrauben Diese unheimliche Nummer schickt dir einen Countdown",
+                     "nachricht", "noir", {"du": {"shirt": "grau"}, "nachbar": {"shirt": "braun"}})
+        keys = lambda sc: [stage._pkey(q) for q in sc.get("props") or []]      # noqa: E731
+        me = lambda sc: next((a for a in sc.get("actors") or [] if isinstance(a, dict) and not a.get("kind")), {})      # noqa: E731
+        assert "phone_floor" in keys(T[0]), ("„Dein Handy vibriert“ neben dem Schlafenden: das Handy liegt leuchtend im Bild", keys(T[0]), T[0].get("actors"))
+        assert places.resolve(stage.backdrop(T[1])) == "bedroom", ("„Zeilen löschen“ ist kein Feuerwehr-Einsatz auf der Straße", stage.backdrop(T[1]))
+        assert stage._hint("Die Feuerwehr muss den Brand löschen.") == "street"
+        assert places.resolve(stage.backdrop(T[2])) == "bedroom" and me(T[2]).get("emotion") == "scared", ("„in deiner Wohnung steht“: bleibt im Schlafzimmer, die Angst bleibt", stage.backdrop(T[2]), me(T[2]))
+        assert keys(T[3]) == ["lamp_bulb"] and me(T[3]).get("action") == "point", ("Lampe herausschrauben: Figur dreht die Birne aus der Lampe", keys(T[3]), me(T[3]))
+        assert keys(T[4]) == ["cans_wall"] and not T[4].get("status"), ("dreihundert Dosen aufstapeln: hoher Stapel, keine doppelte Zeile oben rechts", keys(T[4]), T[4].get("status"))
+        assert [a.get("id") for a in T[6].get("actors") or []] in ([], ["du"]), ("nach der Kapitelkarte kommt die Hauptfigur, nicht der Nachbar", T[6].get("actors"))
+        assert keys(T[7]) == ["floorgap"] and T[7].get("shot") != "insert", ("Diele aufhebeln: Spalt im Boden", keys(T[7]), T[7].get("shot"))
+        assert keys(T[8]) == ["floorgap_light"] and me(T[8]).get("id") == "du" and T[8].get("shot") != "event", ("Licht von unten: Lichtkegel aus dem Spalt, Figur im Bild", keys(T[8]), T[8].get("actors"), T[8].get("shot"))
+        assert keys(T[9]) == ["floorgap_light"] and me(T[9]).get("hold") == "phone", ("Blick in den Spalt: das Licht bleibt, Handy in der Hand", keys(T[9]), me(T[9]))
+        assert "display" not in keys(T[10]), ("„starrst auf den Bildschirm“ mit Handy in der Hand: kein Ständer-Display daneben", keys(T[10]))
+        for sc_ in (T[3], T[4], T[7], T[8]):
+            frame(sc_, {"du": {"shirt": "grau"}})
+        img_a, img_b = frame(T[7], {"du": {"shirt": "grau"}}, 1.5).convert("L"), frame(T[8], {"du": {"shirt": "grau"}}, 1.5).convert("L")
+        box_ = (400, 700, 1000, 1250)
+        assert sum(img_b.crop(box_).resize((30, 28)).getdata()) > 1.3 * sum(img_a.crop(box_).resize((30, 28)).getdata()), "Licht aus dem Spalt: das Bild über dem Spalt ist deutlich heller als vorher"
+    check("Prüfung 6.12. (311): Dielenspalt mit Licht von unten, Birne aus der Lampe drehen, Dosenstapel, Handy neben dem Bett, „löschen“/„Wohnung“ wechseln den Ort nicht, Angst bleibt im Noir-Look", _pruef311)
     print(f"{count[0]} Prüfungen, {len(errors)} Fehler")
     import collections
     for line, n in collections.Counter(e.strip().splitlines()[-1] + "  @ " + e.strip().splitlines()[-3].strip()[:90] for e in errors).most_common(30):

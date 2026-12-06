@@ -1580,7 +1580,7 @@
    "scenes": [
     {
      "see": "Du schläfst im dunklen Schlafzimmer, als das Handy plötzlich hell aufleuchtet.",
-     "text": "Eine fremde Nummer schickt dir einen unheimlichen Countdown auf dein Handy.",
+     "text": "Drei Uhr zwölf. Dein Handy vibriert. Eine fremde Nummer schickt dir einen unheimlichen Countdown.",
      "image": "Main character sleeping in bed, phone on nightstand lights up brightly in dark room",
      "who": [
       "du"
@@ -1639,7 +1639,7 @@
        "Schraube jede Glühbirne raus.",
        "Du hast sieben Tage.",
        "Sag es niemandem.",
-       "!Schau nicht unters Bett."
+       "!Schau nicht unter den Boden."
       ]
      },
      "overlay": null,
@@ -1785,7 +1785,7 @@
      "status": ""
     },
     {
-     "see": "Du drehst auf einem Stuhl stehend eine Glühbirne aus der Deckenlampe.",
+     "see": "Du drehst die Glühbirne aus der Lampe auf der Kommode.",
      "text": "Anweisung eins: Schraube sofort jede Lampe heraus, doch was lauert danach im Schatten?",
      "image": "Character standing on a chair, unscrewing a lightbulb from ceiling lamp in living room",
      "who": [
@@ -1794,9 +1794,7 @@
      "place": "livingroom",
      "time": "night",
      "weather": "",
-     "props": [
-      "chair"
-     ],
+     "props": [],
      "actors": [
       {
        "id": "du",
@@ -1810,9 +1808,9 @@
      "camera": "still",
      "sfx": "none",
      "highlight": [
-      "jede einzelne Lampe"
+      "jede Lampe"
      ],
-     "status": "LAMPEN: 0/8",
+     "status": "",
      "overlay": {
       "type": "note",
       "title": "BEFEHL #1",
@@ -1850,7 +1848,7 @@
      "status": ""
     },
     {
-     "see": "Du schüttest Vorratsdosen aus einer Kiste auf den Küchentisch.",
+     "see": "Du stapelst Konservendosen zu einem hohen Turm in der Küche.",
      "text": "Der nächste Text befiehlt dir, genau dreihundert Konservendosen aufzustapeln.",
      "image": "Character stacking tin cans rapidly on kitchen table in dark room",
      "who": [
@@ -1878,7 +1876,7 @@
      "highlight": [
       "dreihundert Konservendosen"
      ],
-     "status": "DOSEN: 300",
+     "status": "",
      "overlay": {
       "type": "counter",
       "label": "KONSERVEN",
@@ -1931,7 +1929,7 @@
      "actors": [
       {
        "id": "du",
-       "action": "cower",
+       "action": "point",
        "emotion": "scared",
        "emote": "!",
        "pos": "center",
@@ -1954,25 +1952,34 @@
      "status": ""
     },
     {
-     "see": "Der ältere Nachbar steht im Flur und schaut dich misstrauisch durch die Türspalte an.",
+     "see": "Der ältere Nachbar steht im Flur und mustert dich misstrauisch, während du an ihm vorbeigehst.",
      "text": "Dein Nachbar wird langsam misstrauisch und beobachtet dich auf dem Flur.",
      "image": "Older neighbor looking suspiciously through doorway in hallway",
      "who": [
-      "nachbar"
+      "nachbar",
+      "du"
      ],
      "place": "flur",
-     "time": "day",
+     "time": "night",
      "weather": "",
-     "props": [
-      "door"
-     ],
+     "props": [],
      "actors": [
       {
        "id": "nachbar",
-       "action": "point",
+       "action": "think",
        "emotion": "angry",
        "emote": "?",
+       "pos": "left",
+       "facing": "right",
+       "speaks": false
+      },
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "sweat",
        "pos": "right",
+       "facing": "left",
        "speaks": false
       }
      ],
@@ -2017,7 +2024,7 @@
     },
     {
      "see": "Kapitelkarte schlägt um auf Noch 1 Tag.",
-     "text": "Tag eins. Die Frist ist abgelaufen und die Spannung zerreißt dich.",
+     "text": "Der letzte Tag. Die Frist läuft ab und die Spannung zerreißt dich.",
      "image": "Chapter graphic showing 1 day remaining",
      "who": [],
      "place": "flur",
@@ -2028,7 +2035,7 @@
      "camera": "still",
      "sfx": "tick",
      "highlight": [
-      "Frist ist abgelaufen"
+      "letzte Tag"
      ],
      "shot": "graphic",
      "graphic": {
@@ -2160,7 +2167,7 @@
      "camera": "still",
      "sfx": "whoosh",
      "highlight": [
-      "aus der Vergangenheit"
+      "aus der Zukunft"
      ],
      "shot": "graphic",
      "graphic": {
@@ -2177,19 +2184,16 @@
      "status": ""
     },
     {
-     "see": "Du schaust ungläubig auf das Handy in deiner Hand, während die Zeitschleife von vorne beginnt.",
+     "see": "Du starrst im Flur neben dem leuchtenden Spalt ungläubig auf das Handy in deiner Hand.",
      "text": "Erschrocken starrst du auf den Bildschirm und hörst wieder ein bekanntes Geräusch.",
      "image": "Character staring wide-eyed at glowing phone in dark room, looping back to start",
      "who": [
       "du"
      ],
-     "place": "schlafzimmer",
+     "place": "flur",
      "time": "night",
      "weather": "",
-     "props": [
-      "display",
-      "clock"
-     ],
+     "props": [],
      "actors": [
       {
        "id": "du",
@@ -2206,11 +2210,7 @@
      "highlight": [
       "bekanntes Geräusch"
      ],
-     "overlay": {
-      "type": "choice",
-      "a": "Tür im Keller öffnen",
-      "b": "Handy ins Wasser werfen"
-     },
+     "overlay": null,
      "who_desc": "",
      "place_desc": "Dark cozy bedroom at night, bed, bedside lamp, window with moonlight",
      "hud": "",

@@ -6745,3 +6745,126 @@ def p_airpump(d, x, t, s=1.0):
 PROPS["airpump"] = p_airpump                               # Vakuumpumpe (Regie: stage._earth_story; TEXT_PROPS „Vakuumpumpe“, „Luft absaugen“)
 PROP_ALIASES.update({"vakuumpumpe": "airpump", "vakuumpumpen": "airpump", "vakuum": "airpump", "vacuum pump": "airpump", "vacuumpump": "airpump", "saugpumpe": "airpump", "unterdruckpumpe": "airpump"})
 SIZES["airpump"] = (1.5, 1250)
+
+
+# ---------------------------------------------------------------- Prüfung 6.12.2026, Video 311 („Unbekannte Nummer schickt dir einen Countdown“)
+def _p_floorgap(d, x, t, light):
+    """Aufgehebelte Diele im Holzboden, schräg von vorn: dunkler Spalt, das gelöste Brett steht schräg nach hinten hoch, ein Schraubenzieher
+    steckt als Hebel in der Kante. Mit light bricht ein gleißender Lichtkegel aus dem Spalt nach oben (pulsiert), der Spalt selbst glüht."""
+    y0, y1 = GROUND + 40, GROUND + 122
+    tw, bw = 168, 204
+    wood, wood_d = (150, 104, 66), (104, 70, 46)
+    if light:                                                                   # weicher Schein um den Spalt, dann der Lichtkegel: unten schmal und grell, nach oben breit und zart
+        pulse = 0.85 + 0.15 * math.sin(t * 7.0)
+        for k in range(14):
+            rr = 560 - k * 34
+            d.ellipse((x - rr * 1.25, y0 + 40 - rr, x + rr * 1.25, y0 + 40 + rr * 0.55), fill=(255, 246, 204, int(19 * pulse)))
+        for k in range(12):
+            f = k / 11
+            spread, top = 420 - 300 * f, 1040 - 240 * f
+            d.polygon([(x - tw + 30, y0 + 20), (x + tw - 30, y0 + 20), (x + spread, GROUND - top), (x - spread, GROUND - top)], fill=(255, 248, 208, int((20 + 16 * f) * pulse)))
+        for n in range(7):                                                      # Strahlen, die langsam wandern
+            ang = -1.0 + n * 0.33 + 0.08 * math.sin(t * 2.2 + n)
+            ln = 620 + 90 * math.sin(t * 3.1 + n * 1.7)
+            d.line((x + 60 * ang, y0 + 30, x + 60 * ang + ln * math.sin(ang) * 0.9, y0 + 30 - ln * math.cos(ang * 0.6)), fill=(255, 252, 226, int(210 * pulse)), width=9)
+    d.polygon([(x - tw - 14, y0 - 8), (x + tw + 14, y0 - 8), (x + bw + 18, y1 + 10), (x - bw - 18, y1 + 10)], fill=wood_d, outline=INK, width=6)          # Rahmen: die Nachbardielen
+    d.polygon([(x - tw, y0), (x + tw, y0), (x + bw, y1), (x - bw, y1)], fill=(255, 250, 210) if light else (16, 14, 20), outline=INK, width=6)          # der Spalt
+    if light:
+        d.polygon([(x - tw + 26, y0 + 12), (x + tw - 26, y0 + 12), (x + bw - 34, y1 - 12), (x - bw + 34, y1 - 12)], fill=(255, 255, 255))
+    else:
+        d.line((x - tw + 20, y0 + 26, x + tw - 20, y0 + 26), fill=(40, 36, 46), width=5)                                                                # Balken in der Tiefe
+        d.line((x - bw + 40, y1 - 22, x + bw - 40, y1 - 22), fill=(40, 36, 46), width=5)
+    lift = 150 + 8 * math.sin(t * 2.4) * (1.0 if t < 1.6 else 0.3)              # gelöstes Brett: hinten am Rand aufgestellt, wackelt noch
+    d.polygon([(x - tw, y0), (x + tw, y0), (x + tw - 12, y0 - lift), (x - tw + 12, y0 - lift)], fill=wood, outline=INK, width=6)
+    for fy in (0.33, 0.66):
+        d.line((x - tw + 16, y0 - lift * fy, x + tw - 16, y0 - lift * fy), fill=wood_d, width=4)
+    for sx in (-1, 1):                                                          # herausgezogene Nägel
+        d.ellipse((x + sx * (tw - 34) - 7, y0 - lift + 14, x + sx * (tw - 34) + 7, y0 - lift + 28), fill=(196, 198, 204), outline=INK, width=3)
+    hx, hy = x - bw - 6, y1 - 6                                                 # Schraubenzieher als Hebel in der Vorderkante
+    d.line((hx + 52, hy - 10, hx - 34, hy + 34), fill=INK, width=14)
+    d.line((hx + 52, hy - 10, hx - 34, hy + 34), fill=(196, 198, 204), width=7)
+    d.line((hx - 30, hy + 32, hx - 92, hy + 64), fill=INK, width=30)
+    d.line((hx - 32, hy + 33, hx - 90, hy + 63), fill=(214, 60, 52), width=20)
+    if light:                                                                   # Funken steigen aus dem Spalt
+        for n in range(9):
+            ph = (t * 0.9 + n * 0.37) % 1.0
+            sx_ = x + (n - 4) * 38 + 22 * math.sin(t * 2 + n)
+            sy_ = y0 + 20 - ph * 560
+            r_ = 9 * (1 - ph) + 3
+            d.ellipse((sx_ - r_, sy_ - r_, sx_ + r_, sy_ + r_), fill=(255, 252, 226, int(230 * (1 - ph))))
+    elif t < 0.9:                                                               # Staub beim Aufhebeln
+        k = t / 0.9
+        for n in range(5):
+            d.ellipse((x - 180 + n * 90 - 20, y0 - 30 - 50 * k - 14, x - 180 + n * 90 + 20, y0 - 30 - 50 * k + 14), fill=(210, 200, 186, int(150 * (1 - k))))
+
+
+def p_floorgap(d, x, t, s=1.0):
+    _p_floorgap(d, x, t, False)
+
+
+def p_floorgap_light(d, x, t, s=1.0):
+    _p_floorgap(d, x, t, True)
+
+
+def _bulb(d, cx, cy, r, lit, ang=0.0):
+    """Glühbirne (Glaskolben oben, Schraubsockel unten), um ang Grad gekippt gezeichnet als einfache Form."""
+    dx, dy = math.sin(math.radians(ang)), -math.cos(math.radians(ang))
+    bx, by = cx + dx * r * 0.9, cy + dy * r * 0.9
+    if lit:
+        d.ellipse((bx - r * 2.3, by - r * 2.3, bx + r * 2.3, by + r * 2.3), fill=(255, 236, 150, 70))
+    sx0, sy0 = cx - dx * r * 0.5, cy - dy * r * 0.5
+    d.line((cx, cy, sx0, sy0), fill=INK, width=int(r * 1.25))
+    d.line((cx, cy, sx0, sy0), fill=(168, 172, 180), width=int(r * 0.85))
+    d.ellipse((bx - r, by - r, bx + r, by + r), fill=(255, 232, 130) if lit else (206, 212, 222), outline=INK, width=5)
+    d.arc((bx - r * 0.6, by - r * 0.6, bx + r * 0.6, by + r * 0.6), 200, 290, fill=(255, 255, 255), width=4)
+
+
+def p_lamp_bulb(d, x, t, s=1.0):
+    """Tischlampe auf einer Kommode, aus der gerade die Glühbirne gedreht wird: die Fassung sitzt in Handhöhe der Figur, der Schirm ist abgenommen und
+    lehnt am Boden. Die Birne leuchtet erst, flackert, geht aus und dreht sich dann sichtbar aus der Fassung; zwei schon herausgeschraubte Birnen liegen am Boden."""
+    top = GROUND - 196
+    d.ellipse((x - 150, GROUND + 4, x + 150, GROUND + 40), fill=(30, 26, 30, 70))
+    _r(d, (x - 124, GROUND - 130, x + 124, GROUND + 22), (124, 88, 62), 10, 6)                               # Kommode
+    for dy in (-92, -38):
+        d.rounded_rectangle((x - 104, GROUND + dy - 22, x + 104, GROUND + dy + 22), 6, outline=INK, width=4)
+        d.ellipse((x - 10, GROUND + dy - 8, x + 10, GROUND + dy + 8), fill=(214, 188, 110), outline=INK, width=3)
+    _r(d, (x - 48, GROUND - 150, x + 48, GROUND - 128), (70, 66, 74), 8, 5)                                  # Lampenfuß
+    d.line((x, GROUND - 148, x, top), fill=INK, width=20)
+    d.line((x, GROUND - 148, x, top), fill=(120, 116, 126), width=10)
+    _r(d, (x - 26, top - 30, x + 26, top + 8), (196, 170, 96), 6, 5)                                         # Fassung
+    lit = t < 0.9 or (t < 1.5 and int(t * 14) % 2 == 0)
+    out = max(0.0, min(1.0, (t - 1.5) / 1.6))                                                                # dreht sich heraus
+    wob = 14 * math.sin(t * 9.0) * (1.0 if 1.5 <= t < 3.1 else 0.0)
+    _bulb(d, x + wob * 0.3, top - 34 - 40 * out, 44, lit, wob)
+    if 1.5 <= t < 3.1:                                                                                       # Dreh-Bögen neben der Birne
+        for sx in (-1, 1):
+            d.arc((x + sx * 84 - 26, top - 150 - 40 * out, x + sx * 84 + 26, top - 70 - 40 * out), 300 if sx > 0 else 120, 60 if sx > 0 else 240, fill=(255, 255, 255, 190), width=6)
+    d.polygon([(x + 150, GROUND + 26), (x + 290, GROUND + 26), (x + 260, GROUND - 100), (x + 180, GROUND - 100)], fill=(226, 210, 170), outline=INK, width=6)   # abgenommener Schirm
+    d.line((x + 164, GROUND - 10, x + 276, GROUND - 10), fill=(190, 172, 132), width=5)
+    _bulb(d, x - 60, GROUND + 76, 30, False, 78)                                                             # schon herausgeschraubt
+    _bulb(d, x + 60, GROUND + 96, 30, False, -70)
+
+
+def p_cans_wall(d, x, t, s=1.0):
+    """Hoher Stapel Konservendosen auf dem Boden (Pyramide aus sechs Reihen, daneben ein angefangener zweiter Stapel) – die Reihen bauen sich von unten auf."""
+    cw, ch = 62, 78
+    cols = ((220, 90, 70), (240, 196, 70), (90, 160, 110), (96, 140, 200))
+    n_i = 0
+    for base_x, rows in ((x - 60, 6), (x + 250, 3)):
+        for r_ in range(rows):
+            if t < 0.22 * r_ and base_x < x:
+                break
+            for c_ in range(rows - r_):
+                cx = base_x + (c_ - (rows - r_ - 1) / 2) * (cw + 6)
+                y1 = GROUND + 60 - r_ * ch
+                col = cols[(n_i * 7 + r_) % 4]
+                n_i += 1
+                d.rounded_rectangle((cx - cw / 2, y1 - ch, cx + cw / 2, y1), 8, fill=col, outline=INK, width=5)
+                d.rectangle((cx - cw / 2 + 5, y1 - ch + 24, cx + cw / 2 - 5, y1 - 22), fill=(250, 250, 246))
+                d.line((cx - cw / 2 + 6, y1 - ch + 9, cx + cw / 2 - 6, y1 - ch + 9), fill=(255, 255, 255), width=3)
+
+
+PROPS.update({"floorgap": p_floorgap, "floorgap_light": p_floorgap_light, "lamp_bulb": p_lamp_bulb, "cans_wall": p_cans_wall})
+FLOOR_WIDE = FLOOR_WIDE + ("floorgap", "floorgap_light")
+PIXEL_TALL = ("floorgap", "floorgap_light", "lamp_bulb", "cans_wall")   # im Pixelmaß an ihrer Stelle gezeichnet wie FLOOR_FLAT, ragen aber über die Fußlinie (aufgestelltes Brett, Lampe, Stapel)
+PROP_ALIASES.update({"dielenspalt": "floorgap", "lose diele": "floorgap", "dosenstapel": "cans_wall", "konservenstapel": "cans_wall"})

@@ -87,6 +87,11 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    eines Geräts („Guten Morgen, du hast gestern …“) nennt das Gerät nicht: prüfen, dass es im Bild spricht. Wer anruft, steht nicht im Zimmer; wer schneidet
    oder trinkt, hält Schere oder Tasse in der Hand; ein Schild, das nur den Ort wiederholt („FLUR“), ist überflüssig.
 
+   Höhepunkt und Orts-Wörter (6.12.2026, Videos 311 → 312): Zuerst prüfen, ob das Ding, auf das die Geschichte zuläuft (Licht unter dem Boden, Falltür, Spalt), im Bild
+   wirklich zu sehen ist – in 311 war der Flur beim „blendend hellen Licht“ dunkel und leer. Wörter mit zweiter Bedeutung verschieben den Ort („Zeilen löschen“ → Feuerwehr
+   auf der Straße, „in deiner Wohnung“ → Wohnzimmer): im Bildplan `place` jeder Szene gegen den Plan vergleichen. Zeile oben rechts (`status`) gilt bis zur nächsten
+   Angabe – eine Zahl, die nur zu einer Szene gehört, als Zähler (`overlay` counter) schreiben, nicht als `status`.
+
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt
 durch keine hindurch; nichts ragt in die Überschrift; kein leeres Bild am Schluss (Video endet kurz nachdem die Kugel weg ist, oben steht die

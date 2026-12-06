@@ -1643,3 +1643,25 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
 - `stage.auto_graphic`: Warum-Frage nur bis sieben Wörter als Fragezeichen-Schaubild – längere Fragen zeigen ihre Dinge.
 - `stage.render_scene`: Großaufnahme (`insert`) ohne Ding wird zur normalen Einstellung; sitzen alle Figuren, liegt der Kamera-Fixpunkt tiefer (`ay` 1180), damit die
   Untertitel nicht über dem Gesicht liegen.
+
+## Prüfung 6.12.2026, 21-Uhr-Termin (Video 311 „Diese unheimliche Nummer schickt dir einen Countdown“, Kategorie `nachricht`)
+- Befund: Der Höhepunkt fehlte – „hebelst du eine Dielenplanke hoch“ zeigte die Figur neben einem Tisch mit Schraubenzieher, „Ein blendend helles Licht bricht von unten hervor“
+  einen dunklen, leeren Flur mit der Karte „HELLER ALS SONNE“. „… willst die Zeilen sofort löschen“ spielte nachts auf der Straße (Hinweis „löschen“ → Feuerwehr),
+  „… dass der Absender in deiner Wohnung steht“ sprang vom Schlafzimmer ins Wohnzimmer, die Figur lächelte dabei (Angst des Drehbuchs fiel bei neutraler Stimmung weg).
+  „Schraube jede Lampe heraus“: Figur zeigt auf einen Stuhl. „dreihundert Konservendosen aufstapeln“: sechs Dosen auf dem Tisch, die Zeile „DOSEN 300“ stand danach noch
+  über Keller und Flur. Nach der Kapitelkarte „1 TAG ÜBRIG“ lief der Nachbar lächelnd durch den Flur. Neben der Figur mit Handy stand am Schluss wieder das Ständer-Display.
+- `extras.py`: neue Zeichnungen `floorgap` (aufgehebelte Diele, Spalt, Schraubenzieher als Hebel), `floorgap_light` (Lichtkegel, Strahlen und Funken aus dem Spalt),
+  `lamp_bulb` (Tischlampe auf Kommode, Birne flackert, geht aus und dreht sich heraus; Fassung in Handhöhe der zeigenden Figur), `cans_wall` (hoher Dosenstapel, baut sich auf).
+  Alle vier stehen in `extras.PIXEL_TALL` (Pixelmaß, keine Größen-Umrechnung; nicht in `FLOOR_FLAT`, das der Selbsttest als „flach am Boden“ prüft), die Spalte auch in `FLOOR_WIDE` (Kamera bleibt weit).
+- `stage._floor_story` (Schlussdurchgang nach `_cellar_story`): `PLANK_RE` → `floorgap`, `LIGHT_BELOW_RE` → `floorgap_light`; Spalt und Licht bleiben, solange die Geschichte
+  am selben Ort spielt (auch „Du blickst in den Spalt“). `BULB_OUT_RE` → `lamp_bulb` mit zeigender Figur, `CANS_STACK_RE` → `cans_wall`. Zeile oben rechts entfällt, wenn der
+  Zähler der Szene dieselbe Zahl zeigt. Nach einer Tafel kommt die Hauptfigur herein (nicht die Nebenfigur der Szene davor), im Noir-Look besorgt.
+  `PHONE_BUZZ_RE` über einer schlafenden Figur: das Handy liegt leuchtend neben dem Bett (`phone_floor`).
+- `stage.direct`: Hinweis „löschen“ → Straße nur noch mit Brand/Feuer/Flammen im Satz. „Wohnung“ als genannter Ort wechselt aus Schlafzimmer, Küche, Flur, Bad, Keller nicht
+  ins Wohnzimmer (`HOME_ROOMS`). Im Look `noir` bleiben `scared`/`shocked`/`worried` aus dem Drehbuch erhalten. `DISPLAY_ACTS_RE`: „starrst auf den Bildschirm“ ist kein Display, das selbst etwas tut.
+- Plan `2026-12-06 21:00` überarbeitet: Einstieg „Drei Uhr zwölf. Dein Handy vibriert. …“ (vorher sagten Satz eins und zwei dasselbe), rote Zeile der Nachricht
+  „Schau nicht unter den Boden.“ (vorher „unters Bett“, kam nie wieder vor), „Der letzte Tag. Die Frist läuft ab …“ (vorher „Frist ist abgelaufen“ unter „1 TAG ÜBRIG“),
+  Nachbar und Hauptfigur gemeinsam im Flur bei Nacht, Schluss im Flur neben dem leuchtenden Spalt.
+- Selbsttest: `_pruef311`.
+- Noch offen: Die Figur hebelt nicht sichtbar (sie steht zitternd neben dem Spalt); die Großaufnahme der Kellertür liegt auf blauem Grund statt im Keller; die Birne wird
+  aus einer Tischlampe gedreht, nicht aus einer Deckenlampe (Stehen auf dem Stuhl gibt es nicht).

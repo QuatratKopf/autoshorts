@@ -643,7 +643,7 @@ def _prop(frame, kind, x, t, big, table=False, lift=0.0, rot=0.0, grow=1.0):
             _shadow(frame, int(x), int(gy), int(cut.width * 0.42))
         frame.paste(cut, (int(px0), int(py0)), cut)
         return
-    if big <= 1.01 or key in ("aurora", "lightning", "crack", "flood", "wave", "eclipse", "ship", "debris", "logs", "crates_sink", "ship_ice", "icehole", "boots_ice") + extras.FLOOR_FLAT + extras.SPOOK_FLAT:
+    if big <= 1.01 or key in ("aurora", "lightning", "crack", "flood", "wave", "eclipse", "ship", "debris", "logs", "crates_sink", "ship_ice", "icehole", "boots_ice") + extras.FLOOR_FLAT + extras.SPOOK_FLAT + extras.PIXEL_TALL:
         extras.draw_prop(frame, kind, x, t)
         return
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -1865,7 +1865,10 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
         if said:                                          # der Satz nennt den Ort selbst („in deinen Garten“, „im Keller“): das gilt
             if isinstance(hint, str) and (hint.startswith(said) or said.startswith(hint)):
                 said = hint                               # genauere Fassung aus den Hinweisen (leerer statt voller Supermarkt)
-            if places.resolve(said) != places.resolve(place):
+            home_word = places.resolve(said) == "livingroom" and places.resolve(place) in HOME_ROOMS \
+                and not _re0.search(r"wohnzimmer|\bsofa|\bcouch|stube", str(sc.get("text") or "").lower())
+            # „… dass der Absender in deiner Wohnung steht“ im Schlafzimmer: Schlafzimmer, Küche, Flur SIND die Wohnung – kein Sprung ins Wohnzimmer (Prüfung 6.12.2026, Video 311)
+            if places.resolve(said) != places.resolve(place) and not home_word:
                 sc["place"], sc["backdrop"] = said, None
                 place = said
             hint = None
@@ -2251,6 +2254,8 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
             emo = str(a.get("emotion") or "").lower()
             if spooked and not a.get("kind") and emo in ("shocked", "scared", "worried"):
                 continue
+            if str(look or "") == "noir" and emo in ("scared", "shocked", "worried") and mood in ("", "tense", "scary", "panic"):
+                continue                                  # düstere Geschichte: die Angst aus dem Drehbuch bleibt – die Figur lächelte zum Satz „der Absender steht in deiner Wohnung“ (Prüfung 6.12.2026, Video 311)
             if emo not in EMOTION_OK.get(mood, EMOTION_OK[""]):
                 a["emotion"] = MOOD_EMOTION.get(mood, "")
                 if str(a.get("emote") or "") in ("!", "sweat", "anger") and mood in ("", "calm", "happy"):
@@ -3016,6 +3021,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
     _speech_final(scenes, style, main_id)
     _giant_story(scenes, topic, main_id)
     _cellar_story(scenes, topic, main_id)
+    _floor_story(scenes, topic, main_id, look)
     _candy_spill(scenes)
     _ride_story(scenes, main_id, topic)
     _spook_house(scenes, topic, main_id)
@@ -9307,7 +9313,7 @@ HINTS = [
     (r"bauernhof|\bstall\b|\bkühe|\bvieh", "farm"),
     (r"mondoberfläche|auf dem mond|mondlandung", "moon"),
     (r"wasserwerk|klärwerk|talsperre|staudamm|wasserversorgung|wasserspeicher", {"elements": ["factory", "river", "hills"]}),
-    (r"feuerwehr|löschen|\bbrände", "street"),
+    (r"feuerwehr|(?:brand|br[aä]nde|feuer|flammen)\w*\b[^.!?]{0,40}löschen|löschen\b[^.!?]{0,40}(?:brand|br[aä]nde|feuer|flammen)|löschfahrzeug|löschzug|\bbrände", "street"),
     (r"esszimmer|esstisch|festtafel|familientisch|weihnachtsessen|festessen|festtagsessen|am (?:gedeckten |festlich gedeckten |langen )?(?:ess|fest|familien)?tisch\b", "diningroom"),
     (r"\bflur\b|korridor|(?:im|durch den|auf dem|über den|den) gang\b|treppenhaus|hotel|vor der tür|an der tür|türklinke|klopft|zimmernummer", "hallway"),
     (r"dachboden|(?<![a-zäöüß])speicher\b", "attic"),
@@ -10230,7 +10236,7 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
                 cam["punch"] = None
         wide_f = [x_b for k_b, x_b in props if extras.PROP_ALIASES.get(k_b, k_b) in extras.FLOOR_WIDE]
         for k_b, x_b in props:                                          # Falltür, Teppich, Napf, Handy am Boden: liegen unter der Fußlinie – ganz im Bild lassen, kein Sprung auf den Kopf (Prüfung 2.12.2026, Video 274: die Falltür lag abgeschnitten am unteren Bildrand)
-            if extras.PROP_ALIASES.get(k_b, k_b) in extras.FLOOR_FLAT:
+            if extras.PROP_ALIASES.get(k_b, k_b) in extras.FLOOR_FLAT + extras.PIXEL_TALL:
                 hw_b = 250 if extras.PROP_ALIASES.get(k_b, k_b) in extras.FLOOR_WIDE else 90
                 xs += [max(210, x_b - hw_b), min(W - 210, x_b + hw_b)]
                 cam["punch"] = None
@@ -10550,9 +10556,106 @@ TRAPDOOR_RE = r"fallt(?:ü|ue)r\w*|bodenluke\w*|bodenklappe\w*|kellerluke\w*|(?:
 RUG_LIFT_RE = r"teppich\w*\b.{0,45}\b(?:hoch|an|weg|zur seite|beiseite|zurück)\b|(?:unter|heb\w*|hebst|zieh\w*|roll\w*|schieb\w*)\b.{0,30}teppich"
 PHONE_FLOOR_RE = r"(?:handy|smartphone|telefon)\w*\b.{0,30}\b(?:am|auf dem|auf den) (?:\w+ )?boden|(?:am|auf dem) (?:\w+ )?boden\b.{0,40}(?:handy|smartphone)"
 BOWL_RE = r"futternapf|fressnapf|\bnapf\b|futter\w*\b.{0,40}\b(?:ausgegangen|ausgeht|leer|alle)\b|kein futter"
-DISPLAY_ACTS_RE = r"(?<!auf )(?<!auf dein )(?<!auf dem )(?<!auf deinem )(?<!auf das )(?<!im )(?<!am )\b(?:displays?|handydisplay|bildschirm\w*|touchscreen|sperrbildschirm)\b"   # „Das Display flackert kurz auf“: das Display selbst tut etwas und bleibt groß im Bild – „ein Befehl auf dein Display“ nicht
+DISPLAY_ACTS_RE = r"(?<!auf )(?<!auf den )(?<!auf deinen )(?<!auf dein )(?<!auf dem )(?<!auf deinem )(?<!auf das )(?<!im )(?<!am )\b(?:displays?|handydisplay|bildschirm\w*|touchscreen|sperrbildschirm)\b"   # „Das Display flackert kurz auf“: das Display selbst tut etwas und bleibt groß im Bild – „ein Befehl auf dein Display“ nicht
 PET_ID_RE = r"katze|kater|kätzchen|\bcat\b|hund|welpe|\bdog\b"
 PETS = ("cat", "dog")
+
+
+HOME_ROOMS = ("bedroom", "kitchen", "hallway", "bathroom", "diningroom", "basement", "attic", "office")
+PLANK_RE = r"(?:dielen?\w*|bodenbrett\w*|fußbodenbrett\w*|bodenplanke\w*|planken?|parkettbrett\w*)\b[^.!?]{0,60}(?:hoch|heb\w*|hebel\w*|lös\w*|locker\w*|reiß\w*|stemm\w*)" \
+           r"|(?:heb|hebel|reiß|stemm|lös)\w*\b[^.!?]{0,60}(?:dielen?\w*|bodenbrett\w*|planken?)\b"
+LIGHT_BELOW_RE = r"licht\w*\b[^.!?]{0,70}(?:von (?:ganz )?(?:tief )?unten|unter (?:dem|deinem|den|deinen) (?:fuß)?boden|aus dem (?:spalt|boden|loch)|unter den dielen|aus der tiefe)" \
+                 r"|(?:von unten|unter (?:dem|deinem) (?:fuß)?boden|aus dem (?:spalt|boden))\b[^.!?]{0,70}(?:licht|leucht|strahl|schein)"
+GAP_LOOK_RE = r"in den spalt|in das loch|ins loch|unter die dielen?|in die öffnung|in die tiefe"
+BULB_OUT_RE = r"(?:schraub\w*|dreh\w*)\b[^.!?]{0,50}(?:lampen?|glühbirnen?|birnen?|glühlampen?|leuchten?)\b[^.!?]{0,24}(?:heraus|raus|\baus\b)" \
+              r"|(?:lampen?|glühbirnen?|birnen?)\b[^.!?]{0,30}(?:heraus|raus)\w*(?:schraub|dreh)"
+PHONE_BUZZ_RE = r"(?:handy|smartphone|telefon)\w*\b[^.!?]{0,30}(?:vibrier|summ|klingel|leucht|brumm|piep)"
+CANS_STACK_RE = r"(?:dosen|konserven\w*)\b[^.!?]{0,40}stapel|stapel\w*\b[^.!?]{0,40}(?:dosen|konserven)|(?:dosen|konserven\w*)\b[^.!?]{0,20}auf\w*stapel"
+
+
+def _floor_story(scenes, topic="", main_id="du", look=""):
+    """Schlussdurchgang für Countdown-Geschichten in der Wohnung (Prüfung 6.12.2026, Video 311):
+    (1) „… hebelst du eine knarzende Dielenplanke hoch“: im Boden klafft der Spalt mit dem aufgestellten Brett (`floorgap`), die Figur steht daneben und zeigt hinein –
+        vorher stand sie neben einem Tisch mit Schraubenzieher. (2) „Ein blendend helles Licht bricht von unten hervor“: aus dem Spalt bricht der Lichtkegel
+        (`floorgap_light`) – vorher ein dunkler, leerer Flur mit der Karte „HELLER ALS SONNE“. Spalt und Licht bleiben, solange die Geschichte am selben Ort spielt.
+    (3) „Schraube jede Lampe heraus“: die Figur dreht die Birne aus der Stehlampe (`lamp_bulb`) – vorher zeigte sie auf einen Stuhl.
+    (4) „dreihundert Konservendosen aufstapeln“: ein hoher Dosenstapel am Boden (`cans_wall`) statt sechs Dosen auf dem Tisch; die Zeile oben rechts („DOSEN: 300“)
+        entfällt neben dem Zähler mit derselben Zahl – sie stand danach noch über Keller und Flur.
+    (5) Nach einer Tafel (Kapitel, Nachricht, Eilmeldung) kommt die Hauptfigur ins Bild, nicht die Nebenfigur der Szene davor (der Nachbar lief lächelnd durch
+        „Die Frist ist abgelaufen“); in düsteren Geschichten schaut sie besorgt statt zu lächeln."""
+    gap_place, lit = None, False
+    noir = str(look or "") == "noir"
+    has_main = any(isinstance(a, dict) and str(a.get("id")) == main_id for sc in scenes if isinstance(sc, dict) for a in (sc.get("actors") or []))
+    for sc in scenes:
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        humans = [a for a in acts if not a.get("kind")]
+        rp = places.resolve(backdrop(sc)) if not isinstance(backdrop(sc), dict) else "custom"
+        if isinstance(sc.get("status"), str) and isinstance(sc.get("overlay"), dict) and sc["overlay"].get("type") == "counter":   # (4)
+            nums = re.findall(r"\d+", sc["status"].replace(".", ""))
+            if nums and str(sc["overlay"].get("value") or "").replace(".", "") in nums:
+                sc["status"] = ""
+        if sc.get("shot") == "graphic":                   # (5)
+            if has_main and len(acts) == 1 and str(acts[0].get("action") or "") == "walk" and str(acts[0].get("id")) != main_id and not sc.get("who"):
+                acts[0]["id"] = main_id
+            if noir and len(acts) == 1 and str(acts[0].get("action") or "") == "walk" and not acts[0].get("emotion") and str(sc.get("mood") or "") not in ("happy", "calm"):
+                acts[0]["emotion"] = "worried"
+            continue
+        if sc.get("shot") in ("mirror", "insert") or rp == "custom":
+            continue
+        me = next((a for a in humans if str(a.get("id")) == main_id), None) or (humans[0] if humans else None)
+        if me is not None and str(me.get("action") or "").lower() == "sleep" and re.search(PHONE_BUZZ_RE, low) \
+                and not any(_pkey(q) in ("phone_floor", "display", "phone") for q in (sc.get("props") or [])):
+            # (6) „Dein Handy vibriert“ über einer schlafenden Figur: das Handy liegt leuchtend neben dem Bett – sonst schläft sie nur, und vom Handy ist nichts zu sehen
+            sc["props"] = [q for q in (sc.get("props") or [])][:1] + [{"type": "phone_floor", "pos": 800}]
+            sc["_no_insert"] = True
+        plank = bool(re.search(PLANK_RE, low)) and not denied(PLANK_RE, low)
+        glow = bool(re.search(LIGHT_BELOW_RE, low)) and not denied(LIGHT_BELOW_RE, low)
+        if gap_place and rp != gap_place:
+            gap_place, lit = None, False
+        if plank or glow or (gap_place and rp == gap_place):
+            if glow:
+                lit = True
+            if me is None:
+                me = {"id": main_id, "action": "shocked", "emotion": "shocked", "emote": "!", "say": "", "hold": "", "kind": "", "speaks": False}
+            me["pos"], me["to"], me["facing"] = 290, "", "right"
+            if glow:
+                me.update(action="shocked", emotion="shocked", emote="!")
+            elif plank:
+                me.update(action="tremble" if re.search(r"zitter|beb", low) else "point", emotion=me.get("emotion") or "worried")
+                if str(me.get("hold") or "").lower() not in ("flashlight", "taschenlampe"):
+                    me["hold"] = ""
+            elif re.search(GAP_LOOK_RE, low) and str(me.get("action") or "") in ("", "talk", "idle", "walk", "pupils"):
+                me["action"] = "pupils"
+            sc["actors"] = [me] + [a for a in acts if a is not me and a.get("kind")]
+            sc["props"] = [{"type": "floorgap_light" if lit else "floorgap", "pos": 700}]
+            sc["shot"] = ""
+            sc["_no_cut"] = sc["_no_insert"] = sc["_no_punch"] = True
+            if isinstance(sc.get("overlay"), dict) and sc["overlay"].get("type") in ("card", "tag", "stamp", "note"):
+                sc["_ov_low"] = 3                         # Karte ganz oben: sie lag sonst mitten im Lichtkegel
+            gap_place = rp
+            continue
+        if re.search(BULB_OUT_RE, low) and not denied(BULB_OUT_RE, low) and rp in INDOOR_ROOMS:   # (3)
+            if me is None:
+                me = {"id": main_id, "action": "point", "emotion": "worried", "emote": "", "say": "", "hold": "", "kind": "", "speaks": False}
+            me.update(action="point", pos=380, to="", facing="right", hold="")
+            sc["actors"] = [me]
+            sc["props"] = [{"type": "lamp_bulb", "pos": 580}]
+            sc["shot"] = ""
+            sc["_no_cut"] = sc["_no_insert"] = sc["_no_punch"] = True
+        elif re.search(CANS_STACK_RE, low) and not denied(CANS_STACK_RE, low) and rp in INDOOR_ROOMS:   # (4)
+            if me is None:
+                me = {"id": main_id, "action": "point", "emotion": "worried" if noir else "", "emote": "", "say": "", "hold": "", "kind": "", "speaks": False}
+            me.update(action="point", pos=230, to="", facing="right", hold="")
+            if noir and not me.get("emotion"):
+                me["emotion"] = "worried"
+            sc["actors"] = [me]
+            sc["props"] = [{"type": "cans_wall", "pos": 640}]
+            sc["shot"] = ""
+            sc["_no_cut"] = sc["_no_insert"] = sc["_no_punch"] = True
+    return scenes
 
 
 def _cellar_story(scenes, topic="", main_id="du"):
