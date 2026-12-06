@@ -12557,5 +12557,45 @@
   "slot": "2026-12-06 21:00",
   "review_at": 1796581249.9161916,
   "error": "Bei der Prüfung verworfen: Licht unter dem Boden fehlte im Bild, Szenen auf der Straße und im Wohnzimmer statt im Schlafzimmer, Figur lächelt bei Angst"
+ },
+ {
+  "id": 312,
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, jede Lampe in deiner Wohnung herauszuschrauben – bis am letzten Tag ein helles Licht von unter deinem Fußboden leuchtet.",
+  "status": "rendered",
+  "created": 1796584545.76243,
+  "title": "Diese unheimliche Nummer schickt dir einen Countdown",
+  "description": "Was würdest du tun, wenn dein Handy um drei Uhr nachts vibriert?\nEine unbekannte Nummer zwingt dich zu verrückten Dingen in deiner Wohnung.\nWürdest du die Nachrichten löschen oder den Befehlen gehorchen?",
+  "hashtags": [
+   "#shorts",
+   "#fyp",
+   "#viral",
+   "#mystery",
+   "#grusel",
+   "#storytime",
+   "#creepy",
+   "#horror"
+  ],
+  "tags": [
+   "unbekannte nummer",
+   "mystery geschichte",
+   "gruselgeschichte deutsch",
+   "creepy story",
+   "countdown",
+   "creepypasta deutsch",
+   "handy nachricht"
+  ],
+  "thumb_text": "ANTWORTE NICHT",
+  "missing": null,
+  "cover_ms": 85399,
+  "duration": 85.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "noir",
+  "mp4": true
  }
 ]
