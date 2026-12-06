@@ -1,0 +1,489 @@
+{
+ "title": "Diese unheimliche Nummer schickt dir einen Countdown",
+ "scenes": [
+  {
+   "text": "Eine fremde Nummer schickt dir einen unheimlichen Countdown auf dein Handy.",
+   "see": "Du schläfst im dunklen Schlafzimmer, als das Handy plötzlich hell aufleuchtet.",
+   "place": "schlafzimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "clock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "sleep",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true
+    }
+   ],
+   "mood": "scary",
+   "hud": "TAG 1"
+  },
+  {
+   "text": "Eine unbekannte Nummer schickt dir eine Nachricht, die du niemals lesen wolltest.",
+   "see": "Eine unheimliche Textnachricht tippt sich auf dem dunklen Bildschirm ein.",
+   "place": "schlafzimmer",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "graphic": {
+    "type": "message",
+    "kicker": "UNBEKANNT",
+    "dark": false,
+    "lines": [
+     "Schraube jede",
+     "Glühbirne raus.",
+     "Du hast sieben Tage.",
+     "Sag es niemandem.",
+     "!Schau nicht unters",
+     "!Bett."
+    ]
+   }
+  },
+  {
+   "text": "Du hältst es für einen dummen Streich und willst die Zeilen sofort löschen.",
+   "see": "Du sitzt verwirrt im Bett und hälst das Handy erschrocken fest.",
+   "place": "street",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "overlay": {
+    "type": "card",
+    "text": "GELÖSCHT?"
+   }
+  },
+  {
+   "text": "Aber die nächste Nachricht beweist, dass der Absender in deiner Wohnung steht.",
+   "see": "Das Handy piept erneut mit einer extrem spezifischen Information über deinen Kühlschrank.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ]
+  },
+  {
+   "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
+   "see": "Du stehst vor dem offenen Kühlschrank und starrst schockiert auf die Pizza und den Schirm.",
+   "place": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "fridge_open_schirm",
+     "pos": "right"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 330,
+     "to": ""
+    }
+   ]
+  },
+  {
+   "text": "Sieben Tage bleiben dir, um alle Befehle exakt zu befolgen.",
+   "see": "Kapitelkarte schlägt um auf Noch 7 Tage.",
+   "place": "flur",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "graphic": {
+    "type": "chapter",
+    "value": "7",
+    "text": "7 TAGE ÜBRIG",
+    "dark": false
+   }
+  },
+  {
+   "text": "Anweisung eins: Schraube sofort jede Lampe heraus, doch was lauert danach im Schatten?",
+   "see": "Du drehst auf einem Stuhl stehend eine Glühbirne aus der Deckenlampe.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "chair"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "note",
+    "title": "BEFEHL #1",
+    "text": "Alle Lampen raus!"
+   }
+  },
+  {
+   "text": "Fünf Tage noch. Die Räume hüllen sich langsam in völlige Dunkelheit.",
+   "see": "Kapitelkarte schlägt um auf Noch 5 Tage.",
+   "place": "flur",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "chapter",
+    "value": "5",
+    "text": "5 TAGE ÜBRIG",
+    "dark": false
+   }
+  },
+  {
+   "text": "Der nächste Text befiehlt dir, genau dreihundert Konservendosen aufzustapeln.",
+   "see": "Du schüttest Vorratsdosen aus einer Kiste auf den Küchentisch.",
+   "place": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "cans"
+    },
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "overlay": {
+    "type": "counter",
+    "label": "KONSERVEN",
+    "value": 300
+   },
+   "status": "DOSEN: 300"
+  },
+  {
+   "text": "Drei Tage verbleiben. Aber warum musst du alles im Dunkeln tun?",
+   "see": "Kapitelkarte schlägt um auf Noch 3 Tage.",
+   "place": "flur",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "graphic": {
+    "type": "chapter",
+    "value": "3",
+    "text": "3 TAGE ÜBRIG",
+    "dark": false
+   }
+  },
+  {
+   "text": "Im tiefen Keller findest du eine alte Tür, die dort nie existiert hat.",
+   "see": "Du stehst im düsteren Keller vor einer alten, verbarrikadierten Holztür.",
+   "place": "keller",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "flashlight",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "overlay": {
+    "type": "tag",
+    "text": "KELLERGESCHOSS"
+   }
+  },
+  {
+   "text": "Dein Nachbar wird langsam misstrauisch und beobachtet dich auf dem Flur.",
+   "see": "Der ältere Nachbar steht im Flur und schaut dich misstrauisch durch die Türspalte an.",
+   "place": "flur",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "nachbar",
+     "speaks": false,
+     "action": "point",
+     "emotion": "angry",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ]
+  },
+  {
+   "text": "Plötzlich läuft im Fernsehen eine rätselhafte Eilmeldung ohne jeden Ton.",
+   "see": "Die Nachrichten im Fernsehen zeigen eine unheimliche Störungssendung.",
+   "place": "schlafzimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "nachbar",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "graphic": {
+    "type": "news",
+    "kicker": "EILMELDUNG",
+    "sub": "Behörden raten zur Ruhe",
+    "text": "RÄTSELHAFTES LICHT UNTER DER ERDE",
+    "dark": false,
+    "tv": true
+   }
+  },
+  {
+   "text": "Tag eins. Die Frist ist abgelaufen und die Spannung zerreißt dich.",
+   "see": "Kapitelkarte schlägt um auf Noch 1 Tag.",
+   "place": "flur",
+   "time": "night",
+   "actors": [
+    {
+     "id": "nachbar",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "graphic": {
+    "type": "chapter",
+    "value": "1",
+    "text": "1 TAG ÜBRIG",
+    "dark": false
+   }
+  },
+  {
+   "text": "Mit zitternden Händen hebelst du eine knarzende Dielenplanke im Flur hoch.",
+   "see": "Du kniest am Boden im dunklen Zimmer und hebelst eine Holzdiele hoch.",
+   "place": "flur",
+   "time": "night",
+   "props": [
+    {
+     "type": "schraubenzieher"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ]
+  },
+  {
+   "text": "Ein blendend helles Licht bricht plötzlich von ganz tief unten hervor.",
+   "see": "Ein blendend helles, überirdisches Licht strahlt plötzlich aus dem Bodenspalt.",
+   "place": "flur",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "overlay": {
+    "type": "card",
+    "text": "HELLER ALS SONNE"
+   }
+  },
+  {
+   "text": "Du blickst in den Spalt und auf dem Handy erscheint eine letzte Zeile.",
+   "see": "Du schaust ins helle Licht am Boden und dein Handy blinkt mit der finalen Nachricht.",
+   "place": "flur",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "pupils",
+     "emotion": "shocked",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ]
+  },
+  {
+   "text": "Danke für die Hilfe, ich aus der Zukunft. Du hast uns gerettet.",
+   "see": "Das Handy zeigt die unheimliche Auflösung: Nachricht von dir selbst aus dem Jahr 2035.",
+   "place": "flur",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "happy"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "happy",
+   "graphic": {
+    "type": "phone",
+    "value": "03:12",
+    "text": "Danke für die Hilfe. Du hast uns gerettet.",
+    "dark": false,
+    "mode": "lock"
+   }
+  },
+  {
+   "text": "Erschrocken starrst du auf den Bildschirm und hörst wieder ein bekanntes Geräusch.",
+   "see": "Du schaust ungläubig auf das Handy in deiner Hand, während die Zeitschleife von vorne beginnt.",
+   "place": "schlafzimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "display"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "?",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ]
+  }
+ ]
+}
