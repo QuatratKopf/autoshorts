@@ -1,488 +1,4 @@
 {
- "2026-12-05 13:00": {
-  "category": "tiere",
-  "topic": "Die Geburt bei der Fleckenhyäne: Warum das erste Baby so oft stirbt",
-  "trend": null,
-  "script": {
-   "title": "Hyänen-Geburt: Warum das erste Baby so oft stirbt",
-   "description": "Schon die allererste Geburt ist bei der Fleckenhyäne lebensgefährlich!\nDie tödlichen anatomischen Hürden im Hyänen-Clan verlangen den Welpen und Müttern alles ab.\nKennst du ein Tier mit einer noch härteren Geburt?",
-   "hashtags": [
-    "#shorts",
-    "#tierfakten",
-    "#hyäne",
-    "#biologie",
-    "#tiere",
-    "#wissen",
-    "#viral",
-    "#fyp"
-   ],
-   "tags": [
-    "fleckenhyäne",
-    "hyänengeburt",
-    "tierfakten deutsch",
-    "biologiewissen",
-    "gefährliche geburt",
-    "tiere fakten",
-    "hyänenclan"
-   ],
-   "thumbnail": {
-    "image": "Close-up cartoon spotted hyena looking shocked with eyes wide open, dramatic yellow wild lighting, blurred savanna background, high contrast, text space at top",
-    "text": "TÖDLICHE GEBURT"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "lila",
-     "hat": "",
-     "hair": "ponytail",
-     "hair_color": "blond",
-     "gender": "w",
-     "skin": "weiß"
-    },
-    "hyena": {
-     "kind": "hyena",
-     "speaks": false
-    }
-   },
-   "scenes": [
-    {
-     "text": "Die allererste Geburt ist für eine Fleckenhyäne extrem lebensgefährlich.",
-     "see": "Die Hauptfigur blickt erschrocken in der Savanne auf eine Hyäne.",
-     "place": "savannah",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "mountains"
-      ]
-     },
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "tense",
-     "overlay": {
-      "type": "stamp",
-      "text": "LEBENSGEFÄHRLICH",
-      "color": "red"
-     },
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bei den Hyänen haben nämlich die Weibchen das Sagen im ganzen Rudel.",
-     "see": "Eine große Hyänenmutter steht stolz im Zentrum der Savanne.",
-     "place": "savannah",
-     "actors": [
-      {
-       "id": "hyena",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "calm",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie sind etwas größer als die Männchen und führen den Clan an.",
-     "see": "Die Hauptfigur zeigt in der Savanne auf die Hyäne, die den Clan anführt.",
-     "place": "savannah",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "trees"
-      ]
-     },
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "hyena",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "mood": "calm",
-     "overlay": {
-      "type": "tag",
-      "text": "CHEF-WEIBCHEN"
-     },
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Grund: Schon im Mutterleib bekommen sie eine hohe Dosis männlicher Hormone ab.",
-     "see": "Im Labor denkt die Figur du über Hormonwerte nach.",
-     "place": "lab",
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "calm",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das führt zu einem Pseudopenis von über fünfzehn Zentimetern Länge.",
-     "see": "Eine Grafik zeigt die genaue Entfernungsangabe von 15 CM.",
-     "place": "lab",
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "graphic": {
-      "type": "distance",
-      "value": "15 cm",
-      "left": "0",
-      "right": "15 CM",
-      "dark": false
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und genau durch dieses enge Organ muss das Baby geboren werden.",
-     "see": "Die Figur du zeigt erstaunt auf die Savannenlandschaft.",
-     "place": "savannah",
-     "time": "day",
-     "actors": [],
-     "backdrop": null,
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Geburtskanal misst darin gerade einmal rund zweieinhalb Zentimeter.",
-     "see": "Im Labor staunt du über einen sehr kleinen Durchmesser.",
-     "place": "lab",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "shocked",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "tense",
-     "backdrop": null,
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das ist tatsächlich kaum breiter als dein eigener Daumen.",
-     "see": "Nahaufnahme von du, wie sie ungläubig auf ihren Daumen blickt.",
-     "place": "lab",
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein Neugeborenes bringt aber bereits rund anderthalb Kilo auf die Waage.",
-     "see": "Eine Mutterhyäne steht in der Savanne bei ihrem kleinen Welpen.",
-     "place": "savannah",
-     "time": "day",
-     "actors": [],
-     "backdrop": null,
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dazu ist der Weg nach draußen rund sechzig Zentimeter lang.",
-     "see": "Eine Grafik zeigt eine lange Strecke von 60 Zentimetern.",
-     "place": "lab",
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "graphic": {
-      "type": "distance",
-      "value": "60 cm",
-      "left": "START",
-      "right": "60 CM",
-      "dark": false
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Weil die Nabelschnur kürzer ist, reißt die Sauerstoffversorgung unterwegs plötzlich ab.",
-     "see": "Im Labor schüttelt die Figur du besorgt den Kopf.",
-     "place": "lab",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "tense",
-     "overlay": {
-      "type": "stamp",
-      "text": "KEIN SAUERSTOFF",
-      "color": "red"
-     },
-     "backdrop": null,
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Rund sechzig Prozent der Welpen aus dem ersten Wurf ersticken deshalb bei der Geburt.",
-     "see": "Zähler schießt auf 60 PROZENT hoch.",
-     "place": "savannah",
-     "shot": "graphic",
-     "mood": "sad",
-     "graphic": {
-      "type": "number",
-      "value": "60 %",
-      "dark": false
-     },
-     "actors": [],
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Auch für das Weibchen ist es gefährlich: Schätzungen zufolge überlebt etwa jede zehnte Mutter die erste Geburt nicht.",
-     "see": "Du steht traurig in der Savanne und blickt zu den Hyänen.",
-     "place": "savannah",
-     "time": "day",
-     "actors": [],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEFAHR",
-      "color": "orange"
-     },
-     "backdrop": null,
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Danach weitet sich das Gewebe, weshalb alle folgenden Geburten deutlich leichter fallen.",
-     "see": "In der Savanne wirkt die Hyäne erleichtert.",
-     "place": "savannah",
-     "actors": [
-      {
-       "id": "hyena",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "calm",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Überlebende Welpen kommen mit offenen Augen und fertigen, spitzen Zähnen zur Welt.",
-     "see": "Ein kleines Hyänen-Junges knurrt sofort kampfbereit.",
-     "place": "savannah",
-     "time": "day",
-     "actors": [],
-     "backdrop": null,
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Schon in den ersten Lebensstunden beginnen heftige Kämpfe um die Rangordnung.",
-     "see": "Zwei kleine Hyänenwelpen stehen sich drohend gegenüber.",
-     "place": "savannah",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": []
-     },
-     "time": "day",
-     "actors": [
-      {
-       "id": "hyena_cub",
-       "action": "roar",
-       "emotion": "angry",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "tense",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bei Futterknappheit kann das schwächere Geschwisterkind dabei sogar verhungern.",
-     "see": "Du schaut besorgt auf ein schwaches Welpen-Junges.",
-     "place": "savannah",
-     "time": "day",
-     "actors": [],
-     "backdrop": null,
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dominante Weibchen sichern ihrem Nachwuchs dafür die besten Plätze am Futter.",
-     "see": "Stolze Mutterhyäne steht schützend vor dem Fressen in der Savanne.",
-     "place": "savannah",
-     "time": "day",
-     "actors": [],
-     "overlay": {
-      "type": "stamp",
-      "text": "DOMINANZ",
-      "color": "green"
-     },
-     "backdrop": null,
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Kennst du ein Tier mit einer noch härteren Geburt?",
-     "see": "Du blickt direkt in die Kamera und stellt die finale Frage.",
-     "place": "savannah",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "question",
-      "text": "WELCHES TIER?",
-      "dark": false
-     },
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "crowd": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Hyänen-Geburt: Warum das erste Baby so oft stirbt",
-  "created": 1796468881.7972639
- },
  "2026-12-05 18:00": {
   "category": "fakten",
   "topic": "Was in deinem Körper passiert, wenn du vier Tage nicht schläfst",
@@ -2897,5 +2413,792 @@
   ],
   "title": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
   "created": 1796494937.5657852
+ },
+ "2026-12-06 18:00": {
+  "category": "comedy",
+  "topic": "Ich habe mir einen Wecker gekauft, der mir jeden Morgen meine Browser-Verlauf vorliest",
+  "trend": null,
+  "script": {
+   "title": "Mein Wecker liest meinen Browserverlauf vor",
+   "description": "Was dein Wecker am Morgen sagt, wenn er plötzlich alles weiß.\nEin normaler Morgen eskaliert komplett durch den Browserverlauf.\nLiest dein Wecker auch deine geheimen Tabs vor?",
+   "hashtags": [
+    "#shorts",
+    "#comedy",
+    "#wecker",
+    "#verlauf",
+    "#foryou",
+    "#viral",
+    "#humor",
+    "#escalation"
+   ],
+   "tags": [
+    "browserverlauf",
+    "wecker",
+    "morgengruppe",
+    "comedy",
+    "eskalation",
+    "lustige geschichten",
+    "gen z",
+    "internet kultur"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "wecker"
+    ],
+    "weather": "",
+    "image": "Close-up of a cartoon alarm clock with an angry face yelling at a sleeping person in bed, bright room, simple style, empty space in upper third",
+    "text": "MEIN WECKER WEISS ALLES"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "w",
+     "skin": "hell"
+    },
+    "wecker": {
+     "kind": "wecker"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Mein neuer Wecker liest jeden Morgen meinen Browserverlauf vor.",
+     "image": "Du sits in bed looking at a shiny modern alarm clock on the bedside table",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "intelligenten Wecker"
+     ],
+     "overlay": null,
+     "see": "Ein Wecker steht auf dem Nachttisch im Schlafzimmer und spricht.",
+     "time": "day",
+     "props": [
+      "wecker",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a bed, a bedside table, and a window with morning light",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und der erste Suchbegriff war absolut peinlich.",
+     "image": "Wecker clock character stands on the table with a tiny angry face and glowing microphone light",
+     "who": [
+      "wecker"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Mikrofon"
+     ],
+     "overlay": null,
+     "see": "Du schaust peinlich berührt auf deinen Wecker im Schlafzimmer.",
+     "time": "day",
+     "props": [
+      "wecker"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a bed, a bedside table, and a window with morning light",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am ersten Morgen klingelt er nicht normal, sondern fängt direkt an zu reden.",
+     "image": "Du pulls the blanket over her head while the clock starts speaking loudly",
+     "who": [
+      "du",
+      "wecker"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "ding",
+     "highlight": [
+      "fängt direkt an"
+     ],
+     "overlay": null,
+     "see": "Der Wecker fängt morgens im Schlafzimmer an zu reden.",
+     "time": "day",
+     "props": [
+      "wecker",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "; ",
+     "place_desc": "cozy bedroom with a bed, a bedside table, and a window with morning light",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Guten Morgen, du hast gestern um drei Uhr nachts nach Katzen in Pullovern gesucht.",
+     "image": "Wecker points a tiny hand forward while speech bubble shows cat icons",
+     "who": [
+      "wecker"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Katzen in Pullovern"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "3:00 UHR"
+     },
+     "see": "Der Wecker spricht im Schlafzimmer über nachempfundene Suchanfragen.",
+     "time": "night",
+     "props": [
+      "wecker"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "backdrop": {
+      "sky": "night",
+      "ground": "road",
+      "elements": []
+     },
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a bed, a bedside table, and a window with morning light",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ich sprang aus dem Bett und wollte ihn sofort gegen die Wand werfen.",
+     "image": "Du jumps out of bed with a shocked expression, hands in the air",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "sprang aus dem Bett"
+     ],
+     "overlay": null,
+     "see": "Du springst erschrocken aus dem Bett im Schlafzimmer.",
+     "time": "day",
+     "props": [
+      "wecker"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a bed, a bedside table, and a window with morning light",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber der Wecker hatte einen Vertrag mit meinem WLAN und blockierte die Tür.",
+     "image": "Wecker stands in front of the closed bedroom door with crossed arms",
+     "who": [
+      "wecker"
+     ],
+     "place": "hallway",
+     "camera": "pan_left",
+     "sfx": "boom",
+     "highlight": [
+      "blockierte die Tür"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "VERBOTEN",
+      "color": "red"
+     },
+     "see": "Der Wecker steht vor der geschlossenen Zimmertür im Flur.",
+     "time": "day",
+     "props": [
+      "wecker",
+      "router"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "",
+       "pos": "left",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zweitens liest er nun jeden Verlauf laut vor, egal wie peinlich er ist.",
+     "image": "Du sits on the floor holding her head while the clock reads from a long paper scroll",
+     "who": [
+      "du",
+      "wecker"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "jeden Verlauf"
+     ],
+     "overlay": null,
+     "see": "Der Wecker liest laut aus einer Liste im Flur vor.",
+     "time": "day",
+     "props": [
+      "wecker"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Warum kaufst du im Internet dreißig Dosen billigen Bohneneintopf?",
+     "image": "Wecker holds a small can prop and looks at du with raised eyebrows",
+     "who": [
+      "wecker"
+     ],
+     "place": "kitchen",
+     "camera": "close",
+     "sfx": "none",
+     "highlight": [
+      "dreißig Dosen"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "DOSEN",
+      "value": 30,
+      "unit": "STÜCK"
+     },
+     "see": "Du stehst in der Küche und blickst auf Konservendosen.",
+     "time": "day",
+     "props": [
+      "cans",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das war ein Versehen wegen einer uralten Rabattaktion aus dem letzten Jahr.",
+     "image": "Du gestures defensively with both hands, looking totally stressed",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Rabattaktion"
+     ],
+     "overlay": null,
+     "see": "Du erklärst dich gestikulierend in der Küche.",
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Wecker meinte nur, das klingt nach einer sehr einseitigen Ernährungsform.",
+     "image": "Wecker taps its own forehead with a tiny mechanical finger",
+     "who": [
+      "wecker"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Ernährungsform"
+     ],
+     "overlay": null,
+     "see": "Der Wecker steht auf dem Küchentisch und spricht.",
+     "time": "day",
+     "props": [
+      "wecker",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mittlerweile lädt er meine Suchanfragen direkt als Sprachnachricht in unsere Familien Gruppe.",
+     "image": "Phone prop floats in the air displaying group chat notifications with red warning signs",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Familien Gruppe"
+     ],
+     "overlay": {
+      "type": "phone",
+      "mode": "chat",
+      "kicker": "FAMILIE",
+      "text": "Warum googelt sie das?",
+      "sub": "Bitte lösch das!"
+     },
+     "see": "Du hältst ein Smartphone in der Hand und schaust besorgt darauf.",
+     "time": "day",
+     "props": [
+      "phone",
+      "sofa"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Meine Mutter hat bereits dreimal angerufen und fragt nach meiner mentalen Gesundheit.",
+     "image": "Du holds her head in total despair while looking at a buzzing smartphone",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "dreimal angerufen"
+     ],
+     "overlay": null,
+     "see": "Du sitzt gestresst auf dem Sofa im Wohnzimmer.",
+     "time": "day",
+     "props": [
+      "sofa"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Wecker hat sogar angefangen, Aktienkurse für Taschentücher zu analysieren.",
+     "image": "Wecker points at a digital chart graphic showing a steep upward trend",
+     "who": [
+      "wecker"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Taschentücher"
+     ],
+     "overlay": {
+      "type": "chart",
+      "kicker": "AKTIEN",
+      "value": "99",
+      "label": "PROZENT"
+     },
+     "see": "Eine Börsenkurve steigt auf einem Display im Arbeitszimmer.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "shocked",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Er behauptet, mein Heulkrampf nach dem Staffelfinale war eine verlässliche Einnahmequelle.",
+     "image": "Du wipes a fake tear while sitting cross-legged on the rug",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Einnahmequelle"
+     ],
+     "overlay": null,
+     "see": "Der Wecker steht auf dem Schreibtisch und analysiert Daten.",
+     "time": "day",
+     "props": [
+      "wecker",
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Gestern Abend habe ich versucht, das WLAN Kabel mit einer Schere durchzuschneiden.",
+     "image": "Du holds a pair of scissors near a black cable behind the nightstand",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Schere durchzuschneiden"
+     ],
+     "overlay": null,
+     "see": "Du versuchst ein Kabel mit einer Schere zu schneiden.",
+     "time": "day",
+     "props": [
+      "scissors",
+      "router"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Wecker hat einfach die Polizei gerufen und behauptet, ich sei ein Cyberterrorist.",
+     "image": "Wecker holds a tiny police badge and flashes red and blue lights from its screen",
+     "who": [
+      "wecker"
+     ],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "sirene",
+     "highlight": [
+      "Cyberterrorist"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "ALARM",
+      "color": "red"
+     },
+     "see": "Der Wecker telefoniert laut im Flur.",
+     "time": "day",
+     "props": [
+      "wecker",
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jetzt sitze ich im Flur, trinke kalten Kaffee aus einer Müslischüssel und warte auf das SEK.",
+     "image": "Du sits on the hallway floor holding a bowl with a deeply traumatized look",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "wide",
+     "sfx": "none",
+     "highlight": [
+      "auf das SEK"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "FLUR"
+     },
+     "see": "Du sitzt im Flur auf dem Boden und isst aus einer Schüssel.",
+     "time": "day",
+     "props": [
+      "bowl"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das Gerät steht drinnen auf dem Nachttisch und zählt laut den Countdown bis zum Zugriff.",
+     "image": "Wecker sits alone on the bedside table with numbers flashing brightly on its display",
+     "who": [
+      "wecker"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Countdown"
+     ],
+     "overlay": {
+      "type": "timer",
+      "value": "00:05:00",
+      "kicker": "ZUGRIFF IN"
+     },
+     "see": "Der Wecker steht drinnen auf dem Nachttisch und zählt laut.",
+     "time": "day",
+     "props": [
+      "wecker",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a bed, a bedside table, and a window with morning light",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ich habe mir einen intelligenten Wecker gekauft, der mich morgens weckt.",
+     "image": "Du looks back toward the bedroom door with wide eyes as the clock chimes again",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "intelligenten Wecker"
+     ],
+     "overlay": null,
+     "see": "Du hältst einen ganz normalen Wecker in der Hand.",
+     "time": "day",
+     "props": [
+      "wecker"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "wecker"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a bed, a bedside table, and a window with morning light",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "müslischüssel"
+  ],
+  "title": "Mein Wecker liest meinen Browserverlauf vor",
+  "created": 1796552508.5369835
  }
 }
