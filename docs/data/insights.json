@@ -1,18 +1,18 @@
 {
- "updated": 1796641990.9736927,
+ "updated": 1796643776.6453655,
  "enough": true,
  "counted": 75,
- "total": 77,
+ "total": 78,
  "needed": 6,
  "categories": [
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 9,
-   "avg_views": 1978,
+   "avg_views": 1980,
    "avg_likes": 42.7,
    "like_rate": 2.16,
-   "avg_score": 2637
+   "avg_score": 2639
   },
   {
    "slug": "liebe",
@@ -36,7 +36,7 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 17,
-   "avg_views": 1638,
+   "avg_views": 1639,
    "avg_likes": 43.2,
    "like_rate": 2.64,
    "avg_score": 2292
@@ -45,19 +45,19 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 12,
-   "avg_views": 1590,
+   "avg_views": 1596,
    "avg_likes": 41.8,
-   "like_rate": 2.63,
-   "avg_score": 2244
+   "like_rate": 2.62,
+   "avg_score": 2250
   },
   {
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 6,
-   "avg_views": 1525,
+   "avg_views": 1526,
    "avg_likes": 31.8,
    "like_rate": 2.09,
-   "avg_score": 2012
+   "avg_score": 2013
   },
   {
    "slug": "storys",
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 7,
-   "avg_views": 1380,
+   "avg_views": 1383,
    "avg_likes": 34.9,
-   "like_rate": 2.53,
-   "avg_score": 1933
+   "like_rate": 2.52,
+   "avg_score": 1936
   },
   {
    "slug": "motivation",
@@ -115,7 +115,7 @@
   }
  ],
  "weights": {
-  "fakten": 1.08,
+  "fakten": 1.09,
   "grusel": 0.73,
   "tiere": 0.93,
   "whatif": 1.11,
@@ -125,9 +125,9 @@
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1978 Aufrufe, 2.16 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1980 Aufrufe, 2.16 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 724 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2106 zu 1566 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2108 zu 1566 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -141,8 +141,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "scheibe",
-  "eines"
+  "jede",
+  "scheibe"
  ],
  "top": [
   {
