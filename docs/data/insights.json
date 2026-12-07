@@ -1,5 +1,5 @@
 {
- "updated": 1796674454.6924367,
+ "updated": 1796676463.8468237,
  "enough": true,
  "counted": 77,
  "total": 80,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 10,
-   "avg_views": 1943,
+   "avg_views": 1944,
    "avg_likes": 41.0,
    "like_rate": 2.11,
-   "avg_score": 2575
+   "avg_score": 2576
   },
   {
    "slug": "liebe",
@@ -27,10 +27,10 @@
    "slug": "mysterien",
    "name": "🕵️ Mysterien & Rätsel",
    "n": 2,
-   "avg_views": 1815,
+   "avg_views": 1816,
    "avg_likes": 40.5,
    "like_rate": 2.23,
-   "avg_score": 2452
+   "avg_score": 2453
   },
   {
    "slug": "whatif",
@@ -39,7 +39,7 @@
    "avg_views": 1642,
    "avg_likes": 43.2,
    "like_rate": 2.63,
-   "avg_score": 2296
+   "avg_score": 2295
   },
   {
    "slug": "fakten",
@@ -57,7 +57,7 @@
    "avg_views": 1527,
    "avg_likes": 31.8,
    "like_rate": 2.08,
-   "avg_score": 2014
+   "avg_score": 2015
   },
   {
    "slug": "storys",
@@ -72,7 +72,7 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 7,
-   "avg_views": 1384,
+   "avg_views": 1385,
    "avg_likes": 34.9,
    "like_rate": 2.52,
    "avg_score": 1937
@@ -90,7 +90,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 4,
-   "avg_views": 1121,
+   "avg_views": 1122,
    "avg_likes": 25.5,
    "like_rate": 2.27,
    "avg_score": 1519
@@ -108,7 +108,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 4,
-   "avg_views": 962,
+   "avg_views": 961,
    "avg_likes": 19.0,
    "like_rate": 1.98,
    "avg_score": 1254
@@ -125,8 +125,8 @@
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1943 Aufrufe, 2.11 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 962 Aufrufe) – kommt seltener dran.",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1944 Aufrufe, 2.11 % Likes).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 961 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2111 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
@@ -141,8 +141,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "eines",
-  "jede"
+  "jede",
+  "klassikers"
  ],
  "top": [
   {
