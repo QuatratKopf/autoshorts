@@ -1668,3 +1668,25 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
 - Nach dem Neubau (Video 312, hochgeladen) gesehen, noch nicht behoben: Die Untertitel-Zeile liegt in der weiten Einstellung quer über dem aufgestellten Brett und dem Spalt
   (wie bei allen Dingen unter der Fußlinie); die Karte „HELLER ALS SONNE“ ist mit `_ov_low` = 3 sehr klein; das vibrierende Handy neben dem Bett liegt auf Höhe der Untertitel;
   die Lampen-Szene ist unter dem Befehls-Zettel klein und dunkel; im Flur tauschen Nachbar und Hauptfigur beim Gegenschnitt die Seiten.
+
+## Ausbau 7.12.2026 (Plan „Perioden-Fakten: Wie Frauen früher blutige Tage überlebten“: holzstäbchen, papyrus, binde; dazu die vorläufigen Zeichnungen müslischüssel, schraubenzieher, glühbirne, dielenbrett)
+- Bibliothek neu von Hand gezeichnet (Plan vom 7.12., 13 Uhr): `holzstäbchen` (drei schlichte helle Holzstäbe – einer liegt, zwei lehnen gekreuzt; auch Holzstab, Holzstäbe,
+  Holzstöckchen, Holzspieß, Stäbchen), `wollbausch` (heller Bausch roher Wolle mit Locken und losem Faden; auch Wollbüschel, Schafwolle, Rohwolle, Wollflocke, Wollknäuel),
+  `papyrus` (Papyrusblatt an einer Rolle mit Holzstab: sandfarben, sichtbare Längs- und Querfasern, ausgefranster unterer Rand, ohne Schrift und ohne Zeichen; auch
+  Papyrusrolle, Papyrusblatt, Schriftrolle), `binde` (weiße Damenbinde mit Flügeln und gestepptem Kern, daneben eine eingepackte in Flieder – ohne Schrift, ohne Marke; auch
+  Damenbinde, Einwegbinde, Monatsbinde, Slipeinlage).
+- „Wolle“ ist absichtlich kein Name und kein Alias (die Bibliothek fände sonst „wir wollen“ und „er wolle“): der Wollbausch erscheint über `stage.TEXT_PROPS` nur bei
+  „weiche/rohe Wolle“, „Wolle um/auf/aus …“ und „wickelten/spinnen … Wolle“. Im Plan zeigt „wickelten bereits weiche Wolle um Holzstäbchen“ damit Wollbausch und Stäbchen
+  links und rechts neben dem Römer.
+- `library.NOT_FORMS["binde"]`: Das Tätigkeitswort zählt nicht („ich binde“, „binden“, „binde dir/sie …“). Folge: die bloße Mehrzahl „Binden“ zeigt nichts – „Damenbinden“
+  und „Einwegbinden“ schon.
+- Vorläufige Zeichnungen ersetzt: `müslischüssel` (blaue Schale mit hellem Streifen, Milch, Flocken, Beeren, Löffelstiel; auch Müslischale, Müsli, Frühstücksschüssel –
+  als Bild 0,16 m), `schraubenzieher` (liegt schräg: roter Griff mit dunklen Mulden, Zwinge, Stahlschaft, flache Klinge am Boden; auch Schraubendreher – ohne das englische
+  „screwdriver“), `glühbirne` (Glaskolben mit Glühfaden und Schraubsockel, ohne Strahlen – sie ist herausgedreht; ohne den Alias „birne“, das ist auch das Obst),
+  `dielenbrett` (langes Brett schräg in die Tiefe mit Maserung, Astloch, Hirnholz und einem herausstehenden Nagel; ohne den Alias „diele“, das ist auch der Flur).
+- Selbsttest: `_ausbau0712`.
+- Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. Der Römer des Plans hält das Stäbchen nicht in der Hand und trägt Kapuzenpulli mit Krone (eine Toga
+  gibt es nicht); eine fertig mit Wolle umwickelte Fassung des Stäbchens gibt es nicht. „Im alten Ägypten …“ (Ort `museum` mit leerem Baukasten) spielt auf einem kahlen
+  Platz unter freiem Himmel statt im Museum. Das erste Bild des Plans (Vorgriff) zeigt Moos, Marienkäfer und eine Biene ohne die Hauptfigur – „kleine Insekten“ wird zur
+  Biene als Figur. Zu „Einwegbinden“ zeigt der Plan das Kalender-Schaubild, die Binde selbst ist dort nicht zu sehen. Das Drehbuch sagt „weichklopftes Papier“ (gemeint:
+  „weichgeklopftes“) und „diese drei bizarre Dinge“ („bizarren“) – die Prüf-Sitzung sollte es gegenlesen.

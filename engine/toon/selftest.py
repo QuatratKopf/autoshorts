@@ -4687,6 +4687,29 @@ def main():
         box_ = (400, 700, 1000, 1250)
         assert sum(img_b.crop(box_).resize((30, 28)).getdata()) > 1.3 * sum(img_a.crop(box_).resize((30, 28)).getdata()), "Licht aus dem Spalt: das Bild über dem Spalt ist deutlich heller als vorher"
     check("Prüfung 6.12. (311): Dielenspalt mit Licht von unten, Birne aus der Lampe drehen, Dosenstapel, Handy neben dem Bett, „löschen“/„Wohnung“ wechseln den Ort nicht, Angst bleibt im Noir-Look", _pruef311)
+
+    def _ausbau0712():                                           # Ausbau 7.12.2026: Plan „Perioden-Fakten“ (holzstäbchen, papyrus, binde; dazu wollbausch) und die vorläufigen Zeichnungen müslischüssel, schraubenzieher, glühbirne, dielenbrett
+        import re
+        from .. import main
+        from ..state import load
+        from . import library
+        sh = load("shapes.json", {})
+        library.load_all(sh)
+        names_ = ("holzstäbchen", "papyrus", "binde", "wollbausch", "müslischüssel", "schraubenzieher", "glühbirne", "dielenbrett")
+        assert not [w for w in names_ if not main.known_thing(w)], ("Wörter der Pläne gelten als bekannt", [w for w in names_ if not main.known_thing(w)])
+        assert not [n for n in sh if sh[n].get("auto")], ("keine vorläufige Zeichnung mehr", [n for n in sh if sh[n].get("auto")])
+        for n in names_:
+            assert n in library.LIB and 8 <= len(sh[n]["shapes"]) <= library.MAX_SHAPES, n
+            key_ = library.LIB[n]["key"]
+            assert frame({"place": "livingroom", "actors": [{"id": "du", "pos": 300}], "props": [{"type": key_}]}).getbbox() and frame({"shot": "insert", "props": [{"type": key_}]}).getbbox(), n
+        assert "birne" not in sh["glühbirne"]["aliases"] and "diele" not in sh["dielenbrett"]["aliases"], "die Birne ist auch Obst, die Diele auch der Flur – beides kein Alias"
+        hit = lambda t: sorted(k for pat, k in stage._lib_props() + stage.TEXT_PROPS if re.search(pat, t.lower()) and k in ("lib_binde", "lib_wollbausch", "lib_holzstaebchen", "lib_papyrus", "lib_gluehbirne"))      # noqa: E731
+        assert hit("Die alten Römer wickelten bereits weiche Wolle um Holzstäbchen.") == ["lib_holzstaebchen", "lib_wollbausch"]
+        assert hit("Im alten Ägypten nutzten Frauen dafür sogar Papier aus Papyrus.") == ["lib_papyrus"]
+        assert hit("Viele Frauen nutzten feuchtes Waldmoos als Binde.") == ["lib_binde"] and hit("Die ersten Einwegbinden entstanden.") == ["lib_binde"]
+        for t_ in ("Ich binde mir die Schuhe.", "Bäume binden Kohlendioxid.", "Binde dir ein Tuch um.", "Wir wollen mehr.", "Er sagte, er wolle das nicht.", "Diese Birne schmeckt süß."):
+            assert not hit(t_), ("Tätigkeitswort bzw. Obst, kein Ding", t_, hit(t_))
+    check("Ausbau 7.12.: Holzstäbchen, Wollbausch, Papyrus, Binde; Müslischüssel, Schraubenzieher, Glühbirne, Dielenbrett von Hand gezeichnet", _ausbau0712)
     print(f"{count[0]} Prüfungen, {len(errors)} Fehler")
     import collections
     for line, n in collections.Counter(e.strip().splitlines()[-1] + "  @ " + e.strip().splitlines()[-3].strip()[:90] for e in errors).most_common(30):

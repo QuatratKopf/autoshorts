@@ -164,7 +164,9 @@ def names():
 
 
 # Beugungsformen, die ein anderes Wort sind: „Dachs“ ist kein „Dach“ (Prüfung 30.11.2026, Video 254 – beim Honigdachs standen Hausdächer in der Savanne)
-NOT_FORMS = {"dach": r"(?!dachs(?:e[ns]?)?\b)", "bus": r"(?!busen\b)"}
+NOT_FORMS = {"dach": r"(?!dachs(?:e[ns]?)?\b)", "bus": r"(?!busen\b)",
+             # „Binde“ ist die Damenbinde, „binden / ich binde / binde dir …“ das Tätigkeitswort (Ausbau 7.12.2026)
+             "binde": r"(?<!ich )(?<!du )(?!binden\b)(?!binde (?:ich|dir|dich|mir|mich|ihn|ihm|ihr|es|sie|uns|euch|das|den|die|deine[nrs]?|meine[nrs]?|alles|nichts)\b)"}
 
 
 def text_props():

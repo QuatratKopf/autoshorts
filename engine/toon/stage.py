@@ -9505,7 +9505,8 @@ OUTDOOR_THINGS = ("drone", "cctv", "fire", "smoke", "volcano", "meteor", "tornad
                   "pile", "sandpile", "trash", "barrel", "generator")
 DULL = ("table", "shelf", "streetlamp", "rock", "box")          # allein als Großaufnahme langweilig
 INDOOR_THINGS = ("faucet", "glass", "candle", "cans", "clock", "door", "fridge", "tv", "computer", "shelf", "cart", "table", "money", "aquarium")
-TEXT_PROPS = [(r"vakuumpumpe|saugpumpe|luft (?:\w+ ){0,3}(?:abgesaugt|absaug|abgepumpt|abpump|herausgepumpt|herauspump)", "airpump"),   # Ausbau 6.12.2026: Vakuumpumpe (ein bloßes „Vakuum“ zeigt nichts – das ist ein Zustand, kein Ding)
+TEXT_PROPS = [(r"\b(?:weiche|rohe|flauschige|ungesponnene|gewaschene) wolle\b|\bwolle\b(?= (?:um|auf|an|aus|von|vom)\b)|(?:wickel\w*|spinn\w*|spann\w*|zupf\w*|scher\w*|stopf\w*) (?:\w+ ){0,3}wolle\b", "lib_wollbausch"),   # Ausbau 7.12.2026: Wolle als Ding – nie bei „wir wollen“ / „er wolle“
+              (r"vakuumpumpe|saugpumpe|luft (?:\w+ ){0,3}(?:abgesaugt|absaug|abgepumpt|abpump|herausgepumpt|herauspump)", "airpump"),   # Ausbau 6.12.2026: Vakuumpumpe (ein bloßes „Vakuum“ zeigt nichts – das ist ein Zustand, kein Ding)
               (r"halteknopf|halteknöpfe|haltetaste|haltewunsch|stopp?[- ]?(?:knopf|taste)|busknopf|haltestange", "stopbutton"),   # Ausbau 4.12.2026: Haltestange mit Halteknopf
               (r"friseurschere|haarschere|\bscheren?\b(?! (?:zwischen|geht|öffnet|klafft|von))|haarschnitt|haare (?:\w+ ){0,3}schneiden", "scissors"), (r"haarschneider|haarschneidemaschine|barttrimmer|bartschneider|maschinenschnitt", "clippers"),   # Ausbau 28.11.2026: Friseur-Werkzeug
               (r"rasiermesser|rasierpinsel|bartpflege|nassrasur|bartrasur", "razor"), (r"\bföhn|\bfön\b|haartrockner", "hairdryer"),

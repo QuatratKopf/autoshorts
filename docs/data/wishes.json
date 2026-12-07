@@ -1186,30 +1186,37 @@
  },
  "müslischüssel": {
   "n": 1,
-  "last": "Mein Wecker liest meinen Browserverlauf vor"
+  "last": "Mein Wecker liest meinen Browserverlauf vor",
+  "done": true
  },
  "schraubenzieher": {
   "n": 1,
-  "last": "Diese unheimliche Nummer schickt dir einen Countdown"
+  "last": "Diese unheimliche Nummer schickt dir einen Countdown",
+  "done": true
  },
  "glühbirne": {
   "n": 1,
-  "last": "Diese unheimliche Nummer schickt dir einen Countdown"
+  "last": "Diese unheimliche Nummer schickt dir einen Countdown",
+  "done": true
  },
  "dielenbrett": {
   "n": 1,
-  "last": "Diese unheimliche Nummer schickt dir einen Countdown"
+  "last": "Diese unheimliche Nummer schickt dir einen Countdown",
+  "done": true
  },
  "holzstäbchen": {
   "n": 1,
-  "last": "Perioden-Fakten: Wie Frauen früher blutige Tage überlebten"
+  "last": "Perioden-Fakten: Wie Frauen früher blutige Tage überlebten",
+  "done": true
  },
  "papyrus": {
   "n": 1,
-  "last": "Perioden-Fakten: Wie Frauen früher blutige Tage überlebten"
+  "last": "Perioden-Fakten: Wie Frauen früher blutige Tage überlebten",
+  "done": true
  },
  "binde": {
   "n": 1,
-  "last": "Perioden-Fakten: Wie Frauen früher blutige Tage überlebten"
+  "last": "Perioden-Fakten: Wie Frauen früher blutige Tage überlebten",
+  "done": true
  }
 }
