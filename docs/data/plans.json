@@ -1,748 +1,4 @@
 {
- "2026-12-06 13:00": {
-  "category": "whatif",
-  "topic": "Was wäre, wenn du versuchst, ein Loch quer durch die Erde zu graben?",
-  "trend": null,
-  "script": {
-   "title": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
-   "description": "Was passiert, wenn du in ein Loch quer durch die Erde springst?\nMit Luft im Tunnel kommst du nicht weit. Im luftleeren Schacht dauert die Reise rund zweiundvierzig Minuten.\nEin Gedankenspiel der Physik, gerechnet für eine gleichmäßig dichte Erde.",
-   "hashtags": [
-    "#shorts",
-    "#whatif",
-    "#wissenschaft",
-    "#physik",
-    "#erde",
-    "#fakten",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "loch durch die erde",
-    "was wäre wenn erde",
-    "erdkern hitze",
-    "schwerkraft physik",
-    "durch die erde fallen",
-    "wissenschaft einfach erklärt",
-    "what if deutsch"
-   ],
-   "thumbnail": {
-    "image": "Close-up of character falling into a giant fiery hole in the Earth, sweating with exaggerated shocked face, strong contrast, text space at top",
-    "text": "LOCH DURCH DIE ERDE?"
-   },
-   "wishes": [
-    "erdloch",
-    "bohrer",
-    "druckwelle",
-    "schutzkleidung",
-    "vakuum"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "orange",
-     "hat": "helmet",
-     "hair": "curly",
-     "hair_color": "dunkelbraun",
-     "gender": "m",
-     "skin": "weiß"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Ein gigantisches Loch mitten in der Landschaft",
-     "text": "Ein Loch quer durch die Erde graben?",
-     "image": "Character looking down into a massive hole in the ground with wide eyes",
-     "who": [
-      "du"
-     ],
-     "place": "fields",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "hills"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "erdloch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Loch"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DAS GEDANKENSPIEL"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik über die extreme Tiefe des Erdmantels",
-     "text": "Und das Beste kommt gleich, denn die Physik dahinter ist absolut verrückt.",
-     "image": "Graphic showing Earth interior layers",
-     "who": [],
-     "place": "space",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": []
-     },
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "distance",
-      "value": "12.742 km",
-      "left": "START",
-      "right": "ZIEL"
-     },
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "verrückt"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Schneidbrenner brennt an der Gesteinsschicht",
-     "text": "Schon nach wenigen Kilometern scheitert dein Bohrer an extrem heißen Gesteinsschichten.",
-     "image": "A giant drill melting against hot red glowing rocks underground",
-     "who": [],
-     "place": "cave",
-     "time": "night",
-     "weather": "steam",
-     "props": [
-      "bohrer"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "event",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "scheitert"
-     ],
-     "overlay": {
-      "type": "thermo",
-      "value": 1000
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Kerl schwitzt extrem in einer Schutzkleidung",
-     "text": "Im Erdmantel herrschen nämlich brutale Temperaturen von über eintausend Grad Celsius.",
-     "image": "Character sweating heavily near red molten magma walls",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "time": "night",
-     "weather": "heat",
-     "props": [
-      "schutzkleidung"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shiver",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "close",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "eintausend Grad"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "1000 °C HITZE"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Zähler über die Temperatur im inneren Erdkern",
-     "text": "Im inneren Kern steigen die Werte sogar auf extrem heiße sechstausend Grad an.",
-     "image": "Graphic displaying extreme central heat counter",
-     "who": [],
-     "place": "cave",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "scary",
-     "shot": "graphic",
-     "graphic": {
-      "type": "counter",
-      "label": "KERNTEMPERATUR",
-      "value": 6000,
-      "unit": "°C",
-      "sub": "= HEISSER ALS DIE SONNENOBERFLÄCHE"
-     },
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "sechstausend"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Person springt mit geschlossenen Augen ins Loch",
-     "text": "Angenommen du besitzt ein unzerstörbares Schutzschild und springst trotzdem hinein.",
-     "image": "Character jumping into a pitch black shaft with superhero stance",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "fall",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "pan_down",
-     "sfx": "whoosh",
-     "highlight": [
-      "springst"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "SCHUTZSCHILD",
-      "color": "purple"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst vielleicht, dass du einfach unten herausfällst.",
-     "see": "Person fliegt fröhlich durch eine schwarze Röhre",
-     "image": "Character gliding smoothly through a tunnel, expecting to pop out",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "float",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "herausfällst"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Falsch, denn die Luft im Tunnel bremst deinen freien Fall stark ab.",
-     "see": "Wind weht stark gegen die abfallende Figur",
-     "image": "Character experiencing heavy wind resistance while plunging down",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "time": "night",
-     "weather": "wind",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "Falsch"
-     ],
-     "status": "WIND: 200 KM/H",
-     "overlay": {
-      "type": "card",
-      "text": "LUFTREIBUNG"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": ""
-    },
-    {
-     "text": "Zudem wird die Luft nach unten hin immer dichter und heißer.",
-     "see": "Person wird symbolisch von schweren Pfeilen zusammengedrückt",
-     "image": "Character cowering under huge pressure, hands over head underground",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "scary",
-     "shot": "close",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "zerquetscht"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "DRUCK EXTREM",
-      "color": "red"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber was passiert, wenn wir vorher die gesamte Luft aus dem Loch absaugen?",
-     "see": "Eine Vakuumpumpe saugt die Luft aus dem Loch",
-     "image": "Air particles being sucked out of a clean shiny tunnel",
-     "who": [],
-     "place": "cave",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "event",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "absaugen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "VAKUUM-TUNNEL"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Im Vakuum rast du ungebremst mit Höchstgeschwindigkeit in die Tiefe.",
-     "see": "Person saust blitzschnell nach unten",
-     "image": "Character speeding downward rapidly through a dark vacuum tube",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "fall",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "pan_down",
-     "sfx": "whoosh",
-     "highlight": [
-      "Höchstgeschwindigkeit"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach etwa einundzwanzig Minuten erreicht deine Reise den eigentlichen Erdmittelpunkt.",
-     "see": "Tachometer zeigt eine riesige Kilometerzahl im Zentrum",
-     "image": "Speedometer racing to maximum values near Earth glowing core",
-     "who": [],
-     "place": "cave",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "speedometer"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "insert",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "einundzwanzig Minuten"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "21 MINUTEN"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Hier wiegst du plötzlich absolut gar nichts mehr und bist schwerelos.",
-     "see": "Person schwebt entspannt im Zentrum der Erde",
-     "image": "Character floating upside down weightlessly in a glowing cavern",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "float",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "schwerelos"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "0 KG GEWICHT",
-      "color": "green"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch dein Schwung schießt dich einfach direkt weiter nach oben.",
-     "see": "Person schießt wie eine Rakete wieder aufwärts",
-     "image": "Character launched straight upward like a rocket inside the hole",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "pan_up",
-     "sfx": "whoosh",
-     "highlight": [
-      "weiter"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Gravitation bremst dich auf der anderen Seite wieder ab.",
-     "see": "Grafik zeigt verlangsamende Bewegung durch Schwerkraft",
-     "image": "Graphic showing speed decreasing near the target surface exit",
-     "who": [],
-     "place": "worldmap",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "compare",
-      "left": "TEMPO START",
-      "right": "TEMPO ZIEL",
-      "value": "28.000 km/h",
-      "sub": "0 km/h"
-     },
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "bremst"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach insgesamt zweiundvierzig Minuten kommst du am Ende genau zum Stillstand.",
-     "see": "Person stoppt exakt auf Höhe der Erdoberfläche",
-     "image": "Character pausing right at the top edge of the tunnel hole, sticking head out",
-     "who": [
-      "du"
-     ],
-     "place": "beach",
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "palms"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "erdloch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "blink",
-       "emotion": "happy",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "zweiundvierzig Minuten"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "42 MINUTEN GESAMT"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wenn dich dort niemand festhält, fällst du endlos hin und her.",
-     "see": "Animation einer Figur, die wie ein Pendel in der Erde hin und her schwingt",
-     "image": "Graphic showing pendulum motion back and forth through planetary core",
-     "who": [],
-     "place": "space",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "graphic",
-     "graphic": {
-      "type": "timer",
-      "value": "00:42:00",
-      "kicker": "ENDLOSE SCHLEIFE"
-     },
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "endlos"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Erdrotation lässt dich außerdem seitlich gegen die Wände krachen.",
-     "see": "Person prallt heftig gegen die Tunnelwand",
-     "image": "Character colliding sideways against the rocky wall inside the tunnel",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "shot": "close",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "krachen"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "CRASH",
-      "color": "red"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ohne Schutzschild würdest du allerdings niemals lebend auf der anderen Seite ankommen.",
-     "see": "Person sitzt ratlos im bunten Zentrum fest",
-     "image": "Character sitting trapped right in the middle of Earth core looking confused",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "time": "night",
-     "weather": "steam",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "sad",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "shot": "wide",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "gefangen"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "schutzkleidung",
-   "vakuum",
-   "erdmantel",
-   "erdmittelpunkt",
-   "tunnel"
-  ],
-  "title": "Erde durchbohren: Was passiert, wenn du durch die Erde fällst?",
-  "created": 1796494937.5657852
- },
  "2026-12-06 18:00": {
   "category": "comedy",
   "topic": "Ich habe mir einen Wecker gekauft, der mir jeden Morgen meine Browser-Verlauf vorliest",
@@ -3097,5 +2353,718 @@
   ],
   "title": "Perioden-Fakten: Wie Frauen früher blutige Tage überlebten",
   "created": 1796581338.2607846
+ },
+ "2026-12-07 18:00": {
+  "category": "motivation",
+  "topic": "Du bist nicht müde, du machst nur die falschten Dinge",
+  "trend": null,
+  "script": {
+   "title": "Du bist nicht müde, du machst das Falsche",
+   "description": "Du bist nicht faul, du bist nur abgelenkt.\nErfahre, warum dein Alltag dich auslaugt und wie du das änderst.\nSchau auf dein Handy oder geh raus?",
+   "hashtags": [
+    "#shorts",
+    "#motivation",
+    "#mindset",
+    "#foryou",
+    "#viral",
+    "#fokus"
+   ],
+   "tags": [
+    "motivation",
+    "fokus",
+    "produktivität",
+    "handysucht",
+    "ziele erreichen"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "phone"
+    ],
+    "weather": "",
+    "image": "Close-up of a stressed young person staring at a glowing smartphone in a dark room, dramatic lighting, empty space in the upper third",
+    "text": "DU BIST NICHT MÜDE"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "curly",
+     "glasses": false,
+     "skin": "hell",
+     "gender": "w"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Du bist nicht müde, du machst nur die falschen Dinge.",
+     "image": "Young person lying in bed at night staring at a glowing phone screen",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "müde",
+      "falschen Dinge"
+     ],
+     "overlay": null,
+     "see": "Du sitzt im Schlafzimmer und schaust auf das leuchtende Handy.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and glowing phone screen",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jeden Tag dasselbe Spiel. Du willst früh schlafen.",
+     "image": "Clock on the nightstand showing late hours",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "jeden Tag",
+      "schlafen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "3 UHR NACHTS"
+     },
+     "see": "Du liegst im Bett und versuchst zu schlafen.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and glowing phone screen",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber dann kommt der Griff zum Smartphone.",
+     "image": "Hand holding a smartphone lighting up the dark room",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Smartphone"
+     ],
+     "overlay": null,
+     "see": "Du greifst im Dunkeln nach dem Smartphone.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and glowing phone screen",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du scrollst dich durch endlose Videos.",
+     "image": "Thumb swiping rapidly on a phone screen",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "endlose Videos"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "DREI STUNDEN WEG"
+     },
+     "see": "Du scrollst durch endlose Videos auf dem Bildschirm.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "blink",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and glowing phone screen",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Stunden vergehen. Dein Gehirn wird komplett überflutet.",
+     "image": "Brain icon glowing with heavy data streams around it",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "überflutet"
+     ],
+     "overlay": null,
+     "see": "Die Uhr tickt, während das Blaulicht des Handys das Gesicht anstrahlt.",
+     "time": "night",
+     "props": [
+      "clock",
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "blink",
+       "emotion": "tired",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and glowing phone screen",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das ist keine Entspannung. Das ist purer Stress.",
+     "image": "Person holding their head in frustration",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "keine Entspannung"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "STRESS",
+      "color": "red"
+     },
+     "see": "Das Gehirn wird im Kopf von Reizen überflutet.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and glowing phone screen",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am nächsten Morgen wachst du völlig zerschlagen auf.",
+     "image": "Person waking up exhausted in bed with dark circles",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "zerschlagen"
+     ],
+     "overlay": null,
+     "see": "Am nächsten Morgen wachst du völlig übermüdet auf.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and glowing phone screen",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du gibst dem Job die Schuld. Oder dem Studium.",
+     "image": "Person looking sadly at a desk full of papers",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Schuld"
+     ],
+     "overlay": null,
+     "see": "Du sitzt im Büro und starrst erschöpft auf den Bildschirm.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "angry",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Falsch. Es liegt an deinen eigenen Gewohnheiten.",
+     "image": "Finger pointing forward in realization",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Gewohnheiten"
+     ],
+     "overlay": null,
+     "see": "Du schüttelst den Kopf über deine eigenen Fehler.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du tauschst echte Ziele gegen billiges Dopamin.",
+     "image": "Glowing notifications popping up like a trap",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "billiges Dopamin"
+     ],
+     "overlay": null,
+     "see": "Das Handy in der Hand bringt billiges Dopamin.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jeder Klick raubt dir deine kostbare Lebensenergie.",
+     "image": "Energy bar dropping down fast",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Lebensenergie"
+     ],
+     "overlay": {
+      "type": "bar",
+      "label": "ENERGIE",
+      "value": 12
+     },
+     "see": "Jeder Klick auf dem Display raubt dir Energie.",
+     "time": "day",
+     "props": [
+      " phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "sad",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nicht morgen. Nicht nächste Woche. Genau jetzt.",
+     "image": "Person standing up decisively from the desk",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Jetzt"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "DER WENDEPUNKT"
+     },
+     "see": "Du stehst entschlossen im Zimmer und ballst die Hand.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Leg dieses Ding weg und atme einmal tief durch.",
+     "image": "Phone placed down on the table, person taking a deep breath",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "atme tief"
+     ],
+     "overlay": null,
+     "see": "Du legst das Smartphone weg und atmest tief durch.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Schreib auf, was du heute wirklich erreichen willst.",
+     "image": "Hand writing goals quickly on a clean sheet of paper",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "erreichen"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "ZIEL",
+      "text": "Fokus auf das Echte"
+     },
+     "see": "Du schreibst deine Ziele auf ein Blatt Papier.",
+     "time": "day",
+     "props": [
+      "table",
+      "post-it"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true,
+       "hold": "stift"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fang mit dem ersten kleinen Schritt an.",
+     "image": "Person lacing up running shoes ready to go outside",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "ersten Schritt"
+     ],
+     "overlay": null,
+     "see": "Du gehst den ersten Schritt und machst einen Ausfallschritt nach vorn.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Keine Ausreden mehr. Keine Ablenkung durch den Bildschirm.",
+     "image": "Smartphone lying face down ignoring a notification light",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Keine Ausreden"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "SCHluss",
+      "color": "orange"
+     },
+     "see": "Das Handy liegt unerreichbar auf dem Tisch, du schaust weg.",
+     "time": "day",
+     "props": [
+      "phone",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Fokus ist deine schärfste Waffe im Alltag.",
+     "image": "Person stepping outside into the bright daylight with determination",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "schärfste Waffe"
+     ],
+     "overlay": null,
+     "see": "Du blickst konzentriert und zielgerichtet nach vorn.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nutze deine Kraft für Dinge, die dich wirklich weiterbringen.",
+     "image": "Person walking forward with strong posture",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "weiterbringen"
+     ],
+     "overlay": null,
+     "see": "Du arbeitest motiviert an deinen echten Zielen.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Du bist nicht müde, du machst das Falsche",
+  "created": 1796639622.5111659
  }
 }
