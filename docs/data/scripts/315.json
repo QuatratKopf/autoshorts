@@ -1,0 +1,435 @@
+{
+ "title": "Du bist nicht faul, du bist nur abgelenkt",
+ "scenes": [
+  {
+   "text": "Du bist nicht faul, du bist nur dauernd abgelenkt.",
+   "see": "Du sitzt im Wohnzimmer und schaust abgelenkt auf dein Smartphone.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": 795
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Drei Stunden am Tag raubt dein Smartphone dir heimlich.",
+   "see": "Ein Smartphone liegt auf dem Tisch und die Zeit läuft ab.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "think",
+     "pos": 750,
+     "emotion": "worried",
+     "emote": "none"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du willst nur kurz schauen und plötzlich ist es drei Uhr nachts.",
+   "see": "Du liegst nachts im Bett und starrt gebannt auf das helle Display.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "shocked",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Dein Kopf will große Dinge bauen, aber dein Daumen will nur wischen.",
+   "see": "Du denkst angestrengt nach, während der Daumen über das Handy wischt.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Das ist kein Zufall. Das ist pure Programmierung gegen deinen Willen.",
+   "see": "Ein leuchtendes Smartphone schwebt bedrohlich im Raum.",
+   "place": "office",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": "center",
+     "emotion": "worried",
+     "emote": "none",
+     "hold": "phone"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Du denkst, das ist eiserner Wille. Falsch, jeder Swipe gibt dir puren Dopamin-Kick.",
+   "see": "Du hältst das Handy und spürst den plötzlichen Dopamin-Kick.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Danach fühlt sich echte Arbeit plötzlich an wie eine Strafe.",
+   "see": "Du sitzt am Schreibtisch und schaust gelangweilt auf ein Buch.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "lehrbuch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sad",
+     "emotion": "sad",
+     "emote": "none",
+     "kind": "",
+     "hold": "lehrbuch",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Nicht morgen. Nicht nächste Woche. Dein Leben passiert genau jetzt.",
+   "see": "Eine Uhr läuft schnell vorwärts auf dem Tisch.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": "center",
+     "emotion": "worried",
+     "emote": "none"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Leg das Ding weg und schau der Realität direkt in die Augen.",
+   "see": "Du legst das Smartphone entschlossen zur Seite.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Der erste Schritt tut weh, weil dein Gehirn sofort protestiert.",
+   "see": "Du fasst dir ungläubig an den Kopf, da dein Gehirn protestiert.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 250
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 790,
+     "action": "talk",
+     "emotion": "",
+     "emote": "none",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "_ksz": 0.8
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Aber was passiert genau nach fünf Minuten?",
+   "see": "Eine Stoppuhr zählt exakt fünf Minuten herunter.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": "center",
+     "emotion": ""
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Plötzlich sprudeln die Ideen und die Ausreden lösen sich in Luft auf.",
+   "see": "Du sitzt am Schreibtisch und schreibst motiviert auf einem Notizblock.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "stift",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Du brauchst keine krassen Pläne oder teure Apps für deinen Erfolg.",
+   "see": "Du stehst entspannt im Zimmer und lächelt in die Kamera.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du brauchst nur die eiserne Disziplin, das Handy einfach mal auszuschalten.",
+   "see": "Ein Smartphone liegt ausgeschaltet und stumm auf dem Tisch.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "",
+     "pos": "center",
+     "speaks": true,
+     "emote": "none"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Jeder Sieg über die Ablenkung macht dich jeden Tag ein Stück stärker.",
+   "see": "Du spannst kraftvoll die Muskeln an und ballst die Faust.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Die Zeit läuft ohnehin weiter, egal ob du scrollst oder erschaffst.",
+   "see": "Eine große Wanduhr tickt unaufhaltsam im Raum.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "clock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": "center",
+     "emotion": "",
+     "emote": "none"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Wähle jeden Tag aufs Neue das Leben, das dich wirklich stolz macht.",
+   "see": "Du schaust entschlossen und stolz aus dem Fenster in den Tag.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Du hast alles in dir, was du für deinen großen Durchbruch brauchst.",
+   "see": "Ein heller Lichtstrahl leuchtet von oben auf dich herab.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Du bist nicht faul. Du hast nur verdammt viel Potenzial übrig.",
+   "see": "Du stehst selbstbewusst im Raum und lächelt direkt in die Kamera.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  }
+ ]
+}

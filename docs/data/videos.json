@@ -12702,5 +12702,48 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7716519510748040481?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 315,
+  "category": "motivation",
+  "topic": "Du bist nicht müde, du machst nur die falschten Dinge",
+  "status": "review",
+  "created": 1796656245.5643406,
+  "title": "Du bist nicht faul, du bist nur abgelenkt",
+  "description": "Du willst mehr erreichen, aber landest jeden Abend wieder im Handystrudel?\nErfahre, warum dein Fokus fehlt und wie du das änderst.\nScrollst du noch oder lebst du schon?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#mindset",
+   "#fokus",
+   "#viral",
+   "#genz",
+   "#produktivität"
+  ],
+  "tags": [
+   "motivation",
+   "fokus",
+   "produktivität",
+   "handy weg",
+   "mindset",
+   "disziplin",
+   "ziele erreichen"
+  ],
+  "thumb_text": "DU BIST NICHT FAUL",
+  "missing": [
+   "erfolg"
+  ],
+  "cover_ms": 71816,
+  "duration": 71.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-07 18:00",
+  "review_at": 1796656804.7102587
  }
 ]
