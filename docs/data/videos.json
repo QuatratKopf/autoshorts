@@ -12707,7 +12707,7 @@
   "id": 315,
   "category": "motivation",
   "topic": "Du bist nicht müde, du machst nur die falschten Dinge",
-  "status": "review",
+  "status": "discarded",
   "created": 1796656245.5643406,
   "title": "Du bist nicht faul, du bist nur abgelenkt",
   "description": "Du willst mehr erreichen, aber landest jeden Abend wieder im Handystrudel?\nErfahre, warum dein Fokus fehlt und wie du das änderst.\nScrollst du noch oder lebst du schon?",
@@ -12744,6 +12744,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-07 18:00",
-  "review_at": 1796656804.7102587
+  "review_at": 1796656804.7102587,
+  "error": "Bei der Prüfung verworfen: Prüfung: Figur steht fast nur herum, keine Einblendungen, Handlung fehlt, Text unlogisch"
  }
 ]
