@@ -12656,7 +12656,7 @@
   "id": 314,
   "category": "fakten",
   "topic": "Wie Frauen früher mit ihrer Periode umgingen – geprüfte Fakten: Stoffstreifen und Moos, Tampon-Legende, römische Mythen, erste Einwegbinden",
-  "status": "rendered",
+  "status": "published",
   "created": 1796639722.3629985,
   "title": "Periode früher: Was Frauen wirklich benutzten",
   "description": "Wie kamen Frauen früher ohne Binden und Tampons durch ihre Periode?\nStoffreste und Moos im Mittelalter, wilde Mythen aus dem alten Rom und ein Verband aus dem Ersten Weltkrieg.\nWelcher Fakt hat dich am meisten überrascht?",
@@ -12691,6 +12691,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b16958fcb5243f8e17d69ba",
+  "yt_status": "Zernio: published",
+  "yt_id": "HR9gncwBOxE",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b16958fcb5243f8e17d69ba",
+  "error": null
  }
 ]
