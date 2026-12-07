@@ -4745,6 +4745,22 @@ def main():
         assert T[2].get("shot") == "insert" and keys(T[2]) == ["lib_papyrus"], (T[2].get("shot"), keys(T[2]))
         assert T[4].get("shot") == "graphic" and (T[4].get("graphic") or {}).get("type") == "compare", ("Vergleich „fünfmal so viel“ bleibt als Balken", T[4].get("shot"), T[4].get("graphic"))
     check("Prüfung 7.12. (313): Jahr in der Ecke nur, wenn es gesagt wird; „fünfmal“ ist eine gesagte Zahl; Raum mit leerem Baukasten bleibt Raum; Stoffstreifen gezeichnet", _pruef313)
+    def _pruef315():                                             # Prüfung 7.12.2026, Video 315 „Du bist nicht faul“ (verworfen: Figur stand fast nur herum, Hocker vor dem Bett, Handy bei „gute Nachricht“)
+        from ..state import load
+        from . import library
+        library.load_all(load("shapes.json", {}))
+        A = lambda act="idle", **kw: {"id": "du", "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Du bist nicht müde. Du machst nur die falschen Dinge.", "place": "bedroom", "actors": [A("sit")], "shot": "wide"},
+             {"text": "Morgens greifst du als Erstes zum Handy, noch im Bett.", "place": "bedroom", "actors": [A("sit", hold="phone")], "shot": "wide"},
+             {"text": "Die gute Nachricht: Das kannst du schon morgen ändern.", "place": "livingroom", "actors": [A("think")], "shot": "close"},
+             {"text": "Eine Nachricht leuchtet auf deinem Handy auf.", "place": "livingroom", "actors": [A("idle")], "shot": "wide"}]
+        stage.direct(T, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T))], "Du bist nicht müde Du bist nicht müde, du machst das Falsche", "motivation", "", {"du": {"shirt": "blau", "gender": "w"}})
+        for sc in T[:2]:
+            pos = sc["actors"][0].get("pos")
+            assert isinstance(pos, (int, float)) and stage.BED_SEAT[0] <= pos <= stage.BED_SEAT[1], ("sitzt auf der Bettkante", pos)
+        assert str(T[2]["actors"][0].get("hold") or "") == "", ("„gute Nachricht“ ist kein Handy", T[2]["actors"][0].get("hold"))
+        assert frame(T[0]).getbbox() and frame(T[1]).getbbox()
+    check("Prüfung 7.12. (315): Sitzen im Schlafzimmer auf der Bettkante statt auf einem Hocker; „gute Nachricht“ gibt kein Handy in die Hand", _pruef315)
     print(f"{count[0]} Prüfungen, {len(errors)} Fehler")
     import collections
     for line, n in collections.Counter(e.strip().splitlines()[-1] + "  @ " + e.strip().splitlines()[-3].strip()[:90] for e in errors).most_common(30):

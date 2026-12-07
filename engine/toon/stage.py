@@ -841,6 +841,7 @@ def _open_sky_x(sky, x, cy, max_up=0, half=170):
     return best
 
 
+BED_SEAT = (330, 620)                                 # Bettkante im Schlafzimmer (places.bedroom: Bett von x = 40 bis BED_END) – wer dort sitzt, braucht keinen Hocker (Prüfung 7.12.2026, Video 315)
 SOFA_SEAT = (610, 980)                                # Sitzfläche des Sofas im Wohnzimmer (places.livingroom: Sofa von x = 540 bis 1040)
 
 
@@ -1078,7 +1079,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 pose.squash *= 1 + 0.07 * math.sin(t / 0.3 * math.pi) * (1 - t / 0.3)
             if action in ("shocked", "scared") and t < 0.45:  # Schreck: Strahlen um den Kopf
                 extras.draw_burst(frame, x, gy - 420 * scale, t / 0.45, scale)
-            if action == "sit" and not pose.lying and not (place == "livingroom" and SOFA_SEAT[0] <= x <= SOFA_SEAT[1]) and not (place == "cockpit" and abs(x - places.COCKPIT_SEAT) < 60 and not close):   # niemand sitzt in der Luft: Hocker unter die Figur – außer auf dem Sofa im Wohnzimmer (Video 242: Hocker vor dem Sofa)
+            if action == "sit" and not pose.lying and not (place == "livingroom" and SOFA_SEAT[0] <= x <= SOFA_SEAT[1]) and not (place == "bedroom" and BED_SEAT[0] <= x <= BED_SEAT[1]) and not (place == "cockpit" and abs(x - places.COCKPIT_SEAT) < 60 and not close):   # niemand sitzt in der Luft: Hocker unter die Figur – außer auf dem Sofa im Wohnzimmer (Video 242: Hocker vor dem Sofa)
                 sw, sh = 62 * scale, 74 * scale
                 d0 = ImageDraw.Draw(frame, "RGBA")
                 sx = x - facing * 6 * scale
@@ -1949,7 +1950,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
                     q["count"] = 5
         for pat, item in ((r"handy|smartphone|display|bildschirm leuchtet|nachricht", "phone"), (r"taschenlampe", "flashlight"), (r"regenschirm", "umbrella"),
                           (r"landkarte|stadtplan", "map"), (r"\bradio\b|funkgerät", "radio"), (r"einkaufstüte|\btasche\b|rucksack", "bag")):
-            if _re0.search(pat, txt0):                   # was die Figur laut Satz in der Hand hat
+            if _re0.search(pat, _re0.sub(r"\b(?:gute|schlechte|beste|schlimmste|traurige|schöne)[nr]? nachricht(?:en)?\b", " ", txt0) if item == "phone" else txt0):   # was die Figur laut Satz in der Hand hat („Die gute Nachricht: …“ ist kein Handy – Prüfung 7.12.2026, Video 315)
                 if _re0.search(r"\b(?:lieg\w*|steh\w*|steck\w*|häng\w*|lehnt|lag|stand)\b", txt0) and _re0.search(r"\b(?:im|in|auf|unter|neben|hinter|an) ", txt0) \
                         or _re0.search(r"nachttisch|vibriert|klingelt|brummt", txt0) and item == "phone":
                     sc["props"] = [q for q in (sc.get("props") or []) if not (isinstance(q, dict) and extras.HELD.get(str(q.get("type") or "").lower().strip()) == item)]
@@ -2982,6 +2983,13 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
                 acts_s[0].pop("to", None)
                 acts_s[0]["facing"] = "left"
                 sc["_no_cut"] = True                       # kein Gegenschnitt: gespiegelt und nah stünde die Figur halb abgeschnitten am Bildrand (Video 243)
+        if isinstance(sc, dict) and not isinstance(backdrop(sc), dict) and places.resolve(backdrop(sc)) == "bedroom" and str(sc.get("shot") or "") in ("", "wide", "event"):
+            acts_b = [a_ for a_ in (sc.get("actors") or []) if isinstance(a_, dict)]      # „Du sitzt auf der Bettkante“: die Figur sitzt AUF dem Bett, nicht auf einem Hocker davor (Prüfung 7.12.2026, Video 315)
+            if len(acts_b) == 1 and not acts_b[0].get("kind") and str(acts_b[0].get("action") or "").lower() == "sit" \
+                    and not _re0.search(r"\bboden\b|teppich|\btisch|schreibtisch|stuhl|hocker|sessel", str(sc.get("text") or "").lower()):
+                acts_b[0]["pos"] = int(sum(BED_SEAT) / 2)
+                acts_b[0].pop("to", None)
+                sc["_no_cut"] = True
         if isinstance(sc, dict) and str(sc.get("shot") or "") == "insert" and isinstance(sc.get("props"), list) and len(sc["props"]) == 1 \
                 and _pkey(sc["props"][0]).startswith(("lib_", "kaffeetasse")) and _re0.search(r"\b(?:alle|viele|lauter|dutzende|hunderte|stapelweise|sämtliche)\b", str(sc.get("text") or "").lower()):
             sc["props"] = [sc["props"][0], dict(sc["props"][0]) if isinstance(sc["props"][0], dict) else sc["props"][0]]   # „die Tassen standen alle in der Spüle“: nicht eine einzelne Tasse (Video 242)
