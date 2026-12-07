@@ -1,5 +1,5 @@
 {
- "updated": 1796666940.2811825,
+ "updated": 1796668797.4333181,
  "enough": true,
  "counted": 77,
  "total": 79,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 10,
-   "avg_views": 1942,
+   "avg_views": 1943,
    "avg_likes": 41.0,
    "like_rate": 2.11,
-   "avg_score": 2574
+   "avg_score": 2575
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 17,
-   "avg_views": 1640,
+   "avg_views": 1642,
    "avg_likes": 43.2,
-   "like_rate": 2.64,
-   "avg_score": 2294
+   "like_rate": 2.63,
+   "avg_score": 2296
   },
   {
    "slug": "fakten",
@@ -54,10 +54,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 6,
-   "avg_views": 1526,
+   "avg_views": 1527,
    "avg_likes": 31.8,
-   "like_rate": 2.09,
-   "avg_score": 2013
+   "like_rate": 2.08,
+   "avg_score": 2014
   },
   {
    "slug": "storys",
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 7,
-   "avg_views": 1383,
+   "avg_views": 1384,
    "avg_likes": 34.9,
    "like_rate": 2.52,
-   "avg_score": 1936
+   "avg_score": 1937
   },
   {
    "slug": "motivation",
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 4,
-   "avg_views": 1120,
+   "avg_views": 1121,
    "avg_likes": 25.5,
-   "like_rate": 2.28,
-   "avg_score": 1517
+   "like_rate": 2.27,
+   "avg_score": 1519
   },
   {
    "slug": "musik",
@@ -111,7 +111,7 @@
    "avg_views": 938,
    "avg_likes": 19.0,
    "like_rate": 2.03,
-   "avg_score": 1230
+   "avg_score": 1231
   }
  ],
  "weights": {
@@ -125,9 +125,9 @@
   "nachricht": 0.59
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1942 Aufrufe, 2.11 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1943 Aufrufe, 2.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 938 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2109 zu 1566 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2109 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -141,7 +141,7 @@
   "jeden",
   "countdown",
   "nummer",
-  "eines",
+  "klassikers",
   "scheibe"
  ],
  "top": [
