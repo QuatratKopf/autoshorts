@@ -1,5 +1,5 @@
 {
- "updated": 1796636270.905022,
+ "updated": 1796638074.2611742,
  "enough": true,
  "counted": 75,
  "total": 77,
@@ -55,9 +55,9 @@
    "name": "💰 Wer verdient mehr?",
    "n": 6,
    "avg_views": 1525,
-   "avg_likes": 31.8,
-   "like_rate": 2.09,
-   "avg_score": 2012
+   "avg_likes": 32.0,
+   "like_rate": 2.1,
+   "avg_score": 2015
   },
   {
    "slug": "storys",
@@ -73,9 +73,9 @@
    "name": "🐾 Tierwelt",
    "n": 7,
    "avg_views": 1378,
-   "avg_likes": 34.9,
-   "like_rate": 2.53,
-   "avg_score": 1931
+   "avg_likes": 35.0,
+   "like_rate": 2.54,
+   "avg_score": 1933
   },
   {
    "slug": "motivation",
@@ -142,7 +142,7 @@
   "countdown",
   "nummer",
   "scheibe",
-  "klassikers"
+  "jede"
  ],
  "top": [
   {
