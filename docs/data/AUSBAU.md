@@ -1709,3 +1709,16 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
 - Selbsttest: `_pruef313`.
 - Offen: Die Biene zu „Bienen fallen tot vom Himmel“ fliegt munter; es gibt keine Toga und keine Schwesterntracht (die Krankenschwester trägt einen weißen Kapuzenpulli);
   Spiegel und Messer gibt es nicht als Zeichnung (im Video als Liste).
+
+## Prüfung 7.12.2026, 18-Uhr-Termin (Videos 315 → 316 „Du bist nicht müde, du machst das Falsche“, Kategorie `motivation`)
+- Verworfen (315 „Du bist nicht faul, du bist nur abgelenkt“): Der vorbereitete Plan war mit 140 Wörtern zu kurz, die Text-KI schrieb neu – die Figur stand in der zweiten Hälfte nur noch
+  im Wohnzimmer und Büro herum (fünf Szenen hintereinander gleich), „Leg das Ding weg“ mit hochgehaltenem Handy, Sitzen auf einem Hocker vor dem Bett, Sätze ohne Sinn („Du denkst, das ist eiserner Wille“).
+- Neues Drehbuch als Plan (nur Belegtes: Handy im Bett kostet Schlaf; nach Süßem ist man nach einer Stunde oft müder; zehn Minuten zügiges Gehen machen bis zu zwei Stunden wacher –
+  Studie „sugar snack versus moderate exercise“, 1987; Hinweis „dauerhaft erschöpft → ärztlich abklären“). Jede Szene mit eigener Handlung und wechselndem Ort (Schlafzimmer, Wohnzimmer, Büro, Park, Flur).
+- `stage.BED_SEAT`: Wer im Schlafzimmer sitzt (eine Figur, `sit`), sitzt auf der Bettkante – kein brauner Hocker mehr vor dem Bett (wie beim Sofa, `SOFA_SEAT`).
+- „Die gute/schlechte Nachricht: …“ gibt der Figur kein Handy mehr in die Hand (Redewendung, keine Mitteilung).
+- Beim Schreiben gemerkt: Rubrik `motivation` hat `caption_style: word` – Einblendungen und Grafiken entfallen dort mit Absicht (das große Wort ist die Einblendung), eine Grafik- oder
+  Insert-Szene wird zur stehenden Figur. Gefühle der Figur bleiben nur, wenn `mood` dazu passt (`sad`, `tense`, `happy`); bei `calm` lächelt sie. Der Sprecher sprach 3,0 Wörter je Sekunde:
+  200 Wörter ergaben 67 s.
+- Selbsttest: `_pruef315`.
+- Offen: Im Büro sitzt die Figur weiter auf einem Hocker vor dem Schreibtisch; bei Sprung und Jubel in der Halbnahen liegt das große Wort auf Stirn und Haaren; der Akku steht klein auf dem Tisch.

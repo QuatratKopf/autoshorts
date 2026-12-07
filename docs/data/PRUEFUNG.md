@@ -97,6 +97,10 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    liegt in jeder zweiten Szene im Bild; Vergleichs- und Nebenwörter zeigen ihr Ding („wie ein Schwamm“, „Gewicht“ → Waage, „Keime“/„Saat“ → Keimling). Die Ecken-Zeile (`hud`) des
    Plans mitlesen: „1800 · MITTELALTER“ stand über dem ganzen Video.
 
+   Motivation (7.12.2026, Videos 315 → 316): Die Rubrik zeigt mit Absicht keine Einblendungen und Grafiken (`caption_style: word`) – umso mehr muss die Figur in jeder Szene etwas
+   anderes TUN (sitzen, liegen, gehen, etwas halten) und der Ort wechseln; fünf Szenen Herumstehen im selben Zimmer = Neubau mit eigenem Drehbuch. Gefühle brauchen das passende `mood`
+   (`sad`, `tense`, `happy`). Ein vorbereiteter Plan unter rund 155 Wörtern wird von der Text-KI neu geschrieben; eigenes Drehbuch mit etwa 200 Wörtern (ergab 67 s).
+
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt
 durch keine hindurch; nichts ragt in die Überschrift; kein leeres Bild am Schluss (Video endet kurz nachdem die Kugel weg ist, oben steht die
