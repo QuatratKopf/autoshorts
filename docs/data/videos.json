@@ -12746,5 +12746,45 @@
   "slot": "2026-12-07 18:00",
   "review_at": 1796656804.7102587,
   "error": "Bei der Prüfung verworfen: Prüfung: Figur steht fast nur herum, keine Einblendungen, Handlung fehlt, Text unlogisch"
+ },
+ {
+  "id": 316,
+  "category": "motivation",
+  "topic": "Du bist nicht müde, du machst nur die falschen Dinge",
+  "status": "rendered",
+  "created": 1796658335.0260913,
+  "title": "Du bist nicht müde, du machst das Falsche",
+  "description": "Ständig müde, obwohl du genug schläfst?\nHandy im Bett, Dauersitzen, Zucker-Tief: Diese Gewohnheiten rauben dir die Energie, und drei kleine Schritte holen sie zurück.\nSpaziergang oder Handy raus aus dem Schlafzimmer: Womit fängst du an?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#mindset",
+   "#müde",
+   "#energie",
+   "#gewohnheiten",
+   "#fokus"
+  ],
+  "tags": [
+   "motivation",
+   "ständig müde",
+   "mehr energie",
+   "gewohnheiten ändern",
+   "handy im bett",
+   "spazieren gehen",
+   "fokus",
+   "mindset"
+  ],
+  "thumb_text": "DU BIST NICHT MÜDE",
+  "missing": null,
+  "cover_ms": 66885,
+  "duration": 66.8,
+  "providers": {
+   "text": "Prüfung",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]

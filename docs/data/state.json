@@ -1,5 +1,5 @@
 {
- "last_category": "tiere",
+ "last_category": "motivation",
  "done_slots": [
   "2026-11-17 21:00",
   "2026-11-18 13:00",
@@ -78,20 +78,20 @@
   "qa5v1ywsb"
  ],
  "last_stats": 1796657260.5189471,
- "next_id": 316,
+ "next_id": 317,
  "connected": {
   "youtube": {
    "name": "Wissens Wert 💬",
    "since": "2026-11-10"
   }
  },
- "voice_wps": 2.669,
+ "voice_wps": 2.84,
  "last_trends": 1796651044.5755134,
  "tiktok_handle": "wissens..wert",
  "last_poster": {
   "hero": "",
-  "palette": 0,
-  "video": 315
+  "palette": 1,
+  "video": 316
  },
  "cat_credit": {
   "fakten": -1.8699999999999946,

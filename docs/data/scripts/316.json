@@ -1,0 +1,449 @@
+{
+ "title": "Du bist nicht müde, du machst das Falsche",
+ "scenes": [
+  {
+   "text": "Du bist nicht müde. Du machst nur die falschen Dinge.",
+   "see": "Du sitzt morgens schlapp auf der Bettkante.",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "sad",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 475
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Du schläfst genug und fühlst dich trotzdem wie ein leerer Akku?",
+   "see": "Du stehst erschöpft neben einem fast leeren Akku.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "akku"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sad",
+     "emotion": "sad",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 330
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Morgens greifst du als Erstes zum Handy, noch im Bett.",
+   "see": "Du sitzt im Bett und schaust aufs Handy.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": 475
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Nachrichten, Videos, Schlagzeilen. Dein Kopf ist voll, bevor du aufstehst.",
+   "see": "Eine Liste zählt auf, was schon morgens auf dich einprasselt.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "blink",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": 330
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Dein Gehirn springt von Reiz zu Reiz und kommt nicht zur Ruhe.",
+   "see": "Du stehst im Wohnzimmer, neben dir hüpft dein Gehirn aufgeregt.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 250
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 790,
+     "action": "talk",
+     "emotion": "",
+     "emote": "none",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false,
+     "_ksz": 0.8
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Das fühlt sich an wie eine Pause. Es ist aber keine.",
+   "see": "Du sitzt mit dem Handy auf dem Sofa, darüber ein roter Stempel.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "left",
+     "say": "",
+     "pos": 800
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Danach sitzt du stundenlang am Bildschirm. Kaum Bewegung, kaum Tageslicht.",
+   "see": "Du sitzt im Büro zusammengesunken am Computer.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "sad",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Kommt das Tief, greifst du zu etwas Süßem.",
+   "see": "Du stehst im Büro und hältst einen Schokoriegel in der Hand.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "schokoriegel",
+     "facing": "",
+     "say": "",
+     "pos": 330
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Der Zucker gibt dir einen kurzen Schub. Eine Stunde später bist du oft müder als vorher.",
+   "see": "Du stehst im Büro und lässt müde die Schultern hängen.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sad",
+     "emotion": "sad",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Und abends liegst du wieder mit dem Handy im Bett, viel zu lange.",
+   "see": "Du liegst nachts im dunklen Schlafzimmer im Bett, das Handy leuchtet.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Die gute Nachricht: Das kannst du schon morgen ändern.",
+   "see": "Du hast eine Idee und strahlst.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Erstens: Geh zehn Minuten zügig spazieren.",
+   "see": "Du gehst mit schnellen Schritten durch den Park.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Eine bekannte Studie zeigt: Danach fühlst du dich bis zu zwei Stunden wacher.",
+   "see": "Du reckst im Park jubelnd die Arme.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cheer",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Zweitens: Das Handy schläft nicht mehr neben dir. Es bleibt im Flur.",
+   "see": "Du stehst im Flur und zeigst auf das Handy, das dort liegen bleibt.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": 330
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Drittens: Erledige morgens zuerst eine Sache, die dir wirklich wichtig ist.",
+   "see": "Du sitzt am Schreibtisch und schreibst konzentriert.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "stift",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Das sind keine Wunder. Aber kleine Schritte, die deinen Tag drehen.",
+   "see": "Du springst fröhlich im Park in die Luft.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Bist du trotzdem dauerhaft erschöpft, lass das ärztlich abklären.",
+   "see": "Du sprichst im Wohnzimmer ruhig in die Kamera.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": 330
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Für alle anderen gilt: Du bist nicht müde. Du brauchst nur bessere Gewohnheiten.",
+   "see": "Du stehst zufrieden im Wohnzimmer und winkst.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Womit fängst du morgen an?",
+   "see": "Du fragst lächelnd im Park in die Kamera.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}
