@@ -12751,7 +12751,7 @@
   "id": 316,
   "category": "motivation",
   "topic": "Du bist nicht müde, du machst nur die falschen Dinge",
-  "status": "rendered",
+  "status": "published",
   "created": 1796658335.0260913,
   "title": "Du bist nicht müde, du machst das Falsche",
   "description": "Ständig müde, obwohl du genug schläfst?\nHandy im Bett, Dauersitzen, Zucker-Tief: Diese Gewohnheiten rauben dir die Energie, und drei kleine Schritte holen sie zurück.\nSpaziergang oder Handy raus aus dem Schlafzimmer: Womit fängst du an?",
@@ -12785,6 +12785,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b16e0276164d070110e0416",
+  "yt_status": "Zernio: published",
+  "yt_id": "Io2Sq-7vNyk",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b16e0276164d070110e0416",
+  "error": null
  }
 ]
