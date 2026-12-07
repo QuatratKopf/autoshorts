@@ -12607,5 +12607,48 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7716281638816058663?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 313,
+  "category": "fakten",
+  "topic": "Wie Frauen früher ihre Periode überlebt haben: 3 bizarre historische Fakten",
+  "status": "review",
+  "created": 1796638205.5824194,
+  "title": "Perioden-Fakten: Wie Frauen früher blutige Tage überlebten",
+  "description": "3 bizarre Fakten: So heftig war die Periode in der Geschichte!\nVon echten Moos-Binden bis zu extremen Mythen der Antike.\nWürdest du lieber Moos oder Stoffreste als Binde nutzen?",
+  "hashtags": [
+   "#shorts",
+   "#geschichtsbeitrag",
+   "#frauenheilkunde",
+   "#wissen",
+   "#fakten",
+   "#mittelalter",
+   "#geschichte",
+   "#viral"
+  ],
+  "tags": [
+   "periode früher",
+   "geschichte der periode",
+   "frauen im mittelalter",
+   "bizarre fakten",
+   "historische fakten",
+   "frauenheilkunde",
+   "aufklärung",
+   "geschichte"
+  ],
+  "thumb_text": "BIZARRE PERIODEN-FAKTEN",
+  "missing": null,
+  "cover_ms": 82859,
+  "duration": 82.8,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-07 13:00",
+  "review_at": 1796638677.905939
  }
 ]
