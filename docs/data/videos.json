@@ -12612,7 +12612,7 @@
   "id": 313,
   "category": "fakten",
   "topic": "Wie Frauen früher ihre Periode überlebt haben: 3 bizarre historische Fakten",
-  "status": "review",
+  "status": "discarded",
   "created": 1796638205.5824194,
   "title": "Perioden-Fakten: Wie Frauen früher blutige Tage überlebten",
   "description": "3 bizarre Fakten: So heftig war die Periode in der Geschichte!\nVon echten Moos-Binden bis zu extremen Mythen der Antike.\nWürdest du lieber Moos oder Stoffreste als Binde nutzen?",
@@ -12649,6 +12649,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-07 13:00",
-  "review_at": 1796638677.905939
+  "review_at": 1796638677.905939,
+  "error": "Bei der Prüfung verworfen: Fakten falsch (Plinius: Stürme vertrieben, nicht ausgelöst; Tampon-Legenden unbelegt; Einwegbinden seit 1896), Bilder am Thema vorbei"
  }
 ]
