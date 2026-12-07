@@ -12651,5 +12651,46 @@
   "slot": "2026-12-07 13:00",
   "review_at": 1796638677.905939,
   "error": "Bei der Prüfung verworfen: Fakten falsch (Plinius: Stürme vertrieben, nicht ausgelöst; Tampon-Legenden unbelegt; Einwegbinden seit 1896), Bilder am Thema vorbei"
+ },
+ {
+  "id": 314,
+  "category": "fakten",
+  "topic": "Wie Frauen früher mit ihrer Periode umgingen – geprüfte Fakten: Stoffstreifen und Moos, Tampon-Legende, römische Mythen, erste Einwegbinden",
+  "status": "rendered",
+  "created": 1796639722.3629985,
+  "title": "Periode früher: Was Frauen wirklich benutzten",
+  "description": "Wie kamen Frauen früher ohne Binden und Tampons durch ihre Periode?\nStoffreste und Moos im Mittelalter, wilde Mythen aus dem alten Rom und ein Verband aus dem Ersten Weltkrieg.\nWelcher Fakt hat dich am meisten überrascht?",
+  "hashtags": [
+   "#shorts",
+   "#geschichte",
+   "#wissen",
+   "#fakten",
+   "#periode",
+   "#mittelalter",
+   "#mythen",
+   "#aufklärung"
+  ],
+  "tags": [
+   "periode früher",
+   "geschichte der periode",
+   "geschichte der binde",
+   "mittelalter",
+   "mythen",
+   "historische fakten",
+   "aufklärung",
+   "wissen"
+  ],
+  "thumb_text": "PERIODE OHNE BINDEN?",
+  "missing": null,
+  "cover_ms": 93149,
+  "duration": 93.0,
+  "providers": {
+   "text": "Prüfung",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
