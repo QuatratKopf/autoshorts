@@ -1,5 +1,5 @@
 {
- "updated": 1796605678.0244267,
+ "updated": 1796607476.4425387,
  "enough": true,
  "counted": 74,
  "total": 77,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 9,
-   "avg_views": 1976,
+   "avg_views": 1977,
    "avg_likes": 42.7,
    "like_rate": 2.16,
-   "avg_score": 2634
+   "avg_score": 2636
   },
   {
    "slug": "liebe",
@@ -45,19 +45,19 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 12,
-   "avg_views": 1589,
-   "avg_likes": 41.9,
-   "like_rate": 2.64,
-   "avg_score": 2245
+   "avg_views": 1590,
+   "avg_likes": 41.8,
+   "like_rate": 2.63,
+   "avg_score": 2244
   },
   {
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 6,
-   "avg_views": 1506,
+   "avg_views": 1507,
    "avg_likes": 31.0,
    "like_rate": 2.06,
-   "avg_score": 1981
+   "avg_score": 1982
   },
   {
    "slug": "storys",
@@ -75,7 +75,7 @@
    "avg_views": 1378,
    "avg_likes": 34.7,
    "like_rate": 2.52,
-   "avg_score": 1928
+   "avg_score": 1929
   },
   {
    "slug": "motivation",
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 4,
-   "avg_views": 1119,
+   "avg_views": 1120,
    "avg_likes": 25.5,
    "like_rate": 2.28,
-   "avg_score": 1516
+   "avg_score": 1517
   },
   {
    "slug": "musik",
@@ -121,11 +121,11 @@
   "whatif": 1.12,
   "comedy": 1.27,
   "vergleich": 0.96,
-  "motivation": 0.91,
+  "motivation": 0.9,
   "nachricht": 0.5
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1976 Aufrufe, 2.16 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1977 Aufrufe, 2.16 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 724 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2104 zu 1566 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
@@ -141,7 +141,7 @@
   "countdown",
   "nummer",
   "klassikers",
-  "scheibe",
+  "jede",
   "eines"
  ],
  "top": [
@@ -179,11 +179,11 @@
    "id": 124,
    "title": "5 Dinge, die dein Gehirn tut, während du schläfst",
    "category": "fakten",
-   "views": 2064,
+   "views": 2065,
    "likes": 69,
    "comments": 0,
    "shares": 0,
-   "score": 3099
+   "score": 3100
   },
   {
    "id": 139,
