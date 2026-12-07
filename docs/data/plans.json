@@ -1,709 +1,4 @@
 {
- "2026-12-06 21:00": {
-  "category": "nachricht",
-  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, jede Lampe in deiner Wohnung herauszuschrauben – bis am letzten Tag ein helles Licht von unter deinem Fußboden leuchtet.",
-  "trend": null,
-  "script": {
-   "title": "Diese unheimliche Nummer schickt dir einen Countdown",
-   "description": "Was würdest du tun, wenn dein Handy um drei Uhr nachts vibriert?\nEine unbekannte Nummer zwingt dich zu verrückten Dingen in deiner Wohnung.\nWürdest du die Nachrichten löschen oder den Befehlen gehorchen?",
-   "hashtags": [
-    "#shorts",
-    "#fyp",
-    "#viral",
-    "#mystery",
-    "#grusel",
-    "#storytime",
-    "#creepy",
-    "#horror"
-   ],
-   "tags": [
-    "unbekannte nummer",
-    "mystery geschichte",
-    "gruselgeschichte deutsch",
-    "creepy story",
-    "countdown",
-    "creepypasta deutsch",
-    "handy nachricht"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a terrified young person in a dark bedroom, glowing light coming from beneath the floorboards, holding a smartphone, bold striking cinematic lighting, top space empty for text",
-    "text": "ANTWORTE NICHT"
-   },
-   "wishes": [
-    "schraubenzieher"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "grau",
-     "hat": "",
-     "hair": "",
-     "hair_color": "schwarz",
-     "gender": "m",
-     "skin": "hell"
-    },
-    "nachbar": {
-     "shirt": "braun",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "grau",
-     "gender": "m",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Du schläfst im dunklen Schlafzimmer, als das Handy plötzlich hell aufleuchtet.",
-     "text": "Drei Uhr zwölf. Dein Handy vibriert. Eine fremde Nummer schickt dir einen unheimlichen Countdown.",
-     "image": "Main character sleeping in bed, phone on nightstand lights up brightly in dark room",
-     "who": [
-      "du"
-     ],
-     "place": "schlafzimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "display",
-      "clock"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sleep",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "vibriert"
-     ],
-     "hud": "TAG 1 · 3:12 UHR",
-     "overlay": {
-      "type": "tag",
-      "text": "3:12 UHR"
-     },
-     "who_desc": "",
-     "place_desc": "Dark cozy bedroom at night, bed, bedside lamp, window with moonlight",
-     "status": ""
-    },
-    {
-     "see": "Eine unheimliche Textnachricht tippt sich auf dem dunklen Bildschirm ein.",
-     "text": "Eine unbekannte Nummer schickt dir eine Nachricht, die du niemals lesen wolltest.",
-     "image": "Graphic overlay showing incoming message from unknown number",
-     "who": [],
-     "place": "schlafzimmer",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "unbekannte Nummer"
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "message",
-      "kicker": "UNBEKANNT",
-      "lines": [
-       "Schraube jede Glühbirne raus.",
-       "Du hast sieben Tage.",
-       "Sag es niemandem.",
-       "!Schau nicht unter den Boden."
-      ]
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Dark cozy bedroom at night, bed, bedside lamp, window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sitzt verwirrt im Bett und hälst das Handy erschrocken fest.",
-     "text": "Du hältst es für einen dummen Streich und willst die Zeilen sofort löschen.",
-     "image": "Main character sits up in bed holding phone, looking confused and annoyed",
-     "who": [
-      "du"
-     ],
-     "place": "schlafzimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "display"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "hold": "phone",
-       "speaks": true
-      }
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Streich"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "GELÖSCHT?"
-     },
-     "who_desc": "",
-     "place_desc": "Dark cozy bedroom at night, bed, bedside lamp, window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Handy piept erneut mit einer extrem spezifischen Information über deinen Kühlschrank.",
-     "text": "Aber die nächste Nachricht beweist, dass der Absender in deiner Wohnung steht.",
-     "image": "Phone screen flashes another message, character looks terrified",
-     "who": [
-      "du"
-     ],
-     "place": "schlafzimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "display"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "hold": "phone",
-       "speaks": true
-      }
-     ],
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "in deiner Wohnung"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Dark cozy bedroom at night, bed, bedside lamp, window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst vor dem offenen Kühlschrank und starrst schockiert auf die Pizza und den Schirm.",
-     "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
-     "image": "Character standing in front of open fridge, looking inside with shock",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "fridge",
-      "pizza",
-      "umbrella"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "halbe Pizza"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Kapitelkarte schlägt um auf Noch 7 Tage.",
-     "text": "Sieben Tage bleiben dir, um alle Befehle exakt zu befolgen.",
-     "image": "Chapter graphic showing 7 days remaining",
-     "who": [],
-     "place": "flur",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Sieben Tage"
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "chapter",
-      "value": "7",
-      "text": "7 TAGE ÜBRIG"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du drehst die Glühbirne aus der Lampe auf der Kommode.",
-     "text": "Anweisung eins: Schraube sofort jede Lampe heraus, doch was lauert danach im Schatten?",
-     "image": "Character standing on a chair, unscrewing a lightbulb from ceiling lamp in living room",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "jede Lampe"
-     ],
-     "status": "",
-     "overlay": {
-      "type": "note",
-      "title": "BEFEHL #1",
-      "text": "Alle Lampen raus!"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": ""
-    },
-    {
-     "see": "Kapitelkarte schlägt um auf Noch 5 Tage.",
-     "text": "Fünf Tage noch. Die Räume hüllen sich langsam in völlige Dunkelheit.",
-     "image": "Chapter graphic showing 5 days remaining",
-     "who": [],
-     "place": "flur",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Fünf Tage"
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "chapter",
-      "value": "5",
-      "text": "5 TAGE ÜBRIG"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stapelst Konservendosen zu einem hohen Turm in der Küche.",
-     "text": "Der nächste Text befiehlt dir, genau dreihundert Konservendosen aufzustapeln.",
-     "image": "Character stacking tin cans rapidly on kitchen table in dark room",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "cans",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "dreihundert Konservendosen"
-     ],
-     "status": "",
-     "overlay": {
-      "type": "counter",
-      "label": "KONSERVEN",
-      "value": 300
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": ""
-    },
-    {
-     "see": "Kapitelkarte schlägt um auf Noch 3 Tage.",
-     "text": "Drei Tage verbleiben. Aber warum musst du alles im Dunkeln tun?",
-     "image": "Chapter graphic showing 3 days remaining",
-     "who": [],
-     "place": "flur",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "warum"
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "chapter",
-      "value": "3",
-      "text": "3 TAGE ÜBRIG"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst im düsteren Keller vor einer alten, verbarrikadierten Holztür.",
-     "text": "Im tiefen Keller findest du eine alte Tür, die dort nie existiert hat.",
-     "image": "Character holding flashlight, looking terrified at a mysterious wooden door in dark basement",
-     "who": [
-      "du"
-     ],
-     "place": "keller",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "hold": "flashlight",
-       "speaks": true
-      }
-     ],
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "alte Tür"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "KELLERGESCHOSS"
-     },
-     "who_desc": "",
-     "place_desc": "Creepy dusty basement with exposed pipes, concrete walls, dark corners",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der ältere Nachbar steht im Flur und mustert dich misstrauisch, während du an ihm vorbeigehst.",
-     "text": "Dein Nachbar wird langsam misstrauisch und beobachtet dich auf dem Flur.",
-     "image": "Older neighbor looking suspiciously through doorway in hallway",
-     "who": [
-      "nachbar",
-      "du"
-     ],
-     "place": "flur",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "nachbar",
-       "action": "think",
-       "emotion": "angry",
-       "emote": "?",
-       "pos": "left",
-       "facing": "right",
-       "speaks": false
-      },
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "right",
-       "facing": "left",
-       "speaks": false
-      }
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "misstrauisch"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Nachrichten im Fernsehen zeigen eine unheimliche Störungssendung.",
-     "text": "Plötzlich läuft im Fernsehen eine rätselhafte Eilmeldung ohne jeden Ton.",
-     "image": "TV broadcast overlay with mysterious alert message and static screen",
-     "who": [],
-     "place": "schlafzimmer",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Eilmeldung"
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "news",
-      "kicker": "EILMELDUNG",
-      "text": "RÄTSELHAFTES LICHT UNTER DER ERDE",
-      "sub": "Behörden raten zur Ruhe"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Dark cozy bedroom at night, bed, bedside lamp, window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Kapitelkarte schlägt um auf Noch 1 Tag.",
-     "text": "Der letzte Tag. Die Frist läuft ab und die Spannung zerreißt dich.",
-     "image": "Chapter graphic showing 1 day remaining",
-     "who": [],
-     "place": "flur",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "letzte Tag"
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "chapter",
-      "value": "1",
-      "text": "1 TAG ÜBRIG"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du kniest am Boden im dunklen Zimmer und hebelst eine Holzdiele hoch.",
-     "text": "Mit zitternden Händen hebelst du eine knarzende Dielenplanke im Flur hoch.",
-     "image": "Character on knees in pitch dark hallway using screwdriver to pry up floorboard",
-     "who": [
-      "du"
-     ],
-     "place": "flur",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "schraubenzieher"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Dielenplanke"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein blendend helles, überirdisches Licht strahlt plötzlich aus dem Bodenspalt.",
-     "text": "Ein blendend helles Licht bricht plötzlich von ganz tief unten hervor.",
-     "image": "Blinding magical light rays bursting out from underneath pulled-up floorboards in dark hallway",
-     "who": [
-      "du"
-     ],
-     "place": "flur",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "blendend helles Licht"
-     ],
-     "shot": "event",
-     "overlay": {
-      "type": "card",
-      "text": "HELLER ALS SONNE"
-     },
-     "who_desc": "",
-     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schaust ins helle Licht am Boden und dein Handy blinkt mit der finalen Nachricht.",
-     "text": "Du blickst in den Spalt und auf dem Handy erscheint eine letzte Zeile.",
-     "image": "Character staring down into glowing hole, phone screen glowing in hand",
-     "who": [
-      "du"
-     ],
-     "place": "flur",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "display"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "pupils",
-       "emotion": "shocked",
-       "emote": "",
-       "pos": "center",
-       "hold": "phone",
-       "speaks": true
-      }
-     ],
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "letzte Zeile"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Handy zeigt die unheimliche Auflösung: Nachricht von dir selbst aus dem Jahr 2035.",
-     "text": "Danke für die Hilfe, ich aus der Zukunft. Du hast uns gerettet.",
-     "image": "Graphic showing text message: Danke für die Hilfe, ich aus der Vergangenheit. Du hast uns gerettet.",
-     "who": [],
-     "place": "flur",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "aus der Zukunft"
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "phone",
-      "mode": "lock",
-      "value": "03:12",
-      "kicker": "ICH (JAHR 2035)",
-      "text": "Danke für die Hilfe. Du hast uns gerettet."
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Narrow dark hallway in an apartment with multiple wooden doors",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du starrst im Flur neben dem leuchtenden Spalt ungläubig auf das Handy in deiner Hand.",
-     "text": "Erschrocken starrst du auf den Bildschirm und hörst wieder ein bekanntes Geräusch.",
-     "image": "Character staring wide-eyed at glowing phone in dark room, looping back to start",
-     "who": [
-      "du"
-     ],
-     "place": "flur",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "center",
-       "hold": "phone",
-       "speaks": true
-      }
-     ],
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "bekanntes Geräusch"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "Dark cozy bedroom at night, bed, bedside lamp, window with moonlight",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "TAG 1 · 3:12 UHR",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "schraubenzieher",
-   "glühbirne",
-   "dielenbrett"
-  ],
-  "title": "Diese unheimliche Nummer schickt dir einen Countdown",
-  "created": 1796570677.0922112
- },
  "2026-12-07 13:00": {
   "category": "fakten",
   "topic": "Wie Frauen früher mit ihrer Periode umgingen – geprüfte Fakten: Stoffstreifen und Moos, Tampon-Legende, römische Mythen, erste Einwegbinden",
@@ -2844,5 +2139,605 @@
   "needs": [],
   "title": "Dieses Tier bricht seine Knochen für ein neues Fell",
   "created": 1796657239.6767173
+ },
+ "2026-12-08 13:00": {
+  "category": "grusel",
+  "topic": "Vier unheimliche Dinge, die dein Gehirn erfindet, wenn du im Dunkeln aufwachst",
+  "trend": null,
+  "script": {
+   "title": "Vier Dinge, die dein Gehirn nachts erfindet",
+   "description": "Wenn du im Dunkeln aufwachst, spielt dein Verstand verrückte Spiele.\nWelche vier gruseligen Dinge dein Gehirn im Halbschlaf erschafft.\nHast du nachts auch schon mal Schatten an der Wand gesehen?",
+   "hashtags": [
+    "#shorts",
+    "#grusel",
+    "#psychologie",
+    "#schlaf",
+    "#albtraum",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "gehirn",
+    "im dunkeln",
+    "aufwachen",
+    "schlafparalyse",
+    "angst",
+    "schatten",
+    "illusion"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "schrank"
+    ],
+    "weather": "dark",
+    "image": "A close-up of a terrified person waking up in a dark bedroom, glowing eyes from the closet, dramatic lighting, empty space above",
+    "text": "SCHATTEN IM DUNKELN"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hair": "kurz",
+     "hair_color": "braun",
+     "gender": "w",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Vier unheimliche Dinge, die dein Gehirn im Dunkeln erfindet.",
+     "image": "A person waking up abruptly in a dark bed, wide eyes, moonlight through the window",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "plötzlich auf",
+      "Finsternis"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "MITTERNACHT"
+     },
+     "see": "Vier unheimliche Dinge, die dein Gehirn im Dunkeln erfindet.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "schrank"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Verstand schläft noch halb und beginnt sofort, eigene kleine Horrorfilme zu drehen.",
+     "image": "A brain silhouette glowing softly inside the head of a person in bed",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Horrorfilme"
+     ],
+     "overlay": null,
+     "see": "Dein Verstand schläft noch halb und dreht Horrorfilme.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Erstes Ding: Der Kleiderschrank verwandelt sich plötzlich in eine lauernde Gestalt.",
+     "image": "A wardrobe casting a shadow that looks like a creepy monster figure",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Kleiderschrank",
+      "Gestalt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUMMER EINS"
+     },
+     "see": "Der Kleiderschrank verwandelt sich plötzlich in eine lauernde Gestalt.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "schrank"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, das ist echter Horror? Falsch, dein Gehirn verwechselt Schatten nur mit Gefahren.",
+     "image": "Close up of fearful eyes looking at a dark corner",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "schützen will"
+     ],
+     "overlay": null,
+     "see": "Dein Gehirn verwechselt Schatten nur mit Gefahren.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zweites Ding: Du hörst Schritte im Flur, obwohl du ganz alleine in der Wohnung bist.",
+     "image": "A dark hallway outside the bedroom door with wooden floorboards",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_out",
+     "sfx": "tick",
+     "highlight": [
+      "Schritte im Flur"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "DER FLUR"
+     },
+     "see": "Du hörst Schritte im Flur, obwohl du ganz alleine bist.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "listen",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das Ohr filtert normale Geräusche und macht Tritte daraus. Warum aber genau diese?",
+     "image": "An ear symbol glowing next to a sleeping person listening closely",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Hausgeräusche"
+     ],
+     "overlay": null,
+     "see": "Das Ohr filtert normale Geräusche und macht Tritte daraus.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Drittes Ding: Ein plötzliches Gefühl, als würde dich jemand unsichtbares ganz genau beobachten.",
+     "image": "A pair of glowing eyes hiding in the shadows near the ceiling",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "beobachten"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUMMER DREI"
+     },
+     "see": "Ein plötzliches Gefühl, als würde dich jemand beobachten.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Puls rast hoch, weil der Überlebensmodus ohne Vorwarnung anspringt.",
+     "image": "A heart pounding graphic next to a stressed person in bed",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Puls rast"
+     ],
+     "overlay": {
+      "type": "bar",
+      "label": "PULS",
+      "value": 140
+     },
+     "see": "Dein Puls rast hoch, weil der Überlebensmodus anspringt.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Viertes Ding: Du versuchst dich zu bewegen, aber dein Körper gehorcht dir einfach nicht.",
+     "image": "A person lying rigidly in bed unable to lift an arm",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Körper gehorcht nicht"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "SCHLAFPARALYSE"
+     },
+     "see": "Du versuchst dich zu bewegen, aber dein Körper gehorcht nicht.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das ist die sogenannte Schlafstarre, wenn der Traumzustand in die Realität hinübergleitet.",
+     "image": "Brain wave lines showing REM sleep mixed with waking state",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Schlafstarre"
+     ],
+     "overlay": null,
+     "see": "Das ist die sogenannte Schlafstarre im Halbschlaf.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Verstand erschafft diese Illusionen nur, um im Halbschlaf einen Sinn zu finden.",
+     "image": "A glowing brain connecting dots in the dark room",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Illusionen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUR EIN TRICK"
+     },
+     "see": "Dein Verstand erschafft Illusionen, um einen Sinn zu finden.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sobald du das Licht einschaltest, verschwinden all die Monster sofort im hellen Schein.",
+     "image": "A hand flipping a bedside lamp switch, turning on warm yellow light",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "Licht einschaltest"
+     ],
+     "overlay": null,
+     "see": "Sobald du das Licht einschaltest, verschwinden die Monster.",
+     "time": "night",
+     "props": [
+      "glühbirne"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es war zu jeder Sekunde nur dein eigenes Gehirn, das dich im Dunkeln austrickst.",
+     "image": "A smiling person realizing the room is completely empty and safe",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "eigenes Gehirn"
+     ],
+     "overlay": null,
+     "see": "Es war nur dein eigenes Gehirn, das dich austrickst.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du atmest einmal tief aus und merkst, dass im Zimmer absolut gar nichts ist.",
+     "image": "A calm person taking a deep breath and relaxing back onto the pillow",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "absolut gar nichts"
+     ],
+     "overlay": null,
+     "see": "Du atmest tief aus und merkst, dass absolut nichts da ist.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Bis du heute Nacht wieder plötzlich aufwachst und starrst direkt in die Finsternis.",
+     "image": "A person waking up abruptly in a dark bed, wide eyes, moonlight through the window",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "wieder plötzlich aufwachst"
+     ],
+     "overlay": null,
+     "see": "Bis du heute Nacht wieder aufwachst und in die Finsternis starrst.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "3:14 UHR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Vier Dinge, die dein Gehirn nachts erfindet",
+  "created": 1796674435.5220158
  }
 }

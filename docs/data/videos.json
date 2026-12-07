@@ -12796,5 +12796,56 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7716601546712141095?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 317,
+  "category": "tiere",
+  "topic": "Der Pistolenkrebs ist out – die Barrakuda-Stachelmaus bricht ihre eigenen Knochen, um ihr Fell abzuwerfen, und regeneriert ihre Haut wie ein Sci-Fi-Superheld komplett ohne Narben.",
+  "status": "published",
+  "created": 1796673684.798159,
+  "title": "Afrikanische Stachelmaus bricht eigene Knochen zur Regeneration",
+  "description": "Dieses Tier wirft seine Haut ab und regeneriert ohne Narben!\nEs heilt in Tagen komplett neu und zeigt echte Superkräfte.\nWürdest du diese Fähigkeit auch gerne besitzen?",
+  "hashtags": [
+   "#shorts",
+   "#tierfakten",
+   "#wissen",
+   "#biologie",
+   "#viral",
+   "#fyp",
+   "#science",
+   "#tiere"
+  ],
+  "tags": [
+   "stachelmaus",
+   "regeneration",
+   "superkraft",
+   "tierwelt",
+   "biologie fakten",
+   "naturwunder",
+   "wissenschaft",
+   "narbenfreie heilung"
+  ],
+  "thumb_text": "EXTREME REGENERATION",
+  "missing": null,
+  "cover_ms": 91249,
+  "yt_duration": 74.2,
+  "duration": 91.1,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b1713049a5d8d3b739bfc09",
+  "yt_status": "public",
+  "yt_id": "YU4QKWMm_ws",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b1713049a5d8d3b739bfc09",
+  "error": null,
+  "yt_thumb_at": 1796674451.8677976,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]
