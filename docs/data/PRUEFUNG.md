@@ -92,6 +92,11 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    auf der Straße, „in deiner Wohnung“ → Wohnzimmer): im Bildplan `place` jeder Szene gegen den Plan vergleichen. Zeile oben rechts (`status`) gilt bis zur nächsten
    Angabe – eine Zahl, die nur zu einer Szene gehört, als Zähler (`overlay` counter) schreiben, nicht als `status`.
 
+   Geschichts-Themen und Titel-Wörter (7.12.2026, Videos 313 → 314): Beliebte „bizarre Fakten“ der Text-KI zur Geschichte sind oft Legenden oder verdreht (Plinius: der Anblick
+   VERTREIBT Stürme; Tampons aus Papyrus: kein Beleg) – jeden Punkt einzeln gegenlesen und lieber als eigenes Drehbuch (Plan) neu schreiben. Ein Ding im Titel („die erste Binde“)
+   liegt in jeder zweiten Szene im Bild; Vergleichs- und Nebenwörter zeigen ihr Ding („wie ein Schwamm“, „Gewicht“ → Waage, „Keime“/„Saat“ → Keimling). Die Ecken-Zeile (`hud`) des
+   Plans mitlesen: „1800 · MITTELALTER“ stand über dem ganzen Video.
+
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt
 durch keine hindurch; nichts ragt in die Überschrift; kein leeres Bild am Schluss (Video endet kurz nachdem die Kugel weg ist, oben steht die

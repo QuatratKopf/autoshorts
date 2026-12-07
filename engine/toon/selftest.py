@@ -4710,6 +4710,41 @@ def main():
         for t_ in ("Ich binde mir die Schuhe.", "Bäume binden Kohlendioxid.", "Binde dir ein Tuch um.", "Wir wollen mehr.", "Er sagte, er wolle das nicht.", "Diese Birne schmeckt süß."):
             assert not hit(t_), ("Tätigkeitswort bzw. Obst, kein Ding", t_, hit(t_))
     check("Ausbau 7.12.: Holzstäbchen, Wollbausch, Papyrus, Binde; Müslischüssel, Schraubenzieher, Glühbirne, Dielenbrett von Hand gezeichnet", _ausbau0712)
+    def _pruef313():                                             # Prüfung 7.12.2026, Video 313 „Perioden-Fakten“ (verworfen: Fakten falsch, Bilder am Thema vorbei)
+        import re
+        from .. import writer
+        from ..state import load
+        from . import library
+        library.load_all(load("shapes.json", {}))
+        assert writer.hud_checked("1800 · MITTELALTER", [{"text": "Im Mittelalter nutzten viele Frauen Moos."}, {"text": "Die alten Römer hatten Wolle."}]) == "", "Jahr in der Ecke, das niemand sagt: weg"
+        assert writer.hud_checked("JAHR 1800 · ANKUNFT", [{"text": "Du landest im Jahr achtzehnhundert auf dem Markt."}]) == "JAHR 1800 · ANKUNFT"
+        assert writer.hud_checked("TAG 1 · WALD", [{"text": "Du gehst los."}]) == "TAG 1 · WALD"
+        assert writer.polish({"hud": "1800 · MITTELALTER", "title": "x", "description": "y", "scenes": [{"text": "Im Mittelalter gab es Moos."}]}, "")["hud"] == ""
+        assert stage.spoken_number("5", "Der saugte fünfmal so viel auf wie Baumwolle.") and stage.spoken_number("3", "Das Dreifache ist möglich.")
+        assert not stage.spoken_number("1", "Das passiert nur einmal im Jahr.") and not stage.spoken_number("5", "Manchmal regnet es vielfach.")
+        cmp_ = {"type": "compare", "left": "BAUMWOLLE", "right": "ZELLSTOFF", "value": "1×", "sub": "5×"}
+        assert not stage.unspoken_figures(cmp_, "Der saugte fünfmal so viel auf wie Baumwolle."), "„1×“ ist die Bezugsgröße, „5×“ ist gesagt"
+        assert stage.unspoken_figures(dict(cmp_, sub="8×"), "Der saugte fünfmal so viel auf wie Baumwolle.") and stage.unspoken_figures({"type": "number", "value": "1×"}, "Der saugte fünfmal so viel.")
+        bare = {"sky": "day", "ground": "rock", "elements": []}
+        assert stage.backdrop({"place": "museum", "backdrop": dict(bare)}) == "museum" and stage.backdrop({"place": "krankenhaus", "backdrop": dict(bare)}) == "krankenhaus", "Raum mit leerem Baukasten: der Raum gilt"
+        assert isinstance(stage.backdrop({"place": "wald", "backdrop": dict(bare)}), dict)
+        key_ = library.LIB["stoffstreifen"]["key"]
+        hit = lambda t: sorted(k for pat, k in stage._lib_props() if re.search(pat, t.lower()) and k == key_)      # noqa: E731
+        assert hit("Forscher fanden dort gefaltete Stoffstreifen aus dem Mittelalter.") and hit("Leinenreste waren der Schutz von damals.") and not hit("Der Stoff ist rot.")
+        assert frame({"shot": "insert", "props": [{"type": key_}]}).getbbox() and frame({"place": "altstadt", "actors": [{"id": "du", "pos": 330}], "props": [{"type": key_}]}).getbbox()
+        A = lambda act="idle", **kw: {"id": "du", "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Keine Binden, keine Tampons. Wie haben Frauen früher ihre Periode überstanden?", "place": "altstadt", "actors": [A("think")]},
+             {"text": "Forscher fanden dort gefaltete Stoffstreifen aus dem Mittelalter, einer davon mit Blutspuren.", "place": "altstadt", "shot": "insert", "props": ["stoffstreifen"], "actors": []},
+             {"text": "Richtig wild wird es in der Schriftrolle eines römischen Gelehrten, fast zweitausend Jahre alt.", "place": "altstadt", "shot": "insert", "props": ["papyrus"], "actors": []},
+             {"text": "Der Durchbruch kam im Ersten Weltkrieg: Krankenschwestern benutzten Verbandsmaterial aus Zellstoff.", "place": "krankenhaus", "actors": [A("think")]},
+             {"text": "Der saugte fünfmal so viel auf wie Baumwolle.", "place": "krankenhaus", "shot": "graphic", "graphic": dict(cmp_), "actors": []}]
+        stage.direct(T, [(i * 4.5, i * 4.5 + 4.5) for i in range(len(T))], "Wie Frauen früher mit ihrer Periode umgingen Periode früher: Was Frauen wirklich benutzten", "fakten", "", {"du": {"shirt": "lila", "gender": "w"}})
+        keys = lambda sc: [stage._pkey(q) for q in sc.get("props") or []]      # noqa: E731
+        assert places.resolve(stage.backdrop(T[0])) == "oldtown", stage.backdrop(T[0])
+        assert T[1].get("shot") == "insert" and keys(T[1]) == [key_], (T[1].get("shot"), keys(T[1]))
+        assert T[2].get("shot") == "insert" and keys(T[2]) == ["lib_papyrus"], (T[2].get("shot"), keys(T[2]))
+        assert T[4].get("shot") == "graphic" and (T[4].get("graphic") or {}).get("type") == "compare", ("Vergleich „fünfmal so viel“ bleibt als Balken", T[4].get("shot"), T[4].get("graphic"))
+    check("Prüfung 7.12. (313): Jahr in der Ecke nur, wenn es gesagt wird; „fünfmal“ ist eine gesagte Zahl; Raum mit leerem Baukasten bleibt Raum; Stoffstreifen gezeichnet", _pruef313)
     print(f"{count[0]} Prüfungen, {len(errors)} Fehler")
     import collections
     for line, n in collections.Counter(e.strip().splitlines()[-1] + "  @ " + e.strip().splitlines()[-3].strip()[:90] for e in errors).most_common(30):

@@ -1367,6 +1367,9 @@ def spoken_number(value, text):
     prev_k = False
     for w in str(text or "").replace("-", " ").split():
         n = _number(w)
+        w_m = w.lower().strip(".,;:!?")
+        if n is None and len(w_m) > 6 and w_m.endswith(("mal", "fach", "fache", "fachen")) and not w_m.startswith(("ein", "manch", "viel", "mehr", "dies", "jedes", "nochm", "zum")):
+            n = _number(re.sub(r"(?:mal|fach|fache|fachen)$", "", w_m))   # „fünfmal so viel“, „das Dreifache“: die Zahl ist gesagt (Prüfung 7.12.2026: Balken „1× gegen 5×“ fiel als erfunden weg)
         if n is not None:
             if prev_k and n < 1000 and nums:               # „viertausend siebenhundert“ ist eine Zahl (4700) – nicht 4000 und 700
                 nums[-1] += n
@@ -1398,6 +1401,8 @@ def unspoken_figures(box, text):
             continue
         v = str(v)
         for m in _re.finditer(r"\d[\d.]*(?:,\d+)?", v):
+            if m.group(0) == "1" and _re.match(r"\s*(?:[×x]|-?fach|-?mal)\b|\s*[×x]", v[m.end():].lower()) and box.get("type") == "compare":
+                continue                                  # „1×“ neben „5×“ ist die Bezugsgröße des Vergleichs („fünfmal so viel wie Baumwolle“), keine eigene Behauptung
             if not spoken_number(m.group(0), said) and not _re.search(r"(?<![\d.,])" + _re.escape(m.group(0)) + r"(?![\d])", said):
                 return True
         ws = [w.lower().strip(".,;:!?%") for w in v.replace("-", " ").split()]
@@ -9274,7 +9279,8 @@ def _auto_tags(scenes):
         prev = bool(has and str(sc["overlay"].get("type")) == "tag")
 
 
-INDOOR_ROOMS = ("bedroom", "livingroom", "kitchen", "hallway", "office", "bathroom", "classroom", "diningroom", "basement", "attic")
+INDOOR_ROOMS = ("bedroom", "livingroom", "kitchen", "hallway", "office", "bathroom", "classroom", "diningroom", "basement", "attic",
+                "royalmuseum", "throneroom", "hospital", "lab", "chapel", "cinema", "restaurant", "supermarket")   # 7.12.2026 (Video 313): „museum“ mit leerem Baukasten war ein kahler grauer Platz unter freiem Himmel
 
 
 def backdrop(scene):

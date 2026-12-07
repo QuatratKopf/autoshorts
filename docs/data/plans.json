@@ -1488,47 +1488,45 @@
  },
  "2026-12-07 13:00": {
   "category": "fakten",
-  "topic": "Wie Frauen früher ihre Periode überlebt haben: 3 bizarre historische Fakten",
+  "topic": "Wie Frauen früher mit ihrer Periode umgingen – geprüfte Fakten: Stoffstreifen und Moos, Tampon-Legende, römische Mythen, erste Einwegbinden",
   "trend": null,
   "script": {
-   "title": "Perioden-Fakten: Wie Frauen früher blutige Tage überlebten",
-   "description": "3 bizarre Fakten: So heftig war die Periode in der Geschichte!\nVon echten Moos-Binden bis zu extremen Mythen der Antike.\nWürdest du lieber Moos oder Stoffreste als Binde nutzen?",
+   "title": "Periode früher: Was Frauen wirklich benutzten",
+   "description": "Wie kamen Frauen früher ohne Binden und Tampons durch ihre Periode?\nStoffreste und Moos im Mittelalter, wilde Mythen aus dem alten Rom und ein Verband aus dem Ersten Weltkrieg.\nWelcher Fakt hat dich am meisten überrascht?",
    "hashtags": [
     "#shorts",
-    "#geschichtsbeitrag",
-    "#frauenheilkunde",
+    "#geschichte",
     "#wissen",
     "#fakten",
+    "#periode",
     "#mittelalter",
-    "#geschichte",
-    "#viral"
+    "#mythen",
+    "#aufklärung"
    ],
    "tags": [
     "periode früher",
     "geschichte der periode",
-    "frauen im mittelalter",
-    "bizarre fakten",
+    "geschichte der binde",
+    "mittelalter",
+    "mythen",
     "historische fakten",
-    "frauenheilkunde",
     "aufklärung",
-    "geschichte"
+    "wissen"
    ],
    "thumbnail": {
-    "image": "Close-up cartoon shot of a woman in medieval clothing looking shocked at a handful of green moss, highly dramatic lighting, simple strong composition.",
-    "text": "BIZARRE PERIODEN-FAKTEN",
+    "image": "A young woman stands in a medieval old town and looks puzzled at folded linen strips.",
+    "text": "PERIODE OHNE BINDEN?",
     "place": "oldtown",
     "time": "day",
     "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
+    "action": "think",
+    "emotion": "worried",
     "props": [
-     "moos"
+     "stoffstreifen"
     ],
     "weather": ""
    },
-   "wishes": [
-    "moos"
-   ],
+   "wishes": [],
    "toon": true,
    "cast": {
     "du": {
@@ -1539,20 +1537,20 @@
      "gender": "w",
      "skin": "weiß"
     },
-    "roemer": {
-     "shirt": "rot",
-     "hat": "crown",
-     "hair": "short",
-     "hair_color": "schwarz",
-     "gender": "m",
+    "schwester": {
+     "shirt": "weiß",
+     "hat": "",
+     "hair": "bun",
+     "hair_color": "braun",
+     "gender": "w",
      "skin": "hell"
     }
    },
    "scenes": [
     {
-     "see": "Ein Mädchen steht in einer alten Stadt und schaut ungläubig in die Kamera.",
-     "text": "Drei bizarre Dinge, wie Frauen früher ihre Periode überlebten.",
-     "image": "A young woman in purple shirt stands in a medieval old town, looking directly into camera with wide eyes.",
+     "see": "Die Erzählerin steht auf dem Platz einer alten Fachwerkstadt und hebt fragend die Schultern.",
+     "text": "Keine Binden, keine Tampons. Wie haben Frauen früher ihre Periode überstanden?",
+     "image": "Die Erzählerin steht auf dem Platz einer alten Fachwerkstadt und hebt fragend die Schultern.",
      "who": [
       "du"
      ],
@@ -1560,66 +1558,154 @@
      "camera": "zoom_in",
      "sfx": "whoosh",
      "highlight": [
-      "drei"
+      "Periode"
      ],
-     "overlay": {
-      "type": "card",
-      "text": "3 BIZARRE FAKTEN"
-     },
+     "overlay": null,
      "shot": "wide",
-     "backdrop": {
-      "sky": "day",
-      "ground": "rock",
-      "elements": [
-       "village"
-      ]
-     },
+     "backdrop": null,
      "time": "day",
      "weather": "",
      "props": [],
      "actors": [
       {
        "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
        "pos": "center",
        "speaks": true
       }
      ],
      "crowd": "",
-     "mood": "tense",
+     "mood": "calm",
      "who_desc": "",
-     "place_desc": "oldtown",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Das Mädchen zeigt im Wald erschrocken auf eine feuchte Moosfläche am Boden.",
-     "text": "Und Punkt drei zeigt, wie gefährlich falsche Mythen damals waren.",
-     "image": "The woman points down at a patch of green moss in a misty forest, looking concerned.",
+     "see": "Die Erzählerin zeigt auf dem alten Platz nach unten auf den Boden.",
+     "text": "Die Antwort lag über siebenhundert Jahre lang in einer Latrine in Norwegen.",
+     "image": "Die Erzählerin zeigt auf dem alten Platz nach unten auf den Boden.",
+     "who": [
+      "du"
+     ],
+     "place": "altstadt",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Norwegen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NORWEGEN · 13. JAHRHUNDERT"
+     },
+     "shot": "wide",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": 330,
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Gefaltete Leinenstreifen liegen groß im Bild.",
+     "text": "Forscher fanden dort gefaltete Stoffstreifen aus dem Mittelalter, einer davon mit Blutspuren.",
+     "image": "Gefaltete Leinenstreifen liegen groß im Bild.",
+     "who": [],
+     "place": "altstadt",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Stoffstreifen"
+     ],
+     "overlay": null,
+     "shot": "insert",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "stoffstreifen"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Erzählerin steht neben einem Stapel Leinenstreifen und nickt.",
+     "text": "Leinenreste waren der Schutz von damals: benutzt, gewaschen und wieder benutzt.",
+     "image": "Die Erzählerin steht neben einem Stapel Leinenstreifen und nickt.",
+     "who": [
+      "du"
+     ],
+     "place": "altstadt",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "gewaschen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "WASCHEN STATT WEGWERFEN"
+     },
+     "shot": "wide",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "stoffstreifen"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": 330,
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Im Wald zeigt die Erzählerin auf ein dickes Moospolster am Boden.",
+     "text": "Direkt daneben lag Moos. Torfmoos saugt enorm viel Flüssigkeit auf und wirkt sogar leicht antiseptisch.",
+     "image": "Im Wald zeigt die Erzählerin auf ein dickes Moospolster am Boden.",
      "who": [
       "du"
      ],
      "place": "wald",
      "camera": "still",
-     "sfx": "none",
+     "sfx": "pop",
      "highlight": [
-      "gefährlich"
+      "Moos"
      ],
-     "overlay": {
-      "type": "stamp",
-      "text": "MYTHEN",
-      "color": "red"
-     },
+     "overlay": null,
      "shot": "wide",
-     "backdrop": {
-      "sky": "day",
-      "ground": "soil",
-      "elements": [
-       "forest"
-      ]
-     },
+     "backdrop": null,
      "time": "day",
      "weather": "",
      "props": [
@@ -1629,293 +1715,158 @@
       {
        "id": "du",
        "action": "point",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Mädchen hebt im Wald ein Stück grünes Moos in der Hand auf Augenhöhe.",
-     "text": "Nummer eins: Im Mittelalter nutzten viele Frauen feuchtes Waldmoos als Binde.",
-     "image": "Close-up of woman holding a chunk of green moss, evaluating it with a skeptical look.",
-     "who": [
-      "du"
-     ],
-     "place": "wald",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Waldmoos"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "FAKT 1"
-     },
-     "shot": "close",
-     "backdrop": {
-      "sky": "day",
-      "ground": "soil",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "moos"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "hold": "moos",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Mädchen hält das Moos fest umklammert und drückt es leicht zusammen.",
-     "text": "Das Moos saugte zwar Flüssigkeit auf, war aber extrem unhygienisch.",
-     "image": "The woman squeezes the moss slightly, looking disgusted by the moisture.",
-     "who": [
-      "du"
-     ],
-     "place": "wald",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "unhygienisch"
-     ],
-     "overlay": null,
-     "shot": "insert",
-     "backdrop": {
-      "sky": "day",
-      "ground": "soil",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "moos"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "hold": "moos",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein vergrößertes Moosbüschel steht groß im Mittelpunkt des Bildes.",
-     "text": "Bakterien und kleine Insekten führten deshalb oft zu schmerzhaften Entzündungen.",
-     "image": "Detailed close-up insert of a clump of green moss with a tiny beetle on it.",
-     "who": [],
-     "place": "wald",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Entzündungen"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "GEFAHR",
-      "text": "Bakterien im Moos"
-     },
-     "shot": "insert",
-     "backdrop": {
-      "sky": "day",
-      "ground": "soil",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "moos",
-      "insekt"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein großes rotes Notizblatt zeigt die Überschrift Vorläufer des Tampons.",
-     "text": "Aber gab es damals eigentlich schon so etwas wie echte Tampons?",
-     "image": "A question graphic with a big question mark appearing in bright yellow.",
-     "who": [],
-     "place": "altstadt",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Tampons"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "graphic": {
-      "type": "question",
-      "text": "TAMPONS FRÜHER?"
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "rock",
-      "elements": [
-       "village"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "oldtown",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Römer im Thronsaal zeigt stolz auf ein Holzstäbchen mit aufgewickelter Wolle.",
-     "text": "Nummer zwei: Ja, die alten Römer wickelten bereits weiche Wolle um Holzstäbchen.",
-     "image": "A Roman man in red toga stands in a throne room, holding a small wooden stick wrapped in wool.",
-     "who": [
-      "roemer"
-     ],
-     "place": "altstadt",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Wolle"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "FAKT 2"
-     },
-     "shot": "wide",
-     "backdrop": {
-      "sky": "day",
-      "ground": "rock",
-      "elements": [
-       "village"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "roemer",
-       "action": "talk",
        "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
+       "emote": "",
+       "pos": 330,
+       "speaks": false
       }
      ],
      "crowd": "",
      "mood": "calm",
      "who_desc": "",
-     "place_desc": "oldtown",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Das Mädchen schaut schockiert auf die Erfindung des Römers.",
-     "text": "Im alten Ägypten nutzten Frauen dafür sogar weichklopftes Papier aus Papyrus.",
-     "image": "The young woman stands in a museum-like room, holding a sheet of papyrus with a puzzled look.",
+     "see": "Die Erzählerin hat im Wald eine Idee, neben ihr Moos und Leinenstreifen.",
+     "text": "Forscher vermuten: Das Moos steckte als Polster im Stoff.",
+     "image": "Die Erzählerin hat im Wald eine Idee, neben ihr Moos und Leinenstreifen.",
      "who": [
       "du"
      ],
-     "place": "museum",
-     "camera": "pan_left",
+     "place": "wald",
+     "camera": "still",
      "sfx": "none",
      "highlight": [
-      "Papyrus"
+      "Polster"
      ],
-     "overlay": {
-      "type": "card",
-      "text": "ÄGYPTEN: PAPYRUS"
-     },
-     "shot": "wide",
-     "backdrop": {
-      "sky": "day",
-      "ground": "rock",
-      "elements": []
-     },
+     "overlay": null,
+     "shot": "close",
+     "backdrop": null,
      "time": "day",
      "weather": "",
-     "props": [],
+     "props": [
+      "moos"
+     ],
      "actors": [
       {
        "id": "du",
        "action": "think",
-       "emotion": "shocked",
-       "emote": "?",
+       "emotion": "happy",
+       "emote": "idea",
        "pos": "center",
-       "speaks": true
+       "speaks": false
       }
      ],
      "crowd": "",
      "mood": "calm",
      "who_desc": "",
-     "place_desc": "royalmuseum",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Das Mädchen wischt sich erleichtert den Schweiß von der Stirn.",
-     "text": "Das klingt schon cleverer, also eigentlich eine ziemlich moderne Lösung.",
-     "image": "The woman smiles slightly and wipes her forehead in relief.",
+     "see": "In der Wüste steht die Erzählerin fragend neben einer Pyramide und einer Papyrusrolle.",
+     "text": "Und die berühmten Tampons aus Papyrus im alten Ägypten?",
+     "image": "In der Wüste steht die Erzählerin fragend neben einer Pyramide und einer Papyrusrolle.",
      "who": [
       "du"
      ],
-     "place": "museum",
+     "place": "wüste",
      "camera": "still",
-     "sfx": "none",
+     "sfx": "ding",
      "highlight": [
-      "cleverer"
+      "Papyrus"
      ],
      "overlay": null,
      "shot": "wide",
-     "backdrop": {
-      "sky": "day",
-      "ground": "rock",
-      "elements": []
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "pyramide",
+      "papyrus"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": 330,
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Erzählerin schüttelt in der Wüste den Kopf, über ihr ein roter Stempel.",
+     "text": "Dafür gibt es keinen einzigen Beleg. Verbreitet hat die Geschichte vor allem die Werbung.",
+     "image": "Die Erzählerin schüttelt in der Wüste den Kopf, über ihr ein roter Stempel.",
+     "who": [
+      "du"
+     ],
+     "place": "wüste",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Beleg"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "KEIN BELEG",
+      "color": "red"
      },
+     "shot": "wide",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "papyrus"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Notizzettel erklärt das Wort Tampon.",
+     "text": "Das Wort Tampon meinte früher bloß einen Stopfen für Wunden.",
+     "image": "Ein Notizzettel erklärt das Wort Tampon.",
+     "who": [
+      "du"
+     ],
+     "place": "wüste",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Stopfen"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "TAMPON",
+      "text": "früher: Stopfen für Wunden"
+     },
+     "shot": "wide",
+     "backdrop": null,
      "time": "day",
      "weather": "",
      "props": [],
@@ -1925,75 +1876,69 @@
        "action": "talk",
        "emotion": "happy",
        "emote": "",
-       "pos": "center",
+       "pos": 330,
        "speaks": true
       }
      ],
      "crowd": "",
      "mood": "calm",
      "who_desc": "",
-     "place_desc": "royalmuseum",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Ein altes Buch über Medizin liegt geöffnet auf einem Holztisch.",
-     "text": "Du denkst, Medizin war damals rein praktisch? Falsch, hier kommt der Aberglaube.",
-     "image": "An ancient open book with weird drawings lies on a dark wooden table.",
+     "see": "Eine alte Schriftrolle liegt groß im Bild.",
+     "text": "Richtig wild wird es in der Schriftrolle eines römischen Gelehrten, fast zweitausend Jahre alt.",
+     "image": "Eine alte Schriftrolle liegt groß im Bild.",
      "who": [],
-     "place": "museum",
+     "place": "altstadt",
      "camera": "still",
      "sfx": "whoosh",
      "highlight": [
-      "Aberglaube"
+      "römischen"
      ],
      "overlay": {
-      "type": "stamp",
-      "text": "FALSCH",
-      "color": "red"
+      "type": "card",
+      "text": "ROM · VOR 2000 JAHREN"
      },
      "shot": "insert",
-     "backdrop": {
-      "sky": "day",
-      "ground": "rock",
-      "elements": []
-     },
+     "backdrop": null,
      "time": "day",
      "weather": "",
      "props": [
-      "lehrbuch"
+      "papyrus"
      ],
      "actors": [],
      "crowd": "",
-     "mood": "tense",
+     "mood": "calm",
      "who_desc": "",
-     "place_desc": "royalmuseum",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Das Mädchen hält sich erschrocken beide Hände vor den Mund.",
-     "text": "Nummer drei: Antike Gelehrte glaubten ernsthaft, Periodenblut könne Ernten vernichten.",
-     "image": "The woman looks shocked with her hands over her mouth in front of an empty farm field.",
+     "see": "Die Erzählerin steht erschrocken auf einem kahlen Acker.",
+     "text": "Er schrieb: Berührt eine Frau während ihrer Periode das Getreide, wird es unfruchtbar.",
+     "image": "Die Erzählerin steht erschrocken auf einem kahlen Acker.",
      "who": [
       "du"
      ],
-     "place": "altstadt",
+     "place": "feld",
      "camera": "still",
-     "sfx": "pop",
+     "sfx": "none",
      "highlight": [
-      "Ernten vernichten"
+      "unfruchtbar"
      ],
      "overlay": {
-      "type": "tag",
-      "text": "FAKT 3"
+      "type": "card",
+      "text": "MYTHOS: ERNTE VERDIRBT"
      },
      "shot": "wide",
      "backdrop": {
       "sky": "day",
       "ground": "soil",
       "elements": [
-       "farm",
        "fields"
       ]
      },
@@ -2006,44 +1951,10 @@
        "action": "shocked",
        "emotion": "shocked",
        "emote": "!",
-       "pos": "center",
-       "speaks": true
+       "pos": 330,
+       "speaks": false
       }
      ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "oldtown",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Feld mit vertrockneten, verkümmerten Pflanzen im trüben Dunst.",
-     "text": "Der römische Forscher Plinius behauptete sogar, dass dadurch stürmisches Wetter entsteht.",
-     "image": "A dark stormy landscape with dead crops and dark clouds in the sky.",
-     "who": [],
-     "place": "oldtown",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "stürmisches Wetter"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "MYTHOS: STURM"
-     },
-     "shot": "event",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "dry",
-      "elements": [
-       "fields"
-      ]
-     },
-     "time": "day",
-     "weather": "storm",
-     "props": [],
-     "actors": [],
      "crowd": "",
      "mood": "tense",
      "who_desc": "",
@@ -2052,59 +1963,33 @@
      "status": ""
     },
     {
-     "see": "Eine Grafik zeigt ein Thermometer und Wetter-Symbole mit rotem Ausrufezeichen.",
-     "text": "Blitze sollten einschlagen und Messer stumpf werden, sobald blutende Frauen vorbeigingen.",
-     "image": "A pulse graphic showing an intense spike line with flash symbol.",
-     "who": [],
-     "place": "altstadt",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Messer stumpf"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "graphic": {
-      "type": "pulse",
-      "value": "1",
-      "label": "MYTHEN-ALARM"
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "rock",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "oldtown",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Mädchen zuckt mit den Schultern und zieht eine Augenbraue hoch.",
-     "text": "Das war für damalige Landwirte absolut suboptimal.",
-     "image": "The young woman shrugs her shoulders with a smirk on her face.",
+     "see": "Eine Liste zählt die Mythen auf.",
+     "text": "Spiegel werden trüb, Messer stumpf und Bienen fallen tot vom Himmel.",
+     "image": "Eine Liste zählt die Mythen auf.",
      "who": [
       "du"
      ],
-     "place": "altstadt",
+     "place": "feld",
      "camera": "still",
      "sfx": "none",
      "highlight": [
-      "suboptimal"
+      "Bienen"
      ],
-     "overlay": null,
+     "overlay": {
+      "type": "checklist",
+      "title": "ANGEBLICH",
+      "items": [
+       "Spiegel trüb",
+       "Messer stumpf",
+       "Bienen tot"
+      ]
+     },
      "shot": "wide",
      "backdrop": {
       "sky": "day",
-      "ground": "rock",
+      "ground": "soil",
       "elements": [
-       "village"
+       "fields"
       ]
      },
      "time": "day",
@@ -2113,178 +1998,269 @@
      "actors": [
       {
        "id": "du",
-       "action": "talk",
-       "emotion": "happy",
+       "action": "look_around",
+       "emotion": "worried",
        "emote": "",
-       "pos": "center",
-       "speaks": true
+       "pos": 330,
+       "speaks": false
       }
      ],
      "crowd": "",
      "mood": "calm",
      "who_desc": "",
-     "place_desc": "oldtown",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Das Mädchen schüttelt ungläubig den Kopf und lacht kurz trocken.",
-     "text": "Frauen wurden wegen dieser komischen Märchen oft tagelang komplett isoliert.",
-     "image": "The woman looks sad and lowers her head in front of a closed wooden door.",
+     "see": "Über dem Acker tobt ein Gewitter, die Erzählerin steht mit ausgebreiteten Armen davor.",
+     "text": "Derselbe Mann behauptete aber auch: Ihr Anblick vertreibt Hagel, Sturm und Blitze.",
+     "image": "Über dem Acker tobt ein Gewitter, die Erzählerin steht mit ausgebreiteten Armen davor.",
      "who": [
       "du"
      ],
-     "place": "altstadt",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "isoliert"
-     ],
-     "overlay": {
-      "type": "bar",
-      "label": "ISOLATION",
-      "value": 100
-     },
-     "shot": "wide",
-     "backdrop": {
-      "sky": "day",
-      "ground": "rock",
-      "elements": [
-       "village"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "oldtown",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Kalenderblatt wird eingeblendet, auf dem Tage rot durchgestrichen sind.",
-     "text": "Erst vor rund hundert Jahren entstanden die ersten hygienischen Einwegbinden.",
-     "image": "Calendar display graphic showing past days checked off.",
-     "who": [],
-     "place": "altstadt",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Einwegbinden"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "graphic": {
-      "type": "calendar",
-      "kicker": "SEIT FAST",
-      "value": "100",
-      "label": "JAHREN MODERN"
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "rock",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "oldtown",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Mädchen atmet tief aus und nickt dankbar in die Kamera.",
-     "text": "Zum Glück leben wir heute in deutlich entspannteren Zeiten.",
-     "image": "The woman smiles happily, leaning back in relief.",
-     "who": [
-      "du"
-     ],
-     "place": "altstadt",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "entspannteren"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GELÖST",
-      "color": "green"
-     },
-     "shot": "wide",
-     "backdrop": {
-      "sky": "day",
-      "ground": "rock",
-      "elements": [
-       "village"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "heart",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "oldtown",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Mädchen deutet mit dem Finger wieder nach oben, als würde sie die Liste von vorn beginnen.",
-     "text": "Aber das war noch längst nicht alles über verrückte historische Bräuche.",
-     "image": "The woman winks and points back up at the top of the frame.",
-     "who": [
-      "du"
-     ],
-     "place": "altstadt",
+     "place": "feld",
      "camera": "still",
      "sfx": "whoosh",
      "highlight": [
-      "verrückte Bräuche"
+      "Blitze"
      ],
-     "overlay": null,
+     "overlay": {
+      "type": "card",
+      "text": "MYTHOS: WETTER-ZAUBER"
+     },
      "shot": "wide",
      "backdrop": {
-      "sky": "day",
-      "ground": "rock",
+      "sky": "storm",
+      "ground": "soil",
       "elements": [
-       "village"
+       "fields"
       ]
      },
+     "time": "day",
+     "weather": "storm",
+     "props": [
+      "lightning"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cheer",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Erzählerin schüttelt auf dem alten Platz den Kopf.",
+     "text": "Nichts davon stimmt. Trotzdem hielten sich solche Märchen jahrhundertelang.",
+     "image": "Die Erzählerin schüttelt auf dem alten Platz den Kopf.",
+     "who": [
+      "du"
+     ],
+     "place": "altstadt",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Märchen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "STIMMT NICHT",
+      "color": "red"
+     },
+     "shot": "wide",
+     "backdrop": null,
      "time": "day",
      "weather": "",
      "props": [],
      "actors": [
       {
        "id": "du",
-       "action": "point",
+       "action": "shake",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine weiße Binde liegt groß im Bild.",
+     "text": "Erst Ende des neunzehnten Jahrhunderts lagen die ersten Einwegbinden im Laden.",
+     "image": "Eine weiße Binde liegt groß im Bild.",
+     "who": [],
+     "place": "altstadt",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Einwegbinden"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "ENDE 19. JAHRHUNDERT"
+     },
+     "shot": "insert",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "binde"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Krankenschwester steht im Krankenhaus und hat eine Idee.",
+     "text": "Der Durchbruch kam im Ersten Weltkrieg: Krankenschwestern benutzten Verbandsmaterial aus Zellstoff.",
+     "image": "Eine Krankenschwester steht im Krankenhaus und hat eine Idee.",
+     "who": [
+      "schwester"
+     ],
+     "place": "krankenhaus",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Krankenschwestern"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "ERSTER WELTKRIEG"
+     },
+     "shot": "wide",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "schwester",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Zwei Balken wachsen um die Wette.",
+     "text": "Der saugte fünfmal so viel auf wie Baumwolle.",
+     "image": "Zwei Balken wachsen um die Wette.",
+     "who": [],
+     "place": "krankenhaus",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "fünfmal"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": "",
+     "graphic": {
+      "type": "compare",
+      "left": "BAUMWOLLE",
+      "right": "ZELLSTOFF",
+      "value": "1×",
+      "sub": "5×"
+     }
+    },
+    {
+     "see": "Die Erzählerin freut sich neben einer Binde.",
+     "text": "Kurz nach dem Krieg wurde daraus Kotex, die erste Binde, die sich wirklich durchsetzte.",
+     "image": "Die Erzählerin freut sich neben einer Binde.",
+     "who": [
+      "du"
+     ],
+     "place": "wohnzimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Binde"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "binde"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cheer",
+       "emotion": "happy",
+       "emote": "",
+       "pos": 330,
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Erzählerin spricht freundlich in die Kamera.",
+     "text": "Ein Verband aus dem Krieg hat verändert, wie die halbe Welt ihre Tage erlebt. Hättest du das gewusst?",
+     "image": "Die Erzählerin spricht freundlich in die Kamera.",
+     "who": [
+      "du"
+     ],
+     "place": "wohnzimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "gewusst"
+     ],
+     "overlay": null,
+     "shot": "close",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
        "emotion": "happy",
        "emote": "",
        "pos": "center",
@@ -2294,64 +2270,18 @@
      "crowd": "",
      "mood": "calm",
      "who_desc": "",
-     "place_desc": "oldtown",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Mädchen beugt sich neugierig nach vorn und flüstert der Kamera die Wende zu.",
-     "text": "Genauso verrückt sind nämlich auch diese drei bizarre Dinge.",
-     "image": "The woman leans closer into the camera with an intriguing look, ready to loop the video.",
-     "who": [
-      "du"
-     ],
-     "place": "altstadt",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "drei"
-     ],
-     "overlay": null,
-     "shot": "close",
-     "backdrop": {
-      "sky": "day",
-      "ground": "rock",
-      "elements": [
-       "village"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "oldtown",
+     "place_desc": "",
      "hud": "",
      "status": ""
     }
    ],
-   "hud": "1800 · MITTELALTER",
+   "hud": "",
    "countdown": null
   },
-  "provider": "gemini",
+  "provider": "Prüfung",
   "remake": false,
-  "needs": [
-   "holzstäbchen",
-   "papyrus",
-   "binde"
-  ],
-  "title": "Perioden-Fakten: Wie Frauen früher blutige Tage überlebten",
+  "needs": [],
+  "title": "Periode früher: Was Frauen wirklich benutzten",
   "created": 1796581338.2607846
  },
  "2026-12-07 18:00": {

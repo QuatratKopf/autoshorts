@@ -614,11 +614,26 @@ _UML = {"geraet": "gerät", "kuehlschrank": "kühlschrank", "waswaerewenn": "was
 _UML_RE = r"(?i)" + "|".join(sorted(_UML, key=len, reverse=True))
 
 
+def hud_checked(hud, scenes):
+    """Feste Zeile oben links mit Jahreszahl: „DEZEMBER 2026“ stand das ganze Video über in der Ecke, auch über „2013“ und „Dezember 2023“
+    (Prüfung 2.12.2026, Video 277) – nennt das Video noch andere Jahre, gilt sie nicht für alle Szenen und entfällt. Ebenso ein Jahr, das der
+    Sprecher nie nennt („1800 · MITTELALTER“ über Moos im Mittelalter, Rom, Ägypten und heute – Prüfung 7.12.2026, Video 313): erfunden – weg."""
+    hud = str(hud or "")
+    hud_y = set(re.findall(r"\b(?:1[0-9]\d\d|20\d\d)\b", hud))
+    if not hud_y:
+        return hud
+    said_y = {str(y) for y in range(1000, 2100) for s_ in scenes or [] if isinstance(s_, dict)
+              and re.search(r"\b(?:" + year_words(y) + "|" + str(y) + r")\b", str(s_.get("text") or "").lower())}
+    return "" if (said_y - hud_y) or not (said_y & hud_y) else hud
+
+
 def polish(js, topic=""):
     """Letzter Schliff ohne Text-KI: ß in Sprechertext, Titel und Beschreibung; englische Wörter in Einblendungen und Grafiken
     („GEHIRN-EFFECT“) werden deutsch."""
     import re as _re_p
     scs_p = [x for x in js.get("scenes") or [] if isinstance(x, dict)]
+    if js.get("hud"):                                     # auch in vorbereiteten Plänen: Jahres-Zeile, die der Sprecher nie nennt
+        js["hud"] = hud_checked(js.get("hud"), scs_p)
     if len(scs_p) >= 8 and str(topic or "").strip():      # Schlusssatz ist das abgeschriebene Thema („Ich habe mir einen intelligenten Wecker gekauft, der mich erst motiviert.“ – Video 225): keine Pointe, also weg damit
         norm_t = lambda x: _re_p.sub(r"[^a-zäöüß0-9 ]", "", str(x or "").lower()).split()  # noqa: E731
         w_l, w_t = norm_t(scs_p[-1].get("text")), norm_t(str(topic).split(" – ")[0])
@@ -1691,11 +1706,7 @@ def write_script(cat: dict, topic: str, trend=None, source=None) -> tuple[dict, 
     if "#shorts" not in [t.lower() for t in tags]:
         tags.insert(0, "#shorts")
     th = js.get("thumbnail") if isinstance(js.get("thumbnail"), dict) else {}
-    hud_y = set(re.findall(r"\b(?:1[5-9]\d\d|20\d\d)\b", str(js.get("hud") or "")))
-    if hud_y:                                        # „DEZEMBER 2026“ stand das ganze Video über in der Ecke, auch über „2013“ und „Dezember 2023“ (Prüfung 2.12.2026, Video 277):
-        said_y = {str(y) for y in range(1500, 2100) for s_ in sc if re.search(r"\b(?:" + year_words(y) + "|" + str(y) + r")\b", str(s_.get("text") or "").lower())}
-        if said_y - hud_y:                           # nennt das Video noch andere Jahre, gilt eine feste Jahres-Zeile nicht für alle Szenen – sie entfällt
-            js["hud"] = ""
+    js["hud"] = hud_checked(js.get("hud"), sc)
     js["description"] = "\n".join(l.strip() for l in str(js.get("description") or "").replace("\\n", "\n").split("\n") if l.strip())
     return {"title": str(js.get("title") or topic)[:95], "description": str(js.get("description") or ""),
             "hashtags": tags[:10], "tags": [str(t).strip("# ")[:60] for t in js.get("tags", []) if str(t).strip("# ")][:15],

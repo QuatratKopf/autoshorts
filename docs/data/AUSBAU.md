@@ -1690,3 +1690,22 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
   Platz unter freiem Himmel statt im Museum. Das erste Bild des Plans (Vorgriff) zeigt Moos, Marienkäfer und eine Biene ohne die Hauptfigur – „kleine Insekten“ wird zur
   Biene als Figur. Zu „Einwegbinden“ zeigt der Plan das Kalender-Schaubild, die Binde selbst ist dort nicht zu sehen. Das Drehbuch sagt „weichklopftes Papier“ (gemeint:
   „weichgeklopftes“) und „diese drei bizarre Dinge“ („bizarren“) – die Prüf-Sitzung sollte es gegenlesen.
+
+## Prüfung 7.12.2026, 13-Uhr-Termin (Videos 313 → 314 „Periode früher“, Kategorie `fakten`)
+- 313 verworfen. Fakten: Plinius schrieb, der Anblick VERTREIBE Hagel, Sturm und Blitze (das Drehbuch: „dadurch entsteht stürmisches Wetter“, „Blitze sollten einschlagen“);
+  Tampons aus Papyrus (Ägypten) und Wolle um Holzstäbchen sind unbelegte Legenden; Einwegbinden gab es schon Ende des 19. Jahrhunderts (nicht „erst vor hundert Jahren“);
+  „Bakterien und Insekten im Moos führten oft zu Entzündungen“ ist erfunden (Torfmoos wirkt eher keimhemmend). Bilder: Einstieg ohne Hauptfigur (Moos, Marienkäfer, Biene),
+  Zeile „1800 · MITTELALTER“ über allem, Römer im Kapuzenpulli mit Krone vor Einfamilienhäusern, Ägypten und „Museum“ auf kahlem grauem Platz, Scheune mit Silo zur Antike,
+  Passanten von heute als „damalige Landwirte“, Schluss als wörtliche Schleife („diese drei bizarre Dinge“).
+- Neu geschrieben als Plan mit geprüften Punkten (Stoffstreifen mit Blutspuren und Moos aus einer Latrine des 13. Jahrhunderts in Norwegen; Tampon-Legende; Plinius; Zellstoff-Verband
+  im Ersten Weltkrieg, fünfmal so saugfähig wie Baumwolle; Kotex). Die Erzählerin steht in der Fachwerk-Altstadt (`altstadt` → `oldtown`), im Wald, in der Wüste mit Pyramide, auf dem Acker.
+- `writer.hud_checked` (auch in `polish`, also für Pläne): Eine Jahreszahl in der Ecken-Zeile, die der Sprecher nie nennt, entfällt – wie bisher schon, wenn das Video andere Jahre nennt.
+- `stage.spoken_number`: „fünfmal“, „dreifach“, „das Dreifache“ gelten als gesagte Zahl (nicht „einmal“, „manchmal“, „vielfach“). `unspoken_figures`: „1×“ in einem `compare` ist die
+  Bezugsgröße und muss nicht gesagt werden. Vorher fiel der Balkenvergleich „1× BAUMWOLLE / 5× ZELLSTOFF“ als erfundene Zahl weg, stattdessen liefen Passanten durchs Krankenhaus.
+- `stage.INDOOR_ROOMS` um `royalmuseum`, `throneroom`, `hospital`, `lab`, `chapel`, `cinema`, `restaurant`, `supermarket` erweitert: Ein Baukasten ohne Bausteine zu diesen Räumen zeigt den Raum.
+- Bibliothek: `stoffstreifen` (Stapel gefalteter Leinenstreifen, einer hängt herab und hat einen rostbraunen Fleck; auch Stofflappen, Stoffreste, Stoffstück, Leinenreste, Leinenstreifen, Leinentuch).
+- Beim Schreiben gemerkt: Steht ein Ding im Titel („… die erste Binde“), liegt es als Ding des Themas in jeder zweiten Szene – auch in der Wüste und im Mittelalter. „wie ein Schwamm“
+  zeigt einen Schwamm, „Gewicht“ eine Waage, „Keime“ und „Saat“ einen Keimling, „Forscher“ verlegt die Szene ins Labor (bei `insert` egal). Solche Wörter im Drehbuch vermeiden.
+- Selbsttest: `_pruef313`.
+- Offen: Die Biene zu „Bienen fallen tot vom Himmel“ fliegt munter; es gibt keine Toga und keine Schwesterntracht (die Krankenschwester trägt einen weißen Kapuzenpulli);
+  Spiegel und Messer gibt es nicht als Zeichnung (im Video als Liste).
