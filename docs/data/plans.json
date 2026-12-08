@@ -1,831 +1,4 @@
 {
- "2026-12-07 18:00": {
-  "category": "motivation",
-  "topic": "Du bist nicht müde, du machst nur die falschen Dinge",
-  "trend": null,
-  "script": {
-   "title": "Du bist nicht müde, du machst das Falsche",
-   "description": "Ständig müde, obwohl du genug schläfst? 😴\nHandy im Bett, Dauersitzen, Zucker-Tief: Diese Gewohnheiten rauben dir die Energie, und drei kleine Schritte holen sie zurück.\nSpaziergang oder Handy raus aus dem Schlafzimmer: Womit fängst du an?",
-   "hashtags": [
-    "#shorts",
-    "#motivation",
-    "#mindset",
-    "#müde",
-    "#energie",
-    "#gewohnheiten",
-    "#fokus"
-   ],
-   "tags": [
-    "motivation",
-    "ständig müde",
-    "mehr energie",
-    "gewohnheiten ändern",
-    "handy im bett",
-    "spazieren gehen",
-    "fokus",
-    "mindset"
-   ],
-   "thumbnail": {
-    "image": "A tired young woman sits on the edge of her bed in the morning.",
-    "text": "DU BIST NICHT MÜDE",
-    "place": "bedroom",
-    "time": "day",
-    "actor": "du",
-    "action": "sad",
-    "emotion": "sad",
-    "props": [
-     "akku"
-    ],
-    "weather": ""
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "curly",
-     "glasses": false,
-     "skin": "hell",
-     "gender": "w"
-    }
-   },
-   "hud": "",
-   "countdown": null,
-   "scenes": [
-    {
-     "see": "Du sitzt morgens schlapp auf der Bettkante.",
-     "text": "Du bist nicht müde. Du machst nur die falschen Dinge.",
-     "image": "Du sitzt morgens schlapp auf der Bettkante.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "müde"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst erschöpft neben einem fast leeren Akku.",
-     "text": "Du schläfst genug und fühlst dich trotzdem wie ein leerer Akku?",
-     "image": "Du stehst erschöpft neben einem fast leeren Akku.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Akku"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "AKKU LEER?"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "akku"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "",
-       "pos": 330,
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sitzt im Bett und schaust aufs Handy.",
-     "text": "Morgens greifst du als Erstes zum Handy, noch im Bett.",
-     "image": "Du sitzt im Bett und schaust aufs Handy.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Handy"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "MORGENS"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Liste zählt auf, was schon morgens auf dich einprasselt.",
-     "text": "Nachrichten, Videos, Schlagzeilen. Dein Kopf ist voll, bevor du aufstehst.",
-     "image": "Eine Liste zählt auf, was schon morgens auf dich einprasselt.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "voll"
-     ],
-     "overlay": {
-      "type": "checklist",
-      "title": "VOR DEM AUFSTEHEN",
-      "items": [
-       [
-        "Nachrichten",
-        true
-       ],
-       [
-        "Videos",
-        true
-       ],
-       [
-        "Schlagzeilen",
-        true
-       ]
-      ]
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "blink",
-       "emotion": "worried",
-       "emote": "",
-       "pos": 330,
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst im Wohnzimmer, neben dir hüpft dein Gehirn aufgeregt.",
-     "text": "Dein Gehirn springt von Reiz zu Reiz und kommt nicht zur Ruhe.",
-     "image": "Du stehst im Wohnzimmer, neben dir hüpft dein Gehirn aufgeregt.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Gehirn"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sitzt mit dem Handy auf dem Sofa, darüber ein roter Stempel.",
-     "text": "Das fühlt sich an wie eine Pause. Es ist aber keine.",
-     "image": "Du sitzt mit dem Handy auf dem Sofa, darüber ein roter Stempel.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Pause"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "KEINE PAUSE",
-      "color": "red"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sitzt im Büro zusammengesunken am Computer.",
-     "text": "Danach sitzt du stundenlang am Bildschirm. Kaum Bewegung, kaum Tageslicht.",
-     "image": "Du sitzt im Büro zusammengesunken am Computer.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "stundenlang"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "KAUM BEWEGUNG"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst im Büro und hältst einen Schokoriegel in der Hand.",
-     "text": "Kommt das Tief, greifst du zu etwas Süßem.",
-     "image": "Du stehst im Büro und hältst einen Schokoriegel in der Hand.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Süßem"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "schokoriegel"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": 330,
-       "speaks": true,
-       "hold": "schokoriegel"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst im Büro und lässt müde die Schultern hängen.",
-     "text": "Der Zucker gibt dir einen kurzen Schub. Eine Stunde später bist du oft müder als vorher.",
-     "image": "Du stehst im Büro und lässt müde die Schultern hängen.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "müder"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "MÜDER ALS VORHER"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du liegst nachts im dunklen Schlafzimmer im Bett, das Handy leuchtet.",
-     "text": "Und abends liegst du wieder mit dem Handy im Bett, viel zu lange.",
-     "image": "Du liegst nachts im dunklen Schlafzimmer im Bett, das Handy leuchtet.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Handy"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "VIEL ZU LANGE"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sleep",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du hast eine Idee und strahlst.",
-     "text": "Die gute Nachricht: Das kannst du schon morgen ändern.",
-     "image": "Du hast eine Idee und strahlst.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "morgen"
-     ],
-     "overlay": null,
-     "shot": "close",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du gehst mit schnellen Schritten durch den Park.",
-     "text": "Erstens: Geh zehn Minuten zügig spazieren.",
-     "image": "Du gehst mit schnellen Schritten durch den Park.",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "zehn Minuten"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "10 MINUTEN GEHEN"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "offleft",
-       "speaks": true,
-       "to": "center"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du reckst im Park jubelnd die Arme.",
-     "text": "Eine bekannte Studie zeigt: Danach fühlst du dich bis zu zwei Stunden wacher.",
-     "image": "Du reckst im Park jubelnd die Arme.",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "zwei Stunden"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "2 STUNDEN WACHER"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cheer",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst im Flur und zeigst auf das Handy, das dort liegen bleibt.",
-     "text": "Zweitens: Das Handy schläft nicht mehr neben dir. Es bleibt im Flur.",
-     "image": "Du stehst im Flur und zeigst auf das Handy, das dort liegen bleibt.",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Flur"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "REGEL",
-      "text": "Handy raus aus dem Schlafzimmer"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": 330,
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sitzt am Schreibtisch und schreibst konzentriert.",
-     "text": "Drittens: Erledige morgens zuerst eine Sache, die dir wirklich wichtig ist.",
-     "image": "Du sitzt am Schreibtisch und schreibst konzentriert.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "wichtig"
-     ],
-     "overlay": {
-      "type": "checklist",
-      "title": "HEUTE ZUERST",
-      "items": [
-       [
-        "Das Wichtigste",
-        true
-       ],
-       [
-        "Alles andere",
-        false
-       ]
-      ]
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "stift"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du springst fröhlich im Park in die Luft.",
-     "text": "Das sind keine Wunder. Aber kleine Schritte, die deinen Tag drehen.",
-     "image": "Du springst fröhlich im Park in die Luft.",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "kleine Schritte"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sprichst im Wohnzimmer ruhig in die Kamera.",
-     "text": "Bist du trotzdem dauerhaft erschöpft, lass das ärztlich abklären.",
-     "image": "Du sprichst im Wohnzimmer ruhig in die Kamera.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "abklären"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ÄRZTLICH ABKLÄREN"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "pos": 330,
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst zufrieden im Wohnzimmer und winkst.",
-     "text": "Für alle anderen gilt: Du bist nicht müde. Du brauchst nur bessere Gewohnheiten.",
-     "image": "Du stehst zufrieden im Wohnzimmer und winkst.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "bessere Gewohnheiten"
-     ],
-     "overlay": null,
-     "shot": "close",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du fragst lächelnd im Park in die Kamera.",
-     "text": "Womit fängst du morgen an?",
-     "image": "Du fragst lächelnd im Park in die Kamera.",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "morgen"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ]
-  },
-  "provider": "Prüfung",
-  "remake": false,
-  "needs": [],
-  "title": "Du bist nicht müde, du machst das Falsche",
-  "created": 1796639622.5111659
- },
  "2026-12-07 21:00": {
   "category": "tiere",
   "topic": "Der Pistolenkrebs ist out – die Barrakuda-Stachelmaus bricht ihre eigenen Knochen, um ihr Fell abzuwerfen, und regeneriert ihre Haut wie ein Sci-Fi-Superheld komplett ohne Narben.",
@@ -2686,5 +1859,783 @@
   ],
   "title": "Internet 24h weg: Das passiert am ersten Tag!",
   "created": 1796725766.316599
+ },
+ "2026-12-08 21:00": {
+  "category": "comedy",
+  "topic": "Vier peinliche Autofahrer-Momente, die jeder fürchtet – und warum mein eigenen Auto mich am Ende erpresst hat",
+  "trend": null,
+  "script": {
+   "title": "Autofahrer-Momente, die jeder hasst",
+   "description": "Kennst du diese vier peinlichen Autofahrer-Momente?\nVon der Zapfsäule bis zur Park-Panik – und wie peinlich es werden kann.\nWelcher dieser Autofahrer-Momente ist dir am peinlichsten?",
+   "hashtags": [
+    "#shorts",
+    "#autofahren",
+    "#comedy",
+    "#peinlich",
+    "#fahrprüfung",
+    "#alltag",
+    "#lustig",
+    "#storytime"
+   ],
+   "tags": [
+    "autofahrer-momente",
+    "peinliche situationen",
+    "einparkpanik",
+    "fahrschule",
+    "auto-erpressung",
+    "comedy deutsch",
+    "alltagskrise"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a terrified young man behind a car steering wheel inside a modern car, exaggerated sweating expression, dashboard glowing ominously in red, bold cartoon style, dynamic side angle, high contrast",
+    "text": "AUTO ERPRESST MICH"
+   },
+   "wishes": [
+    "lenkrad",
+    "zapfsäule"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "rot",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "m",
+     "skin": "hell"
+    },
+    "passant": {
+     "shirt": "türkis",
+     "hat": "cap",
+     "hair": "",
+     "hair_color": "schwarz",
+     "gender": "m",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Der Hauptdarsteller sitzt verkrampft am Lenkrad und starrt panisch nach vorne.",
+     "text": "Vier peinliche Autofahrer-Momente, die absolut jeder fürchtet.",
+     "who": [
+      "du"
+     ],
+     "place": "auto_innen",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "peinliche Autofahrer-Momente"
+     ],
+     "status": "PANIK: LEVEL 1",
+     "overlay": {
+      "type": "card",
+      "text": "4 PEINLICHE MOMENTE"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "lenkrad"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car",
+      "lenkrad"
+     ],
+     "image": "Vier peinliche Autofahrer-Momente, die absolut jeder fürchtet.",
+     "who_desc": "",
+     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "hud": ""
+    },
+    {
+     "see": "Das rote Auto steht falsch herum an der Zapfsäule, der Schlauch reicht nicht.",
+     "text": "Und der letzte Moment wird richtig peinlich und teuer.",
+     "who": [
+      "du"
+     ],
+     "place": "tankstelle",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Ersparnisse"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "DER CLIFFHANGER"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car",
+      "zapfsäule"
+     ],
+     "image": "Und der letzte Moment wird richtig peinlich und teuer.",
+     "who_desc": "",
+     "place_desc": "brightly lit modern gas station with fuel pumps, asphalt ground, outdoor day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Moment Nummer eins: Du fährst an die Tankstelle.",
+     "who": [
+      "du"
+     ],
+     "place": "tankstelle",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Nummer eins"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car",
+      "zapfsäule"
+     ],
+     "image": "Moment Nummer eins: Du fährst an die Tankstelle.",
+     "who_desc": "",
+     "place_desc": "brightly lit modern gas station with fuel pumps, asphalt ground, outdoor day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Natürlich befindet sich der Tankdeckel auf der falschen Seite.",
+     "who": [
+      "du"
+     ],
+     "place": "gasstation",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "falschen Seite"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FALSCHE SEITE",
+      "color": "red"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car",
+      "canister"
+     ],
+     "image": "Natürlich befindet sich der Tankdeckel auf der falschen Seite.",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Statt umzuparken ziehst du den Schlauch über das Dach wie ein Irrer.",
+     "who": [
+      "du"
+     ],
+     "place": "gasstation",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "wie ein Irrer"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car",
+      "canister"
+     ],
+     "image": "Statt umzuparken ziehst du den Schlauch über das Dach wie ein Irrer.",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Zapfhahn klemmt und alle Leute schauen dir schweigend zu.",
+     "who": [
+      "du",
+      "passant"
+     ],
+     "place": "tankstelle",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "dreihundert Leute"
+     ],
+     "status": "ZUSCHAUER: 300",
+     "overlay": {
+      "type": "counter",
+      "label": "PEINLICHE ZUSCHAUER",
+      "value": 300,
+      "unit": "LEUTE",
+      "sub": "= ABSOLUTE SCHAM"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "passant",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "watch",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car",
+      "zapfsäule"
+     ],
+     "image": "Der Zapfhahn klemmt und alle Leute schauen dir schweigend zu.",
+     "who_desc": "; ",
+     "place_desc": "brightly lit modern gas station with fuel pumps, asphalt ground, outdoor day",
+     "hud": ""
+    },
+    {
+     "text": "Nummer zwei: Du schüttelst an der roten Ampel beherzt deinen Kopf zur Musik.",
+     "who": [
+      "du"
+     ],
+     "place": "auto_innen",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Nummer zwei"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "dance",
+       "emotion": "happy",
+       "emote": "music",
+       "pos": "center",
+       "speaks": true,
+       "hold": "lenkrad"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car",
+      "lenkrad"
+     ],
+     "image": "Nummer zwei: Du schüttelst an der roten Ampel beherzt deinen Kopf zur Musik.",
+     "who_desc": "",
+     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Plötzlich merkst du, dass dein Nachbar auf der Fahrspur direkt zu dir rüberschaut.",
+     "who": [
+      "du"
+     ],
+     "place": "auto_innen",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "rüberschaut"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "BLICKKONTAKT"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car"
+     ],
+     "image": "Plötzlich merkst du, dass dein Nachbar auf der Fahrspur direkt zu dir rüberschaut.",
+     "who_desc": "",
+     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du versuchst es cool aussehen zu lassen und starrst angestrengt auf den Tacho.",
+     "who": [
+      "du"
+     ],
+     "place": "auto_innen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "cool aussehen"
+     ],
+     "overlay": null,
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "speedometer"
+     ],
+     "image": "Du versuchst es cool aussehen zu lassen und starrst angestrengt auf den Tacho.",
+     "who_desc": "",
+     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Blöd nur, dass dein Auto im absoluten Stillstand null Kilometer pro Stunde anzeigt.",
+     "who": [
+      "du"
+     ],
+     "place": "auto_innen",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "null Kilometer"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "0 KM/H"
+     },
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "speedometer"
+     ],
+     "image": "Blöd nur, dass dein Auto im absoluten Stillstand null Kilometer pro Stunde anzeigt.",
+     "who_desc": "",
+     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Drittens: Das gefürchtete seitliche Einparken in eine extrem enge Lücke.",
+     "who": [
+      "du"
+     ],
+     "place": "parkplatz",
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "Drittens"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "MOMENT #3",
+      "text": "PARK-PANIK"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car"
+     ],
+     "image": "Drittens: Das gefürchtete seitliche Einparken in eine extrem enge Lücke.",
+     "who_desc": "",
+     "place_desc": "busy city parking lot with white marked lines, street background, outdoor day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du stehst schräg auf dem Bordstein und blockierst fünf Autos hinter dir.",
+     "who": [
+      "du"
+     ],
+     "place": "parkplatz",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "blockierst fünf Autos"
+     ],
+     "status": "STAU: 5 AUTOS",
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car"
+     ],
+     "image": "Du stehst schräg auf dem Bordstein und blockierst fünf Autos hinter dir.",
+     "who_desc": "",
+     "place_desc": "busy city parking lot with white marked lines, street background, outdoor day",
+     "hud": ""
+    },
+    {
+     "text": "Du tust so als wolltest du dort nie parken – doch welches Desaster blockiert dich gleich?",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "einfach weiter"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FLUCHTWORT",
+      "color": "orange"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "offright",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car"
+     ],
+     "image": "Du tust so als wolltest du dort nie parken – doch welches Desaster blockiert dich gleich?",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, schlimmer geht es nicht mehr auf der Straße.",
+     "who": [
+      "du"
+     ],
+     "place": "auto_innen",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "schlimmer geht es nicht"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car"
+     ],
+     "image": "Du denkst, schlimmer geht es nicht mehr auf der Straße.",
+     "who_desc": "",
+     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Falsch: Du würgst den Motor ab und schaffst es einfach nicht weiter.",
+     "who": [
+      "du"
+     ],
+     "place": "auto_innen",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Motor ab"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "MOTOR AUS"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car",
+      "display"
+     ],
+     "image": "Falsch: Du würgst den Motor ab und schaffst es einfach nicht weiter.",
+     "who_desc": "",
+     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Auf dem Display leuchtet die Warnung und alle hupen dich an.",
+     "who": [
+      "du"
+     ],
+     "place": "auto_innen",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Fünfzig Euro"
+     ],
+     "overlay": {
+      "type": "phone",
+      "title": "PARK-FIASKO",
+      "items": [
+       "Warnung: Motor gesperrt!",
+       "Fünfzig Euro Trinkgeld zahlen?"
+      ]
+     },
+     "actors": [],
+     "shot": "insert",
+     "mood": "panic",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "display"
+     ],
+     "image": "Auf dem Display leuchtet die Warnung und alle hupen dich an.",
+     "who_desc": "",
+     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Scheiben beschlagen sofort und du gerätst komplett ins Schwitzen.",
+     "who": [
+      "du"
+     ],
+     "place": "auto_innen",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Heizung auf Maximum"
+     ],
+     "status": "TEMP: 45 GRAD",
+     "overlay": {
+      "type": "thermo",
+      "value": 45
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "time": "day",
+     "weather": "heat",
+     "props": [
+      "car"
+     ],
+     "image": "Die Scheiben beschlagen sofort und du gerätst komplett ins Schwitzen.",
+     "who_desc": "",
+     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "hud": ""
+    },
+    {
+     "text": "Du musst aufgeben und ziehst peinlich berührt weiter.",
+     "who": [
+      "du"
+     ],
+     "place": "auto_innen",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "überwies das Geld"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "PEINLICH",
+      "value": 0,
+      "unit": "FEHLVERSUCH",
+      "sub": "PARKLÜCKE"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "sad",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car",
+      "phone"
+     ],
+     "image": "Du musst aufgeben und ziehst peinlich berührt weiter.",
+     "who_desc": "",
+     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Man hofft einfach nur, dass einen niemand erkannt hat.",
+     "who": [
+      "du"
+     ],
+     "place": "auto_innen",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "weiter geht die Fahrt"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true,
+       "hold": "lenkrad"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car",
+      "lenkrad"
+     ],
+     "image": "Man hofft einfach nur, dass einen niemand erkannt hat.",
+     "who_desc": "",
+     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Autofahrer-Momente, die jeder hasst",
+  "created": 1796743186.8272173
  }
 }
