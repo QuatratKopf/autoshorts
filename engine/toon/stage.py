@@ -898,7 +898,8 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
         _crowd(frame, opt["crowd"], t, night, 0, 1090, **ckw)           # Menschen hinter der Fahrbahn zuerst
     flo, aloft = str(opt.get("float") or ""), bool(opt.get("aloft"))
     landed = None
-    extras.draw_landscape_motion(frame, spec, place, night, t, traffic, not flo)
+    extras.draw_landscape_motion(frame, spec, place, night, t, traffic,
+                                 not flo and not any(extras.PROP_ALIASES.get(k_, k_) in extras.SEATCARS + extras.PARKED_CARS for k_, _x in props))   # hinter dem großen Wagen parkt kein zweites rotes Auto (Video 322)
     for pi, (kind, x) in enumerate(sorted(props, key=lambda q: (extras.prop_fit(q[0]) or (0, 0))[1])):
         if extras.PROP_ALIASES.get(kind, kind) not in extras.FRONT:
             if flo and extras.prop_fit(kind):                # schwerelos: Tasse, Stuhl, Auto treiben gekippt in der Luft
@@ -1095,7 +1096,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                     d0.rounded_rectangle((sx - sw, gy - sh, sx + sw, gy + 4), 14 * scale, fill=(150, 104, 70) if not night else (86, 70, 80), outline=INK, width=6)
                     d0.rounded_rectangle((sx - sw - 8, gy - sh - 16 * scale, sx + sw + 8, gy - sh + 8 * scale), 12 * scale,
                                          fill=(214, 90, 80) if not night else (120, 70, 86), outline=INK, width=6)
-            car_x = next((px_ for k_, px_ in props if extras.PROP_ALIASES.get(k_, k_) in ("schoolcar", "schoolcar_brake")), None) if a.get("incar") is not None else None
+            car_x = next((px_ for k_, px_ in props if extras.PROP_ALIASES.get(k_, k_) in extras.SEATCARS), None) if a.get("incar") is not None else None
             if car_x is not None and not close:              # sitzt im Fahrschulwagen: nur Kopf und Schultern hinter der Scheibe, der Wagen liegt davor (extras.FRONT)
                 sc_c = scale * 0.8
                 pose.lift, pose.lean = 0, 0
@@ -1178,7 +1179,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
         if a["speaks"] or len(actors) == 1:
             focus = x
     for kind, x in props:
-        if extras.PROP_ALIASES.get(kind, kind) in ("schoolcar", "schoolcar_brake"):   # eigener Layer: die Scheiben bleiben durchsichtig, die Köpfe dahinter sichtbar
+        if extras.PROP_ALIASES.get(kind, kind) in extras.SEATCARS:   # eigener Layer: die Scheiben bleiben durchsichtig, die Köpfe dahinter sichtbar
             lay_c = Image.new("RGBA", frame.size, (0, 0, 0, 0))
             extras.draw_prop(lay_c, kind, x, t)
             frame.paste(lay_c, (0, 0), lay_c)
@@ -3042,6 +3043,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
                     sc["crowd"] = "walk"                    # kein leerer Strand: Urlauber gehen vorbei
     _studio_money(scenes)
     _job_story(scenes, topic)
+    _driver_story(scenes, topic, main_id)
     _stall_story(scenes, topic)
     _balcony(scenes)
     _coffee_talk(scenes, main_id)
@@ -8532,6 +8534,102 @@ def _job_story(scenes, topic=""):
                     sc["shot"] = "wide"
 
 
+# ------------------------------------------------------------------ Autofahrer-Geschichten: die Figur sitzt IM Auto (Prüfung 8.12.2026, Video 322)
+# „Autofahrer-Momente, die jeder hasst“: 19 Szenen lang stand die Figur neben einem kleinen roten Auto – an der Tankstelle (auch beim Satz über die rote Ampel),
+# auf einer Parkwiese („seitliches Einparken“, der Ort „parkplatz“ wurde zum Park), mit einem Lenkrad in der Hand auf der Wiese, mit einem Tacho auf einem
+# Ständer am Gehweg und mit einer Glasscheibe vor braunem Grund („die Scheiben beschlagen“). Handelt das Video vom Autofahren, sitzt die Hauptfigur bei jedem
+# Satz über das Fahren am Lenkrad des Privatwagens (extras._drivecar, Kopf hinter der Scheibe); an der Tankstelle steht sie neben dem geparkten Wagen.
+DRIVER_TOPIC_RE = r"autofahrer|autofahr|fahranfänger|führerschein|fahrprüfung|am steuer|\beinparken\b|im straßenverkehr|hinterm? (?:dem )?steuer|hinterm lenkrad"
+DRIVER_GAS_RE = r"tankstelle|zapfsäule|zapfhahn|zapfpistole|tankdeckel|\btanken\b|\btankst\b|tankschlauch|\bschlauch\b"
+DRIVER_IN_RE = (r"\bampel|fahrspur|\bspur\b|einpark|parklücke|\blücke\b|rückwärts|bordstein|würg|\bmotor\b|lenkrad|am steuer|\bhup|blinker|\bfährst\b|\bfahre\b|\bfährt\b|losfahr|anfahr|"
+                r"kreisverkehr|\bstau\b|scheiben?\b|\bgang\b|kupplung|beschl[aä]g|im auto|\brollst\b|\bbremst|gas gibst|\bgas\b|mitsing|\bsingst\b|\bradio\b|\bmusik\b|\btacho\b|"
+                r"rückspiegel|anschnall|gurt\b|scheibenwischer|überhol|autobahn|\bgrün\b|\brot\b")
+DRIVER_STALL_RE = r"würg|motor (?:\w+ ){0,3}(?:aus|stirbt|streikt)|springt nicht an|säuft ab|macht einen satz|hüpft"
+DRIVER_PARK_RE = r"einpark|parklücke|\blücke\b|rückwärts|bordstein|rangier"
+DRIVER_OUT_RE = r"steigst (?:\w+ ){0,2}aus|aussteig|zu fuß|schiebst|\bläufst\b|\bgehst\b|werkstatt|zu hause|wohnzimmer|\bbett\b"
+
+
+def driver_story(scenes, topic=""):
+    import re as _re
+    if job_story(scenes, topic):
+        return False
+    return bool(_re.search(DRIVER_TOPIC_RE, (topic_head(topic) + " " + str((scenes[0] if scenes and isinstance(scenes[0], dict) else {}).get("text") or "")).lower()))
+
+
+def _driver_story(scenes, topic="", main_id=""):
+    import re as _re
+    if not driver_story(scenes, topic):
+        return
+    sc_l = [sc for sc in scenes if isinstance(sc, dict)]
+    ids = [str(a.get("id")) for sc in sc_l for a in (sc.get("actors") or []) if isinstance(a, dict) and a.get("id") and not a.get("kind") and not str(a.get("id")).startswith("_")]
+    me_id = str(main_id or "") if str(main_id or "") in ids else (max(set(ids), key=ids.count) if ids else "")
+    if not me_id:
+        return
+    S0 = extras.CAR_SEATS[0]
+    prev = None                                                   # (Szene, Variante, nah) der letzten Szene im Wagen
+    for sc in sc_l:
+        if prev and prev[0] is not sc and sc_l.index(sc) - sc_l.index(prev[0]) > 1:
+            prev = None
+        low = str(sc.get("text") or "").lower()
+        if sc.get("shot") in ("graphic", "mirror") or isinstance(backdrop(sc), dict):
+            continue
+        humans = [a for a in (sc.get("actors") or []) if isinstance(a, dict) and a.get("id") and not a.get("kind")]
+        me = next((a for a in humans if str(a.get("id")) == me_id), None)
+        gas, inside = bool(_re.search(DRIVER_GAS_RE, low)), bool(_re.search(DRIVER_IN_RE, low))
+        if sc.get("shot") == "insert":                            # Großaufnahme: nur Tankanzeige und Tacho bleiben – „Schlauch über das Dach“ zeigte sonst ein Hausdach vor leerem Grund
+            pk_i = [extras.PROP_ALIASES.get(str(q.get("type") if isinstance(q, dict) else q).lower(), str(q.get("type") if isinstance(q, dict) else q).lower()) for q in sc.get("props") or []]
+            if not (gas or inside) or any(k_i in ("tankanzeige", "speedometer") for k_i in pk_i):
+                continue
+        if not (gas or inside) or _re.search(DRIVER_OUT_RE, low):
+            continue
+        if me is None:
+            if humans:
+                continue
+            me = {"id": me_id, "action": "talk", "emotion": "", "emote": "", "speaks": True}
+        me.pop("to", None)
+        me.pop("say", None)
+        if gas:                                                   # an der Tankstelle: neben dem geparkten Wagen an der Zapfsäule
+            hose = bool(_re.search(r"schlauch", low) and _re.search(r"\bdach\b|\bauto\b|\bwagen\b|rüber|quer|zu kurz|reicht nicht", low))
+            sc.update(place="gasstation", weather="", time="night" if str(sc.get("time") or "") == "night" else "day")
+            sc["no_traffic"] = not sc.get("crowd")                # mit Zuschauern bleibt der Verkehr an: dann stehen sie auf dem Gehweg, nicht auf der Fahrbahn im Wagen
+            if hose:
+                sc["props"] = [{"type": "drivecar_hose", "pos": 570}]
+                me.update(pos=150, facing="right", hold="", action="shake" if str(me.get("action") or "") in ("shake", "run", "walk", "") else me.get("action"))
+                sc["crowd"], sc["shot"] = "", "wide"
+                sc["_no_cut"] = True
+            else:
+                sc["props"] = [{"type": "drivecar_parked", "pos": 720}]
+                me.update(pos=250, facing="right")
+                if str(me.get("hold") or "").lower() in ("lenkrad", "lib_lenkrad", "phone", "bottle"):
+                    me["hold"] = ""
+                if sc.get("shot") in ("event", "insert"):
+                    sc["shot"] = "wide"
+            sc["actors"] = [me] + [a for a in (sc.get("actors") or []) if a is not me and isinstance(a, dict) and not hose and a.get("kind")]
+            if str(sc.get("mood") or "") == "panic":
+                sc["mood"] = "tense"
+            continue
+        stall, park = bool(_re.search(DRIVER_STALL_RE, low)), bool(_re.search(DRIVER_PARK_RE, low))
+        mode = ("stall" if stall else "park" if park else "fog" if _re.search(r"beschl[aä]g", low) else "brake" if _re.search(r"\bbrems|vollbremsung|in die eisen", low)
+                else "green" if _re.search(r"\bgrün|\bhup", low) else "red" if _re.search(r"\bampel|\brot\b|\broten\b", low) else "")
+        sc.update(place="street", weather="", crowd="", time="night" if str(sc.get("time") or "") == "night" else "day", shot="wide")
+        sc["no_traffic"] = True
+        sc["props"] = [{"type": "drivecar" + ("_" + mode if mode else ""), "pos": 560}]
+        act = str(me.get("action") or "")
+        me.update(pos=560 + S0, facing="left", hold="",
+                  action="shocked" if (stall or mode == "brake") and act not in ("sad", "cower", "freeze") else act if act in ("shocked", "shake", "happy", "talk", "freeze", "sad", "think", "cower", "shiver", "look_around", "laugh", "idle") else "talk")
+        me["_incar"] = S0
+        sc["actors"] = [me]
+        if str(sc.get("mood") or "") == "panic":
+            sc["mood"] = "tense"                                  # Schreck im Auto, keine Massenpanik auf der Straße
+        sc["_no_cut"] = True
+        near = bool(prev and not prev[2])                         # zwei Sätze hintereinander im Wagen: die zweite Einstellung rückt näher an den Fahrer – nicht zweimal derselbe Aufbau
+        if near:
+            sc["_car_near"] = True
+        else:
+            sc.pop("_car_near", None)
+        prev = (sc, mode, near)
+
+
 # Foodtruck und Imbissbude (Prüfung 5.12.2026, Video 303 „Foodtruck vs. Imbissbude: Wer verdient wirklich mehr?“): Im ganzen Video stand kein Foodtruck
 # (ein weißer Lieferwagen), der Einstieg spielte mit erschrockenem Tom an der Tankstelle, „Großeinkauf“ im Supermarkt, der Zwischenstand im Büro, der
 # Sieg im Restaurant mit der Bude im Gastraum; Burger und Currywurst waren nie zu sehen. Jetzt: Wer im Text „Foodtruck-Chef Tom“ / „Imbiss-Besitzerin Lisa“
@@ -10406,10 +10504,14 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
                 xs += [max(210, x_b - 260), min(W - 210, x_b + 190)]
                 cam["punch"] = None
         for k_b, x_b in props:                                          # Fahrschulwagen (stage._job_story): der ganze Wagen bleibt im Bild – nah dran schnitt die Kamera Front und Heck ab (Video 258)
-            if extras.PROP_ALIASES.get(k_b, k_b) in ("schoolcar", "schoolcar_brake"):
-                xs += [x_b - 330, x_b + 330]
+            if extras.PROP_ALIASES.get(k_b, k_b) in extras.SEATCARS:
+                wide_b = 470 if extras.PROP_ALIASES.get(k_b, k_b) in ("drivecar_red", "drivecar_green", "drivecar_stall", "drivecar_park") else 330   # Ampel und Parklücke gehören ins Bild
+                xs += [x_b - 500, x_b - 40] if scene.get("_car_near") else [x_b - wide_b, x_b + wide_b]   # Reaktion des Fahrers: näher an Haube, Lenkrad und Gesicht (stage._driver_story)
                 cam["punch"] = None
-            elif extras.PROP_ALIASES.get(k_b, k_b) == "schoolcar_parked":
+            elif extras.PROP_ALIASES.get(k_b, k_b) == "drivecar_hose":
+                xs += [x_b - 380, x_b + 400]                            # Zapfsäule rechts, Zapfpistole links: beides im Bild
+                cam["punch"] = None
+            elif extras.PROP_ALIASES.get(k_b, k_b) in extras.PARKED_CARS:
                 xs += [x_b - 110, x_b + 170]
                 cam["punch"] = None
             elif extras.PROP_ALIASES.get(k_b, k_b) in ("foodtruck", "foodtruck_closed"):

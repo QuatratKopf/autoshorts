@@ -5901,11 +5901,13 @@ CAR_SEATS = (-236, -84)                # Fahrschüler (am Lenkrad, vorn) und Fah
 CAR_SILL = 300                         # Unterkante der Scheibe über dem Boden
 
 
-def _schoolcar(d, x, t, brake=False):
+def _schoolcar(d, x, t, brake=False, body=None, still=False, fog=False):
     from ..overlays import font
     G = GROUND
     col, dark, shine = (246, 246, 250), (204, 208, 222), (255, 255, 255)
-    b = 0 if brake else math.sin(t * 7) * 3
+    if body:                                                                     # Privatwagen (stage._driver_story): eigene Farbe, kein Dachschild, kein Zierband
+        col, dark, shine = body, tuple(int(c * 0.8) for c in body), tuple(min(255, int(c * 1.25) + 30) for c in body)
+    b = 0 if (brake or still) else math.sin(t * 7) * 3
     nod = 10 * math.exp(-t * 1.6) * abs(math.cos(t * 9)) + 6 if brake else 0     # nickt beim Bremsen vorn ein
     raw = ImageDraw.Draw(d._image) if hasattr(d, "_image") else d                # ohne Alpha-Mischung: die Scheiben werden wirklich durchsichtig
     if brake:                                                                    # Bremsspuren hinter den Rädern
@@ -5917,11 +5919,12 @@ def _schoolcar(d, x, t, brake=False):
     d.polygon([(x - 480, G - 250 + b + nod), (x - 350, G - 330 + b), (x + 340, G - 330 + b), (x + 482, G - 262 + b), (x + 482, G - 80 + b), (x - 480, G - 80 + b + nod)],
               fill=col, outline=INK, width=O)                                                                           # Karosserie
     d.rounded_rectangle((x - 474, G - 128 + b + nod * 0.6, x + 476, G - 84 + b), 16, fill=dark)                        # Schattenkante
-    d.rectangle((x - 474, G - 216 + b + nod * 0.6, x + 476, G - 190 + b), fill=(60, 132, 214))                          # blaues Zierband (kein Logo)
+    if not body:
+        d.rectangle((x - 474, G - 216 + b + nod * 0.6, x + 476, G - 190 + b), fill=(60, 132, 214))                      # blaues Zierband (kein Logo)
     d.rounded_rectangle((x - 300, G - 322 + b, x + 80, G - 306 + b), 8, fill=shine)
     for x0, x1 in ((x - 318, x + 2), (x + 34, x + 300)):                                                                # Scheiben: Rahmen, dann durchsichtiges Glas
         d.rounded_rectangle((x0 - 6, G - 532 + b, x1 + 6, G - CAR_SILL + 6 + b), 34, fill=INK)
-        raw.rounded_rectangle((x0, G - 526 + b, x1, G - CAR_SILL + b), 28, fill=(176, 222, 250, 64 if x0 < x else 236))    # hinten sitzt niemand: die Scheibe spiegelt
+        raw.rounded_rectangle((x0, G - 526 + b, x1, G - CAR_SILL + b), 28, fill=(232, 238, 242, 205) if fog else (176, 222, 250, 64 if x0 < x else 236))    # hinten sitzt niemand: die Scheibe spiegelt; beschlagen: milchig
         raw.polygon([(x0 + 36, G - 520 + b), (x0 + 84, G - 520 + b), (x0 + 40, G - CAR_SILL - 8 + b), (x0 + 12, G - CAR_SILL - 8 + b)], fill=(236, 246, 255, 96))
     d.arc((x - 322, G - 430 + b, x - 262, G - 300 + b), 270, 90, fill=(40, 42, 52), width=14)                           # Lenkrad (von der Seite)
     d.line((x + 18, G - 330 + b, x + 18, G - 96 + b), fill=INK, width=5)                                                # Türfugen, Griffe
@@ -5938,11 +5941,12 @@ def _schoolcar(d, x, t, brake=False):
     _o(d, (x + 446, G - 250 + b, x + 486, G - 196 + b), (255, 70, 60) if lit else (200, 60, 56), 5)                     # Rücklicht
     d.rounded_rectangle((x - 496, G - 124 + b + nod, x - 456, G - 96 + b + nod), 8, fill=(90, 92, 100))                # Stoßstangen
     d.rounded_rectangle((x + 458, G - 124 + b, x + 498, G - 96 + b), 8, fill=(90, 92, 100))
-    f_ = font(40, "ExtraBold")                                                                                          # Dachschild
-    tw = d.textlength("FAHRSCHULE", font=f_)
-    _r(d, (x - tw / 2 - 26, G - 640 + b, x + tw / 2 + 26, G - 566 + b), (255, 255, 255), 14)
-    d.rectangle((x - 60, G - 566 + b, x + 60, G - 556 + b), fill=(90, 92, 100))
-    d.text((x - tw / 2, G - 632 + b), "FAHRSCHULE", font=f_, fill=(40, 92, 190))
+    if not body:
+        f_ = font(40, "ExtraBold")                                                                                      # Dachschild
+        tw = d.textlength("FAHRSCHULE", font=f_)
+        _r(d, (x - tw / 2 - 26, G - 640 + b, x + tw / 2 + 26, G - 566 + b), (255, 255, 255), 14)
+        d.rectangle((x - 60, G - 566 + b, x + 60, G - 556 + b), fill=(90, 92, 100))
+        d.text((x - tw / 2, G - 632 + b), "FAHRSCHULE", font=f_, fill=(40, 92, 190))
     if brake and t < 1.2:                                                                                               # Ruck nach vorn: Strichbündel vor dem Wagen
         for j in range(3):
             d.line((x - 520 - j * 8, G - 400 + j * 90, x - 580 - j * 8, G - 420 + j * 100), fill=(255, 255, 255, 220), width=9)
@@ -5996,6 +6000,144 @@ def p_schoolcar_parked(d, x, t, s=1.0):
 
 
 PROPS["schoolcar_parked"] = p_schoolcar_parked
+
+
+# ------------------------------------------------------------------ Privatwagen mit Fahrer (Prüfung 8.12.2026, Video 322 „Autofahrer-Momente, die jeder hasst“)
+# 67 Sekunden lang stand die Figur NEBEN einem kleinen roten Auto: „schüttelst an der roten Ampel den Kopf zur Musik“ an der Tankstelle ohne Ampel, „starrst auf
+# den Tacho“ = ein Tacho auf einem Ständer am Gehweg, „seitliches Einparken“ auf einer Parkwiese, „würgst den Motor ab“ mit Handy in der Hand, „die Scheiben
+# beschlagen“ = eine Glasscheibe vor braunem Grund. Jetzt gibt es den Wagen des Fahrschul-Umbaus als Privatwagen (rot, ohne Dachschild): stage._driver_story setzt
+# die Figur ans Lenkrad (CAR_SEATS[0], Kopf und Schultern hinter der Scheibe). Varianten: `drivecar_red` (rote Ampel vor dem Wagen), `drivecar_green` (grüne Ampel),
+# `drivecar_stall` (abgewürgt: Ruck, Qualm unter der Haube, grüne Ampel), `drivecar_park` (Parklücke: P-Schild, Stoßstangen der Nachbarn, Bordstein),
+# `drivecar_fog` (beschlagene Scheiben), `drivecar_brake`. `drivecar_parked`: leer und in echter Größe neben der stehenden Figur; `drivecar_hose`: an der
+# Zapfsäule, der Schlauch liegt quer über dem Dach. `tankanzeige`: Tankanzeige mit dem kleinen Pfeil, der die Seite des Tankdeckels zeigt.
+DRIVE_BODY = (226, 62, 54)
+SEATCARS = ("schoolcar", "schoolcar_brake", "drivecar", "drivecar_brake", "drivecar_red", "drivecar_green", "drivecar_stall", "drivecar_park", "drivecar_fog")
+PARKED_CARS = ("schoolcar_parked", "drivecar_parked", "drivecar_hose")
+
+
+def _signal(d, x, col_on):
+    """Ampel vor dem Wagen: Mast und Kopf ragen über die Motorhaube (steht, schaltet nicht um)."""
+    G = GROUND
+    _r(d, (x - 9, G - 470, x + 9, G), (70, 70, 78), 2, 5)
+    _r(d, (x - 46, G - 720, x + 46, G - 462), (50, 50, 58), 14)
+    for i, col in enumerate(((236, 66, 56), (250, 200, 60), (80, 206, 110))):
+        on = i == col_on
+        if on:
+            d.ellipse((x - 44, G - 708 + i * 80, x + 44, G - 620 + i * 80), fill=col + (90,))
+        _o(d, (x - 28, G - 692 + i * 80, x + 28, G - 636 + i * 80), col if on else (86, 86, 92), 4)
+
+
+def _drivecar(d, x, t, mode=""):
+    G = GROUND
+    if mode in ("red", "green", "stall"):
+        _signal(d, x - 470, 0 if mode == "red" else 2)
+    if mode == "park":                                                          # Parklücke: Bordstein, P-Schild, die Stoßstangen der Nachbarn links und rechts
+        d.rectangle((0, G - 8, 1080, G + 14), fill=(196, 198, 206), outline=INK, width=4)
+        _r(d, (x + 396, G - 640, x + 412, G), (120, 124, 134), 2, 4)
+        _r(d, (x + 348, G - 760, x + 460, G - 640), (44, 108, 214), 14)
+        from ..overlays import font
+        f_ = font(92, "ExtraBold")
+        d.text((x + 404 - d.textlength("P", font=f_) / 2, G - 754), "P", font=f_, fill=(255, 255, 255))
+        for sx, sg in ((x - 560, -1), (x + 560, 1)):
+            d.rounded_rectangle((sx - 60, G - 330, sx + 60, G - 70), 40, fill=(70, 120, 190) if sg < 0 else (240, 190, 60), outline=INK, width=O)
+            d.rounded_rectangle((sx - 66, G - 124, sx + 66, G - 92), 8, fill=(90, 92, 100))
+            _o(d, (sx - sg * 52 - 22, G - 236, sx - sg * 52 + 22, G - 192), (255, 236, 150) if sg > 0 else (200, 60, 56), 5)
+    _schoolcar(d, x, t, brake=mode == "brake", body=DRIVE_BODY, still=mode in ("red", "green", "stall", "park", "fog"), fog=mode == "fog")
+    if mode == "stall":                                                         # abgewürgt: Qualmwölkchen steigen aus der Haube, der Wagen hat einen Satz gemacht
+        for j in range(4):
+            ph = (t * 0.55 + j * 0.25) % 1
+            r_ = 26 + ph * 44
+            cx, cy = x - 372 + math.sin(t * 2 + j * 1.7) * 14 + ph * 70, G - 340 - ph * 230
+            d.ellipse((cx - r_, cy - r_, cx + r_, cy + r_), fill=(120, 122, 132, int(210 * (1 - ph))))
+        if t < 0.9:
+            for j in range(3):
+                d.line((x + 520 + j * 10, G - 380 + j * 90, x + 584 + j * 10, G - 392 + j * 96), fill=(255, 255, 255, 220), width=9)
+    if mode == "park":                                                          # zu schräg: Ausrufe-Striche an Front und Heck
+        k = abs(math.sin(t * 5))
+        for sx, sg in ((x - 500, -1), (x + 500, 1)):
+            for j in (-1, 0, 1):
+                d.line((sx, G - 190 + j * 46, sx + sg * (18 + 14 * k), G - 196 + j * 62), fill=(250, 210, 60), width=8)
+
+
+for _m in ("", "brake", "red", "green", "stall", "park", "fog"):
+    PROPS["drivecar" + ("_" + _m if _m else "")] = (lambda d, x, t, s=1.0, _m=_m: _drivecar(d, x, t, _m))
+FRONT = FRONT + tuple(k_ for k_ in SEATCARS if k_.startswith("drivecar"))
+
+
+def _drive_sprite():
+    if "drive_parked" not in _held_sprites:
+        tmp = Image.new("RGBA", (1240, GROUND + 60), (0, 0, 0, 0))
+        _schoolcar(ImageDraw.Draw(tmp, "RGBA"), 620, 0, body=DRIVE_BODY, still=True)
+        box = tmp.getbbox()
+        cut = tmp.crop(box)
+        f = 0.6
+        _held_sprites["drive_parked"] = (cut.resize((int(cut.width * f), int(cut.height * f)), Image.LANCZOS), int((620 - box[0]) * f), int((GROUND - box[1]) * f))
+    return _held_sprites["drive_parked"]
+
+
+def p_drivecar_parked(d, x, t, s=1.0):
+    """Der Privatwagen leer und in echter Größe neben der stehenden Figur (parkt)."""
+    img = getattr(d, "_image", None)
+    if img is None:
+        return
+    spr, ax, ay = _drive_sprite()
+    x0, y0 = int(x - ax), int(GROUND - ay)
+    if img.mode == "RGBA":
+        img.alpha_composite(spr, (max(0, x0), max(0, y0)), (max(0, -x0), max(0, -y0)))
+    else:
+        img.paste(spr, (x0, y0), spr)
+
+
+def p_drivecar_hose(d, x, t, s=1.0):
+    """An der Zapfsäule, Tankdeckel auf der falschen Seite: Die Säule steht rechts, der Schlauch liegt quer über dem Dach und endet links in der Zapfpistole."""
+    G = GROUND
+    px = x + 356                                                                # Zapfsäule (ohne Marke)
+    _r(d, (px - 70, G - 420, px + 70, G), (236, 238, 244), 16)
+    _r(d, (px - 52, G - 396, px + 52, G - 300), (40, 46, 60), 10)
+    d.rectangle((px - 40, G - 380, px + 40, G - 350), fill=(120, 230, 150))
+    d.rectangle((px - 70, G - 270, px + 70, G - 240), fill=(226, 62, 54))
+    _r(d, (px - 84, G - 20, px + 84, G + 6), (120, 124, 134), 6, 5)
+    p_drivecar_parked(d, x, t)
+    sw = math.sin(t * 6) * 6                                                    # der Schlauch spannt und wippt
+    pts = [(px - 60, G - 250), (px - 110, G - 330), (x + 150, G - 392 + sw), (x - 60, G - 400 + sw), (x - 230, G - 372 + sw), (x - 318, G - 300), (x - 344, G - 236)]
+    d.line(pts, fill=INK, width=22, joint="curve")
+    d.line(pts, fill=(52, 54, 62), width=12, joint="curve")
+    nx, ny = pts[-1]
+    d.polygon([(nx - 26, ny - 14), (nx + 22, ny - 22), (nx + 26, ny + 22), (nx - 4, ny + 26), (nx - 16, ny + 78), (nx - 40, ny + 74), (nx - 30, ny + 16)], fill=(236, 190, 60), outline=INK)
+    for j in range(3):                                                          # zu kurz: Zug-Striche an der Pistole
+        d.line((nx - 60 - j * 6, ny - 30 + j * 30, nx - 96 - j * 6, ny - 40 + j * 34), fill=(255, 255, 255, 220), width=8)
+
+
+def p_tankanzeige(d, x, t, s=1.0):
+    """Tankanzeige im Armaturenbrett: Zapfsäulen-Symbol und daneben der kleine Pfeil zur Seite des Tankdeckels (blinkt auf)."""
+    G = GROUND
+    cx, cy, R = x, G - 330, 300
+    d.ellipse((cx - R - 22, cy - R - 22, cx + R + 22, cy + R + 22), fill=(26, 28, 36), outline=INK, width=O)
+    d.ellipse((cx - R, cy - R, cx + R, cy + R), fill=(44, 48, 60))
+    from ..overlays import font
+    for i in range(5):                                                          # Skala von leer (E) bis voll (F)
+        a_ = math.radians(150 - i * 30)
+        d.line((cx + math.cos(a_) * (R - 86), cy + 10 - math.sin(a_) * (R - 86), cx + math.cos(a_) * (R - 34), cy + 10 - math.sin(a_) * (R - 34)), fill=(236, 238, 244), width=12 if i in (0, 2, 4) else 7)
+    f_ = font(58, "ExtraBold")
+    d.text((cx - 196, cy - 60), "E", font=f_, fill=(240, 80, 70))
+    d.text((cx + 160, cy - 60), "F", font=f_, fill=(236, 238, 244))
+    na = math.radians(150 - 34 * (0.5 + 0.5 * math.sin(t * 1.3)))               # Zeiger knapp über leer
+    d.line((cx, cy + 10, cx + math.cos(na) * 210, cy + 10 - math.sin(na) * 210), fill=(250, 120, 50), width=14)
+    d.ellipse((cx - 22, cy - 12, cx + 22, cy + 32), fill=(236, 238, 244), outline=INK, width=5)
+    gx, gy = cx - 40, cy + 150                                                  # Zapfsäulen-Symbol
+    d.rounded_rectangle((gx - 44, gy - 62, gx + 30, gy + 62), 10, fill=(236, 238, 244))
+    d.rectangle((gx - 30, gy - 46, gx + 16, gy - 10), fill=(44, 48, 60))
+    d.line((gx + 30, gy - 30, gx + 56, gy - 10, gx + 56, gy + 40), fill=(236, 238, 244), width=10)
+    on = (t * 2.2) % 1 < 0.62                                                   # der Pfeil blinkt: dorthin zeigt der Tankdeckel
+    ax_ = gx + 96 + (10 if on else 0)
+    if on:
+        d.ellipse((ax_ - 20, gy - 66, ax_ + 96, gy + 50), fill=(250, 210, 60, 70))
+    d.polygon([(ax_ + 4, gy - 44), (ax_ + 70, gy - 8), (ax_ + 4, gy + 28)], fill=(250, 210, 60) if on else (150, 132, 60), outline=INK)
+
+
+PROPS.update({"drivecar_parked": p_drivecar_parked, "drivecar_hose": p_drivecar_hose, "tankanzeige": p_tankanzeige})
+PROP_ALIASES.update({"tankuhr": "tankanzeige", "tankpfeil": "tankanzeige", "fuel gauge": "tankanzeige", "fuelgauge": "tankanzeige"})
+SIZES["tankanzeige"] = (1.1, 1255)
 
 
 # ------------------------------------------------------------------ Prüfung 2.12.2026, Video 273 „Countdown im Keller“

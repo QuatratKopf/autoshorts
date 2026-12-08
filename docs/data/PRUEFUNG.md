@@ -113,6 +113,15 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    `substation` (Umspannwerk), Dinge `geldautomat` und `seekabel` gibt es seitdem; auf der Karte erlöschen die Lichter bei „fällt aus“ (`_map_out`).
    Breite Dinge am Bildrand (Automat) im Plan mit `pos` zur Mitte rücken, Himmelsdinge (Satellit) mit `shot: event` zeigen – sonst schneidet die Halbnahe sie ab.
 
+   Autofahrer-Videos (8.12.2026, Videos 322 → 323): Die Figur stand 67 Sekunden NEBEN einem kleinen roten Auto – rote Ampel an der Tankstelle, Einparken auf
+   einer Wiese („parkplatz“ wurde zum Park), Tacho auf einem Ständer am Gehweg, Lenkrad in der Hand. Seitdem setzt `stage._driver_story` die Hauptfigur ans
+   Lenkrad des Privatwagens (`drivecar`, Varianten `_red`, `_green`, `_stall`, `_park`, `_fog`, `_brake`), sobald Thema oder erster Satz vom Autofahren handeln
+   und der Satz ein Fahr-Wort nennt (`DRIVER_IN_RE`: Ampel, einparken, würgt, hupt, Scheiben, fährst, rollst …); bei Tankstellen-Wörtern steht sie neben dem
+   geparkten Wagen (`drivecar_parked`, mit „Schlauch … Dach“ `drivecar_hose`). Im eigenen Drehbuch deshalb in JEDEN Fahr-Satz ein Auslöse-Wort schreiben und
+   prüfen: Sitzt die Figur im Wagen (`_incar`)? Stimmt die Variante? Das Wort „Auto“ in einer Großaufnahme stellt ein Spielzeugauto daneben, „Fahrlehrer“ löst
+   das Berufe-Duell aus. Jede zweite Einstellung im Wagen rückt von selbst näher (`_car_near`). Zählwörter über der angekündigten Zahl („fünfter Versuch“ bei
+   vier Momenten) meldet `writer.list_trouble` als Strichliste – umformulieren.
+
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt
 durch keine hindurch; nichts ragt in die Überschrift; kein leeres Bild am Schluss (Video endet kurz nachdem die Kugel weg ist, oben steht die

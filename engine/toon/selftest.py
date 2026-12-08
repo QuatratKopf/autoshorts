@@ -1814,6 +1814,46 @@ def main():
         T = ["Das Internet fällt aus."] + [f"Satz {n_} ist hier." for n_ in range(8)]
         assert len(w320.polish({"title": "t", "description": "d", "scenes": [{"text": t_} for t_ in T + ["Stell dir vor, eine globale Cyberattacke legt das Internet lahm."]]}, "x")["scenes"]) == 9, "der Einstieg steht nicht noch einmal am Schluss"
         assert len(w320.polish({"title": "t", "description": "d", "scenes": [{"text": t_} for t_ in T + ["Wie lange würdest du durchhalten?"]]}, "x")["scenes"]) == 10
+    def _fahrer322():                                            # Video 322 „Autofahrer-Momente, die jeder hasst“: Figur stand 67 s neben dem Auto, rote Ampel an der Tankstelle, Einparken auf der Wiese
+        A = lambda act="talk", **kw: {"id": "du", "action": act, "emotion": "", "emote": "", "pos": "center", "speaks": True, **kw}           # noqa: E731
+        B = lambda text, place, **kw: {"text": text, "place": place, "time": "day", "mood": "tense", "actors": [A()], "props": [{"type": "car"}], **kw}   # noqa: E731
+        V = [B("Vier peinliche Autofahrer-Momente, die absolut jeder fürchtet.", "auto_innen", actors=[A("shocked", hold="lenkrad")]),
+             B("Moment Nummer eins: Du fährst an die Tankstelle.", "tankstelle"),
+             B("Statt umzuparken ziehst du den Schlauch über das Dach wie ein Irrer.", "gasstation", mood="panic"),
+             B("Nummer zwei: Du schüttelst an der roten Ampel beherzt deinen Kopf zur Musik.", "gasstation", actors=[A("shake", hold="lenkrad")]),
+             B("Drittens: Das gefürchtete seitliche Einparken in eine extrem enge Lücke.", "parkplatz"),
+             B("Falsch: Die Ampel wird grün und du würgst den Motor ab.", "street", actors=[A("freeze", hold="phone")]),
+             B("Die Scheiben beschlagen sofort und du gerätst komplett ins Schwitzen.", "street", props=[{"type": "car"}, {"type": "lib_glasscheibe"}]),
+             B("Am Ende gehst du lieber zu Fuß nach Hause.", "street", actors=[A("walk")])]
+        stage.direct(V, [(k * 4.0, k * 4.0 + 4.0) for k in range(len(V))], "Vier peinliche Autofahrer-Momente, die jeder fürchtet Autofahrer-Momente, die jeder hasst", "comedy")
+        pk = lambda n_: [extras.PROP_ALIASES.get(str(q.get("type") if isinstance(q, dict) else q), str(q.get("type") if isinstance(q, dict) else q)) for q in V[n_].get("props") or []]   # noqa: E731
+        rp = lambda n_: places.resolve(stage.backdrop(V[n_]))    # noqa: E731
+        me = lambda n_: next(a for a in V[n_]["actors"] if a.get("id") == "du")   # noqa: E731
+        assert rp(1) == "gasstation" and pk(1) == ["drivecar_parked"] and me(1).get("_incar") is None, ("an der Tankstelle steht die Figur neben dem geparkten Wagen", V[1])
+        assert rp(2) == "gasstation" and pk(2) == ["drivecar_hose"] and V[2].get("mood") != "panic", ("Schlauch quer über dem Dach, keine Massenpanik", V[2])
+        for n_, want in ((3, "drivecar_red"), (4, "drivecar_park"), (5, "drivecar_stall"), (6, "drivecar_fog")):
+            assert rp(n_) == "street" and pk(n_) == [want], (f"Satz {n_}: {want} auf der Straße", V[n_].get("place"), pk(n_))
+            assert me(n_).get("_incar") == extras.CAR_SEATS[0] and not me(n_).get("hold") and len(V[n_]["actors"]) == 1, (f"Satz {n_}: die Figur sitzt am Lenkrad, nichts in der Hand", V[n_]["actors"])
+            pr_ = stage._prepare(dict(V[n_]), {"du": {"shirt": "rot"}})[3]
+            assert abs(pr_[0]["x0"] - (560 + extras.CAR_SEATS[0])) < 4, "Fahrersitz"
+        assert not any(k_.startswith("drivecar") and k_ in extras.SEATCARS for k_ in pk(7)) and me(7).get("_incar") is None, ("„zu Fuß“: nicht im Wagen", V[7])
+        for n_ in range(len(V)):
+            for tt_ in (0.4, 2.2):
+                assert frame(dict(V[n_]), {"du": {"shirt": "rot"}}, tt_).size == (stage.W, stage.H)
+        from PIL import Image
+        for k_ in extras.SEATCARS + extras.PARKED_CARS + ("tankanzeige",):
+            im_ = Image.new("RGBA", (stage.W, stage.H), (0, 0, 0, 0))
+            extras.draw_prop(im_, k_, 560, 1.0)
+            assert im_.getbbox(), f"{k_} wird gezeichnet"
+        car_ = Image.new("RGBA", (stage.W, stage.H), (0, 0, 0, 0))
+        extras.draw_prop(car_, "drivecar", 560, 1.0)
+        assert car_.getpixel((560 + extras.CAR_SEATS[0], places.GROUND - 400))[3] < 120, "Scheibe des Privatwagens ist durchsichtig"
+        fog_ = Image.new("RGBA", (stage.W, stage.H), (0, 0, 0, 0))
+        extras.draw_prop(fog_, "drivecar_fog", 560, 1.0)
+        assert fog_.getpixel((560 + extras.CAR_SEATS[0], places.GROUND - 400))[3] > 180, "beschlagene Scheibe ist milchig"
+        assert not stage.driver_story([{"text": "Fahrlehrer Ben gegen Pilot Max."}], "Fahrlehrer gegen Pilot"), "Berufe-Duell bleibt bei _job_story"
+        assert not stage.driver_story([{"text": "Das Navi im Auto sagt, dass du zu Fuß gehen kannst."}], "Dein Smart Home streikt"), "ein Auto im Satz macht noch kein Autofahrer-Video"
+    check("Prüfung 8.12. (Video 322): Autofahrer – Figur am Lenkrad im Wagen, Ampel, Parklücke, abgewürgt, Schlauch über dem Dach", _fahrer322)
     check("Prüfung 8.12. (Video 320): Internet-Ausfall – Weltkarte bleibt, Geldautomat, Flughafen, GPS auf der Erde, Seekabel, Kurve fällt", _internet320)
     check("Prüfung 3.12. (Video 287): Mensch im Gletscher – Figur im Eisblock, Stiefel im Eis, Wanderer als Finder", _eis287)
     check("Prüfung 3.12. (Video 284): Duell mit zwei Figuren, Euro ohne Europakarte, kein Regen im Büro", _duell284)

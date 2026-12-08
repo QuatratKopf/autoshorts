@@ -275,6 +275,9 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
                   money, cans (Konserven), canister, candle, generator, tent, fire, streetlamp, trafficlight, rocket, sprout,
                   door, clock, pile (wachsender Haufen: Zucker, Salz, Schnee), sandpile, trash, faucet (Wasserhahn), glass, barrel,
                   solarpanel, cctv (Überwachungskamera am Mast)
+           Autofahren: Handelt das Video vom Autofahren (Autofahrer, Führerschein, Einparken), setzt die Regie die Figur bei Sätzen mit Ampel, Einparken,
+                  Motor abwürgen, Hupen, Lenkrad, Scheiben selbst ans Lenkrad eines Wagens – dort KEIN "hold": "lenkrad" und kein Handy; an der Tankstelle
+                  steht sie neben dem Wagen. tankanzeige (Tankanzeige mit dem Pfeil zur Tankdeckel-Seite, als "insert")
            Werkstatt/Technik: engine (V8-Motor), enginehoist (Motorkran hebt Motor – Ein-/Ausbau), enginestand (Motor auf Montageständer),
                   crane (Motorkran leer), tire, tires (Reifenstapel), radiator (Kühler), gearbox (Getriebe), piston (Kolben, bewegt sich),
                   foodtruck (Verkaufswagen mit offener Klappe und Markise), foodtruck_closed (derselbe, Klappe zu), burger, currywurst (Schale mit Currywurst und Pommes; beide auch in "hold" und als "insert"), toolbox (Werkzeugwagen), wrench, speedometer (Tacho, Zeiger steigt), scale (Waage, kippt), carlift (Hebebühne), oilcan, drill (Akku-Bohrmaschine, rattert), tattoomachine (Tätowiermaschine), nailfile (Nagelfeile), nailpolish (Nagellack-Fläschchen), scissors (Friseurschere), clippers (Haarschneidemaschine), razor (Rasiermesser mit Pinsel, Bartpflege), hairdryer (Föhn) – klein, am besten als "hold" in der Hand der Figur, vacuum (Staubsauger; vacuum_broken: Deckel aufgesprungen, Staubwolke), display (Handy-Display groß, flackert – für „das Display leuchtet/flackert“, am besten mit "shot": "insert"),

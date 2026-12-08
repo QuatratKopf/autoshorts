@@ -1780,3 +1780,23 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
 - Selbsttest: `_internet320`.
 - Noch offen: kein eigener Kartenleser an der Kasse; der Satellit hängt in der Halbnahen tief über den Häusern; für Notruf/Leitstelle gibt es kein eigenes Bild.
 
+## Prüfung 8.12.2026, 21-Uhr-Termin (Videos 322 → 323 „Autofahrer-Momente, die jeder hasst“, Kategorie `comedy`)
+Gefunden in 322: Die Figur stand in allen 19 Szenen neben einem kleinen roten Auto und saß nie darin. Der Ort `auto_innen` des Plans wurde zum Park (Figur mit Lenkrad in
+der Hand auf der Wiese), „an der roten Ampel“ spielte an der Tankstelle ohne Ampel, „starrst auf den Tacho“ zeigte einen Tacho auf einem Ständer am Gehweg, „seitliches
+Einparken“ eine Parkwiese (`parkplatz` → `park`), „würgst den Motor ab“ die Figur mit Handy, „die Scheiben beschlagen“ eine Glasscheibe vor braunem Grund. Das Drehbuch
+versprach „teuer“ und „Auto erpresst mich“ (Titelbild) und löste beides nicht ein; mehrere Sätze ohne Sinn („welches Desaster blockiert dich gleich?“).
+- `extras._schoolcar` nimmt jetzt Farbe (`body`), Stillstand (`still`) und beschlagene Scheiben (`fog`); `extras._drivecar` zeichnet daraus den Privatwagen (rot, ohne
+  Dachschild und Zierband) mit den Varianten `drivecar`, `drivecar_brake`, `drivecar_red`/`_green` (Ampel vor der Haube, `_signal`), `drivecar_stall` (Qualm aus der
+  Haube, grüne Ampel), `drivecar_park` (Bordstein, P-Schild, Stoßstangen der Nachbarn), `drivecar_fog`. `extras.SEATCARS` nennt alle Wagen, in denen Figuren hinter der
+  Scheibe sitzen (eigener Layer, Kamera), `extras.PARKED_CARS` die geparkten (`schoolcar_parked`, `drivecar_parked`, `drivecar_hose`).
+- `drivecar_hose`: Zapfsäule rechts, Schlauch quer über dem Dach, Zapfpistole links. `tankanzeige`: Tankanzeige mit blinkendem Pfeil zur Tankdeckel-Seite.
+- `stage._driver_story` (nach `_job_story`): greift, wenn `topic_head` oder der erste Satz zu `DRIVER_TOPIC_RE` passt und kein Berufe-Duell läuft. Sätze mit
+  `DRIVER_GAS_RE` → Tankstelle, Figur neben dem geparkten Wagen; Sätze mit `DRIVER_IN_RE` → Straße, Figur auf `CAR_SEATS[0]` am Lenkrad (`_incar`), nichts in der Hand,
+  keine Passanten; `DRIVER_OUT_RE` („zu Fuß“, „steigst aus“) nimmt den Satz aus. Zwei Sätze hintereinander im Wagen: der zweite bekommt `_car_near` (Kamera auf Haube,
+  Lenkrad, Gesicht).
+- `draw_landscape_motion`: Hinter einem großen Wagen (`SEATCARS`/`PARKED_CARS`) parken keine zwei weiteren Autos mehr am Straßenrand (auch beim Fahrschulwagen).
+- Drehbuch: eigenes Drehbuch als Plan (210 Wörter, 19 Szenen). Geprüft: Der kleine Pfeil neben dem Zapfsäulen-Symbol der Tankanzeige zeigt bei den meisten neueren
+  Autos die Seite des Tankdeckels (Autobild, Sixt, Mimikama) – im Text „fast immer“.
+- Selbsttest: `_fahrer322`.
+- Noch offen: kein zweiter Wagen im Bild (der Fahrer auf der Nachbarspur, die hupende Schlange); das Einparken zeigt den Wagen gerade, nicht schräg; Blick ins Wageninnere
+  (Armaturenbrett von innen) gibt es nicht.

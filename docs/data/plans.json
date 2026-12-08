@@ -1404,38 +1404,47 @@
  },
  "2026-12-08 21:00": {
   "category": "comedy",
-  "topic": "Vier peinliche Autofahrer-Momente, die jeder fürchtet – und warum mein eigenen Auto mich am Ende erpresst hat",
+  "topic": "Vier peinliche Autofahrer-Momente, die jeder fürchtet",
   "trend": null,
+  "provider": "Prüfung",
+  "remake": false,
+  "needs": [],
+  "title": "Vier Autofahrer-Momente, die jeder hasst",
   "script": {
-   "title": "Autofahrer-Momente, die jeder hasst",
-   "description": "Kennst du diese vier peinlichen Autofahrer-Momente?\nVon der Zapfsäule bis zur Park-Panik – und wie peinlich es werden kann.\nWelcher dieser Autofahrer-Momente ist dir am peinlichsten?",
+   "title": "Vier Autofahrer-Momente, die jeder hasst",
+   "description": "Kennst du diese vier peinlichen Momente am Steuer?\nTankdeckel auf der falschen Seite, Karaoke an der roten Ampel, Einparken vor Publikum – und der abgewürgte Motor.\nWelcher Moment ist dir am peinlichsten?",
    "hashtags": [
     "#shorts",
     "#autofahren",
     "#comedy",
     "#peinlich",
-    "#fahrprüfung",
+    "#tankstelle",
+    "#einparken",
     "#alltag",
-    "#lustig",
-    "#storytime"
+    "#lustig"
    ],
    "tags": [
-    "autofahrer-momente",
+    "autofahrer momente",
     "peinliche situationen",
-    "einparkpanik",
-    "fahrschule",
-    "auto-erpressung",
+    "einparken",
+    "tankdeckel",
+    "motor abgewürgt",
     "comedy deutsch",
-    "alltagskrise"
+    "alltag",
+    "autofahren"
    ],
    "thumbnail": {
-    "image": "Close-up of a terrified young man behind a car steering wheel inside a modern car, exaggerated sweating expression, dashboard glowing ominously in red, bold cartoon style, dynamic side angle, high contrast",
-    "text": "AUTO ERPRESST MICH"
+    "place": "street",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [],
+    "weather": "",
+    "image": "",
+    "text": "MOTOR ABGEWÜRGT"
    },
-   "wishes": [
-    "lenkrad",
-    "zapfsäule"
-   ],
+   "wishes": [],
    "toon": true,
    "cast": {
     "du": {
@@ -1445,230 +1454,229 @@
      "hair_color": "braun",
      "gender": "m",
      "skin": "hell"
-    },
-    "passant": {
-     "shirt": "türkis",
-     "hat": "cap",
-     "hair": "",
-     "hair_color": "schwarz",
-     "gender": "m",
-     "skin": "mittel"
     }
    },
    "scenes": [
     {
-     "see": "Der Hauptdarsteller sitzt verkrampft am Lenkrad und starrt panisch nach vorne.",
-     "text": "Vier peinliche Autofahrer-Momente, die absolut jeder fürchtet.",
+     "text": "Vier Momente am Steuer, die wirklich jeder Autofahrer kennt – und heimlich hasst.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "auto_innen",
-     "camera": "zoom_in",
+     "place": "street",
+     "camera": "still",
      "sfx": "whoosh",
-     "highlight": [
-      "peinliche Autofahrer-Momente"
-     ],
-     "status": "PANIK: LEVEL 1",
+     "highlight": [],
      "overlay": {
       "type": "card",
-      "text": "4 PEINLICHE MOMENTE"
+      "text": "4 MOMENTE AM STEUER"
      },
+     "see": "Vier Momente am Steuer, die wirklich jeder Autofahrer kennt – und heimlich hasst.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar",
+       "pos": 560
+      }
+     ],
      "actors": [
       {
        "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
+       "action": "talk",
+       "emotion": "worried",
        "emote": "!",
        "pos": "center",
        "speaks": true,
-       "hold": "lenkrad"
+       "hold": ""
       }
      ],
      "shot": "wide",
      "mood": "tense",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car",
-      "lenkrad"
-     ],
-     "image": "Vier peinliche Autofahrer-Momente, die absolut jeder fürchtet.",
      "who_desc": "",
-     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
-     "hud": ""
-    },
-    {
-     "see": "Das rote Auto steht falsch herum an der Zapfsäule, der Schlauch reicht nicht.",
-     "text": "Und der letzte Moment wird richtig peinlich und teuer.",
-     "who": [
-      "du"
-     ],
-     "place": "tankstelle",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Ersparnisse"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DER CLIFFHANGER"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car",
-      "zapfsäule"
-     ],
-     "image": "Und der letzte Moment wird richtig peinlich und teuer.",
-     "who_desc": "",
-     "place_desc": "brightly lit modern gas station with fuel pumps, asphalt ground, outdoor day",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Moment Nummer eins: Du fährst an die Tankstelle.",
+     "text": "Und beim letzten hupt garantiert die halbe Stadt.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "tankstelle",
-     "camera": "pan_left",
+     "place": "street",
+     "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "Nummer eins"
-     ],
+     "highlight": [],
      "overlay": null,
+     "see": "Und beim letzten hupt garantiert die halbe Stadt.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar",
+       "pos": 560
+      }
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer eins: Du rollst an die Tankstelle und merkst es sofort.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "gasstation",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": {
+      "type": "tag",
+      "text": "MOMENT 1"
+     },
+     "see": "Nummer eins: Du rollst an die Tankstelle und merkst es sofort.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar_parked",
+       "pos": 720
+      }
+     ],
      "actors": [
       {
        "id": "du",
        "action": "look_around",
        "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
+       "emote": "?",
+       "pos": "left",
+       "speaks": true,
+       "hold": ""
       }
      ],
      "shot": "wide",
      "mood": "calm",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car",
-      "zapfsäule"
-     ],
-     "image": "Moment Nummer eins: Du fährst an die Tankstelle.",
      "who_desc": "",
-     "place_desc": "brightly lit modern gas station with fuel pumps, asphalt ground, outdoor day",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Natürlich befindet sich der Tankdeckel auf der falschen Seite.",
+     "text": "Der Tankdeckel ist natürlich auf der anderen Seite.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "gasstation",
      "camera": "still",
      "sfx": "ding",
-     "highlight": [
-      "falschen Seite"
-     ],
+     "highlight": [],
      "overlay": {
       "type": "stamp",
       "text": "FALSCHE SEITE",
       "color": "red"
      },
+     "see": "Der Tankdeckel ist natürlich auf der anderen Seite.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar_parked",
+       "pos": 720
+      }
+     ],
      "actors": [
       {
        "id": "du",
        "action": "shocked",
-       "emotion": "angry",
+       "emotion": "shocked",
        "emote": "!",
-       "pos": "center",
-       "speaks": true
+       "pos": "left",
+       "speaks": true,
+       "hold": ""
       }
      ],
      "shot": "wide",
      "mood": "tense",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car",
-      "canister"
-     ],
-     "image": "Natürlich befindet sich der Tankdeckel auf der falschen Seite.",
      "who_desc": "",
      "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Statt umzuparken ziehst du den Schlauch über das Dach wie ein Irrer.",
+     "text": "Umparken? Niemals. Du ziehst den Schlauch einfach quer über das Dach.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "gasstation",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "wie ein Irrer"
-     ],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
      "overlay": null,
+     "see": "Umparken? Niemals. Du ziehst den Schlauch einfach quer über das Dach.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar_parked",
+       "pos": 720
+      }
+     ],
      "actors": [
       {
        "id": "du",
        "action": "shake",
-       "emotion": "scared",
+       "emotion": "angry",
        "emote": "sweat",
-       "pos": "center",
-       "speaks": true
+       "pos": "left",
+       "speaks": true,
+       "hold": ""
       }
      ],
      "shot": "wide",
-     "mood": "panic",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car",
-      "canister"
-     ],
-     "image": "Statt umzuparken ziehst du den Schlauch über das Dach wie ein Irrer.",
+     "mood": "tense",
      "who_desc": "",
      "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Der Zapfhahn klemmt und alle Leute schauen dir schweigend zu.",
+     "text": "Natürlich ist er zu kurz, und die ganze Tankstelle schaut dir schweigend zu.",
+     "image": "",
      "who": [
-      "du",
-      "passant"
+      "du"
      ],
-     "place": "tankstelle",
+     "place": "gasstation",
      "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "dreihundert Leute"
+     "highlight": [],
+     "overlay": null,
+     "see": "Natürlich ist er zu kurz, und die ganze Tankstelle schaut dir schweigend zu.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar_parked",
+       "pos": 720
+      }
      ],
-     "status": "ZUSCHAUER: 300",
-     "overlay": {
-      "type": "counter",
-      "label": "PEINLICHE ZUSCHAUER",
-      "value": 300,
-      "unit": "LEUTE",
-      "sub": "= ABSOLUTE SCHAM"
-     },
      "actors": [
       {
        "id": "du",
@@ -1676,83 +1684,105 @@
        "emotion": "scared",
        "emote": "sweat",
        "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "passant",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "right",
-       "speaks": false
+       "speaks": true,
+       "hold": ""
       }
      ],
      "shot": "wide",
      "mood": "tense",
-     "crowd": "watch",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car",
-      "zapfsäule"
-     ],
-     "image": "Der Zapfhahn klemmt und alle Leute schauen dir schweigend zu.",
-     "who_desc": "; ",
-     "place_desc": "brightly lit modern gas station with fuel pumps, asphalt ground, outdoor day",
-     "hud": ""
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": "",
+     "crowd": "watch"
     },
     {
-     "text": "Nummer zwei: Du schüttelst an der roten Ampel beherzt deinen Kopf zur Musik.",
-     "who": [
-      "du"
-     ],
-     "place": "auto_innen",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Nummer zwei"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "dance",
-       "emotion": "happy",
-       "emote": "music",
-       "pos": "center",
-       "speaks": true,
-       "hold": "lenkrad"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
+     "text": "Dabei zeigt fast immer ein kleiner Pfeil in der Tankanzeige, wo der Deckel sitzt.",
+     "image": "",
+     "who": [],
+     "place": "gasstation",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [],
+     "overlay": {
+      "type": "tag",
+      "text": "DER KLEINE PFEIL"
+     },
+     "see": "Dabei zeigt fast immer ein kleiner Pfeil in der Tankanzeige, wo der Deckel sitzt.",
      "time": "day",
      "weather": "",
      "props": [
-      "car",
-      "lenkrad"
+      "tankanzeige"
      ],
-     "image": "Nummer zwei: Du schüttelst an der roten Ampel beherzt deinen Kopf zur Musik.",
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
      "who_desc": "",
-     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Plötzlich merkst du, dass dein Nachbar auf der Fahrspur direkt zu dir rüberschaut.",
+     "text": "Nummer zwei: An der roten Ampel singst du lauthals dein Lieblingslied mit.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "auto_innen",
+     "place": "street",
      "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "rüberschaut"
-     ],
+     "sfx": "none",
+     "highlight": [],
      "overlay": {
       "type": "tag",
-      "text": "BLICKKONTAKT"
+      "text": "MOMENT 2"
      },
+     "see": "Nummer zwei: An der roten Ampel singst du lauthals dein Lieblingslied mit.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar",
+       "pos": 560
+      }
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "happy",
+       "emote": "music",
+       "pos": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dann merkst du: An der Ampel schaut dir der Fahrer nebenan direkt zu.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Dann merkst du: An der Ampel schaut dir der Fahrer nebenan direkt zu.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar",
+       "pos": 560
+      }
+     ],
      "actors": [
       {
        "id": "du",
@@ -1760,93 +1790,68 @@
        "emotion": "shocked",
        "emote": "!",
        "pos": "center",
-       "speaks": true
+       "speaks": true,
+       "hold": ""
       }
      ],
-     "shot": "close",
+     "shot": "wide",
      "mood": "tense",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car"
-     ],
-     "image": "Plötzlich merkst du, dass dein Nachbar auf der Fahrspur direkt zu dir rüberschaut.",
      "who_desc": "",
-     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Du versuchst es cool aussehen zu lassen und starrst angestrengt auf den Tacho.",
-     "who": [
-      "du"
-     ],
-     "place": "auto_innen",
+     "text": "Die Ampel bleibt rot. Dreißig sehr, sehr lange Sekunden.",
+     "image": "",
+     "who": [],
+     "place": "street",
      "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "cool aussehen"
-     ],
+     "highlight": [],
      "overlay": null,
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
+     "see": "Die Ampel bleibt rot. Dreißig sehr, sehr lange Sekunden.",
      "time": "day",
      "weather": "",
-     "props": [
-      "speedometer"
-     ],
-     "image": "Du versuchst es cool aussehen zu lassen und starrst angestrengt auf den Tacho.",
-     "who_desc": "",
-     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Blöd nur, dass dein Auto im absoluten Stillstand null Kilometer pro Stunde anzeigt.",
-     "who": [
-      "du"
-     ],
-     "place": "auto_innen",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "null Kilometer"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "0 KM/H"
-     },
+     "props": [],
      "actors": [],
      "shot": "graphic",
      "mood": "tense",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "speedometer"
-     ],
-     "image": "Blöd nur, dass dein Auto im absoluten Stillstand null Kilometer pro Stunde anzeigt.",
      "who_desc": "",
-     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "place_desc": "",
      "hud": "",
-     "status": ""
+     "status": "",
+     "graphic": {
+      "type": "number",
+      "value": "30",
+      "label": "SEKUNDEN ROT",
+      "sub": "UND ER SCHAUT IMMER NOCH",
+      "dark": true
+     }
     },
     {
-     "text": "Drittens: Das gefürchtete seitliche Einparken in eine extrem enge Lücke.",
+     "text": "Nummer drei: Rückwärts einparken – und natürlich schauen wieder alle zu.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "parkplatz",
-     "camera": "pan_right",
-     "sfx": "whoosh",
-     "highlight": [
-      "Drittens"
-     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
      "overlay": {
-      "type": "note",
-      "title": "MOMENT #3",
-      "text": "PARK-PANIK"
+      "type": "tag",
+      "text": "MOMENT 3"
      },
+     "see": "Nummer drei: Rückwärts einparken – und natürlich schauen wieder alle zu.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar",
+       "pos": 560
+      }
+     ],
      "actors": [
       {
        "id": "du",
@@ -1854,35 +1859,41 @@
        "emotion": "worried",
        "emote": "?",
        "pos": "center",
-       "speaks": true
+       "speaks": true,
+       "hold": ""
       }
      ],
      "shot": "wide",
      "mood": "tense",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car"
-     ],
-     "image": "Drittens: Das gefürchtete seitliche Einparken in eine extrem enge Lücke.",
      "who_desc": "",
-     "place_desc": "busy city parking lot with white marked lines, street background, outdoor day",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Du stehst schräg auf dem Bordstein und blockierst fünf Autos hinter dir.",
+     "text": "Erster Versuch: viel zu schräg. Zweiter Versuch: Bordstein.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "parkplatz",
-     "camera": "shake",
+     "place": "street",
+     "camera": "still",
      "sfx": "boom",
-     "highlight": [
-      "blockierst fünf Autos"
+     "highlight": [],
+     "overlay": {
+      "type": "stamp",
+      "text": "ZU SCHRÄG",
+      "color": "red"
+     },
+     "see": "Erster Versuch: viel zu schräg. Zweiter Versuch: Bordstein.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar",
+       "pos": 560
+      }
      ],
-     "status": "STAU: 5 AUTOS",
-     "overlay": null,
      "actors": [
       {
        "id": "du",
@@ -1890,184 +1901,154 @@
        "emotion": "scared",
        "emote": "!",
        "pos": "center",
-       "speaks": true
+       "speaks": true,
+       "hold": ""
       }
      ],
      "shot": "wide",
-     "mood": "panic",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car"
-     ],
-     "image": "Du stehst schräg auf dem Bordstein und blockierst fünf Autos hinter dir.",
-     "who_desc": "",
-     "place_desc": "busy city parking lot with white marked lines, street background, outdoor day",
-     "hud": ""
-    },
-    {
-     "text": "Du tust so als wolltest du dort nie parken – doch welches Desaster blockiert dich gleich?",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "einfach weiter"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "FLUCHTWORT",
-      "color": "orange"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "offright",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car"
-     ],
-     "image": "Du tust so als wolltest du dort nie parken – doch welches Desaster blockiert dich gleich?",
+     "mood": "tense",
      "who_desc": "",
      "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Du denkst, schlimmer geht es nicht mehr auf der Straße.",
+     "text": "Nach einer gefühlten Ewigkeit fährst du einfach weiter und parkst drei Straßen entfernt.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "auto_innen",
-     "camera": "zoom_in",
+     "place": "street",
+     "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "schlimmer geht es nicht"
-     ],
+     "highlight": [],
      "overlay": null,
+     "see": "Nach einer gefühlten Ewigkeit fährst du einfach weiter und parkst drei Straßen entfernt.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar",
+       "pos": 560
+      }
+     ],
      "actors": [
       {
        "id": "du",
-       "action": "think",
-       "emotion": "worried",
+       "action": "happy",
+       "emotion": "happy",
        "emote": "",
        "pos": "center",
-       "speaks": true
+       "speaks": true,
+       "hold": ""
       }
      ],
      "shot": "wide",
      "mood": "calm",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car"
-     ],
-     "image": "Du denkst, schlimmer geht es nicht mehr auf der Straße.",
      "who_desc": "",
-     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Falsch: Du würgst den Motor ab und schaffst es einfach nicht weiter.",
+     "text": "Nummer vier, der Klassiker: Die Ampel wird grün – und du würgst den Motor ab.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "auto_innen",
+     "place": "street",
      "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Motor ab"
-     ],
+     "sfx": "boom",
+     "highlight": [],
      "overlay": {
       "type": "card",
       "text": "MOTOR AUS"
      },
+     "see": "Nummer vier, der Klassiker: Die Ampel wird grün – und du würgst den Motor ab.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar",
+       "pos": 560
+      }
+     ],
      "actors": [
       {
        "id": "du",
-       "action": "freeze",
+       "action": "shocked",
        "emotion": "shocked",
        "emote": "!",
        "pos": "center",
-       "speaks": true
+       "speaks": true,
+       "hold": ""
       }
      ],
-     "shot": "close",
-     "mood": "scary",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car",
-      "display"
-     ],
-     "image": "Falsch: Du würgst den Motor ab und schaffst es einfach nicht weiter.",
+     "shot": "wide",
+     "mood": "tense",
      "who_desc": "",
-     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Auf dem Display leuchtet die Warnung und alle hupen dich an.",
+     "text": "Hinter dir hupt es sofort, und zwar von allen Seiten.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "auto_innen",
+     "place": "street",
      "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Fünfzig Euro"
-     ],
-     "overlay": {
-      "type": "phone",
-      "title": "PARK-FIASKO",
-      "items": [
-       "Warnung: Motor gesperrt!",
-       "Fünfzig Euro Trinkgeld zahlen?"
-      ]
-     },
-     "actors": [],
-     "shot": "insert",
-     "mood": "panic",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Hinter dir hupt es sofort, und zwar von allen Seiten.",
      "time": "day",
      "weather": "",
      "props": [
-      "display"
+      {
+       "type": "drivecar",
+       "pos": 560
+      }
      ],
-     "image": "Auf dem Display leuchtet die Warnung und alle hupen dich an.",
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
      "who_desc": "",
-     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Die Scheiben beschlagen sofort und du gerätst komplett ins Schwitzen.",
+     "text": "Vor lauter Stress beschlagen jetzt auch noch die Scheiben.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "auto_innen",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Heizung auf Maximum"
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Vor lauter Stress beschlagen jetzt auch noch die Scheiben.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar",
+       "pos": 560
+      }
      ],
-     "status": "TEMP: 45 GRAD",
-     "overlay": {
-      "type": "thermo",
-      "value": 45
-     },
      "actors": [
       {
        "id": "du",
@@ -2075,39 +2056,37 @@
        "emotion": "scared",
        "emote": "sweat",
        "pos": "center",
-       "speaks": true
+       "speaks": true,
+       "hold": ""
       }
      ],
      "shot": "wide",
-     "mood": "panic",
-     "time": "day",
-     "weather": "heat",
-     "props": [
-      "car"
-     ],
-     "image": "Die Scheiben beschlagen sofort und du gerätst komplett ins Schwitzen.",
+     "mood": "tense",
      "who_desc": "",
-     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
-     "hud": ""
+     "place_desc": "",
+     "hud": "",
+     "status": ""
     },
     {
-     "text": "Du musst aufgeben und ziehst peinlich berührt weiter.",
+     "text": "Beim dritten Versuch rollst du endlich los – mit knallrotem Kopf.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "auto_innen",
+     "place": "street",
      "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "überwies das Geld"
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Beim dritten Versuch rollst du endlich los – mit knallrotem Kopf.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar",
+       "pos": 560
+      }
      ],
-     "overlay": {
-      "type": "counter",
-      "label": "PEINLICH",
-      "value": 0,
-      "unit": "FEHLVERSUCH",
-      "sub": "PARKLÜCKE"
-     },
      "actors": [
       {
        "id": "du",
@@ -2116,69 +2095,95 @@
        "emote": "",
        "pos": "center",
        "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car",
-      "phone"
-     ],
-     "image": "Du musst aufgeben und ziehst peinlich berührt weiter.",
-     "who_desc": "",
-     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Man hofft einfach nur, dass einen niemand erkannt hat.",
-     "who": [
-      "du"
-     ],
-     "place": "auto_innen",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "weiter geht die Fahrt"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true,
-       "hold": "lenkrad"
+       "hold": ""
       }
      ],
      "shot": "wide",
      "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die gute Nachricht: Das ist wirklich jedem schon einmal passiert.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Die gute Nachricht: Das ist wirklich jedem schon einmal passiert.",
      "time": "day",
      "weather": "",
      "props": [
-      "car",
-      "lenkrad"
+      {
+       "type": "drivecar_parked",
+       "pos": 720
+      }
      ],
-     "image": "Man hofft einfach nur, dass einen niemand erkannt hat.",
+     "actors": [
+      {
+       "id": "du",
+       "action": "thumb",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
      "who_desc": "",
-     "place_desc": "inside a modern car, front seats, view of steering wheel, dashboard and rear mirror, high quality cartoon style",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Welcher Moment ist dir am peinlichsten? Schreib es in die Kommentare.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Welcher Moment ist dir am peinlichsten? Schreib es in die Kommentare.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      {
+       "type": "drivecar_parked",
+       "pos": 720
+      }
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
      "hud": "",
      "status": ""
     }
-   ],
-   "hud": "",
-   "countdown": null
+   ]
   },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Autofahrer-Momente, die jeder hasst",
-  "created": 1796743186.8272173
+  "created": 1796758001.8691106
  },
  "2026-12-09 13:00": {
   "category": "vergleich",
