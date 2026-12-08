@@ -1,0 +1,383 @@
+{
+ "title": "Vier Dinge, die dein Gehirn nachts erfindet",
+ "scenes": [
+  {
+   "text": "Vier unheimliche Dinge, die dein Gehirn im Dunkeln erfindet.",
+   "see": "Vier unheimliche Dinge, die dein Gehirn im Dunkeln erfindet.",
+   "place": "bedroom",
+   "time": "night",
+   "weather": "dark",
+   "props": [
+    {
+     "type": "schrank"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 250
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 800,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Dein Verstand schläft noch halb und beginnt sofort, eigene kleine Horrorfilme zu drehen.",
+   "see": "Dein Verstand schläft noch halb und dreht Horrorfilme.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Erstes Ding: Der Kleiderschrank verwandelt sich plötzlich in eine lauernde Gestalt.",
+   "see": "Der Kleiderschrank verwandelt sich plötzlich in eine lauernde Gestalt.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "schrank"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "NUMMER EINS"
+   }
+  },
+  {
+   "text": "Du denkst, das ist echter Horror? Falsch, dein Gehirn verwechselt Schatten nur mit Gefahren.",
+   "see": "Dein Gehirn verwechselt Schatten nur mit Gefahren.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Zweites Ding: Du hörst Schritte im Flur, obwohl du ganz alleine in der Wohnung bist.",
+   "see": "Du hörst Schritte im Flur, obwohl du ganz alleine bist.",
+   "place": "hallway",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "listen",
+     "emotion": "scared",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "tag",
+    "text": "DER FLUR"
+   }
+  },
+  {
+   "text": "Das Ohr filtert normale Geräusche und macht Tritte daraus. Warum aber genau diese?",
+   "see": "Das Ohr filtert normale Geräusche und macht Tritte daraus.",
+   "place": "hallway",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Drittes Ding: Ein plötzliches Gefühl, als würde dich jemand unsichtbares ganz genau beobachten.",
+   "see": "Ein plötzliches Gefühl, als würde dich jemand beobachten.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "center"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "NUMMER DREI"
+   }
+  },
+  {
+   "text": "Dein Puls rast hoch, weil der Überlebensmodus ohne Vorwarnung anspringt.",
+   "see": "Dein Puls rast hoch, weil der Überlebensmodus anspringt.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "pant",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Viertes Ding: Du versuchst dich zu bewegen, aber dein Körper gehorcht dir einfach nicht.",
+   "see": "Du versuchst dich zu bewegen, aber dein Körper gehorcht nicht.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "tag",
+    "text": "SCHLAFPARALYSE"
+   }
+  },
+  {
+   "text": "Das ist die sogenannte Schlafstarre, wenn der Traumzustand in die Realität hinübergleitet.",
+   "see": "Das ist die sogenannte Schlafstarre im Halbschlaf.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Dein Verstand erschafft diese Illusionen nur, um im Halbschlaf einen Sinn zu finden.",
+   "see": "Dein Verstand erschafft Illusionen, um einen Sinn zu finden.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "NUR EIN TRICK"
+   }
+  },
+  {
+   "text": "Sobald du das Licht einschaltest, verschwinden all die Monster sofort im hellen Schein.",
+   "see": "Sobald du das Licht einschaltest, verschwinden die Monster.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "glühbirne"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Es war zu jeder Sekunde nur dein eigenes Gehirn, das dich im Dunkeln austrickst.",
+   "see": "Es war nur dein eigenes Gehirn, das dich austrickst.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Du atmest einmal tief aus und merkst, dass im Zimmer absolut gar nichts ist.",
+   "see": "Du atmest tief aus und merkst, dass absolut nichts da ist.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "pant",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Bis du heute Nacht wieder plötzlich aufwachst und starrst direkt in die Finsternis.",
+   "see": "Bis du heute Nacht wieder aufwachst und in die Finsternis starrst.",
+   "place": "bedroom",
+   "time": "night",
+   "weather": "dark",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  }
+ ]
+}
