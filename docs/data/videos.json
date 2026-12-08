@@ -12995,7 +12995,7 @@
   "id": 321,
   "category": "whatif",
   "topic": "Was wäre, wenn das weltweite Internet für 24 Stunden komplett ausfällt?",
-  "status": "rendered",
+  "status": "published",
   "created": 1796745066.4477315,
   "title": "24 Stunden ohne Internet: Das passiert wirklich",
   "description": "Was passiert, wenn das Internet einen ganzen Tag lang weltweit ausfällt?\nKeine Kartenzahlung, kein Geldautomat, Chaos am Flughafen – aber Strom, Wasser und GPS laufen weiter.\nWie lange würdest du ohne Netz durchhalten?",
@@ -13030,6 +13030,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b1829d360cac958de17496a",
+  "yt_status": "Zernio: published",
+  "yt_id": "S8u5HAkrEzg",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b1829d360cac958de17496a",
+  "error": null
  }
 ]
