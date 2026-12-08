@@ -1,5 +1,5 @@
 {
- "updated": 1796725785.4448845,
+ "updated": 1796728317.213794,
  "enough": true,
  "counted": 78,
  "total": 80,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 10,
-   "avg_views": 1950,
+   "avg_views": 1952,
    "avg_likes": 41.2,
    "like_rate": 2.11,
-   "avg_score": 2585
+   "avg_score": 2588
   },
   {
    "slug": "liebe",
@@ -39,7 +39,7 @@
    "avg_views": 1648,
    "avg_likes": 45.2,
    "like_rate": 2.74,
-   "avg_score": 2356
+   "avg_score": 2357
   },
   {
    "slug": "whatif",
@@ -54,10 +54,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 6,
-   "avg_views": 1528,
+   "avg_views": 1529,
    "avg_likes": 31.8,
    "like_rate": 2.08,
-   "avg_score": 2015
+   "avg_score": 2016
   },
   {
    "slug": "storys",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 4,
-   "avg_views": 962,
+   "avg_views": 967,
    "avg_likes": 19.0,
-   "like_rate": 1.98,
-   "avg_score": 1254
+   "like_rate": 1.97,
+   "avg_score": 1259
   }
  ],
  "weights": {
@@ -125,9 +125,9 @@
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1950 Aufrufe, 2.11 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 962 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2135 zu 1567 Punkte).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1952 Aufrufe, 2.11 % Likes).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 967 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2136 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -159,11 +159,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 2255,
+   "views": 2261,
    "likes": 86,
    "comments": 1,
    "shares": 1,
-   "score": 3615
+   "score": 3621
   },
   {
    "id": 46,
