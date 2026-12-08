@@ -1,5 +1,5 @@
 {
- "updated": 1796748476.3432784,
+ "updated": 1796749956.6751916,
  "enough": true,
  "counted": 80,
  "total": 82,
@@ -36,7 +36,7 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 13,
-   "avg_views": 1651,
+   "avg_views": 1652,
    "avg_likes": 45.3,
    "like_rate": 2.74,
    "avg_score": 2361
@@ -45,7 +45,7 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 17,
-   "avg_views": 1650,
+   "avg_views": 1651,
    "avg_likes": 43.2,
    "like_rate": 2.62,
    "avg_score": 2304
@@ -57,7 +57,7 @@
    "avg_views": 1530,
    "avg_likes": 31.8,
    "like_rate": 2.08,
-   "avg_score": 2017
+   "avg_score": 2018
   },
   {
    "slug": "motivation",
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 8,
-   "avg_views": 1420,
-   "avg_likes": 35.5,
-   "like_rate": 2.5,
-   "avg_score": 1982
+   "avg_views": 1423,
+   "avg_likes": 35.8,
+   "like_rate": 2.51,
+   "avg_score": 1989
   },
   {
    "slug": "storys",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 4,
-   "avg_views": 967,
+   "avg_views": 968,
    "avg_likes": 19.0,
-   "like_rate": 1.97,
-   "avg_score": 1259
+   "like_rate": 1.96,
+   "avg_score": 1260
   }
  ],
  "weights": {
@@ -126,8 +126,8 @@
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1953 Aufrufe, 2.11 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 967 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2146 zu 1567 Punkte).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 968 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2147 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -141,8 +141,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "scheibe",
-  "klassikers"
+  "jede",
+  "eines"
  ],
  "top": [
   {
@@ -159,11 +159,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 2297,
+   "views": 2300,
    "likes": 87,
    "comments": 1,
    "shares": 1,
-   "score": 3672
+   "score": 3675
   },
   {
    "id": 46,
@@ -179,11 +179,11 @@
    "id": 77,
    "title": "Was wenn wir Tier-Gene kreuzen könnten?",
    "category": "whatif",
-   "views": 2281,
+   "views": 2282,
    "likes": 62,
    "comments": 0,
    "shares": 0,
-   "score": 3211
+   "score": 3212
   },
   {
    "id": 124,
