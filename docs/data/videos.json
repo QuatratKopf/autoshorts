@@ -12895,7 +12895,7 @@
   "id": 319,
   "category": "grusel",
   "topic": "Vier unheimliche Dinge, die dein Gehirn erfindet, wenn du im Dunkeln aufwachst",
-  "status": "rendered",
+  "status": "published",
   "created": 1796727762.3702426,
   "title": "Vier Dinge, die dein Gehirn nachts erfindet",
   "description": "Du wachst nachts auf und im Dunkeln steht jemand am Schrank?\nGestalt am Schrank, Schritte im Flur, Blicke aus der Ecke, Schlafstarre: Das alles erfindet dein Gehirn im Halbschlaf.\nWelches der vier Dinge hast du schon erlebt?",
@@ -12929,6 +12929,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b17e84540705dbb254fc229",
+  "yt_status": "Zernio: published",
+  "yt_id": "ODDBop0irFg",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b17e84540705dbb254fc229",
+  "error": null
  }
 ]
