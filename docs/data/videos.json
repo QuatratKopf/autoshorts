@@ -13046,7 +13046,7 @@
   "id": 322,
   "category": "comedy",
   "topic": "Vier peinliche Autofahrer-Momente, die jeder fürchtet – und warum mein eigenen Auto mich am Ende erpresst hat",
-  "status": "review",
+  "status": "discarded",
   "created": 1796753528.9866061,
   "title": "Autofahrer-Momente, die jeder hasst",
   "description": "Kennst du diese vier peinlichen Autofahrer-Momente?\nVon der Zapfsäule bis zur Park-Panik – und wie peinlich es werden kann.\nWelcher dieser Autofahrer-Momente ist dir am peinlichsten?",
@@ -13082,6 +13082,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-08 21:00",
-  "review_at": 1796753914.4857116
+  "review_at": 1796753914.4857116,
+  "error": "Bei der Prüfung verworfen: Fahrer steht nie im Auto, Ampel-Szene an der Tankstelle, Tacho auf der Straße, Einparken im Park, Schluss ohne Sinn"
  }
 ]
