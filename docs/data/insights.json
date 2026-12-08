@@ -1,8 +1,8 @@
 {
- "updated": 1796744878.9155478,
+ "updated": 1796746682.7096374,
  "enough": true,
- "counted": 79,
- "total": 81,
+ "counted": 80,
+ "total": 82,
  "needed": 6,
  "categories": [
   {
@@ -57,16 +57,25 @@
    "avg_views": 1530,
    "avg_likes": 31.8,
    "like_rate": 2.08,
-   "avg_score": 2017
+   "avg_score": 2018
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 6,
-   "avg_views": 1367,
-   "avg_likes": 41.8,
-   "like_rate": 3.06,
-   "avg_score": 2002
+   "avg_views": 1368,
+   "avg_likes": 42.0,
+   "like_rate": 3.07,
+   "avg_score": 2005
+  },
+  {
+   "slug": "tiere",
+   "name": "🐾 Tierwelt",
+   "n": 8,
+   "avg_views": 1422,
+   "avg_likes": 35.6,
+   "like_rate": 2.51,
+   "avg_score": 1986
   },
   {
    "slug": "storys",
@@ -76,15 +85,6 @@
    "avg_likes": 39.7,
    "like_rate": 2.92,
    "avg_score": 1952
-  },
-  {
-   "slug": "tiere",
-   "name": "🐾 Tierwelt",
-   "n": 7,
-   "avg_views": 1385,
-   "avg_likes": 34.9,
-   "like_rate": 2.52,
-   "avg_score": 1938
   },
   {
    "slug": "grusel",
@@ -108,16 +108,16 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 4,
-   "avg_views": 967,
+   "avg_views": 968,
    "avg_likes": 19.0,
-   "like_rate": 1.97,
-   "avg_score": 1259
+   "like_rate": 1.96,
+   "avg_score": 1260
   }
  ],
  "weights": {
   "fakten": 1.12,
   "grusel": 0.72,
-  "tiere": 0.92,
+  "tiere": 0.94,
   "whatif": 1.09,
   "comedy": 1.23,
   "vergleich": 0.96,
@@ -126,8 +126,8 @@
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1953 Aufrufe, 2.11 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 967 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2144 zu 1567 Punkte).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 968 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2147 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -141,8 +141,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "jede",
-  "eines"
+  "klassikers",
+  "jede"
  ],
  "top": [
   {
