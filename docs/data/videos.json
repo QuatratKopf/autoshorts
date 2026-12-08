@@ -13084,5 +13084,46 @@
   "slot": "2026-12-08 21:00",
   "review_at": 1796753914.4857116,
   "error": "Bei der Prüfung verworfen: Fahrer steht nie im Auto, Ampel-Szene an der Tankstelle, Tacho auf der Straße, Einparken im Park, Schluss ohne Sinn"
+ },
+ {
+  "id": 323,
+  "category": "comedy",
+  "topic": "Vier peinliche Autofahrer-Momente, die jeder fürchtet",
+  "status": "rendered",
+  "created": 1796758068.849886,
+  "title": "Vier Autofahrer-Momente, die jeder hasst",
+  "description": "Kennst du diese vier peinlichen Momente am Steuer?\nTankdeckel auf der falschen Seite, Karaoke an der roten Ampel, Einparken vor Publikum – und der abgewürgte Motor.\nWelcher Moment ist dir am peinlichsten?",
+  "hashtags": [
+   "#shorts",
+   "#autofahren",
+   "#comedy",
+   "#peinlich",
+   "#tankstelle",
+   "#einparken",
+   "#alltag",
+   "#lustig"
+  ],
+  "tags": [
+   "autofahrer momente",
+   "peinliche situationen",
+   "einparken",
+   "tankdeckel",
+   "motor abgewürgt",
+   "comedy deutsch",
+   "alltag",
+   "autofahren"
+  ],
+  "thumb_text": "MOTOR ABGEWÜRGT",
+  "missing": null,
+  "cover_ms": 78276,
+  "duration": 78.2,
+  "providers": {
+   "text": "Prüfung",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
