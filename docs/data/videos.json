@@ -13089,7 +13089,7 @@
   "id": 323,
   "category": "comedy",
   "topic": "Vier peinliche Autofahrer-Momente, die jeder fürchtet",
-  "status": "rendered",
+  "status": "published",
   "created": 1796758068.849886,
   "title": "Vier Autofahrer-Momente, die jeder hasst",
   "description": "Kennst du diese vier peinlichen Momente am Steuer?\nTankdeckel auf der falschen Seite, Karaoke an der roten Ampel, Einparken vor Publikum – und der abgewürgte Motor.\nWelcher Moment ist dir am peinlichsten?",
@@ -13124,6 +13124,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b185c45bbc9db3e06cbf859",
+  "yt_status": "Zernio: published",
+  "yt_id": "pcHNjR9MKL4",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b185c45bbc9db3e06cbf859",
+  "error": null
  }
 ]
