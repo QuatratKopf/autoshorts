@@ -12990,5 +12990,46 @@
   "slot": "2026-12-08 18:00",
   "review_at": 1796743023.6349196,
   "error": "Bei der Prüfung verworfen: Erstes Bild Straße statt Weltkarte, Geldstapel statt Geldautomat, falsche Angaben (Navis, Ampeln, 50 Mrd. Euro), Einstieg als Schlusssatz"
+ },
+ {
+  "id": 321,
+  "category": "whatif",
+  "topic": "Was wäre, wenn das weltweite Internet für 24 Stunden komplett ausfällt?",
+  "status": "rendered",
+  "created": 1796745066.4477315,
+  "title": "24 Stunden ohne Internet: Das passiert wirklich",
+  "description": "Was passiert, wenn das Internet einen ganzen Tag lang weltweit ausfällt?\nKeine Kartenzahlung, kein Geldautomat, Chaos am Flughafen – aber Strom, Wasser und GPS laufen weiter.\nWie lange würdest du ohne Netz durchhalten?",
+  "hashtags": [
+   "#shorts",
+   "#waswärewenn",
+   "#internet",
+   "#technik",
+   "#wissen",
+   "#offline",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "internet ausfall",
+   "was wäre wenn",
+   "welt ohne internet",
+   "offline",
+   "seekabel",
+   "technik",
+   "kartenzahlung",
+   "wissen shorts"
+  ],
+  "thumb_text": "24 STUNDEN OFFLINE",
+  "missing": null,
+  "cover_ms": 78197,
+  "duration": 78.1,
+  "providers": {
+   "text": "Prüfung",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
