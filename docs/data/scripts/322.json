@@ -1,0 +1,512 @@
+{
+ "title": "Autofahrer-Momente, die jeder hasst",
+ "scenes": [
+  {
+   "text": "Vier peinliche Autofahrer-Momente, die absolut jeder fürchtet.",
+   "see": "Der Hauptdarsteller sitzt verkrampft am Lenkrad und starrt panisch nach vorne.",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    },
+    {
+     "type": "lenkrad"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "lenkrad",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "4 PEINLICHE MOMENTE"
+   }
+  },
+  {
+   "text": "Und der letzte Moment wird richtig peinlich und teuer.",
+   "see": "Das rote Auto steht falsch herum an der Zapfsäule, der Schlauch reicht nicht.",
+   "place": "tankstelle",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "worried",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Moment Nummer eins: Du fährst an die Tankstelle.",
+   "place": "tankstelle",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Natürlich befindet sich der Tankdeckel auf der falschen Seite.",
+   "place": "gasstation",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    },
+    {
+     "type": "canister"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "stamp",
+    "text": "FALSCHE SEITE",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Statt umzuparken ziehst du den Schlauch über das Dach wie ein Irrer.",
+   "place": "gasstation",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    },
+    {
+     "type": "canister"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Der Zapfhahn klemmt und alle Leute schauen dir schweigend zu.",
+   "place": "tankstelle",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "passant",
+     "speaks": false,
+     "action": "point",
+     "emotion": "worried",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "watch"
+  },
+  {
+   "text": "Nummer zwei: Du schüttelst an der roten Ampel beherzt deinen Kopf zur Musik.",
+   "place": "gasstation",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "happy",
+     "emote": "music",
+     "kind": "",
+     "hold": "lenkrad",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "to": null
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Plötzlich merkst du, dass dein Nachbar auf der Fahrspur direkt zu dir rüberschaut.",
+   "place": "gasstation",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Du versuchst es cool aussehen zu lassen und starrst angestrengt auf den Tacho.",
+   "place": "gasstation",
+   "time": "day",
+   "props": [
+    {
+     "type": "speedometer"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm"
+  },
+  {
+   "text": "Blöd nur, dass dein Auto im absoluten Stillstand null Kilometer pro Stunde anzeigt.",
+   "place": "gasstation",
+   "time": "day",
+   "props": [
+    {
+     "type": "speedometer"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "0 KM/H"
+   }
+  },
+  {
+   "text": "Drittens: Das gefürchtete seitliche Einparken in eine extrem enge Lücke.",
+   "place": "parkplatz",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "note",
+    "title": "MOMENT #3",
+    "text": "PARK-PANIK"
+   }
+  },
+  {
+   "text": "Du stehst schräg auf dem Bordstein und blockierst fünf Autos hinter dir.",
+   "place": "parkplatz",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 5,
+    "unit": "AUTOS"
+   }
+  },
+  {
+   "text": "Du tust so als wolltest du dort nie parken – doch welches Desaster blockiert dich gleich?",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "offright"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du denkst, schlimmer geht es nicht mehr auf der Straße.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Falsch: Du würgst den Motor ab und schaffst es einfach nicht weiter.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "MOTOR AUS"
+   }
+  },
+  {
+   "text": "Auf dem Display leuchtet die Warnung und alle hupen dich an.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "speaks": true,
+     "hold": "phone"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "phone",
+    "title": "PARK-FIASKO",
+    "items": [
+     "Warnung: Motor gesperrt!",
+     "Fünfzig Euro Trinkgeld zahlen?"
+    ]
+   }
+  },
+  {
+   "text": "Die Scheiben beschlagen sofort und du gerätst komplett ins Schwitzen.",
+   "place": "street",
+   "time": "day",
+   "weather": "heat",
+   "props": [
+    {
+     "type": "car"
+    },
+    {
+     "type": "lib_glasscheibe"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shiver",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du musst aufgeben und ziehst peinlich berührt weiter.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    },
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sad",
+     "emotion": "sad",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Man hofft einfach nur, dass einen niemand erkannt hat.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    },
+    {
+     "type": "lenkrad"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "lenkrad",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}
