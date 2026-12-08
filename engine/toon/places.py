@@ -172,6 +172,8 @@ class P:
         """Fenster mit Rahmen, Fensterbank und Blick nach draußen; curtain = Farbe der Vorhänge (None = keine)."""
         x0, y0, x1, y1 = box
         self.windows.append(box)
+        WIN_SEEN.append(box)
+        del WIN_SEEN[:-8]
         if curtain:                                                           # Vorhangstange
             self.rect((x0 - 96, y0 - 64, x1 + 96, y0 - 46), (120, 84, 56), r=8, o=5)
         self.rect((x0 - 18, y0 - 18, x1 + 18, y1 + 18), (250, 250, 246), r=8)
@@ -3099,6 +3101,29 @@ def sky_mask(place, night=False, dark=False):
     """Maske des sichtbaren Himmels zum Hintergrund (None bei Innenräumen und Sonder-Orten)."""
     background(place, night, dark)
     return _masks.get("last")
+
+
+WIN_SEEN = []          # Fenster des zuletzt gezeichneten Zimmers (P.window) – für lit_background
+
+
+def lit_background(place):
+    """Zimmer bei Nacht mit eingeschaltetem Licht (stage `_lit`, Prüfung 8.12.2026, Video 318 „Sobald du das Licht einschaltest“): der Raum hell wie am Tag,
+    vor dem Fenster bleibt es Nacht. Nur für fertige Innenräume; sonst das gewöhnliche Nachtbild."""
+    key = resolve(place) if not isinstance(place, dict) else ""
+    if not key or key not in PLACES or key in OUTDOOR or key in OUTDOOR_SPECS:
+        return background(place, True)
+    ck = (key, "lit")
+    if ck not in _cache:
+        del WIN_SEEN[:]
+        day = PLACES[key](False).convert("RGB")
+        boxes = [tuple(int(v) for v in b) for b in WIN_SEEN]
+        nite = PLACES[key](True).convert("RGB")
+        lit = day.copy()
+        for b in boxes:
+            lit.paste(nite.crop(b), b[:2])
+        _cache[ck] = lit
+    _masks["last"] = None
+    return _cache[ck]
 
 
 def background(place, night=False, dark=False):

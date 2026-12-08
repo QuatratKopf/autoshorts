@@ -764,7 +764,8 @@ def list_trouble(js):
         return None
     m0 = re.match(r"\W*(?:(?:die|diese|hier sind|das sind|es gibt)\s+)?(" + "|".join(_NUMW) + r"|\d{1,2})\b", texts[0].lower())   # „Drei Bugs, die …“
     said = (_NUMW.get(m0.group(1)) or (int(m0.group(1)) if m0.group(1).isdigit() and 2 <= int(m0.group(1)) <= 10 else None)) if m0 else None
-    top = max([_ORD[m.group(1).lower()] for t in texts for m in _ORD_RE.finditer(" ".join(t.split()[:3]))] or [0])   # nur am Satzanfang: „beim dritten Versuch“ zählt nicht
+    # nur am Satzanfang: „beim dritten Versuch“ zählt nicht – und „Etwa jeder Dreizehnte erlebt das“ ist ein Anteil, kein dreizehnter Punkt (Prüfung 8.12.2026, Video 318)
+    top = max([_ORD[m.group(1).lower()] for t in texts for m in _ORD_RE.finditer(re.sub(r"(?i)\bjede[rsmn]?\s+\S+", " ", " ".join(t.split()[:3])))] or [0])
     starts = sum(1 for t in texts if _ORD_START.search(t))
     if said and top > said:
         return f"Der Einstieg kündigt {said} Punkte an, gezählt wird aber bis {top}."

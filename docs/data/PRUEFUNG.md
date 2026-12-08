@@ -101,6 +101,11 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    anderes TUN (sitzen, liegen, gehen, etwas halten) und der Ort wechseln; fünf Szenen Herumstehen im selben Zimmer = Neubau mit eigenem Drehbuch. Gefühle brauchen das passende `mood`
    (`sad`, `tense`, `happy`). Ein vorbereiteter Plan unter rund 155 Wörtern wird von der Text-KI neu geschrieben; eigenes Drehbuch mit etwa 200 Wörtern (ergab 67 s).
 
+   Nachts im Schlafzimmer (8.12.2026, Videos 318 → 319): Steht die Figur in einem Video über Aufwachen, Halbschlaf oder Schlafstarre neben dem Bett oder im Flur,
+   greift `stage._night_wake` nicht – das Thema oder ein Satz muss „im Dunkeln/nachts/mitten in der Nacht aufwachen“ oder „Halbschlaf“ nennen. Im eigenen Drehbuch
+   die Auslöse-Wörter je Satz setzen (Schrank + Gestalt, Schritte + Flur, beobachtet, gehorcht nicht/Schlafstarre, Gestalt neben dem Bett, Licht an) und Sätze
+   über fünf Sekunden teilen. Anteile wie „jeder Dreizehnte“ vor dem Bau mit `writer.list_trouble` gegenprüfen (sonst schreibt die Text-KI den Plan neu).
+
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt
 durch keine hindurch; nichts ragt in die Überschrift; kein leeres Bild am Schluss (Video endet kurz nachdem die Kugel weg ist, oben steht die

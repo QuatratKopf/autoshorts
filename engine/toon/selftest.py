@@ -25,8 +25,11 @@ def frame(scene, cast=None, t=1.3):
     place, night, scale, actors, props, weather = stage._prepare(scene, cast)
     bd = stage.backdrop(scene)
     bg = places.background(bd, night, bool(scene.get("dark_city")))
+    sky_f = places.sky_mask(bd, night, bool(scene.get("dark_city")))
+    if scene.get("_lit") and night and not isinstance(bd, dict) and place not in places.OUTDOOR:
+        bg, night = places.lit_background(bd), False       # wie stage.render_scene
     opt = {"crowd": scene.get("crowd"), "mood": str(scene.get("mood") or "").lower(), "spec": places.spec_of(bd),
-           "sky": places.sky_mask(bd, night, bool(scene.get("dark_city"))), "no_traffic": bool(scene.get("no_traffic")),
+           "sky": sky_f, "no_traffic": bool(scene.get("no_traffic")),
            "win": scene.get("_win"), "count": scene.get("_count"), "neon": scene.get("look") == "neon", "blocks": bool(scene.get("_blocks")),
            "float": str(scene.get("float") or ""), "aloft": bool(scene.get("aloft")), "low": bool(scene.get("low")), "wall_cal": bool(scene.get("_wall_cal"))}
     shot = str(scene.get("shot") or "")
@@ -1706,6 +1709,61 @@ def main():
         stage.direct(W, [(i * 3.0, i * 3.0 + 3.0) for i in range(3)], "Besuch bei Oma", "comedy")
         assert not any(str(a.get("kind") or "") == "shade" for sc_ in W for a in sc_.get("actors") or [] if isinstance(a, dict)), "keine Schattengestalt bei Oma"
     check("Prüfung 4.12. (Video 289): Spukhaus – verlassenes Haus, Gestalten, Augen in der Wand, Schritte, Kerze erlischt, Hand von hinten", _spuk289)
+
+    def _nacht318():                                             # Video 318 „Vier Dinge, die dein Gehirn nachts erfindet“: 72 s Herumstehen im Schlafzimmer, nichts Eingebildetes im Bild, nach „Licht an“ blieb es dunkel
+        A = lambda act="idle", **kw: {"id": "du", "action": act, "emotion": "scared", "emote": "", "pos": "center", "speaks": True, **kw}      # noqa: E731
+        B = lambda text, **kw: {"text": text, "place": "bedroom", "time": "night", "mood": "scary", "actors": [A()], **kw}                   # noqa: E731
+        V = [B("Du wachst mitten in der Nacht auf, und irgendetwas stimmt nicht.", actors=[A("shocked")]),
+             B("Vier unheimliche Dinge erfindet dein Gehirn im Halbschlaf ganz allein.", shot="close", actors=[A("think")]),
+             B("Nummer eins: Dein Kleiderschrank wird plötzlich zu einer lauernden Gestalt.", props=["schrank"], shot="insert", overlay={"type": "card", "text": "NUMMER EINS"}),
+             B("Nummer zwei: Du hörst Schritte im Flur, obwohl du ganz allein in der Wohnung bist.", place="hallway", props=["door"], actors=[A("listen")], overlay={"type": "tag", "text": "DER FLUR"}),
+             B("Nummer drei: das Gefühl, dass dich jemand aus der dunklen Ecke beobachtet.", actors=[A("walk", pos="offright", to="center")]),
+             B("Nummer vier: Du willst dich bewegen, aber dein Körper gehorcht dir nicht.", actors=[A("freeze")], shot="close"),
+             B("Manchmal wachst du auf, bevor die Sperre gelöst ist, und siehst sogar eine Gestalt neben dem Bett."),
+             B("Mach das Licht an, und alle vier Dinge verschwinden sofort.", props=["glühbirne"], actors=[A("wave")]),
+             B("Der Schrank ist wieder nur ein Schrank, und im Flur war nie jemand."),
+             B("Dein Gehirn wollte dich bloß beschützen: Es schlägt lieber einmal zu oft Alarm.", shot="close"),
+             B("Aber erst morgen. Denn heute Nacht wachst du wieder auf.", actors=[A("shocked")])]
+        topic = "Vier unheimliche Dinge, die dein Gehirn erfindet, wenn du im Dunkeln aufwachst Vier Dinge, die dein Gehirn nachts erfindet"
+        assert stage.night_wake(V, topic), "Aufwachen im Dunkeln erkannt"
+        stage.direct(V, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(V))], topic, "grusel")
+        pk = lambda n_: [stage._pkey(q).replace("lib_", "") for q in V[n_].get("props") or []]                                                                   # noqa: E731
+        kinds = lambda n_: [str(a.get("kind") or "") for a in V[n_].get("actors") or []]                                                     # noqa: E731
+        me = lambda n_: next(a for a in V[n_]["actors"] if not a.get("kind"))                                                               # noqa: E731
+        lying = lambda n_: me(n_)["action"] == "sleep" and me(n_).get("_awake") is True and me(n_).get("_nophone") is True                   # noqa: E731
+        assert me(0)["action"] == "sit" and kinds(0) == [""], ("schreckt hoch und sitzt im Bett – kein mannshohes Gehirn daneben", V[0]["actors"])
+        assert kinds(1) == ["", "brain"] and V[1].get("_beside_bed") and V[1]["shot"] == "" and me(1)["action"] == "sit", ("das Gehirn erklärt neben dem Bett", V[1])
+        assert (kinds(2), pk(2), lying(2), V[2]["shot"]) == (["", "shade"], ["schrank"], True, ""), (kinds(2), pk(2), lying(2),"der Schrank wird zur Gestalt – nicht nur ein Schrank vor blauem Grund", V[2])
+        assert stage.places.resolve(V[3]["place"]) == "hallway" and pk(3) == ["footprints"] and not [a for a in V[3]["actors"] if not a.get("kind")] and not V[3].get("overlay"), ("Schritte im Flur: die Figur steht nicht selbst im Flur, kein Schild „DER FLUR“", V[3])
+        assert pk(4) == ["wall_eyes"] and lying(4) and not me(4).get("to"), ("beobachtet: Augen in der Wand, die Figur liegt im Bett", V[4])
+        assert lying(5) and V[5]["shot"] == "" and me(5)["emotion"] == "shocked", ("Schlafstarre: liegt starr im Bett, steht nicht im Zimmer", V[5])
+        assert kinds(6) == ["", "shade"] and lying(6), ("Gestalt neben dem Bett", V[6])
+        assert all(not V[n_].get("_lit") and V[n_]["time"] == "night" for n_ in range(7)), "vor dem Lichtschalter ist es dunkel"
+        assert V[7].get("_lit") and V[8].get("_lit") and V[9].get("_lit") and "shade" not in kinds(7) + kinds(8) + kinds(9), ("Licht an: hell, nichts Eingebildetes mehr", V[7])
+        assert pk(8) == ["schrank"] and me(8)["action"] == "point", ("nur ein Schrank: die Figur zeigt hin", V[8])
+        assert kinds(9) == ["", "brain"] and me(9)["emotion"] == "happy", V[9]
+        assert not V[10].get("_lit") and me(10)["action"] == "sit" and me(10)["emotion"] == "shocked", ("heute Nacht wieder: dunkel, schreckt hoch", V[10])
+        assert all(sc_.get("_cam_flat") and sc_.get("_no_cut") for sc_ in V), "die Kamera bleibt weit – niemand am Bildrand abgeschnitten"
+        cast = {"du": {"shirt": "schwarz", "hair": "kurz", "gender": "w"}}
+        lum = lambda im: sum(im.convert("L").resize((54, 96)).getdata()) / (54 * 96)                                                          # noqa: E731
+        for sc_ in V:
+            for t_ in (0.3, 1.6):
+                assert frame(sc_, cast, t_).getbbox()
+        dark_, lit_ = frame(V[6], cast, 1.0), frame(V[7], cast, 1.0)
+        assert lum(lit_) > lum(dark_) * 2.2, ("nach „Licht an“ ist das Zimmer hell", lum(dark_), lum(lit_))
+        win = lit_.convert("RGB").crop((640, 460, 920, 700)).resize((1, 1)).getpixel((0, 0))
+        assert win[2] < 150 and win[0] < 110, ("vor dem Fenster bleibt es Nacht", win)
+        ph = frame(V[5], cast, 1.0).convert("RGB").crop((330, 880, 480, 990))                                                                # hier stünde das Handy der Wachliegenden
+        assert not any(px[2] > 200 and px[0] < 190 and px[1] > 180 for px in ph.getdata()), "liegt wach im Bett ohne leuchtendes Handy"
+        W = [{"text": "Nachts sortiert dein Gehirn Erinnerungen.", "place": "bedroom", "time": "night", "actors": [{"id": "du", "action": "sleep"}]} for _ in range(4)]
+        assert not stage.night_wake(W, "Was dein Gehirn im Schlaf macht"), "ein Schlaf-Video ist kein Aufwachen im Dunkeln"
+        stage.direct(W, [(i * 3.0, i * 3.0 + 3.0) for i in range(4)], "Was dein Gehirn im Schlaf macht", "fakten")
+        assert all(not a.get("_nophone") for sc_ in W for a in sc_.get("actors") or [] if isinstance(a, dict)), "wer schläft, schläft weiter"
+        from .. import writer as w318
+        L = ["Du wachst mitten in der Nacht auf.", "Nummer eins: der Schrank.", "Nummer zwei: Schritte.", "Etwa jeder Dreizehnte erlebt das mindestens einmal im Leben.", "Mach das Licht an."]
+        assert not w318.list_trouble({"scenes": [{"text": t_} for t_ in L]}), "„jeder Dreizehnte“ ist ein Anteil, kein dreizehnter Punkt einer Strichliste"
+        assert w318.list_trouble({"scenes": [{"text": t_} for t_ in ["Drei Fehler.", "Erster Fehler: a.", "Neunzehnter Fehler: b.", "Ende."]]}), "echte Strichliste weiter erkannt"
+    check("Prüfung 8.12. (Video 318): Aufwachen im Dunkeln – Gestalt am Schrank, Schritte im Flur, Augen, Schlafstarre im Bett, Licht an", _nacht318)
     check("Prüfung 3.12. (Video 287): Mensch im Gletscher – Figur im Eisblock, Stiefel im Eis, Wanderer als Finder", _eis287)
     check("Prüfung 3.12. (Video 284): Duell mit zwei Figuren, Euro ohne Europakarte, kein Regen im Büro", _duell284)
     check("Prüfung 3.12. (Video 282): Bus ohne Glasscheibe, Motor, Stuhl; Salami in der Hand des Mannes", _bus282)
@@ -4697,7 +4755,8 @@ def main():
         library.load_all(sh)
         names_ = ("holzstäbchen", "papyrus", "binde", "wollbausch", "müslischüssel", "schraubenzieher", "glühbirne", "dielenbrett")
         assert not [w for w in names_ if not main.known_thing(w)], ("Wörter der Pläne gelten als bekannt", [w for w in names_ if not main.known_thing(w)])
-        assert not [n for n in sh if sh[n].get("auto")], ("keine vorläufige Zeichnung mehr", [n for n in sh if sh[n].get("auto")])
+        # nur die Zeichnungen dieses Ausbaus: Jedes spätere Video kann eine neue vorläufige Zeichnung anlegen (8.12.2026: „lupe“ aus Video 317) – die ersetzt der nächste Ausbau
+        assert not [n for n in names_ if sh[n].get("auto")], ("keine vorläufige Zeichnung mehr", [n for n in names_ if sh[n].get("auto")])
         for n in names_:
             assert n in library.LIB and 8 <= len(sh[n]["shapes"]) <= library.MAX_SHAPES, n
             key_ = library.LIB[n]["key"]

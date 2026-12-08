@@ -1722,3 +1722,35 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
   200 Wörter ergaben 67 s.
 - Selbsttest: `_pruef315`.
 - Offen: Im Büro sitzt die Figur weiter auf einem Hocker vor dem Schreibtisch; bei Sprung und Jubel in der Halbnahen liegt das große Wort auf Stirn und Haaren; der Akku steht klein auf dem Tisch.
+
+## Prüfung 8.12.2026, 13-Uhr-Termin (Videos 318 → 319 „Vier Dinge, die dein Gehirn nachts erfindet“, Kategorie `grusel`)
+- Auslöser: 72 Sekunden stand die Figur im Schlafzimmer herum, meist in Großaufnahme. Beim Aufwachen stand sie neben dem Bett (daneben ein mannshohes
+  Gehirn), zum „Kleiderschrank, der zur lauernden Gestalt wird“ kam nur ein Schrank vor blauem Grund, bei „Schritte im Flur“ stand sie selbst im Flur unter
+  dem Schild „DER FLUR“, bei „jemand beobachtet dich“ war nichts zu sehen, bei „dein Körper gehorcht nicht“ stand sie aufrecht im Zimmer, der Puls-Balken
+  fehlte, und nach „Licht einschalten“ blieb das Zimmer dunkel.
+- Regie `stage._night_wake` (in `direct` nach `_spook_house`, vor `_never_empty`; erkannt von `night_wake`: „im Dunkeln/nachts/mitten in der Nacht
+  aufwachen“ oder „Halbschlaf“ in Thema oder Sätzen und mindestens drei Schlafzimmer-Szenen bei Nacht; Schlaf-Videos, in denen jemand schläft, bleiben bei
+  `_sleep_story`). Die Figur liegt wach im Bett (`sleep` + `_awake` + neu `_nophone`: Augen offen, kein Handy) oder sitzt auf der Bettkante. Je Satz:
+  - „aufwachen / schreckst hoch“ → sitzt erschrocken im Bett (im ersten Bild steht der Schrank schon da);
+  - Schrank/Jacke + Gestalt/jemand/lauert → Schrank rechts, davor die Schattengestalt `shade`, die Figur liegt starr; „nur ein Schrank“ → Schrank ohne Gestalt;
+  - Schritte + Flur/Treppe → leerer Flur mit `footprints` (die Figur steht nicht im Flur; „näher / vor der Tür“ zusätzlich die Gestalt); Schritte ohne Flur →
+    Abdrücke neben dem Bett;
+  - „beobachtet / Augen / starrt dich an“ → `wall_eyes` über dem Bett; „Gestalt neben dem Bett / sitzt auf der Brust“ → Gestalt am Bett;
+  - „nicht bewegen / gehorcht nicht / Schlafstarre / gelähmt / Sperre / Muskeln abgeschaltet“ → liegt mit aufgerissenen Augen; beim zweiten Satz in Folge
+    steht das Gehirn daneben;
+  - „Puls / Herz rast“ → sitzt verängstigt; „atmen / harmlos / vorbei“ → sitzt ruhig;
+  - „Gehirn / Verstand / Kopf“ → sitzt links auf der Bettkante, das Gehirn steht klein rechts neben dem Bett und redet (es wird zuletzt gezeichnet –
+    als stumme Figur verschwand es hinter der Bettdecke);
+  - „Licht an / einschalten“ → `_lit`: das Zimmer ist hell, vor dem Fenster bleibt es Nacht (`places.lit_background`: Tagbild des Raums mit dem Nachtfenster),
+    die Figur sitzt erleichtert; das gilt weiter, bis ein Satz „Finsternis“, „heute Nacht“, „Licht aus“ oder das Aufwachen nennt. „Schrank“ im hellen Zimmer:
+    die Figur zeigt auf den harmlosen Schrank. Warn-Stempel („GEFAHR“) entfallen im hellen Bild.
+  Alle Bilder bleiben weit (`_cam_flat`, kein Schnitt, kein Sprung): Großaufnahmen der Liegenden zeigten nur das Kinn am unteren Rand. Ein Schild, das nur den
+  Ort wiederholt („DER FLUR“), entfällt. Über der Liegenden steht kein „!“ (es schwebte auf Stehhöhe über dem Wandbrett).
+- `writer.list_trouble`: „Etwa jeder Dreizehnte erlebt das“ galt als dreizehnter Punkt einer Strichliste – der Plan wäre von der Text-KI neu geschrieben
+  worden. Ordnungszahlen hinter „jeder/jede/jedes“ zählen nicht mehr.
+- Drehbuch: eigenes Drehbuch als Plan (219 Wörter). Geprüfte Angabe: Rund 7,6 % der Allgemeinbevölkerung erleben mindestens einmal im Leben eine
+  Schlafstarre (Übersichtsarbeit Sharpless & Barber 2011) – gesprochen als „etwa jeder Dreizehnte“. Der Puls-Wert „140“ der Text-KI war erfunden und ist raus.
+- Selbsttest: `_nacht318`.
+- Noch offen: Die Sitzhaltung auf der Bettkante ist in jeder Sitz-Szene dieselbe (Arme leicht nach vorn); Lauschen, Hand am Herz oder Griff zum Lichtschalter
+  haben keine eigene Geste. Schritte, Herzschlag und Lichtschalter haben keinen eigenen Klang.
+

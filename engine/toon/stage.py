@@ -217,6 +217,8 @@ def sanitize(sc):
                 c["_doze"] = True                          # im Sitzen eingeschlafen, von der Regie gesetzt (stage._ride_story)
             if a.get("_awake") is True:
                 c["_awake"] = True                         # liegt wach im Bett am Handy, von der Regie gesetzt (stage._speech)
+            if a.get("_nophone") is True:
+                c["_nophone"] = True                       # liegt wach im Bett, aber ohne Handy (stage._night_wake)
             if a.get("_jog") is True:
                 c["_jog"] = True                           # Dauerlauf, von der Regie gesetzt (stage._jogging)
             if isinstance(a.get("_incar"), (int, float)) and not isinstance(a.get("_incar"), bool):
@@ -376,7 +378,7 @@ def _prepare(scene, cast):
                        "hold": extras.held_key(a.get("hold")),
                        "action": action, "emotion": str(a.get("emotion") or "").lower(), "emote": a.get("emote") or "", "giant": bool(scene.get("giant")), "small": bool(scene.get("_beside_bed") or a.get("small")), "hero": bool(a.get("hero")), "ksz": float(a["_ksz"]) if isinstance(a.get("_ksz"), (int, float)) and not isinstance(a.get("_ksz"), bool) and 0.2 <= a["_ksz"] <= 4.0 else 0.0, "say": str(a.get("say") or "") if isinstance(a.get("say"), str) else "",
                        "headshot": bool(a.get("_headshot")), "down": bool(a.get("_down")), "grow": bool(a.get("_grow")), "ground": bool(a.get("_ground")),   # Riesentiere (stage._giant_story): liegt auf dem Rücken / wächst im Bild / Flieger steht am Boden
-                       "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "doze": bool(a.get("_doze")), "iced": str(a.get("_iced") or "") if not kind else "", "ghost": bool(a.get("_ghost")) and not kind, "wallshadow": bool(a.get("_wallshadow")) and not kind, "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind, "incar": float(a["_incar"]) if isinstance(a.get("_incar"), (int, float)) and not kind else None,
+                       "x0": x0, "x1": x1, "speaks": bool(a.get("speaks")), "awake": bool(a.get("_awake")), "nophone": bool(a.get("_nophone")), "doze": bool(a.get("_doze")), "iced": str(a.get("_iced") or "") if not kind else "", "ghost": bool(a.get("_ghost")) and not kind, "wallshadow": bool(a.get("_wallshadow")) and not kind, "seed": i * 5 + len(aid), "face": a.get("facing"), "jog": bool(a.get("_jog")) and action == "run", "lift": a.get("_lift") == "barbell" and not kind, "incar": float(a["_incar"]) if isinstance(a.get("_incar"), (int, float)) and not kind else None,
                        "teeth": TEETH_COLORS.get(str(a.get("teeth") or "").lower())})
     for i, a in enumerate(actors):     # zwei Figuren nie auf derselben Stelle
         for b in actors[:i]:
@@ -1046,7 +1048,7 @@ def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, i
                 pose.leg_l, pose.leg_r, pose.knee_l, pose.knee_r = -14, 14, 0, 0
                 pose.extra["reach"] = 1.7
                 pose.extra.pop("dots", None)
-            bed_phone = bool(a.get("awake")) and action == "sleep" and in_bed and not close
+            bed_phone = bool(a.get("awake")) and action == "sleep" and in_bed and not close and not a.get("nophone")
             if a.get("awake") and action == "sleep":          # liegt wach im Bett am Handy (Prüfung 26.11.2026, Video 216): Augen offen, kein „zzz“
                 pose.eyes, pose.squash = "normal", 1.0
                 pose.extra.pop("zzz", None)
@@ -3038,6 +3040,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
     _candy_spill(scenes)
     _ride_story(scenes, main_id, topic)
     _spook_house(scenes, topic, main_id)
+    _night_wake(scenes, topic, main_id)
     _never_empty(scenes, main_id)
     for sc in scenes:                                     # das Gehirn zittert oder duckt sich und lächelt dabei (Prüfung 5.12.2026, Video 301: „Schäden für das Gehirn“ mit fröhlichem Gehirn):
         if not isinstance(sc, dict):                      # wer zittert, schaut besorgt – und zu „gefährlich“, „Schäden“, „falsch“ grinst die Gehirn-Figur nicht
@@ -3153,6 +3156,137 @@ def _spook_house(scenes, topic="", main_id="du"):
         else:
             continue
         run += 1
+    return scenes
+
+
+# Nachts aufgewacht (Prüfung 8.12.2026, Video 318 „Vier Dinge, die dein Gehirn nachts erfindet“): 72 Sekunden lang stand die Figur im Schlafzimmer herum,
+# meist in Großaufnahme. Beim Aufwachen stand sie neben dem Bett (daneben ein mannshohes Gehirn), zum „Kleiderschrank, der zur Gestalt wird“ kam nur ein
+# Schrank vor blauem Grund, bei „Schritte im Flur“ stand sie selbst im Flur, bei „jemand beobachtet dich“ war nichts zu sehen, bei „dein Körper gehorcht
+# nicht“ stand sie aufrecht im Zimmer, und nach „Licht einschalten“ blieb es dunkel. Geht das Video um das Aufwachen im Dunkeln / den Halbschlaf / die
+# Schlafstarre, setzt diese Regie je Satz das Bild: Die Figur liegt wach im Bett oder sitzt auf der Bettkante, das Eingebildete ist zu sehen.
+NW_TOPIC_RE = (r"im dunkeln (?:\w+ ){0,2}aufwach|nachts (?:\w+ ){0,3}aufwach|wachst\b[^.!?]{0,30}(?:nachts|im dunkeln|mitten in der nacht)|\bhalbschlaf|"
+               r"gehirn\b[^.!?]{0,30}\b(?:nachts|im dunkeln)\b[^.!?]{0,20}erfind")   # nur das Aufwachen im Dunkeln – Schlaf-Videos, in denen jemand schläft, bleiben bei _sleep_story
+NW_LIGHT_RE = (r"licht\w*\b[^.!?]{0,25}\b(?:an|ein)(?:schalt\w*|mach\w*|knips\w*|geschaltet)?\b|(?:schalt|mach|knips)\w*\b[^.!?]{0,30}\b(?:licht|lampe|nachttischlampe)\b|"
+               r"lichtschalter|\bim hellen\b|licht ein|licht an\b")
+NW_DARK_RE = r"finsternis|licht (?:wieder )?aus\b|heute nacht|nächste nacht|löschst\b[^.!?]{0,20}licht"
+NW_CLOSET_RE = r"schrank|garderobe|kleiderstapel|\bjacke\b|kleiderhaufen"
+NW_FIGURE_RE = r"gestalt|\bfigur\b|jemand|\bmann\b|monster|wesen|lauer|einbrecher|silhouette|umriss"
+NW_ONLY_RE = r"\bnur (?:ein\w*|der|die|das|dein\w*)\b|\bbloß\b|nichts (?:im|in|da|ist)|niemand (?:im|in|da|ist)|gar nichts"
+NW_STEPS_RE = r"\bschritte?n?\b|\btritte?n?\b|tapsen|knarr\w*|\bdielen\b"
+NW_HALL_RE = r"\bflur|treppe|vor (?:der|deiner) (?:tür|zimmertür)|\bdiele\b"
+NW_WATCH_RE = r"beobacht\w*|angestarrt|starr\w*\b[^.!?]{0,20}\bdich\b|\baugen\b[^.!?]{0,40}(?:dunkel|wand|ecke|dich|decke)|blicke? (?:auf|im)"
+NW_NEAR_RE = (r"(?:jemand|gestalt|schatten|etwas|wesen|mann|frau|besucher)\b[^.!?]{0,50}\b(?:neben|an|am|vor|auf|über|hinter) (?:dein\w* |dem |der |dir)?(?:bett|brust|fußende|bettkante|dir\b)|"
+              r"sitzt\b[^.!?]{0,30}\bbrust|druck auf (?:der|deiner) brust|\bim (?:zimmer|raum) (?:ist|steht|sitzt)|(?:ist|steht|sitzt)\b[^.!?]{0,25}\bim (?:zimmer|raum)\b")
+NW_STIFF_RE = (r"nicht (?:mehr )?(?:beweg|rühr)|gehorch\w*\b[^.!?]{0,20}\bnicht|gelähmt|schlafstarre|schlafparalyse|schlaflähmung|kein(?:en)? (?:muskel|finger)|"
+               r"wie (?:festgeklebt|gefesselt|eingefroren|gelähmt)|\bsperre\b|muskeln\b[^.!?]{0,40}(?:abgeschaltet|stumm|gelähmt|schlafen)")
+NW_WAKE_RE = r"aufwach\w*|wachst\b[^.!?]{0,40}\bauf\b|schreck\w*\b[^.!?]{0,20}\bhoch|reißt\b[^.!?]{0,20}\baugen auf|fährst\b[^.!?]{0,20}\bhoch"
+NW_PULSE_RE = r"\bpuls\b|herz\w*\b[^.!?]{0,20}(?:rast|klopf|pocht|hämmer|schlägt)|herzschlag|herzras"
+NW_CALM_RE = r"atme\w*|durchatm|beruhig|entspann|harmlos|ungefährlich|keine (?:angst|gefahr|sorge|panik)|vorbei\b|nichts passier"
+NW_BRAIN_RE = r"\bgehirn|\bverstand\b|\bhirn\b|\bkopf\b"
+NW_ROOMS = ("bedroom", "hallway", "livingroom", "room")
+
+
+def night_wake(scenes, topic=""):
+    texts = " ".join(str(sc.get("text") or "").lower() for sc in scenes if isinstance(sc, dict))
+    if not re.search(NW_TOPIC_RE, str(topic or "").lower() + " " + texts) or spook_house(scenes, topic):
+        return False
+    return sum(1 for sc in scenes if isinstance(sc, dict) and not isinstance(backdrop(sc), dict) and places.resolve(backdrop(sc)) == "bedroom"
+               and str(sc.get("time") or "").lower() in ("night", "nacht", "")) >= 3
+
+
+def _night_wake(scenes, topic="", main_id="du"):
+    if not night_wake(scenes, topic):
+        return scenes
+    lit, prev, turn, n_brain = False, "", 0, 0
+    for i, sc in enumerate(scenes):
+        if not isinstance(sc, dict) or str(sc.get("shot") or "") in ("graphic", "mirror"):
+            prev = ""
+            continue
+        bd = backdrop(sc)
+        rp = "custom" if isinstance(bd, dict) else places.resolve(bd)
+        if rp not in NW_ROOMS and not (isinstance(bd, dict) and re.search(r"bedroom|schlafzimmer|\bbett", str(sc.get("place") or "").lower())):
+            prev, lit = "", False
+            continue
+        low = str(sc.get("text") or "").lower()
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        me = next((dict(a) for a in acts if not a.get("kind") and str(a.get("id") or "") == main_id), None) or {"id": main_id, "speaks": False}
+        for k_ in ("to", "_awake", "_nophone", "_wallshadow", "kind"):
+            me.pop(k_, None)
+        me.update(say="", hold="", facing="")
+        ov = sc.get("overlay") if isinstance(sc.get("overlay"), dict) else None
+        if ov and str(ov.get("type") or "") == "tag" and re.sub(r"^(?:DER|DIE|DAS|IM|DEIN) ", "", str(ov.get("text") or "").upper()) in ("FLUR", "SCHLAFZIMMER", "BETT", "ZIMMER"):
+            ov = None                                     # ein Schild, das nur den Ort wiederholt
+        shade = lambda pos, facing="left", act="idle": {"id": "_schatten", "kind": "shade", "pos": pos, "action": act, "emotion": "", "emote": "", "say": "", "hold": "",   # noqa: E731
+                                                        "speaks": False, "facing": facing}
+        brain = lambda emo="": {"id": "_hirn", "kind": "brain", "hero": False, "small": True, "pos": 930, "to": 930, "action": "talk", "emotion": emo, "emote": "", "say": "",   # noqa: E731
+                                "hold": "", "facing": "left", "speaks": False}
+
+        def lie(emo="scared", emote=""):                  # liegt wach im Bett, Augen offen, kein Handy
+            me.update(action="sleep", _awake=True, _nophone=True, pos="center", emotion=emo, emote="")   # kein Zeichen über dem Kopf: es stünde über der Stelle, an der sie stehend wäre
+            return me
+
+        def sit(emo="scared", emote="", x=0):             # sitzt auf der Bettkante (neben dem Gehirn weiter links, damit beide Platz haben)
+            me.update(action="sit", pos=x or int(sum(BED_SEAT) / 2), emotion=emo, emote=emote)
+            return me
+        if re.search(NW_LIGHT_RE, low) and not denied(NW_LIGHT_RE, low):
+            lit = True
+        elif re.search(NW_DARK_RE + "|" + NW_WAKE_RE, low):
+            lit = False
+        fix = dict(crowd="", float="", weather="", backdrop=None, place="bedroom", time="night", shot="", overlay=ov, _no_cut=True, _no_punch=True, _no_insert=True,
+                   _cam_flat=True, _lit=lit, dark_city=False, mood="calm" if lit else "scary", cam_move=("push", "pull")[turn % 2])
+        closet = bool(re.search(NW_CLOSET_RE, low))
+        if lit:                                           # Licht an: alles Eingebildete ist weg, die Figur sitzt erleichtert auf der Bettkante
+            kind = "lit" + ("c" if closet else "b" if re.search(NW_BRAIN_RE, low) and prev.startswith("lit") else "")
+            if kind == "litc":                            # „nur ein Schrank“: die Figur steht davor und zeigt hin
+                me.update(action="point", pos=520, facing="right", emotion="happy", emote="")
+                sc.update(fix, actors=[me], props=[{"type": "schrank", "pos": 880}])
+            else:
+                sc.update(fix, actors=[sit("happy", "", BED_SEAT[0] + 40 if kind == "litb" else 0)] + ([brain("happy")] if kind == "litb" else []), props=[])
+        elif closet and re.search(NW_FIGURE_RE, low) and not re.search(NW_ONLY_RE, low):
+            kind = "closet"                               # der Schrank wird zur Gestalt: sie steht dunkel davor, die Figur liegt starr im Bett
+            sc.update(fix, actors=[lie("scared", "!"), shade(900)], props=[{"type": "schrank", "pos": 860}])
+        elif closet:
+            kind = "closet0"                              # nur ein Schrank: er steht harmlos da, die Figur sitzt und schaut hin
+            sc.update(fix, actors=[sit("worried", "?")], props=[{"type": "schrank", "pos": 900}])
+        elif re.search(NW_STEPS_RE, low) and re.search(NW_HALL_RE, low):
+            kind = "hall"                                 # Schritte im Flur: der leere Flur, fahle Abdrücke kommen näher – die Figur liegt im Bett, nicht im Flur
+            near = bool(re.search(r"näher|vor (?:der|deiner) (?:tür|zimmertür)|bleiben\b[^.!?]{0,20}stehen", low))
+            sc.update(fix, place="hallway", actors=[shade(930)] if near else [], props=[{"type": "footprints", "pos": 740}])
+        elif re.search(NW_STEPS_RE, low):
+            kind = "steps"
+            sc.update(fix, actors=[lie("scared", "?")], props=[{"type": "footprints", "pos": 880}])
+        elif re.search(NW_WATCH_RE, low) and not denied(NW_WATCH_RE, low):
+            kind = "watch"                                # jemand beobachtet dich: in der dunklen Wand öffnen sich Augen
+            sc.update(fix, actors=[lie("scared", "!")], props=[{"type": "wall_eyes", "pos": 540}], cam_move="pull")
+        elif re.search(NW_NEAR_RE, low) and not denied(NW_NEAR_RE, low):
+            kind = "near"                                 # jemand steht am Bett
+            sc.update(fix, actors=[lie("shocked", "!"), shade(880)], props=[], cam_move="push")
+        elif re.search(NW_STIFF_RE, low):
+            kind = "stiff" if prev != "stiff" else "stiff2"   # Schlafstarre: liegt mit offenen Augen im Bett und kann sich nicht rühren
+            sc.update(fix, actors=[lie("shocked", "!" if kind == "stiff" else "")] + ([brain("worried")] if kind == "stiff2" else []), props=[])
+        elif re.search(NW_WAKE_RE, low):
+            kind = "wake"                                 # schreckt hoch: sitzt kerzengerade im Bett
+            sc.update(fix, actors=[sit("shocked", "!")], props=[{"type": "schrank", "pos": 900}] if i == 0 else [])
+        elif re.search(NW_PULSE_RE, low):
+            kind = "pulse"
+            sc.update(fix, actors=[sit("scared", "!")], props=[])
+        elif re.search(NW_CALM_RE, low):
+            kind = "calm"
+            sc.update(fix, actors=[sit("", "")], props=[], mood="calm")
+        elif re.search(NW_BRAIN_RE, low):
+            n_brain += 1
+            kind = "brain"                                # das Gehirn erklärt: es steht klein neben dem Bett, die Figur sitzt auf der Bettkante und hört zu
+            sc.update(fix, actors=[sit("worried", "?" if n_brain % 2 == 0 else "", BED_SEAT[0] + 40), brain()], props=[], mood="tense")
+        else:
+            kind = "lie" if prev not in ("lie", "stiff", "stiff2", "near", "watch", "steps") else "sit"
+            sc.update(fix, actors=[lie("worried") if kind == "lie" else sit("worried")], props=[], mood="tense")
+        sc["_beside_bed"] = kind in ("brain", "stiff2", "litb")
+        if sc["_beside_bed"]:                             # das Gehirn erklärt und redet – es wird zuletzt gezeichnet und steht vor der Bettdecke, nicht dahinter
+            for a_n in sc["actors"]:
+                a_n["speaks"] = a_n.get("kind") == "brain"
+        if kind in ("lit", "litc", "litb") and ov and str(ov.get("type") or "") == "stamp":
+            sc["overlay"] = None                          # kein Warn-Stempel („GEFAHR“) über dem erleichterten Bild
+        prev, turn = kind, turn + 1
     return scenes
 
 
@@ -10161,6 +10295,8 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
     place, night, scale, actors, props, weather = _prepare(scene, cast)
     bg = places.background(backdrop(scene), night, bool(scene.get("dark_city")))
     sky_m = places.sky_mask(backdrop(scene), night, bool(scene.get("dark_city")))
+    if scene.get("_lit") and night and not isinstance(backdrop(scene), dict) and place not in places.OUTDOOR:
+        bg, night = places.lit_background(backdrop(scene)), False   # Licht an bei Nacht: Zimmer hell, vor dem Fenster Nacht (stage._night_wake)
     n_frames = max(2, round(dur * FPS))
     shot = str(scene.get("shot") or "").lower()
     has_ov = isinstance(scene.get("overlay"), dict) and scene["overlay"].get("type")

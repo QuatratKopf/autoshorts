@@ -1348,7 +1348,7 @@
   "trend": null,
   "script": {
    "title": "Vier Dinge, die dein Gehirn nachts erfindet",
-   "description": "Wenn du im Dunkeln aufwachst, spielt dein Verstand verrückte Spiele.\nWelche vier gruseligen Dinge dein Gehirn im Halbschlaf erschafft.\nHast du nachts auch schon mal Schatten an der Wand gesehen?",
+   "description": "Du wachst nachts auf und im Dunkeln steht jemand am Schrank?\nGestalt am Schrank, Schritte im Flur, Blicke aus der Ecke, Schlafstarre: Das alles erfindet dein Gehirn im Halbschlaf.\nWelches der vier Dinge hast du schon erlebt?",
    "hashtags": [
     "#shorts",
     "#grusel",
@@ -1361,11 +1361,12 @@
    "tags": [
     "gehirn",
     "im dunkeln",
-    "aufwachen",
+    "nachts aufwachen",
+    "schlafstarre",
     "schlafparalyse",
-    "angst",
+    "halbschlaf",
     "schatten",
-    "illusion"
+    "angst im dunkeln"
    ],
    "thumbnail": {
     "place": "bedroom",
@@ -1393,34 +1394,26 @@
    },
    "scenes": [
     {
-     "text": "Vier unheimliche Dinge, die dein Gehirn im Dunkeln erfindet.",
-     "image": "A person waking up abruptly in a dark bed, wide eyes, moonlight through the window",
+     "text": "Du wachst mitten in der Nacht auf, und irgendetwas stimmt nicht.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "bedroom",
-     "camera": "zoom_in",
+     "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "plötzlich auf",
-      "Finsternis"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "MITTERNACHT"
-     },
-     "see": "Vier unheimliche Dinge, die dein Gehirn im Dunkeln erfindet.",
+     "highlight": [],
+     "overlay": null,
+     "see": "Du wachst mitten in der Nacht auf, und irgendetwas stimmt nicht.",
      "time": "night",
-     "weather": "dark",
-     "props": [
-      "schrank"
-     ],
+     "weather": "",
+     "props": [],
      "actors": [
       {
        "id": "du",
-       "action": "shocked",
+       "action": "idle",
        "emotion": "scared",
-       "emote": "!",
+       "emote": "",
        "pos": "center",
        "speaks": true
       }
@@ -1428,146 +1421,66 @@
      "shot": "wide",
      "mood": "scary",
      "who_desc": "",
-     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Dein Verstand schläft noch halb und beginnt sofort, eigene kleine Horrorfilme zu drehen.",
-     "image": "A brain silhouette glowing softly inside the head of a person in bed",
+     "text": "Vier unheimliche Dinge erfindet dein Gehirn im Halbschlaf ganz allein.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "bedroom",
      "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "Horrorfilme"
-     ],
+     "highlight": [],
      "overlay": null,
-     "see": "Dein Verstand schläft noch halb und dreht Horrorfilme.",
+     "see": "Vier unheimliche Dinge erfindet dein Gehirn im Halbschlaf ganz allein.",
      "time": "night",
-     "weather": "dark",
+     "weather": "",
      "props": [],
      "actors": [
       {
        "id": "du",
-       "action": "think",
-       "emotion": "worried",
+       "action": "idle",
+       "emotion": "scared",
        "emote": "",
        "pos": "center",
        "speaks": true
       }
      ],
-     "shot": "close",
-     "mood": "tense",
+     "shot": "wide",
+     "mood": "scary",
      "who_desc": "",
-     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Erstes Ding: Der Kleiderschrank verwandelt sich plötzlich in eine lauernde Gestalt.",
-     "image": "A wardrobe casting a shadow that looks like a creepy monster figure",
+     "text": "Nummer eins: Dein Kleiderschrank wird plötzlich zu einer lauernden Gestalt.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "bedroom",
-     "camera": "pan_left",
+     "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "Kleiderschrank",
-      "Gestalt"
-     ],
+     "highlight": [],
      "overlay": {
       "type": "card",
       "text": "NUMMER EINS"
      },
-     "see": "Der Kleiderschrank verwandelt sich plötzlich in eine lauernde Gestalt.",
+     "see": "Nummer eins: Dein Kleiderschrank wird plötzlich zu einer lauernden Gestalt.",
      "time": "night",
-     "weather": "dark",
-     "props": [
-      "schrank"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, das ist echter Horror? Falsch, dein Gehirn verwechselt Schatten nur mit Gefahren.",
-     "image": "Close up of fearful eyes looking at a dark corner",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "schützen will"
-     ],
-     "overlay": null,
-     "see": "Dein Gehirn verwechselt Schatten nur mit Gefahren.",
-     "time": "night",
-     "weather": "dark",
+     "weather": "",
      "props": [],
      "actors": [
       {
        "id": "du",
        "action": "idle",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zweites Ding: Du hörst Schritte im Flur, obwohl du ganz alleine in der Wohnung bist.",
-     "image": "A dark hallway outside the bedroom door with wooden floorboards",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "zoom_out",
-     "sfx": "tick",
-     "highlight": [
-      "Schritte im Flur"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DER FLUR"
-     },
-     "see": "Du hörst Schritte im Flur, obwohl du ganz alleine bist.",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "listen",
        "emotion": "scared",
-       "emote": "?",
+       "emote": "",
        "pos": "center",
        "speaks": true
       }
@@ -1580,347 +1493,259 @@
      "status": ""
     },
     {
-     "text": "Das Ohr filtert normale Geräusche und macht Tritte daraus. Warum aber genau diese?",
-     "image": "An ear symbol glowing next to a sleeping person listening closely",
+     "text": "Im Dunkeln bekommen deine Augen kaum Licht.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "hallway",
+     "place": "bedroom",
      "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "Hausgeräusche"
-     ],
+     "highlight": [],
      "overlay": null,
-     "see": "Das Ohr filtert normale Geräusche und macht Tritte daraus.",
+     "see": "Im Dunkeln bekommen deine Augen kaum Licht.",
      "time": "night",
-     "weather": "dark",
+     "weather": "",
      "props": [],
      "actors": [
       {
        "id": "du",
-       "action": "think",
-       "emotion": "worried",
+       "action": "idle",
+       "emotion": "scared",
        "emote": "",
        "pos": "center",
        "speaks": true
       }
      ],
-     "shot": "close",
-     "mood": "tense",
+     "shot": "wide",
+     "mood": "scary",
      "who_desc": "",
      "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Drittes Ding: Ein plötzliches Gefühl, als würde dich jemand unsichtbares ganz genau beobachten.",
-     "image": "A pair of glowing eyes hiding in the shadows near the ceiling",
+     "text": "Dein Gehirn rät, was es sieht, und tippt lieber auf Gefahr.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "bedroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "beobachten"
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Dein Gehirn rät, was es sieht, und tippt lieber auf Gefahr.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
      ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer zwei: Du hörst Schritte im Flur, obwohl du ganz allein in der Wohnung bist.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": {
+      "type": "card",
+      "text": "NUMMER ZWEI"
+     },
+     "see": "Nummer zwei: Du hörst Schritte im Flur, obwohl du ganz allein in der Wohnung bist.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Beim Aufwachen mischt sich ein Rest Traum unter echte Geräusche.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Beim Aufwachen mischt sich ein Rest Traum unter echte Geräusche.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aus dem Knacken der Heizung werden Schritte.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Aus dem Knacken der Heizung werden Schritte.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer drei: das Gefühl, dass dich jemand aus der dunklen Ecke beobachtet.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
      "overlay": {
       "type": "card",
       "text": "NUMMER DREI"
      },
-     "see": "Ein plötzliches Gefühl, als würde dich jemand beobachten.",
+     "see": "Nummer drei: das Gefühl, dass dich jemand aus der dunklen Ecke beobachtet.",
      "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein Puls rast hoch, weil der Überlebensmodus ohne Vorwarnung anspringt.",
-     "image": "A heart pounding graphic next to a stressed person in bed",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Puls rast"
-     ],
-     "overlay": {
-      "type": "bar",
-      "label": "PULS",
-      "value": 140
-     },
-     "see": "Dein Puls rast hoch, weil der Überlebensmodus anspringt.",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "pant",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Viertes Ding: Du versuchst dich zu bewegen, aber dein Körper gehorcht dir einfach nicht.",
-     "image": "A person lying rigidly in bed unable to lift an arm",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Körper gehorcht nicht"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "SCHLAFPARALYSE"
-     },
-     "see": "Du versuchst dich zu bewegen, aber dein Körper gehorcht nicht.",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das ist die sogenannte Schlafstarre, wenn der Traumzustand in die Realität hinübergleitet.",
-     "image": "Brain wave lines showing REM sleep mixed with waking state",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Schlafstarre"
-     ],
-     "overlay": null,
-     "see": "Das ist die sogenannte Schlafstarre im Halbschlaf.",
-     "time": "night",
-     "weather": "dark",
+     "weather": "",
      "props": [],
      "actors": [
       {
        "id": "du",
        "action": "idle",
-       "emotion": "worried",
+       "emotion": "scared",
        "emote": "",
        "pos": "center",
        "speaks": true
       }
      ],
      "shot": "wide",
-     "mood": "calm",
+     "mood": "scary",
      "who_desc": "",
-     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Dein Verstand erschafft diese Illusionen nur, um im Halbschlaf einen Sinn zu finden.",
-     "image": "A glowing brain connecting dots in the dark room",
+     "text": "Dein Puls rast, denn das Alarmsystem im Kopf springt an, bevor du klar denken kannst.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "bedroom",
      "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "Illusionen"
+     "highlight": [],
+     "overlay": null,
+     "see": "Dein Puls rast, denn das Alarmsystem im Kopf springt an, bevor du klar denken kannst.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
      ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer vier: Du willst dich bewegen, aber dein Körper gehorcht dir nicht.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
      "overlay": {
       "type": "card",
-      "text": "NUR EIN TRICK"
+      "text": "NUMMER VIER"
      },
-     "see": "Dein Verstand erschafft Illusionen, um einen Sinn zu finden.",
+     "see": "Nummer vier: Du willst dich bewegen, aber dein Körper gehorcht dir nicht.",
      "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sobald du das Licht einschaltest, verschwinden all die Monster sofort im hellen Schein.",
-     "image": "A hand flipping a bedside lamp switch, turning on warm yellow light",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "Licht einschaltest"
-     ],
-     "overlay": null,
-     "see": "Sobald du das Licht einschaltest, verschwinden die Monster.",
-     "time": "night",
-     "props": [
-      "glühbirne"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
      "weather": "",
-     "who_desc": "",
-     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Es war zu jeder Sekunde nur dein eigenes Gehirn, das dich im Dunkeln austrickst.",
-     "image": "A smiling person realizing the room is completely empty and safe",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "eigenes Gehirn"
-     ],
-     "overlay": null,
-     "see": "Es war nur dein eigenes Gehirn, das dich austrickst.",
-     "time": "night",
      "props": [],
      "actors": [
       {
        "id": "du",
        "action": "idle",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du atmest einmal tief aus und merkst, dass im Zimmer absolut gar nichts ist.",
-     "image": "A calm person taking a deep breath and relaxing back onto the pillow",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "absolut gar nichts"
-     ],
-     "overlay": null,
-     "see": "Du atmest tief aus und merkst, dass absolut nichts da ist.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "pant",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bis du heute Nacht wieder plötzlich aufwachst und starrst direkt in die Finsternis.",
-     "image": "A person waking up abruptly in a dark bed, wide eyes, moonlight through the window",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "wieder plötzlich aufwachst"
-     ],
-     "overlay": null,
-     "see": "Bis du heute Nacht wieder aufwachst und in die Finsternis starrst.",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
        "emotion": "scared",
-       "emote": "!",
+       "emote": "",
        "pos": "center",
        "speaks": true
       }
@@ -1928,7 +1753,269 @@
      "shot": "wide",
      "mood": "scary",
      "who_desc": "",
-     "place_desc": "Dark bedroom with a bed, a closet, and a window with moonlight casting shadows on the wall.",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das ist die Schlafstarre: Im Traumschlaf sind deine Muskeln abgeschaltet.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": {
+      "type": "tag",
+      "text": "SCHLAFSTARRE"
+     },
+     "see": "Das ist die Schlafstarre: Im Traumschlaf sind deine Muskeln abgeschaltet.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Manchmal wachst du auf, bevor die Sperre gelöst ist, und siehst sogar eine Gestalt neben dem Bett.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Manchmal wachst du auf, bevor die Sperre gelöst ist, und siehst sogar eine Gestalt neben dem Bett.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Etwa jeder Dreizehnte erlebt das mindestens einmal im Leben. Nach wenigen Minuten ist es vorbei.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": {
+      "type": "card",
+      "text": "JEDER DREIZEHNTE"
+     },
+     "see": "Etwa jeder Dreizehnte erlebt das mindestens einmal im Leben. Nach wenigen Minuten ist es vorbei.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mach das Licht an, und alle vier Dinge verschwinden sofort.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Mach das Licht an, und alle vier Dinge verschwinden sofort.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Schrank ist wieder nur ein Schrank, und im Flur war nie jemand.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Der Schrank ist wieder nur ein Schrank, und im Flur war nie jemand.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Gehirn wollte dich bloß beschützen: Es schlägt lieber einmal zu oft Alarm.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Dein Gehirn wollte dich bloß beschützen: Es schlägt lieber einmal zu oft Alarm.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Welches der vier Dinge kennst du? Schreib es in die Kommentare.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Welches der vier Dinge kennst du? Schreib es in die Kommentare.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber erst morgen. Denn heute Nacht wachst du wieder auf.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Aber erst morgen. Denn heute Nacht wachst du wieder auf.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
      "hud": "",
      "status": ""
     }
@@ -1936,7 +2023,7 @@
    "hud": "3:14 UHR",
    "countdown": null
   },
-  "provider": "gemini",
+  "provider": "Prüfung",
   "remake": false,
   "needs": [],
   "title": "Vier Dinge, die dein Gehirn nachts erfindet",
