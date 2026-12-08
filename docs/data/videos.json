@@ -12890,5 +12890,45 @@
   "slot": "2026-12-08 13:00",
   "review_at": 1796724882.7564182,
   "error": "Bei der Prüfung verworfen: Figur steht 72 s im Schlafzimmer herum, Eingebildetes nicht im Bild, nach Licht an bleibt es dunkel"
+ },
+ {
+  "id": 319,
+  "category": "grusel",
+  "topic": "Vier unheimliche Dinge, die dein Gehirn erfindet, wenn du im Dunkeln aufwachst",
+  "status": "rendered",
+  "created": 1796727762.3702426,
+  "title": "Vier Dinge, die dein Gehirn nachts erfindet",
+  "description": "Du wachst nachts auf und im Dunkeln steht jemand am Schrank?\nGestalt am Schrank, Schritte im Flur, Blicke aus der Ecke, Schlafstarre: Das alles erfindet dein Gehirn im Halbschlaf.\nWelches der vier Dinge hast du schon erlebt?",
+  "hashtags": [
+   "#shorts",
+   "#grusel",
+   "#psychologie",
+   "#schlaf",
+   "#albtraum",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "gehirn",
+   "im dunkeln",
+   "nachts aufwachen",
+   "schlafstarre",
+   "schlafparalyse",
+   "halbschlaf",
+   "schatten",
+   "angst im dunkeln"
+  ],
+  "thumb_text": "SCHATTEN IM DUNKELN",
+  "missing": null,
+  "cover_ms": 78835,
+  "duration": 78.7,
+  "providers": {
+   "text": "Prüfung",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
