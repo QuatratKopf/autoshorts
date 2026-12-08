@@ -1,5 +1,5 @@
 {
- "last_category": "comedy",
+ "last_category": "vergleich",
  "done_slots": [
   "2026-11-19 13:00",
   "2026-11-19 18:00",
@@ -77,7 +77,7 @@
   "qrsauuc3k",
   "qa5v1ywsb"
  ],
- "last_stats": 1796752147.7739456,
+ "last_stats": 1796754450.9713733,
  "next_id": 323,
  "connected": {
   "youtube": {
@@ -86,7 +86,7 @@
   }
  },
  "voice_wps": 2.934,
- "last_trends": 1796743208.702874,
+ "last_trends": 1796754450.9749775,
  "tiktok_handle": "wissens..wert",
  "last_poster": {
   "hero": "",
@@ -94,14 +94,14 @@
   "video": 322
  },
  "cat_credit": {
-  "fakten": 1.4600000000000057,
-  "tiere": -0.17999999999999916,
-  "whatif": -2.609999999999996,
-  "comedy": -3.1599999999999975,
-  "vergleich": 4.330000000000004,
-  "motivation": 0.22000000000000253,
-  "grusel": -1.579999999999999,
-  "nachricht": -1.0599999999999978
+  "fakten": 2.5900000000000056,
+  "tiere": 0.7600000000000008,
+  "whatif": -1.5199999999999958,
+  "comedy": -1.9299999999999975,
+  "vergleich": -2.3299999999999956,
+  "motivation": 1.1700000000000026,
+  "grusel": -0.859999999999999,
+  "nachricht": -0.45999999999999786
  },
  "bounce_songs": [
   "cc:a0374037-c7fc-4467-94de-28d2e36fc183",

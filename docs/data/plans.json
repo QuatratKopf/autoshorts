@@ -1,520 +1,4 @@
 {
- "2026-12-07 21:00": {
-  "category": "tiere",
-  "topic": "Der Pistolenkrebs ist out – die Barrakuda-Stachelmaus bricht ihre eigenen Knochen, um ihr Fell abzuwerfen, und regeneriert ihre Haut wie ein Sci-Fi-Superheld komplett ohne Narben.",
-  "trend": null,
-  "script": {
-   "title": "Dieses Tier bricht seine Knochen für ein neues Fell",
-   "description": "Die Barrakuda-Stachelmaus wirft ihr Fell ab\nSie regeneriert komplett ohne Narben\nKennst du noch andere Wunder der Natur?",
-   "hashtags": [
-    "#shorts",
-    "#tierfakten",
-    "#wissen",
-    "#wissenschaft",
-    "#tierwelt",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "Barrakuda-Stachelmaus",
-    "tierfakten",
-    "wissen",
-    "biologie",
-    "regeneration",
-    "knochen",
-    "superheld"
-   ],
-   "thumbnail": {
-    "place": "forest",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "knochen"
-    ],
-    "weather": "",
-    "image": "Close-up of a tiny strange mouse breaking its own bones in a dramatic pose, high contrast, empty upper space",
-    "text": "KNOCHENBRUCH"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "maus": {
-     "kind": "mouse"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Diese Maus bricht ihre eigenen Knochen auf der Flucht.",
-     "image": "A tiny mouse struggling in the jaws of a predator in a dense forest",
-     "who": [
-      "maus"
-     ],
-     "place": "forest",
-     "camera": "zoom_in",
-     "sfx": "crack",
-     "highlight": [
-      "bricht",
-      "Knochen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "KNOCHEN BRUCH"
-     },
-     "see": "Eine kleine Stachelmaus bricht im Wald auf der Flucht ihre Knochen.",
-     "time": "day",
-     "props": [
-      "knochen"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Dense green jungle with ferns and giant trees",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wie sie ihren Körper danach komplett ohne Narben heilt, ist absolut unglaublich.",
-     "image": "The mouse slipping out of its skin leaving fur behind",
-     "who": [
-      "maus"
-     ],
-     "place": "forest",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Stachelmaus",
-      "Haut"
-     ],
-     "overlay": null,
-     "see": "Du stehst im Wald und staunst über die unglaubliche Heilung.",
-     "time": "day",
-     "props": [
-      "maus"
-     ],
-     "actors": [
-      {
-       "id": "maus",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dense green jungle with ferns and giant trees",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dazu reißt sie ihre Knochen und Sehnen absichtlich auseinander.",
-     "image": "X-ray style view of tiny bones snapping inside the mouse body",
-     "who": [
-      "maus"
-     ],
-     "place": "forest",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Knochen",
-      "Sehnen"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "BRUTAL",
-      "color": "red"
-     },
-     "see": "Die Stachelmaus reißt absichtlich Knochen und Sehnen auseinander.",
-     "time": "day",
-     "props": [
-      "knochen"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Dense green jungle with ferns and giant trees",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Angreifer hält nur ein Büschel Haare im Maul.",
-     "image": "A confused predator staring at a clump of fur in the dirt",
-     "who": [],
-     "place": "forest",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Büschel Haare"
-     ],
-     "overlay": null,
-     "see": "Ein Angreifer hält nur ein Büschel Haare im Maul.",
-     "time": "day",
-     "props": [
-      "wollbausch"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Dense green jungle with ferns and giant trees",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die kleine Maus flitzt blitzschnell davon.",
-     "image": "The tiny mouse running fast through green grass",
-     "who": [
-      "maus"
-     ],
-     "place": "forest",
-     "camera": "pan_left",
-     "sfx": "whoosh",
-     "highlight": [
-      "flitzt",
-      "davon"
-     ],
-     "overlay": null,
-     "see": "Die kleine Maus flitzt blitzschnell davon.",
-     "time": "day",
-     "props": [
-      "maus"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dense green jungle with ferns and giant trees",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber das absolut Verrückte passiert erst danach.",
-     "image": "Close-up of the resting mouse breathing heavily",
-     "who": [
-      "maus"
-     ],
-     "place": "forest",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Verrückte",
-      "danach"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DAS WUNDER"
-     },
-     "see": "Du schaust überrascht auf das, was danach passiert.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "maus",
-       "action": "look_around",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Dense green jungle with ferns and giant trees",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Innerhalb von wenigen Tagen wächst alles komplett neu nach.",
-     "image": "Time-lapse style close-up of skin healing rapidly",
-     "who": [
-      "maus"
-     ],
-     "place": "forest",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "wenigen Tagen",
-      "neu nach"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "TAGE",
-      "value": 3
-     },
-     "see": "Innerhalb von wenigen Tagen wächst alles komplett neu nach.",
-     "time": "day",
-     "props": [
-      "sprout"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dense green jungle with ferns and giant trees",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sogar Ohren, Knorpel und Haarfollikel regenerieren sich perfekt.",
-     "image": "The mouse cleaning its brand new shiny fur coat",
-     "who": [
-      "maus"
-     ],
-     "place": "forest",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Ohren",
-      "Knorpel"
-     ],
-     "overlay": null,
-     "see": "Sogar Ohren, Knorpel und Haarfollikel regenerieren sich perfekt.",
-     "time": "day",
-     "props": [
-      "maus"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dense green jungle with ferns and giant trees",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das Erstaunlichste dabei ist die Haut.",
-     "image": "Close-up of smooth mouse skin without any marks",
-     "who": [
-      "maus"
-     ],
-     "place": "forest",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Erstaunlichste",
-      "Haut"
-     ],
-     "overlay": null,
-     "see": "Das Erstaunlichste dabei ist die Haut der kleinen Maus.",
-     "time": "day",
-     "props": [
-      "maus"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dense green jungle with ferns and giant trees",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Es bleibt nicht einmal eine winzige Narbe zurück.",
-     "image": "The mouse looking happy and healthy in the sun",
-     "who": [
-      "maus"
-     ],
-     "place": "forest",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "winzige Narbe"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "0 NARBEN",
-      "color": "green"
-     },
-     "see": "Es bleibt nicht einmal eine winzige Narbe zurück.",
-     "time": "day",
-     "props": [
-      "maus"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dense green jungle with ferns and giant trees",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Menschen bilden nach Verletzungen dickes Narbengewebe.",
-     "image": "Medical chart showing human skin healing with a scar",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Menschen",
-      "Narbengewebe"
-     ],
-     "overlay": {
-      "type": "checklist",
-      "title": "HEILUNG",
-      "items": [
-       [
-        "Mensch",
-        false
-       ],
-       [
-        "Maus",
-        true
-       ]
-      ]
-     },
-     "see": "Menschen bilden nach Verletzungen dickes Narbengewebe.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bei der Stachelmaus teilen sich die Zellen wie bei einem Superhelden.",
-     "image": "Glowing cell graphic splitting rapidly under a microscope",
-     "who": [
-      "maus"
-     ],
-     "place": "lab",
-     "camera": "pan_right",
-     "sfx": "tick",
-     "highlight": [
-      "Zellen",
-      "Superhelden"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "SCI-FI ECHT"
-     },
-     "see": "Bei der Stachelmaus teilen sich die Zellen wie bei einem Superhelden.",
-     "time": "day",
-     "props": [
-      "mikroskop"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Forscher untersuchen das Tier, um die Medizin zu revolutionieren.",
-     "image": "A lab setting with futuristic medical equipment in the background",
-     "who": [],
-     "place": "lab",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Forscher",
-      "Medizin"
-     ],
-     "overlay": null,
-     "see": "Forscher untersuchen das Tier im Labor, um die Medizin zu revolutionieren.",
-     "time": "day",
-     "props": [
-      "mikroskop"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Vielleicht heilen wir Wunden eines Tages genauso schnell.",
-     "image": "A glowing light symbolizing future medical healing",
-     "who": [],
-     "place": "lab",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "heilen",
-      "Wunden"
-     ],
-     "overlay": null,
-     "see": "Vielleicht heilen wir Wunden eines Tages genauso schnell.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bis dahin bricht diese kleine Überlebenskünstlerin einfach weiter ihre Knochen.",
-     "image": "The tiny mouse looking bravely into the camera in the green jungle",
-     "who": [
-      "maus"
-     ],
-     "place": "forest",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "überlebenskünstlerin",
-      "Knochen"
-     ],
-     "overlay": null,
-     "see": "Bis dahin bricht diese kleine Überlebenskünstlerin einfach weiter ihre Knochen.",
-     "time": "day",
-     "props": [
-      "knochen",
-      "maus"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dense green jungle with ferns and giant trees",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Dieses Tier bricht seine Knochen für ein neues Fell",
-  "created": 1796657239.6767173
- },
  "2026-12-08 13:00": {
   "category": "grusel",
   "topic": "Vier unheimliche Dinge, die dein Gehirn erfindet, wenn du im Dunkeln aufwachst",
@@ -2695,5 +2179,805 @@
   "needs": [],
   "title": "Autofahrer-Momente, die jeder hasst",
   "created": 1796743186.8272173
+ },
+ "2026-12-09 13:00": {
+  "category": "vergleich",
+  "topic": "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?",
+  "trend": null,
+  "script": {
+   "title": "Hundefriseur gegen Katzenpension: Wer verdient mehr?",
+   "description": "Hier siehst du Einnahmen, Fixkosten und die echte Arbeitsbelastung von Mia und Lisa.\nZu wem würdest du gehen? Schreib's in die Kommentare.",
+   "hashtags": [
+    "#shorts",
+    "#vergleich",
+    "#business",
+    "#hunde",
+    "#katzen",
+    "#geld",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "hundefriseur",
+    "katzenpension",
+    "wer verdient mehr",
+    "tierbetreuung",
+    "selbstständig",
+    "einnahmen",
+    "geschäftsidee"
+   ],
+   "thumbnail": {
+    "place": "hairsalon",
+    "time": "day",
+    "actor": "mia",
+    "action": "talk",
+    "emotion": "happy",
+    "props": [
+     "scissors"
+    ],
+    "weather": "",
+    "image": "Close-up of a dog groomer and cat owner looking at money piles with shocked expressions, bright studio background, high contrast",
+    "text": "WER GEWINNT?"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "hundef": {
+     "shirt": "türkis",
+     "hair": "curly",
+     "hair_color": "blond",
+     "gender": "w",
+     "skin": "hell"
+    },
+    "katzen": {
+     "shirt": "orange",
+     "hair": "bun",
+     "hair_color": "braun",
+     "gender": "w",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?",
+     "image": "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?",
+     "who": [
+      "hundef",
+      "katzen"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Mia",
+      "Lisa"
+     ],
+     "overlay": {
+      "type": "versus",
+      "left": "HUNDEFRISEUR",
+      "right": "KATZENPENSION",
+      "kicker": "DUELL"
+     },
+     "see": "Ein Hundefriseur und eine Katzenpension im direkten Vergleich vor der Stadt",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mia verlangt für jeden Hunde-Haarschnitt stolze fünfzig Euro.",
+     "image": "Mia verlangt für jeden Hunde-Haarschnitt stolze fünfzig Euro.",
+     "who": [
+      "hundef"
+     ],
+     "place": "hairsalon",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "fünfzig Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "PREIS PRO HUND",
+      "value": 50,
+      "unit": "EURO"
+     },
+     "see": "Mia schneidet im Salon einem Hund die Haare",
+     "time": "day",
+     "props": [
+      "scissors"
+     ],
+     "actors": [
+      {
+       "id": "mia",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hundef",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "a bright grooming salon with shampoo bottles and grooming tables",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach Abzügen für teures Spezial-Shampoo und Ladenmiete bleiben etwa dreißig Euro reiner Gewinn pro Hund.",
+     "image": "Nach Abzügen für teures Spezial-Shampoo und Ladenmiete bleiben etwa dreißig Euro reiner Gewinn pro Hund.",
+     "who": [
+      "hundef"
+     ],
+     "place": "hairsalon",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "dreißig Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "30 EURO GEWINN"
+     },
+     "see": "Mia zählt Geld im Salon nach Abzug der Kosten",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "mia",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hundef",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "a bright grooming salon with shampoo bottles and grooming tables",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Lisa nimmt für die Katzenbetreuung gemütlich vierzig Euro pro Tag inklusive Futter.",
+     "image": "Lisa nimmt für die Katzenbetreuung gemütlich vierzig Euro pro Tag inklusive Futter.",
+     "who": [
+      "katzen"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "vierzig Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "TAGESSATZ",
+      "value": 40,
+      "unit": "EURO"
+     },
+     "see": "Lisa füttert Katzen in ihrer gemütlichen Pension",
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "katzen",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "a cozy cat boarding room with scratching posts and toys",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Lisa arbeitet gut gelaunt und kümmert sich liebevoll um jeden ihrer tierischen Gäste.",
+     "image": "Lisa arbeitet gut gelaunt und kümmert sich liebevoll um jeden ihrer tierischen Gäste.",
+     "who": [
+      "katzen"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "pop",
+     "highlight": [
+      "Glücks-Kratzbaum"
+     ],
+     "overlay": null,
+     "see": "Lisa streichelt gut gelaunt eine Katze",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "a cozy cat boarding room with scratching posts and toys",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Vergleichen wir die harten Einnahmen im direkten Duell.",
+     "image": "Vergleichen wir die harten Einnahmen im direkten Duell.",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Einnahmen"
+     ],
+     "overlay": {
+      "type": "round",
+      "kicker": "RUNDE 1",
+      "text": "EINNAHMEN"
+     },
+     "see": "Eine Duell-Anzeige vergleicht die Einnahmen",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fixkosten bei Mia sind überschaubar, aber Hunde brauchen extrem viel körperliche Kraft und Zeit.",
+     "image": "Fixkosten bei Mia sind überschaubar, aber Hunde brauchen extrem viel körperliche Kraft und Zeit.",
+     "who": [
+      "hundef"
+     ],
+     "place": "hairsalon",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Fixkosten"
+     ],
+     "overlay": null,
+     "see": "Mia arbeitet angestrengt und stemmt einen großen Hund",
+     "time": "day",
+     "props": [
+      "scissors"
+     ],
+     "actors": [
+      {
+       "id": "mia",
+       "action": "pant",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hundef",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "a bright grooming salon with shampoo bottles and grooming tables",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Pro Tag schafft Mia maximal vier Hunde, das macht zweihundert Euro Tagesumsatz.",
+     "image": "Pro Tag schafft Mia maximal vier Hunde, das macht zweihundert Euro Tagesumsatz.",
+     "who": [
+      "hundef"
+     ],
+     "place": "hairsalon",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "zweihundert Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "TAGESUMSATZ",
+      "value": 200,
+      "unit": "EURO"
+     },
+     "see": "Mia hat vier Hunde am Tag frisiert",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "mia",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hundef",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "a bright grooming salon with shampoo bottles and grooming tables",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Im Monat sind das bei zwanzig Arbeitstagen rund viertausend Euro brutto Umsatz.",
+     "image": "Im Monat sind das bei zwanzig Arbeitstagen rund viertausend Euro brutto Umsatz.",
+     "who": [
+      "hundef"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "viertausend Euro"
+     ],
+     "overlay": {
+      "type": "chart",
+      "kicker": "MIA",
+      "value": "4.000 €",
+      "label": "MONAT"
+     },
+     "see": "Eine Umsatzgrafik zeigt den Monatsumsatz von Mia",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Lisa betreut locker sechs Katzen gleichzeitig am Tag und öffnet die Pension sogar sonntags.",
+     "image": "Lisa betreut locker sechs Katzen gleichzeitig am Tag und öffnet die Pension sogar sonntags.",
+     "who": [
+      "katzen"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "sechs Katzen"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "KATZEN",
+      "value": 6,
+      "unit": "TÄGLICH"
+     },
+     "see": "Lisa versorgt gleichzeitig sechs Katzen in ihrer Pension",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "katzen",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "a cozy cat boarding room with scratching posts and toys",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Lisas Monatsumsatz knackt damit mühelos die siebentausend Euro Grenze im Monat.",
+     "image": "Lisas Monatsumsatz knackt damit mühelos die siebentausend Euro Grenze im Monat.",
+     "who": [
+      "katzen"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "siebentausend Euro"
+     ],
+     "overlay": {
+      "type": "chart",
+      "kicker": "LISA",
+      "value": "7.000 €",
+      "label": "MONAT"
+     },
+     "see": "Eine Umsatzgrafik knackt die siebentausend Euro Grenze",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Als kleines Statussymbol parkt Mia nur einen gebrauchten Elektro-Roller vor dem Laden.",
+     "image": "Als kleines Statussymbol parkt Mia nur einen gebrauchten Elektro-Roller vor dem Laden.",
+     "who": [
+      "hundef"
+     ],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Elektro-Roller"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "ROLLER"
+     },
+     "see": "Mia parkt einen alten Elektro-Roller vor ihrem Laden",
+     "time": "day",
+     "props": [
+      "bike"
+     ],
+     "actors": [
+      {
+       "id": "mia",
+       "action": "stand",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hundef",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Lisa stellt dagegen stolz einen nagelneuen deutschen Geländewagen direkt vor die Haustür.",
+     "image": "Lisa stellt dagegen stolz einen nagelneuen deutschen Geländewagen direkt vor die Haustür.",
+     "who": [
+      "katzen"
+     ],
+     "place": "street",
+     "camera": "pan_right",
+     "sfx": "boom",
+     "highlight": [
+      "Geländewagen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "SUV"
+     },
+     "see": "Lisa stellt stolz einen neuen Geländewagen vor die Tür",
+     "time": "day",
+     "props": [
+      "geländewagen"
+     ],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "katzen",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber genau jetzt kommt der absolute Haken an der ganzen vermeintlichen Erfolgsstory.",
+     "image": "Aber genau jetzt kommt der absolute Haken an der ganzen vermeintlichen Erfolgsstory.",
+     "who": [],
+     "place": "office",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Haken"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "HAKEN",
+      "color": "orange"
+     },
+     "see": "Ein Stempel zeigt einen Warnhinweis auf dem Bildschirm",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Katzen machen rund um die Uhr Arbeit, verlangen Betreuung und verursachen unendliches Chaos.",
+     "image": "Katzen machen rund um die Uhr Arbeit, verlangen Betreuung und verursachen unendliches Chaos.",
+     "who": [
+      "katzen"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "rund um die Uhr"
+     ],
+     "overlay": null,
+     "see": "Katzen verursachen im Zimmer wildes Chaos",
+     "time": "day",
+     "props": [
+      "box",
+      "trash"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "a cozy cat boarding room with scratching posts and toys",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Lisa hat faktisch null Freizeit und schuftet unglaubliche siebzig Stunden pro harte Arbeitswoche.",
+     "image": "Lisa hat faktisch null Freizeit und schuftet unglaubliche siebzig Stunden pro harte Arbeitswoche.",
+     "who": [
+      "katzen"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "siebzig Stunden"
+     ],
+     "overlay": {
+      "type": "timer",
+      "value": "70:00:00",
+      "kicker": "WOCHENARBEIT"
+     },
+     "see": "Lisa schuftet erschöpft in der Nacht an ihrem Laptop",
+     "time": "night",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "katzen",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mia genießt dagegen ihren pünktlichen Feierabend nach entspannten vierzig Stunden pro Woche.",
+     "image": "Mia genießt dagegen ihren pünktlichen Feierabend nach entspannten vierzig Stunden pro Woche.",
+     "who": [
+      "hundef"
+     ],
+     "place": "hairsalon",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "vierzig Stunden"
+     ],
+     "overlay": {
+      "type": "timer",
+      "value": "40:00:00",
+      "kicker": "WOCHENARBEIT"
+     },
+     "see": "Mia schließt entspannt ihren Salon pünktlich zum Feierabend",
+     "time": "day",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "mia",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hundef",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "a bright grooming salon with shampoo bottles and grooming tables",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am Ende zählt eben nicht nur das pure Geld auf dem bankkonto.",
+     "image": "Am Ende zählt eben nicht nur das pure Geld auf dem bankkonto.",
+     "who": [
+      "hundef",
+      "katzen"
+     ],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Geld"
+     ],
+     "overlay": {
+      "type": "score",
+      "left": "MIA",
+      "right": "LISA",
+      "value": "1:1",
+      "kicker": "FAZIT"
+     },
+     "see": "Eine Anzeigetafel zeigt den finalen Kontostand",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wer weniger schuftet, gewinnt am Ende einfach die echte Freiheit und Lebenszeit.",
+     "image": "Wer weniger schuftet, gewinnt am Ende einfach die echte Freiheit und Lebenszeit.",
+     "who": [
+      "hundef"
+     ],
+     "place": "park",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Lebenszeit"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEWINNER",
+      "color": "green"
+     },
+     "see": "Mia genießt glücklich ihre freie Zeit im Park",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "mia",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hundef",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Hundefriseur gegen Katzenpension: Wer verdient mehr?",
+  "created": 1796754431.2940881
  }
 }
