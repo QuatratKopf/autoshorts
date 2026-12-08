@@ -1,5 +1,5 @@
 {
- "updated": 1796749956.6751916,
+ "updated": 1796752147.7762773,
  "enough": true,
  "counted": 80,
  "total": 82,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 10,
-   "avg_views": 1953,
+   "avg_views": 1954,
    "avg_likes": 41.3,
    "like_rate": 2.11,
-   "avg_score": 2590
+   "avg_score": 2591
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 13,
-   "avg_views": 1652,
-   "avg_likes": 45.3,
-   "like_rate": 2.74,
-   "avg_score": 2361
+   "avg_views": 1668,
+   "avg_likes": 45.4,
+   "like_rate": 2.72,
+   "avg_score": 2379
   },
   {
    "slug": "whatif",
@@ -54,7 +54,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 6,
-   "avg_views": 1530,
+   "avg_views": 1531,
    "avg_likes": 31.8,
    "like_rate": 2.08,
    "avg_score": 2018
@@ -63,19 +63,19 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 6,
-   "avg_views": 1368,
+   "avg_views": 1370,
    "avg_likes": 42.0,
    "like_rate": 3.07,
-   "avg_score": 2005
+   "avg_score": 2006
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 8,
-   "avg_views": 1423,
+   "avg_views": 1425,
    "avg_likes": 35.8,
    "like_rate": 2.51,
-   "avg_score": 1989
+   "avg_score": 1991
   },
   {
    "slug": "storys",
@@ -115,19 +115,19 @@
   }
  ],
  "weights": {
-  "fakten": 1.12,
+  "fakten": 1.13,
   "grusel": 0.72,
   "tiere": 0.94,
   "whatif": 1.09,
   "comedy": 1.23,
-  "vergleich": 0.96,
+  "vergleich": 0.95,
   "motivation": 0.95,
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1953 Aufrufe, 2.11 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1954 Aufrufe, 2.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 968 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2147 zu 1567 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2151 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -142,7 +142,7 @@
   "countdown",
   "nummer",
   "jede",
-  "eines"
+  "scheibe"
  ],
  "top": [
   {
@@ -159,11 +159,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 2300,
-   "likes": 87,
+   "views": 2517,
+   "likes": 88,
    "comments": 1,
    "shares": 1,
-   "score": 3675
+   "score": 3907
   },
   {
    "id": 46,
