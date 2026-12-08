@@ -1,5 +1,5 @@
 {
- "updated": 1796692734.38461,
+ "updated": 1796694537.149141,
  "enough": true,
  "counted": 77,
  "total": 80,
@@ -48,7 +48,7 @@
    "avg_views": 1597,
    "avg_likes": 41.8,
    "like_rate": 2.62,
-   "avg_score": 2251
+   "avg_score": 2252
   },
   {
    "slug": "vergleich",
@@ -81,10 +81,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 5,
-   "avg_views": 1311,
+   "avg_views": 1312,
    "avg_likes": 36.8,
    "like_rate": 2.81,
-   "avg_score": 1871
+   "avg_score": 1872
   },
   {
    "slug": "grusel",
@@ -141,7 +141,7 @@
   "jeden",
   "countdown",
   "nummer",
-  "jede",
+  "scheibe",
   "eines"
  ],
  "top": [
