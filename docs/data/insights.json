@@ -1,5 +1,5 @@
 {
- "updated": 1796746682.7096374,
+ "updated": 1796748476.3432784,
  "enough": true,
  "counted": 80,
  "total": 82,
@@ -57,7 +57,7 @@
    "avg_views": 1530,
    "avg_likes": 31.8,
    "like_rate": 2.08,
-   "avg_score": 2018
+   "avg_score": 2017
   },
   {
    "slug": "motivation",
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 8,
-   "avg_views": 1422,
-   "avg_likes": 35.6,
-   "like_rate": 2.51,
-   "avg_score": 1986
+   "avg_views": 1420,
+   "avg_likes": 35.5,
+   "like_rate": 2.5,
+   "avg_score": 1982
   },
   {
    "slug": "storys",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 4,
-   "avg_views": 968,
+   "avg_views": 967,
    "avg_likes": 19.0,
-   "like_rate": 1.96,
-   "avg_score": 1260
+   "like_rate": 1.97,
+   "avg_score": 1259
   }
  ],
  "weights": {
@@ -126,8 +126,8 @@
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1953 Aufrufe, 2.11 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 968 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2147 zu 1567 Punkte).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 967 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2146 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -141,8 +141,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "klassikers",
-  "jede"
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
@@ -159,11 +159,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 2299,
+   "views": 2297,
    "likes": 87,
    "comments": 1,
    "shares": 1,
-   "score": 3674
+   "score": 3672
   },
   {
    "id": 46,
