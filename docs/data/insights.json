@@ -1,5 +1,5 @@
 {
- "updated": 1796755411.031641,
+ "updated": 1796757668.4575052,
  "enough": true,
  "counted": 80,
  "total": 82,
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 13,
-   "avg_views": 1675,
-   "avg_likes": 45.5,
+   "avg_views": 1678,
+   "avg_likes": 45.6,
    "like_rate": 2.72,
-   "avg_score": 2388
+   "avg_score": 2393
   },
   {
    "slug": "whatif",
@@ -57,16 +57,16 @@
    "avg_views": 1531,
    "avg_likes": 31.8,
    "like_rate": 2.08,
-   "avg_score": 2018
+   "avg_score": 2019
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 6,
-   "avg_views": 1370,
+   "avg_views": 1371,
    "avg_likes": 42.0,
-   "like_rate": 3.07,
-   "avg_score": 2006
+   "like_rate": 3.06,
+   "avg_score": 2007
   },
   {
    "slug": "tiere",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1954 Aufrufe, 2.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 968 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2152 zu 1567 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2153 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -141,8 +141,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "eines",
-  "jede"
+  "jede",
+  "eines"
  ],
  "top": [
   {
@@ -159,11 +159,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 2603,
-   "likes": 89,
+   "views": 2648,
+   "likes": 90,
    "comments": 1,
    "shares": 1,
-   "score": 4008
+   "score": 4068
   },
   {
    "id": 46,
