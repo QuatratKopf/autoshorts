@@ -1,802 +1,4 @@
 {
- "2026-12-07 13:00": {
-  "category": "fakten",
-  "topic": "Wie Frauen früher mit ihrer Periode umgingen – geprüfte Fakten: Stoffstreifen und Moos, Tampon-Legende, römische Mythen, erste Einwegbinden",
-  "trend": null,
-  "script": {
-   "title": "Periode früher: Was Frauen wirklich benutzten",
-   "description": "Wie kamen Frauen früher ohne Binden und Tampons durch ihre Periode?\nStoffreste und Moos im Mittelalter, wilde Mythen aus dem alten Rom und ein Verband aus dem Ersten Weltkrieg.\nWelcher Fakt hat dich am meisten überrascht?",
-   "hashtags": [
-    "#shorts",
-    "#geschichte",
-    "#wissen",
-    "#fakten",
-    "#periode",
-    "#mittelalter",
-    "#mythen",
-    "#aufklärung"
-   ],
-   "tags": [
-    "periode früher",
-    "geschichte der periode",
-    "geschichte der binde",
-    "mittelalter",
-    "mythen",
-    "historische fakten",
-    "aufklärung",
-    "wissen"
-   ],
-   "thumbnail": {
-    "image": "A young woman stands in a medieval old town and looks puzzled at folded linen strips.",
-    "text": "PERIODE OHNE BINDEN?",
-    "place": "oldtown",
-    "time": "day",
-    "actor": "du",
-    "action": "think",
-    "emotion": "worried",
-    "props": [
-     "stoffstreifen"
-    ],
-    "weather": ""
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "lila",
-     "hat": "",
-     "hair": "ponytail",
-     "hair_color": "blond",
-     "gender": "w",
-     "skin": "weiß"
-    },
-    "schwester": {
-     "shirt": "weiß",
-     "hat": "",
-     "hair": "bun",
-     "hair_color": "braun",
-     "gender": "w",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Die Erzählerin steht auf dem Platz einer alten Fachwerkstadt und hebt fragend die Schultern.",
-     "text": "Keine Binden, keine Tampons. Wie haben Frauen früher ihre Periode überstanden?",
-     "image": "Die Erzählerin steht auf dem Platz einer alten Fachwerkstadt und hebt fragend die Schultern.",
-     "who": [
-      "du"
-     ],
-     "place": "altstadt",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Periode"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Erzählerin zeigt auf dem alten Platz nach unten auf den Boden.",
-     "text": "Die Antwort lag über siebenhundert Jahre lang in einer Latrine in Norwegen.",
-     "image": "Die Erzählerin zeigt auf dem alten Platz nach unten auf den Boden.",
-     "who": [
-      "du"
-     ],
-     "place": "altstadt",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Norwegen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NORWEGEN · 13. JAHRHUNDERT"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": 330,
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Gefaltete Leinenstreifen liegen groß im Bild.",
-     "text": "Forscher fanden dort gefaltete Stoffstreifen aus dem Mittelalter, einer davon mit Blutspuren.",
-     "image": "Gefaltete Leinenstreifen liegen groß im Bild.",
-     "who": [],
-     "place": "altstadt",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Stoffstreifen"
-     ],
-     "overlay": null,
-     "shot": "insert",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "stoffstreifen"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Erzählerin steht neben einem Stapel Leinenstreifen und nickt.",
-     "text": "Leinenreste waren der Schutz von damals: benutzt, gewaschen und wieder benutzt.",
-     "image": "Die Erzählerin steht neben einem Stapel Leinenstreifen und nickt.",
-     "who": [
-      "du"
-     ],
-     "place": "altstadt",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "gewaschen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "WASCHEN STATT WEGWERFEN"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "stoffstreifen"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": 330,
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Im Wald zeigt die Erzählerin auf ein dickes Moospolster am Boden.",
-     "text": "Direkt daneben lag Moos. Torfmoos saugt enorm viel Flüssigkeit auf und wirkt sogar leicht antiseptisch.",
-     "image": "Im Wald zeigt die Erzählerin auf ein dickes Moospolster am Boden.",
-     "who": [
-      "du"
-     ],
-     "place": "wald",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Moos"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "moos"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": 330,
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Erzählerin hat im Wald eine Idee, neben ihr Moos und Leinenstreifen.",
-     "text": "Forscher vermuten: Das Moos steckte als Polster im Stoff.",
-     "image": "Die Erzählerin hat im Wald eine Idee, neben ihr Moos und Leinenstreifen.",
-     "who": [
-      "du"
-     ],
-     "place": "wald",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Polster"
-     ],
-     "overlay": null,
-     "shot": "close",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "moos"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "In der Wüste steht die Erzählerin fragend neben einer Pyramide und einer Papyrusrolle.",
-     "text": "Und die berühmten Tampons aus Papyrus im alten Ägypten?",
-     "image": "In der Wüste steht die Erzählerin fragend neben einer Pyramide und einer Papyrusrolle.",
-     "who": [
-      "du"
-     ],
-     "place": "wüste",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Papyrus"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "pyramide",
-      "papyrus"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": 330,
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Erzählerin schüttelt in der Wüste den Kopf, über ihr ein roter Stempel.",
-     "text": "Dafür gibt es keinen einzigen Beleg. Verbreitet hat die Geschichte vor allem die Werbung.",
-     "image": "Die Erzählerin schüttelt in der Wüste den Kopf, über ihr ein roter Stempel.",
-     "who": [
-      "du"
-     ],
-     "place": "wüste",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Beleg"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "KEIN BELEG",
-      "color": "red"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Notizzettel erklärt das Wort Tampon.",
-     "text": "Das Wort Tampon meinte früher bloß einen Stopfen für Wunden.",
-     "image": "Ein Notizzettel erklärt das Wort Tampon.",
-     "who": [
-      "du"
-     ],
-     "place": "wüste",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Stopfen"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "TAMPON",
-      "text": "früher: Stopfen für Wunden"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": 330,
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine alte Schriftrolle liegt groß im Bild.",
-     "text": "Richtig wild wird es in der Schriftrolle eines römischen Gelehrten, fast zweitausend Jahre alt.",
-     "image": "Eine alte Schriftrolle liegt groß im Bild.",
-     "who": [],
-     "place": "altstadt",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "römischen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ROM · VOR 2000 JAHREN"
-     },
-     "shot": "insert",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Erzählerin steht erschrocken auf einem kahlen Acker.",
-     "text": "Er schrieb: Berührt eine Frau während ihrer Periode das Getreide, wird es unfruchtbar.",
-     "image": "Die Erzählerin steht erschrocken auf einem kahlen Acker.",
-     "who": [
-      "du"
-     ],
-     "place": "feld",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "unfruchtbar"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "MYTHOS: ERNTE VERDIRBT"
-     },
-     "shot": "wide",
-     "backdrop": {
-      "sky": "day",
-      "ground": "soil",
-      "elements": [
-       "fields"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": 330,
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Liste zählt die Mythen auf.",
-     "text": "Spiegel werden trüb, Messer stumpf und Bienen fallen tot vom Himmel.",
-     "image": "Eine Liste zählt die Mythen auf.",
-     "who": [
-      "du"
-     ],
-     "place": "feld",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Bienen"
-     ],
-     "overlay": {
-      "type": "checklist",
-      "title": "ANGEBLICH",
-      "items": [
-       "Spiegel trüb",
-       "Messer stumpf",
-       "Bienen tot"
-      ]
-     },
-     "shot": "wide",
-     "backdrop": {
-      "sky": "day",
-      "ground": "soil",
-      "elements": [
-       "fields"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "",
-       "pos": 330,
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Über dem Acker tobt ein Gewitter, die Erzählerin steht mit ausgebreiteten Armen davor.",
-     "text": "Derselbe Mann behauptete aber auch: Ihr Anblick vertreibt Hagel, Sturm und Blitze.",
-     "image": "Über dem Acker tobt ein Gewitter, die Erzählerin steht mit ausgebreiteten Armen davor.",
-     "who": [
-      "du"
-     ],
-     "place": "feld",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Blitze"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "MYTHOS: WETTER-ZAUBER"
-     },
-     "shot": "wide",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "soil",
-      "elements": [
-       "fields"
-      ]
-     },
-     "time": "day",
-     "weather": "storm",
-     "props": [
-      "lightning"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cheer",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Erzählerin schüttelt auf dem alten Platz den Kopf.",
-     "text": "Nichts davon stimmt. Trotzdem hielten sich solche Märchen jahrhundertelang.",
-     "image": "Die Erzählerin schüttelt auf dem alten Platz den Kopf.",
-     "who": [
-      "du"
-     ],
-     "place": "altstadt",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Märchen"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "STIMMT NICHT",
-      "color": "red"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine weiße Binde liegt groß im Bild.",
-     "text": "Erst Ende des neunzehnten Jahrhunderts lagen die ersten Einwegbinden im Laden.",
-     "image": "Eine weiße Binde liegt groß im Bild.",
-     "who": [],
-     "place": "altstadt",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Einwegbinden"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ENDE 19. JAHRHUNDERT"
-     },
-     "shot": "insert",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "binde"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Krankenschwester steht im Krankenhaus und hat eine Idee.",
-     "text": "Der Durchbruch kam im Ersten Weltkrieg: Krankenschwestern benutzten Verbandsmaterial aus Zellstoff.",
-     "image": "Eine Krankenschwester steht im Krankenhaus und hat eine Idee.",
-     "who": [
-      "schwester"
-     ],
-     "place": "krankenhaus",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Krankenschwestern"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ERSTER WELTKRIEG"
-     },
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "schwester",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Zwei Balken wachsen um die Wette.",
-     "text": "Der saugte fünfmal so viel auf wie Baumwolle.",
-     "image": "Zwei Balken wachsen um die Wette.",
-     "who": [],
-     "place": "krankenhaus",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "fünfmal"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "compare",
-      "left": "BAUMWOLLE",
-      "right": "ZELLSTOFF",
-      "value": "1×",
-      "sub": "5×"
-     }
-    },
-    {
-     "see": "Die Erzählerin freut sich neben einer Binde.",
-     "text": "Kurz nach dem Krieg wurde daraus Kotex, die erste Binde, die sich wirklich durchsetzte.",
-     "image": "Die Erzählerin freut sich neben einer Binde.",
-     "who": [
-      "du"
-     ],
-     "place": "wohnzimmer",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Binde"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "binde"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cheer",
-       "emotion": "happy",
-       "emote": "",
-       "pos": 330,
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Erzählerin spricht freundlich in die Kamera.",
-     "text": "Ein Verband aus dem Krieg hat verändert, wie die halbe Welt ihre Tage erlebt. Hättest du das gewusst?",
-     "image": "Die Erzählerin spricht freundlich in die Kamera.",
-     "who": [
-      "du"
-     ],
-     "place": "wohnzimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "gewusst"
-     ],
-     "overlay": null,
-     "shot": "close",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "Prüfung",
-  "remake": false,
-  "needs": [],
-  "title": "Periode früher: Was Frauen wirklich benutzten",
-  "created": 1796581338.2607846
- },
  "2026-12-07 18:00": {
   "category": "motivation",
   "topic": "Du bist nicht müde, du machst nur die falschen Dinge",
@@ -2739,5 +1941,663 @@
   "needs": [],
   "title": "Vier Dinge, die dein Gehirn nachts erfindet",
   "created": 1796674435.5220158
+ },
+ "2026-12-08 18:00": {
+  "category": "whatif",
+  "topic": "Was wäre, wenn das weltweite Internet für 24 Stunden komplett ausfällt?",
+  "trend": {
+   "title": "cyber attack",
+   "source": "Google Trends",
+   "news": [
+    {
+     "title": "Australia's Woolworths says customer data sample published online after cyber attack",
+     "url": "https://www.reuters.com/business/media-telecom/australias-woolworths-says-customer-data-sample-published-online-after-cyber-2026-12-07/",
+     "source": "Reuters"
+    },
+    {
+     "title": "Woolworths apologises to customers as online shopping shut down after second cyber-attack",
+     "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Woolworths app and website now down days after major cyber hack",
+     "url": "https://www.nine.com.au/lifestyle/money/woolworths-app-website-down-after-cyber-attack-20261208-p61krq.html",
+     "source": "Nine.com.au"
+    }
+   ],
+   "summary": ""
+  },
+  "script": {
+   "title": "Internet 24h weg: Das passiert am ersten Tag!",
+   "description": "Was passiert, wenn das weltweite Internet für 24 Stunden komplett ausfällt?\nWir spielen das Chaos Schritt für Schritt durch – von Minute eins bis Tag zwei.\nKönntest du einen Tag ohne Internet und Smartphone überleben?",
+   "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#internet",
+    "#cyberattack",
+    "#tech",
+    "#wissen",
+    "#viral",
+    "#fyp"
+   ],
+   "tags": [
+    "Internet-Ausfall",
+    "Was wäre, wenn",
+    "cyberattacke",
+    "blackout",
+    "technik",
+    "welt ohne internet",
+    "zukunft",
+    "wissen shorts"
+   ],
+   "thumbnail": {
+    "place": "worldmap",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "router"
+    ],
+    "weather": "",
+    "image": "Close-up of a young man staring in pure panic at a smartphone screen showing a red 'NO SIGNAL' icon, glowing background in a dark room, high contrast",
+    "text": "INTERNET STIRBT 24H"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "lila",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "gender": "w",
+     "glasses": false,
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Die Weltkugel zeigt das globale Internet, das plötzlich erlischt.",
+     "text": "Das weltweite Internet fällt für vierundzwanzig Stunden komplett aus.",
+     "image": "Close up of a smartphone in hand showing a bright red exclamation mark and no signal icon",
+     "who": [
+      "du"
+     ],
+     "place": "worldmap",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "Cyberattacke"
+     ],
+     "status": "STATUS: OFFLINE",
+     "overlay": {
+      "type": "card",
+      "text": "INTERNET TOT"
+     },
+     "time": "day",
+     "props": [
+      "router"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "see": "Du schaust verwirrt auf dein Smartphone, auf dem der Stream stoppt.",
+     "text": "In den ersten Sekunden merkst du nur, dass dein Stream stoppt und Nachrichten nicht mehr senden.",
+     "image": "Young woman looking at her frozen phone screen with a confused and shocked expression",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Stream stoppt"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "display"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "In den Straßen der Stadt bricht sofort Unruhe aus.",
+     "text": "Doch schon nach fünf Minuten bricht in den Städten das erste Chaos aus.",
+     "image": "Cars trapped in a traffic jam at an intersection with black, dark traffic lights",
+     "who": [],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "whoosh",
+     "highlight": [
+      "Chaos"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "5 MINUTEN"
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "crowd": "worried",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ampeln spielen verrückt und Autos stoppen abrupt.",
+     "text": "Navis fallen schlagartig aus, Flüge bleiben am Boden und Ampelschaltungen spielen komplett verrückt.",
+     "image": "Car dashboard with GPS display showing a dead battery signal and blinking red warning",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Navis fallen"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "trafficlight",
+      "car"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "crowd": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst ratlos an der Kasse im Supermarkt, weil die Kartenzahlung nicht klappt.",
+     "text": "Nach einer Stunde stehst du im Supermarkt und kannst deinen Einkauf nicht bezahlen.",
+     "image": "People standing at supermarket checkout with blank black register screens",
+     "who": [
+      "du"
+     ],
+     "place": "supermarket",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Supermarkt"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "1 STUNDE"
+     },
+     "time": "day",
+     "props": [
+      "kasse",
+      "cart"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "worried",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Geldautomat zeigt einen Systemfehler an und gibt kein Geld heraus.",
+     "text": "Kartenzahlungen funktionieren weltweit nicht mehr und Geldautomaten spucken keinen einzigen Schein aus.",
+     "image": "ATM screen showing a giant red cross and Error text in bright letters",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Kartenzahlungen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "DEAKTIVIERT",
+      "color": "red"
+     },
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "crowd": "worried",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du blickst nachdenklich aus dem Fenster auf die Straße.",
+     "text": "Bleibt die Frage, ob wenigstens Strom und Wasser unberührt weiterlaufen.",
+     "image": "Abstract graphic of power grid control panel blinking with red warning indicators",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Strom"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein modernes Umspannwerk gerät ins Stocken.",
+     "text": "Leider nein: Viele moderne Umspannwerke brauchen das Netz zur Steuerung.",
+     "image": "Dark server room with large cooling pipes and blinking warning lights",
+     "who": [],
+     "place": "powerplant",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Steuerung"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NETZ-COLLAPSE"
+     },
+     "time": "day",
+     "props": [
+      "sicherungskasten"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "In den ersten Metropolen schalten sich die Lichter aus.",
+     "text": "Nach zwölf Stunden fällt in ersten Metropolen stellenweise der Strom aus.",
+     "image": "Digital countdown timer hitting twelve hours on a dark blurred city background",
+     "who": [],
+     "place": "headquarters",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Strom aus"
+     ],
+     "overlay": {
+      "type": "timer",
+      "value": "12:00:00",
+      "kicker": "BLACKOUT STUFE"
+     },
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Börsenkurve stürzt rasant in die Tiefe.",
+     "text": "Du denkst, die Firmen verlieren jetzt ein paar Millionen Euro. Falsch!",
+     "image": "Stock market graph plummeting into deep red numbers",
+     "who": [],
+     "place": "serverroom",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Falsch"
+     ],
+     "overlay": {
+      "type": "chart",
+      "kicker": "WELTWIRTSCHAFT",
+      "value": "50 MRD. €",
+      "label": "SCHADEN PRO TAG"
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein riesiger wirtschaftlicher Schaden summiert sich auf einer Anzeigetafel.",
+     "text": "Experten schätzen den weltweiten wirtschaftlichen Schaden auf weit über fünfzig Milliarden Euro ab.",
+     "image": "Digital map of the globe showing financial loss numbers popping up everywhere",
+     "who": [],
+     "place": "germany",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "fünfzig Milliarden"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "SCHADEN",
+      "value": 50,
+      "unit": "MILLIARDEN EURO",
+      "sub": "GESCHÄTZT PRO TAG"
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Menschen stehen panisch vor überlasteten Notruf-Stationen.",
+     "text": "Die Notrufe sind völlig überlastet, weil Millionen Menschen zeitgleich in Panik geraten.",
+     "image": "Crowd of panicked people on city street looking at their non-functional phones",
+     "who": [],
+     "place": "hospital",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "Panik"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "crowd": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Häuser sitzen im kompletten Dunkeln.",
+     "text": "Nach zwanzig Stunden sitzen die meisten Häuser im Dunkeln.",
+     "image": "Girl sitting in dark living room with only a single lit candle on the table",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Dunkeln"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "20 STUNDEN"
+     },
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du sitzt bei Kerzenschein und liest ein altes Buch.",
+     "text": "Man liest wieder alte Bücher oder unterhält sich aus Verzweiflung tatsächlich mit den Nachbarn.",
+     "image": "Girl holding an old paper book in candlelight with a slightly amused expression",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "alte Bücher"
+     ],
+     "overlay": null,
+     "time": "night",
+     "props": [
+      "candle",
+      "lehrbuch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Plötzlich springen die Router und Lampen wieder an.",
+     "text": "Punkt vierundzwanzig Stunden später springen die Router plötzlich wieder an.",
+     "image": "Wi-Fi router lights turning from red to glowing bright green",
+     "who": [],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Router"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "WIEDER ONLINE"
+     },
+     "time": "day",
+     "props": [
+      "router",
+      "glühbirne"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Millionen Benachrichtigungen prasseln auf das Smartphone ein.",
+     "text": "Millionen Benachrichtigungen prasseln auf einmal auf dein Smartphone ein.",
+     "image": "Phone screen bursting with hundreds of notification popups at once",
+     "who": [],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "Benachrichtigungen"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "display"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Server überhitzen und stürzen durch den plötzlichen Datenstau ab.",
+     "text": "Das Netz läuft wieder, aber der Datenstau bringt die ersten Server direkt erneut zum Absturz.",
+     "image": "Girl holding phone with mixed surprise and disbelief face",
+     "who": [
+      "du"
+     ],
+     "place": "serverroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Absturz"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "OVERLOAD",
+      "color": "orange"
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du betrachtest nachdenklich ein freiliegendes Erdkabel im Boden.",
+     "text": "Am Ende merkst du, wie abhängig unsere Welt von Kabeln im Boden ist.",
+     "image": "Girl looking forward with a thoughtful smile, dark room slowly brightening",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "abhängig"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine globale Cyberattacke legt das gesamte Internet lahm.",
+     "text": "Stell dir vor, eine globale Cyberattacke legt das gesamte Welt-Internet für vierundzwanzig Stunden lahm.",
+     "image": "Close up of smartphone screen flashing red warning icon on desk",
+     "who": [
+      "du"
+     ],
+     "place": "worldmap",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Cyberattacke"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "router"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "umspannwerk"
+  ],
+  "title": "Internet 24h weg: Das passiert am ersten Tag!",
+  "created": 1796725766.316599
  }
 }
