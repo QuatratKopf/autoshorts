@@ -1205,49 +1205,32 @@
  "2026-12-08 18:00": {
   "category": "whatif",
   "topic": "Was wäre, wenn das weltweite Internet für 24 Stunden komplett ausfällt?",
-  "trend": {
-   "title": "cyber attack",
-   "source": "Google Trends",
-   "news": [
-    {
-     "title": "Australia's Woolworths says customer data sample published online after cyber attack",
-     "url": "https://www.reuters.com/business/media-telecom/australias-woolworths-says-customer-data-sample-published-online-after-cyber-2026-12-07/",
-     "source": "Reuters"
-    },
-    {
-     "title": "Woolworths apologises to customers as online shopping shut down after second cyber-attack",
-     "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Woolworths app and website now down days after major cyber hack",
-     "url": "https://www.nine.com.au/lifestyle/money/woolworths-app-website-down-after-cyber-attack-20261208-p61krq.html",
-     "source": "Nine.com.au"
-    }
-   ],
-   "summary": ""
-  },
+  "trend": null,
+  "provider": "Prüfung",
+  "remake": false,
+  "needs": [],
+  "title": "24 Stunden ohne Internet: Das passiert wirklich",
   "script": {
-   "title": "Internet 24h weg: Das passiert am ersten Tag!",
-   "description": "Was passiert, wenn das weltweite Internet für 24 Stunden komplett ausfällt?\nWir spielen das Chaos Schritt für Schritt durch – von Minute eins bis Tag zwei.\nKönntest du einen Tag ohne Internet und Smartphone überleben?",
+   "title": "24 Stunden ohne Internet: Das passiert wirklich",
+   "description": "Was passiert, wenn das Internet einen ganzen Tag lang weltweit ausfällt?\nKeine Kartenzahlung, kein Geldautomat, Chaos am Flughafen – aber Strom, Wasser und GPS laufen weiter.\nWie lange würdest du ohne Netz durchhalten?",
    "hashtags": [
     "#shorts",
-    "#whatif",
+    "#waswärewenn",
     "#internet",
-    "#cyberattack",
-    "#tech",
+    "#technik",
     "#wissen",
-    "#viral",
-    "#fyp"
+    "#offline",
+    "#fyp",
+    "#viral"
    ],
    "tags": [
-    "Internet-Ausfall",
-    "Was wäre, wenn",
-    "cyberattacke",
-    "blackout",
-    "technik",
+    "internet ausfall",
+    "was wäre wenn",
     "welt ohne internet",
-    "zukunft",
+    "offline",
+    "seekabel",
+    "technik",
+    "kartenzahlung",
     "wissen shorts"
    ],
    "thumbnail": {
@@ -1260,8 +1243,8 @@
      "router"
     ],
     "weather": "",
-    "image": "Close-up of a young man staring in pure panic at a smartphone screen showing a red 'NO SIGNAL' icon, glowing background in a dark room, high contrast",
-    "text": "INTERNET STIRBT 24H"
+    "image": "",
+    "text": "24 STUNDEN OFFLINE"
    },
    "wishes": [],
    "toon": true,
@@ -1278,24 +1261,17 @@
    },
    "scenes": [
     {
-     "see": "Die Weltkugel zeigt das globale Internet, das plötzlich erlischt.",
-     "text": "Das weltweite Internet fällt für vierundzwanzig Stunden komplett aus.",
-     "image": "Close up of a smartphone in hand showing a bright red exclamation mark and no signal icon",
-     "who": [
-      "du"
-     ],
+     "text": "Stell dir vor, das Internet fällt aus – weltweit, für volle vierundzwanzig Stunden.",
+     "image": "",
+     "who": [],
      "place": "worldmap",
-     "camera": "zoom_in",
+     "camera": "still",
      "sfx": "boom",
-     "highlight": [
-      "Cyberattacke"
-     ],
-     "status": "STATUS: OFFLINE",
-     "overlay": {
-      "type": "card",
-      "text": "INTERNET TOT"
-     },
+     "highlight": [],
+     "overlay": null,
+     "see": "Stell dir vor, das Internet fällt aus – weltweit, für volle vierundzwanzig Stunden.",
      "time": "day",
+     "weather": "",
      "props": [
       "router"
      ],
@@ -1304,25 +1280,52 @@
      "mood": "tense",
      "who_desc": "",
      "place_desc": "",
-     "hud": ""
+     "hud": "",
+     "status": ""
     },
     {
-     "see": "Du schaust verwirrt auf dein Smartphone, auf dem der Stream stoppt.",
-     "text": "In den ersten Sekunden merkst du nur, dass dein Stream stoppt und Nachrichten nicht mehr senden.",
-     "image": "Young woman looking at her frozen phone screen with a confused and shocked expression",
+     "text": "Sechs Milliarden Menschen sind auf einen Schlag offline.",
+     "image": "",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Sechs Milliarden Menschen sind auf einen Schlag offline.",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": "",
+     "graphic": {
+      "type": "number",
+      "value": "6 MRD.",
+      "label": "MENSCHEN OFFLINE",
+      "dark": true
+     }
+    },
+    {
+     "text": "Dein Stream bleibt stehen, und keine einzige Nachricht geht mehr raus.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "livingroom",
      "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Stream stoppt"
-     ],
+     "sfx": "none",
+     "highlight": [],
      "overlay": null,
+     "see": "Dein Stream bleibt stehen, und keine einzige Nachricht geht mehr raus.",
      "time": "day",
+     "weather": "",
      "props": [
-      "display"
+      "tv"
      ],
      "actors": [
       {
@@ -1343,75 +1346,19 @@
      "status": ""
     },
     {
-     "see": "In den Straßen der Stadt bricht sofort Unruhe aus.",
-     "text": "Doch schon nach fünf Minuten bricht in den Städten das erste Chaos aus.",
-     "image": "Cars trapped in a traffic jam at an intersection with black, dark traffic lights",
-     "who": [],
-     "place": "street",
-     "camera": "pan_left",
-     "sfx": "whoosh",
-     "highlight": [
-      "Chaos"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "5 MINUTEN"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "crowd": "worried",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ampeln spielen verrückt und Autos stoppen abrupt.",
-     "text": "Navis fallen schlagartig aus, Flüge bleiben am Boden und Ampelschaltungen spielen komplett verrückt.",
-     "image": "Car dashboard with GPS display showing a dead battery signal and blinking red warning",
-     "who": [],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Navis fallen"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [
-      "trafficlight",
-      "car"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst ratlos an der Kasse im Supermarkt, weil die Kartenzahlung nicht klappt.",
-     "text": "Nach einer Stunde stehst du im Supermarkt und kannst deinen Einkauf nicht bezahlen.",
-     "image": "People standing at supermarket checkout with blank black register screens",
+     "text": "Im Supermarkt piept die Kasse nur noch: Kartenzahlung nicht möglich.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "supermarket",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Supermarkt"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "1 STUNDE"
-     },
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Im Supermarkt piept die Kasse nur noch: Kartenzahlung nicht möglich.",
      "time": "day",
+     "weather": "",
      "props": [
       "kasse",
       "cart"
@@ -1428,59 +1375,103 @@
      ],
      "shot": "wide",
      "mood": "tense",
-     "crowd": "worried",
      "who_desc": "",
      "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Ein Geldautomat zeigt einen Systemfehler an und gibt kein Geld heraus.",
-     "text": "Kartenzahlungen funktionieren weltweit nicht mehr und Geldautomaten spucken keinen einzigen Schein aus.",
-     "image": "ATM screen showing a giant red cross and Error text in bright letters",
-     "who": [],
+     "text": "Also schnell zum Geldautomaten – doch auch der erreicht die Bank nicht mehr.",
+     "image": "",
+     "who": [
+      "du"
+     ],
      "place": "street",
      "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "Kartenzahlungen"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "DEAKTIVIERT",
-      "color": "red"
-     },
+     "highlight": [],
+     "overlay": null,
+     "see": "Also schnell zum Geldautomaten – doch auch der erreicht die Bank nicht mehr.",
      "time": "day",
+     "weather": "",
      "props": [
-      "money"
+      {
+       "type": "geldautomat",
+       "pos": 700
+      }
      ],
-     "actors": [],
-     "shot": "event",
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "offleft",
+       "speaks": true,
+       "to": 400
+      }
+     ],
+     "shot": "wide",
      "mood": "tense",
-     "crowd": "worried",
      "who_desc": "",
      "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Du blickst nachdenklich aus dem Fenster auf die Straße.",
-     "text": "Bleibt die Frage, ob wenigstens Strom und Wasser unberührt weiterlaufen.",
-     "image": "Abstract graphic of power grid control panel blinking with red warning indicators",
-     "who": [],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Strom"
+     "text": "Wer jetzt noch Bargeld in der Tasche hat, ist klar im Vorteil.",
+     "image": "",
+     "who": [
+      "du"
      ],
+     "place": "supermarket",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
      "overlay": null,
+     "see": "Wer jetzt noch Bargeld in der Tasche hat, ist klar im Vorteil.",
      "time": "day",
+     "weather": "",
+     "props": [
+      "kasse"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "thumb",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "money"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am Flughafen geht fast nichts mehr, denn Buchung und Check-in laufen über Netzwerke.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "airport",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Am Flughafen geht fast nichts mehr, denn Buchung und Check-in laufen über Netzwerke.",
+     "time": "day",
+     "weather": "",
      "props": [],
      "actors": [
       {
        "id": "du",
-       "action": "think",
+       "action": "look_around",
        "emotion": "worried",
        "emote": "?",
        "pos": "center",
@@ -1488,33 +1479,44 @@
       }
      ],
      "shot": "wide",
-     "mood": "calm",
+     "mood": "tense",
      "who_desc": "",
      "place_desc": "",
      "hud": "",
-     "status": ""
+     "status": "",
+     "crowd": "worried"
     },
     {
-     "see": "Ein modernes Umspannwerk gerät ins Stocken.",
-     "text": "Leider nein: Viele moderne Umspannwerke brauchen das Netz zur Steuerung.",
-     "image": "Dark server room with large cooling pipes and blinking warning lights",
-     "who": [],
-     "place": "powerplant",
-     "camera": "pan_right",
+     "text": "Schon zweitausendvierundzwanzig legte ein einziges fehlerhaftes Update Millionen Rechner lahm.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "Steuerung"
-     ],
+     "highlight": [],
      "overlay": {
-      "type": "card",
-      "text": "NETZ-COLLAPSE"
+      "type": "tag",
+      "text": "JULI 2024"
      },
+     "see": "Schon zweitausendvierundzwanzig legte ein einziges fehlerhaftes Update Millionen Rechner lahm.",
      "time": "day",
+     "weather": "",
      "props": [
-      "sicherungskasten"
+      "computer"
      ],
-     "actors": [],
-     "shot": "event",
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
      "mood": "tense",
      "who_desc": "",
      "place_desc": "",
@@ -1522,50 +1524,17 @@
      "status": ""
     },
     {
-     "see": "In den ersten Metropolen schalten sich die Lichter aus.",
-     "text": "Nach zwölf Stunden fällt in ersten Metropolen stellenweise der Strom aus.",
-     "image": "Digital countdown timer hitting twelve hours on a dark blurred city background",
+     "text": "An nur einem Tag fielen weltweit mehr als fünftausend Flüge aus.",
+     "image": "",
      "who": [],
-     "place": "headquarters",
+     "place": "airport",
      "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Strom aus"
-     ],
-     "overlay": {
-      "type": "timer",
-      "value": "12:00:00",
-      "kicker": "BLACKOUT STUFE"
-     },
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Börsenkurve stürzt rasant in die Tiefe.",
-     "text": "Du denkst, die Firmen verlieren jetzt ein paar Millionen Euro. Falsch!",
-     "image": "Stock market graph plummeting into deep red numbers",
-     "who": [],
-     "place": "serverroom",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Falsch"
-     ],
-     "overlay": {
-      "type": "chart",
-      "kicker": "WELTWIRTSCHAFT",
-      "value": "50 MRD. €",
-      "label": "SCHADEN PRO TAG"
-     },
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "An nur einem Tag fielen weltweit mehr als fünftausend Flüge aus.",
      "time": "day",
+     "weather": "",
      "props": [],
      "actors": [],
      "shot": "graphic",
@@ -1573,114 +1542,108 @@
      "who_desc": "",
      "place_desc": "",
      "hud": "",
-     "status": ""
+     "status": "",
+     "graphic": {
+      "type": "number",
+      "value": "5.000+",
+      "label": "FLÜGE GESTRICHEN",
+      "sub": "AN EINEM TAG",
+      "dark": true
+     }
     },
     {
-     "see": "Ein riesiger wirtschaftlicher Schaden summiert sich auf einer Anzeigetafel.",
-     "text": "Experten schätzen den weltweiten wirtschaftlichen Schaden auf weit über fünfzig Milliarden Euro ab.",
-     "image": "Digital map of the globe showing financial loss numbers popping up everywhere",
-     "who": [],
-     "place": "germany",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "fünfzig Milliarden"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "SCHADEN",
-      "value": 50,
-      "unit": "MILLIARDEN EURO",
-      "sub": "GESCHÄTZT PRO TAG"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Menschen stehen panisch vor überlasteten Notruf-Stationen.",
-     "text": "Die Notrufe sind völlig überlastet, weil Millionen Menschen zeitgleich in Panik geraten.",
-     "image": "Crowd of panicked people on city street looking at their non-functional phones",
-     "who": [],
-     "place": "hospital",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "Panik"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Häuser sitzen im kompletten Dunkeln.",
-     "text": "Nach zwanzig Stunden sitzen die meisten Häuser im Dunkeln.",
-     "image": "Girl sitting in dark living room with only a single lit candle on the table",
+     "text": "Dein Navi findet den Weg trotzdem, denn GPS kommt direkt vom Satelliten.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "street",
      "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "Dunkeln"
+     "highlight": [],
+     "overlay": null,
+     "see": "Dein Navi findet den Weg trotzdem, denn GPS kommt direkt vom Satelliten.",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car",
+      "satellite"
      ],
-     "overlay": {
-      "type": "tag",
-      "text": "20 STUNDEN"
-     },
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
      "shot": "event",
-     "mood": "scary",
+     "mood": "calm",
      "who_desc": "",
      "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Du sitzt bei Kerzenschein und liest ein altes Buch.",
-     "text": "Man liest wieder alte Bücher oder unterhält sich aus Verzweiflung tatsächlich mit den Nachbarn.",
-     "image": "Girl holding an old paper book in candlelight with a slightly amused expression",
+     "text": "Strom und Wasser laufen zum Glück erst einmal weiter.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "livingroom",
+     "place": "kitchen",
      "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "alte Bücher"
-     ],
+     "sfx": "none",
+     "highlight": [],
      "overlay": null,
-     "time": "night",
+     "see": "Strom und Wasser laufen zum Glück erst einmal weiter.",
+     "time": "day",
+     "weather": "",
      "props": [
-      "candle",
-      "lehrbuch"
+      "faucet"
      ],
      "actors": [
       {
        "id": "du",
-       "action": "sit",
-       "emotion": "calm",
+       "action": "happy",
+       "emotion": "happy",
        "emote": "",
        "pos": "center",
        "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deine beste Nachrichtenquelle ist jetzt ein Radio mit Batterien.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Deine beste Nachrichtenquelle ist jetzt ein Radio mit Batterien.",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "radio"
       }
      ],
      "shot": "wide",
@@ -1691,24 +1654,112 @@
      "status": ""
     },
     {
-     "see": "Plötzlich springen die Router und Lampen wieder an.",
-     "text": "Punkt vierundzwanzig Stunden später springen die Router plötzlich wieder an.",
-     "image": "Wi-Fi router lights turning from red to glowing bright green",
+     "text": "Der Schaden ist trotzdem gewaltig.",
+     "image": "",
      "who": [],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Router"
+     "place": "serverroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Der Schaden ist trotzdem gewaltig.",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": "",
+     "graphic": {
+      "type": "chart",
+      "kicker": "WIRTSCHAFT",
+      "label": "",
+      "dark": true
+     }
+    },
+    {
+     "text": "Eine Schätzung kommt auf bis zu dreiundvierzig Milliarden Dollar – an einem einzigen Tag.",
+     "image": "",
+     "who": [],
+     "place": "serverroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Eine Schätzung kommt auf bis zu dreiundvierzig Milliarden Dollar – an einem einzigen Tag.",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": "",
+     "graphic": {
+      "type": "number",
+      "value": "43 MRD.",
+      "label": "DOLLAR SCHADEN",
+      "sub": "AN EINEM TAG",
+      "dark": true
+     }
+    },
+    {
+     "text": "Am Abend liest du zum ersten Mal seit Jahren wieder ein Buch.",
+     "image": "",
+     "who": [
+      "du"
      ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Am Abend liest du zum ersten Mal seit Jahren wieder ein Buch.",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "lehrbuch"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach vierundzwanzig Stunden blinkt der Router wieder grün.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
      "overlay": {
       "type": "card",
       "text": "WIEDER ONLINE"
      },
+     "see": "Nach vierundzwanzig Stunden blinkt der Router wieder grün.",
      "time": "day",
+     "weather": "",
      "props": [
-      "router",
-      "glühbirne"
+      "router"
      ],
      "actors": [
       {
@@ -1728,21 +1779,20 @@
      "status": ""
     },
     {
-     "see": "Millionen Benachrichtigungen prasseln auf das Smartphone ein.",
-     "text": "Millionen Benachrichtigungen prasseln auf einmal auf dein Smartphone ein.",
-     "image": "Phone screen bursting with hundreds of notification popups at once",
-     "who": [],
+     "text": "Sofort treffen Hunderte Nachrichten gleichzeitig auf deinem Handy ein.",
+     "image": "",
+     "who": [
+      "du"
+     ],
      "place": "livingroom",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "Benachrichtigungen"
-     ],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
      "overlay": null,
+     "see": "Sofort treffen Hunderte Nachrichten gleichzeitig auf deinem Handy ein.",
      "time": "day",
-     "props": [
-      "display"
-     ],
+     "weather": "",
+     "props": [],
      "actors": [
       {
        "id": "du",
@@ -1754,7 +1804,7 @@
        "hold": "phone"
       }
      ],
-     "shot": "wide",
+     "shot": "close",
      "mood": "tense",
      "who_desc": "",
      "place_desc": "",
@@ -1762,60 +1812,22 @@
      "status": ""
     },
     {
-     "see": "Server überhitzen und stürzen durch den plötzlichen Datenstau ab.",
-     "text": "Das Netz läuft wieder, aber der Datenstau bringt die ersten Server direkt erneut zum Absturz.",
-     "image": "Girl holding phone with mixed surprise and disbelief face",
-     "who": [
-      "du"
-     ],
-     "place": "serverroom",
+     "text": "Übrigens: Fast alle Daten zwischen den Kontinenten laufen durch Kabel am Meeresgrund.",
+     "image": "",
+     "who": [],
+     "place": "underwater",
      "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "Absturz"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "OVERLOAD",
-      "color": "orange"
-     },
+     "highlight": [],
+     "overlay": null,
+     "see": "Übrigens: Fast alle Daten zwischen den Kontinenten laufen durch Kabel am Meeresgrund.",
      "time": "day",
-     "props": [],
+     "weather": "",
+     "props": [
+      "seekabel"
+     ],
      "actors": [],
      "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du betrachtest nachdenklich ein freiliegendes Erdkabel im Boden.",
-     "text": "Am Ende merkst du, wie abhängig unsere Welt von Kabeln im Boden ist.",
-     "image": "Girl looking forward with a thoughtful smile, dark room slowly brightening",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "abhängig"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
      "mood": "calm",
      "who_desc": "",
      "place_desc": "",
@@ -1823,42 +1835,88 @@
      "status": ""
     },
     {
-     "see": "Eine globale Cyberattacke legt das gesamte Internet lahm.",
-     "text": "Stell dir vor, eine globale Cyberattacke legt das gesamte Welt-Internet für vierundzwanzig Stunden lahm.",
-     "image": "Close up of smartphone screen flashing red warning icon on desk",
+     "text": "Sie sind kaum dicker als ein Gartenschlauch und zusammen über eineinhalb Millionen Kilometer lang.",
+     "image": "",
+     "who": [],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Sie sind kaum dicker als ein Gartenschlauch und zusammen über eineinhalb Millionen Kilometer lang.",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": "",
+     "graphic": {
+      "type": "number",
+      "value": "1,5 MIO.",
+      "label": "KILOMETER SEEKABEL",
+      "dark": true
+     }
+    },
+    {
+     "text": "Die gute Nachricht: Einen Hauptschalter für das weltweite Netz gibt es nicht.",
+     "image": "",
+     "who": [],
+     "place": "worldmap",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "see": "Die gute Nachricht: Einen Hauptschalter für das weltweite Netz gibt es nicht.",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wie lange würdest du ohne Netz durchhalten?",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "worldmap",
+     "place": "livingroom",
      "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Cyberattacke"
-     ],
+     "sfx": "none",
+     "highlight": [],
      "overlay": null,
+     "see": "Wie lange würdest du ohne Netz durchhalten?",
      "time": "day",
-     "props": [
-      "router"
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
      ],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
+     "shot": "close",
+     "mood": "calm",
      "who_desc": "",
      "place_desc": "",
      "hud": "",
      "status": ""
     }
-   ],
-   "hud": "",
-   "countdown": null
+   ]
   },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "umspannwerk"
-  ],
-  "title": "Internet 24h weg: Das passiert am ersten Tag!",
-  "created": 1796725766.316599
+  "created": 1796744937.7745094
  },
  "2026-12-08 21:00": {
   "category": "comedy",

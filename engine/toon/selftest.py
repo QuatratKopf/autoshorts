@@ -1764,6 +1764,57 @@ def main():
         assert not w318.list_trouble({"scenes": [{"text": t_} for t_ in L]}), "„jeder Dreizehnte“ ist ein Anteil, kein dreizehnter Punkt einer Strichliste"
         assert w318.list_trouble({"scenes": [{"text": t_} for t_ in ["Drei Fehler.", "Erster Fehler: a.", "Neunzehnter Fehler: b.", "Ende."]]}), "echte Strichliste weiter erkannt"
     check("Prüfung 8.12. (Video 318): Aufwachen im Dunkeln – Gestalt am Schrank, Schritte im Flur, Augen, Schlafstarre im Bett, Licht an", _nacht318)
+
+    def _internet320():                                          # Video 320 „Internet 24h weg“: Weltkarte im ersten Bild wurde zur Straße mit Ampel, Geldautomat = Geldstapel, Flughafen = Bahnhof, GPS-Satz auf dem Mond
+        A = lambda act="idle", **kw: {"id": "du", "action": act, "emotion": "", "emote": "", "pos": "center", "speaks": True, **kw}           # noqa: E731
+        B = lambda text, place, **kw: {"text": text, "place": place, "time": "day", "mood": "tense", "actors": [], "props": [], **kw}        # noqa: E731
+        V = [B("Das weltweite Internet fällt für vierundzwanzig Stunden komplett aus.", "worldmap", props=["router"], shot="event"),
+             B("Dein Stream bleibt stehen, und keine einzige Nachricht geht mehr raus.", "livingroom", actors=[A("look_around", hold="phone")]),
+             B("Navis fallen aus, Flüge bleiben am Boden und Ampelschaltungen spielen verrückt.", "street", props=["trafficlight", "car"], shot="event", mood="panic", crowd="panic"),
+             B("Also schnell zum Geldautomaten – doch auch der erreicht die Bank nicht mehr.", "street", actors=[A("walk", pos="offleft", to="center")], props=["money"]),
+             B("Am Flughafen geht fast nichts mehr, denn Buchung und Check-in laufen über Netzwerke.", "station", actors=[A("look_around")], props=["plane"]),
+             B("An nur einem Tag fielen weltweit mehr als fünftausend Flüge aus.", "street", shot="graphic", graphic={"type": "number", "value": "5.000+", "label": "FLÜGE GESTRICHEN"}),
+             B("Dein Navi findet den Weg trotzdem, denn GPS kommt direkt vom Satelliten.", "street", actors=[A("point")], props=["car", "satellite"], mood="calm"),
+             B("Deine beste Nachrichtenquelle ist jetzt ein Radio mit Batterien.", "kitchen", actors=[A("sit", hold="radio")], mood="calm"),
+             B("Der Schaden ist trotzdem gewaltig.", "serverroom", shot="graphic", graphic={"type": "chart", "kicker": "WIRTSCHAFT"}),
+             B("Nach zwölf Stunden fällt in ersten Metropolen stellenweise der Strom aus.", "street", shot="event", mood="scary"),
+             B("Punkt vierundzwanzig Stunden später springen die Router plötzlich wieder an.", "livingroom", actors=[A("jump")], props=["router"], mood="happy"),
+             B("Fast alle Daten zwischen den Kontinenten laufen durch Kabel am Meeresgrund.", "underwater", shot="event", mood="calm"),
+             B("Sie sind zusammen über eineinhalb Millionen Kilometer lang.", "underwater", shot="graphic", graphic={"type": "number", "value": "1,5 MIO.", "label": "KILOMETER SEEKABEL"}, mood="calm"),
+             B("Die gute Nachricht: Einen Hauptschalter für das weltweite Netz gibt es nicht.", "worldmap", shot="event", mood="happy"),
+             B("Wie lange würdest du ohne Netz durchhalten?", "livingroom", actors=[A("think", emote="?")], shot="close", mood="calm")]
+        topic = "Was wäre, wenn das weltweite Internet für 24 Stunden komplett ausfällt? Internet 24h weg: Das passiert am ersten Tag!"
+        stage.direct(V, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(V))], topic, "whatif")
+        rp = lambda n_: stage.places.resolve(stage.backdrop(V[n_])) if not isinstance(stage.backdrop(V[n_]), dict) else "custom"             # noqa: E731
+        pk = lambda n_: [stage._pkey(q) for q in V[n_].get("props") or []]                                                                   # noqa: E731
+        assert rp(0) == "worldmap" and not V[0].get("_cold_open"), ("„Das weltweite Internet fällt aus“ bleibt auf der Weltkarte – kein Vorgriff auf die Straße mit der Ampel", V[0])
+        assert rp(3) == "street" and "geldautomat" in pk(3) and "money" not in pk(3), ("Geldautomat statt Geldstapel", V[3])
+        assert rp(4) == "airport" and "plane" not in pk(4), ("am Flughafen – nicht am Bahnhof; das Flugzeug steht auf dem Vorfeld, keines fliegt", V[4])
+        assert rp(6) not in ("space", "moon") and "satellite" in pk(6), ("GPS-Satz spielt auf der Erde, der Satellit steht am Himmel", V[6])
+        assert "tv" not in pk(7) and next(a for a in V[7]["actors"] if not a.get("kind")).get("hold") == "radio", ("Radio als Nachrichtenquelle: kein Fernseher in der Küche", V[7])
+        assert V[8].get("shot") == "graphic" and V[8]["graphic"].get("dark") is True, ("„Der Schaden ist gewaltig“: die Kurve fällt", V[8])
+        assert V[9].get("dark_city") and not V[10].get("dark_city") and not V[13].get("dark_city"), "Strom weg → dunkel; „springen wieder an“ → wieder hell"
+        assert rp(11) == "underwater" and pk(11) == ["seekabel"], ("Kabel am Meeresgrund: das Seekabel liegt im Bild", V[11])
+        assert V[12].get("shot") == "graphic" and V[12]["graphic"]["value"] == "1,5 MIO.", ("„eineinhalb Millionen“ ist gesagt – die Grafik bleibt", V[12])
+        assert rp(13) == "worldmap", ("zweites Kartenbild zum Schlusssatz: Grafik-Szenen und das erste Bild zählen nicht doppelt", V[13])
+        assert V[0].get("_map_out") is True and not V[13].get("_map_out"), "Ausfall: die Lichter der Weltkugel erlöschen – beim Schlusssatz leuchten sie"
+        lit_ = lambda im: sum(1 for px_ in im.convert("RGB").crop((140, 420, 940, 1220)).getdata() if px_[0] > 225 and px_[1] > 170 and px_[2] < 120)   # noqa: E731
+        assert lit_(frame(V[0], None, 0.3)) > lit_(frame(V[0], None, 3.2)) * 3, "nach drei Sekunden sind die gelben Punkte aus"
+        assert stage.spoken_number("1,5", "über eineinhalb Millionen Kilometer") and stage.spoken_number("2,5", "zweieinhalb Stunden") and not stage.spoken_number("1,5", "über zwei Millionen Kilometer")
+        assert stage._hint("Die Sonde fliegt am Satelliten vorbei durchs Weltall.") == "space", "echte Weltraum-Sätze bleiben im All"
+        cast = {"du": {"shirt": "lila", "gender": "w"}}
+        for sc_ in V:
+            assert frame(sc_, cast, 1.0).getbbox()
+        for pl_ in ("airport", "substation"):
+            assert stage.places.resolve(pl_) == pl_ and frame({"text": "x", "place": pl_, "time": "day", "actors": [A()], "props": []}, cast, 1.0).getbbox()
+        assert stage.places.resolve("Flughafen") == "airport" and stage.places.resolve("Umspannwerk") == "substation"
+        atm = frame({"text": "x", "place": "street", "time": "day", "actors": [], "props": [{"type": "geldautomat", "pos": 540}]}, cast, 0.1).convert("RGB").crop((440, 700, 640, 1250))
+        assert sum(1 for px_ in atm.getdata() if px_[2] > 140 and px_[0] < 110) > 2000, "der Geldautomat steht blau im Bild"
+        from .. import writer as w320
+        T = ["Das Internet fällt aus."] + [f"Satz {n_} ist hier." for n_ in range(8)]
+        assert len(w320.polish({"title": "t", "description": "d", "scenes": [{"text": t_} for t_ in T + ["Stell dir vor, eine globale Cyberattacke legt das Internet lahm."]]}, "x")["scenes"]) == 9, "der Einstieg steht nicht noch einmal am Schluss"
+        assert len(w320.polish({"title": "t", "description": "d", "scenes": [{"text": t_} for t_ in T + ["Wie lange würdest du durchhalten?"]]}, "x")["scenes"]) == 10
+    check("Prüfung 8.12. (Video 320): Internet-Ausfall – Weltkarte bleibt, Geldautomat, Flughafen, GPS auf der Erde, Seekabel, Kurve fällt", _internet320)
     check("Prüfung 3.12. (Video 287): Mensch im Gletscher – Figur im Eisblock, Stiefel im Eis, Wanderer als Finder", _eis287)
     check("Prüfung 3.12. (Video 284): Duell mit zwei Figuren, Euro ohne Europakarte, kein Regen im Büro", _duell284)
     check("Prüfung 3.12. (Video 282): Bus ohne Glasscheibe, Motor, Stuhl; Salami in der Hand des Mannes", _bus282)

@@ -1754,3 +1754,29 @@ die Figur ins Leere, Wortschöpfung „Nachwuchsbaby“.
 - Noch offen: Die Sitzhaltung auf der Bettkante ist in jeder Sitz-Szene dieselbe (Arme leicht nach vorn); Lauschen, Hand am Herz oder Griff zum Lichtschalter
   haben keine eigene Geste. Schritte, Herzschlag und Lichtschalter haben keinen eigenen Klang.
 
+## Prüfung 8.12.2026, 18-Uhr-Termin (Videos 320 → 321 „24 Stunden ohne Internet“, Kategorie `whatif`)
+- Auslöser: Das erste Bild („Das weltweite Internet fällt aus“) zeigte statt der Weltkugel eine Straße mit Ampel und Passanten; dieselbe Straße kam viermal.
+  „Geldautomaten spucken keinen Schein aus“ = Geldstapel auf dem Gehweg, „Umspannwerke“ = Kühltürme, „Flüge bleiben am Boden“ = Ampel, „Notrufe“ = Leute rennen
+  durchs Krankenhaus, nach „wieder online“ blieb alles dunkel, und der letzte Satz war der Einstieg („Stell dir vor, eine globale Cyberattacke …“). Dazu falsche
+  oder erfundene Angaben (Navis fallen aus, Ampeln spielen verrückt, Stromausfall nach zwölf Stunden, „weit über fünfzig Milliarden Euro“).
+- `stage._cold_open`: Steht das erste Bild auf einer Karte und nennt der Satz die Welt/das Land (`MAP_HINTS`), bleibt es dort – kein Vorgriff.
+- Karten-Zählung: Eine Szene, die schon auf der Karte steht, wurde doppelt gezählt; Vollbild-Grafiken mit „weltweit“ verbrauchten ein Kartenbild. Beides behoben
+  (sonst wurde die Weltkarte zum Schlusssatz zur Straße).
+- Karte bei Ausfall: `MAP_OUT_RE` („fällt aus“, „offline“, „lahmgelegt“ …) setzt `_map_out`; `extras.MAP_OUT` (gesetzt in `stage._prepare`) lässt die Lichtpunkte
+  in `draw_ambient` nacheinander erlöschen statt aufleuchten.
+- Neue Orte (`places.OUTDOOR_SPECS`, Mittelgrund `_mid_airport`, `_mid_substation`): `airport` (Halle, Kontrollturm, abgestelltes Flugzeug auf dem Vorfeld; Boden
+  `quay`, damit kein Straßenverkehr durchs Bild fährt; Passanten erlaubt) und `substation` (Transformatoren, Sammelschienen, Zaun, Strommasten). Hinweise in `HINTS`
+  („Flughafen“, „Flüge … am Boden“, „Umspannwerk“). Am Flughafen fliegt kein zweites Flugzeug am Himmel, solange niemand startet oder landet.
+- `_said_place`: „Am Flughafen geht …“ – ein Ortswort auf -en/-er galt als Eigenschaftswort vor dem nächsten Wort und ging verloren (`SAID_RE` hat jetzt die Gruppe `adj`).
+- Neue Dinge (`extras`): `geldautomat` (außer Betrieb: dunkler Bildschirm, rotes Kreuz; `TEXT_PROPS`, der Geldstapel daneben entfällt) und `seekabel` (liegt über dem
+  Sandhügel von `underwater`, Lichtpunkte laufen hindurch; `PIXEL_TALL`).
+- `_hint`: „GPS kommt vom Satelliten“ / „Navi“ spielt auf der Erde – nicht mehr im All (Auto und Figur standen auf dem Mond).
+- `spoken_number`: „eineinhalb/anderthalb/zweieinhalb …“ zählen als gesagte Zahl („1,5 MIO.“ fiel als erfunden weg). `CHART_DOWN_RE`: „Schaden“, „Verlust“, „Pleite“,
+  „Kollaps“ lassen die Kurve fallen. Stromausfall endet auch bei „wieder online“, „springen … wieder an“, „läuft wieder“.
+- `TEXT_PROPS`: „Nachrichtenquelle … Radio“ stellt keinen Fernseher mehr hin. `writer.polish`: Ein Schlusssatz, der mit „Stell dir vor“ beginnt und nichts fragt, entfällt.
+- Drehbuch: eigenes Drehbuch als Plan (224 Wörter, 21 Szenen). Geprüfte Angaben: rund 6 Milliarden Menschen online (ITU, Facts and Figures 2025); bis zu 43 Milliarden
+  Dollar Schaden an einem Tag (Atlas VPN auf Basis des NetBlocks-Rechners, 2023); 19. Juli 2024: fehlerhaftes Update, 8,5 Millionen Rechner, 5.078 gestrichene Flüge
+  (Cirium); Seekabel: gartenschlauchdick, über 1,5 Millionen Kilometer (TeleGeography 2026).
+- Selbsttest: `_internet320`.
+- Noch offen: kein eigener Kartenleser an der Kasse; der Satellit hängt in der Halbnahen tief über den Häusern; für Notruf/Leitstelle gibt es kein eigenes Bild.
+

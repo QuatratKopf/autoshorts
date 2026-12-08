@@ -2701,8 +2701,16 @@ def draw_ambient(layer, place, night, t):
             d.rectangle((700, 478, 800, 500), fill=(30, 40, 70, 255))
     if place in ("germany", "worldmap"):                          # Punkte leuchten nach und nach auf der Karte auf
         cols = ((250, 200, 70), (240, 110, 90), (120, 200, 250), (140, 220, 140))
+        n_pts = len(_map_pts(place))
         for i, (x, y) in enumerate(_map_pts(place)):
-            k = _pop(t, 0.2 + i * 0.05, 0.3)
+            if MAP_OUT[0]:                                        # „Das Internet fällt weltweit aus“: alle Punkte leuchten – und erlöschen nacheinander (stage setzt _map_out)
+                t_off = 0.7 + ((i * 7) % max(1, n_pts)) * (1.5 / max(1, n_pts))
+                if t >= t_off:
+                    d.ellipse((x - 7, y - 7, x + 7, y + 7), fill=(34, 40, 58, 255))
+                    continue
+                k = 1.0
+            else:
+                k = _pop(t, 0.2 + i * 0.05, 0.3)
             if k <= 0:
                 continue
             pul = 1 + 0.25 * math.sin(t * 3 + i)
@@ -6640,6 +6648,7 @@ SIZES.update({"foodtruck": (2.9, 1150), "foodtruck_closed": (2.9, 1150), "burger
 # ------------------------------------------------------------------ Tunnel durch die Erde (Ausbau 6.12.2026, Plan „Erde durchbohren: Was passiert, wenn du durch die Erde fällst?“)
 # Der Plan spielte 13 von 19 Sätzen in der Tropfsteinhöhle: Die Figur stand am Boden, während der Sprecher vom freien Fall, vom Vakuum und vom Erdmittelpunkt sprach.
 # Die Orte earthtunnel/earthmantle/earthcore (places.py) zeigen den Schacht; hier kommt die Bewegung dazu und die Vakuumpumpe.
+MAP_OUT = [False]        # Karte/Weltkugel: die Lichtpunkte erlöschen (Ausfall, Blackout) statt aufzuleuchten – gesetzt von stage._prepare aus scene["_map_out"]
 SHAFT = [""]             # "" langsam nach unten | fall (freier Fall) | fast (im Vakuum: ungebremst) | air (Luft bremst: Schlieren drücken von unten gegen die Figur)
                          # up (der Schwung trägt nach oben: die Wand läuft nach unten) | still (Stillstand/schwerelos: nur Funken) – setzt stage._prepare aus dem Szenen-Feld „_shaft“
 _SHAFT_SPEED = {"": 620.0, "fall": 1700.0, "fast": 3400.0, "air": 760.0, "up": -1900.0, "still": 0.0}
@@ -6868,3 +6877,63 @@ PROPS.update({"floorgap": p_floorgap, "floorgap_light": p_floorgap_light, "lamp_
 FLOOR_WIDE = FLOOR_WIDE + ("floorgap", "floorgap_light")
 PIXEL_TALL = ("floorgap", "floorgap_light", "lamp_bulb", "cans_wall")   # im Pixelmaß an ihrer Stelle gezeichnet wie FLOOR_FLAT, ragen aber über die Fußlinie (aufgestelltes Brett, Lampe, Stapel)
 PROP_ALIASES.update({"dielenspalt": "floorgap", "lose diele": "floorgap", "dosenstapel": "cans_wall", "konservenstapel": "cans_wall"})
+
+
+# ------------------------------------------------------------------ Prüfung 8.12.2026 (Video 320 „Internet 24h weg“): Geldautomat, Seekabel
+def p_geldautomat(d, x, t, s=1.0):
+    """Geldautomat außer Betrieb: „Geldautomaten spucken keinen einzigen Schein aus“ zeigte einen Stapel Geldscheine mitten auf der Straße.
+    Frei stehender Automat mit dunklem Bildschirm (rotes Kreuz blinkt), Tastenfeld, Kartenschlitz mit rotem Lämpchen und leerem Ausgabefach –
+    oben ein Geldschein-Zeichen, kein Schriftzug, kein Logo."""
+    _r(d, (x - 170, GROUND - 14, x + 170, GROUND + 8), (70, 76, 92), 8)                                                                    # Sockel
+    _r(d, (x - 150, GROUND - 640, x + 150, GROUND - 8), (62, 112, 176), 26)                                                               # Gehäuse
+    _r(d, (x - 150, GROUND - 640, x + 150, GROUND - 548), (40, 76, 132), 26, shade=False)                                                 # Kopfblende
+    d.rounded_rectangle((x - 52, GROUND - 622, x + 52, GROUND - 566), 8, fill=(120, 200, 130), outline=INK, width=5)                       # Geldschein-Zeichen
+    d.ellipse((x - 16, GROUND - 610, x + 16, GROUND - 578), fill=(210, 240, 214), outline=INK, width=4)
+    _r(d, (x - 118, GROUND - 520, x + 118, GROUND - 340), (30, 34, 46), 12, 6, shade=False)                                                # Bildschirm: dunkel
+    if int(t * 2.5) % 2 == 0:                                                                                                             # rotes Kreuz: außer Betrieb
+        d.line((x - 44, GROUND - 474, x + 44, GROUND - 386), fill=RED, width=18)
+        d.line((x + 44, GROUND - 474, x - 44, GROUND - 386), fill=RED, width=18)
+    else:
+        d.line((x - 44, GROUND - 474, x + 44, GROUND - 386), fill=(120, 44, 44), width=18)
+        d.line((x + 44, GROUND - 474, x - 44, GROUND - 386), fill=(120, 44, 44), width=18)
+    for r_ in range(3):                                                                                                                   # Tastenfeld
+        for c_ in range(3):
+            _r(d, (x - 118 + c_ * 42, GROUND - 312 + r_ * 40, x - 86 + c_ * 42, GROUND - 282 + r_ * 40), (232, 234, 240), 6, 4, shade=False)
+    _r(d, (x + 26, GROUND - 312, x + 118, GROUND - 278), (30, 34, 46), 8, 5, shade=False)                                                  # Kartenschlitz
+    d.ellipse((x + 94, GROUND - 266, x + 116, GROUND - 244), fill=(240, 60, 50) if int(t * 2.5) % 2 == 0 else (110, 40, 40), outline=INK, width=4)
+    _r(d, (x - 118, GROUND - 170, x + 118, GROUND - 118), (30, 34, 46), 10, 6, shade=False)                                                # Ausgabefach: leer
+    d.line((x - 96, GROUND - 144, x + 96, GROUND - 144), fill=(70, 76, 92), width=6)
+
+
+def _seabed_y(xs):
+    """Oberkante des Sandhügels im Ort „underwater“ (places.underwater: Ellipse um (540, 1750) mit den Halbachsen 740 und 570)."""
+    f = max(0.0, 1.0 - ((xs - 540) / 740.0) ** 2)
+    return 1750 - 570 * math.sqrt(f)
+
+
+def p_seekabel(d, x, t, s=1.0):
+    """Seekabel auf dem Meeresgrund: „… laufen durch Kabel am Meeresgrund“ zeigte nur einen Fisch. Ein armdickes dunkles Kabel mit gelben Schellen liegt quer
+    über dem Sandhügel und verschwindet an beiden Bildrändern; Lichtpunkte (die Daten) laufen hindurch."""
+    pts = [(xs, _seabed_y(xs) + 34 + 5 * math.sin(xs * 0.021)) for xs in range(-40, W + 60, 20)]
+    d.line(pts, fill=INK, width=44, joint="curve")
+    d.line(pts, fill=(58, 62, 78), width=30, joint="curve")
+    d.line([(a_, b_ - 7) for a_, b_ in pts], fill=(96, 102, 122), width=6, joint="curve")                                                   # Glanz
+    for k in range(0, len(pts), 7):                                                                                                       # gelbe Schellen
+        cx, cy = pts[k]
+        d.rounded_rectangle((cx - 12, cy - 24, cx + 12, cy + 24), 6, fill=(250, 206, 60), outline=INK, width=5)
+    for j in range(5):                                                                                                                    # Daten: Lichtpunkte laufen durchs Kabel
+        u = ((t * 0.34 + j / 5.0) % 1.0) * (len(pts) - 1)
+        i0 = int(u)
+        f = u - i0
+        cx = pts[i0][0] + (pts[min(i0 + 1, len(pts) - 1)][0] - pts[i0][0]) * f
+        cy = pts[i0][1] + (pts[min(i0 + 1, len(pts) - 1)][1] - pts[i0][1]) * f
+        d.ellipse((cx - 30, cy - 30, cx + 30, cy + 30), fill=(120, 230, 255, 70))
+        d.ellipse((cx - 12, cy - 12, cx + 12, cy + 12), fill=(210, 250, 255))
+
+
+PROPS.update({"geldautomat": p_geldautomat, "seekabel": p_seekabel})
+SIZES["geldautomat"] = (1.9, 1250)
+PIXEL_TALL = PIXEL_TALL + ("seekabel",)
+PROP_ALIASES.update({"geldautomaten": "geldautomat", "bankautomat": "geldautomat", "bankautomaten": "geldautomat", "bankomat": "geldautomat", "atm": "geldautomat",
+                     "unterseekabel": "seekabel", "tiefseekabel": "seekabel", "unterwasserkabel": "seekabel", "untersee-kabel": "seekabel", "seekabeln": "seekabel",
+                     "submarine cable": "seekabel", "undersea cable": "seekabel"})

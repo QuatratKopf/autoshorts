@@ -272,6 +272,7 @@ def _prepare(scene, cast):
     place = places.resolve(backdrop(scene))
     _PROP_MIN[0] = 300 if scene.get("_near") else MIN_PROP_PX
     extras.CLOCK_AT[0] = clock_time(scene.get("text"))
+    extras.MAP_OUT[0] = bool(scene.get("_map_out"))        # Ausfall auf der Karte: die Lichtpunkte gehen aus (Prüfung 8.12.2026, Video 320)
     extras.SHAFT[0] = str(scene.get("_shaft") or "")      # Tunnel durch die Erde: wie die Wand vorbeirast (stage._earth_story)
     extras.DOOR_OPEN[0] = bool(scene.get("_door_open"))
     MOURN[0] = bool(scene.get("_mourn"))                  # Beerdigung: Trauergäste und Verwandte tragen Schwarz (stage._funeral_story)
@@ -1373,6 +1374,10 @@ def spoken_number(value, text):
         w_m = w.lower().strip(".,;:!?")
         if n is None and len(w_m) > 6 and w_m.endswith(("mal", "fach", "fache", "fachen")) and not w_m.startswith(("ein", "manch", "viel", "mehr", "dies", "jedes", "nochm", "zum")):
             n = _number(re.sub(r"(?:mal|fach|fache|fachen)$", "", w_m))   # „fünfmal so viel“, „das Dreifache“: die Zahl ist gesagt (Prüfung 7.12.2026: Balken „1× gegen 5×“ fiel als erfunden weg)
+        if n is None and w_m in ("eineinhalb", "anderthalb"):
+            n = 1.5                                        # „eineinhalb Millionen Kilometer“: die Grafik „1,5 MIO.“ fiel als erfunden weg (Prüfung 8.12.2026)
+        elif n is None and w_m.endswith("einhalb") and _number(w_m[:-7]) is not None:
+            n = _number(w_m[:-7]) + 0.5                    # zweieinhalb, dreieinhalb …
         if n is not None:
             if prev_k and n < 1000 and nums:               # „viertausend siebenhundert“ ist eine Zahl (4700) – nicht 4000 und 700
                 nums[-1] += n
@@ -1693,7 +1698,9 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
         if place in MAPS and not isinstance(sc.get("backdrop"), dict) and _hint(sc.get("text")) is not None \
                 and not any(_re0.search(pat, sc["text"].lower()) for pat, _ in MAP_HINTS):
             sc["place"] = place = "park"                  # der Satz nennt einen Schauplatz (Ozean, Wald, Stadt …), nicht die ganze Welt: dort spielt die Szene
-        if place in MAPS:                                 # Karte höchstens zweimal pro Video – und nie zweimal hintereinander (zehn Sekunden dieselbe Weltkugel)
+        if place in MAPS and sc.get("shot") == "graphic" and graphics.clean(sc.get("graphic")):
+            pass                                          # eine Vollbild-Grafik zeigt die Karte gar nicht – sie zählt nicht mit (Prüfung 8.12.2026: die Weltkarte zum Schlusssatz wurde zur Straße)
+        elif place in MAPS:                               # Karte höchstens zweimal pro Video – und nie zweimal hintereinander (zehn Sekunden dieselbe Weltkugel)
             maps_used += 1
             if maps_used > 2:
                 sc["place"] = place = "street"
@@ -1896,14 +1903,18 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
                                     "emote": "!" if woke else "", "pos": "center", "speaks": False, "keep": True}]
             sc["crowd"], sc["shot"] = "", ""              # Schlafen und Aufwachen passiert im Bett – nicht auf der Straße zwischen Passanten
         lone0 = len(acts) <= 1 and all(str(a.get("action") or "talk").lower() in ("talk", "idle", "", "point", "think") for a in acts)
-        if not has_bd and not spooky and maps_used < 2 and lone0 and str(sc.get("shot") or "") != "insert" and (hint is None or place not in MAPS):
+        if not has_bd and not spooky and maps_used < 2 and lone0 and str(sc.get("shot") or "") != "insert" and (hint is None or place not in MAPS) \
+                and not (sc.get("shot") == "graphic" and graphics.clean(sc.get("graphic"))):   # hinter einer Vollbild-Grafik sieht man keine Karte: sie verbraucht keines der zwei Kartenbilder
             for pat, target in MAP_HINTS:                       # „in ganz Deutschland“, „weltweit“ → Kartenbild (höchstens zweimal)
                 if _re0.search(pat, str(sc.get("text") or "").lower()):
+                    if places.resolve(sc.get("place")) != target or isinstance(sc.get("backdrop"), dict):
+                        maps_used += 1                    # stand die Szene schon auf dieser Karte, ist sie oben gezählt – doppelt gezählt wurde die Weltkarte zum Schlusssatz zur Straße (Prüfung 8.12.2026)
                     sc["place"] = place = target
-                    maps_used += 1
                     break
         if places.resolve(sc.get("place")) in MAPS and not has_bd:   # auf der Karte stehen keine Figuren und Dinge
             sc["actors"], sc["props"], sc["crowd"], sc["weather"] = [], [], "", ""
+            if _re0.search(MAP_OUT_RE, str(sc.get("text") or "").lower()):
+                sc["_map_out"] = True                     # „Das weltweite Internet fällt aus“: die Lichter auf der Weltkugel erlöschen – sie leuchteten bisher munter auf
             sc["shot"] = "" if str(sc.get("shot") or "") in ("close", "insert", "event") else sc.get("shot")
             acts = []
         txt0 = str(sc.get("text") or "").lower()
@@ -1946,6 +1957,10 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
                     have.add(kind)
                     if len(sc["props"]) >= 2:
                         break
+        if _re0.search(r"geldautomat|bankautomat|bankomat", txt0) and "geldautomat" in [_pkey(q) for q in (sc.get("props") or [])]:
+            sc["props"] = [q for q in sc["props"] if _pkey(q) != "money"]   # der Automat, der nichts ausgibt, ist das Bild – kein Geldstapel daneben (Prüfung 8.12.2026, Video 320)
+        if not isinstance(backdrop(sc), dict) and places.resolve(backdrop(sc)) == "airport" and not _re0.search(r"hebt ab|heben ab|startet|starten|landet|landen|fliegt|fliegen", txt0):
+            sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q) != "plane"]   # am Flughafen steht das Flugzeug schon auf dem Vorfeld – kein zweites am Himmel, wenn „Flüge am Boden bleiben“ (Prüfung 8.12.2026)
         if _re0.search(r"jede[mnrs]? |überall|millionen|tausende|hunderte|schwarm|schwärme|unzählige|der ganze himmel|am himmel wimmel", txt0):
             for q in sc.get("props") or []:              # „vor jedem Fenster“, „Millionen Drohnen“ → mehrere davon im Bild
                 if extras.PROP_ALIASES.get(q["type"].lower(), q["type"].lower()) in ("drone", "plane", "ufo", "satellite", "meteor") and not q.get("count"):
@@ -2283,7 +2298,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
             sc["dark_city"] = True
             sc["mood"] = sc.get("mood") or "scary"
             power_out = True
-        elif power_out and not _re.search(r"strom (ist|kommt) (wieder|zurück)|wieder strom|lichter gehen (wieder )?an", txt):
+        elif power_out and not _re.search(r"strom (ist|kommt) (wieder|zurück)|wieder strom|lichter gehen (wieder )?an|wieder online|(?:springt|springen|geht|gehen|läuft|laufen) (?:\w+ ){0,4}wieder(?: an)?\b|netz (?:ist|läuft) wieder|wieder (?:hell|da)\b", txt):   # „… springen die Router plötzlich wieder an“: ab da ist es nicht mehr finster (Video 320: die letzten fünf Szenen blieben dunkel)
             sc["dark_city"] = True                    # der Strom bleibt weg: kein Verkehr, keine rauchenden Schlote
         else:
             power_out = False
@@ -9090,6 +9105,8 @@ def _cold_open(scenes):
     if rp0 and rp0 not in GENERIC and any(places.ALIASES.get(f_) == rp0 or f_ == rp0 for w_ in words0 for f_ in (w_, w_[:-1], w_[:-2]) if f_ not in SAID_SKIP):
         return                                            # „Ich stand auf einer Beerdigung …“: der Satz nennt seinen Ort und spielt dort – kein Vorgriff aufs Wohnzimmer (Video 167)
     low0 = str(scenes[0].get("text") or "").lower()
+    if rp0 in MAPS and any(places.resolve(tgt_) == rp0 and re.search(pat_, low0) for pat_, tgt_ in MAP_HINTS):
+        return                                            # „Das weltweite Internet fällt aus“ auf der Weltkarte: der Satz meint die ganze Welt – kein Vorgriff auf die Straße mit der Ampel (Prüfung 8.12.2026, Video 320)
     if clock_time(low0) or (re.search(r"nachttisch|\bbett\b|schlafzimmer|schläfst|schlafe\b|wach\w*\b", low0)
                              and any(isinstance(a, dict) and str(a.get("action") or "") == "sleep" for a in scenes[0].get("actors") or [])):
         return                                            # „Drei Uhr zwölf. Dein Handy vibriert auf dem Nachttisch.“: der Satz beschreibt genau diesen Augenblick – kein Vorgriff auf die Küche (Prüfung Video 192)
@@ -9446,6 +9463,8 @@ HINTS = [
     (r"leergekauft|leere regale|leeren regale|regale sind leer|regale leer|hamsterk|ausverkauft|geplündert", "supermarket_empty"),
     (r"vorräte.{0,30}(neige|knapp|leer|aus)|lebensmittel.{0,30}(knapp|leer|aus)|nichts mehr zu kaufen", "supermarket_empty"),
     (r"supermarkt|supermärkte|einkaufen|einkauf\b|lebensmittelladen|geschäfte|\bläden", "supermarket"),
+    (r"flughafen|flughäfen|rollfeld|abflughalle|startbahn|landebahn|flüge (?:\w+ ){0,3}am boden|flugzeuge (?:\w+ ){0,3}am boden", "airport"),   # Prüfung 8.12.2026 (Video 320): „Flüge bleiben am Boden“ spielte auf der Straße unter einer Ampel
+    (r"umspannwerk|trafostation", "substation"),
     (r"tankstelle|zapfsäule|tanken|benzin", "gasstation"),
     (r"kraftwerk|atomkraft|reaktor|stromnetz", "powerplant"),
     (r"strommast|stromleitung|hochspannung", {"elements": ["powerlines", "hills"]}),
@@ -9604,7 +9623,7 @@ CHART_RE = (r"aktienkurs|börsenkurs|börsenwert|marktwert|börsengang|aktie\w*\
             r"\bkurs\w*\b.{0,30}(steig|stieg|explod|schieß|schoss|fällt|fiel|stürz|brach|bricht|durch die decke)|"
             r"(umsatz|umsätze|gewinn|gewinne|verkaufszahlen|nutzerzahlen|nachfrage|bedarf)\b.{0,40}(steig|stieg|explod|wächst|wuchs|verdoppel|verzehnfach|schieß|schoss|bricht|brach|stürz|durch die decke)|"
             r"(explodier|steig|stieg|schieß|schoss|wächst|wuchs)\w*\b.{0,30}(aktienkurs|\bkurs\b|aktie|umsatz|umsätze|gewinn|verkaufszahlen|nutzerzahlen|nachfrage|bedarf|marktwert)")
-CHART_DOWN_RE = r"fällt|fiel|stürz|brach\b|bricht|crash|einbr|\bsinkt|\bsank|halbier|verlier|verlor|in den keller|abwärts"
+CHART_DOWN_RE = r"fällt|fiel|stürz|brach\b|bricht|crash|einbr|\bsinkt|\bsank|halbier|verlier|verlor|in den keller|abwärts|\bschaden\b|\bschäden\b|verlust|\bpleite|kollaps"   # „Der Schaden ist gewaltig“ mit steigender grüner Kurve (Prüfung 8.12.2026)
 TRAILER_VEHICLE_RE = r"anhänger|wohnwagen|camping|\blkw\b|lastwagen|sattelzug|kupplung|abschlepp|\bzieh\w*|\bzog\b|gezogen|\bfähr\w*|\bfuhr\w*|\bpark\w*"
 CHART_KICKERS = ((r"aufrufe|\bklicks?\b|\bviews\b|zuschauerzahl|abrufe", "AUFRUFE"),   # „93 Millionen Aufrufe“ unter der Überschrift „KURS“ (Video 277)
                  (r"aktie|börsenkurs|\bkurs", "AKTIENKURS"), (r"marktwert|börsenwert", "MARKTWERT"), (r"umsatz|umsätze", "UMSATZ"), (r"gewinn", "GEWINN"),
@@ -9670,22 +9689,27 @@ TEXT_PROPS = [(r"\b(?:weiche|rohe|flauschige|ungesponnene|gewaschene) wolle\b|\b
               (r"\bglas\b|\bgläser|trinken|getränk|\bdurst", "glass"), (r"kerze", "candle"), (r"konserve|vorrät|dosen", "cans"), (r"benzin|kanister|sprit", "canister"),
               (r"krankenwagen|rettungswagen|notarzt|sanitäter|rettungsdienst|rettungskräfte|einsatzkräfte|\bnotruf", "ambulance"), (r"polizeiauto|polizeiwagen|streifenwagen|\bpolizei\b|polizist", "police"),
               (r"\bautos?\b|\bstau\b|kleinwagen|sportwagen|\bpkw\b|karosserie|\bnavis?\b|navigationsgerät|navigationssystem", "car"), (r"\bbus\b|busse", "bus"), (r"lkw|lastwagen|lieferung|lieferkette", "truck"), (r"flugzeug|flieger|\bflüge", "plane"),
-              (r"satellit|\bgps\b", "satellite"), (r"rakete", "rocket"), (r"\bgeld|\beuro\b|kosten|(?<![a-zäöüß])teuer|preise|milliarden euro|bezahl", "money"),
+              (r"satellit|\bgps\b", "satellite"), (r"rakete", "rocket"),
+              (r"geldautomat|bankautomat|bankomat", "geldautomat"),   # Prüfung 8.12.2026 (Video 320): „Geldautomaten spucken keinen Schein aus“ zeigte einen Geldstapel auf der Straße
+              (r"seekabel|tiefseekabel|unterwasserkabel|kabel\w* (?:\w+ ){0,3}(?:am|auf dem|über den|durch den) (?:meeresgrund|meeresboden|ozeanboden|grund (?:des|der) (?:meeres|ozeans?|ozeane))", "seekabel"),
+              (r"\bgeld(?!automat)|\beuro\b|kosten|(?<![a-zäöüß])teuer|preise|milliarden euro|bezahl", "money"),
               (r"solar", "solarpanel"), (r"generator|notstrom|aggregat", "generator"), (r"\bfeuer\b|flammen|\bbrand\b|in brand|lichterloh|waldbr[aä]nd|\bbrände", "fire"), (r"\brauch\b|qualm", "smoke"),
               (r"vulkan|lava", "volcano"), (r"meteor|asteroid|komet", "meteor"), (r"tornado|wirbelsturm", "tornado"), (r"gewitter|\bblitz(?!schnell|artig|blank|sauber|gescheit)", "lightning"),
               (r"überschwemm|\bflut|hochwasser", "flood"), (r"erdbeben|boden reißt|erdkruste|fundament|reiß\w* .{0,40}\b(ab|auf)\b|bricht .{0,20}\bauf\b|\brisse\b|spalte", "crack"), (r"tsunami|riesenwelle|wasserwelle|wasserwand|wassermassen|flutwelle|monsterwelle|riesige\w* welle", "wave"), (r"orkan|hurrikan|\bsturm\b", "stormcloud"), (r"explo", "explosion"),
               (r"\bufo|außerirdisch", "ufo"), (r"polarlicht", "aurora"), (r"eisberg|\beis schmilzt", "ice"), (r"\bschiff|\bboot", "ship"),
               (r"fahrrad", "bike"), (r"kühlschrank", "fridge"), (r"einkaufswagen", "cart"), (r"tür\b|türen\b|klopft", "door"), (r"\buhr\b|uhrzeit", "clock"),
-              (r"\bfass\b|\bfässer|\bölfass|\bfässern|\böl\b", "barrel"), (r"\bzelt", "tent"), (r"ampel", "trafficlight"), (r"fernseh|nachrichten", "tv"), (r"computer|internet|server|zock|gaming|videospiel|ballerspiel|\bgamer|\bpc\b|laptop", "computer"),
+              (r"\bfass\b|\bfässer|\bölfass|\bfässern|\böl\b", "barrel"), (r"\bzelt", "tent"), (r"ampel", "trafficlight"), (r"fernseh|(?<!radio)nachrichten(?!quelle\w* (?:\w+ ){0,5}radio)", "tv"), (r"computer|internet|server|zock|gaming|videospiel|ballerspiel|\bgamer|\bpc\b|laptop", "computer"),
               (r"pflanze[n]? wachs|keim|\bsaat", "sprout"), (r"\bmoos(?!gummi)|moospolster|mooskissen", "moss"), (r"haarwurzel|haarbalg|härchen", "goosebumps"),
               (r"adrenalin|nebenniere|stresshormon", "adrenaline"), (FUR_RE, "fur")]   # „Gänsehaut“ selbst setzt stage._music (nicht als Ding des Themas in jeder zweiten Szene)
+MAP_OUT_RE = (r"fällt (?:\w+ ){0,8}aus\b|fallen (?:\w+ ){0,8}aus\b|ausfall|ausfällt|ausfallen|\boffline\b|erlischt|erlöschen|gehen? (?:\w+ ){0,3}aus\b|bricht (?:\w+ ){0,4}zusammen|"
+              r"blackout|lahmgelegt|leg\w* (?:\w+ ){0,8}lahm|abgeschaltet|schaltet (?:\w+ ){0,5}ab\b|\bweg\b|verschwindet")
 MAP_HINTS = ((r"ganz deutschland|in deutschland|deutschlandweit|bundesweit|bundesländer|jeder deutsche|alle deutschen", "germany"),
              (r"weltweit|auf der ganzen welt|alle länder|rund um den globus|weltbevölkerung|alle kontinente|die ganze erde|die ganze welt", "worldmap"))
 # Tiere neben Menschen: Größe im Verhältnis zur Figur (1.0 = menschengroß). „Riesen…“-Themen heben das auf (giant).
 CREATURE_SIZE = {"cheetah": 1.0, "eagle": 0.8, "flea": 0.4, "shrimp": 0.5, "mantis": 0.5, "jelly": 0.6, "axolotl": 0.5, "tardigrade": 0.5, "brain": 1.6, "spider": 0.38, "cat": 0.42, "dog": 0.55, "bird": 0.45, "bee": 0.45, "wasp": 0.45, "diver": 1.1, "dolphin": 1.0, "cow": 0.9, "pig": 0.6, "chimp": 0.75, "mosquito": 0.45, "fly": 0.45, "lion": 1.15, "whale": 1.4, "chimera": 1.05, "frog": 0.34, "woodfrog": 0.34, "platypus": 0.55, "puffer": 0.6, "angler": 0.9, "wecker": 0.72, "coffeemaker": 0.95, "vacuum": 1.1, "robovac": 0.74, "robovac_cat": 0.9, "sabertooth": 1.1, "badger": 0.6, "cobra": 0.7, "snake": 0.6, "mammoth": 1.6, "hyena": 0.9, "hyena_cub": 0.42}
 GIANT_RE = r"riesen|riesig|gigant|monströs|so groß wie|meterhoh|haushoh|mutier"
 # Nur hier laufen Passanten durchs Bild – auf dem Feld, im Wald, im Keller ist niemand unterwegs
-CROWD_PLACES = ("headquarters", "street", "park", "village", "beach", "icesea", "harbor", "gasstation", "station", "transit", "supermarket", "supermarket_empty", "hospital", "office",
+CROWD_PLACES = ("headquarters", "street", "park", "village", "beach", "icesea", "harbor", "gasstation", "airport", "station", "transit", "supermarket", "supermarket_empty", "hospital", "office",
                 "classroom", "restaurant", "church", "chapel")
 CROWD_ELEMENTS = ("city", "village", "street", "houses")
 
@@ -9722,7 +9746,7 @@ TOPIC_PLACES = ("cinema", "restaurant", "hospital", "supermarket", "station", "s
 SAID_SKIP = {"gang", "welt", "world", "karte", "map", "deutschland", "deutschlandkarte", "eis", "home", "house", "outside", "server", "zug",
              "natur", "laden", "geschäft", "firma", "konzern", "stadt", "city"}
 SAID_RE = (r"\b(?:im|ins|am|zum|zur|beim|vom|aus dem|aus der|auf dem|auf der|in (?:der|die|den|dem|das|einem|einer|einen|deinen|deinem|deiner|"
-           r"deine|eurem|eurer|unserem|unserer|seinem|seiner|ihrem|ihrer))\s+(?:[a-zäöüß]+(?:e|en|er|es|em)\s+)?([a-zäöüß-]+)")
+           r"deine|eurem|eurer|unserem|unserer|seinem|seiner|ihrem|ihrer))\s+(?:(?P<adj>[a-zäöüß]+(?:e|en|er|es|em))\s+)?([a-zäöüß-]+)")
 
 
 COMPOUND_THING_RE = r"[a-zäöüß]{4,}(?:tür|türe|türen|luke|treppe|fenster|schlüssel|schloss|klappe|leiter)\b"   # „Dachbodentür“, „Kellerfenster“: ein Ding, kein Ort
@@ -9733,12 +9757,15 @@ def _said_place(text):
     import re as _re
     t = str(text or "").lower()
     for m in _re.finditer(SAID_RE, t):
-        w = m.group(1)
+        w = m.group(2)
         for form in (w, w[:-1], w[:-2], w[:-3], w.replace("ä", "a").replace("ö", "o").replace("ü", "u")):
             if len(form) >= 3 and form in places.ALIASES and form not in SAID_SKIP:
                 return places.ALIASES[form]
             if form in places.PLACES and form not in SAID_SKIP:
                 return form
+        w = m.group("adj") or ""                          # „Am Flughafen geht nichts mehr“: „Flughafen“ endet wie ein Eigenschaftswort und galt als solches – der Ort ging verloren (Prüfung 8.12.2026)
+        if len(w) >= 5 and w not in SAID_SKIP and (w in places.ALIASES or w in places.PLACES or w in places.OUTDOOR_SPECS):
+            return places.ALIASES.get(w, w)
     return None
 
 
@@ -9755,6 +9782,9 @@ def _hint(text):
         if _re.search(pat, t):
             if target == "attic" and not _re.search(r"dachboden", t) and (_CTX["mem"] or _re.search(COMPUTER_MEM_RE, t)):
                 continue                                  # „im Speicher der Sonde“, „Hauptspeicher“: Computerspeicher, kein Dachboden (Video 177)
+            if target == "space" and _re.search(r"\bnavis?\b|\bgps\b|navigationsgerät|navigationssystem|satellitenschüssel|satellitenfernsehen|satellitenbild|satelliteninternet", t) \
+                    and not _re.search(r"weltall|weltraum|galaxie|planet|umlaufbahn|astronaut|\bmond\b|sonnensystem", t):
+                continue                                  # „Dein Navi findet den Weg, denn GPS kommt vom Satelliten“: das spielt auf der Erde – die Figur stand mit dem Auto auf dem Mond (Prüfung 8.12.2026)
             if target == "landfill" and not _re.search(r"müllhalde|müllberg|deponie", t) and _re.search(JUNK_TALK_RE, t):
                 continue                                  # „sendet nur noch Müll“, „Datenmüll“: Redensart, keine Müllkippe (Video 177)
             if target == "ruins" and not _re.search(r"ruinen|trümmer|apokalypse", t) and _re.search(FIG_RUIN_RE, t):

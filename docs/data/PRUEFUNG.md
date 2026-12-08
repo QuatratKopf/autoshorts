@@ -106,6 +106,13 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    die Auslöse-Wörter je Satz setzen (Schrank + Gestalt, Schritte + Flur, beobachtet, gehorcht nicht/Schlafstarre, Gestalt neben dem Bett, Licht an) und Sätze
    über fünf Sekunden teilen. Anteile wie „jeder Dreizehnte“ vor dem Bau mit `writer.list_trouble` gegenprüfen (sonst schreibt die Text-KI den Plan neu).
 
+   „Was wäre, wenn“ mit Technik (8.12.2026, Videos 320 → 321, Internet-Ausfall): Die Text-KI dramatisiert – Navis fallen aus (GPS braucht kein Internet),
+   Ampeln spielen verrückt, nach zwölf Stunden Stromausfall, „weit über fünfzig Milliarden Euro“ (belegt: bis zu 43 Milliarden Dollar am Tag, Schätzung auf
+   Basis des NetBlocks-Rechners). Jeden Punkt gegenlesen und als eigenes Drehbuch neu schreiben. Im Bildplan prüfen: Steht das erste Bild noch an seinem Ort
+   (`_cold_open` holte die Straße mit Ampel vor die Weltkarte)? Steht ein Einstiegs-Satz („Stell dir vor …“) am Schluss? Orte `airport` (Flughafen) und
+   `substation` (Umspannwerk), Dinge `geldautomat` und `seekabel` gibt es seitdem; auf der Karte erlöschen die Lichter bei „fällt aus“ (`_map_out`).
+   Breite Dinge am Bildrand (Automat) im Plan mit `pos` zur Mitte rücken, Himmelsdinge (Satellit) mit `shot: event` zeigen – sonst schneidet die Halbnahe sie ab.
+
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt
 durch keine hindurch; nichts ragt in die Überschrift; kein leeres Bild am Schluss (Video endet kurz nachdem die Kugel weg ist, oben steht die

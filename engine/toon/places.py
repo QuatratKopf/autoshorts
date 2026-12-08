@@ -1479,6 +1479,70 @@ def _mid_powerplant(p, rnd):
     p.rect((900, y - 520, 950, y - 260), (170, 110, 96))
 
 
+def _mid_airport(p, rnd):
+    """Flughafen (Prüfung 8.12.2026, Video 320: „Flüge bleiben am Boden“ zeigte eine Straße mit Ampel, „Am Flughafen …“ einen Bahnhof): Abfertigungshalle mit
+    Glasfront, Kontrollturm und ein abgestelltes Verkehrsflugzeug auf dem Vorfeld – ohne Schriftzug, ohne Logo."""
+    y = 1010
+    lit = (255, 232, 150) if (p.night and not p.dark) else (150, 204, 236)
+    p.rect((-20, y - 250, 640, y), (226, 228, 236))                                           # Halle
+    p.poly([(-20, y - 250), (-20, y - 300), (640, y - 268), (660, y - 250)], (150, 156, 172))  # Pultdach
+    for k in range(6):
+        p.rect((14 + k * 102, y - 214, 96 + k * 102, y - 60), lit, r=4, o=5, glow=p.night and not p.dark)
+    p.rect((260, y - 110, 380, y), (90, 96, 112), r=4, o=5)                                   # Eingang
+    p.rect((840, y - 520, 900, y), (206, 208, 216))                                           # Kontrollturm
+    p.poly([(790, y - 520), (810, y - 620), (930, y - 620), (950, y - 520)], lit, glow=p.night and not p.dark)
+    p.rect((800, y - 650, 940, y - 620), (150, 156, 172), r=6)
+    p.line((870, y - 650, 870, y - 720), INK, 6)
+    p.oval((860, y - 738, 880, y - 718), (230, 70, 60), o=4)
+    k, by = 1.1, 1090                                                                         # Verkehrsflugzeug auf dem Vorfeld, Nase nach links – so groß, dass Rumpf und Leitwerk über die Köpfe der Wartenden ragen
+    X = lambda v: 520 + (v - 575) * k                                                         # noqa: E731
+    Y = lambda v: by - v * k                                                                  # noqa: E731
+    P = lambda pts: [(X(a_), Y(b_)) for a_, b_ in pts]                                        # noqa: E731
+    p.line((X(300), Y(100), X(300), Y(20)), INK, 10)                                          # Fahrwerk
+    p.line((X(690), Y(100), X(690), Y(20)), INK, 10)
+    for wx in (300, 676, 708):
+        p.oval((X(wx - 20), Y(40), X(wx + 20), Y(0)), (50, 52, 62), o=5)
+    p.poly(P([(850, 150), (1010, 380), (1070, 380), (980, 130)]), (214, 70, 60))               # Seitenleitwerk
+    p.poly(P([(860, 150), (1040, 190), (1050, 160), (880, 120)]), (196, 200, 212), o=5)
+    p.rect((X(150), Y(190), X(1000), Y(90)), (246, 247, 251), r=int(50 * k))                  # Rumpf
+    p.poly(P([(176, 168), (236, 168), (226, 140), (166, 140)]), (70, 110, 150), o=4)           # Cockpitfenster
+    for j in range(10):
+        p.oval((X(290 + j * 56), Y(164), X(314 + j * 56), Y(140)), (120, 190, 240), o=3)
+    p.poly(P([(470, 110), (760, 110), (700, 60), (560, 60)]), (200, 204, 216))                 # Tragfläche
+    p.rect((X(540), Y(74), X(660), Y(24)), (176, 180, 194), r=int(22 * k))                    # Triebwerk
+    p.oval((X(532), Y(72), X(566), Y(26)), (70, 74, 86), o=5)
+
+
+def _mid_substation(p, rnd):
+    """Umspannwerk (fehlte dem Plan von Video 320 – gezeigt wurden die Kühltürme eines Kraftwerks): Zaun, zwei Transformatoren mit Kühlrippen und
+    Isolatoren, dahinter ein Sammelschienen-Gerüst."""
+    y = 1040
+    for gx in (150, 540, 930):                                                                # Gerüst mit Sammelschienen
+        p.rect((gx - 12, y - 560, gx + 12, y), (150, 156, 170), o=5)
+    for gy in (560, 470):
+        p.rect((120, y - gy - 10, 960, y - gy + 10), (170, 176, 190), o=5)
+    for gx in (250, 400, 680, 830):
+        for gy in (560, 470):
+            p.line((gx, y - gy + 10, gx, y - gy + 70), INK, 5)
+            for k in range(3):
+                p.oval((gx - 16, y - gy + 16 + k * 18, gx + 16, y - gy + 30 + k * 18), (150, 90, 70), o=3)
+    for tx in (330, 750):                                                                     # Transformatoren
+        p.rect((tx - 130, y - 250, tx + 130, y - 10), (110, 150, 140), r=10)
+        for k in range(7):
+            p.line((tx - 100 + k * 34, y - 220, tx - 100 + k * 34, y - 40), (80, 112, 104), 8)
+        for sx in (-70, 0, 70):
+            p.rect((tx + sx - 9, y - 330, tx + sx + 9, y - 250), (150, 90, 70), o=4)
+            for k in range(3):
+                p.oval((tx + sx - 20, y - 322 + k * 24, tx + sx + 20, y - 306 + k * 24), (176, 110, 86), o=3)
+            p.line((tx + sx, y - 330, tx + sx, y - 400), INK, 5)
+        p.rect((tx - 40, y - 190, tx + 40, y - 130), (250, 206, 60), r=6, o=5)                # Warnschild ohne Schrift
+        p.poly([(tx - 6, y - 182), (tx + 12, y - 164), (tx - 2, y - 162), (tx + 8, y - 138), (tx - 14, y - 160), (tx, y - 162)], (40, 40, 50), o=0)
+    for fx in range(-10, W + 40, 90):                                                         # Zaun
+        p.line((fx, y - 120, fx, y + 30), (120, 126, 140), 8)
+    for fy in (110, 50):
+        p.line((-10, y - fy, W + 10, y - fy), (120, 126, 140), 5)
+
+
 def _mid_bridge(p, rnd):
     y = 1010
     p.rect((-20, y - 150, W + 20, y - 110), (150, 150, 160))
@@ -1629,7 +1693,8 @@ def _mid_oldtown(p, rnd):
 
 MID = {"oldtown": _mid_oldtown, "tower": _mid_tower, "church": _mid_church, "forest": _mid_forest, "trees": _mid_trees, "deadtrees": _mid_deadtrees, "palms": _mid_palms, "cactus": _mid_cactus, "acacia": _mid_acacia,
        "street": _mid_street, "powerlines": _mid_powerlines, "windturbines": _mid_windturbines, "gasstation": _mid_gasstation,
-       "powerplant": _mid_powerplant, "bridge": _mid_bridge, "camp": _mid_camp, "graves": _mid_graves}
+       "powerplant": _mid_powerplant, "bridge": _mid_bridge, "camp": _mid_camp, "graves": _mid_graves,
+       "airport": _mid_airport, "substation": _mid_substation}
 
 BACK = {"mountains": _el_mountains, "hills": _el_hills, "dunes": _el_dunes, "forest": _el_forest, "trees": _el_trees,
         "deadtrees": _el_deadtrees, "city": _el_city, "village": _el_village, "ruins": _el_ruins, "factory": _el_factory,
@@ -1643,6 +1708,7 @@ EL_ALIASES = {"berge": "mountains", "hügel": "hills", "dünen": "dunes", "wald"
               "blumen": "flowers", "palmen": "palms", "kaktus": "cactus", "kakteen": "cactus", "straße": "street", "häuser": "street",
               "läden": "street", "geschäfte": "street", "shops": "street", "strommasten": "powerlines", "stromleitung": "powerlines",
               "windräder": "windturbines", "windrad": "windturbines", "tankstelle": "gasstation", "kraftwerk": "powerplant",
+              "flughafen": "airport", "rollfeld": "airport", "vorfeld": "airport", "umspannwerk": "substation", "umspannwerke": "substation", "trafostation": "substation",
               "atomkraftwerk": "powerplant", "brücke": "bridge", "zelte": "camp", "lager": "camp", "friedhof": "graves", "gräber": "graves",
               "skyline": "city", "hochhaus": "tower", "wolkenkratzer": "tower", "firmenzentrale": "tower", "zentrale": "tower", "konzern": "tower",
               "büroturm": "tower", "skyscraper": "tower", "headquarters": "tower", "kirche": "church", "dom": "church", "kathedrale": "church", "hochhäuser": "city", "tote bäume": "deadtrees", "ocean": "sea", "mountain": "mountains", "tree": "trees",
@@ -1652,7 +1718,7 @@ EL_ALIASES = {"berge": "mountains", "hügel": "hills", "dünen": "dunes", "wald"
               "altstadt": "oldtown", "fachwerk": "oldtown", "fachwerkhäuser": "oldtown", "gasse": "oldtown", "marktplatz": "oldtown"}
 
 
-MID_ORDER = ("oldtown", "tower", "church", "windturbines", "powerplant", "bridge", "street", "gasstation", "powerlines", "graves", "camp", "cactus", "acacia", "palms",
+MID_ORDER = ("oldtown", "tower", "church", "windturbines", "powerplant", "bridge", "street", "gasstation", "airport", "powerlines", "substation", "graves", "camp", "cactus", "acacia", "palms",
              "deadtrees", "trees", "forest")
 
 
@@ -1662,7 +1728,7 @@ def norm_spec(spec):
     if ground not in GROUNDS:
         ground = ("sand" if ("dunes" in els or "palms" in els or "cactus" in els) else "ice" if "packice" in els else "snow" if "glacier" in els
                   else "cobble" if "oldtown" in els
-                  else "road" if any(e in els for e in ("city", "ruins", "street", "gasstation")) else "soil" if "fields" in els else "grass")
+                  else "road" if any(e in els for e in ("city", "ruins", "street", "gasstation", "airport")) else "soil" if "fields" in els else "grass")
     if "asphalt" in els:
         ground = "road"                                           # aufgerissener Asphalt liegt immer auf einer Fahrbahn
     return {"sky": str(spec.get("sky") or "").lower(), "ground": ground, "elements": els}
@@ -1782,6 +1848,8 @@ OUTDOOR_SPECS = {
     "village": {"ground": "grass", "elements": ["village", "hills", "trees"]},
     "gasstation": {"ground": "road", "elements": ["gasstation", "city"]},
     "powerplant": {"ground": "grass", "elements": ["powerplant", "powerlines"]},
+    "airport": {"ground": "quay", "elements": ["airport"]},
+    "substation": {"ground": "grass", "elements": ["powerlines", "substation"]},
     "graveyard": {"ground": "grass", "sky": "haze", "elements": ["graves", "deadtrees", "hills"]},
     "ruins": {"ground": "road", "sky": "red", "elements": ["ruins"]},
     "camp": {"ground": "grass", "elements": ["forest", "camp"]},
@@ -3049,7 +3117,8 @@ ALIASES = {"wohnung": "livingroom", "mietwohnung": "livingroom", "apartment": "l
            "leerer supermarkt": "supermarket_empty", "supermarkt_empty": "supermarket_empty", "supermarkt_leer": "supermarket_empty", "leere regale": "supermarket_empty", "bad": "bathroom", "badezimmer": "bathroom", "bahnhof": "station",
            "u-bahn": "station", "zug": "station", "bus": "transit", "bahn": "transit", "linienbus": "transit", "straßenbahn": "transit", "tram": "transit", "abteil": "transit", "waggon": "transit", "restaurant": "restaurant", "café": "restaurant", "cafe": "restaurant", "diner": "restaurant", "burgerladen": "restaurant", "imbiss": "restaurant", "kneipe": "restaurant",
            "gaststätte": "restaurant", "schnellrestaurant": "restaurant", "fast food": "restaurant", "bistro": "restaurant", "pizzeria": "restaurant",
-           "bauernhof": "farm", "dorf": "village", "tankstelle": "gasstation", "kraftwerk": "powerplant", "friedhof": "graveyard", "kirche": "church", "dom": "church", "see": "lake", "fluss": "river", "müllhalde": "landfill", "deponie": "landfill",
+           "bauernhof": "farm", "dorf": "village", "tankstelle": "gasstation", "kraftwerk": "powerplant", "flughafen": "airport", "flughäfen": "airport", "rollfeld": "airport", "terminal": "airport", "abflughalle": "airport",
+           "umspannwerk": "substation", "umspannwerke": "substation", "trafostation": "substation", "friedhof": "graveyard", "kirche": "church", "dom": "church", "see": "lake", "fluss": "river", "müllhalde": "landfill", "deponie": "landfill",
            "rechenzentrum": "serverroom", "serverraum": "serverroom", "serverfarm": "serverroom", "datacenter": "serverroom", "data center": "serverroom",
            "server room": "serverroom", "server": "serverroom", "datenzentrum": "serverroom",
            "kontrollraum": "controlroom", "kontrollzentrum": "controlroom", "kontrollzentrale": "controlroom", "leitwarte": "controlroom", "leitstand": "controlroom", "leitstelle": "controlroom",

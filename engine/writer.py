@@ -650,6 +650,11 @@ def polish(js, topic=""):
                                       (len(w_a) >= 5 and len(w_a & w_b) / len(w_a) >= 0.8 and len(w_b) <= len(w_a) + 5)):
             js["scenes"] = [x for x in js["scenes"] if x is not scs_p[-1]]
     scs_p = [x for x in js.get("scenes") or [] if isinstance(x, dict)]
+    if len(scs_p) >= 8:                                   # Einstieg als Schlusssatz („Stell dir vor, eine globale Cyberattacke legt das gesamte Welt-Internet lahm.“ – Prüfung 8.12.2026, Video 320): nach der Auflösung beginnt die Geschichte nicht noch einmal
+        t_h = str(scs_p[-1].get("text") or "").strip()
+        if _re_p.match(r"(?i)(?:stell dir (?:mal |einmal )?vor|stellt euch (?:mal |einmal )?vor)\b", t_h) and "?" not in t_h:
+            js["scenes"] = [x for x in js["scenes"] if x is not scs_p[-1]]
+    scs_p = [x for x in js.get("scenes") or [] if isinstance(x, dict)]
     if len(scs_p) >= 8:                                   # abgebrochener Schluss als „Schleife“ („Und genau deshalb –“): ein halber Satz am Ende wirkt wie ein Fehler
         t_l = str(scs_p[-1].get("text") or "").strip()
         if _re_p.search(r"(?:[–—-]|\.\.\.|…)\s*$", t_l) and len(t_l.split()) <= 6:
