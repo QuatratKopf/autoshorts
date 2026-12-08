@@ -1,5 +1,5 @@
 {
- "updated": 1796761316.3296347,
+ "updated": 1796763126.0643837,
  "enough": true,
  "counted": 80,
  "total": 83,
@@ -12,7 +12,7 @@
    "avg_views": 1955,
    "avg_likes": 41.3,
    "like_rate": 2.11,
-   "avg_score": 2591
+   "avg_score": 2592
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 13,
-   "avg_views": 1685,
-   "avg_likes": 45.7,
+   "avg_views": 1688,
+   "avg_likes": 45.8,
    "like_rate": 2.71,
-   "avg_score": 2400
+   "avg_score": 2404
   },
   {
    "slug": "whatif",
@@ -48,7 +48,7 @@
    "avg_views": 1651,
    "avg_likes": 43.2,
    "like_rate": 2.62,
-   "avg_score": 2304
+   "avg_score": 2305
   },
   {
    "slug": "vergleich",
@@ -57,25 +57,25 @@
    "avg_views": 1531,
    "avg_likes": 31.8,
    "like_rate": 2.08,
-   "avg_score": 2018
+   "avg_score": 2019
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 6,
-   "avg_views": 1370,
+   "avg_views": 1371,
    "avg_likes": 42.0,
-   "like_rate": 3.07,
-   "avg_score": 2006
+   "like_rate": 3.06,
+   "avg_score": 2007
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 8,
-   "avg_views": 1427,
+   "avg_views": 1428,
    "avg_likes": 35.9,
    "like_rate": 2.51,
-   "avg_score": 1995
+   "avg_score": 1996
   },
   {
    "slug": "storys",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1955 Aufrufe, 2.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 968 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2155 zu 1567 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2156 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -142,7 +142,7 @@
   "countdown",
   "nummer",
   "klassikers",
-  "scheibe"
+  "eines"
  ],
  "top": [
   {
@@ -159,31 +159,31 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 2726,
-   "likes": 91,
+   "views": 2768,
+   "likes": 92,
    "comments": 1,
    "shares": 1,
-   "score": 4161
+   "score": 4218
   },
   {
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2628,
+   "views": 2630,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3528
+   "score": 3530
   },
   {
    "id": 77,
    "title": "Was wenn wir Tier-Gene kreuzen könnten?",
    "category": "whatif",
-   "views": 2282,
+   "views": 2284,
    "likes": 62,
    "comments": 0,
    "shares": 0,
-   "score": 3212
+   "score": 3214
   },
   {
    "id": 124,
