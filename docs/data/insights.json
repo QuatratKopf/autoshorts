@@ -1,7 +1,7 @@
 {
- "updated": 1796710801.5949614,
+ "updated": 1796712602.7921515,
  "enough": true,
- "counted": 77,
+ "counted": 78,
  "total": 80,
  "needed": 6,
  "categories": [
@@ -10,9 +10,9 @@
    "name": "🤪 Comedy",
    "n": 10,
    "avg_views": 1946,
-   "avg_likes": 41.0,
-   "like_rate": 2.11,
-   "avg_score": 2578
+   "avg_likes": 41.2,
+   "like_rate": 2.12,
+   "avg_score": 2581
   },
   {
    "slug": "liebe",
@@ -33,6 +33,15 @@
    "avg_score": 2453
   },
   {
+   "slug": "fakten",
+   "name": "💡 Fakten",
+   "n": 13,
+   "avg_views": 1645,
+   "avg_likes": 45.0,
+   "like_rate": 2.73,
+   "avg_score": 2350
+  },
+  {
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 17,
@@ -40,15 +49,6 @@
    "avg_likes": 43.2,
    "like_rate": 2.62,
    "avg_score": 2304
-  },
-  {
-   "slug": "fakten",
-   "name": "💡 Fakten",
-   "n": 12,
-   "avg_views": 1597,
-   "avg_likes": 41.8,
-   "like_rate": 2.62,
-   "avg_score": 2252
   },
   {
    "slug": "vergleich",
@@ -115,19 +115,19 @@
   }
  ],
  "weights": {
-  "fakten": 1.08,
-  "grusel": 0.73,
-  "tiere": 0.93,
-  "whatif": 1.11,
-  "comedy": 1.24,
-  "vergleich": 0.97,
-  "motivation": 0.9,
+  "fakten": 1.12,
+  "grusel": 0.72,
+  "tiere": 0.92,
+  "whatif": 1.1,
+  "comedy": 1.23,
+  "vergleich": 0.96,
+  "motivation": 0.89,
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1946 Aufrufe, 2.11 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1946 Aufrufe, 2.12 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 962 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2113 zu 1567 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2133 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, gänsehaut."
  ],
  "words_good": [
@@ -141,8 +141,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "klassikers",
-  "jede"
+  "eines",
+  "klassikers"
  ],
  "top": [
   {
@@ -154,6 +154,16 @@
    "comments": 1,
    "shares": 0,
    "score": 4814
+  },
+  {
+   "id": 314,
+   "title": "Periode früher: Was Frauen wirklich benutzten",
+   "category": "fakten",
+   "views": 2223,
+   "likes": 83,
+   "comments": 1,
+   "shares": 1,
+   "score": 3538
   },
   {
    "id": 46,
@@ -184,16 +194,6 @@
    "comments": 0,
    "shares": 0,
    "score": 3100
-  },
-  {
-   "id": 139,
-   "title": "Dieses winzige Tier ist zäher als ein Löwe",
-   "category": "tiere",
-   "views": 2189,
-   "likes": 56,
-   "comments": 0,
-   "shares": 1,
-   "score": 3069
   }
  ],
  "flop": [
