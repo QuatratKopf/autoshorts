@@ -12945,7 +12945,7 @@
   "id": 320,
   "category": "whatif",
   "topic": "Was wäre, wenn das weltweite Internet für 24 Stunden komplett ausfällt?",
-  "status": "review",
+  "status": "discarded",
   "created": 1796742540.02694,
   "trend": {
    "title": "cyber attack",
@@ -12988,6 +12988,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-08 18:00",
-  "review_at": 1796743023.6349196
+  "review_at": 1796743023.6349196,
+  "error": "Bei der Prüfung verworfen: Erstes Bild Straße statt Weltkarte, Geldstapel statt Geldautomat, falsche Angaben (Navis, Ampeln, 50 Mrd. Euro), Einstieg als Schlusssatz"
  }
 ]
