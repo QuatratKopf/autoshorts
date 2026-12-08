@@ -1,0 +1,401 @@
+{
+ "title": "Internet 24h weg: Das passiert am ersten Tag!",
+ "scenes": [
+  {
+   "text": "Das weltweite Internet fällt für vierundzwanzig Stunden komplett aus.",
+   "see": "Die Weltkugel zeigt das globale Internet, das plötzlich erlischt.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "trafficlight"
+    },
+    {
+     "type": "car"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "card",
+    "text": "INTERNET TOT"
+   },
+   "status": "STATUS: OFFLINE"
+  },
+  {
+   "text": "In den ersten Sekunden merkst du nur, dass dein Stream stoppt und Nachrichten nicht mehr senden.",
+   "see": "Du schaust verwirrt auf dein Smartphone, auf dem der Stream stoppt.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Doch schon nach fünf Minuten bricht in den Städten das erste Chaos aus.",
+   "see": "In den Straßen der Stadt bricht sofort Unruhe aus.",
+   "place": "street",
+   "time": "day",
+   "shot": "event",
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "tag",
+    "text": "5 MINUTEN"
+   }
+  },
+  {
+   "text": "Navis fallen schlagartig aus, Flüge bleiben am Boden und Ampelschaltungen spielen komplett verrückt.",
+   "see": "Ampeln spielen verrückt und Autos stoppen abrupt.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "trafficlight"
+    },
+    {
+     "type": "car"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "crowd": "worried"
+  },
+  {
+   "text": "Nach einer Stunde stehst du im Supermarkt und kannst deinen Einkauf nicht bezahlen.",
+   "see": "Du stehst ratlos an der Kasse im Supermarkt, weil die Kartenzahlung nicht klappt.",
+   "place": "supermarket",
+   "time": "day",
+   "props": [
+    {
+     "type": "kasse"
+    },
+    {
+     "type": "cart"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "tag",
+    "text": "1 STUNDE"
+   }
+  },
+  {
+   "text": "Kartenzahlungen funktionieren weltweit nicht mehr und Geldautomaten spucken keinen einzigen Schein aus.",
+   "see": "Ein Geldautomat zeigt einen Systemfehler an und gibt kein Geld heraus.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "crowd": "worried"
+  },
+  {
+   "text": "Bleibt die Frage, ob wenigstens Strom und Wasser unberührt weiterlaufen.",
+   "see": "Du blickst nachdenklich aus dem Fenster auf die Straße.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Leider nein: Viele moderne Umspannwerke brauchen das Netz zur Steuerung.",
+   "see": "Ein modernes Umspannwerk gerät ins Stocken.",
+   "place": "powerplant",
+   "time": "day",
+   "props": [
+    {
+     "type": "sicherungskasten"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "NETZ-COLLAPSE"
+   }
+  },
+  {
+   "text": "Nach zwölf Stunden fällt in ersten Metropolen stellenweise der Strom aus.",
+   "see": "In den ersten Metropolen schalten sich die Lichter aus.",
+   "place": "livingroom",
+   "time": "night",
+   "weather": "dark",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offright",
+     "emotion": "scared",
+     "emote": "",
+     "to": "center"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 12,
+    "unit": "STUNDEN"
+   }
+  },
+  {
+   "text": "Du denkst, die Firmen verlieren jetzt ein paar Millionen Euro. Falsch!",
+   "see": "Eine Börsenkurve stürzt rasant in die Tiefe.",
+   "place": "serverroom",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chart",
+    "kicker": "KURS",
+    "label": "",
+    "dark": true
+   }
+  },
+  {
+   "text": "Experten schätzen den weltweiten wirtschaftlichen Schaden auf weit über fünfzig Milliarden Euro ab.",
+   "see": "Ein riesiger wirtschaftlicher Schaden summiert sich auf einer Anzeigetafel.",
+   "place": "street",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "tense",
+   "crowd": "worried",
+   "graphic": {
+    "type": "number",
+    "value": "50 MRD.",
+    "label": "EURO",
+    "dark": false
+   }
+  },
+  {
+   "text": "Die Notrufe sind völlig überlastet, weil Millionen Menschen zeitgleich in Panik geraten.",
+   "see": "Menschen stehen panisch vor überlasteten Notruf-Stationen.",
+   "place": "hospital",
+   "time": "day",
+   "shot": "event",
+   "mood": "panic",
+   "crowd": "panic"
+  },
+  {
+   "text": "Nach zwanzig Stunden sitzen die meisten Häuser im Dunkeln.",
+   "see": "Die Häuser sitzen im kompletten Dunkeln.",
+   "place": "street",
+   "time": "night",
+   "weather": "dark",
+   "shot": "event",
+   "mood": "scary",
+   "overlay": {
+    "type": "tag",
+    "text": "20 STUNDEN"
+   }
+  },
+  {
+   "text": "Man liest wieder alte Bücher oder unterhält sich aus Verzweiflung tatsächlich mit den Nachbarn.",
+   "see": "Du sitzt bei Kerzenschein und liest ein altes Buch.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "candle"
+    },
+    {
+     "type": "lehrbuch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "left",
+     "say": "",
+     "pos": 800
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Punkt vierundzwanzig Stunden später springen die Router plötzlich wieder an.",
+   "see": "Plötzlich springen die Router und Lampen wieder an.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "router"
+    },
+    {
+     "type": "glühbirne"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "card",
+    "text": "WIEDER ONLINE"
+   }
+  },
+  {
+   "text": "Millionen Benachrichtigungen prasseln auf einmal auf dein Smartphone ein.",
+   "see": "Millionen Benachrichtigungen prasseln auf das Smartphone ein.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Das Netz läuft wieder, aber der Datenstau bringt die ersten Server direkt erneut zum Absturz.",
+   "see": "Server überhitzen und stürzen durch den plötzlichen Datenstau ab.",
+   "place": "serverroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Am Ende merkst du, wie abhängig unsere Welt von Kabeln im Boden ist.",
+   "see": "Du betrachtest nachdenklich ein freiliegendes Erdkabel im Boden.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Stell dir vor, eine globale Cyberattacke legt das gesamte Welt-Internet für vierundzwanzig Stunden lahm.",
+   "see": "Eine globale Cyberattacke legt das gesamte Internet lahm.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "router"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "think",
+     "pos": "center",
+     "hold": "router",
+     "emotion": "scared"
+    }
+   ],
+   "mood": "scary"
+  }
+ ]
+}

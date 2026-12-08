@@ -12940,5 +12940,54 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7716891902494264615?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 320,
+  "category": "whatif",
+  "topic": "Was wäre, wenn das weltweite Internet für 24 Stunden komplett ausfällt?",
+  "status": "review",
+  "created": 1796742540.02694,
+  "trend": {
+   "title": "cyber attack",
+   "source": "Google Trends"
+  },
+  "title": "Internet 24h weg: Das passiert am ersten Tag!",
+  "description": "Was passiert, wenn das weltweite Internet für 24 Stunden komplett ausfällt?\nWir spielen das Chaos Schritt für Schritt durch – von Minute eins bis Tag zwei.\nKönntest du einen Tag ohne Internet und Smartphone überleben?",
+  "hashtags": [
+   "#shorts",
+   "#whatif",
+   "#internet",
+   "#cyberattack",
+   "#tech",
+   "#wissen",
+   "#viral",
+   "#fyp"
+  ],
+  "tags": [
+   "Internet-Ausfall",
+   "Was wäre, wenn",
+   "cyberattacke",
+   "blackout",
+   "technik",
+   "welt ohne internet",
+   "zukunft",
+   "wissen shorts"
+  ],
+  "thumb_text": "INTERNET STIRBT 24H",
+  "missing": [
+   "umspannwerk"
+  ],
+  "cover_ms": 82519,
+  "duration": 82.4,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-08 18:00",
+  "review_at": 1796743023.6349196
  }
 ]
