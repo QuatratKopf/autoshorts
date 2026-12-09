@@ -13412,5 +13412,45 @@
   "slot": "2026-12-09 21:00",
   "review_at": 1796840315.0393882,
   "error": "Bei der Prüfung verworfen: Prüfung: Figur steht in neun Szenen nur herum, leere Sätze, Schluss bricht ab – Neubau mit eigenem Drehbuch"
+ },
+ {
+  "id": 330,
+  "category": "motivation",
+  "topic": "Du hast kein Zeitproblem, du hast ein Fokusproblem.",
+  "status": "rendered",
+  "created": 1796843113.2561393,
+  "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
+  "description": "Dein Tag ist nicht zu kurz, er ist zerhackt.\nNach einer Unterbrechung dauert es im Schnitt über zwanzig Minuten, bis man wieder bei der Sache ist.\nDrei Schritte, mit denen du heute noch anfängst.\nWas lenkt dich am meisten ab?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#fokus",
+   "#mindset",
+   "#produktivität",
+   "#lernen",
+   "#fyp"
+  ],
+  "tags": [
+   "fokus",
+   "motivation deutsch",
+   "konzentration",
+   "ablenkung",
+   "handy weglegen",
+   "prokrastination",
+   "zeitmanagement",
+   "lernen motivation"
+  ],
+  "thumb_text": "KEIN ZEITPROBLEM",
+  "missing": null,
+  "cover_ms": 66440,
+  "duration": 66.3,
+  "providers": {
+   "text": "Prüfung",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
