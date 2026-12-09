@@ -1,691 +1,4 @@
 {
- "2026-12-08 13:00": {
-  "category": "grusel",
-  "topic": "Vier unheimliche Dinge, die dein Gehirn erfindet, wenn du im Dunkeln aufwachst",
-  "trend": null,
-  "script": {
-   "title": "Vier Dinge, die dein Gehirn nachts erfindet",
-   "description": "Du wachst nachts auf und im Dunkeln steht jemand am Schrank?\nGestalt am Schrank, Schritte im Flur, Blicke aus der Ecke, Schlafstarre: Das alles erfindet dein Gehirn im Halbschlaf.\nWelches der vier Dinge hast du schon erlebt?",
-   "hashtags": [
-    "#shorts",
-    "#grusel",
-    "#psychologie",
-    "#schlaf",
-    "#albtraum",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "gehirn",
-    "im dunkeln",
-    "nachts aufwachen",
-    "schlafstarre",
-    "schlafparalyse",
-    "halbschlaf",
-    "schatten",
-    "angst im dunkeln"
-   ],
-   "thumbnail": {
-    "place": "bedroom",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "schrank"
-    ],
-    "weather": "dark",
-    "image": "A close-up of a terrified person waking up in a dark bedroom, glowing eyes from the closet, dramatic lighting, empty space above",
-    "text": "SCHATTEN IM DUNKELN"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "schwarz",
-     "hair": "kurz",
-     "hair_color": "braun",
-     "gender": "w",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Du wachst mitten in der Nacht auf, und irgendetwas stimmt nicht.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Du wachst mitten in der Nacht auf, und irgendetwas stimmt nicht.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Vier unheimliche Dinge erfindet dein Gehirn im Halbschlaf ganz allein.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Vier unheimliche Dinge erfindet dein Gehirn im Halbschlaf ganz allein.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer eins: Dein Kleiderschrank wird plötzlich zu einer lauernden Gestalt.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": {
-      "type": "card",
-      "text": "NUMMER EINS"
-     },
-     "see": "Nummer eins: Dein Kleiderschrank wird plötzlich zu einer lauernden Gestalt.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Im Dunkeln bekommen deine Augen kaum Licht.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Im Dunkeln bekommen deine Augen kaum Licht.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein Gehirn rät, was es sieht, und tippt lieber auf Gefahr.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Dein Gehirn rät, was es sieht, und tippt lieber auf Gefahr.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer zwei: Du hörst Schritte im Flur, obwohl du ganz allein in der Wohnung bist.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": {
-      "type": "card",
-      "text": "NUMMER ZWEI"
-     },
-     "see": "Nummer zwei: Du hörst Schritte im Flur, obwohl du ganz allein in der Wohnung bist.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Beim Aufwachen mischt sich ein Rest Traum unter echte Geräusche.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Beim Aufwachen mischt sich ein Rest Traum unter echte Geräusche.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aus dem Knacken der Heizung werden Schritte.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Aus dem Knacken der Heizung werden Schritte.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer drei: das Gefühl, dass dich jemand aus der dunklen Ecke beobachtet.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": {
-      "type": "card",
-      "text": "NUMMER DREI"
-     },
-     "see": "Nummer drei: das Gefühl, dass dich jemand aus der dunklen Ecke beobachtet.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein Puls rast, denn das Alarmsystem im Kopf springt an, bevor du klar denken kannst.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Dein Puls rast, denn das Alarmsystem im Kopf springt an, bevor du klar denken kannst.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer vier: Du willst dich bewegen, aber dein Körper gehorcht dir nicht.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": {
-      "type": "card",
-      "text": "NUMMER VIER"
-     },
-     "see": "Nummer vier: Du willst dich bewegen, aber dein Körper gehorcht dir nicht.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das ist die Schlafstarre: Im Traumschlaf sind deine Muskeln abgeschaltet.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": {
-      "type": "tag",
-      "text": "SCHLAFSTARRE"
-     },
-     "see": "Das ist die Schlafstarre: Im Traumschlaf sind deine Muskeln abgeschaltet.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Manchmal wachst du auf, bevor die Sperre gelöst ist, und siehst sogar eine Gestalt neben dem Bett.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Manchmal wachst du auf, bevor die Sperre gelöst ist, und siehst sogar eine Gestalt neben dem Bett.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Etwa jeder Dreizehnte erlebt das mindestens einmal im Leben. Nach wenigen Minuten ist es vorbei.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": {
-      "type": "card",
-      "text": "JEDER DREIZEHNTE"
-     },
-     "see": "Etwa jeder Dreizehnte erlebt das mindestens einmal im Leben. Nach wenigen Minuten ist es vorbei.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mach das Licht an, und alle vier Dinge verschwinden sofort.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Mach das Licht an, und alle vier Dinge verschwinden sofort.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Schrank ist wieder nur ein Schrank, und im Flur war nie jemand.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Der Schrank ist wieder nur ein Schrank, und im Flur war nie jemand.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein Gehirn wollte dich bloß beschützen: Es schlägt lieber einmal zu oft Alarm.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Dein Gehirn wollte dich bloß beschützen: Es schlägt lieber einmal zu oft Alarm.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Welches der vier Dinge kennst du? Schreib es in die Kommentare.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Welches der vier Dinge kennst du? Schreib es in die Kommentare.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber erst morgen. Denn heute Nacht wachst du wieder auf.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Aber erst morgen. Denn heute Nacht wachst du wieder auf.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "3:14 UHR",
-   "countdown": null
-  },
-  "provider": "Prüfung",
-  "remake": false,
-  "needs": [],
-  "title": "Vier Dinge, die dein Gehirn nachts erfindet",
-  "created": 1796674435.5220158
- },
  "2026-12-08 18:00": {
   "category": "whatif",
   "topic": "Was wäre, wenn das weltweite Internet für 24 Stunden komplett ausfällt?",
@@ -2984,5 +2297,727 @@
   "needs": [],
   "title": "Hundefriseur gegen Katzenpension: Wer verdient mehr?",
   "created": 1796754431.2940881
+ },
+ "2026-12-09 18:00": {
+  "category": "fakten",
+  "topic": "Versteckte Programmierfehler, die zu Kult-Mechaniken wurden: Wie die Polizei in GTA und die Combos in Street Fighter 2 durch Zufall entstanden",
+  "trend": null,
+  "script": {
+   "title": "GTA und Street Fighter: Zwei legendäre Bugs wurden zu Kult-Features",
+   "description": "Schon gewusst, dass deine Lieblings-Game-Mechaniken aus Versehen entstanden?\nVom Programmierfehler zum Welterfolg – zwei Spiele veränderten alles.\nWelches Retro-Game spielst du heute noch gerne?",
+   "hashtags": [
+    "#shorts",
+    "#gaming",
+    "#gta",
+    "#streetfighter",
+    "#gamingfakten",
+    "#retrospiele",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "gta entwicklung",
+    "street fighter 2 combos",
+    "gaming bugs",
+    "kult mechaniken",
+    "gta polizei bug",
+    "gaming fakten",
+    "videospiel geschichte",
+    "programmierfehler"
+   ],
+   "thumbnail": {
+    "image": "A retro 90s game developer in front of a flickering computer screen, holding his head in total shock as a pixelated police car crashes through the monitor, dynamic composition, dramatic lighting",
+    "text": "LEGENDÄRE BUGS WERDEN FEATURES"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "held": {
+     "shirt": "rot",
+     "hat": "headphones",
+     "hair": "curly",
+     "gender": "m",
+     "hair_color": "schwarz",
+     "skin": "hell"
+    },
+    "dev": {
+     "shirt": "grau",
+     "hat": "",
+     "hair": "",
+     "gender": "m",
+     "hair_color": "braun",
+     "skin": "weiß"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Der Held zeigt überrascht auf einen alten Röhrenmonitor im Zimmer.",
+     "text": "Zwei der genialsten Gaming-Features waren eigentlich nur peinliche Programmierfehler.",
+     "image": "Developer sitting at a desk with an old computer, looking confused at the screen",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "ungeplante",
+      "Programmierfehler"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "BUG WURDE FEATURE"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "held",
+       "action": "point",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A gaming room with posters of retro games, RGB lighting, a desk with a monitor and mechanical keyboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Retro-Grafik zeigt das ursprüngliche Konzept des Rennspiels Race and Chase.",
+     "text": "Und einer dieser Bugs erfand versehentlich das gesamte GTA-Franchise.",
+     "image": "A top-down 2D pixel art street with a yellow car driving on a road",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "GTA-Franchise"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "JAHR 1995"
+     },
+     "shot": "graphic",
+     "graphic": {
+      "type": "game",
+      "sub": "world"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A 90s game development studio with bulky CRT monitors, floppy disks, and papers strewn across desks",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Entwickler starrt geschockt auf den Monitor, als ein Polizeiauto aggro reagiert.",
+     "text": "Neunzehnhundertfünfundneunzig hieß das spätere GTA nämlich noch Race and Chase und war stinklangweilig.",
+     "image": "A 90s developer sitting in front of a computer screen, leaning back in boredom",
+     "who": [
+      "dev"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "stinklangweilig"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "dev",
+       "action": "sit",
+       "emotion": "sad",
+       "speaks": false
+      }
+     ],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A 90s game development studio with bulky CRT monitors, floppy disks, and papers strewn across desks",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Entwickler schlägt sich vor Schreck die Hände vor das Gesicht.",
+     "text": "Doch plötzlich führte ein Fehler im Code dazu, dass die Streifenwagen vollkommen durchdrehten.",
+     "image": "The developer holding his head in total panic while looking at a flickering screen",
+     "who": [
+      "dev"
+     ],
+     "place": "office",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "durchdrehten"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "CODE FEHLER",
+      "color": "red"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "dev",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "A 90s game development studio with bulky CRT monitors, floppy disks, and papers strewn across desks",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Nahaufnahme eines Polizeiautos, das rücksichtslos andere Autos rammt.",
+     "text": "Statt die Regeln zu befolgen, rammten die KI-Polizisten den Spieler aggressiv von der Straße.",
+     "image": "A police car crashing violently into another vehicle on a city street",
+     "who": [],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "aggressiv"
+     ],
+     "overlay": null,
+     "shot": "event",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "car"
+     ],
+     "actors": [],
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Testspieler lachen laut und haben riesigen Spaß am Monitor.",
+     "text": "Die Spieletester liebten diesen Verfolgungsjagd-Wahnsinn so sehr, dass das Spiel komplett umgebaut wurde.",
+     "image": "Two people in a gaming room laughing loudly and pointing at a screen",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Verfolgungsjagd-Wahnsinn"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "TESTER JUBELN"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "held",
+       "action": "laugh",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "A gaming room with posters of retro games, RGB lighting, a desk with a monitor and mechanical keyboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Zahlenkarte blendet das Rekordjahr ein.",
+     "text": "Das Ergebnis war das erste Grand Theft Auto im Jahr neunzehnhundertsiebenundneunzig.",
+     "image": "Graphic overlay displaying the text GTA 1997 with big bold numbers",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Grand Theft Auto"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "RELEASE",
+      "value": "1997",
+      "label": "GTA 1"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A gaming room with posters of retro games, RGB lighting, a desk with a monitor and mechanical keyboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Held nickt wissend in die Kamera.",
+     "text": "Du denkst vielleicht, Street Fighter zwei hätte Combos genau so geplant.",
+     "image": "The main character looking at the viewer with a thoughtful facial expression",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Street Fighter zwei"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "held",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "?",
+       "pos": "center",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A gaming room with posters of retro games, RGB lighting, a desk with a monitor and mechanical keyboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Stempel VERFÄLSCHT stempelt die Erwartung weg.",
+     "text": "Falsch, die berühmten Schlagkombinationen entstammten ebenfalls einem versehentlichen Fehler.",
+     "image": "Red stamp appearing over a black background",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Schlagkombinationen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FALSCH",
+      "color": "red"
+     },
+     "shot": "graphic",
+     "graphic": {
+      "type": "badge",
+      "kicker": "ENTHÜLLUNG",
+      "text": "ZUFALLS-BUG"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A gaming room with posters of retro games, RGB lighting, a desk with a monitor and mechanical keyboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Entwickler arbeitet an einem Arcade-Automaten.",
+     "text": "Entwickler Noritaka Funamizu wollte neunzehnhunderteinundneunzig eigentlich nur Spezialangriffe für Anfänger erleichtern.",
+     "image": "A 90s developer tinkering with the board inside an arcade cabinet",
+     "who": [
+      "dev"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Spezialangriffe"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "STREET FIGHTER 2"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "dev",
+       "action": "point",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A 90s game development studio with bulky CRT monitors, floppy disks, and papers strewn across desks",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik zeigt ein kurzes Zeitfenster für Tasteneingaben.",
+     "text": "Er baute ein kurzes Zeitfenster ein, in dem Tastenfolgen nachgesehen wurden.",
+     "image": "Graphic displaying a timing window of milliseconds with a pulsing bar",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Zeitfenster"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "timer",
+      "value": "00:00:80",
+      "kicker": "ZEITFENSTER FÜR EINGABE"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A gaming room with posters of retro games, RGB lighting, a desk with a monitor and mechanical keyboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Arcade-Spielautomat steht groß im Mittelpunkt.",
+     "text": "Dadurch konnten geübte Spieler mehrere Attacken direkt aneinanderketten, ohne dass der Gegner abwehren konnte.",
+     "image": "A retro arcade machine lighting up in a dark room",
+     "who": [],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "aneinanderkettenden"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "UNUNTERBROCHEN"
+     },
+     "shot": "insert",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "tv"
+     ],
+     "actors": [],
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A 90s game development studio with bulky CRT monitors, floppy disks, and papers strewn across desks",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Entwickler kratzt sich nachdenklich am Kopf.",
+     "text": "Funamizu bemerkte den Trick, hielt ihn aber für unmöglich im echten Spiel auszuführen.",
+     "image": "The developer scratching his head while looking at the arcade machine",
+     "who": [
+      "dev"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "unmöglich"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "dev",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A 90s game development studio with bulky CRT monitors, floppy disks, and papers strewn across desks",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Zwei Gamer zocken hektisch am Automaten.",
+     "text": "Doch die Community meisterte das Timing sofort – aber wie reagieren Entwickler auf solche Bugs heute?",
+     "image": "Two gamers furiously mashing buttons on a fighting game arcade stick",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "shake",
+     "sfx": "pop",
+     "highlight": [
+      "Combos"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEBURT DER COMBOS",
+      "color": "green"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "held",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "A gaming room with posters of retro games, RGB lighting, a desk with a monitor and mechanical keyboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Held hält schockiert sein Smartphone.",
+     "text": "Und was macht die KI heute bei modernen Spielfehlern?",
+     "image": "The hero looking at his smartphone with a surprised expression",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "KI heute"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "held",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A gaming room with posters of retro games, RGB lighting, a desk with a monitor and mechanical keyboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Handy-Grafik schiebt eine Fehlermeldung ins Bild.",
+     "text": "In heutigen Patches werden solche Glitches meist innerhalb weniger Stunden gnadenlos gelöscht.",
+     "image": "Graphic of a phone display showing a systemic error notification popping up",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "gnadenlos gelöscht"
+     ],
+     "overlay": null,
+     "shot": "graphic",
+     "graphic": {
+      "type": "phone",
+      "mode": "alert",
+      "kicker": "UPDATE 1.02",
+      "text": "BUG BEHOBEN",
+      "value": "0 KB",
+      "label": "GELÖSCHT"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A gaming room with posters of retro games, RGB lighting, a desk with a monitor and mechanical keyboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Held schüttelt enttäuscht den Kopf.",
+     "text": "Ohne diesen einen Bug in Race and Chase gäbe es GTA fünf jedenfalls gar nicht.",
+     "image": "The main character shaking his head in disappointment in his room",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "GTA fünf"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "KEIN GTA 5"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "held",
+       "action": "idle",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "A gaming room with posters of retro games, RGB lighting, a desk with a monitor and mechanical keyboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Entwickler hebt schulterzuckend die Hände vor dem PC.",
+     "text": "Der Entwickler schmunzelte nur und meinte später: Fehler sind manchmal der beste Code.",
+     "image": "The developer smiling and shrugging his shoulders in front of his computer",
+     "who": [
+      "dev"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "beste Code"
+     ],
+     "overlay": null,
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "dev",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "A 90s game development studio with bulky CRT monitors, floppy disks, and papers strewn across desks",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Held deutet wieder begeistert auf die Röhre aus Szene eins.",
+     "text": "Unglaublich, denn zwei der genialsten Gaming-Mechaniken aller Zeiten waren ursprünglich völlig ungeplante Programmierfehler.",
+     "image": "The main character pointing enthusiastically towards the CRT monitor screen",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "Programmierfehler"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ENDLOS SCHLEIFE"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "held",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "A gaming room with posters of retro games, RGB lighting, a desk with a monitor and mechanical keyboard",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "GTA und Street Fighter: Zwei legendäre Bugs wurden zu Kult-Features",
+  "created": 1796811651.656089
  }
 }
