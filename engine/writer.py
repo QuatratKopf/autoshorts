@@ -85,6 +85,9 @@ Regeln für die Sprechertexte:
   „Adventure“) – im Sprechertext, im Titel und in der Beschreibung, gern gleich beim ersten Erwähnen. Die Zuschauer wollen wissen, welches
   Spiel gemeint ist; „ein Blockspiel“ oder „ein Hüpfspiel“ statt des Namens ist zu vage. Gezeichnet werden die Spiele trotzdem nie:
   keine Spielfiguren, keine Logos, keine Spielszenen nachgemalt – zeige eigene Figuren, einen Bildschirm, eine Spielkonsole oder das Geschehen.
+  Entwickler, Erfinder und Firmenchefs bleiben ohne Personennamen („ein Entwickler bei Capcom“, nie Vor- und Nachname) und bekommen keine
+  erfundenen Zitate. Am Schluss keine Ausblick-Fragen ohne Antwort („Und wie reagieren Entwickler heute?“) – jeder Satz bringt einen belegten Punkt.
+  Ein Spielautomat ist das Ding "arcade" (in "props"), die Spielhalle der Ort "arcadehall".
 - Schreibe immer echte Umlaute und ß (ä, ö, ü, ß) – niemals ae, oe, ue oder ss als Ersatz, auch nicht in GROSSBUCHSTABEN.
 - ALLES auf Deutsch: Sprechertext, Titel, Beschreibung, Titelbild-Text, Orts-/Zeitangaben und jeder Text in Einblendungen
   (Karten, Notizen, Listen, Handy, Balken, A/B-Frage). Keine englischen Wörter oder Gaming-Begriffe wie "Inventory", "Level",
@@ -376,6 +379,9 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
     {"type": "game", "sub": "room"}                                                                   Blick in eine Spielwelt als Pixel-Bild (nur bei Videospiel-Themen): "sub" = "world" (Landschaft mit
                                                                                                      verborgener Tür), "room" (Labyrinth mit geheimem Raum hinter der Wand), "minus" (endloses
                                                                                                      Unterwasser-Level), "far" (Blocklandschaft zerbricht am Rand der Welt). Setzt die Regie auch selbst.
+                                                                                                     "chase" (Rennspiel von oben: "label": "0" ruhige Fahrt, "1" Streifenwagen rammen das Auto
+                                                                                                     des Spielers, "2" Verfolgungsjagd), "fight" (Kampfspiel von der Seite: "label": "0" zwei
+                                                                                                     Kämpfer belauern sich, "1" Schlag auf Schlag mit Treffer-Zähler) – für Spiele-Geschichte.
     {"type": "size", "value": "0,5 mm", "kind": "tardigrade"}                                        Zoom von ganz nah (Tier zwischen riesigen Grashalmen) heraus bis zum Lineal –
                                                                                                      für winzige Tiere mit Größenangabe (kommt bei „einen halben Millimeter“ auch von selbst)
     {"type": "chart", "kicker": "AKTIENKURS", "value": "3 BIO.", "label": "DOLLAR"}                   Kurve schießt nach oben ("dark": true = stürzt ab) – für Kurse,

@@ -1840,3 +1840,28 @@ war ein Fahrrad, der Schluss ein Park voller Passanten. Zahlen erfunden: 40 Euro
 - Noch offen: Die Friseurin steht nur am Tisch (kein Baden in der Wanne, kein Hund an der Leine, keine verschiedenen Hunderassen); die Katzen der Pension sind alle
   orange getigert; ein Elektro-Roller fehlt als Requisite („Roller“ wird zum Fahrrad). Rollen-Schlüssel neben Vornamen (vier Personen) sind nur in Tier-Videos
   bereinigt – allgemein müsste `writer.role_actors` Namen auf Rollen abbilden.
+
+## Prüfung 9.12.2026, 18 Uhr (Video 326 „GTA und Street Fighter: Zwei legendäre Bugs wurden zu Kult-Features“ – verworfen)
+- Gefunden: echter Personenname eines Entwicklers im Sprechertext, erfundenes Zitat („Fehler sind manchmal der beste Code“), drei Füllsätze mit Fragen ohne Antwort
+  („Und was macht die KI heute bei modernen Spielfehlern?“), „Patches löschen Glitches in wenigen Stunden“ ohne Beleg. Im Bild: erstes Bild und „rammten … von der Straße“
+  = ein einzelner Streifenwagen in der Einkaufsstraße; zu den Schlagkombinationen die Hauptfigur im Wohnzimmer; im Büro zwei jubelnde Fremde und Passanten zwischen den
+  Schreibtischen; Passanten auf der Straße zu „Patches“; Schluss auf einem leeren Schreibtisch; kein Spiel und kein Spielautomat im ganzen Video; 97 Sekunden.
+- Grafik `game` (`graphics`): neue Bilder `chase` (`_g_chase`: Rennspiel von oben, dreispurige Straße zieht vorbei; `label` 0 = ruhige Fahrt mit bravem Streifenwagen,
+  1 = zwei Streifenwagen rammen das gelbe Auto von der Seite und von hinten mit Aufprall-Sternen, 2 = dazu ein dritter Verfolger) und `fight` (`_g_fight`: zwei
+  Klötzchen-Kämpfer von der Seite mit Lebensbalken; `label` 0 = belauern sich, 1 = Schlag auf Schlag, Treffer-Zähler „2 TREFFER“ … zählt hoch, Balken des Gegners
+  schrumpft). Eigene Zeichnungen (`_game_car`, `_game_fighter`, `_game_burst`), keine nachgemalte Spielszene.
+- Requisite `arcade` (`extras.p_arcade`, Spielautomat ohne Schrift), Ort `arcadehall` (`places.arcadehall`, Spielhalle mit Leuchtröhren, Teppich, zwei Automaten hinten).
+- Regie `stage._gamebug_story` (ganz am Schluss von `direct`; greift, wenn der Kern des Themas ein Spiele-Thema ist – `GAMEBUG_TOPIC_RE`: Videospiel, GTA, Street Fighter,
+  Bug, Programmierfehler … –, es keine `game_story`/`sim_story` ist und mindestens zwei Sätze von Streifenwagen/Rammen oder Schlägen/Combos handeln): Solche Sätze ohne
+  Menschen-Wort (`GAMEBUG_REAL_RE`: Entwickler, Team, Tester, Spielhalle, du …) werden zum Spielbild, höchstens zwei hintereinander und nie zweimal dasselbe; ein
+  einzelnes Auto ohne Figur wird zur Verfolgungsjagd. Alle anderen Sätze: keine Statisten, kein Auto im Büro, Straße/Park → Büro, Satz ohne Figur bekommt die Hauptfigur.
+  „Spielhalle/Spielautomat“ → Ort `arcadehall`, Figur links am Automaten, kein Schnitt auf den Automaten allein (`_no_insert`). Zahl-Grafiken des Drehbuchs bleiben.
+- Drehbuch-Anleitung (`writer`): `chase`/`fight`, `arcade`/`arcadehall`; Entwickler ohne Personennamen, keine erfundenen Zitate, keine Ausblick-Fragen am Schluss.
+- Eigenes Drehbuch als Plan (212 Wörter, 17 Szenen). Geprüft: Arbeitstitel „Race'n'Chase“ bei DMA Design (Schottland), Planung 1995; das Spiel stürzte ständig ab, die
+  Steuerung war schlecht, der Geldgeber wollte es einstellen; durch einen Fehler wollten die Streifenwagen durch den Spieler hindurchfahren und rammten ihn – das blieb
+  (Aussagen eines damaligen Entwicklers, Gamasutra/PC Gamer 2011); Grand Theft Auto erschien 1997. Street Fighter II (Capcom, Spielhalle 1991): Eine großzügigere
+  Eingabe für Spezialangriffe hatte die Nebenwirkung, dass sich normale Schläge abbrechen und verketten lassen; ein Entwickler bemerkte es bei der Fehlersuche, hielt das
+  Timing für zu schwer, es blieb als verstecktes Extra (Entwickler-Aussagen, Game Developer 2013 und Wikipedia-Artikel).
+- Selbsttest: `_bug326`.
+- Noch offen: `facepalm` kennt die Figur nicht (sie steht traurig da); „Geldgeber“ legt einen Geldstapel auf den Tisch; die Kämpfer bewegen sich nur im Takt
+  (kein Tritt, kein Sprung); für andere Spiel-Arten (Hüpfspiel-Fehler, Shooter) gibt es weiter nur die Bilder `world`/`far`/`minus`.

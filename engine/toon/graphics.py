@@ -1565,7 +1565,7 @@ def _g_size(frame, g, t, dur):
 
 # ------------------------------------------------------------------ Spielwelt (Videospiel-Themen): eigenes Pixel-Bild, keine Figur und keine Welt aus einem echten Spiel
 GAME_P = 40                                                    # Kantenlänge eines Bildpunkts der Spielwelt
-GAME_SUBS = ("world", "room", "minus", "far", "sim")
+GAME_SUBS = ("world", "room", "minus", "far", "sim", "chase", "fight")
 _GAME_HERO = ("..yyy..", ".yyyyy.", ".yeyey.", ".yyyyy.", "ggggggg", "ggggggg", ".ggggg.", ".d...d.", ".d...d.")
 _GAME_COL = {"y": (255, 214, 80), "e": (24, 24, 36), "g": (70, 190, 110), "d": (40, 44, 70)}
 
@@ -1830,6 +1830,190 @@ def _g_sim(frame, g, t, dur):
         d.line((0, y, W, y), fill=(0, 0, 0, 26), width=2)
 
 
+# ------------------------------------------------------------------ Prüfung 9.12.2026 (Video 326 „Zwei Bugs wurden zu Kult-Features“): Verfolgungsjagd und Zweikampf als Pixel-Bild
+# Zum Satz „… rammten die Polizisten den Spieler von der Straße“ fuhr ein einzelner Streifenwagen gemächlich durch die Einkaufsstraße, zu den Schlagkombinationen
+# stand die Hauptfigur im Wohnzimmer. Beide Bilder sind eigene Zeichnungen (Autos von oben, zwei Klötzchen-Kämpfer) – keine nachgemalte Spielszene, keine Spielfigur.
+def _game_car(d, cx, cy, body, t, px=20, police=False, seed=0):
+    """Auto von oben (fährt nach oben), 7 × 11 Bildpunkte. Streifenwagen: weiß mit blauem Band und blinkendem Blaulicht."""
+    ink, glass, tyre = (24, 24, 36), (150, 210, 250), (30, 30, 40)
+    rows = (".bbbbb.", "bbbbbbb", "tbgggbt", "tbgggbt", "bbbbbbb", "bbsssbb", "bbsssbb", "bbbbbbb", "tbgggbt", "tbbbbbt", ".bbbbb.")
+    blink = int(t * 6 + seed) % 2
+    for r, row in enumerate(rows):
+        for c, ch in enumerate(row):
+            if ch == ".":
+                continue
+            col = {"b": body, "g": glass, "t": tyre, "s": body}[ch]
+            if police and ch == "s":
+                col = ((70, 120, 255) if blink else (240, 60, 60)) if c < 4 else ((240, 60, 60) if blink else (70, 120, 255))
+            if police and ch == "b" and r in (4, 7):
+                col = (50, 90, 200)
+            x0, y0 = cx + (c - 3.5) * px, cy + (r - 5.5) * px
+            d.rectangle((x0, y0, x0 + px - 1, y0 + px - 1), fill=col)
+    d.rectangle((cx - 3.5 * px - 4, cy - 5.5 * px - 4, cx + 3.5 * px + 3, cy + 5.5 * px + 3), outline=None)
+    if police and blink:                                       # Lichtschein des Blaulichts
+        d.ellipse((cx - 5 * px, cy - 2 * px, cx + 5 * px, cy + 4 * px), fill=(90, 140, 255, 46))
+
+
+def _game_burst(d, x, y, t, r=70, seed=0):
+    """Aufprall-Stern aus Bildpunkten (gelb/weiß), flackert."""
+    if int(t * 10 + seed) % 3 == 2:
+        return
+    q = 14
+    for i in range(8):
+        a = i * math.pi / 4 + (0.4 if int(t * 10 + seed) % 2 else 0)
+        for k, col in ((0.45, (255, 255, 255)), (0.75, (255, 226, 80)), (1.0, (255, 150, 50))):
+            bx, by = x + math.cos(a) * r * k, y + math.sin(a) * r * k
+            d.rectangle((bx - q, by - q, bx + q - 1, by + q - 1), fill=col)
+    d.rectangle((x - 2 * q, y - 2 * q, x + 2 * q, y + 2 * q), fill=(255, 255, 255))
+
+
+def _g_chase(frame, g, t, dur):
+    """Rennspiel von oben. label 0 = ruhige Fahrt: das gelbe Auto des Spielers im Verkehr, ein Streifenwagen folgt brav in seiner Spur.
+    label 1 = die Streifenwagen drehen durch: sie rammen das gelbe Auto von der Seite und von hinten. label 2 = Verfolgungsjagd: drei Streifenwagen hinterher."""
+    P = GAME_P
+    d = ImageDraw.Draw(frame, "RGBA")
+    cols, rows = W // P, H // P
+    step = int(str(g.get("label") or "1")) if str(g.get("label") or "1").isdigit() else 1
+    speed = (260, 620, 760)[min(step, 2)]
+    off = (t * speed) % (4 * P)
+    grass, grass2, road, kerb = (96, 190, 96), (86, 176, 88), (74, 78, 92), (214, 216, 224)
+    d.rectangle((0, 0, W, H), fill=grass)
+    for r in range(-4, rows + 4):                              # Wiese mit Häuserdächern und Bäumen links und rechts, zieht nach unten vorbei
+        y = r * P + off
+        if r % 2 == 0:
+            d.rectangle((0, y, 6 * P, y + P - 1), fill=grass2)
+            d.rectangle((21 * P, y, W, y + P - 1), fill=grass2)
+    roofs = ((226, 110, 90), (240, 190, 90), (120, 160, 230), (190, 130, 220))
+    for i in range(-1, 5):
+        y = i * 12 * P + (t * speed) % (12 * P) - 4 * P
+        d.rectangle((1 * P, y, 5 * P - 1, y + 5 * P - 1), fill=roofs[i % 4])
+        d.rectangle((1 * P, y + 2 * P, 5 * P - 1, y + 2 * P + 12), fill=(24, 24, 36, 70))
+        d.rectangle((22 * P, y + 6 * P, 26 * P - 1, y + 11 * P - 1), fill=roofs[(i + 2) % 4])
+        d.rectangle((22 * P, y + 8 * P, 26 * P - 1, y + 8 * P + 12), fill=(24, 24, 36, 70))
+        d.ellipse((2 * P, y + 7 * P, 4 * P, y + 9 * P), fill=(50, 140, 70))
+        d.ellipse((23 * P, y + 1 * P, 25 * P, y + 3 * P), fill=(50, 140, 70))
+    d.rectangle((6 * P, 0, 21 * P - 1, H), fill=road)          # dreispurige Straße
+    d.rectangle((6 * P, 0, 6 * P + 13, H), fill=kerb)
+    d.rectangle((21 * P - 14, 0, 21 * P - 1, H), fill=kerb)
+    for lane_x in (11 * P, 16 * P):
+        for r in range(-4, rows + 4, 4):
+            y = r * P + off
+            d.rectangle((lane_x - 8, y, lane_x + 7, y + 2 * P), fill=(236, 236, 240))
+    lanes = (8.5 * P, 13.5 * P, 18.5 * P)
+    py = 760
+    if step == 0:
+        _game_car(d, lanes[0], (300 + t * 90) % (H + 400) - 200, (90, 170, 240), t, seed=1)     # anderer Verkehr
+        _game_car(d, lanes[2], (1500 + t * 60) % (H + 400) - 200, (230, 120, 200), t, seed=2)
+        _game_car(d, lanes[1], py + math.sin(t * 1.3) * 14, (255, 214, 80), t)                  # der Spieler
+        _game_car(d, lanes[1], py + 330 + math.sin(t * 1.1) * 10, (244, 244, 248), t, police=True, seed=3)   # Streifenwagen hält brav Abstand
+    else:
+        hit = abs(math.sin(t * 5.2))                           # Takt der Rempler
+        jx = math.sin(t * 5.2) * 46
+        px_ = lanes[1] + jx * (1 if step == 1 else 0.5)
+        _game_car(d, px_, py + math.sin(t * 9) * 8, (255, 214, 80), t)
+        sx = px_ - 7.6 * 20 - (1 - hit) * 90                   # von links in die Seite
+        _game_car(d, sx, py + 30, (244, 244, 248), t, police=True, seed=1)
+        ry = py + 11.6 * 20 + (1 - abs(math.sin(t * 5.2 + 1.3))) * 110   # von hinten ins Heck
+        _game_car(d, px_ + 16, ry, (244, 244, 248), t, police=True, seed=2)
+        if hit > 0.82:
+            _game_burst(d, px_ - 3.6 * 20, py + 20, t, 62)
+        if abs(math.sin(t * 5.2 + 1.3)) > 0.82:
+            _game_burst(d, px_ + 10, py + 5.8 * 20, t, 56, seed=1)
+        if step >= 2:                                          # noch einer von rechts hinten
+            _game_car(d, lanes[2] - 20 + math.sin(t * 3.1) * 30, py + 380 + math.sin(t * 2.3) * 40, (244, 244, 248), t, police=True, seed=4)
+    if g.get("value"):
+        val = str(g["value"]).upper()[:22]
+        f = _fit(d, val, 80, 900)
+        tw = d.textlength(val, font=f)
+        d.rectangle((W / 2 - tw / 2 - 36, 138, W / 2 + tw / 2 + 36, 150 + f.size + 30), fill=(12, 12, 20), outline=WHITE, width=8)
+        d.text((W / 2 - tw / 2, 150), val, font=f, fill=WHITE)
+    _game_banner(d, g.get("kicker"), 300, t, GOLD)
+    for y in range(0, H, 8):
+        d.line((0, y, W, y), fill=(0, 0, 0, 26), width=2)
+
+
+def _game_fighter(d, x, by, t, px, shirt, band, face=1, pose="stand", seed=0):
+    """Klötzchen-Kämpfer (eigene Zeichnung): Kopf mit Stirnband, Hemd, Hose. pose: stand (wippt), punch (Arm gestreckt), hit (zuckt zurück)."""
+    skin, ink, leg = (255, 214, 160), (24, 24, 36), (60, 66, 100)
+    bob = abs(math.sin(t * 5 + seed)) * px * 0.5 if pose == "stand" else 0
+    lean = -face * px * 1.2 if pose == "hit" else face * px * 0.6 if pose == "punch" else 0
+    rows = ("..sss..", ".bbbbb.", ".sksks.", ".sssss.", "ccccccc", "ccccccc", ".ccccc.", ".lllll.", ".l...l.", ".l...l.", "ll...ll")
+    top = by - len(rows) * px - bob
+    for r, row in enumerate(rows):
+        for c, ch in enumerate(row):
+            if ch == ".":
+                continue
+            x0 = x + (c - 3.5) * px + lean * (1 - r / len(rows))
+            y0 = top + r * px
+            d.rectangle((x0, y0, x0 + px - 1, y0 + px - 1), fill={"s": skin, "k": ink, "c": shirt, "l": leg, "b": band}[ch])
+    ay = top + 4.4 * px
+    if pose == "punch":                                        # gestreckter Arm mit Faust
+        x0 = x + face * 3.5 * px + lean
+        d.rectangle((min(x0, x0 + face * 1.5 * px), ay, max(x0, x0 + face * 1.5 * px), ay + px - 1), fill=shirt)
+        fx = x0 + face * 1.5 * px
+        d.rectangle((min(fx, fx + face * 1.4 * px), ay - px * 0.3, max(fx, fx + face * 1.4 * px), ay + px * 1.3), fill=skin)
+    else:                                                      # Fäuste vor dem Körper
+        fx = x + face * 3.6 * px + lean
+        d.rectangle((fx - px * 0.7, ay, fx + px * 0.7, ay + px * 1.4), fill=skin)
+
+
+def _g_fight(frame, g, t, dur):
+    """Kampfspiel von der Seite: zwei Klötzchen-Kämpfer, darüber zwei Lebensbalken. label 0 = die beiden belauern sich. label 1 = Schlag auf Schlag:
+    der linke trifft immer wieder, der rechte kommt nicht zur Abwehr, ein Zähler zählt die Treffer hoch („2 TREFFER“, „3 TREFFER“ …)."""
+    P = GAME_P
+    d = ImageDraw.Draw(frame, "RGBA")
+    cols, rows = W // P, H // P
+    step = int(str(g.get("label") or "1")) if str(g.get("label") or "1").isdigit() else 1
+    k = max(0.0, min(1.0, t / max(dur, 1.0)))
+    d.rectangle((0, 0, W, H), fill=(44, 36, 84))
+    for i in range(14):                                        # Sterne
+        sx, sy = (i * 211 + 90) % W, 40 + (i * 97) % 380
+        if int(t * 3 + i) % 4:
+            d.rectangle((sx, sy, sx + 9, sy + 9), fill=(255, 240, 190))
+    for c in range(0, cols + 1, 6):                            # Säulen im Hintergrund
+        d.rectangle((c * P + 40, 12 * P, c * P + 3 * P, SIM_ROW * P), fill=(58, 48, 104))
+        d.rectangle((c * P + 20, 11 * P, c * P + 3 * P + 20, 12 * P), fill=(78, 66, 128))
+    for c in range(cols + 1):                                  # Boden
+        for r in range(SIM_ROW, rows):
+            _game_cells(d, [(c, r)], (150, 100, 70) if (c + r) % 2 else (136, 90, 62))
+    d.rectangle((0, SIM_ROW * P, W, SIM_ROW * P + 13), fill=(214, 170, 110))
+    by = SIM_ROW * P
+    n = 0
+    if step == 0:
+        _game_fighter(d, 270 + math.sin(t * 1.7) * 30, by, t, 52, (226, 70, 60), (250, 250, 250), 1)
+        _game_fighter(d, 810 - math.sin(t * 1.7) * 30, by, t, 52, (70, 130, 240), (255, 214, 80), -1, seed=2)
+        life = 1.0
+    else:
+        beat = t * 2.2
+        on = (beat % 1.0) < 0.55
+        n = 1 + int(beat)
+        _game_fighter(d, 300, by, t, 52, (226, 70, 60), (250, 250, 250), 1, "punch" if on else "stand")
+        _game_fighter(d, 780 + (24 if on else 0), by, t, 52, (70, 130, 240), (255, 214, 80), -1, "hit" if on else "stand", seed=2)
+        if on:
+            _game_burst(d, 640, by - 6.1 * 52, t, 70)
+        life = max(0.08, 1.0 - 0.13 * n)
+    f = _font(46)                                              # Lebensbalken
+    for side, val, col in ((0, 1.0, (120, 230, 110)), (1, life, (255, 200, 70) if life > 0.35 else (240, 70, 60))):
+        x0 = 70 if side == 0 else 580
+        d.rectangle((x0 - 8, 182, x0 + 438, 248), fill=(12, 12, 20))
+        d.rectangle((x0, 190, x0 + 430, 240), fill=(70, 30, 40))
+        if side == 0:
+            d.rectangle((x0, 190, x0 + 430 * val, 240), fill=col)
+        else:
+            d.rectangle((x0 + 430 * (1 - val), 190, x0 + 430, 240), fill=col)
+    if n >= 2:                                                 # Treffer-Zähler
+        txt = f"{min(n, 9)} TREFFER"
+        fz = _font(110)
+        tw = d.textlength(txt, font=fz)
+        pop = 1.0 + 0.12 * max(0.0, 1 - ((t * 2.2) % 1.0) * 3)
+        d.rectangle((W / 2 - tw / 2 - 40, 286, W / 2 + tw / 2 + 40, 436), fill=(12, 12, 20), outline=GOLD, width=8)
+        d.text((W / 2 - tw / 2, 296 - (pop - 1) * 60), txt, font=fz, fill=GOLD)
+    else:
+        _game_banner(d, g.get("kicker"), 300, t, GOLD)
+    for y in range(0, H, 8):
+        d.line((0, y, W, y), fill=(0, 0, 0, 26), width=2)
+
+
 def _g_game(frame, g, t, dur):
     """Blick in eine Spielwelt. sub: "world" (Landschaft mit verborgener Tür), "room" (dunkles Labyrinth, hinter der Wand ein geheimer Raum mit
     blinkender Schrift), "minus" (endloses Unterwasser-Level, das sich wiederholt), "far" (Blocklandschaft, die am Rand der Welt zu einer
@@ -1839,6 +2023,10 @@ def _g_game(frame, g, t, dur):
     sub = sub if sub in GAME_SUBS else "world"
     if sub == "sim":
         return _g_sim(frame, g, t, dur)
+    if sub == "chase":
+        return _g_chase(frame, g, t, dur)
+    if sub == "fight":
+        return _g_fight(frame, g, t, dur)
     d = ImageDraw.Draw(frame, "RGBA")
     cols, rows = W // P, H // P
     k = max(0.0, min(1.0, t / max(dur, 1.0)))

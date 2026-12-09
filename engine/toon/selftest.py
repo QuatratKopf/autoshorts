@@ -1853,6 +1853,55 @@ def main():
         assert fog_.getpixel((560 + extras.CAR_SEATS[0], places.GROUND - 400))[3] > 180, "beschlagene Scheibe ist milchig"
         assert not stage.driver_story([{"text": "Fahrlehrer Ben gegen Pilot Max."}], "Fahrlehrer gegen Pilot"), "Berufe-Duell bleibt bei _job_story"
         assert not stage.driver_story([{"text": "Das Navi im Auto sagt, dass du zu Fuß gehen kannst."}], "Dein Smart Home streikt"), "ein Auto im Satz macht noch kein Autofahrer-Video"
+    def _bug326():                                               # Video 326 „Zwei Bugs wurden zu Kult-Features“: ein Streifenwagen in der Einkaufsstraße statt Rammen, Fremde im Büro, kein Spiel im Bild
+        A = lambda i, act="talk", **kw: {"id": i, "action": act, "emotion": "", "emote": "", "pos": "center", "speaks": True, **kw}           # noqa: E731
+        B = lambda text, place, **kw: {"text": text, "place": place, "time": "day", "mood": "calm", "props": [], "actors": [], **kw}        # noqa: E731
+        V = [B("Zwei der genialsten Gaming-Features waren eigentlich nur peinliche Programmierfehler.", "zimmer", actors=[A("held", "point")], props=["computer"]),
+             B("Neunzehnhundertfünfundneunzig hieß das spätere GTA nämlich noch Race and Chase und war stinklangweilig.", "office", actors=[A("dev", "sit")], props=["computer"]),
+             B("Doch plötzlich führte ein Fehler dazu, dass die Streifenwagen vollkommen durchdrehten.", "street", shot="event", props=["police"]),
+             B("Statt die Regeln zu befolgen, rammten die Polizisten den Spieler aggressiv von der Straße.", "street", shot="event", props=["car"]),
+             B("Das Team fand genau das großartig, und der Fehler durfte bleiben.", "office", actors=[A("dev", "cheer")], props=["computer"]),
+             B("Das Ergebnis war neunzehnhundertsiebenundneunzig das erste Grand Theft Auto.", "zimmer", shot="graphic", graphic={"type": "number", "value": "1997", "label": "GTA"}),
+             B("Seit neunzehnhunderteinundneunzig steht Street Fighter zwei in den Spielhallen.", "zimmer", actors=[A("held", "sit")], props=["tv"]),
+             B("Die Entwickler wollten nur, dass schwierige Spezialangriffe für Anfänger leichter gelingen.", "office", actors=[A("dev", "point")], props=["computer"], crowd="cheer"),
+             B("Er baute ein kurzes Zeitfenster ein, in dem Tastenfolgen nachgesehen wurden.", "office", crowd="walk"),
+             B("So trifft Schlag auf Schlag, und der Gegner kann nicht mehr abwehren.", "zimmer", actors=[A("held", "talk")]),
+             B("Die Combo war geboren, und heute gehört sie zu fast jedem Kampfspiel.", "zimmer", actors=[A("held", "jump")])]
+        cast = {"held": {"shirt": "rot", "gender": "m"}, "dev": {"shirt": "grau", "gender": "m"}}
+        topic = "Versteckte Programmierfehler, die zu Kult-Mechaniken wurden: Wie die Polizei in GTA und die Combos in Street Fighter 2 durch Zufall entstanden"
+        assert stage.gamebug_story(V, f"{stage.topic_head(topic)} GTA und Street Fighter: Zwei legendäre Bugs wurden zu Kult-Features"), "Spiele-Geschichte erkannt"
+        assert not stage.gamebug_story(V, "Vier Autofahrer-Momente, die jeder hasst"), "nur bei Spiele-Themen"
+        stage.direct(V, [(k * 4.0, k * 4.0 + 4.0) for k in range(len(V))], f"{stage.topic_head(topic)} GTA und Street Fighter: Zwei legendäre Bugs wurden zu Kult-Features", "fakten", "", cast)
+        gg = lambda n_: (V[n_].get("graphic") or {}) if V[n_].get("shot") == "graphic" else {}   # noqa: E731
+        pk = lambda n_: [extras.PROP_ALIASES.get(str(q.get("type") if isinstance(q, dict) else q), str(q.get("type") if isinstance(q, dict) else q)) for q in V[n_].get("props") or []]   # noqa: E731
+        assert gg(2).get("sub") == "chase" and gg(2).get("label") in ("1", "2"), ("durchdrehende Streifenwagen als Spielbild", V[2])
+        assert gg(3).get("sub") == "chase" and gg(3).get("label") in ("1", "2") and gg(3).get("label") != gg(2).get("label"), ("Rammen als Spielbild, nicht zweimal dasselbe", V[3])
+        assert gg(5).get("type") == "number", ("Jahreszahl bleibt", V[5])
+        assert places.resolve(stage.backdrop(V[6])) == "arcadehall" and "arcade" in pk(6) and len(V[6]["actors"]) == 1 and V[6]["actors"][0].get("action") != "sit", ("Spielhalle mit Automat", V[6])
+        for n_ in (1, 4, 7, 8):
+            assert not V[n_].get("crowd") and len(V[n_]["actors"]) == 1 and V[n_].get("shot") != "graphic", ("Entwickler allein im Büro, keine Fremden", n_, V[n_])
+            assert "police" not in pk(n_) and "car" not in pk(n_), ("kein Auto im Büro", n_, V[n_])
+        assert gg(9).get("sub") == "fight" and gg(9).get("label") == "1", ("Schlag auf Schlag als Spielbild", V[9])
+        assert gg(10).get("sub") == "fight", ("Combo als Spielbild", V[10])
+        assert graphics.clean({"type": "game", "sub": "chase", "label": "1"})["sub"] == "chase" and "arcade" in extras.PROPS and "arcadehall" in places.PLACES
+        def px_count(sc_, t_, test, box=(0, 0, 1080, 1100)):
+            im_ = frame(sc_, cast, t_).convert("RGB").crop(box)
+            return sum(1 for q_ in im_.getdata() if test(q_))
+        calm = {"text": "x", "place": "office", "time": "day", "actors": [], "shot": "graphic", "graphic": {"type": "game", "sub": "chase", "label": "0"}}
+        wild = dict(calm, graphic={"type": "game", "sub": "chase", "label": "1"})
+        yellow = lambda q_: q_[0] > 230 and 190 < q_[1] < 235 and q_[2] < 120    # noqa: E731
+        assert px_count(calm, 1.0, yellow) > 8000, "gelbes Auto des Spielers im Bild"
+        white = lambda q_: min(q_) > 225                                         # noqa: E731
+        assert px_count(wild, 0.3, white, (240, 500, 840, 1100)) > px_count(calm, 0.3, white, (240, 500, 840, 1100)) * 1.5, "zwei Streifenwagen rammen (mehr Weiß um das gelbe Auto)"
+        f0 = dict(calm, graphic={"type": "game", "sub": "fight", "label": "0"})
+        f1 = dict(calm, graphic={"type": "game", "sub": "fight", "label": "1"})
+        gold = lambda q_: q_[0] > 240 and 180 < q_[1] < 215 and q_[2] < 100      # noqa: E731
+        assert px_count(f1, 1.2, gold, (200, 280, 880, 440)) > 1500 and px_count(f0, 1.2, gold, (200, 280, 880, 440)) < 200, "Treffer-Zähler nur bei Schlag auf Schlag"
+        hall = frame({"text": "x", "place": "arcadehall", "time": "day", "actors": [{"id": "held", "action": "point", "pos": 330}], "props": [{"type": "arcade", "pos": 700}]}, cast, 0.5).convert("RGB")
+        empty = frame({"text": "x", "place": "arcadehall", "time": "day", "actors": [{"id": "held", "action": "point", "pos": 330}], "props": []}, cast, 0.5).convert("RGB")
+        diff = sum(1 for a_, b_ in zip(hall.crop((520, 500, 880, 1260)).getdata(), empty.crop((520, 500, 880, 1260)).getdata()) if a_ != b_)
+        assert diff > 60000, ("der Spielautomat steht groß im Bild", diff)
+
     def _tier324():                                              # Video 324 „Hundefriseur gegen Katzenpension“: niemand frisierte einen Hund, Pension ohne Betreuerin, vier Personen statt zwei
         A = lambda i, act="talk", **kw: {"id": i, "action": act, "emotion": "", "emote": "", "pos": "left", "speaks": True, **kw}           # noqa: E731
         B = lambda text, place, who, **kw: {"text": text, "place": place, "time": "day", "mood": "calm", "props": [], **kw,                 # noqa: E731
@@ -1894,6 +1943,7 @@ def main():
             assert places.resolve(al_) == pl_, (al_, places.resolve(al_))
         assert not stage.pet_story([{"text": "Im Friseursalon nimmt Mia fünfundfünfzig Euro."}], "Barbershop gegen Friseursalon"), "Friseur für Menschen bleibt beim Studio"
     check("Prüfung 9.12. (Video 324): Hundesalon und Katzenpension – Friseurin am Trimmtisch, Betreuerin zwischen Katzen, ausgebucht/leer, Amt", _tier324)
+    check("Prüfung 9.12. (Video 326): Spiele-Geschichte – Verfolgungsjagd und Zweikampf als Spielbild, Spielhalle mit Automat, keine Fremden im Büro", _bug326)
     check("Prüfung 8.12. (Video 322): Autofahrer – Figur am Lenkrad im Wagen, Ampel, Parklücke, abgewürgt, Schlauch über dem Dach", _fahrer322)
     check("Prüfung 8.12. (Video 320): Internet-Ausfall – Weltkarte bleibt, Geldautomat, Flughafen, GPS auf der Erde, Seekabel, Kurve fällt", _internet320)
     check("Prüfung 3.12. (Video 287): Mensch im Gletscher – Figur im Eisblock, Stiefel im Eis, Wanderer als Finder", _eis287)

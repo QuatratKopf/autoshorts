@@ -3311,3 +3311,30 @@ ALIASES.update({"hundesalon": "petsalon", "hundefriseur": "petsalon", "hundefris
                 "katzenpension": "catpension", "tierpension": "catpension", "katzenhotel": "catpension", "tierhotel": "catpension", "katzenbetreuung": "catpension",
                 "cat hotel": "catpension", "cat boarding": "catpension", "pet hotel": "catpension", "cattery": "catpension"})
 WINDOWS["catpension"] = [(90, 400, 430, 760)]
+
+
+# ------------------------------------------------------------------ Prüfung 9.12.2026 (Video 326 „Zwei Bugs wurden zu Kult-Features“): Spielhalle
+def arcadehall(night):
+    """Spielhalle der Neunziger: dunkler Raum ohne Fenster, bunter Teppich, Leuchtröhren an der Wand, hinten zwei Spielautomaten in einer Reihe
+    (ohne Schrift, ohne Logo). Der Automat, an dem gespielt wird, kommt als Requisite `arcade` dazu."""
+    p = P(night)
+    p.room((70, 56, 120), (86, 60, 110))
+    for k, col in enumerate(((250, 110, 170), (110, 220, 240), (250, 210, 90))):                # Leuchtröhren
+        p.rect((120 + k * 300, 330 + (k % 2) * 60, 360 + k * 300, 352 + (k % 2) * 60), col, r=10, o=5)
+    for k in range(9):                                                                          # Teppich-Muster: bunte Rauten
+        cx, cy = 90 + k * 120, GROUND + 110 + (k % 2) * 90
+        p.poly([(cx, cy - 26), (cx + 34, cy), (cx, cy + 26), (cx - 34, cy)], ((250, 110, 170), (110, 220, 240), (250, 210, 90))[k % 3])
+    for bx, body, scr in ((120, (50, 90, 150), (120, 230, 140)), (975, (150, 60, 90), (250, 200, 90))):   # zwei Automaten hinten an der Wand
+        p.rect((bx - 110, GROUND - 520, bx + 110, GROUND - 10), body, r=18)
+        p.rect((bx - 92, GROUND - 500, bx + 92, GROUND - 440), (240, 240, 250), r=10, o=5)
+        p.rect((bx - 86, GROUND - 420, bx + 86, GROUND - 270), (20, 24, 40), r=10, o=6)
+        p.rect((bx - 50, GROUND - 330, bx - 20, GROUND - 300), scr, r=2, o=0)
+        p.rect((bx + 10, GROUND - 370, bx + 40, GROUND - 340), scr, r=2, o=0)
+        p.poly([(bx - 124, GROUND - 210), (bx + 124, GROUND - 210), (bx + 110, GROUND - 256), (bx - 110, GROUND - 256)], tuple(min(255, c_ + 50) for c_ in body))
+        p.oval((bx - 60, GROUND - 250, bx - 32, GROUND - 222), (236, 60, 60), o=5)
+    p.lamp_glow(540, 420, 560)
+    return p.vignette()
+
+
+PLACES.update({"arcadehall": arcadehall})
+ALIASES.update({"spielhalle": "arcadehall", "arcade": "arcadehall", "spielothek": "arcadehall", "arcade hall": "arcadehall", "videospielhalle": "arcadehall", "arcade-halle": "arcadehall"})

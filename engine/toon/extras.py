@@ -7160,3 +7160,40 @@ SIZES["groomtable"] = (1.95, 1270)
 SIZES["kratzbaum"] = (1.85, 1270)
 PROP_ALIASES.update({"trimmtisch": "groomtable", "pflegetisch": "groomtable", "schertisch": "groomtable", "grooming table": "groomtable", "hundetisch": "groomtable",
                      "kratzbäume": "kratzbaum", "kratzbaeume": "kratzbaum", "katzenbaum": "kratzbaum", "kletterbaum": "kratzbaum", "cat tree": "kratzbaum", "scratching post": "kratzbaum"})
+
+
+# ------------------------------------------------------------------ Prüfung 9.12.2026 (Video 326 „Zwei Bugs wurden zu Kult-Features“): Spielautomat
+def p_arcade(d, x, t, s=1.0):
+    """Spielautomat aus der Spielhalle (eigene Zeichnung, kein Schriftzug, kein Logo): dunkles Gehäuse mit bunten Seitenstreifen, leuchtende Kopfblende,
+    Bildschirm mit zwei hüpfenden Klötzchen, schräges Pult mit Steuerknüppel und drei Knöpfen, Münzschlitz."""
+    _r(d, (x - 180, GROUND - 14, x + 180, GROUND + 8), (40, 40, 52), 8)                                                                    # Sockel
+    _r(d, (x - 165, GROUND - 700, x + 165, GROUND - 8), (58, 50, 110), 26)                                                                # Gehäuse
+    for k_, col in enumerate(((240, 90, 90), (250, 200, 70), (90, 200, 240))):                                                            # Seitenstreifen
+        d.rectangle((x - 158 + k_ * 12, GROUND - 250, x - 150 + k_ * 12, GROUND - 30), fill=col)
+        d.rectangle((x + 150 - k_ * 12, GROUND - 250, x + 158 - k_ * 12, GROUND - 30), fill=col)
+    on = int(t * 3) % 2 == 0
+    _r(d, (x - 140, GROUND - 680, x + 140, GROUND - 600), (250, 210, 80) if on else (240, 150, 60), 14, 6, shade=False)                    # Kopfblende leuchtet
+    for k_ in range(5):
+        d.ellipse((x - 112 + k_ * 50, GROUND - 656, x - 88 + k_ * 50, GROUND - 632), fill=(240, 90, 90) if (k_ + int(t * 3)) % 2 else (90, 160, 250), outline=INK, width=4)
+    _r(d, (x - 130, GROUND - 580, x + 130, GROUND - 360), (20, 24, 40), 14, 8, shade=False)                                               # Bildschirm
+    d.rectangle((x - 112, GROUND - 400, x + 112, GROUND - 388), fill=(110, 200, 110))
+    h1, h2 = abs(math.sin(t * 5)) * 36, abs(math.sin(t * 5 + 1.6)) * 36
+    d.rectangle((x - 70, GROUND - 448 - h1, x - 30, GROUND - 402 - h1), fill=(250, 110, 100))
+    d.rectangle((x + 30, GROUND - 448 - h2, x + 70, GROUND - 402 - h2), fill=(110, 170, 250))
+    d.rectangle((x - 112, GROUND - 562, x - 20, GROUND - 546), fill=(120, 230, 110))                                                      # zwei Balken oben
+    d.rectangle((x + 20, GROUND - 562, x + 112 - 40 * abs(math.sin(t * 1.2)), GROUND - 546), fill=(250, 200, 70))
+    d.polygon([(x - 190, GROUND - 290), (x + 190, GROUND - 290), (x + 165, GROUND - 350), (x - 165, GROUND - 350)], fill=(86, 76, 150), outline=INK)   # Pult
+    d.line([(x - 190, GROUND - 290), (x + 190, GROUND - 290), (x + 165, GROUND - 350), (x - 165, GROUND - 350), (x - 190, GROUND - 290)], fill=INK, width=O)
+    jx = x - 90 + math.sin(t * 6) * 10
+    d.line((x - 90, GROUND - 322, jx, GROUND - 392), fill=INK, width=12)                                                                   # Steuerknüppel
+    d.ellipse((jx - 24, GROUND - 426, jx + 24, GROUND - 378), fill=(236, 60, 60), outline=INK, width=6)
+    for k_, col in enumerate(((250, 200, 70), (90, 200, 240), (120, 230, 110))):
+        d.ellipse((x + 4 + k_ * 50, GROUND - 344, x + 40 + k_ * 50, GROUND - 312), fill=col, outline=INK, width=5)
+    _r(d, (x - 30, GROUND - 200, x + 30, GROUND - 110), (30, 30, 44), 8, 5, shade=False)                                                   # Münzschlitz
+    d.line((x, GROUND - 180, x, GROUND - 140), fill=(250, 210, 80), width=6)
+
+
+PROPS.update({"arcade": p_arcade})
+SIZES["arcade"] = (2.5, 1250)
+PROP_ALIASES.update({"spielautomat": "arcade", "spielautomaten": "arcade", "arcade-automat": "arcade", "arcadeautomat": "arcade", "videospielautomat": "arcade",
+                     "arcade machine": "arcade", "arcade cabinet": "arcade", "spielhalle": "arcade"})

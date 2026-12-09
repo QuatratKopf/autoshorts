@@ -130,6 +130,13 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    (`compare`) überleben `writer.polish` nur, wenn BEIDE Werte im Satz gesprochen werden („… mehr als Janas sechstausend“). Übliche Preise gegenlesen: Die Text-KI setzte
    40 Euro je Katze und Tag an (üblich 12–30) und erfand eine 70-Stunden-Woche.
 
+   Spiele-Geschichte (9.12.2026, Videos 326 → 327, GTA und Street Fighter II): Die Text-KI nannte einen Entwickler beim vollen Namen, erfand ein Zitat und füllte den
+   Schluss mit Fragen ohne Antwort; im Bild fuhr zu „rammten den Spieler von der Straße“ ein einzelner Streifenwagen durch die Einkaufsstraße. Seitdem gibt es die
+   Spielbilder `{"type": "game", "sub": "chase"|"fight", "label": "0"|"1"|"2"}`, den Spielautomaten `arcade`, die Spielhalle `arcadehall` und die Regie
+   `stage._gamebug_story`. Im eigenen Drehbuch die Spielbilder ausdrücklich als `graphic` setzen; Sätze mit „Entwickler/Team/Spielhalle/du“ zeigen Menschen, Sätze mit
+   „Streifenwagen/rammten“ oder „Schlag/Combo/Gegner“ das Spiel. Jahreszahl-Grafiken bleiben nur, wenn der Satz das Jahr spricht. Der Titel darf nicht „Videospiel/Game“
+   UND „versteckt/geheim/Welt“ enthalten, sonst hält `game_story` das Video für „Orte in Spielen“. Personennamen von Entwicklern gehören nicht ins Video.
+
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt
 durch keine hindurch; nichts ragt in die Überschrift; kein leeres Bild am Schluss (Video endet kurz nachdem die Kugel weg ist, oben steht die

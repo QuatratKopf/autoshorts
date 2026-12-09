@@ -3074,6 +3074,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
         if any(isinstance(a_b, dict) and a_b.get("_doze") and str(a_b.get("action") or "") == "idle" for a_b in sc.get("actors") or []) and sc.get("shot") in ("close", "event"):
             sc["shot"] = ""                               # im Stehen eingenickt: die ganze Figur, damit man den Kopf wegsacken sieht
     _pet_story(scenes, topic, cast)
+    _gamebug_story(scenes, topic, main_id)
     return scenes
 
 
@@ -7617,6 +7618,95 @@ def _game_story(scenes, topic="", main_id="du"):
             sc["shot"] = ""
 
 
+# ------------------------------------------------------------------ Prüfung 9.12.2026 (Video 326 „GTA und Street Fighter: Zwei legendäre Bugs wurden zu Kult-Features“)
+# Ein Video über die Entstehung von Spielen (kein „Ort in der Spielwelt“, also keine game_story): Zum Satz „rammten die Polizisten den Spieler von der Straße“ fuhr ein
+# einzelner Streifenwagen durch die Einkaufsstraße, das erste Bild war dieselbe Straße, zu den Schlagkombinationen stand die Hauptfigur im Wohnzimmer, im Büro jubelten
+# Fremde, und ein Satz ohne Figur zeigte Passanten zwischen den Schreibtischen. Jetzt zeigt die Grafik „game“ die Verfolgungsjagd von oben (sub „chase“) und den
+# Zweikampf von der Seite (sub „fight“) – eigene Pixel-Zeichnungen, keine nachgemalte Spielszene; Sätze über Entwickler, Tester und Spielhalle bleiben bei den Menschen.
+GAMEBUG_TOPIC_RE = GAME_TOPIC_RE + r"|\bgta\b|grand theft auto|street fighter|kult-?mechanik|\bbugs?\b|programmierfehler|\bglitch"
+GAMEBUG_CHASE_RE = r"streifenwagen|polizeiwagen|polizeiauto|polizist|\bpolizei\b|verfolgungsjagd|rennspiel|\bramm\w+"
+GAMEBUG_WILD_RE = (r"\bramm|durchdreh|dreh\w* (?:\w+ ){0,3}durch\b|aggressiv|verfolgungsjagd|\bjag(?:en|t|ten)\b|wahnsinn|\bwild|rücksichtslos|von der straße|"
+                   r"mitten durch|hindurch|ohne rücksicht")
+GAMEBUG_FIGHT_RE = r"\bcombos?\b|schlagkombi|kampfspiel|prügelspiel|\btreffer|schlag auf schlag|\bschl[aä]ge?n?\b|\bangriffe?n?\b|\battacken?\b|\bgegner|\bkämpfer"
+GAMEBUG_CHAIN_RE = (r"\bcombos?\b|schlagkombi|\bkette|verkette|hintereinander|aneinander|nacheinander|schlag auf schlag|\btreffer|keine chance|"
+                    r"nicht (?:mehr )?(?:abwehren|blocken|wehren)|ohne pause")
+GAMEBUG_REAL_RE = (r"entwickler|programmierer|\bteam\b|\bstudio|\bfirma|\btester|\bcode\b|spielhalle|spielautomat|\bbemerk|\bentdeck|\bfans?\b|community|"
+                   r"geldgeber|herausgeber|\bprofis?\b|turnier|\bdu\b|\bdein")
+GAMEBUG_ARCADE_RE = r"spielhalle|spielautomat|arcade-?automat|videospielautomat"
+
+
+def gamebug_story(scenes, topic=""):
+    import re as _re
+    head = topic_head(topic).lower()
+    if not _re.search(GAMEBUG_TOPIC_RE, head) or game_story(scenes, topic) or sim_story(scenes, topic) or _re.search(GAME_REALWORLD_RE, head):
+        return False
+    texts = [str(sc.get("text") or "").lower() for sc in scenes if isinstance(sc, dict)]
+    return sum(1 for t_ in texts if _re.search(GAMEBUG_CHASE_RE + "|" + GAMEBUG_FIGHT_RE, t_)) >= 2
+
+
+def _gamebug_story(scenes, topic="", main_id="du"):
+    """Regie für Videos über Spiele-Geschichte mit Verfolgungsjagd oder Zweikampf (siehe oben). Läuft ganz am Schluss von direct."""
+    import re as _re
+    if not gamebug_story(scenes, topic):
+        return
+    run, last_sub, last_lab = 0, "", ""
+    for i, sc in enumerate(scenes):
+        if not isinstance(sc, dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        g_old = graphics.clean(sc.get("graphic")) if sc.get("shot") == "graphic" else None
+        if g_old and g_old.get("type") != "game":
+            run = 0
+            continue                                      # Zahl, Kalender, Abzeichen aus dem Drehbuch bleiben
+        chase, fight = bool(_re.search(GAMEBUG_CHASE_RE, low)), bool(_re.search(GAMEBUG_FIGHT_RE, low))
+        real = bool(_re.search(GAMEBUG_REAL_RE, low))
+        pk = [_pkey(q) for q in (sc.get("props") or [])]
+        lone_car = not [a for a in (sc.get("actors") or []) if isinstance(a, dict)] and any(k_ in ("police", "car") for k_ in pk)
+        if g_old and g_old.get("sub") in ("chase", "fight"):
+            run, last_sub, last_lab = run + 1, g_old["sub"], str(g_old.get("label") or "1")   # vom Drehbuch so gewollt
+            continue
+        if ((chase or fight) and not real and run < 2) or (lone_car and run < 2) or (g_old and not real and last_sub and run < 2):
+            sub = "chase" if chase or (lone_car and not fight) else "fight" if fight else last_sub
+            if sub == "chase":
+                lab = "2" if _re.search(r"verfolgungsjagd|\bjag(?:en|t|ten)\b", low) else "1" if _re.search(GAMEBUG_WILD_RE, low) or (lone_car and not chase) else "0"
+            else:
+                lab = "1" if _re.search(GAMEBUG_CHAIN_RE, low) else "0"
+            if run and sub == last_sub == "chase" and lab == last_lab and lab in ("1", "2"):
+                lab = "2" if lab == "1" else "1"          # zwei Sätze Raserei hintereinander: nicht zweimal dasselbe Bild
+            ov = sc.get("overlay") if isinstance(sc.get("overlay"), dict) else {}
+            g = {"type": "game", "sub": sub, "label": lab}
+            kick = str(ov.get("text") or "").strip() if str(ov.get("type") or "") in ("card", "tag") and not numbered_label_wrong(ov, sc.get("text")) else ""
+            if kick and len(kick) <= 22 and not (sub == "fight" and lab == "1"):
+                g["kicker"] = kick
+            sc.update(shot="graphic", graphic=g, overlay=None, crowd="", float="", props=[], actors=[], weather="")
+            run, last_sub, last_lab = run + 1, sub, lab
+            continue
+        run = 0
+        if sc.get("shot") == "graphic":                   # allgemeines Spielbild zu einem Satz über Menschen: lieber die Menschen zeigen
+            sc.update(shot="", graphic=None)
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        sc["crowd"] = ""                                  # keine jubelnden Fremden, keine Passanten zwischen den Schreibtischen
+        sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q) not in ("police", "car", "ambulance")]
+        if str(sc.get("place") or "") in ("street", "park", "city", "highway") or not sc.get("place"):
+            sc.update(place="office", backdrop=None, weather="", time="day")
+        if not acts and sc.get("shot") != "insert":
+            acts = [{"id": main_id, "action": "think", "emotion": "", "emote": "", "pos": "left", "speaks": False}]
+            sc["actors"] = acts
+            if sc.get("shot") in ("event",):
+                sc["shot"] = ""
+        if _re.search(GAMEBUG_ARCADE_RE, low):            # am Spielautomaten: die Figur steht links davor, der Automat rechts im Bild
+            sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q) not in ("computer", "tv", "arcade")] + [{"type": "arcade", "pos": 700}]
+            if acts:
+                acts[0] = dict(acts[0], pos=330, to=330, hold="")
+                if acts[0].get("action") in ("sit", "lie", "walk", "run", "sleep"):
+                    acts[0]["action"] = "point"
+                sc["actors"] = acts[:1]
+            if sc.get("shot") in ("close", "insert", "event"):
+                sc["shot"] = ""
+            sc["_no_insert"] = True                        # kein Schnitt auf den Automaten allein vor leerem Grund: die Figur am Automaten ist das Bild
+            sc.update(place="arcadehall", backdrop=None, time="day", weather="", mood="calm" if str(sc.get("mood") or "") in ("sad", "scary", "tense") else sc.get("mood"))
+
+
 # ------------------------------------------------------------------ Prüfung 1.12.2026 (Video 261 „Niemand gewinnt in diesem Spiel“, Kategorie comedy)
 # Eine Geschichte über eine Aufbau-Simulation, deren KI-Einwohner streiken, das Menü löschen und mit Außerirdischen eine Firma gründen – und im ganzen
 # Video war kein einziger Einwohner, kein Spiel und kein Bildschirm zu sehen: nur die Hauptfigur im Wohnzimmer, zweimal dieselbe Kurve. Jetzt zeigt die
@@ -9909,7 +9999,7 @@ MOOD_HINTS = [
     (r"menschen|leute|bevölkerung|einwohner|millionen|milliarden|gesellschaft", ("", "walk")),
     (r"staunen|beobachten|schauen zu|zuschauer", ("", "watch")),
 ]
-INDOOR = ("petsalon", "catpension", "cockpit", "bedroom", "livingroom", "diningroom", "kitchen", "transit", "office", "classroom", "mathroom", "lab", "hospital", "basement", "cave", "underwater", "space", "cinema", "chapel", "tattoostudio", "nailstudio", "barbershop", "hairsalon", "controlroom", "throneroom", "royalmuseum")
+INDOOR = ("arcadehall", "petsalon", "catpension", "cockpit", "bedroom", "livingroom", "diningroom", "kitchen", "transit", "office", "classroom", "mathroom", "lab", "hospital", "basement", "cave", "underwater", "space", "cinema", "chapel", "tattoostudio", "nailstudio", "barbershop", "hairsalon", "controlroom", "throneroom", "royalmuseum")
 MAPS = ("germany", "worldmap")
 GARAGES = ("garage",)                                           # in der Werkstatt stehen Autos (drinnen sonst nie)
 GARAGE_VEHICLES = ("car", "police", "ambulance", "truck", "bike")
@@ -9936,6 +10026,7 @@ TEXT_PROPS = [(r"\b(?:weiche|rohe|flauschige|ungesponnene|gewaschene) wolle\b|\b
               (r"krankenwagen|rettungswagen|notarzt|sanitäter|rettungsdienst|rettungskräfte|einsatzkräfte|\bnotruf", "ambulance"), (r"polizeiauto|polizeiwagen|streifenwagen|\bpolizei\b|polizist", "police"),
               (r"\bautos?\b|\bstau\b|kleinwagen|sportwagen|\bpkw\b|karosserie|\bnavis?\b|navigationsgerät|navigationssystem", "car"), (r"\bbus\b|busse", "bus"), (r"lkw|lastwagen|lieferung|lieferkette", "truck"), (r"flugzeug|flieger|\bflüge", "plane"),
               (r"satellit|\bgps\b", "satellite"), (r"rakete", "rocket"),
+              (r"spielautomat|spielhalle|arcade-?automat|videospielautomat", "arcade"),   # Prüfung 9.12.2026 (Video 326)
               (r"geldautomat|bankautomat|bankomat", "geldautomat"),   # Prüfung 8.12.2026 (Video 320): „Geldautomaten spucken keinen Schein aus“ zeigte einen Geldstapel auf der Straße
               (r"seekabel|tiefseekabel|unterwasserkabel|kabel\w* (?:\w+ ){0,3}(?:am|auf dem|über den|durch den) (?:meeresgrund|meeresboden|ozeanboden|grund (?:des|der) (?:meeres|ozeans?|ozeane))", "seekabel"),
               (r"\bgeld(?!automat)|\beuro\b|kosten|(?<![a-zäöüß])teuer|preise|milliarden euro|bezahl", "money"),
