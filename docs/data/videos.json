@@ -13178,5 +13178,47 @@
   "slot": "2026-12-09 13:00",
   "review_at": 1796811513.713252,
   "error": "Bei der Prüfung verworfen: Niemand frisiert einen Hund, Pension ohne Betreuerin, vier Personen statt zwei, Büro mit Fremden beim Haken, Fahrrad statt Roller, erfundene Zahlen (40 Euro Tagessatz, 70 Stunden)"
+ },
+ {
+  "id": 325,
+  "category": "vergleich",
+  "topic": "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?",
+  "status": "rendered",
+  "created": 1796816133.4790492,
+  "title": "Hundefriseur gegen Katzenpension: Wer verdient mehr?",
+  "description": "Jana frisiert Hunde, Lisa hütet Urlaubskatzen – wer nimmt am Ende mehr ein?\nEine Beispielrechnung mit üblichen Preisen: Preis pro Tier, ein voller Monat und das ganze Jahr.\nWas würdest du lieber machen: Hunde frisieren oder Katzen hüten?",
+  "hashtags": [
+   "#shorts",
+   "#vergleich",
+   "#hundefriseur",
+   "#katzenpension",
+   "#hunde",
+   "#katzen",
+   "#selbstständig",
+   "#geld"
+  ],
+  "tags": [
+   "hundefriseur",
+   "hundesalon",
+   "katzenpension",
+   "wer verdient mehr",
+   "tierbetreuung",
+   "selbstständig",
+   "beispielrechnung",
+   "hunde",
+   "katzen"
+  ],
+  "thumb_text": "HUND ODER KATZE?",
+  "missing": null,
+  "cover_ms": 83990,
+  "duration": 83.9,
+  "providers": {
+   "text": "Prüfung",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
