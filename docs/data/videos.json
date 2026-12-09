@@ -13140,7 +13140,7 @@
   "id": 324,
   "category": "vergleich",
   "topic": "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?",
-  "status": "review",
+  "status": "discarded",
   "created": 1796810949.6015968,
   "title": "Hundefriseur gegen Katzenpension: Wer verdient mehr?",
   "description": "Hier siehst du Einnahmen, Fixkosten und die echte Arbeitsbelastung von Mia und Lisa.\nZu wem würdest du gehen? Schreib's in die Kommentare.",
@@ -13176,6 +13176,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-09 13:00",
-  "review_at": 1796811513.713252
+  "review_at": 1796811513.713252,
+  "error": "Bei der Prüfung verworfen: Niemand frisiert einen Hund, Pension ohne Betreuerin, vier Personen statt zwei, Büro mit Fremden beim Haken, Fahrrad statt Roller, erfundene Zahlen (40 Euro Tagessatz, 70 Stunden)"
  }
 ]
