@@ -1,5 +1,5 @@
 {
- "updated": 1796773985.1093419,
+ "updated": 1796775786.7235854,
  "enough": true,
  "counted": 80,
  "total": 83,
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 13,
-   "avg_views": 1697,
+   "avg_views": 1701,
    "avg_likes": 45.8,
-   "like_rate": 2.7,
-   "avg_score": 2414
+   "like_rate": 2.69,
+   "avg_score": 2417
   },
   {
    "slug": "whatif",
@@ -66,7 +66,7 @@
    "avg_views": 1371,
    "avg_likes": 42.0,
    "like_rate": 3.06,
-   "avg_score": 2008
+   "avg_score": 2007
   },
   {
    "slug": "tiere",
@@ -90,7 +90,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 4,
-   "avg_views": 1122,
+   "avg_views": 1123,
    "avg_likes": 25.5,
    "like_rate": 2.27,
    "avg_score": 1520
@@ -141,8 +141,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "klassikers",
-  "jede"
+  "eines",
+  "scheibe"
  ],
  "top": [
   {
@@ -159,11 +159,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 2889,
+   "views": 2935,
    "likes": 92,
    "comments": 1,
    "shares": 1,
-   "score": 4339
+   "score": 4385
   },
   {
    "id": 46,
