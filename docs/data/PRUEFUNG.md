@@ -141,6 +141,9 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    Sätzen – wieder eigenes Drehbuch als Plan (190 Wörter ergaben gut 70 s). Arbeiten am Schreibtisch: `see` „Du sitzt am Schreibtisch und tippst am Laptop/Computer“ + `sit` in
    `office` oder `bedroom` (tagsüber, ohne Handy) stellt den Arbeitstisch `workdesk` vor die Figur. Stift und Wecker über `hold` geben („stift“, „wecker“). Zahlen aus Studien nur
    mit Quelle (hier: rund drei Minuten je Tätigkeit, 23 Minuten bis zur Wiederaufnahme – Gloria Mark); umstrittene Befunde (Handy im Nebenraum) weglassen.
+   Länge und Wort-Zeiten (Videos 330 → 331 → 332): Das Sprechtempo schwankt um ein Fünftel – eigenes Drehbuch mit rund 225 Wörtern schreiben, sonst steht der Schluss sekundenlang
+   stumm (330). Im fertigen Video mit `fps=2` prüfen, dass kein Bild länger als zwei Sekunden ohne großes Wort steht: Fehlt dem Sprecher die Pause zwischen zwei kurzen Sätzen mit
+   gleichem Anfang, verrutschen Wörter und Bildwechsel (331) – solche Sätze zu einem verbinden.
 
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt

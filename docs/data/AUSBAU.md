@@ -1887,3 +1887,11 @@ war ein Fahrrad, der Schluss ein Park voller Passanten. Zahlen erfunden: 40 Euro
 - Beim Schreiben gemerkt: Stift und Wecker kommen nur über `hold` („stift“, „wecker“) sicher in die Hand – als Requisite verschwand der Stift. „Menschen im Büro“ im Satz holt Kollegen ins Bild.
   Eine gehaltene Sache am ausgestreckten Arm ragt in der Halbnahen über den Bildrand: Figur mit `pos` 430 nach links rücken.
 - Offen: Im Wohnzimmer gibt es keinen Arbeitsplatz (Sofa sieht nach links); die Figur sieht beim Tippen zum Zuschauer, nicht auf den Bildschirm; „Scheinwerfer“ als Sinnbild zeigt nur einen Lichtkegel.
+- Nachtrag Neubauten (9.12.2026): Video 330 (190 Wörter) – der Sprecher war schneller als gerechnet (3,3 statt 2,7 Wörter je Sekunde), der Text endete nach 58 s, die letzte Szene stand
+  sieben Sekunden ohne Wort, bis die Mindestlänge erreicht war → Drehbuch auf 227 Wörter verlängert. Video 331 (82,6 s) – nach „Du brauchst nicht mehr Zeit.“ machte der Sprecher keine
+  Pause; `ai.align_words` legte das Satzende auf die falsche Pause: drei Sekunden ohne Wort, der nächste Satz samt Bild in einer Sekunde. Die beiden gleich beginnenden Sätze zu einem
+  verbunden → Video 332 (82,1 s, veröffentlicht): jedes Wort und jedes Bild auf seinem Satz.
+- Offen daraus: Das Sprechtempo schwankt zwischen zwei Aufnahmen desselben Texts um ein Fünftel – die Längen-Prüfung des Plans (`voice_wps`) kann ein zu kurzes Video nicht sicher
+  verhindern (eigenes Drehbuch deshalb mit rund 225 Wörtern schreiben). `ai.align_words` hat keinen Schutz, wenn zwischen zwei kurzen Sätzen die Sprechpause fehlt – kurze Sätze mit
+  gleichem Anfang („Du brauchst … Du brauchst …“) im Drehbuch zu einem Satz verbinden und im fertigen Video prüfen, dass kein Bild länger als zwei Sekunden ohne Wort steht.
+  `_no_punch`/`_no_cut` lassen sich im Plan direkt an einer Szene setzen (Wecker am ausgestreckten Arm blieb so im Bild).
