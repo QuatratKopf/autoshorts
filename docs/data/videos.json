@@ -13453,5 +13453,45 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Bei der Prüfung verworfen: Prüfung: Sprecher war schneller als gerechnet – sieben Sekunden stummer Schluss ohne Wort; Neubau mit längerem Drehbuch"
+ },
+ {
+  "id": 331,
+  "category": "motivation",
+  "topic": "Du hast kein Zeitproblem, du hast ein Fokusproblem.",
+  "status": "rendered",
+  "created": 1796843651.3426313,
+  "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
+  "description": "Dein Tag ist nicht zu kurz, er ist zerhackt.\nNach einer Unterbrechung dauert es im Schnitt über zwanzig Minuten, bis man wieder bei der Sache ist.\nDrei Schritte, mit denen du heute noch anfängst.\nWas lenkt dich am meisten ab?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#fokus",
+   "#mindset",
+   "#produktivität",
+   "#lernen",
+   "#fyp"
+  ],
+  "tags": [
+   "fokus",
+   "motivation deutsch",
+   "konzentration",
+   "ablenkung",
+   "handy weglegen",
+   "prokrastination",
+   "zeitmanagement",
+   "lernen motivation"
+  ],
+  "thumb_text": "KEIN ZEITPROBLEM",
+  "missing": null,
+  "cover_ms": 82659,
+  "duration": 82.6,
+  "providers": {
+   "text": "Prüfung",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
