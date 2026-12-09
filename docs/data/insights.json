@@ -1,5 +1,5 @@
 {
- "updated": 1796835399.4019668,
+ "updated": 1796837163.0455265,
  "enough": true,
  "counted": 83,
  "total": 85,
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 13,
-   "avg_views": 1721,
+   "avg_views": 1723,
    "avg_likes": 45.8,
    "like_rate": 2.66,
-   "avg_score": 2437
+   "avg_score": 2439
   },
   {
    "slug": "whatif",
@@ -115,7 +115,7 @@
   }
  ],
  "weights": {
-  "fakten": 1.14,
+  "fakten": 1.15,
   "grusel": 0.84,
   "tiere": 0.94,
   "whatif": 1.06,
@@ -142,8 +142,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "jede",
-  "scheibe"
+  "eines",
+  "jede"
  ],
  "top": [
   {
@@ -160,11 +160,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3194,
+   "views": 3217,
    "likes": 92,
    "comments": 1,
    "shares": 1,
-   "score": 4644
+   "score": 4667
   },
   {
    "id": 46,
