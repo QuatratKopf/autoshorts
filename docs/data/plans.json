@@ -1,787 +1,4 @@
 {
- "2026-12-08 21:00": {
-  "category": "comedy",
-  "topic": "Vier peinliche Autofahrer-Momente, die jeder fürchtet",
-  "trend": null,
-  "provider": "Prüfung",
-  "remake": false,
-  "needs": [],
-  "title": "Vier Autofahrer-Momente, die jeder hasst",
-  "script": {
-   "title": "Vier Autofahrer-Momente, die jeder hasst",
-   "description": "Kennst du diese vier peinlichen Momente am Steuer?\nTankdeckel auf der falschen Seite, Karaoke an der roten Ampel, Einparken vor Publikum – und der abgewürgte Motor.\nWelcher Moment ist dir am peinlichsten?",
-   "hashtags": [
-    "#shorts",
-    "#autofahren",
-    "#comedy",
-    "#peinlich",
-    "#tankstelle",
-    "#einparken",
-    "#alltag",
-    "#lustig"
-   ],
-   "tags": [
-    "autofahrer momente",
-    "peinliche situationen",
-    "einparken",
-    "tankdeckel",
-    "motor abgewürgt",
-    "comedy deutsch",
-    "alltag",
-    "autofahren"
-   ],
-   "thumbnail": {
-    "place": "street",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [],
-    "weather": "",
-    "image": "",
-    "text": "MOTOR ABGEWÜRGT"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "rot",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "braun",
-     "gender": "m",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Vier Momente am Steuer, die wirklich jeder Autofahrer kennt – und heimlich hasst.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [],
-     "overlay": {
-      "type": "card",
-      "text": "4 MOMENTE AM STEUER"
-     },
-     "see": "Vier Momente am Steuer, die wirklich jeder Autofahrer kennt – und heimlich hasst.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar",
-       "pos": 560
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und beim letzten hupt garantiert die halbe Stadt.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Und beim letzten hupt garantiert die halbe Stadt.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar",
-       "pos": 560
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer eins: Du rollst an die Tankstelle und merkst es sofort.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "gasstation",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": {
-      "type": "tag",
-      "text": "MOMENT 1"
-     },
-     "see": "Nummer eins: Du rollst an die Tankstelle und merkst es sofort.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar_parked",
-       "pos": 720
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Tankdeckel ist natürlich auf der anderen Seite.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "gasstation",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [],
-     "overlay": {
-      "type": "stamp",
-      "text": "FALSCHE SEITE",
-      "color": "red"
-     },
-     "see": "Der Tankdeckel ist natürlich auf der anderen Seite.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar_parked",
-       "pos": 720
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Umparken? Niemals. Du ziehst den Schlauch einfach quer über das Dach.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "gasstation",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Umparken? Niemals. Du ziehst den Schlauch einfach quer über das Dach.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar_parked",
-       "pos": 720
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "angry",
-       "emote": "sweat",
-       "pos": "left",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Natürlich ist er zu kurz, und die ganze Tankstelle schaut dir schweigend zu.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "gasstation",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Natürlich ist er zu kurz, und die ganze Tankstelle schaut dir schweigend zu.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar_parked",
-       "pos": 720
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "left",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "crowd": "watch"
-    },
-    {
-     "text": "Dabei zeigt fast immer ein kleiner Pfeil in der Tankanzeige, wo der Deckel sitzt.",
-     "image": "",
-     "who": [],
-     "place": "gasstation",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [],
-     "overlay": {
-      "type": "tag",
-      "text": "DER KLEINE PFEIL"
-     },
-     "see": "Dabei zeigt fast immer ein kleiner Pfeil in der Tankanzeige, wo der Deckel sitzt.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "tankanzeige"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer zwei: An der roten Ampel singst du lauthals dein Lieblingslied mit.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": {
-      "type": "tag",
-      "text": "MOMENT 2"
-     },
-     "see": "Nummer zwei: An der roten Ampel singst du lauthals dein Lieblingslied mit.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar",
-       "pos": 560
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "happy",
-       "emote": "music",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dann merkst du: An der Ampel schaut dir der Fahrer nebenan direkt zu.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Dann merkst du: An der Ampel schaut dir der Fahrer nebenan direkt zu.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar",
-       "pos": 560
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Ampel bleibt rot. Dreißig sehr, sehr lange Sekunden.",
-     "image": "",
-     "who": [],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Die Ampel bleibt rot. Dreißig sehr, sehr lange Sekunden.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "number",
-      "value": "30",
-      "label": "SEKUNDEN ROT",
-      "sub": "UND ER SCHAUT IMMER NOCH",
-      "dark": true
-     }
-    },
-    {
-     "text": "Nummer drei: Rückwärts einparken – und natürlich schauen wieder alle zu.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": {
-      "type": "tag",
-      "text": "MOMENT 3"
-     },
-     "see": "Nummer drei: Rückwärts einparken – und natürlich schauen wieder alle zu.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar",
-       "pos": 560
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Erster Versuch: viel zu schräg. Zweiter Versuch: Bordstein.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [],
-     "overlay": {
-      "type": "stamp",
-      "text": "ZU SCHRÄG",
-      "color": "red"
-     },
-     "see": "Erster Versuch: viel zu schräg. Zweiter Versuch: Bordstein.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar",
-       "pos": 560
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach einer gefühlten Ewigkeit fährst du einfach weiter und parkst drei Straßen entfernt.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Nach einer gefühlten Ewigkeit fährst du einfach weiter und parkst drei Straßen entfernt.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar",
-       "pos": 560
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "happy",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer vier, der Klassiker: Die Ampel wird grün – und du würgst den Motor ab.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [],
-     "overlay": {
-      "type": "card",
-      "text": "MOTOR AUS"
-     },
-     "see": "Nummer vier, der Klassiker: Die Ampel wird grün – und du würgst den Motor ab.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar",
-       "pos": 560
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Hinter dir hupt es sofort, und zwar von allen Seiten.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Hinter dir hupt es sofort, und zwar von allen Seiten.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar",
-       "pos": 560
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Vor lauter Stress beschlagen jetzt auch noch die Scheiben.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Vor lauter Stress beschlagen jetzt auch noch die Scheiben.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar",
-       "pos": 560
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shiver",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Beim dritten Versuch rollst du endlich los – mit knallrotem Kopf.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Beim dritten Versuch rollst du endlich los – mit knallrotem Kopf.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar",
-       "pos": 560
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die gute Nachricht: Das ist wirklich jedem schon einmal passiert.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Die gute Nachricht: Das ist wirklich jedem schon einmal passiert.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar_parked",
-       "pos": 720
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "thumb",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Welcher Moment ist dir am peinlichsten? Schreib es in die Kommentare.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Welcher Moment ist dir am peinlichsten? Schreib es in die Kommentare.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "drivecar_parked",
-       "pos": 720
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ]
-  },
-  "created": 1796758001.8691106
- },
  "2026-12-09 13:00": {
   "category": "vergleich",
   "topic": "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?",
@@ -3086,5 +2303,710 @@
   "needs": [],
   "title": "Du bist NICHT faul – das ist dein wahres Problem!",
   "created": 1796829910.4545217
+ },
+ "2026-12-10 13:00": {
+  "category": "tiere",
+  "topic": "Wie trinken Fische eigentlich Ozeanwasser ohne zu vertrocknen? Der salzigste Trick im Tierreich",
+  "trend": null,
+  "script": {
+   "title": "Trinken Fische wirklich Ozeanwasser? Der salzigste Trick im Meer",
+   "description": "Warum vertrocknen Fische im Ozean eigentlich nicht?\nFische trinken den ganzen Tag extrem salziges Meerwasser und nutzen ein eingebautes Organ als Filter.\nWas meinst du: Würdest du Meerwasser im Notfall trinken?",
+   "hashtags": [
+    "#shorts",
+    "#tierfakten",
+    "#wissenschaft",
+    "#biologie",
+    "#fische",
+    "#meereswelt",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "trinken fische meereswasser",
+    "fische im ozean",
+    "tierwelt fakten",
+    "warum vertrocknen fische nicht",
+    "biologie erklärt",
+    "salzwasser trinken",
+    "meeresbiologie"
+   ],
+   "thumbnail": {
+    "place": "underwater",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "glass",
+     "fish"
+    ],
+    "weather": "",
+    "image": "Close-up of a blue cartoon fish inside clear ocean water, holding a tiny glass of saltwater with a straw, wide shocked eyes, light shimmering through water",
+    "text": "TRINKEN SIE SALZWASSER?"
+   },
+   "wishes": [
+    "meersalz"
+   ],
+   "toon": true,
+   "cast": {
+    "fisch": {
+     "kind": "fish",
+     "speaks": true
+    },
+    "du": {
+     "shirt": "blau",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "w",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein Taucher schaut fasziniert auf einen Schwarm Fische im Meer.",
+     "text": "Drei tierische Tricks sorgen dafür, dass Fische im Salzwasser nicht vertrocknen.",
+     "image": "Cartoon fish holding a tiny glass of water in deep sea, looking directly at camera.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "drei"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "3 TRICKS"
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Nahaufnahme eines Kiemensystems, das wie ein technisches Filterwerk blinkt.",
+     "text": "Und der letzte Trick funktioniert fast wie eine eingebaute Filteranlage.",
+     "image": "Girl on beach looking at a glass of ocean water with a worried expression.",
+     "who": [
+      "du"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Filteranlage"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "fish"
+     ],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Person versucht Meerwasser zu trinken und spuckt es entsetzt aus.",
+     "text": "Wenn du einen Liter Meerwasser trinkst, verlierst du mehr Wasser als du aufnimmst.",
+     "image": "Girl in kitchen spitting out salty water from a glass with shocked face.",
+     "who": [
+      "du"
+     ],
+     "place": "beach",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "verlierst"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "GEFÄHRLICH"
+     },
+     "time": "day",
+     "props": [
+      "glass"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik: Menschliche Nieren arbeiten überlastet, rote Warnzeichen blinken.",
+     "text": "Deine Nieren schaffen es schlicht nicht, so viel Salz wieder auszuscheiden.",
+     "image": "Graphic displaying human kidney outline with high salt icons around it.",
+     "who": [],
+     "place": "hospital",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Nieren"
+     ],
+     "shot": "wide",
+     "graphic": {
+      "type": "compare",
+      "left": "KÖRPER",
+      "right": "MEER",
+      "value": "0,9 %",
+      "sub": "3,5 %"
+     },
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Gegenüberstellung: Mensch schwitzt am Strand, Fisch schwimmt entspannt im Meer.",
+     "text": "Meeresfische haben aber genau das umgekehrte Problem wie wir Menschen.",
+     "image": "Cartoon fish sucking ocean water rapidly with wide open mouth.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "umgekehrte"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "fisch",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafische Veranschaulichung: Wassermoleküle strömen durch Osmose aus der Fischhaut.",
+     "text": "Wegen der Osmose zieht das salzige Wasser ständig Feuchtigkeit aus ihrem Körper.",
+     "image": "Diagram showing arrows pulling water out of a fish body into blue ocean.",
+     "who": [],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Osmose"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "FEUCHTIGKEITSVERLUST",
+      "value": "24/7",
+      "label": "DURCH OSMOSE"
+     },
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Fisch saugt ununterbrochen große Mengen Meerwasser in sich hinein.",
+     "text": "Trick Nummer eins lautet also: Fische trinken pausenlos riesige Mengen Ozeanwasser.",
+     "image": "Fish gulping down streams of ocean water continuously with determined face.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "pausenlos"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "TRICK #1",
+      "text": "Pausenlos trinken"
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Person kratzt sich verwirrt am Kopf und zeigt auf den Fisch.",
+     "text": "Du denkst vielleicht, sie pinkeln das meiste Salz einfach wieder aus.",
+     "image": "Girl holding tiny sample tube, looking confused with eyebrows raised.",
+     "who": [
+      "du"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "pinkeln"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein großes rotes X erscheint, die Figur schüttelt energisch den Kopf.",
+     "text": "Falsch, das wäre ein riesiger Fehler.",
+     "image": "Fish shaking head side to side with cross eyes and fins crossed.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Falsch"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FALSCH",
+      "color": "red"
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Detailaufnahme der Kiemen, die aktiv weiße Salzpartikel abgeben.",
+     "text": "Trick Nummer zwei: Sie scheiden das meiste Salz direkt über die Kiemen aus.",
+     "image": "Fish proudly pointing at glowing bright red gills on its side.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Kiemen"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "TRICK #2",
+      "text": "Salz über Kiemen abgeben"
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Zelluläre Ebene: Chloridzellen befördern Salzionen kraftvoll nach außen.",
+     "text": "Spezielle Chloridzellen pumpen dort die Salzionen mit voller Kraft zurück ins Meer.",
+     "image": "Microscopic view of specialized cells pumping out tiny salt crystals.",
+     "who": [],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Chloridzellen"
+     ],
+     "shot": "insert",
+     "props": [
+      "chloridzelle"
+     ],
+     "overlay": null,
+     "time": "day",
+     "actors": [],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Zwei Teelöffel Salz schweben im Wasser neben einer Fragezeichen-Grafik.",
+     "text": "Das entspricht pro Tag zwei gehäuften Teelöffeln Meersalz, aber wohin fließt der verbleibende Rest?",
+     "image": "Pile of salt on ocean floor with fish standing proudly next to it.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zwei"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "SALZAUSSTOSS",
+      "value": 2,
+      "unit": "TEELÖFFEL",
+      "sub": "PRO TAG"
+     },
+     "time": "day",
+     "props": [
+      "pile"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Fisch schwimmt nah an die Kamera, während sein Innenleben aufleuchtet.",
+     "text": "Aber was passiert mit dem restlichen Salz im Fischkörper?",
+     "image": "Girl staring at chalk board with math symbols, looking puzzled.",
+     "who": [
+      "du"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "restlichen"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Fisch-Niere scheidet hochkonzentrierte Salzverbindungen ab.",
+     "text": "Hier kommt der dritte Trick: Ihre Nieren produzieren extrem konzentrierten Urin.",
+     "image": "Fish pointing at tiny drop of highly concentrated liquid.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "dritte"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "TRICK #3",
+      "text": "Konzentrierter Urin"
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Wasser-Tröpfchen bleiben im Körper des Fisches gefangen.",
+     "text": "So verlieren sie so gut wie kein kostbares Wasser an die Umgebung.",
+     "image": "Graphic showcasing water drop shielded safely inside fish body.",
+     "who": [],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "kostbares"
+     ],
+     "shot": "wide",
+     "graphic": {
+      "type": "badge",
+      "kicker": "EFFIZIENZ",
+      "text": "99% WASSER GESICHERT"
+     },
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Futuristische Entsalzungsanlage als Symbolbild über dem Fisch.",
+     "text": "Ihre Organe arbeiten also ständig als hochmoderne Entsalzungsanlage.",
+     "image": "Fish wearing sunglasses floating happily in crystal clear ocean water.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Entsalzungsanlage"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "SUPERKRAFT"
+     },
+     "time": "day",
+     "props": [
+      "generator"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Süßwasserfisch im See schüttelt den Kopf und verweigert das Trinken.",
+     "text": "Süßwasserfische trinken übrigens fast gar nichts, weil sie sonst platzen würden.",
+     "image": "Freshwater fish swollen like a balloon looking scared at tiny water drop.",
+     "who": [],
+     "place": "lake",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "platzen"
+     ],
+     "shot": "wide",
+     "props": [],
+     "overlay": null,
+     "time": "day",
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "shake",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die drei Tricks werden auf einer Tafel im Wasser zusammengefasst.",
+     "text": "Am Ende bleiben also genau drei Anpassungen, die das Überleben sichern.",
+     "image": "Girl nodding happily while holding up three fingers in kitchen.",
+     "who": [
+      "du"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "drei"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "kieme",
+   "teelöffel",
+   "urin"
+  ],
+  "title": "Trinken Fische wirklich Ozeanwasser? Der salzigste Trick im Meer",
+  "created": 1796840514.029699
  }
 }
