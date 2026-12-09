@@ -7079,3 +7079,84 @@ PIXEL_TALL = PIXEL_TALL + ("seekabel",)
 PROP_ALIASES.update({"geldautomaten": "geldautomat", "bankautomat": "geldautomat", "bankautomaten": "geldautomat", "bankomat": "geldautomat", "atm": "geldautomat",
                      "unterseekabel": "seekabel", "tiefseekabel": "seekabel", "unterwasserkabel": "seekabel", "untersee-kabel": "seekabel", "seekabeln": "seekabel",
                      "submarine cable": "seekabel", "undersea cable": "seekabel"})
+
+
+# ------------------------------------------------------------------ Hundesalon und Katzenpension (Prüfung 9.12.2026, Video 324)
+# „Hundefriseur gegen Katzenpension“: Niemand frisierte einen Hund – drei Hunde standen allein im Friseursalon für Menschen, die Pension war ein
+# Wohnzimmer ohne Betreuerin. Jetzt gibt es den Trimmtisch mit Hund (die Figur steht mit Schere oder Föhn daneben) und den Kratzbaum mit Katze.
+def _paste_pet(d, kind, t, x, y, scale, facing=1, mood="happy", action=""):
+    img = getattr(d, "_image", None)
+    if img is None:
+        return
+    c = creature(kind, t, facing, 0.0, mood, scale, action)
+    if c:
+        img.paste(c[0], (int(x - c[1]), int(y - c[2])), c[0])
+
+
+def p_groomtable(d, x, t, s=1.0):
+    """Trimmtisch im Hundesalon: höhenverstellbarer Tisch mit Gummimatte, Galgen mit Halteschlaufe, darauf steht ein Hund; Fellbüschel fallen und liegen am Boden."""
+    top = GROUND - 300
+    d.ellipse((x - 230, GROUND - 14, x + 230, GROUND + 26), fill=(30, 26, 30, 60))
+    for a, b in ((-150, 150), (150, -150)):                                    # Scherengestell
+        d.line((x + a, top + 20, x + b, GROUND), fill=INK, width=30)
+        d.line((x + a, top + 20, x + b, GROUND), fill=(186, 192, 204), width=16)
+    d.ellipse((x - 18, (top + GROUND) // 2 - 8, x + 18, (top + GROUND) // 2 + 28), fill=(120, 126, 140), outline=INK, width=5)
+    for fx in (-150, 150):
+        _r(d, (x + fx - 34, GROUND - 16, x + fx + 34, GROUND + 6), (70, 72, 82), 8, 5)
+    gx = x + 196                                                               # Galgen: Stange hinten rechts, Ausleger über den Tisch
+    d.line((gx, top, gx, top - 400, gx - 150, top - 400), fill=INK, width=24, joint="curve")
+    d.line((gx, top, gx, top - 400, gx - 150, top - 400), fill=(186, 192, 204), width=12, joint="curve")
+    _paste_pet(d, "dog", t, x - 20, top - 22, 0.92 * 0.9, 1, "happy")
+    d.line((gx - 150, top - 396, gx - 150, top - 330), fill=(236, 110, 120), width=7)   # Halteschlaufe, lose
+    d.ellipse((gx - 170, top - 336, gx - 130, top - 296), outline=(236, 110, 120), width=7)
+    _r(d, (x - 216, top - 24, x + 216, top + 22), (60, 62, 72), 10)             # Tischplatte mit Gummimatte
+    _r(d, (x - 206, top - 24, x + 206, top - 6), (104, 106, 120), 6, 0, False)
+    for j, (fx, ph) in enumerate(((-250, 0.0), (-120, 0.37), (40, 0.71), (236, 0.2))):   # Fellbüschel: fallen und liegen
+        f = (t * 0.55 + ph) % 1.0
+        fy = top - 60 + (GROUND - top + 40) * f
+        sway = math.sin(t * 3 + j) * 14
+        a = int(255 * min(1.0, (1 - f) * 4))
+        d.ellipse((x + fx + sway - 16, fy - 12, x + fx + sway + 16, fy + 12), fill=(226, 180, 124, a), outline=INK + (a,), width=4)
+    for fx, fw in ((-262, 26), (-96, 20), (118, 24), (262, 18)):
+        d.ellipse((x + fx - fw, GROUND + 4, x + fx + fw, GROUND + 30), fill=(226, 180, 124), outline=INK, width=4)
+
+
+def p_kratzbaum(d, x, t, s=1.0):
+    """Kratzbaum: Bodenplatte, zwei Sisal-Stämme, Höhle, Liegemulde ganz oben – darin sitzt eine Katze, ein Spielball baumelt."""
+    yb = GROUND + 6
+    d.ellipse((x - 220, yb - 12, x + 220, yb + 26), fill=(30, 26, 30, 60))
+    _r(d, (x - 200, yb - 34, x + 200, yb), (214, 196, 170), 12)                  # Bodenplatte (Plüsch)
+
+    def post(px_, y0, y1):
+        _r(d, (px_ - 30, y0, px_ + 30, y1), (206, 170, 110), 8)
+        for yy in range(int(y0) + 16, int(y1) - 6, 22):
+            d.line((px_ - 26, yy, px_ + 26, yy + 8), fill=(160, 124, 74), width=5)
+
+    post(x + 110, yb - 330, yb - 34)
+    _r(d, (x - 190, yb - 250, x + 10, yb - 34), (236, 220, 196), 18)             # Höhle
+    d.ellipse((x - 150, yb - 210, x - 30, yb - 70), fill=(70, 58, 56), outline=INK, width=O)
+    d.ellipse((x - 118, yb - 140, x - 100, yb - 124), fill=(250, 220, 90))       # zwei Augen im Dunkeln
+    d.ellipse((x - 82, yb - 140, x - 64, yb - 124), fill=(250, 220, 90))
+    _r(d, (x - 210, yb - 372, x + 190, yb - 330), (214, 196, 170), 12)           # Zwischenbrett
+    post(x - 90, yb - 600, yb - 372)
+    bx = x + 150 + math.sin(t * 2.4) * 16                                       # Spielball an der Schnur
+    d.line((x + 170, yb - 330, bx, yb - 250), fill=INK, width=5)
+    d.ellipse((bx - 22, yb - 252, bx + 22, yb - 208), fill=(236, 110, 120), outline=INK, width=5)
+    _paste_pet(d, "cat", t + 0.4, x - 84, yb - 632, 0.66, -1, "happy", "sit")
+    _r(d, (x - 220, yb - 650, x + 50, yb - 600), (236, 220, 196), 20)            # Liegemulde vor der Katze
+    d.arc((x - 220, yb - 700, x + 50, yb - 600), 0, 180, fill=INK, width=O)
+
+
+def p_catguests(d, x, t, s=1.0):
+    """Ausgebuchte Katzenpension (places.catpension): Katzen auf den beiden oberen Kletterbrettern und eine im Körbchen – feste Plätze des Zimmers."""
+    _paste_pet(d, "cat", t + 1.1, 800, 628, 0.4, -1, "happy", "sit")
+    _paste_pet(d, "cat", t + 2.3, 940, 508, 0.4, -1, "", "sit")
+    _paste_pet(d, "cat", t + 1.7, 330, 762, 0.42, 1, "happy", "sit")           # auf der Fensterbank
+
+
+PROPS.update({"groomtable": p_groomtable, "kratzbaum": p_kratzbaum, "catguests": p_catguests})
+PIXEL_TALL = PIXEL_TALL + ("catguests",)
+SIZES["groomtable"] = (1.95, 1270)
+SIZES["kratzbaum"] = (1.85, 1270)
+PROP_ALIASES.update({"trimmtisch": "groomtable", "pflegetisch": "groomtable", "schertisch": "groomtable", "grooming table": "groomtable", "hundetisch": "groomtable",
+                     "kratzbäume": "kratzbaum", "kratzbaeume": "kratzbaum", "katzenbaum": "kratzbaum", "kletterbaum": "kratzbaum", "cat tree": "kratzbaum", "scratching post": "kratzbaum"})

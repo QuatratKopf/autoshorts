@@ -245,6 +245,10 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
            Arbeitstisch mit Lampe) – für Tätowierer, Nageldesign, Maniküre.
            barbershop (Barbershop: dunkelgrüne Wand, Spiegel mit Glühbirnen, roter Barbierstuhl, gestreifte Säule), hairsalon (Friseursalon:
            heller Raum, Leuchtspiegel, Pflegeflaschen, Trockenhaube, Waschplatz) – für Barbier, Friseur, Haarschnitt, Bartpflege, Styling.
+           petsalon (Hundesalon: Trimmtisch mit Hund, Hundebadewanne, Leinen am Haken – die Friseurin steht mit Schere oder Föhn am Tisch),
+           catpension (Katzenpension: Kratzbaum, Kletterbretter, Körbchen, Näpfe – „ausgebucht“ zeigt viele Katzen, „Plätze leer“ eine einzige).
+           Bei Hundefriseur/Katzenpension: in "cast" die VORNAMEN der beiden als Schlüssel (z. B. "jana", "lisa"), dieselben in "actors";
+           der erste Satz über jede nennt Namen und Laden zusammen („Jana schneidet in ihrem Hundesalon …“).
            oldtown (Stadt um 1800 oder im Mittelalter: Fachwerkhäuser, Kopfsteinpflaster, Brunnen – ohne Autos, Läden, Strom),
            throneroom (Thronsaal eines Königs: Steinwand, Thron, Banner, Fackeln), royalmuseum (Kabinett/Museum des Königs mit Vitrine).
            Spielt die Geschichte in der Vergangenheit (Zeitreise, „im Jahr 1800“, Mittelalter), NUR diese drei Orte und village/forest/fields

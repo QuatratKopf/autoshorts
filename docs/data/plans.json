@@ -1502,52 +1502,59 @@
   "category": "vergleich",
   "topic": "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?",
   "trend": null,
+  "provider": "Prüfung",
+  "remake": false,
+  "needs": [],
+  "title": "Hundefriseur gegen Katzenpension: Wer verdient mehr?",
+  "created": 1796815000.0,
   "script": {
    "title": "Hundefriseur gegen Katzenpension: Wer verdient mehr?",
-   "description": "Hier siehst du Einnahmen, Fixkosten und die echte Arbeitsbelastung von Mia und Lisa.\nZu wem würdest du gehen? Schreib's in die Kommentare.",
+   "description": "Jana frisiert Hunde, Lisa hütet Urlaubskatzen – wer nimmt am Ende mehr ein?\nEine Beispielrechnung mit üblichen Preisen: Preis pro Tier, ein voller Monat und das ganze Jahr.\nWas würdest du lieber machen: Hunde frisieren oder Katzen hüten?",
    "hashtags": [
     "#shorts",
     "#vergleich",
-    "#business",
+    "#hundefriseur",
+    "#katzenpension",
     "#hunde",
     "#katzen",
-    "#geld",
-    "#fyp",
-    "#viral"
+    "#selbstständig",
+    "#geld"
    ],
    "tags": [
     "hundefriseur",
+    "hundesalon",
     "katzenpension",
     "wer verdient mehr",
     "tierbetreuung",
     "selbstständig",
-    "einnahmen",
-    "geschäftsidee"
+    "beispielrechnung",
+    "hunde",
+    "katzen"
    ],
    "thumbnail": {
-    "place": "hairsalon",
+    "place": "petsalon",
     "time": "day",
-    "actor": "mia",
+    "actor": "jana",
     "action": "talk",
     "emotion": "happy",
     "props": [
-     "scissors"
+     "groomtable"
     ],
     "weather": "",
-    "image": "Close-up of a dog groomer and cat owner looking at money piles with shocked expressions, bright studio background, high contrast",
-    "text": "WER GEWINNT?"
+    "image": "",
+    "text": "HUND ODER KATZE?"
    },
    "wishes": [],
    "toon": true,
    "cast": {
-    "hundef": {
+    "jana": {
      "shirt": "türkis",
      "hair": "curly",
      "hair_color": "blond",
      "gender": "w",
      "skin": "hell"
     },
-    "katzen": {
+    "lisa": {
      "shirt": "orange",
      "hair": "bun",
      "hair_color": "braun",
@@ -1557,190 +1564,729 @@
    },
    "scenes": [
     {
-     "text": "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?",
-     "image": "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?",
+     "text": "Hundefriseurin gegen Katzenpension: Wer verdient wirklich mehr?",
+     "image": "Hundefriseurin gegen Katzenpension: Wer verdient wirklich mehr?",
      "who": [
-      "hundef",
-      "katzen"
+      "jana",
+      "lisa"
      ],
-     "place": "street",
+     "place": "plain",
      "camera": "still",
      "sfx": "ding",
      "highlight": [
-      "Mia",
-      "Lisa"
+      "Wer verdient"
      ],
      "overlay": {
       "type": "versus",
-      "left": "HUNDEFRISEUR",
+      "left": "HUNDESALON",
       "right": "KATZENPENSION",
       "kicker": "DUELL"
      },
-     "see": "Ein Hundefriseur und eine Katzenpension im direkten Vergleich vor der Stadt",
+     "see": "",
      "time": "day",
      "props": [],
      "actors": [],
      "shot": "graphic",
      "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "; ",
+     "who_desc": "",
      "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Mia verlangt für jeden Hunde-Haarschnitt stolze fünfzig Euro.",
-     "image": "Mia verlangt für jeden Hunde-Haarschnitt stolze fünfzig Euro.",
+     "text": "Jana schneidet in ihrem Hundesalon einem Hund das Fell.",
+     "image": "Jana schneidet in ihrem Hundesalon einem Hund das Fell.",
      "who": [
-      "hundef"
+      "jana"
      ],
-     "place": "hairsalon",
+     "place": "petsalon",
      "camera": "zoom_in",
      "sfx": "none",
      "highlight": [
-      "fünfzig Euro"
+      "Hundesalon"
      ],
-     "overlay": {
-      "type": "counter",
-      "label": "PREIS PRO HUND",
-      "value": 50,
-      "unit": "EURO"
-     },
-     "see": "Mia schneidet im Salon einem Hund die Haare",
+     "overlay": null,
+     "see": "Jana steht mit der Schere am Trimmtisch, darauf ein Hund",
      "time": "day",
-     "props": [
-      "scissors"
-     ],
+     "props": [],
      "actors": [
       {
-       "id": "mia",
+       "id": "jana",
        "action": "talk",
        "emotion": "happy",
        "emote": "",
-       "pos": "left",
+       "pos": "center",
+       "hold": "scissors",
        "speaks": true
-      },
-      {
-       "id": "hundef",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
       }
      ],
      "shot": "wide",
      "mood": "calm",
      "who_desc": "",
-     "place_desc": "a bright grooming salon with shampoo bottles and grooming tables",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Nach Abzügen für teures Spezial-Shampoo und Ladenmiete bleiben etwa dreißig Euro reiner Gewinn pro Hund.",
-     "image": "Nach Abzügen für teures Spezial-Shampoo und Ladenmiete bleiben etwa dreißig Euro reiner Gewinn pro Hund.",
+     "text": "Lisa führt eine Katzenpension mit zwölf Plätzen für Urlaubskatzen.",
+     "image": "Lisa führt eine Katzenpension mit zwölf Plätzen für Urlaubskatzen.",
      "who": [
-      "hundef"
+      "lisa"
      ],
-     "place": "hairsalon",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "dreißig Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "30 EURO GEWINN"
-     },
-     "see": "Mia zählt Geld im Salon nach Abzug der Kosten",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "mia",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "hundef",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "a bright grooming salon with shampoo bottles and grooming tables",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Lisa nimmt für die Katzenbetreuung gemütlich vierzig Euro pro Tag inklusive Futter.",
-     "image": "Lisa nimmt für die Katzenbetreuung gemütlich vierzig Euro pro Tag inklusive Futter.",
-     "who": [
-      "katzen"
-     ],
-     "place": "livingroom",
+     "place": "catpension",
      "camera": "still",
      "sfx": "none",
      "highlight": [
-      "vierzig Euro"
+      "zwölf Plätzen"
      ],
      "overlay": {
       "type": "counter",
-      "label": "TAGESSATZ",
-      "value": 40,
-      "unit": "EURO"
+      "label": "PLÄTZE",
+      "value": 12,
+      "unit": "KATZEN"
      },
-     "see": "Lisa füttert Katzen in ihrer gemütlichen Pension",
+     "see": "Lisa steht zwischen Kratzbaum und Katzen",
      "time": "day",
-     "props": [
-      "table"
-     ],
+     "props": [],
      "actors": [
       {
        "id": "lisa",
        "action": "talk",
        "emotion": "happy",
        "emote": "",
-       "pos": "left",
+       "pos": "center",
+       "hold": "",
        "speaks": true
-      },
-      {
-       "id": "katzen",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
       }
      ],
      "shot": "wide",
      "mood": "calm",
      "who_desc": "",
-     "place_desc": "a cozy cat boarding room with scratching posts and toys",
+     "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Lisa arbeitet gut gelaunt und kümmert sich liebevoll um jeden ihrer tierischen Gäste.",
-     "image": "Lisa arbeitet gut gelaunt und kümmert sich liebevoll um jeden ihrer tierischen Gäste.",
+     "text": "Wichtig: Das ist eine Beispielrechnung mit angenommenen, aber üblichen Preisen.",
+     "image": "Wichtig: Das ist eine Beispielrechnung mit angenommenen, aber üblichen Preisen.",
      "who": [
-      "katzen"
+      "jana",
+      "lisa"
      ],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "pop",
+     "place": "plain",
+     "camera": "still",
+     "sfx": "none",
      "highlight": [
-      "Glücks-Kratzbaum"
+      "Beispielrechnung"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "BEISPIELRECHNUNG"
+     },
+     "see": "Jana und Lisa stehen nebeneinander",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "jana",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "hold": "",
+       "speaks": true
+      },
+      {
+       "id": "lisa",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "hold": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Runde eins: der Preis.",
+     "image": "Runde eins: der Preis.",
+     "who": [],
+     "place": "plain",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [],
+     "overlay": {
+      "type": "round",
+      "kicker": "RUNDE 1",
+      "text": "DER PREIS"
+     },
+     "see": "",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jana nimmt für einen kleinen Hund sechzig Euro: waschen, schneiden, föhnen.",
+     "image": "Jana nimmt für einen kleinen Hund sechzig Euro: waschen, schneiden, föhnen.",
+     "who": [
+      "jana"
+     ],
+     "place": "petsalon",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "sechzig Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "PRO HUND",
+      "value": 60,
+      "unit": "EURO"
+     },
+     "see": "Jana frisiert den Hund auf dem Trimmtisch",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "jana",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "hold": "scissors",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Lisa bekommt pro Katze nur zwanzig Euro am Tag.",
+     "image": "Lisa bekommt pro Katze nur zwanzig Euro am Tag.",
+     "who": [
+      "lisa"
+     ],
+     "place": "catpension",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zwanzig Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "PRO KATZE AM TAG",
+      "value": 20,
+      "unit": "EURO"
+     },
+     "see": "Lisa in der Katzenpension neben zwei Katzen",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "hold": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der erste Punkt geht an Jana.",
+     "image": "Der erste Punkt geht an Jana.",
+     "who": [
+      "jana"
+     ],
+     "place": "plain",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [],
+     "overlay": {
+      "type": "score",
+      "left": "JANA",
+      "right": "LISA",
+      "value": "1:0",
+      "kicker": "RUNDE 1"
+     },
+     "see": "",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Runde zwei: ein voller Monat.",
+     "image": "Runde zwei: ein voller Monat.",
+     "who": [],
+     "place": "plain",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [],
+     "overlay": {
+      "type": "round",
+      "kicker": "RUNDE 2",
+      "text": "VOLLER MONAT"
+     },
+     "see": "",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jana schafft fünf Hunde am Tag, an zwanzig Arbeitstagen.",
+     "image": "Jana schafft fünf Hunde am Tag, an zwanzig Arbeitstagen.",
+     "who": [
+      "jana"
+     ],
+     "place": "petsalon",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "fünf Hunde"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "HUNDE AM TAG",
+      "value": 5,
+      "unit": ""
+     },
+     "see": "Jana föhnt den Hund auf dem Trimmtisch",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "jana",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "hold": "hairdryer",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das sind sechstausend Euro Umsatz im Monat.",
+     "image": "Das sind sechstausend Euro Umsatz im Monat.",
+     "who": [
+      "jana"
+     ],
+     "place": "plain",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "sechstausend Euro"
+     ],
+     "overlay": {
+      "type": "chart",
+      "kicker": "JANA",
+      "value": "6.000 €",
+      "label": "UMSATZ IM MONAT"
+     },
+     "see": "",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "In den Sommerferien ist Lisas Katzenpension ausgebucht: zwölf Katzen, dreißig Tage lang.",
+     "image": "In den Sommerferien ist Lisas Katzenpension ausgebucht: zwölf Katzen, dreißig Tage lang.",
+     "who": [
+      "lisa"
+     ],
+     "place": "catpension",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "ausgebucht"
      ],
      "overlay": null,
-     "see": "Lisa streichelt gut gelaunt eine Katze",
+     "see": "Lisa steht in der vollen Pension, überall Katzen",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "hold": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das macht siebentausendzweihundert Euro, mehr als Janas sechstausend. Ausgleich!",
+     "image": "Das macht siebentausendzweihundert Euro, mehr als Janas sechstausend. Ausgleich!",
+     "who": [
+      "lisa"
+     ],
+     "place": "plain",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "siebentausendzweihundert Euro"
+     ],
+     "overlay": {
+      "type": "compare",
+      "left": "JANA",
+      "right": "LISA",
+      "value": "6.000 €",
+      "sub": "7.200 €"
+     },
+     "see": "",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Runde drei: das ganze Jahr.",
+     "image": "Runde drei: das ganze Jahr.",
+     "who": [],
+     "place": "plain",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [],
+     "overlay": {
+      "type": "round",
+      "kicker": "RUNDE 3",
+      "text": "DAS GANZE JAHR"
+     },
+     "see": "",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Außerhalb der Ferien bleibt bei Lisa oft die Hälfte der Plätze leer.",
+     "image": "Außerhalb der Ferien bleibt bei Lisa oft die Hälfte der Plätze leer.",
+     "who": [
+      "lisa"
+     ],
+     "place": "catpension",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Hälfte"
+     ],
+     "overlay": null,
+     "see": "Lisa steht traurig in der fast leeren Pension, nur eine Katze",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "idle",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "hold": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Im Jahresschnitt nimmt Lisa nur dreitausendsechshundert Euro im Monat ein, Jana weiter sechstausend.",
+     "image": "Im Jahresschnitt nimmt Lisa nur dreitausendsechshundert Euro im Monat ein, Jana weiter sechstausend.",
+     "who": [
+      "lisa"
+     ],
+     "place": "plain",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "dreitausendsechshundert Euro"
+     ],
+     "overlay": {
+      "type": "compare",
+      "left": "JANA",
+      "right": "LISA",
+      "value": "6.000 €",
+      "sub": "3.600 €"
+     },
+     "see": "",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jana hat dagegen immer Kundschaft, denn Fell wächst das ganze Jahr nach.",
+     "image": "Jana hat dagegen immer Kundschaft, denn Fell wächst das ganze Jahr nach.",
+     "who": [
+      "jana"
+     ],
+     "place": "petsalon",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Fell wächst"
+     ],
+     "overlay": null,
+     "see": "Jana schneidet gut gelaunt das Fell des Hundes",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "jana",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "hold": "scissors",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Miete, Shampoo, Futter und Steuern gehen bei beiden noch ab.",
+     "image": "Miete, Shampoo, Futter und Steuern gehen bei beiden noch ab.",
+     "who": [
+      "jana",
+      "lisa"
+     ],
+     "place": "plain",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Miete"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "KOSTEN GEHEN NOCH AB"
+     },
+     "see": "Jana und Lisa schauen besorgt auf einen kleinen Geldstapel",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "jana",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "left",
+       "hold": "",
+       "speaks": true
+      },
+      {
+       "id": "lisa",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "right",
+       "hold": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und Lisa hat nie frei: Ihre Katzen wollen auch sonntags und an Weihnachten Futter.",
+     "image": "Und Lisa hat nie frei: Ihre Katzen wollen auch sonntags und an Weihnachten Futter.",
+     "who": [
+      "lisa"
+     ],
+     "place": "catpension",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "nie frei"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NIE FREI"
+     },
+     "see": "Lisa füllt den Napf, Katzen warten",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "hold": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Außerdem braucht Lisa für ihre Pension eine Erlaubnis vom Veterinäramt.",
+     "image": "Außerdem braucht Lisa für ihre Pension eine Erlaubnis vom Veterinäramt.",
+     "who": [
+      "lisa"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Erlaubnis"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "ERLAUBNIS",
+      "color": "orange"
+     },
+     "see": "Lisa steht mit einem Formular im Amt",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "hold": "paper",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Endstand: zwei zu eins für Jana.",
+     "image": "Endstand: zwei zu eins für Jana.",
+     "who": [
+      "jana"
+     ],
+     "place": "plain",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [],
+     "overlay": {
+      "type": "score",
+      "left": "JANA",
+      "right": "LISA",
+      "value": "2:1",
+      "kicker": "ENDSTAND"
+     },
+     "see": "",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Lisa lacht trotzdem: Ihr Arbeitsplatz schnurrt den ganzen Tag.",
+     "image": "Lisa lacht trotzdem: Ihr Arbeitsplatz schnurrt den ganzen Tag.",
+     "who": [
+      "lisa"
+     ],
+     "place": "catpension",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "schnurrt"
+     ],
+     "overlay": null,
+     "see": "Lisa lacht, die Katzen schnurren um sie herum",
      "time": "day",
      "props": [],
      "actors": [
@@ -1750,535 +2296,53 @@
        "emotion": "happy",
        "emote": "heart",
        "pos": "center",
+       "hold": "",
        "speaks": true
       }
      ],
      "shot": "close",
      "mood": "happy",
      "who_desc": "",
-     "place_desc": "a cozy cat boarding room with scratching posts and toys",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Vergleichen wir die harten Einnahmen im direkten Duell.",
-     "image": "Vergleichen wir die harten Einnahmen im direkten Duell.",
-     "who": [],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Einnahmen"
-     ],
-     "overlay": {
-      "type": "round",
-      "kicker": "RUNDE 1",
-      "text": "EINNAHMEN"
-     },
-     "see": "Eine Duell-Anzeige vergleicht die Einnahmen",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
      "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "text": "Fixkosten bei Mia sind überschaubar, aber Hunde brauchen extrem viel körperliche Kraft und Zeit.",
-     "image": "Fixkosten bei Mia sind überschaubar, aber Hunde brauchen extrem viel körperliche Kraft und Zeit.",
+     "text": "Und du: lieber wie Jana Hunde frisieren oder wie Lisa Katzen hüten?",
+     "image": "Und du: lieber wie Jana Hunde frisieren oder wie Lisa Katzen hüten?",
      "who": [
-      "hundef"
+      "jana",
+      "lisa"
      ],
-     "place": "hairsalon",
-     "camera": "pan_right",
+     "place": "plain",
+     "camera": "still",
      "sfx": "none",
      "highlight": [
-      "Fixkosten"
+      "Hunde",
+      "Katzen"
      ],
      "overlay": null,
-     "see": "Mia arbeitet angestrengt und stemmt einen großen Hund",
-     "time": "day",
-     "props": [
-      "scissors"
-     ],
-     "actors": [
-      {
-       "id": "mia",
-       "action": "pant",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "hundef",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "a bright grooming salon with shampoo bottles and grooming tables",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Pro Tag schafft Mia maximal vier Hunde, das macht zweihundert Euro Tagesumsatz.",
-     "image": "Pro Tag schafft Mia maximal vier Hunde, das macht zweihundert Euro Tagesumsatz.",
-     "who": [
-      "hundef"
-     ],
-     "place": "hairsalon",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "zweihundert Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "TAGESUMSATZ",
-      "value": 200,
-      "unit": "EURO"
-     },
-     "see": "Mia hat vier Hunde am Tag frisiert",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "mia",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "hundef",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "a bright grooming salon with shampoo bottles and grooming tables",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Im Monat sind das bei zwanzig Arbeitstagen rund viertausend Euro brutto Umsatz.",
-     "image": "Im Monat sind das bei zwanzig Arbeitstagen rund viertausend Euro brutto Umsatz.",
-     "who": [
-      "hundef"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "viertausend Euro"
-     ],
-     "overlay": {
-      "type": "chart",
-      "kicker": "MIA",
-      "value": "4.000 €",
-      "label": "MONAT"
-     },
-     "see": "Eine Umsatzgrafik zeigt den Monatsumsatz von Mia",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Lisa betreut locker sechs Katzen gleichzeitig am Tag und öffnet die Pension sogar sonntags.",
-     "image": "Lisa betreut locker sechs Katzen gleichzeitig am Tag und öffnet die Pension sogar sonntags.",
-     "who": [
-      "katzen"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "sechs Katzen"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "KATZEN",
-      "value": 6,
-      "unit": "TÄGLICH"
-     },
-     "see": "Lisa versorgt gleichzeitig sechs Katzen in ihrer Pension",
+     "see": "Jana und Lisa winken nebeneinander",
      "time": "day",
      "props": [],
      "actors": [
       {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "katzen",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "a cozy cat boarding room with scratching posts and toys",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Lisas Monatsumsatz knackt damit mühelos die siebentausend Euro Grenze im Monat.",
-     "image": "Lisas Monatsumsatz knackt damit mühelos die siebentausend Euro Grenze im Monat.",
-     "who": [
-      "katzen"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "siebentausend Euro"
-     ],
-     "overlay": {
-      "type": "chart",
-      "kicker": "LISA",
-      "value": "7.000 €",
-      "label": "MONAT"
-     },
-     "see": "Eine Umsatzgrafik knackt die siebentausend Euro Grenze",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Als kleines Statussymbol parkt Mia nur einen gebrauchten Elektro-Roller vor dem Laden.",
-     "image": "Als kleines Statussymbol parkt Mia nur einen gebrauchten Elektro-Roller vor dem Laden.",
-     "who": [
-      "hundef"
-     ],
-     "place": "street",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Elektro-Roller"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ROLLER"
-     },
-     "see": "Mia parkt einen alten Elektro-Roller vor ihrem Laden",
-     "time": "day",
-     "props": [
-      "bike"
-     ],
-     "actors": [
-      {
-       "id": "mia",
-       "action": "stand",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "hundef",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Lisa stellt dagegen stolz einen nagelneuen deutschen Geländewagen direkt vor die Haustür.",
-     "image": "Lisa stellt dagegen stolz einen nagelneuen deutschen Geländewagen direkt vor die Haustür.",
-     "who": [
-      "katzen"
-     ],
-     "place": "street",
-     "camera": "pan_right",
-     "sfx": "boom",
-     "highlight": [
-      "Geländewagen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "SUV"
-     },
-     "see": "Lisa stellt stolz einen neuen Geländewagen vor die Tür",
-     "time": "day",
-     "props": [
-      "geländewagen"
-     ],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "katzen",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber genau jetzt kommt der absolute Haken an der ganzen vermeintlichen Erfolgsstory.",
-     "image": "Aber genau jetzt kommt der absolute Haken an der ganzen vermeintlichen Erfolgsstory.",
-     "who": [],
-     "place": "office",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Haken"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "HAKEN",
-      "color": "orange"
-     },
-     "see": "Ein Stempel zeigt einen Warnhinweis auf dem Bildschirm",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Katzen machen rund um die Uhr Arbeit, verlangen Betreuung und verursachen unendliches Chaos.",
-     "image": "Katzen machen rund um die Uhr Arbeit, verlangen Betreuung und verursachen unendliches Chaos.",
-     "who": [
-      "katzen"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "rund um die Uhr"
-     ],
-     "overlay": null,
-     "see": "Katzen verursachen im Zimmer wildes Chaos",
-     "time": "day",
-     "props": [
-      "box",
-      "trash"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "a cozy cat boarding room with scratching posts and toys",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Lisa hat faktisch null Freizeit und schuftet unglaubliche siebzig Stunden pro harte Arbeitswoche.",
-     "image": "Lisa hat faktisch null Freizeit und schuftet unglaubliche siebzig Stunden pro harte Arbeitswoche.",
-     "who": [
-      "katzen"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "siebzig Stunden"
-     ],
-     "overlay": {
-      "type": "timer",
-      "value": "70:00:00",
-      "kicker": "WOCHENARBEIT"
-     },
-     "see": "Lisa schuftet erschöpft in der Nacht an ihrem Laptop",
-     "time": "night",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "shiver",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "katzen",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mia genießt dagegen ihren pünktlichen Feierabend nach entspannten vierzig Stunden pro Woche.",
-     "image": "Mia genießt dagegen ihren pünktlichen Feierabend nach entspannten vierzig Stunden pro Woche.",
-     "who": [
-      "hundef"
-     ],
-     "place": "hairsalon",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "vierzig Stunden"
-     ],
-     "overlay": {
-      "type": "timer",
-      "value": "40:00:00",
-      "kicker": "WOCHENARBEIT"
-     },
-     "see": "Mia schließt entspannt ihren Salon pünktlich zum Feierabend",
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "mia",
+       "id": "jana",
        "action": "wave",
        "emotion": "happy",
        "emote": "",
        "pos": "left",
+       "hold": "",
        "speaks": true
       },
       {
-       "id": "hundef",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "a bright grooming salon with shampoo bottles and grooming tables",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am Ende zählt eben nicht nur das pure Geld auf dem bankkonto.",
-     "image": "Am Ende zählt eben nicht nur das pure Geld auf dem bankkonto.",
-     "who": [
-      "hundef",
-      "katzen"
-     ],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Geld"
-     ],
-     "overlay": {
-      "type": "score",
-      "left": "MIA",
-      "right": "LISA",
-      "value": "1:1",
-      "kicker": "FAZIT"
-     },
-     "see": "Eine Anzeigetafel zeigt den finalen Kontostand",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wer weniger schuftet, gewinnt am Ende einfach die echte Freiheit und Lebenszeit.",
-     "image": "Wer weniger schuftet, gewinnt am Ende einfach die echte Freiheit und Lebenszeit.",
-     "who": [
-      "hundef"
-     ],
-     "place": "park",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Lebenszeit"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEWINNER",
-      "color": "green"
-     },
-     "see": "Mia genießt glücklich ihre freie Zeit im Park",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "mia",
-       "action": "jump",
+       "id": "lisa",
+       "action": "wave",
        "emotion": "happy",
-       "emote": "heart",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "hundef",
-       "action": "idle",
-       "emotion": "",
        "emote": "",
-       "pos": "right"
+       "pos": "right",
+       "hold": "",
+       "speaks": true
       }
      ],
      "shot": "wide",
@@ -2288,15 +2352,8 @@
      "hud": "",
      "status": ""
     }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Hundefriseur gegen Katzenpension: Wer verdient mehr?",
-  "created": 1796754431.2940881
+   ]
+  }
  },
  "2026-12-09 18:00": {
   "category": "fakten",

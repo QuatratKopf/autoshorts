@@ -3226,3 +3226,88 @@ def background(place, night=False, dark=False):
         return _cache[(ck, bool(night), bool(dark))]
     finally:
         DARK[0] = False
+
+
+# ------------------------------------------------------------------ Hundesalon und Katzenpension (Prüfung 9.12.2026, Video 324)
+def petsalon(night):
+    """Hundesalon: mintgrüne Wand, Bild mit Pfotenabdruck, Regal mit Shampoo und Handtüchern, Haken mit Leinen, rechts die erhöhte Hundebadewanne
+    mit Brause. Die Mitte bleibt frei für den Trimmtisch (extras.p_groomtable) und die Friseurin."""
+    p = P(night)
+    p.room((206, 232, 222), (206, 180, 150))
+    p.rect((84, 300, 384, 600), (250, 250, 246), r=18)                           # Bild: Pfotenabdruck (kein Schriftzug)
+    p.rect((108, 324, 360, 576), (250, 214, 150), r=10, o=5)
+    p.oval((190, 440, 278, 520), (150, 96, 70), o=5)
+    for ox, oy in ((168, 400), (212, 370), (258, 370), (300, 400)):
+        p.oval((ox - 20, oy - 24, ox + 20, oy + 24), (150, 96, 70), o=5)
+    for y in (700, 860):                                                        # Regal: Shampoo-Flaschen, gerollte Handtücher
+        p.rect((60, y, 420, y + 22), (250, 250, 248), r=6, o=5)
+    for k in range(5):
+        bx = 78 + k * 46
+        col = ((110, 190, 180), (250, 170, 150), (250, 250, 246), (190, 140, 210), (250, 206, 110))[k]
+        hh = 70 + (k * 29) % 40
+        p.rect((bx, 700 - hh, bx + 34, 700), col, r=9, o=5)
+        p.rect((bx + 9, 700 - hh - 20, bx + 25, 700 - hh + 2), (60, 62, 72), r=4, o=4)
+    for k in range(3):
+        tx = 100 + k * 100
+        col = ((250, 170, 150), (120, 190, 220), (250, 250, 246))[k]
+        p.oval((tx - 40, 786, tx + 40, 860), col)
+        p.oval((tx - 16, 808, tx + 16, 840), _mix(col, 0.25, (30, 20, 30)), o=4)
+    p.rect((520, 420, 820, 444), (176, 118, 76), r=8, o=5)                       # Hakenleiste mit Leinen und Bürste
+    for k, col in enumerate(((236, 110, 120), (90, 150, 220), (250, 206, 110))):
+        hx = 570 + k * 100
+        p.oval((hx - 10, 436, hx + 10, 460), (60, 62, 72), o=4)
+        p.line([(hx, 456), (hx - 14, 560), (hx + 10, 640)], col, 12)
+        p.oval((hx - 6, 630, hx + 26, 664), (226, 190, 96), o=4)
+    tx0, tx1, ty = 690, 1040, GROUND - 330                                      # Hundebadewanne auf Gestell, Brause an der Wand
+    p.line([(tx1 - 60, ty - 330), (tx1 - 60, ty - 40)], (150, 154, 166), 14)
+    p.d.arc((tx1 - 200, ty - 400, tx1 - 60, ty - 260), 180, 360, fill=INK, width=22)
+    p.d.arc((tx1 - 200, ty - 400, tx1 - 60, ty - 260), 180, 360, fill=p.c((176, 180, 192)), width=10)
+    p.rect((tx1 - 236, ty - 340, tx1 - 164, ty - 306), (176, 180, 192), r=10, o=5)
+    for k in range(3):
+        p.line([(tx1 - 222 + k * 22, ty - 296), (tx1 - 226 + k * 22, ty - 246)], (120, 190, 230), 6)
+    for lx in (tx0 + 40, tx1 - 60):
+        p.rect((lx, ty + 150, lx + 24, GROUND - 10), (150, 154, 166), o=5)
+    p.rect((tx0, ty, tx1, ty + 170), (250, 250, 250), r=40)
+    p.rect((tx0 - 14, ty - 16, tx1 + 14, ty + 22), (226, 232, 240), r=18)
+    p.rect((tx0 + 30, ty + 60, tx1 - 30, ty + 74), (190, 214, 232), r=6, o=0)
+    for bx, by, br in ((tx0 + 90, ty - 30, 26), (tx0 + 130, ty - 46, 18), (tx0 + 220, ty - 28, 22)):   # Schaum
+        p.oval((bx - br, by - br, bx + br, by + br), (255, 255, 255), o=4)
+    p.lamp_glow(540, 480, 520)
+    return p.vignette()
+
+
+def catpension(night):
+    """Katzenpension: warmes Zimmer mit Fenster, Kletterbrettern an der Wand (Katzen-Treppe), Körbchen mit Kissen, Futternäpfe in einer Reihe,
+    Spielmaus. Kratzbaum und Katzen kommen als Requisite und Figuren dazu."""
+    p = P(night)
+    p.room((250, 226, 190), (186, 140, 100))
+    p.window((90, 400, 430, 760), curtain=(236, 150, 110))
+    for k, (sx, sy) in enumerate(((560, 760), (700, 640), (840, 520))):         # Kletterbretter mit Teppich-Auflage
+        p.rect((sx, sy, sx + 190, sy + 26), (176, 118, 76), r=6)
+        p.rect((sx + 8, sy - 14, sx + 182, sy + 4), ((236, 110, 120), (120, 190, 180), (250, 206, 110))[k], r=8, o=5)
+        p.line([(sx + 30, sy + 26), (sx + 30, sy + 70), (sx + 80, sy + 26)], INK, 7)
+    p.rect((560, 300, 800, 470), (250, 250, 246), r=14)                          # Bild: Wollknäuel
+    p.rect((578, 318, 782, 452), (190, 226, 232), r=8, o=5)
+    p.oval((630, 336, 730, 436), (236, 110, 120), o=5)
+    p.d.arc((640, 346, 720, 426), 200, 340, fill=INK, width=5)
+    p.d.arc((640, 366, 720, 446), 200, 340, fill=INK, width=5)
+    p.line([(726, 410), (760, 440), (744, 448)], (236, 110, 120), 7)
+    p.rug((250, GROUND + 60, 830, GROUND + 250), (240, 190, 150))
+    bx, by = 900, GROUND - 6                                                     # Körbchen mit Kissen
+    p.oval((bx - 150, by - 90, bx + 150, by + 10), (176, 118, 76))
+    p.oval((bx - 120, by - 96, bx + 120, by - 30), (250, 236, 214), o=6)
+    p.d.arc((bx - 150, by - 90, bx + 150, by + 10), 20, 160, fill=INK, width=6)
+    for k in range(3):                                                          # Futternäpfe in einer Reihe unter dem Fenster
+        nx = 130 + k * 110
+        p.poly([(nx - 40, by - 34), (nx + 40, by - 34), (nx + 48, by), (nx - 48, by)], ((90, 150, 220), (236, 110, 120), (120, 190, 120))[k])
+        p.oval((nx - 40, by - 46, nx + 40, by - 22), (150, 100, 60), o=5)
+    p.lamp_glow(540, 520, 520)
+    return p.vignette()
+
+
+PLACES.update({"petsalon": petsalon, "catpension": catpension})
+ALIASES.update({"hundesalon": "petsalon", "hundefriseur": "petsalon", "hundefriseurin": "petsalon", "hundefrisör": "petsalon", "hundepflege": "petsalon", "hundestudio": "petsalon",
+                "dog salon": "petsalon", "dog groomer": "petsalon", "grooming salon": "petsalon", "pet salon": "petsalon", "groomer": "petsalon",
+                "katzenpension": "catpension", "tierpension": "catpension", "katzenhotel": "catpension", "tierhotel": "catpension", "katzenbetreuung": "catpension",
+                "cat hotel": "catpension", "cat boarding": "catpension", "pet hotel": "catpension", "cattery": "catpension"})
+WINDOWS["catpension"] = [(90, 400, 430, 760)]

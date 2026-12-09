@@ -1811,3 +1811,32 @@ versprach „teuer“ und „Auto erpresst mich“ (Titelbild) und löste beides
 - Selbsttest: `_ausbau0912`.
 - Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. Die Redewendung „unter die Lupe nehmen“ zeigt die Lupe ebenfalls; eine Figur, die durch die Lupe
   schaut (Lupe vor dem Auge, vergrößertes Auge), gibt es nicht.
+
+## Prüfung 9.12.2026, 13 Uhr (Video 324 „Hundefriseur gegen Katzenpension: Wer verdient mehr?“ – verworfen)
+Gefunden in 324: Niemand frisierte einen Hund – zu „Mia verlangt für jeden Hunde-Haarschnitt …“ standen drei Hunde allein im Friseursalon für Menschen (die Mehrzahl-Regel
+der Tiere ersetzte die Friseurin). Die Katzenpension war ein Wohnzimmer mit drei Katzen ohne Betreuerin. Das Drehbuch besetzte die Rollen `hundef`/`katzen` und ließ
+zusätzlich `mia`/`lisa` spielen – vier Personen statt zwei. „Haken“ und „Chaos“ spielten im Büro (zwei Fremde, Riesenkatze, dann ein leerer Schreibtisch), der „Elektro-Roller“
+war ein Fahrrad, der Schluss ein Park voller Passanten. Zahlen erfunden: 40 Euro Tagessatz je Katze (üblich 12–30), 70-Stunden-Woche, „nagelneuer Geländewagen“, Punktestand
+1:1 ohne Runden.
+- Orte (`places`): `petsalon` (Hundesalon: Pfoten-Bild, Shampoo-Regal, Leinen am Haken, erhöhte Hundebadewanne mit Brause; Alias Hundesalon, Hundefriseur, Hundepflege,
+  dog groomer …) und `catpension` (Katzenpension: Fenster, drei Kletterbretter, Wollknäuel-Bild, Körbchen, Näpfe; Alias Katzenpension, Tierpension, Katzenhotel …).
+- Requisiten (`extras`): `groomtable` (Trimmtisch mit Scherengestell, Galgen und Halteschlaufe, darauf ein Hund, Fellbüschel fallen), `kratzbaum` (zwei Sisal-Stämme, Höhle
+  mit Augen, Liegemulde mit Katze, Spielball), `catguests` (ausgebuchte Pension: Katzen auf den oberen Kletterbrettern und der Fensterbank – feste Plätze von
+  `catpension`, `PIXEL_TALL`). `_paste_pet` setzt ein Wesen (`creature`) in eine Requisite.
+- Regie `stage._pet_story` (ganz am Schluss von `direct`; greift bei `PETSALON_RE`/`CATPENSION_RE` in Thema oder Text – `stage.pet_story`): Der erste Satz, der eine
+  Person zusammen mit ihrem Laden nennt, legt den Besitz fest (im Duell gehört der anderen der andere Laden). Sätze über die Person spielen in ihrem Laden:
+  Hundesalon → sie allein mit Schere am Trimmtisch (jede zweite Einstellung gespiegelt rechts vom Tisch, jede dritte mit Föhn; „föhnt“ ohne „schneidet“ → Föhn);
+  Katzenpension → sie neben Kratzbaum und zwei Katzen, bei `PET_FULL_RE` („ausgebucht“, „voll“) drei Katzen am Boden plus `catguests` und das ganze Zimmer
+  (`_cam_flat`), bei `PET_FEW_RE` („Plätze leer“) eine traurige Katze, bei Futter-Wörtern ein Napf. Überzählige Personen (Rollen-Schlüssel neben den Namen) und
+  freie Tier-Gruppen fliegen raus, `event` wird zur normalen Einstellung. Sätze ohne Person nimmt das Tier des Satzes („Katzen machen rund um die Uhr Arbeit“ →
+  Pension mit Betreuerin). Beide zusammen („bei beiden“, beide Namen) → `plain`, nebeneinander, kein Trimmtisch. `PET_AMT_RE` (Erlaubnis, Veterinäramt, Antrag) →
+  Büro, Formular in der Hand. Das Duell-Bild (`versus`) bleibt der Einstieg, auch wenn `_cold_open` ein Bild vorgezogen hatte.
+- Kamera (`render_scene`): Trimmtisch und Kratzbaum bleiben ganz im Bild.
+- Drehbuch-Anleitung (`writer`): Orte `petsalon`, `catpension`; Vornamen als Schlüssel in `cast`.
+- Eigenes Drehbuch als Plan (Beispielrechnung, 210 Wörter, 23 Szenen, drei Runden, Endstand 2:1). Geprüft: Komplettpflege kleiner Hund rund 55–70 Euro (mypos-Ratgeber),
+  Katzenpension 12–30 Euro je Nacht, höchstens 10–15 Katzen je Betreuer (zooplus-Magazin), Tierpension braucht die Erlaubnis nach § 11 Tierschutzgesetz vom Veterinäramt
+  (Merkblätter der Landkreise), reine Fellpflege in der Regel nicht.
+- Selbsttest: `_tier324`.
+- Noch offen: Die Friseurin steht nur am Tisch (kein Baden in der Wanne, kein Hund an der Leine, keine verschiedenen Hunderassen); die Katzen der Pension sind alle
+  orange getigert; ein Elektro-Roller fehlt als Requisite („Roller“ wird zum Fahrrad). Rollen-Schlüssel neben Vornamen (vier Personen) sind nur in Tier-Videos
+  bereinigt – allgemein müsste `writer.role_actors` Namen auf Rollen abbilden.

@@ -1853,6 +1853,47 @@ def main():
         assert fog_.getpixel((560 + extras.CAR_SEATS[0], places.GROUND - 400))[3] > 180, "beschlagene Scheibe ist milchig"
         assert not stage.driver_story([{"text": "Fahrlehrer Ben gegen Pilot Max."}], "Fahrlehrer gegen Pilot"), "Berufe-Duell bleibt bei _job_story"
         assert not stage.driver_story([{"text": "Das Navi im Auto sagt, dass du zu Fuß gehen kannst."}], "Dein Smart Home streikt"), "ein Auto im Satz macht noch kein Autofahrer-Video"
+    def _tier324():                                              # Video 324 „Hundefriseur gegen Katzenpension“: niemand frisierte einen Hund, Pension ohne Betreuerin, vier Personen statt zwei
+        A = lambda i, act="talk", **kw: {"id": i, "action": act, "emotion": "", "emote": "", "pos": "left", "speaks": True, **kw}           # noqa: E731
+        B = lambda text, place, who, **kw: {"text": text, "place": place, "time": "day", "mood": "calm", "props": [], **kw,                 # noqa: E731
+                                            "actors": kw.get("actors", [A(who), {"id": "hundef" if who == "mia" else "katzen", "action": "idle", "emotion": "", "emote": "", "pos": "right"}])}
+        V = [B("Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?", "street", "mia", actors=[], shot="graphic", graphic={"type": "versus", "left": "A", "right": "B"}),
+             B("Mia verlangt für jeden Hunde-Haarschnitt stolze fünfzig Euro.", "hairsalon", "mia", props=["scissors"]),
+             B("Lisa nimmt für die Katzenbetreuung gemütlich vierzig Euro pro Tag inklusive Futter.", "livingroom", "lisa", props=["table"]),
+             B("Pro Tag schafft Mia maximal vier Hunde, das macht zweihundert Euro Tagesumsatz.", "hairsalon", "mia", props=["money"]),
+             B("In den Ferien ist Lisas Pension ausgebucht.", "livingroom", "lisa"),
+             B("Außerhalb der Ferien bleibt bei Lisa die Hälfte der Plätze leer.", "livingroom", "lisa", shot="close"),
+             B("Katzen machen rund um die Uhr Arbeit und verursachen Chaos.", "livingroom", "lisa", actors=[], shot="event", props=["box", "trash"]),
+             B("Lisa braucht für ihre Pension eine Erlaubnis vom Veterinäramt.", "livingroom", "lisa"),
+             B("Miete und Steuern gehen bei Mia und Lisa noch ab.", "hairsalon", "mia")]
+        cast = {"hundef": {"shirt": "türkis", "gender": "w"}, "katzen": {"shirt": "orange", "gender": "w"}}
+        stage.direct(V, [(k * 4.0, k * 4.0 + 4.0) for k in range(len(V))], "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr? Hundefriseur gegen Katzenpension: Wer verdient mehr?", "vergleich", "", cast)
+        pk = lambda n_: [extras.PROP_ALIASES.get(str(q.get("type") if isinstance(q, dict) else q), str(q.get("type") if isinstance(q, dict) else q)) for q in V[n_].get("props") or []]   # noqa: E731
+        rp = lambda n_: places.resolve(stage.backdrop(V[n_]))    # noqa: E731
+        hum = lambda n_: [str(a.get("id")) for a in V[n_]["actors"] if not a.get("kind")]   # noqa: E731
+        cats = lambda n_: [a for a in V[n_]["actors"] if a.get("kind") == "cat"]   # noqa: E731
+        for n_ in (1, 3):
+            assert rp(n_) == "petsalon" and "groomtable" in pk(n_) and hum(n_) == ["mia"] and len(V[n_]["actors"]) == 1, ("Hundesalon: Mia allein am Trimmtisch", n_, V[n_])
+            assert V[n_]["actors"][0].get("hold") in ("scissors", "hairdryer"), ("Werkzeug in der Hand", V[n_])
+        assert V[1]["actors"][0]["pos"] != V[3]["actors"][0]["pos"], "zweite Einstellung im Salon gespiegelt"
+        assert rp(2) == "catpension" and "kratzbaum" in pk(2) and "napf" in pk(2) and hum(2) == ["lisa"] and len(cats(2)) == 2, ("Katzenpension: Lisa, Katzen, Kratzbaum, Napf", V[2])
+        assert rp(4) == "catpension" and "catguests" in pk(4) and len(cats(4)) == 3 and V[4].get("_cam_flat"), ("ausgebucht: volle Pension", V[4])
+        assert rp(5) == "catpension" and len(cats(5)) == 1 and V[5].get("shot") != "close" and hum(5) == ["lisa"], ("Plätze leer: eine Katze, ganzes Zimmer", V[5])
+        assert rp(6) == "catpension" and hum(6) == ["lisa"] and cats(6) and V[6].get("shot") != "event", ("Katzen machen Arbeit: Lisa in der Pension", V[6])
+        assert rp(7) == "office" and hum(7) == ["lisa"] and not cats(7), ("Erlaubnis vom Amt: Lisa im Amt", V[7])
+        assert rp(8) == "plain" and hum(8) == ["mia", "lisa"] and "groomtable" not in pk(8), ("beide zusammen: neutraler Ort", V[8])
+        for n_ in (1, 2, 4, 5, 7, 8):
+            assert frame(V[n_], cast).size == (stage.W, stage.H)
+        from PIL import Image as _Im324
+        for key_ in ("groomtable", "kratzbaum"):
+            im_ = _Im324.new("RGBA", (stage.W, stage.H), (0, 0, 0, 0))
+            extras.draw_prop(im_, key_, 540, 1.0)
+            bb_ = im_.getbbox()
+            assert bb_ and bb_[3] - bb_[1] > 500, (key_, bb_)
+        for al_, pl_ in (("Hundesalon", "petsalon"), ("hundefriseur", "petsalon"), ("Katzenpension", "catpension"), ("tierpension", "catpension")):
+            assert places.resolve(al_) == pl_, (al_, places.resolve(al_))
+        assert not stage.pet_story([{"text": "Im Friseursalon nimmt Mia fünfundfünfzig Euro."}], "Barbershop gegen Friseursalon"), "Friseur für Menschen bleibt beim Studio"
+    check("Prüfung 9.12. (Video 324): Hundesalon und Katzenpension – Friseurin am Trimmtisch, Betreuerin zwischen Katzen, ausgebucht/leer, Amt", _tier324)
     check("Prüfung 8.12. (Video 322): Autofahrer – Figur am Lenkrad im Wagen, Ampel, Parklücke, abgewürgt, Schlauch über dem Dach", _fahrer322)
     check("Prüfung 8.12. (Video 320): Internet-Ausfall – Weltkarte bleibt, Geldautomat, Flughafen, GPS auf der Erde, Seekabel, Kurve fällt", _internet320)
     check("Prüfung 3.12. (Video 287): Mensch im Gletscher – Figur im Eisblock, Stiefel im Eis, Wanderer als Finder", _eis287)
@@ -1948,6 +1989,10 @@ def main():
             bare = frame({"text": "Leer.", "place": "bedroom", "time": tm_, "actors": [], "shot": "event"}, cast_s, 1.3).convert("RGB")
             from PIL import ImageChops as _IC
             box_ = _IC.difference(fr.crop((places.BED_END + 6, 880, 1080, 1260)), bare.crop((places.BED_END + 6, 880, 1080, 1260))).getbbox()
+            if box_ is not None and tm_ == "day":                # der Hintergrund-Zwischenspeicher (places._cache, höchstens 24 Bilder) wurde genau zwischen beiden Bildern geleert und das
+                fr = frame({"text": "Du schläfst tief.", "place": "bedroom", "time": tm_, "actors": [{"id": "du", "action": "sleep", "pos": "center"}]}, cast_s, 1.3).convert("RGB")   # Zimmer neu gezeichnet (9.12.2026, zwei neue Orte verschoben den Takt): beide Bilder noch einmal aus demselben Hintergrund
+                bare = frame({"text": "Leer.", "place": "bedroom", "time": tm_, "actors": [], "shot": "event"}, cast_s, 1.3).convert("RGB")
+                box_ = _IC.difference(fr.crop((places.BED_END + 6, 880, 1080, 1260)), bare.crop((places.BED_END + 6, 880, 1080, 1260))).getbbox()
             assert tm_ == "night" or box_ is None, f"Schlafende ragt übers Bettende hinaus ({tm_}): {box_}"   # nachts unterscheidet sich das Licht (Lichtkegel), deshalb nur am Tag vergleichen
             px = fr.getpixel((560, 1100))
             assert px[2] > px[0], f"keine Decke über der Schlafenden ({tm_}): {px}"

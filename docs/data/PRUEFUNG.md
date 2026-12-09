@@ -122,6 +122,14 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    das Berufe-Duell aus. Jede zweite Einstellung im Wagen rückt von selbst näher (`_car_near`). Zählwörter über der angekündigten Zahl („fünfter Versuch“ bei
    vier Momenten) meldet `writer.list_trouble` als Strichliste – umformulieren.
 
+   Tier-Berufe (9.12.2026, Videos 324 → 325, Hundefriseur gegen Katzenpension): Drei Hunde standen allein im Friseursalon für Menschen, die Pension war ein Wohnzimmer
+   ohne Betreuerin, das Drehbuch ließ neben den Rollen `hundef`/`katzen` noch `mia`/`lisa` spielen (vier Personen). Seitdem gibt es die Orte `petsalon` und `catpension`,
+   Trimmtisch (`groomtable`), Kratzbaum und die Regel `stage._pet_story`. Im eigenen Drehbuch: Vornamen als Schlüssel in `cast` (mindestens vier Buchstaben, sonst greift
+   `writer.duel_roles` nicht), der erste Satz über jede nennt Name UND Laden („Jana schneidet in ihrem Hundesalon …“), jeder weitere Satz nennt den Namen. Auslöse-Wörter:
+   „ausgebucht“ (volle Pension), „Plätze leer“ (eine Katze), „Futter“ (Napf), „Erlaubnis/Veterinäramt“ (Büro), beide Namen im Satz (beide nebeneinander). Zahlen-Grafiken
+   (`compare`) überleben `writer.polish` nur, wenn BEIDE Werte im Satz gesprochen werden („… mehr als Janas sechstausend“). Übliche Preise gegenlesen: Die Text-KI setzte
+   40 Euro je Katze und Tag an (üblich 12–30) und erfand eine 70-Stunden-Woche.
+
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt
 durch keine hindurch; nichts ragt in die Überschrift; kein leeres Bild am Schluss (Video endet kurz nachdem die Kugel weg ist, oben steht die

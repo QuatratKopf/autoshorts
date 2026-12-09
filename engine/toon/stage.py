@@ -20,7 +20,7 @@ POS = {"left": 250, "center": 540, "right": 830, "offleft": -260, "offright": 13
 CALL_ARM = (106, 70)    # Oberarm/Unterarm für „Handy am Ohr“
 TALL_OV = ("phone", "checklist", "note")
 SHAFTS = ("earthtunnel", "earthmantle", "earthcore")      # Schacht quer durch die Erde: kein Boden, wer dort ist, fällt oder schwebt (Ausbau 6.12.2026)
-NO_FURNITURE = ("restaurant", "diningroom", "bathroom", "hallway", "supermarket", "supermarket_empty", "station", "transit", "basement", "attic", "hospital", "serverroom", "chapel", "tattoostudio", "nailstudio", "barbershop", "hairsalon", "controlroom", "throneroom", "royalmuseum", "cockpit")
+NO_FURNITURE = ("restaurant", "diningroom", "bathroom", "hallway", "supermarket", "supermarket_empty", "station", "transit", "basement", "attic", "hospital", "serverroom", "chapel", "tattoostudio", "nailstudio", "barbershop", "hairsalon", "petsalon", "catpension", "controlroom", "throneroom", "royalmuseum", "cockpit")
 MAIN_IDS = ("du", "ich", "held", "hero", "main", "erzähler", "narrator", "a0")
 ROLE_MALE_RE = r"(?:^|_)(?:mann|herr|opa|kerl|typ|junge|vater|papa|onkel|bruder|sohn|sitznachbar|nachbar|busfahrer|fahrer|kontrolleur|schaffner|rentner)(?:$|_|\d)|mann$"
 ROLE_FEM_RE = r"(?:^|_)(?:frau|oma|dame|mutter|mama|tante|schwester|tochter|sitznachbarin|nachbarin|busfahrerin|fahrerin|kontrolleurin|schaffnerin|rentnerin)(?:$|_|\d)|frau$"
@@ -3073,6 +3073,7 @@ def direct(scenes, times, topic="", style="", look="", cast=None):
                 a_b.update(emotion="", emote="", speaks=False)
         if any(isinstance(a_b, dict) and a_b.get("_doze") and str(a_b.get("action") or "") == "idle" for a_b in sc.get("actors") or []) and sc.get("shot") in ("close", "event"):
             sc["shot"] = ""                               # im Stehen eingenickt: die ganze Figur, damit man den Kopf wegsacken sieht
+    _pet_story(scenes, topic, cast)
     return scenes
 
 
@@ -8346,6 +8347,153 @@ def _studio_story(scenes, topic=""):
                 a["hold"] = tool                          # das Werkzeug in der Hand statt am Boden
 
 
+# ------------------------------------------------------------------ Hundesalon und Katzenpension (Prüfung 9.12.2026, Video 324)
+# „Hundefriseur gegen Katzenpension: Wer verdient mehr?“: Zu „Mia verlangt für jeden Hunde-Haarschnitt fünfzig Euro“ standen drei Hunde allein im
+# Friseursalon für Menschen – niemand frisierte einen Hund. Die Katzenpension war ein Wohnzimmer mit drei Katzen ohne Betreuerin, der „Haken“ ein Büro
+# mit zwei Fremden und einer Riesenkatze, das „Chaos“ ein leeres Büro. Jetzt: Im Hundesalon (`petsalon`) steht die Friseurin mit Schere oder Föhn am
+# Trimmtisch, auf dem der Hund steht; in der Katzenpension (`catpension`) steht die Betreuerin zwischen Kratzbaum und Katzen – viele bei
+# „ausgebucht“, eine bei „leer“. Wer einmal in seinem Laden stand, steht bei Sätzen über ihn wieder dort.
+PETSALON_RE = r"hunde-?fris|hundesalon|hundepflege|hundestudio|fellpflege|trimmtisch|hunde-?haarschnitt|hundeschur"
+CATPENSION_RE = r"katzenpension|tierpension|katzenhotel|katzenbetreu|katzensitt"
+PET_CUT_RE = r"\bschneide|\bschnitt\b|haarschnitt|\bscher[et]|\btrimm|\bfrisier|\bfell\b|\bstutz|\bkämm|\bbürste"
+PET_FULL_RE = r"ausgebucht|\bvoll(?:e[rsnm]?)?\b|bis auf den letzten|alle plätze|überfüllt|hochsaison"
+PET_FEW_RE = r"\bleer\b|leere plätze|plätze leer|\bflaute|kaum (?:gäste|katzen|buchungen)|nur (?:eine|zwei) katzen?"
+PET_FEED_RE = r"\bfutter|\bfütter|\bnapf|\bnäpfe|\bfressen"
+PET_AMT_RE = r"veterinäramt|\bamt\b|\bbehörde|\berlaubnis|\bgenehmigung|\bformular|\bantrag"
+PET_ROOMS = ("livingroom", "hairsalon", "barbershop", "plain", "office", "petsalon", "catpension", "street", "park", "kitchen")
+
+
+def pet_story(scenes, topic=""):
+    import re as _re
+    all_t = (str(topic or "") + " " + " ".join(str(sc.get("text") or "") for sc in scenes if isinstance(sc, dict))).lower()
+    return [k for k, rx in (("petsalon", PETSALON_RE), ("catpension", CATPENSION_RE)) if _re.search(rx, all_t)]
+
+
+def _pet_story(scenes, topic="", cast=None):
+    import re as _re
+    shops = pet_story(scenes, topic)
+    if not shops:
+        return
+    sc_l = [sc for sc in scenes if isinstance(sc, dict)]
+    people = [str(k) for k, v in (cast or {}).items() if isinstance(v, dict) and not v.get("kind")]
+    for sc in sc_l:
+        for a in sc.get("actors") or []:
+            if isinstance(a, dict) and a.get("id") and not a.get("kind") and not str(a["id"]).startswith("_") and str(a["id"]) not in people:
+                people.append(str(a["id"]))
+    people = [k for k in people if not _re.match(r"hund|katz|kater|tier|pension|salon|fris", k.lower())]   # Rollen-Schlüssel „hundef“, „katzen“ sind keine Namen im Satz
+    named = lambda low: [k for k in people if _re.search(r"(?<![a-zäöüß])" + _re.escape(k.lower()) + r"s?(?![a-zäöüß])", low)]
+    home = {}                                              # Person → ihr Laden: der erste Satz, der sie zusammen mit dem Laden nennt
+    for sc in sc_l:
+        low = str(sc.get("text") or "").lower()
+        hit = [k for k, rx in (("petsalon", PETSALON_RE), ("catpension", CATPENSION_RE)) if _re.search(rx, low)]
+        who = named(low)
+        if len(hit) == 1 and len(who) == 1 and who[0] not in home and hit[0] not in home.values():
+            home[who[0]] = hit[0]
+    if len(shops) == 2 and len(people) == 2 and len(home) == 1:   # Duell: dem anderen gehört der andere Laden
+        other = next(k for k in people if k not in home)
+        home[other] = next(k for k in shops if k not in home.values())
+    owner = {v: k for k, v in home.items()}
+    last, seen = "", {}
+    for n, sc in enumerate(sc_l):
+        g0 = graphics.clean(sc.get("graphic")) if n == 0 and sc.get("_cold_open") else None
+        if g0 and g0.get("type") == "versus" and len(shops) == 2 and all(_re.search(rx, str(sc.get("text") or "").lower()) for rx in (PETSALON_RE, CATPENSION_RE)):
+            sc["shot"] = "graphic"                        # „Hundefriseurin gegen Katzenpension“: das Duell-Bild bleibt der Einstieg – der Vorgriff mischte Salon, Katze und Geldstapel
+            sc.pop("_cold_open", None)
+        if sc.get("shot") in ("graphic", "insert", "mirror") or isinstance(backdrop(sc), dict):
+            continue
+        low = str(sc.get("text") or "").lower()
+        rp = places.resolve(backdrop(sc))
+        acts = [a for a in (sc.get("actors") or []) if isinstance(a, dict)]
+        humans = [a for a in acts if a.get("id") and not a.get("kind") and not str(a["id"]).startswith("_")]
+        who = named(low)
+        hit = [k for k, rx in (("petsalon", PETSALON_RE), ("catpension", CATPENSION_RE)) if _re.search(rx, low)]
+        said = _said_place(low)
+        want = ""
+        if len(who) == 1 and who[0] in home:
+            want = home[who[0]]                           # der Satz handelt von ihr: ihr Laden
+        elif len(hit) == 1 and not who:
+            want = hit[0]
+        elif not who and not hit and len(humans) == 1 and str(humans[0]["id"]) in home:
+            want = home[str(humans[0]["id"])]
+        elif not who and not hit and not humans:           # „Katzen machen rund um die Uhr Arbeit“: das Tier des Satzes bestimmt den Laden (war ein Büro mit drei Katzen)
+            cat_w, dog_w = _re.search(r"\bkatzen?\b|\bkater\b|\bschnurr|\bmiau", low), _re.search(r"\bhunde?n?\b|\bfell\b|\bwelpe|\bbell", low)
+            want = "catpension" if cat_w and not dog_w and "catpension" in shops else "petsalon" if dog_w and not cat_w and "petsalon" in shops else ""
+        both = [a for a in humans if str(a["id"]) in home]
+        if _re.search(PET_AMT_RE, low) and len(who) == 1 and who[0] in home and rp in PET_ROOMS:
+            # „braucht für ihre Pension eine Erlaubnis vom Veterinäramt“: sie steht mit dem Formular im Amt, nicht zwischen den Katzen
+            me = dict(next((h for h in humans if str(h["id"]) == who[0]), {"emotion": "", "emote": "", "say": "", "speaks": True}), id=who[0], action="idle", pos="center", hold="paper")
+            sc.update(place="office", backdrop=None, crowd="", weather="", actors=[me], _no_insert=True,
+                      props=[q for q in (sc.get("props") or []) if _pkey(q) not in ("groomtable", "kratzbaum", "napf", "scissors", "hairdryer", "computer")])
+            continue
+        if (len(who) >= 2 or len({home[str(a["id"])] for a in both}) == 2 or (len(hit) == 2 and not who)) and rp in PET_ROOMS and len(home) == 2:
+            # beide zusammen im Vergleich („bei beiden“, „Hundesalon gegen Katzenpension“): neutraler Ort, beide nebeneinander, kein Trimmtisch
+            pair = []
+            for k, x in zip(sorted(home, key=lambda k_: home[k_] != "petsalon"), (300, 780)):
+                a = next((dict(h) for h in humans if str(h["id"]) == k), {"id": k, "action": "idle", "emotion": MOOD_EMOTION.get(str(sc.get("mood") or ""), ""), "emote": "", "say": "", "speaks": False})
+                a.pop("to", None)
+                a.update(pos=x, facing="right" if x < 540 else "left", hold="scissors" if home[k] == "petsalon" and n == 0 else "",
+                         action="idle" if str(a.get("action") or "") in ("walk", "run", "sit", "sleep", "lie") else a.get("action"))
+                pair.append(a)
+            sc.update(place="plain", backdrop=None, crowd="", weather="", actors=pair,
+                      props=[q for q in (sc.get("props") or []) if _pkey(q) == "money"][:1])
+            continue
+        if (said and places.resolve(said) not in PET_ROOMS) or rp not in PET_ROOMS or not want:
+            continue
+        if rp in ("street", "park") and (said and places.resolve(said) == rp or _re.search(r"draußen|vor (?:dem|der|ihrem|ihrer|seinem|seiner) (?:laden|salon|pension|tür|haus)|spazier|gassi", low)):
+            continue
+        last = want
+        sc["place"], sc["backdrop"] = want, None
+        sc["crowd"], sc["weather"] = "", ""
+        if str(sc.get("time") or "") == "night" and not _re.search(r"nacht|abend|mitternacht", low):
+            sc["time"] = "day"
+        boss = owner.get(want)
+        keep = [a for a in humans if not boss or str(a["id"]) == boss][:1]
+        if not keep and boss:
+            keep = [{"id": boss, "action": "talk", "emotion": MOOD_EMOTION.get(str(sc.get("mood") or ""), ""), "emote": "", "say": "", "hold": "", "speaks": True}]
+        props = [q for q in (sc.get("props") or []) if _pkey(q) not in ("table", "sofa", "tv", "computer", "shelf", "fridge", "car", "tree", "house", "box", "trash", "chair",
+                                                                           "door", "bike", "scissors", "hairdryer", "clippers", "razor", "groomtable", "kratzbaum", "napf", "money", "catguests")]
+        close = sc.get("shot") == "close"
+        if sc.get("shot") == "event":
+            sc["shot"] = ""                               # die Totale machte Friseurin und Katzen winzig
+        seen[want] = seen.get(want, 0) + 1
+        flip = seen[want] % 2 == 0                        # jede zweite Einstellung gespiegelt: Friseurin rechts vom Tisch – nicht viermal dasselbe Bild
+        if want == "petsalon":
+            for a in keep:
+                a["pos"], a["facing"] = (830, "left") if flip else (250, "right")
+                a.pop("to", None)
+                if str(a.get("action") or "") in ("walk", "run", "sit", "sleep", "lie", "jump", "dance", "think", "shiver", "pant"):
+                    a["action"] = "talk" if a.get("speaks") else "idle"
+                if str(a.get("action") or "") not in ("wave", "cheer"):
+                    a["hold"] = "hairdryer" if (_re.search(r"\bföhn", low) and not _re.search(r"\bschneide|\bscher[et]", low)) or (seen[want] % 3 == 0 and not _re.search(PET_CUT_RE, low)) else "scissors"   # jede dritte Einstellung föhnt sie
+            sc["actors"] = keep
+            sc["props"] = props + ([] if close else [{"type": "groomtable", "pos": 470 if flip else 610}])
+            sc["_no_insert"] = True
+        else:
+            full, few = _re.search(PET_FULL_RE, low) and not denied(PET_FULL_RE, low), _re.search(PET_FEW_RE, low)
+            if full or few:
+                close = False
+                sc["shot"] = ""                           # „ausgebucht“ / „Plätze leer“ sieht man nur im ganzen Zimmer, nicht im Gesicht
+            spots = (480,) if few else (400, 520, 640) if full else (430, 600)
+            emo = "sad" if few else "happy"
+            cats = [{"id": f"_tier{j}", "kind": "cat", "hero": False, "pos": x, "action": "sit" if j % 2 else "idle", "emotion": emo if j == 0 else "", "emote": "", "say": "",
+                     "hold": "", "facing": "left" if x > 500 else "right", "speaks": False} for j, x in enumerate(spots)]
+            for a in keep:
+                a["pos"] = 130 if full else 230
+                a["facing"] = "right"
+                a.pop("to", None)
+                if str(a.get("action") or "") in ("walk", "run", "sleep", "lie", "jump", "dance"):
+                    a["action"] = "talk" if a.get("speaks") else "idle"
+                if str(a.get("hold") or "") in ("scissors", "hairdryer", "prop:scissors", "prop:hairdryer"):
+                    a["hold"] = ""
+            sc["actors"] = keep + ([] if close else cats)
+            if full:
+                sc["_cam_flat"] = True                    # das ganze Zimmer voller Katzen – auch die auf den Kletterbrettern
+            else:
+                sc.pop("_cam_flat", None)
+            sc["props"] = props + ([] if close else [{"type": "kratzbaum", "pos": 800}] + ([{"type": "catguests", "pos": 540}] if full else []) + ([{"type": "napf", "pos": 340}] if _re.search(PET_FEED_RE, low) and not full else []))
+            sc["_no_insert"] = True
+
+
 # ------------------------------------------------------------------ Berufe mit eigenem Arbeitsplatz: Pilot im Cockpit, Fahrlehrer im Fahrschulwagen
 # Prüfung 30.11.2026 (Video 257, „Fahrlehrer gegen Pilot – wer verdient mehr?“): Der Pilot stand im Kapuzenpulli in der Raumfahrt-Leitstelle, der
 # Fahrlehrer 88 Sekunden lang neben einem roten Auto; „im Schulungsauto“, „in die Eisen gehen“ (rennende Passanten), „trinkt Kaffee“ (Wasserflasche,
@@ -9761,7 +9909,7 @@ MOOD_HINTS = [
     (r"menschen|leute|bevölkerung|einwohner|millionen|milliarden|gesellschaft", ("", "walk")),
     (r"staunen|beobachten|schauen zu|zuschauer", ("", "watch")),
 ]
-INDOOR = ("cockpit", "bedroom", "livingroom", "diningroom", "kitchen", "transit", "office", "classroom", "mathroom", "lab", "hospital", "basement", "cave", "underwater", "space", "cinema", "chapel", "tattoostudio", "nailstudio", "barbershop", "hairsalon", "controlroom", "throneroom", "royalmuseum")
+INDOOR = ("petsalon", "catpension", "cockpit", "bedroom", "livingroom", "diningroom", "kitchen", "transit", "office", "classroom", "mathroom", "lab", "hospital", "basement", "cave", "underwater", "space", "cinema", "chapel", "tattoostudio", "nailstudio", "barbershop", "hairsalon", "controlroom", "throneroom", "royalmuseum")
 MAPS = ("germany", "worldmap")
 GARAGES = ("garage",)                                           # in der Werkstatt stehen Autos (drinnen sonst nie)
 GARAGE_VEHICLES = ("car", "police", "ambulance", "truck", "bike")
@@ -10513,6 +10661,9 @@ def render_scene(scene: dict, cast: dict, dur: float, out: Path, words=(), t0=0.
                 cam["punch"] = None
             elif extras.PROP_ALIASES.get(k_b, k_b) in extras.PARKED_CARS:
                 xs += [x_b - 110, x_b + 170]
+                cam["punch"] = None
+            elif extras.PROP_ALIASES.get(k_b, k_b) in ("groomtable", "kratzbaum"):
+                xs += [x_b - 250, x_b + 250]                            # Trimmtisch mit Hund, Kratzbaum mit Katze (stage._pet_story): ganz im Bild, kein Sprung auf den Kopf der Figur
                 cam["punch"] = None
             elif extras.PROP_ALIASES.get(k_b, k_b) in ("foodtruck", "foodtruck_closed"):
                 xs += [210, W - 210]                                    # Foodtruck (stage._stall_story): so breit wie das Bild – nah dran schnitt die Kamera das Fahrerhaus und die Figur am linken Rand ab (Video 304)
