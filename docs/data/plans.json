@@ -1520,37 +1520,32 @@
   "topic": "Du hast kein Zeitproblem, du hast ein Fokusproblem.",
   "trend": null,
   "script": {
-   "title": "Du bist NICHT faul – das ist dein wahres Problem!",
-   "description": "Fokus oder Ausreden?\nWarum du deine Ziele verschiebst und was wirklich hilft.\nBist du heute noch produktiv oder scrollst du nur?",
+   "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
+   "description": "Dein Tag ist nicht zu kurz, er ist zerhackt.\nNach einer Unterbrechung dauert es im Schnitt über zwanzig Minuten, bis man wieder bei der Sache ist.\nDrei Schritte, mit denen du heute noch anfängst.\nWas lenkt dich am meisten ab?",
    "hashtags": [
     "#shorts",
     "#motivation",
-    "#mindset",
     "#fokus",
+    "#mindset",
     "#produktivität",
-    "#erfolg",
-    "#tiktokgermany"
+    "#lernen",
+    "#fyp"
    ],
    "tags": [
     "fokus",
     "motivation deutsch",
-    "keine lust",
-    "faulheit überwinden",
+    "konzentration",
+    "ablenkung",
+    "handy weglegen",
+    "prokrastination",
     "zeitmanagement",
-    "handysucht",
-    "disziplin aufbauen",
-    "lernen motivieren"
+    "lernen motivation"
    ],
    "thumbnail": {
-    "image": "Close-up of a stressed young guy looking at a glowing smartphone screen at night in a dark room, wide exaggerated eyes, high contrast digital glow, dramatic lighting, empty space in top third",
-    "text": "DU BIST NICHT FAUL"
+    "image": "Young person at a desk looking at a glowing smartphone, clock on the wall, flat cartoon, empty space in top third",
+    "text": "KEIN ZEITPROBLEM"
    },
-   "wishes": [
-    "handy",
-    "hantel",
-    "lehrbuch",
-    "türrahmen"
-   ],
+   "wishes": [],
    "toon": true,
    "cast": {
     "du": {
@@ -1564,479 +1559,21 @@
    },
    "scenes": [
     {
-     "see": "Du liegst nachts im Bett und starrst hypnotisiert auf dein glühendes Handy.",
-     "text": "Du bist nicht faul, du hast ein gewaltiges Fokusproblem.",
-     "image": "Young man lying in bed at night, smartphone glowing on his face, eyes wide open.",
+     "see": "Du liegst nachts im Bett und scrollst am Handy.",
+     "text": "Du hast kein Zeitproblem. Du hast ein Fokusproblem.",
+     "image": "",
      "who": [
       "du"
      ],
      "place": "bedroom",
      "backdrop": null,
      "time": "night",
-     "weather": "",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "close",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "abgelenkt"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NICHT FAUL"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein riesiges Versprechen wird aufgebaut, während du vor vielen Aufgaben stehst.",
-     "text": "Und ein einziger kleiner Unterschied entscheidet ab heute über deinen gesamten Erfolg.",
-     "image": "Young man standing in front of a mountain of tasks, looking directly at camera.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Zukunft"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sitzt am Schreibtisch, starrst aufs Handy und scrollst gedankenlos.",
-     "text": "Du willst lernen, aber dein Handy zieht dich wieder magisch an.",
-     "image": "Young man sitting at desk with books open, scrolling mindlessly on smartphone.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "phone",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Handy"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ALLTAGS-FALLE"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Uhr zeigt drei Uhr nachts im dunklen Schlafzimmer.",
-     "text": "Plötzlich ist es drei Uhr nachts und du hast wieder nichts geschafft.",
-     "image": "Digital glowing clock in dark bedroom showing three AM.",
-     "who": [],
-     "place": "bedroom",
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [
-      "clock"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "graphic",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "drei Uhr nachts"
-     ],
-     "graphic": {
-      "type": "timer",
-      "value": "03:00:00",
-      "kicker": "ZEIT VERSTRICHEN"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst ratlos im Zimmer und redest dir deine Ausreden ein.",
-     "text": "Du redest dir ein, dass du erst morgen richtig durchstarten kannst.",
-     "image": "Young man shrugging shoulders with guilty look in his bedroom.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "backdrop": null,
-     "time": "day",
      "weather": "",
      "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "morgen"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "AUSREDE",
-      "color": "red"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst vor einer verschlossenen Tür und zögerst aus Angst.",
-     "text": "Aber die echte Ursache ist deine Angst vor dem ersten Schritt.",
-     "image": "Young man standing in front of a giant heavy wooden door, looking hesitant.",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Angst"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Vergleich der Zeiteinteilung von Fokus zu Ablenkung.",
-     "text": "Du hast kein Zeitproblem, du hast schlichtweg ein massives Fokusproblem.",
-     "image": "Graphic comparison bar showing time versus focus.",
-     "who": [],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "graphic",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Fokusproblem"
-     ],
-     "graphic": {
-      "type": "compare",
-      "left": "ZEIT",
-      "right": "FOKUS",
-      "value": "24 Std",
-      "sub": "0 %"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst an der Ampel im Sturm, das Licht schaltet auf Grün.",
-     "text": "Du wartest ständig auf den perfekten Moment zum Loslegen.",
-     "image": "Young man standing under streetlamp waiting for traffic light to change.",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "backdrop": null,
-     "time": "night",
-     "weather": "rain",
-     "props": [
-      "trafficlight",
-      "streetlamp"
-     ],
      "actors": [
       {
        "id": "du",
        "action": "idle",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "perfekten Moment"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Finte: Du denkst, erfolgreiche Leute haben mehr Motivation. Falsch.",
-     "text": "Du denkst, andere haben mehr Disziplin. Falsch, sie haben Systeme.",
-     "image": "Young man pointing finger up in energetic realization.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Systeme"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "FINTE: FALSCH"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein riesiger Scheinwerfer richtet seinen Strahl direkt durch die Dunkelheit.",
-     "text": "Ein Scheinwerfer bündelt sein Licht und durchdringt jede tiefste Dunkelheit.",
-     "image": "Bright searchlight beam cutting through foggy night dark landscape.",
-     "who": [],
-     "place": "mountain",
-     "backdrop": {
-      "sky": "night",
-      "ground": "rock",
-      "elements": [
-       "mountains"
-      ]
-     },
-     "time": "night",
-     "weather": "",
-     "props": [
-      "searchlight"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "event",
-     "camera": "pan_up",
-     "sfx": "whoosh",
-     "highlight": [
-      "Scheinwerfer"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Streulicht wird mit einer riesigen Sonnenbrille abgeblockt.",
-     "text": "Ohne klare Ausrichtung verpufft deine Energie einfach in alle Richtungen.",
-     "image": "Light rays scattering everywhere in chaotic directions.",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "verpufft"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schiebst energisch deine Schreibtischlampe und das Handy zur Seite.",
-     "text": "Schritt eins: Eliminiere sofort alle störenden Auslöser aus deiner Umgebung.",
-     "image": "Young man forcefully pushing smartphone off his desk.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "phone",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Eliminiere"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "SCHRITT 1",
-      "text": "Reize entfernen"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Handy wird in eine Kiste gelegt und geschlossen.",
-     "text": "Lege dein Smartphone jetzt sofort in einen völlig anderen Raum.",
-     "image": "Young man placing phone inside a closed box on hallway table.",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "box",
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
        "emotion": "",
        "emote": "",
        "pos": "center",
@@ -2045,13 +1582,11 @@
       }
      ],
      "crowd": "",
-     "mood": "calm",
+     "mood": "tense",
      "shot": "wide",
      "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "anderen Raum"
-     ],
+     "highlight": [],
      "overlay": null,
      "who_desc": "",
      "place_desc": "",
@@ -2059,25 +1594,95 @@
      "status": ""
     },
     {
-     "see": "Rehook: Wie startest du ohne Widerstand? Mit winzigen Schritten.",
-     "text": "Bleibt die Frage, wie du ohne Blockade endlich anfängst.",
-     "image": "Young man looking determinedly at a single page of a book.",
+     "see": "Du gehst morgens durch den Park.",
+     "text": "Dein Tag hat vierundzwanzig Stunden, genau wie bei allen anderen.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "bedroom",
+     "place": "park",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "",
+       "emote": "",
+       "pos": "left",
+       "speaks": true,
+       "to": "right"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du sitzt auf dem Sofa und starrst aufs Handy.",
+     "text": "Nur gehört dir deine Aufmerksamkeit fast nie am Stück.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "sad",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du sitzt am Schreibtisch und tippst am Computer.",
+     "text": "Forscher haben Menschen im Büro bei der Arbeit beobachtet.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "office",
      "backdrop": null,
      "time": "day",
      "weather": "",
      "props": [
-      "table"
+      "computer"
      ],
      "actors": [
       {
        "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "?",
+       "action": "sit",
+       "emotion": "",
+       "emote": "",
        "pos": "center",
        "speaks": true
       }
@@ -2087,9 +1692,7 @@
      "shot": "wide",
      "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "endlich anfängst"
-     ],
+     "highlight": [],
      "overlay": null,
      "who_desc": "",
      "place_desc": "",
@@ -2097,31 +1700,104 @@
      "status": ""
     },
     {
-     "see": "Eine Stoppuhr zählt fünf Minuten runter.",
-     "text": "Arbeite exakt fünf Minuten ohne Unterbrechung an deiner wichtigsten Aufgabe.",
-     "image": "Stopwatch counting five minutes on clean desk background.",
-     "who": [],
-     "place": "bedroom",
+     "see": "Du schaust dich im Büro unruhig um.",
+     "text": "Etwa alle drei Minuten wechselten sie die Tätigkeit.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst in der Küche und starrst aufs Handy.",
+     "text": "Und nach einer Unterbrechung waren sie lange raus.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst vor der Wanduhr und siehst besorgt auf die Uhr.",
+     "text": "Im Schnitt dauerte es über dreiundzwanzig Minuten, bis sie wieder an ihrer Aufgabe saßen.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
      "backdrop": null,
      "time": "day",
      "weather": "",
      "props": [
       "clock"
      ],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "fünf Minuten"
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      }
      ],
-     "graphic": {
-      "type": "timer",
-      "value": "05:00",
-      "kicker": "FOKUS-ZEIT"
-     },
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
      "overlay": null,
      "who_desc": "",
      "place_desc": "",
@@ -2129,9 +1805,185 @@
      "status": ""
     },
     {
-     "see": "Du schlägst motiviert das Lehrbuch auf und fängst an zu schreiben.",
-     "text": "Nach fünf Minuten läuft dein Motor von ganz alleine weiter.",
-     "image": "Young man sitting at desk writing concentrated in notebook.",
+     "see": "Du sitzt abends erschöpft auf der Bettkante.",
+     "text": "So fühlt sich ein ganzer Tag an wie keine Zeit.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "sad",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du gehst abends traurig die Straße entlang.",
+     "text": "Dabei war die Zeit da. Sie war nur zerhackt.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "left",
+       "speaks": true,
+       "to": "right"
+      }
+     ],
+     "crowd": "",
+     "mood": "sad",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst im Flur und denkst nach.",
+     "text": "Du bist also nicht faul. Du wirst nur ständig herausgerissen.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du trägst das Handy durch den Flur zu einem Karton.",
+     "text": "Schritt eins: Leg dein Handy in ein anderes Zimmer, bevor du anfängst.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "box"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "",
+       "emote": "",
+       "pos": "left",
+       "speaks": true,
+       "hold": "phone",
+       "to": "right"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du hältst einen Stift in der Hand.",
+     "text": "Schritt zwei: Nimm einen Stift und schreib eine einzige Aufgabe auf. Nicht zehn, nur eine.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "stift"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du hältst einen Wecker in der Hand.",
+     "text": "Schritt drei: Stell dir einen Wecker auf fünf Minuten und fang einfach an.",
+     "image": "",
      "who": [
       "du"
      ],
@@ -2139,9 +1991,42 @@
      "backdrop": null,
      "time": "day",
      "weather": "",
-     "props": [
-      "table"
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "pos": 430,
+       "speaks": true,
+       "hold": "wecker"
+      }
      ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du sitzt am Schreibtisch und tippst konzentriert am Laptop.",
+     "text": "Fünf Minuten schaffst du immer.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
      "actors": [
       {
        "id": "du",
@@ -2157,9 +2042,7 @@
      "shot": "wide",
      "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "alleine weiter"
-     ],
+     "highlight": [],
      "overlay": null,
      "who_desc": "",
      "place_desc": "",
@@ -2167,73 +2050,21 @@
      "status": ""
     },
     {
-     "see": "Du läufst zügig eine Treppe auf den Berg hoch.",
-     "text": "Nicht morgen. Nicht nächste Woche. Nicht erst irgendwann. Jetzt.",
-     "image": "Young man running up steps towards a mountain top outdoor.",
+     "see": "Du sitzt am Schreibtisch und arbeitest am Computer.",
+     "text": "Und wer einmal angefangen hat, bleibt meistens dran.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "mountain",
-     "backdrop": {
-      "sky": "day",
-      "ground": "rock",
-      "elements": [
-       "mountains"
-      ]
-     },
+     "place": "office",
+     "backdrop": null,
      "time": "day",
      "weather": "",
      "props": [],
      "actors": [
       {
        "id": "du",
-       "action": "run",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "offleft",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "pan_right",
-     "sfx": "whoosh",
-     "highlight": [
-      "Jetzt"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "JETZT."
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du erreichst den Gipfel und reißt die Arme siegreich hoch.",
-     "text": "Fokus ist eine Entscheidung, die du in diesem Moment triffst.",
-     "image": "Young man standing on summit of mountain with raised arms sunset.",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "backdrop": {
-      "sky": "sunset",
-      "ground": "rock",
-      "elements": [
-       "mountains"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
+       "action": "sit",
        "emotion": "happy",
        "emote": "",
        "pos": "center",
@@ -2243,29 +2074,23 @@
      "crowd": "",
      "mood": "happy",
      "shot": "wide",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "Entscheidung"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "MERKSATZ",
-      "text": "Speicher das für harte Tage."
-     },
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
      "who_desc": "",
      "place_desc": "",
      "hud": "",
      "status": ""
     },
     {
-     "see": "Du schaust ernst und direkt in die Kamera, um die Schleife zu schließen.",
-     "text": "Speicher dir das für die harten Tage, denn genau dann vergisst du:",
-     "image": "Young man looking direct into camera with a powerful smile in his room.",
+     "see": "Du rennst durch den Park.",
+     "text": "Mach danach eine echte Pause: Geh raus und lauf eine Runde.",
+     "image": "",
      "who": [
       "du"
      ],
-     "place": "bedroom",
+     "place": "park",
      "backdrop": null,
      "time": "day",
      "weather": "",
@@ -2273,9 +2098,77 @@
      "actors": [
       {
        "id": "du",
-       "action": "talk",
+       "action": "run",
        "emotion": "happy",
-       "emote": "!",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst auf dem Berg und jubelst.",
+     "text": "Fokus ist kein Talent. Fokus ist eine Entscheidung.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "mountain",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cheer",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst entschlossen im Park.",
+     "text": "Du brauchst nicht mehr Zeit.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "park",
+     "backdrop": null,
+     "time": "sunset",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
        "pos": "center",
        "speaks": true
       }
@@ -2283,11 +2176,78 @@
      "crowd": "",
      "mood": "calm",
      "shot": "close",
-     "camera": "zoom_in",
+     "camera": "still",
      "sfx": "none",
-     "highlight": [
-      "vergisst du"
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du sitzt ruhig auf dem Sofa.",
+     "text": "Du brauchst fünf Minuten, in denen dich nichts stört.",
+     "image": "",
+     "who": [
+      "du"
      ],
+     "place": "livingroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du gehst entschlossen durch den Flur.",
+     "text": "Also leg das Handy weg und fang jetzt an.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true,
+       "to": "right"
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
      "overlay": null,
      "who_desc": "",
      "place_desc": "",
@@ -2298,10 +2258,10 @@
    "hud": "",
    "countdown": null
   },
-  "provider": "gemini",
+  "provider": "Prüfung",
   "remake": false,
   "needs": [],
-  "title": "Du bist NICHT faul – das ist dein wahres Problem!",
+  "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
   "created": 1796829910.4545217
  },
  "2026-12-10 13:00": {

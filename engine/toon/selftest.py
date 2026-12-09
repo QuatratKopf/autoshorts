@@ -5030,6 +5030,26 @@ def main():
         assert str(T[2]["actors"][0].get("hold") or "") == "", ("„gute Nachricht“ ist kein Handy", T[2]["actors"][0].get("hold"))
         assert frame(T[0]).getbbox() and frame(T[1]).getbbox()
     check("Prüfung 7.12. (315): Sitzen im Schlafzimmer auf der Bettkante statt auf einem Hocker; „gute Nachricht“ gibt kein Handy in die Hand", _pruef315)
+    def _pruef329():                                             # Prüfung 9.12.2026, Videos 329 → 330 „Fokusproblem“: Arbeiten am Schreibtisch = Arbeitstisch mit Laptop vor der Figur; Jubel bleibt in der Totalen
+        from ..state import load
+        from . import library
+        library.load_all(load("shapes.json", {}))
+        A = lambda act="idle", **kw: {"id": "du", "action": act, "emotion": "", "pos": "center", **kw}      # noqa: E731
+        T = [{"text": "Fünf Minuten schaffst du immer.", "see": "Du sitzt am Schreibtisch und tippst konzentriert am Computer.", "place": "office", "props": ["computer"], "actors": [A("sit")], "shot": "close"},
+             {"text": "Und wer einmal angefangen hat, bleibt meistens dran.", "see": "Du sitzt am Schreibtisch und arbeitest am Laptop.", "place": "bedroom", "actors": [A("sit")], "shot": "wide"},
+             {"text": "Nur gehört dir deine Aufmerksamkeit fast nie am Stück.", "see": "Du sitzt am Schreibtisch und starrst aufs Handy.", "place": "office", "actors": [A("sit", hold="phone")], "shot": "wide"},
+             {"text": "Fokus ist kein Talent. Fokus ist eine Entscheidung.", "see": "Du stehst auf dem Berg und jubelst.", "place": "mountain", "actors": [A("cheer")], "shot": "wide"}]
+        stage.direct(T, [(i * 4.0, i * 4.0 + 4.0) for i in range(len(T))], "Du hast kein Zeitproblem Du hast kein Zeitproblem – du hast ein Fokusproblem", "motivation", "", {"du": {"shirt": "blau", "gender": "w"}})
+        for sc in T[:2]:
+            keys = [stage._pkey(q) for q in sc.get("props") or []]
+            me = sc["actors"][0]
+            assert keys == ["workdesk"] and me.get("action") == "sit" and me.get("pos") == stage.WORKDESK_SEAT[sc["place"]], ("Arbeitstisch vor der Figur", keys, me)
+            assert sc["props"][0]["pos"] == me["pos"] + stage.WORKDESK_DX and sc.get("shot") == "" and sc.get("_no_cut"), sc
+            assert frame(sc).getbbox()
+        assert "workdesk" not in [stage._pkey(q) for q in T[2].get("props") or []] and T[2]["actors"][0].get("hold") == "phone", ("mit dem Handy in der Hand tippt niemand", T[2])
+        assert T[3].get("_no_cut") and T[3].get("_no_punch"), ("Jubel bleibt in der Totalen", T[3])
+        assert "workdesk" in extras.PROPS and extras.PROP_ALIASES.get("arbeitstisch") == "workdesk"
+    check("Prüfung 9.12. (329): Arbeiten am Schreibtisch zeigt Arbeitstisch mit Laptop vor der sitzenden Figur; Jubel ohne Kamerasprung", _pruef329)
     print(f"{count[0]} Prüfungen, {len(errors)} Fehler")
     import collections
     for line, n in collections.Counter(e.strip().splitlines()[-1] + "  @ " + e.strip().splitlines()[-3].strip()[:90] for e in errors).most_common(30):

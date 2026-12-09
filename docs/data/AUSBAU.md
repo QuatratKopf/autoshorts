@@ -1869,3 +1869,21 @@ war ein Fahrrad, der Schluss ein Park voller Passanten. Zahlen erfunden: 40 Euro
   (`overlays.card` schnitt nach zwei Zeilen ab) – jetzt wird erst die Schrift kleiner (bis 60), dann erst gekürzt. Die Jahreszahl 1997 lief von null hoch
   („1076“ im Bild) – `graphics._count` lässt eine reine Jahreszahl (1000–2099, ohne Einheit) nur die letzten 30 Jahre hochlaufen.
 - Video 328 (2. Neubau, veröffentlicht): dasselbe Drehbuch über `plan:2026-12-09 18:00`; jede Szene zeigt ihren Satz, Karte vollständig, 76,5 s, Ton −16,2 LUFS.
+
+## Prüfung 9.12.2026, 21-Uhr-Termin (Videos 329 → 330 „Du hast kein Zeitproblem – du hast ein Fokusproblem“, Kategorie `motivation`)
+- Verworfen (329 „Du bist NICHT faul – das ist dein wahres Problem!“, Drehbuch der Text-KI): neun von neunzehn Szenen zeigten dieselbe stehende Figur (Büro, Schlafzimmer, Straße);
+  zu „Arbeite exakt fünf Minuten … an deiner wichtigsten Aufgabe“ stand sie lächelnd neben einer Wanduhr, zu „verpufft deine Energie“ lächelte sie auf der Einkaufsstraße, der
+  „Scheinwerfer“ war ein kaum sichtbarer Lichtkegel in einer dunklen Berglandschaft. Text: leere Sätze („ein einziger kleiner Unterschied entscheidet ab heute über deinen gesamten
+  Erfolg“), der Kernsatz zweimal, der Schluss brach mitten im Satz ab („… denn genau dann vergisst du:“).
+- Neues Drehbuch als Plan (190 Wörter, 20 Szenen, nur Belegtes): Beobachtungsstudie an Büroarbeitern (Gloria Mark, UC Irvine) – im Schnitt rund drei Minuten je Tätigkeit, eine
+  unterbrochene Aufgabe wurde im Schnitt nach 23 Minuten 15 Sekunden wieder aufgenommen. Der „Brain-Drain“-Befund (Handy im Nebenraum = bessere Leistung, 2017) steht NICHT im Text:
+  eine Wiederholungsstudie fand den Effekt nicht. Drei Schritte: Handy ins andere Zimmer, eine Aufgabe aufschreiben, Wecker auf fünf Minuten.
+- `extras.p_workdesk` (Requisite `workdesk`, Alias „arbeitstisch“): kleiner Arbeitstisch von der Seite mit aufgeklapptem Laptop und Tasse.
+- `stage._speech_see`: Sitzt die Figur laut Bildplan-Satz am Schreibtisch und tippt/arbeitet/lernt am Computer oder Laptop (`SPEECH_DESK_RE`), steht im Büro und im Schlafzimmer der
+  Arbeitstisch vor ihr (`WORKDESK_SEAT`, `WORKDESK_DX`), sie sieht nach rechts auf den Bildschirm, kein Kamerasprung (Tisch bliebe sonst draußen). Nicht mit Handy in der Hand, nicht nachts.
+  Vorher saß sie auf einem Hocker mitten im Büro, den Rücken zum Schreibtisch (offen seit Video 293).
+- `stage._speech_final`: Jubel und Sprung (`cheer`, `jump`) bleiben in Motivationsreden in der Totalen (`_no_cut`, `_no_punch`) – in der Halbnahen lag das große Wort auf Fäusten und Haaren (offen seit Video 316).
+- Selbsttest: `_pruef329`.
+- Beim Schreiben gemerkt: Stift und Wecker kommen nur über `hold` („stift“, „wecker“) sicher in die Hand – als Requisite verschwand der Stift. „Menschen im Büro“ im Satz holt Kollegen ins Bild.
+  Eine gehaltene Sache am ausgestreckten Arm ragt in der Halbnahen über den Bildrand: Figur mit `pos` 430 nach links rücken.
+- Offen: Im Wohnzimmer gibt es keinen Arbeitsplatz (Sofa sieht nach links); die Figur sieht beim Tippen zum Zuschauer, nicht auf den Bildschirm; „Scheinwerfer“ als Sinnbild zeigt nur einen Lichtkegel.

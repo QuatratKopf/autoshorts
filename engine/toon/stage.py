@@ -846,6 +846,7 @@ def _open_sky_x(sky, x, cy, max_up=0, half=170):
 
 BED_SEAT = (330, 620)                                 # Bettkante im Schlafzimmer (places.bedroom: Bett von x = 40 bis BED_END) – wer dort sitzt, braucht keinen Hocker (Prüfung 7.12.2026, Video 315)
 SOFA_SEAT = (610, 980)                                # Sitzfläche des Sofas im Wohnzimmer (places.livingroom: Sofa von x = 540 bis 1040)
+WORKDESK_SEAT, WORKDESK_DX = {"office": 430, "bedroom": 420}, 238   # Sitzplatz am Arbeitstisch mit Laptop (extras.p_workdesk) und Abstand Figur → Tischmitte (Prüfung 9.12.2026, Video 329)
 
 
 def _frame(bg, place, night, scale, actors, props, weather, t, dur, words, t0, in_bed, shot="", big=1.0, fx=None):
@@ -4542,6 +4543,15 @@ def _speech_see(scenes, style="", main_id="du"):
             if str(me.get("emotion") or "") == "shocked":
                 me["emotion"] = "worried" if str(sc.get("mood") or "") in ("tense", "sad") else ""
             act = "sit"
+        if act == "sit" and pl in ("office", "bedroom") and len(acts) == 1 and not phone and not str(me.get("hold") or "") and shot in ("", "wide", "close") \
+                and re.search(SPEECH_DESK_RE, see) and str(sc.get("time") or "") != "night":
+            # Prüfung 9.12.2026 (Videos 329 → 330): „Du sitzt am Schreibtisch und tippst am Computer“ saß auf einem Hocker mitten im Büro, den Rücken zum
+            # Schreibtisch – jetzt steht ein Arbeitstisch mit Laptop vor der Figur, sie sieht auf den Bildschirm, die Hand liegt auf der Tastatur.
+            x_w = WORKDESK_SEAT[pl]
+            me.update(pos=x_w, facing="right", emote="none")
+            me.pop("to", None)
+            sc["props"] = [q for q in (sc.get("props") or []) if _pkey(q) not in ("computer", "table", "laptop", "workdesk", "lib_stift", "clock")] + [{"type": "workdesk", "pos": x_w + WORKDESK_DX}]
+            sc["_no_insert"], sc["shot"], sc["_no_cut"], sc["_no_punch"] = True, "", True, True     # Tisch und Laptop bleiben im Bild
         if phone and act in ("", "idle", "talk", "sit", "shocked", "think", "look_around"):
             if act == "shocked":                           # „starrst abgelenkt auf dein Handy“: kein erschrockener Sprung mit dem Handy am ausgestreckten Arm
                 me.update(action="idle", emotion="" if str(me.get("emotion") or "") == "shocked" else me.get("emotion") or "")
@@ -4606,6 +4616,8 @@ def _speech_final(scenes, style="", main_id="du"):
             br_b[0].update(pos=790, _ksz=0.8, hero=False)
             br_b[0].pop("to", None)
             sc["_no_cut"] = True
+        if len(hum_b) == 1 and not br_b and str(hum_b[0].get("action") or "").lower() in ("cheer", "jump") and str(sc.get("shot") or "") in ("", "wide"):
+            sc["_no_cut"] = sc["_no_punch"] = True        # Jubel und Sprung bleiben in der Totalen: näher dran lag das große Wort auf Fäusten, Stirn und Haaren (Videos 316, 329)
         if str(sc.get("shot") or "") == "mirror":
             sc["_mirror_low"] = True                      # das große Wort steht über dem Kopf, nicht auf Stirn und Haaren
             if str(sc.get("mirror") or "") in ("", "normal", "stare") and str(sc.get("time") or "") == "day":

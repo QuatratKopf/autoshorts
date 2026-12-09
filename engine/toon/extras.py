@@ -7197,3 +7197,29 @@ PROPS.update({"arcade": p_arcade})
 SIZES["arcade"] = (2.5, 1250)
 PROP_ALIASES.update({"spielautomat": "arcade", "spielautomaten": "arcade", "arcade-automat": "arcade", "arcadeautomat": "arcade", "videospielautomat": "arcade",
                      "arcade machine": "arcade", "arcade cabinet": "arcade", "spielhalle": "arcade"})
+
+
+# ------------------------------------------------------------------ Prüfung 9.12.2026 (Videos 329 → 330, Motivation „Fokusproblem“): Arbeitstisch mit Laptop
+def p_workdesk(d, x, t, s=1.0):
+    """Kleiner Arbeitstisch von der Seite mit aufgeklapptem Laptop, Zettel und Tasse – steht VOR der sitzenden Figur (sie sitzt links davon und sieht
+    nach rechts auf den Bildschirm). Vorher saß die Figur bei „arbeitest am Computer“ auf einem Hocker mitten im Büro, den Rücken zum Schreibtisch."""
+    top = GROUND - 215
+    _r(d, (x - 170, top, x + 170, top + 28), (176, 118, 76), 6)                                                # Tischplatte
+    for lx in (-150, 128):
+        _r(d, (x + lx, top + 28, x + lx + 22, GROUND), (130, 86, 54), 4, 5)
+    _r(d, (x - 150, top + 60, x + 150, top + 76), (150, 100, 66), 4, 4)                                        # Querstrebe
+    d.polygon([(x - 120, top - 6), (x + 10, top - 6), (x + 22, top), (x - 132, top)], fill=(196, 200, 210), outline=INK)   # Laptop: Tastatur
+    d.line([(x - 132, top), (x - 120, top - 6), (x + 10, top - 6), (x + 22, top)], fill=INK, width=5)
+    d.polygon([(x + 4, top - 8), (x + 64, top - 128), (x + 82, top - 122), (x + 22, top - 2)], fill=(60, 64, 76), outline=INK)   # Deckel, schräg zur Figur geöffnet
+    d.line([(x + 4, top - 8), (x + 64, top - 128), (x + 82, top - 122), (x + 22, top - 2), (x + 4, top - 8)], fill=INK, width=5)
+    d.polygon([(x + 8, top - 16), (x + 60, top - 120), (x + 66, top - 118), (x + 14, top - 14)], fill=(130, 206, 255))      # leuchtender Bildschirm
+    for k_ in range(3):                                                                                       # Tasten tippen
+        on = int(t * 8 + k_) % 3 == 0
+        d.rectangle((x - 104 + k_ * 34, top - 5, x - 84 + k_ * 34, top - 2), fill=(250, 250, 255) if on else (120, 124, 136))
+    _r(d, (x + 96, top - 44, x + 136, top), (236, 110, 90), 8, 5)                                               # Tasse
+    d.arc((x + 128, top - 36, x + 154, top - 10), -90, 90, fill=INK, width=5)
+
+
+PROPS.update({"workdesk": p_workdesk})
+SIZES["workdesk"] = (1.35, 1258)
+PROP_ALIASES.update({"arbeitstisch": "workdesk", "laptoptisch": "workdesk", "schreibtisch mit laptop": "workdesk"})

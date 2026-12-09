@@ -137,6 +137,11 @@ Repo: `QuatratKopf/autoshorts`, Branch `main`. Antworten und Berichte auf Deutsc
    „Streifenwagen/rammten“ oder „Schlag/Combo/Gegner“ das Spiel. Jahreszahl-Grafiken bleiben nur, wenn der Satz das Jahr spricht. Der Titel darf nicht „Videospiel/Game“
    UND „versteckt/geheim/Welt“ enthalten, sonst hält `game_story` das Video für „Orte in Spielen“. Personennamen von Entwicklern gehören nicht ins Video.
 
+   Motivation mit Schreibtisch (9.12.2026, Videos 329 → 330, „Fokusproblem“): Das Drehbuch der Text-KI ließ die Figur in neun von neunzehn Szenen herumstehen und füllte mit leeren
+   Sätzen – wieder eigenes Drehbuch als Plan (190 Wörter ergaben gut 70 s). Arbeiten am Schreibtisch: `see` „Du sitzt am Schreibtisch und tippst am Laptop/Computer“ + `sit` in
+   `office` oder `bedroom` (tagsüber, ohne Handy) stellt den Arbeitstisch `workdesk` vor die Figur. Stift und Wecker über `hold` geben („stift“, „wecker“). Zahlen aus Studien nur
+   mit Quelle (hier: rund drei Minuten je Tätigkeit, 23 Minuten bis zur Wiederaufnahme – Gloria Mark); umstrittene Befunde (Handy im Nebenraum) weglassen.
+
 ## Musik-Kugel (Kategorie `musik`, kein Drehbuch)
 Statt Szenen gegen Sätze: Bildübersicht über das ganze Video, Anfang und Schluss groß ansehen. Prüfen: Kugel trifft jede Scheibe und fliegt
 durch keine hindurch; nichts ragt in die Überschrift; kein leeres Bild am Schluss (Video endet kurz nachdem die Kugel weg ist, oben steht die
