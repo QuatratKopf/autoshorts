@@ -1,0 +1,734 @@
+{
+ "title": "Hundefriseur gegen Katzenpension: Wer verdient mehr?",
+ "scenes": [
+  {
+   "text": "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?",
+   "see": "Ein Hundefriseur und eine Katzenpension im direkten Vergleich vor der Stadt",
+   "place": "street",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "versus",
+    "kicker": "DUELL",
+    "left": "HUNDEFRISEUR",
+    "right": "KATZENPENSION",
+    "dark": false
+   }
+  },
+  {
+   "text": "Mia verlangt für jeden Hunde-Haarschnitt stolze fünfzig Euro.",
+   "see": "Mia schneidet im Salon einem Hund die Haare",
+   "place": "hairsalon",
+   "time": "day",
+   "props": [
+    {
+     "type": "money",
+     "pos": 230
+    }
+   ],
+   "actors": [
+    {
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier0",
+     "pos": 200,
+     "hero": false,
+     "speaks": false
+    },
+    {
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier1",
+     "pos": 540,
+     "hero": false,
+     "speaks": false
+    },
+    {
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier2",
+     "pos": 880,
+     "hero": false,
+     "speaks": false
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "PREIS PRO HUND",
+    "value": 50,
+    "unit": "EURO"
+   }
+  },
+  {
+   "text": "Nach Abzügen für teures Spezial-Shampoo und Ladenmiete bleiben etwa dreißig Euro reiner Gewinn pro Hund.",
+   "see": "Mia zählt Geld im Salon nach Abzug der Kosten",
+   "place": "hairsalon",
+   "time": "day",
+   "props": [
+    {
+     "type": "money",
+     "pos": 230
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "speaks": true,
+     "action": "think",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier",
+     "pos": 760,
+     "speaks": false
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "30 EURO GEWINN"
+   }
+  },
+  {
+   "text": "Lisa nimmt für die Katzenbetreuung gemütlich vierzig Euro pro Tag inklusive Futter.",
+   "see": "Lisa füttert Katzen in ihrer gemütlichen Pension",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier0",
+     "pos": 200,
+     "hero": false,
+     "speaks": false
+    },
+    {
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier1",
+     "pos": 540,
+     "hero": false,
+     "speaks": false
+    },
+    {
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier2",
+     "pos": 880,
+     "hero": false,
+     "speaks": false
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "TAGESSATZ",
+    "value": 40,
+    "unit": "EURO"
+   }
+  },
+  {
+   "text": "Lisa arbeitet gut gelaunt und kümmert sich liebevoll um jeden ihrer tierischen Gäste.",
+   "see": "Lisa streichelt gut gelaunt eine Katze",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "lisa",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "heart",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "happy"
+  },
+  {
+   "text": "Vergleichen wir die harten Einnahmen im direkten Duell.",
+   "see": "Eine Duell-Anzeige vergleicht die Einnahmen",
+   "place": "street",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "tense",
+   "crowd": "worried",
+   "graphic": {
+    "type": "round",
+    "kicker": "RUNDE 1",
+    "text": "EINNAHMEN",
+    "dark": false
+   }
+  },
+  {
+   "text": "Fixkosten bei Mia sind überschaubar, aber Hunde brauchen extrem viel körperliche Kraft und Zeit.",
+   "see": "Mia arbeitet angestrengt und stemmt einen großen Hund",
+   "place": "hairsalon",
+   "time": "day",
+   "props": [
+    {
+     "type": "money",
+     "pos": 230
+    }
+   ],
+   "actors": [
+    {
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier0",
+     "pos": 200,
+     "hero": false,
+     "speaks": false
+    },
+    {
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier1",
+     "pos": 540,
+     "hero": false,
+     "speaks": false
+    },
+    {
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier2",
+     "pos": 880,
+     "hero": false,
+     "speaks": false
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Pro Tag schafft Mia maximal vier Hunde, das macht zweihundert Euro Tagesumsatz.",
+   "see": "Mia hat vier Hunde am Tag frisiert",
+   "place": "hairsalon",
+   "time": "day",
+   "props": [
+    {
+     "type": "money",
+     "pos": 230
+    }
+   ],
+   "actors": [
+    {
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier0",
+     "pos": 200,
+     "hero": false,
+     "speaks": false
+    },
+    {
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier1",
+     "pos": 540,
+     "hero": false,
+     "speaks": false
+    },
+    {
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier2",
+     "pos": 880,
+     "hero": false,
+     "speaks": false
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "TAGESUMSATZ",
+    "value": 200,
+    "unit": "EURO"
+   }
+  },
+  {
+   "text": "Im Monat sind das bei zwanzig Arbeitstagen rund viertausend Euro brutto Umsatz.",
+   "see": "Eine Umsatzgrafik zeigt den Monatsumsatz von Mia",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "chart",
+    "kicker": "UMSATZ",
+    "value": "4.000 €",
+    "label": "MONAT",
+    "dark": false
+   }
+  },
+  {
+   "text": "Lisa betreut locker sechs Katzen gleichzeitig am Tag und öffnet die Pension sogar sonntags.",
+   "see": "Lisa versorgt gleichzeitig sechs Katzen in ihrer Pension",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier0",
+     "pos": 200,
+     "hero": false,
+     "speaks": false
+    },
+    {
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier1",
+     "pos": 540,
+     "hero": false,
+     "speaks": false
+    },
+    {
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier2",
+     "pos": 880,
+     "hero": false,
+     "speaks": false
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "KATZEN",
+    "value": 6,
+    "unit": ""
+   }
+  },
+  {
+   "text": "Lisas Monatsumsatz knackt damit mühelos die siebentausend Euro Grenze im Monat.",
+   "see": "Eine Umsatzgrafik knackt die siebentausend Euro Grenze",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "happy",
+   "graphic": {
+    "type": "chart",
+    "kicker": "LISA",
+    "value": "7.000 €",
+    "label": "MONAT",
+    "dark": false
+   }
+  },
+  {
+   "text": "Als kleines Statussymbol parkt Mia nur einen gebrauchten Elektro-Roller vor dem Laden.",
+   "see": "Mia parkt einen alten Elektro-Roller vor ihrem Laden",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "bike"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "speaks": true,
+     "action": "stand",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "hundef",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "ROLLER"
+   }
+  },
+  {
+   "text": "Lisa stellt dagegen stolz einen nagelneuen deutschen Geländewagen direkt vor die Haustür.",
+   "see": "Lisa stellt stolz einen neuen Geländewagen vor die Tür",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "geländewagen"
+    }
+   ],
+   "actors": [
+    {
+     "id": "lisa",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "katzen",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "tag",
+    "text": "SUV"
+   }
+  },
+  {
+   "text": "Aber genau jetzt kommt der absolute Haken an der ganzen vermeintlichen Erfolgsstory.",
+   "see": "Ein Stempel zeigt einen Warnhinweis auf dem Bildschirm",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_thema",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "worried",
+     "pos": "center",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "stamp",
+    "text": "HAKEN",
+    "color": "orange"
+   }
+  },
+  {
+   "text": "Katzen machen rund um die Uhr Arbeit, verlangen Betreuung und verursachen unendliches Chaos.",
+   "see": "Katzen verursachen im Zimmer wildes Chaos",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "box"
+    }
+   ],
+   "actors": [
+    {
+     "id": "_thema0",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "worried",
+     "pos": 230,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    },
+    {
+     "id": "_thema1",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "worried",
+     "pos": 540,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    },
+    {
+     "id": "_thema2",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "worried",
+     "pos": 850,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Lisa hat faktisch null Freizeit und schuftet unglaubliche siebzig Stunden pro harte Arbeitswoche.",
+   "see": "Lisa schuftet erschöpft in der Nacht an ihrem Laptop",
+   "place": "office",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "lisa",
+     "speaks": true,
+     "action": "shiver",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "katzen",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "timer",
+    "kicker": "WOCHENARBEIT",
+    "value": "70:00:00",
+    "dark": false
+   }
+  },
+  {
+   "text": "Mia genießt dagegen ihren pünktlichen Feierabend nach entspannten vierzig Stunden pro Woche.",
+   "see": "Mia schließt entspannt ihren Salon pünktlich zum Feierabend",
+   "place": "hairsalon",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mia",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "hundef",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 40,
+    "unit": "STUNDEN"
+   }
+  },
+  {
+   "text": "Am Ende zählt eben nicht nur das pure Geld auf dem bankkonto.",
+   "see": "Eine Anzeigetafel zeigt den finalen Kontostand",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "score",
+    "kicker": "FAZIT",
+    "value": "1:1",
+    "left": "HUNDEFRISEUR",
+    "right": "KATZENPENSION",
+    "dark": false
+   }
+  },
+  {
+   "text": "Wer weniger schuftet, gewinnt am Ende einfach die echte Freiheit und Lebenszeit.",
+   "see": "Mia genießt glücklich ihre freie Zeit im Park",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "mia",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "heart",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "hundef",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "happy",
+   "crowd": "cheer",
+   "overlay": {
+    "type": "stamp",
+    "text": "GEWINNER",
+    "color": "green"
+   }
+  }
+ ]
+}

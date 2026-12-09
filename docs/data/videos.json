@@ -13135,5 +13135,47 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7717019478541815073?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 324,
+  "category": "vergleich",
+  "topic": "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?",
+  "status": "review",
+  "created": 1796810949.6015968,
+  "title": "Hundefriseur gegen Katzenpension: Wer verdient mehr?",
+  "description": "Hier siehst du Einnahmen, Fixkosten und die echte Arbeitsbelastung von Mia und Lisa.\nZu wem würdest du gehen? Schreib's in die Kommentare.",
+  "hashtags": [
+   "#shorts",
+   "#vergleich",
+   "#business",
+   "#hunde",
+   "#katzen",
+   "#geld",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "hundefriseur",
+   "katzenpension",
+   "wer verdient mehr",
+   "tierbetreuung",
+   "selbstständig",
+   "einnahmen",
+   "geschäftsidee"
+  ],
+  "thumb_text": "WER GEWINNT?",
+  "missing": null,
+  "cover_ms": 91198,
+  "duration": 91.1,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-09 13:00",
+  "review_at": 1796811513.713252
  }
 ]
