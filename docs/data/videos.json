@@ -13369,5 +13369,47 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7717341602787757345?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 329,
+  "category": "motivation",
+  "topic": "Du hast kein Zeitproblem, du hast ein Fokusproblem.",
+  "status": "review",
+  "created": 1796839910.500558,
+  "title": "Du bist NICHT faul – das ist dein wahres Problem!",
+  "description": "Fokus oder Ausreden?\nWarum du deine Ziele verschiebst und was wirklich hilft.\nBist du heute noch produktiv oder scrollst du nur?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#mindset",
+   "#fokus",
+   "#produktivität",
+   "#erfolg",
+   "#tiktokgermany"
+  ],
+  "tags": [
+   "fokus",
+   "motivation deutsch",
+   "keine lust",
+   "faulheit überwinden",
+   "zeitmanagement",
+   "handysucht",
+   "disziplin aufbauen",
+   "lernen motivieren"
+  ],
+  "thumb_text": "DU BIST NICHT FAUL",
+  "missing": null,
+  "cover_ms": 70769,
+  "duration": 70.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "slot": "2026-12-09 21:00",
+  "review_at": 1796840315.0393882
  }
 ]
