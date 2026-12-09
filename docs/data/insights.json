@@ -1,5 +1,5 @@
 {
- "updated": 1796822220.6914287,
+ "updated": 1796824032.7417076,
  "enough": true,
  "counted": 82,
  "total": 84,
@@ -57,13 +57,13 @@
    "avg_views": 1532,
    "avg_likes": 31.8,
    "like_rate": 2.08,
-   "avg_score": 2019
+   "avg_score": 2020
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 6,
-   "avg_views": 1380,
+   "avg_views": 1381,
    "avg_likes": 42.0,
    "like_rate": 3.04,
    "avg_score": 2017
@@ -75,7 +75,7 @@
    "avg_views": 1428,
    "avg_likes": 35.9,
    "like_rate": 2.51,
-   "avg_score": 1996
+   "avg_score": 1997
   },
   {
    "slug": "storys",
@@ -143,7 +143,7 @@
   "countdown",
   "nummer",
   "eines",
-  "jede"
+  "scheibe"
  ],
  "top": [
   {
