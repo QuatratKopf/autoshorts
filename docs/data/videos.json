@@ -13183,7 +13183,7 @@
   "id": 325,
   "category": "vergleich",
   "topic": "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?",
-  "status": "rendered",
+  "status": "published",
   "created": 1796816133.4790492,
   "title": "Hundefriseur gegen Katzenpension: Wer verdient mehr?",
   "description": "Jana frisiert Hunde, Lisa hütet Urlaubskatzen – wer nimmt am Ende mehr ein?\nEine Beispielrechnung mit üblichen Preisen: Preis pro Tier, ein voller Monat und das ganze Jahr.\nWas würdest du lieber machen: Hunde frisieren oder Katzen hüten?",
@@ -13219,6 +13219,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b193f998fab5c503e52cf73",
+  "yt_status": "Zernio: published",
+  "yt_id": "qVEFySO3UWs",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b193f998fab5c503e52cf73",
+  "error": null
  }
 ]
