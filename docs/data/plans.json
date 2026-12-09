@@ -1734,7 +1734,42 @@
      "status": ""
     },
     {
-     "see": "Du stehst in der Küche und starrst aufs Handy.",
+     "see": "Du stehst im Büro und schaust aufs Handy.",
+     "text": "Mal eine Mail, mal ein Anruf, mal ein kurzer Blick aufs Handy.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "close",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst ratlos in der Küche.",
      "text": "Und nach einer Unterbrechung waren sie lange raus.",
      "image": "",
      "who": [
@@ -1748,12 +1783,11 @@
      "actors": [
       {
        "id": "du",
-       "action": "idle",
+       "action": "think",
        "emotion": "worried",
        "emote": "",
        "pos": "center",
-       "speaks": true,
-       "hold": "phone"
+       "speaks": true
       }
      ],
      "crowd": "",
@@ -1908,6 +1942,40 @@
      "status": ""
     },
     {
+     "see": "Du stehst fröhlich im Park.",
+     "text": "Die gute Nachricht: Fokus kannst du dir zurückholen.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "park",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
      "see": "Du trägst das Handy durch den Flur zu einem Karton.",
      "text": "Schritt eins: Leg dein Handy in ein anderes Zimmer, bevor du anfängst.",
      "image": "",
@@ -1998,13 +2066,48 @@
        "action": "talk",
        "emotion": "",
        "emote": "",
-       "pos": 430,
+       "pos": 360,
        "speaks": true,
        "hold": "wecker"
       }
      ],
      "crowd": "",
      "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst im Wohnzimmer und hältst den Wecker.",
+     "text": "Kein Plan für den ganzen Tag. Nur diese fünf Minuten.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": 360,
+       "speaks": true,
+       "hold": "wecker"
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
      "shot": "wide",
      "camera": "still",
      "sfx": "none",
@@ -2205,6 +2308,41 @@
        "emote": "",
        "pos": "center",
        "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du gehst abends zufrieden durch den Park.",
+     "text": "Mach das morgen wieder. Und übermorgen auch.",
+     "image": "",
+     "who": [
+      "du"
+     ],
+     "place": "park",
+     "backdrop": null,
+     "time": "sunset",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true,
+       "to": "right"
       }
      ],
      "crowd": "",
