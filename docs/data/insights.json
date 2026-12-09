@@ -1,5 +1,5 @@
 {
- "updated": 1796784775.6558743,
+ "updated": 1796786585.7986288,
  "enough": true,
  "counted": 80,
  "total": 83,
@@ -12,7 +12,7 @@
    "avg_views": 1956,
    "avg_likes": 41.3,
    "like_rate": 2.11,
-   "avg_score": 2592
+   "avg_score": 2593
   },
   {
    "slug": "liebe",
@@ -36,7 +36,7 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 13,
-   "avg_views": 1702,
+   "avg_views": 1703,
    "avg_likes": 45.8,
    "like_rate": 2.69,
    "avg_score": 2419
@@ -141,8 +141,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "eines",
-  "jede"
+  "klassikers",
+  "eines"
  ],
  "top": [
   {
@@ -159,11 +159,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 2955,
+   "views": 2957,
    "likes": 92,
    "comments": 1,
    "shares": 1,
-   "score": 4405
+   "score": 4407
   },
   {
    "id": 46,
