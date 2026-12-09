@@ -1,5 +1,5 @@
 {
- "updated": 1796810096.1094592,
+ "updated": 1796812492.4745443,
  "enough": true,
  "counted": 81,
  "total": 83,
@@ -38,8 +38,8 @@
    "n": 13,
    "avg_views": 1706,
    "avg_likes": 45.8,
-   "like_rate": 2.69,
-   "avg_score": 2424
+   "like_rate": 2.68,
+   "avg_score": 2423
   },
   {
    "slug": "whatif",
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 5,
-   "avg_views": 1218,
-   "avg_likes": 31.2,
-   "like_rate": 2.56,
-   "avg_score": 1704
+   "avg_views": 1231,
+   "avg_likes": 33.0,
+   "like_rate": 2.68,
+   "avg_score": 1744
   },
   {
    "slug": "musik",
@@ -116,7 +116,7 @@
  ],
  "weights": {
   "fakten": 1.14,
-  "grusel": 0.8,
+  "grusel": 0.82,
   "tiere": 0.94,
   "whatif": 1.08,
   "comedy": 1.22,
@@ -127,11 +127,12 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1956 Aufrufe, 2.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 968 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2164 zu 1567 Punkte).",
-  "Wörter in starken Titeln: vier, gänsehaut."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2167 zu 1567 Punkte).",
+  "Wörter in starken Titeln: vier, dinge, gänsehaut."
  ],
  "words_good": [
   "vier",
+  "dinge",
   "gänsehaut"
  ],
  "words_bad": [
@@ -141,8 +142,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "scheibe",
-  "jede"
+  "klassikers",
+  "scheibe"
  ],
  "top": [
   {
@@ -159,11 +160,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3007,
-   "likes": 93,
+   "views": 3008,
+   "likes": 92,
    "comments": 1,
    "shares": 1,
-   "score": 4472
+   "score": 4458
   },
   {
    "id": 46,
