@@ -1,5 +1,5 @@
 {
- "updated": 1796848382.0591984,
+ "updated": 1796850208.393335,
  "enough": true,
  "counted": 83,
  "total": 86,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
-   "avg_views": 1927,
-   "avg_likes": 43.3,
-   "like_rate": 2.25,
-   "avg_score": 2591
+   "avg_views": 1940,
+   "avg_likes": 44.5,
+   "like_rate": 2.29,
+   "avg_score": 2625
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 13,
-   "avg_views": 1728,
+   "avg_views": 1727,
    "avg_likes": 45.8,
    "like_rate": 2.65,
-   "avg_score": 2446
+   "avg_score": 2444
   },
   {
    "slug": "whatif",
@@ -54,7 +54,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 6,
-   "avg_views": 1532,
+   "avg_views": 1533,
    "avg_likes": 31.8,
    "like_rate": 2.08,
    "avg_score": 2020
@@ -118,16 +118,16 @@
   "fakten": 1.14,
   "grusel": 0.83,
   "tiere": 0.93,
-  "whatif": 1.07,
-  "comedy": 1.21,
-  "vergleich": 0.95,
+  "whatif": 1.06,
+  "comedy": 1.23,
+  "vergleich": 0.94,
   "motivation": 0.94,
   "nachricht": 0.59
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1927 Aufrufe, 2.25 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1940 Aufrufe, 2.29 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 968 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2174 zu 1567 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2178 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, dinge, gänsehaut, jeder."
  ],
  "words_good": [
@@ -143,8 +143,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "eines",
-  "klassikers"
+  "scheibe",
+  "jede"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3289,
-   "likes": 93,
+   "views": 3273,
+   "likes": 92,
    "comments": 1,
    "shares": 1,
-   "score": 4754
+   "score": 4723
   },
   {
    "id": 46,
