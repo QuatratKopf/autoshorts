@@ -1800,3 +1800,14 @@ versprach „teuer“ und „Auto erpresst mich“ (Titelbild) und löste beides
 - Selbsttest: `_fahrer322`.
 - Noch offen: kein zweiter Wagen im Bild (der Fahrer auf der Nachbarspur, die hupende Schlange); das Einparken zeigt den Wagen gerade, nicht schräg; Blick ins Wageninnere
   (Armaturenbrett von innen) gibt es nicht.
+
+## Ausbau 9.12.2026 (vorläufige Zeichnung lupe aus Video 317; Wunsch umspannwerk)
+- Bibliothek von Hand neu gezeichnet statt der vorläufigen Fassung: `lupe` (schräg liegende Lupe: Messing-Fassung mit Schattenseite und Glanz, helles Glas mit
+  Lichtbogen, Messing-Zwinge, dunkler Holzgriff mit Aufhänge-Loch – vorher stand sie mit lila Stiel senkrecht auf dem Griff; auch Lupen, Vergrößerungsglas,
+  Leselupe, Handlupe, Detektivlupe – ohne den englischen Alias „magnifying glass“).
+- Der Wunsch `umspannwerk` ist erledigt: Den Ort `substation` gibt es seit der Prüfung vom 8.12. (Video 320); angesehen und für gut befunden. Neu: `substation` und
+  `airport` stehen jetzt in der Drehbuch-Anleitung (`writer.py`, Liste der Orte draußen) – die Text-KI kannte beide bisher nicht und konnte sie nur über die
+  Text-Hinweise der Regie bekommen.
+- Selbsttest: `_ausbau0912`.
+- Noch offen: keine vorläufigen Zeichnungen, keine offenen Wünsche. Die Redewendung „unter die Lupe nehmen“ zeigt die Lupe ebenfalls; eine Figur, die durch die Lupe
+  schaut (Lupe vor dem Auge, vergrößertes Auge), gibt es nicht.

@@ -4860,6 +4860,23 @@ def main():
         for t_ in ("Ich binde mir die Schuhe.", "Bäume binden Kohlendioxid.", "Binde dir ein Tuch um.", "Wir wollen mehr.", "Er sagte, er wolle das nicht.", "Diese Birne schmeckt süß."):
             assert not hit(t_), ("Tätigkeitswort bzw. Obst, kein Ding", t_, hit(t_))
     check("Ausbau 7.12.: Holzstäbchen, Wollbausch, Papyrus, Binde; Müslischüssel, Schraubenzieher, Glühbirne, Dielenbrett von Hand gezeichnet", _ausbau0712)
+    def _ausbau0912():                                           # Ausbau 9.12.2026: vorläufige Zeichnung lupe (Video 317) von Hand gezeichnet; Wunsch umspannwerk (Ort substation seit der Prüfung vom 8.12.) steht in der Drehbuch-Anleitung
+        import re
+        from .. import main, writer
+        from ..state import load
+        from . import library
+        sh = load("shapes.json", {})
+        library.load_all(sh)
+        assert main.known_thing("lupe") and main.known_thing("umspannwerk") and not sh["lupe"].get("auto"), "Lupe und Umspannwerk gelten als bekannt, die Lupe ist nicht mehr vorläufig"
+        assert 8 <= len(sh["lupe"]["shapes"]) <= library.MAX_SHAPES and "magnifying glass" not in sh["lupe"]["aliases"]
+        key_ = library.LIB["lupe"]["key"]
+        assert frame({"place": "livingroom", "actors": [{"id": "du", "pos": 300}], "props": [{"type": key_}]}).getbbox() and frame({"shot": "insert", "props": [{"type": key_}]}).getbbox()
+        hit = lambda t: [k for pat, k in stage._lib_props() if re.search(pat, t.lower()) and k == key_]      # noqa: E731
+        assert hit("Der Detektiv hält eine Lupe über den Brief.") and hit("Zwei Lupen liegen auf dem Tisch.") and hit("Nimm ein Vergrößerungsglas.") and not hit("Der Akku ist leer.")
+        src_ = __import__("inspect").getsource(writer)
+        assert "substation (Umspannwerk" in src_ and "airport (Flughafen" in src_, "die Text-KI kennt die Orte substation und airport"
+        assert frame({"place": "substation", "actors": [{"id": "du", "pos": 330}]}).getbbox()
+    check("Ausbau 9.12.: Lupe von Hand gezeichnet; Umspannwerk und Flughafen in der Drehbuch-Anleitung", _ausbau0912)
     def _pruef313():                                             # Prüfung 7.12.2026, Video 313 „Perioden-Fakten“ (verworfen: Fakten falsch, Bilder am Thema vorbei)
         import re
         from .. import writer

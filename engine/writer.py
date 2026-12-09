@@ -255,6 +255,8 @@ Fülle deshalb zusätzlich aus und nutze NUR die genannten Werte:
            draußen: headquarters (Büroturm einer großen Firma in der Stadt – für Konzerne, Firmensitze; ohne Logo), street (Häuserzeile mit Läden und Straße), park, forest, beach, desert, snow, mountain, farm, village,
            gasstation, powerplant, graveyard, ruins, camp (Zelte), moon, church, lake, river, fields, landfill (Müllhalde),
            harbor (Hafen: Kai mit Containerbrücken, Containerstapeln und Frachter – für Häfen, Schifffahrt, Handel, Lieferketten)
+           airport (Flughafen: Halle, Kontrollturm, abgestelltes Flugzeug auf dem Vorfeld – für Flughäfen, gestrichene Flüge),
+           substation (Umspannwerk: Transformatoren, Sammelschienen, Zaun, Strommasten – für Stromnetz, Umspannwerke, Trafostationen; "powerplant" ist das Kraftwerk mit Kühltürmen)
            (genau eines dieser Wörter – jede Szene braucht einen Ort aus dieser Liste, auch Ereignis-Einstellungen)
   "backdrop": für Landschaften draußen statt "place" – ein Baukasten, mit dem JEDE Umgebung passend gebaut wird:
            {"sky": "day|night|sunset|storm|red|haze", "ground": "grass|sand|snow|road|rock|soil|dry|water|ice|lava|quay",

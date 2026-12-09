@@ -1221,6 +1221,7 @@
  },
  "umspannwerk": {
   "n": 1,
-  "last": "Internet 24h weg: Das passiert am ersten Tag!"
+  "last": "Internet 24h weg: Das passiert am ersten Tag!",
+  "done": true
  }
 }
