@@ -176,6 +176,8 @@ def _count(value, t, start=0.15, dur=1.1):
     k = 0.0 if t <= start else min(1.0, (t - start) / dur)
     k = 1 - (1 - k) ** 2.4
     cur = target * k
+    if not pre.strip() and not post.strip() and not frac and re.fullmatch(r"(?:1\d|20)\d\d", whole):
+        cur = target - 30 * (1 - k)                      # Jahreszahl: läuft nur die letzten Jahre hoch – „1076“ stand im Bild, während der Sprecher 1997 sagte (Prüfung 9.12.2026, Video 327)
     if frac:
         txt = f"{cur:,.{len(frac) - 1}f}".replace(",", "X").replace(".", ",").replace("X", ".")
     else:

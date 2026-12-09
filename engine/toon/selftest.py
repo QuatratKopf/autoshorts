@@ -1901,6 +1901,13 @@ def main():
         empty = frame({"text": "x", "place": "arcadehall", "time": "day", "actors": [{"id": "held", "action": "point", "pos": 330}], "props": []}, cast, 0.5).convert("RGB")
         diff = sum(1 for a_, b_ in zip(hall.crop((520, 500, 880, 1260)).getdata(), empty.crop((520, 500, 880, 1260)).getdata()) if a_ != b_)
         assert diff > 60000, ("der Spielautomat steht groß im Bild", diff)
+        assert graphics._count("1997", 0.3) in [str(y_) for y_ in range(1967, 1998)] and graphics._count("1997", 2.0) == "1997", ("Jahreszahl läuft nicht von null hoch", graphics._count("1997", 0.3))
+        assert graphics._count("45.000", 0.3) != "45.000" and int(graphics._count("3000", 0.3)) < 2000, "andere Zahlen laufen weiter von null hoch"
+        f_c = overlays.font(92)
+        while f_c.size > 60 and len(overlays._wrap("ZWEI FEHLER, ZWEI WELTERFOLGE", f_c, 820)) > 2:
+            f_c = overlays.font(f_c.size - 4)
+        assert " ".join(overlays._wrap("ZWEI FEHLER, ZWEI WELTERFOLGE", f_c, 820)[:2]) == "ZWEI FEHLER, ZWEI WELTERFOLGE", "lange Karte passt ganz in zwei Zeilen"
+        assert overlays.card("ZWEI FEHLER, ZWEI WELTERFOLGE").size[0] <= 1060, "Karte bleibt im Bild"
 
     def _tier324():                                              # Video 324 „Hundefriseur gegen Katzenpension“: niemand frisierte einen Hund, Pension ohne Betreuerin, vier Personen statt zwei
         A = lambda i, act="talk", **kw: {"id": i, "action": act, "emotion": "", "emote": "", "pos": "left", "speaks": True, **kw}           # noqa: E731

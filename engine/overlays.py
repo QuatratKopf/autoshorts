@@ -59,6 +59,8 @@ def card(text, color=RED):
     d = ImageDraw.Draw(Image.new("L", (1, 1)))
     while f.size > 52 and max(d.textlength(w_, font=f) for w_ in text.upper().split() or [""]) > 820:
         f = font(f.size - 4)                                 # ein einzelnes langes Wort („GEWOHNHEITSSCHOCK“, Video 183) ragte links und rechts aus dem Bild: kleinere Schrift
+    while f.size > 60 and len(_wrap(text.upper(), f, 820)) > 2:
+        f = font(f.size - 4)                                 # drei Zeilen: erst kleinere Schrift, dann erst kürzen – „ZWEI FEHLER, ZWEI“ stand ohne „WELTERFOLGE“ im Bild (Prüfung 9.12.2026, Video 327)
     lines = _wrap(text.upper(), f, 820)[:2]
     w = int(max(d.textlength(l, font=f) for l in lines)) + 90
     h = 112 * len(lines) + 60

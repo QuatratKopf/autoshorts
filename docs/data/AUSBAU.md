@@ -1865,3 +1865,6 @@ war ein Fahrrad, der Schluss ein Park voller Passanten. Zahlen erfunden: 40 Euro
 - Selbsttest: `_bug326`.
 - Noch offen: `facepalm` kennt die Figur nicht (sie steht traurig da); „Geldgeber“ legt einen Geldstapel auf den Tisch; die Kämpfer bewegen sich nur im Takt
   (kein Tritt, kein Sprung); für andere Spiel-Arten (Hüpfspiel-Fehler, Shooter) gibt es weiter nur die Bilder `world`/`far`/`minus`.
+- Video 327 (1. Neubau, verworfen wegen zweier Kleinigkeiten im Bild): Die Schlusskarte „ZWEI FEHLER, ZWEI WELTERFOLGE“ stand als „ZWEI FEHLER, ZWEI“ im Bild
+  (`overlays.card` schnitt nach zwei Zeilen ab) – jetzt wird erst die Schrift kleiner (bis 60), dann erst gekürzt. Die Jahreszahl 1997 lief von null hoch
+  („1076“ im Bild) – `graphics._count` lässt eine reine Jahreszahl (1000–2099, ohne Einheit) nur die letzten 30 Jahre hochlaufen.
