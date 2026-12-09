@@ -1,0 +1,394 @@
+{
+ "title": "GTA und Street Fighter II: Zwei Fehler, die Kult wurden",
+ "scenes": [
+  {
+   "text": "Zwei der berühmtesten Ideen in Videospielen waren eigentlich Programmierfehler.",
+   "see": "Zwei der berühmtesten Ideen in Videospielen waren eigentlich Programmierfehler.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "game",
+    "label": "2",
+    "sub": "chase",
+    "dark": false
+   }
+  },
+  {
+   "text": "Der erste Fehler machte aus einem öden Rennspiel Grand Theft Auto.",
+   "see": "Der erste Fehler machte aus einem öden Rennspiel Grand Theft Auto.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "game",
+    "sub": "chase",
+    "label": "0"
+   }
+  },
+  {
+   "text": "Neunzehnhundertfünfundneunzig plante das Studio DMA Design in Schottland ein Spiel namens Race and Chase.",
+   "see": "Neunzehnhundertfünfundneunzig plante das Studio DMA Design in Schottland ein Spiel namens Race and Chase.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dev",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "SCHOTTLAND 1995"
+   }
+  },
+  {
+   "text": "Doch es stürzte ständig ab, die Autos fuhren sich furchtbar, und der Geldgeber wollte das Spiel streichen.",
+   "see": "Doch es stürzte ständig ab, die Autos fuhren sich furchtbar, und der Geldgeber wollte das Spiel streichen.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dev",
+     "speaks": true,
+     "action": "facepalm",
+     "emotion": "sad",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Dann ließ ein Fehler die Streifenwagen plötzlich durchdrehen.",
+   "see": "Dann ließ ein Fehler die Streifenwagen plötzlich durchdrehen.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "game",
+    "label": "1",
+    "sub": "chase",
+    "dark": false
+   }
+  },
+  {
+   "text": "Sie wollten mitten durch das Auto des Spielers fahren und rammten es von der Straße.",
+   "see": "Sie wollten mitten durch das Auto des Spielers fahren und rammten es von der Straße.",
+   "place": "street",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "game",
+    "sub": "chase",
+    "label": "2"
+   }
+  },
+  {
+   "text": "Das Team fand genau das großartig, und der Fehler durfte bleiben.",
+   "see": "Das Team fand genau das großartig, und der Fehler durfte bleiben.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dev",
+     "speaks": true,
+     "action": "cheer",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "card",
+    "text": "DER FEHLER BLEIBT"
+   }
+  },
+  {
+   "text": "Neunzehnhundertsiebenundneunzig erschien daraus Grand Theft Auto.",
+   "see": "Neunzehnhundertsiebenundneunzig erschien daraus Grand Theft Auto.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "number",
+    "kicker": "ERSCHIENEN",
+    "value": "1997",
+    "label": "GRAND THEFT AUTO",
+    "dark": false
+   }
+  },
+  {
+   "text": "Der zweite Fehler steckt in Street Fighter zwei von Capcom, seit neunzehnhunderteinundneunzig in den Spielhallen.",
+   "see": "Der zweite Fehler steckt in Street Fighter zwei von Capcom, seit neunzehnhunderteinundneunzig in den Spielhallen.",
+   "place": "arcadehall",
+   "time": "day",
+   "props": [
+    {
+     "type": "arcade",
+     "pos": 700
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 330,
+     "to": 330
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "SPIELHALLE 1991"
+   }
+  },
+  {
+   "text": "Die Entwickler wollten nur, dass schwierige Spezialangriffe leichter gelingen.",
+   "see": "Die Entwickler wollten nur, dass schwierige Spezialangriffe leichter gelingen.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dev",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Deshalb nahm das Spiel es mit dem Zeitpunkt der Eingabe nicht so genau.",
+   "see": "Deshalb nahm das Spiel es mit dem Zeitpunkt der Eingabe nicht so genau.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "game",
+    "kicker": "EINGABE",
+    "label": "0",
+    "sub": "fight",
+    "dark": false
+   }
+  },
+  {
+   "text": "Die Nebenwirkung: Am Spielautomaten ließ sich ein normaler Schlag abbrechen und sofort mit einem Spezialangriff verbinden.",
+   "see": "Die Nebenwirkung: Am Spielautomaten ließ sich ein normaler Schlag abbrechen und sofort mit einem Spezialangriff verbinden.",
+   "place": "arcadehall",
+   "time": "day",
+   "props": [
+    {
+     "type": "arcade",
+     "pos": 700
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 330,
+     "to": 330
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "So trifft Schlag auf Schlag, und der Gegner kann nicht mehr abwehren.",
+   "see": "So trifft Schlag auf Schlag, und der Gegner kann nicht mehr abwehren.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "game",
+    "label": "1",
+    "sub": "fight",
+    "dark": false
+   }
+  },
+  {
+   "text": "Ein Entwickler bemerkte das beim Testen, hielt den Trick aber für viel zu schwer.",
+   "see": "Ein Entwickler bemerkte das beim Testen, hielt den Trick aber für viel zu schwer.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "dev",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Also blieb auch dieser Fehler drin, und in den Spielhallen lernten ihn die Spieler schnell.",
+   "see": "Also blieb auch dieser Fehler drin, und in den Spielhallen lernten ihn die Spieler schnell.",
+   "place": "arcadehall",
+   "time": "day",
+   "props": [
+    {
+     "type": "arcade",
+     "pos": 700
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cheer",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 330,
+     "to": 330
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Die Combo war geboren, und heute gehört sie zu fast jedem Kampfspiel.",
+   "see": "Die Combo war geboren, und heute gehört sie zu fast jedem Kampfspiel.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "game",
+    "label": "1",
+    "sub": "fight",
+    "dark": false
+   }
+  },
+  {
+   "text": "Zwei Fehler, zwei Welterfolge: Manchmal ist ein Bug das Beste, was einem Spiel passieren kann.",
+   "see": "Zwei Fehler, zwei Welterfolge: Manchmal ist ein Bug das Beste, was einem Spiel passieren kann.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "dev",
+     "speaks": true,
+     "action": "thumb",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cheer",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "card",
+    "text": "ZWEI FEHLER, ZWEI WELTERFOLGE"
+   }
+  }
+ ]
+}
