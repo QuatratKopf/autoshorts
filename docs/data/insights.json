@@ -1,5 +1,5 @@
 {
- "updated": 1796812492.4745443,
+ "updated": 1796814309.01232,
  "enough": true,
  "counted": 81,
  "total": 83,
@@ -36,7 +36,7 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 13,
-   "avg_views": 1706,
+   "avg_views": 1707,
    "avg_likes": 45.8,
    "like_rate": 2.68,
    "avg_score": 2423
@@ -57,13 +57,13 @@
    "avg_views": 1532,
    "avg_likes": 31.8,
    "like_rate": 2.08,
-   "avg_score": 2019
+   "avg_score": 2020
   },
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 6,
-   "avg_views": 1380,
+   "avg_views": 1381,
    "avg_likes": 42.0,
    "like_rate": 3.04,
    "avg_score": 2017
@@ -142,8 +142,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "klassikers",
-  "scheibe"
+  "jede",
+  "eines"
  ],
  "top": [
   {
@@ -160,11 +160,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3008,
+   "views": 3013,
    "likes": 92,
    "comments": 1,
    "shares": 1,
-   "score": 4458
+   "score": 4463
   },
   {
    "id": 46,
