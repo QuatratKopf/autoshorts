@@ -13499,7 +13499,7 @@
   "id": 332,
   "category": "motivation",
   "topic": "Du hast kein Zeitproblem, du hast ein Fokusproblem.",
-  "status": "rendered",
+  "status": "published",
   "created": 1796844193.152576,
   "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
   "description": "Dein Tag ist nicht zu kurz, er ist zerhackt.\nNach einer Unterbrechung dauert es im Schnitt über zwanzig Minuten, bis man wieder bei der Sache ist.\nDrei Schritte, mit denen du heute noch anfängst.\nWas lenkt dich am meisten ab?",
@@ -13533,6 +13533,12 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "zernio_id": "6b19acdc1f3450a526a5205a",
+  "yt_status": "Zernio: published",
+  "yt_id": "IfJLCIqFQQ4",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b19acdc1f3450a526a5205a",
+  "error": null
  }
 ]
