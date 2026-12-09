@@ -1,720 +1,4 @@
 {
- "2026-12-08 18:00": {
-  "category": "whatif",
-  "topic": "Was wäre, wenn das weltweite Internet für 24 Stunden komplett ausfällt?",
-  "trend": null,
-  "provider": "Prüfung",
-  "remake": false,
-  "needs": [],
-  "title": "24 Stunden ohne Internet: Das passiert wirklich",
-  "script": {
-   "title": "24 Stunden ohne Internet: Das passiert wirklich",
-   "description": "Was passiert, wenn das Internet einen ganzen Tag lang weltweit ausfällt?\nKeine Kartenzahlung, kein Geldautomat, Chaos am Flughafen – aber Strom, Wasser und GPS laufen weiter.\nWie lange würdest du ohne Netz durchhalten?",
-   "hashtags": [
-    "#shorts",
-    "#waswärewenn",
-    "#internet",
-    "#technik",
-    "#wissen",
-    "#offline",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "internet ausfall",
-    "was wäre wenn",
-    "welt ohne internet",
-    "offline",
-    "seekabel",
-    "technik",
-    "kartenzahlung",
-    "wissen shorts"
-   ],
-   "thumbnail": {
-    "place": "worldmap",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "router"
-    ],
-    "weather": "",
-    "image": "",
-    "text": "24 STUNDEN OFFLINE"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "lila",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "dunkelbraun",
-     "gender": "w",
-     "glasses": false,
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Stell dir vor, das Internet fällt aus – weltweit, für volle vierundzwanzig Stunden.",
-     "image": "",
-     "who": [],
-     "place": "worldmap",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [],
-     "overlay": null,
-     "see": "Stell dir vor, das Internet fällt aus – weltweit, für volle vierundzwanzig Stunden.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "router"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sechs Milliarden Menschen sind auf einen Schlag offline.",
-     "image": "",
-     "who": [],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Sechs Milliarden Menschen sind auf einen Schlag offline.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "number",
-      "value": "6 MRD.",
-      "label": "MENSCHEN OFFLINE",
-      "dark": true
-     }
-    },
-    {
-     "text": "Dein Stream bleibt stehen, und keine einzige Nachricht geht mehr raus.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Dein Stream bleibt stehen, und keine einzige Nachricht geht mehr raus.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "tv"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Im Supermarkt piept die Kasse nur noch: Kartenzahlung nicht möglich.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "supermarket",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Im Supermarkt piept die Kasse nur noch: Kartenzahlung nicht möglich.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "kasse",
-      "cart"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Also schnell zum Geldautomaten – doch auch der erreicht die Bank nicht mehr.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Also schnell zum Geldautomaten – doch auch der erreicht die Bank nicht mehr.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "geldautomat",
-       "pos": 700
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "offleft",
-       "speaks": true,
-       "to": 400
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wer jetzt noch Bargeld in der Tasche hat, ist klar im Vorteil.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "supermarket",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Wer jetzt noch Bargeld in der Tasche hat, ist klar im Vorteil.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "kasse"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "thumb",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "money"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am Flughafen geht fast nichts mehr, denn Buchung und Check-in laufen über Netzwerke.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "airport",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Am Flughafen geht fast nichts mehr, denn Buchung und Check-in laufen über Netzwerke.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "crowd": "worried"
-    },
-    {
-     "text": "Schon zweitausendvierundzwanzig legte ein einziges fehlerhaftes Update Millionen Rechner lahm.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": {
-      "type": "tag",
-      "text": "JULI 2024"
-     },
-     "see": "Schon zweitausendvierundzwanzig legte ein einziges fehlerhaftes Update Millionen Rechner lahm.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "An nur einem Tag fielen weltweit mehr als fünftausend Flüge aus.",
-     "image": "",
-     "who": [],
-     "place": "airport",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "An nur einem Tag fielen weltweit mehr als fünftausend Flüge aus.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "number",
-      "value": "5.000+",
-      "label": "FLÜGE GESTRICHEN",
-      "sub": "AN EINEM TAG",
-      "dark": true
-     }
-    },
-    {
-     "text": "Dein Navi findet den Weg trotzdem, denn GPS kommt direkt vom Satelliten.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Dein Navi findet den Weg trotzdem, denn GPS kommt direkt vom Satelliten.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "car",
-      "satellite"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Strom und Wasser laufen zum Glück erst einmal weiter.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Strom und Wasser laufen zum Glück erst einmal weiter.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "faucet"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "happy",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deine beste Nachrichtenquelle ist jetzt ein Radio mit Batterien.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Deine beste Nachrichtenquelle ist jetzt ein Radio mit Batterien.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "radio"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Schaden ist trotzdem gewaltig.",
-     "image": "",
-     "who": [],
-     "place": "serverroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Der Schaden ist trotzdem gewaltig.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "chart",
-      "kicker": "WIRTSCHAFT",
-      "label": "",
-      "dark": true
-     }
-    },
-    {
-     "text": "Eine Schätzung kommt auf bis zu dreiundvierzig Milliarden Dollar – an einem einzigen Tag.",
-     "image": "",
-     "who": [],
-     "place": "serverroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Eine Schätzung kommt auf bis zu dreiundvierzig Milliarden Dollar – an einem einzigen Tag.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "number",
-      "value": "43 MRD.",
-      "label": "DOLLAR SCHADEN",
-      "sub": "AN EINEM TAG",
-      "dark": true
-     }
-    },
-    {
-     "text": "Am Abend liest du zum ersten Mal seit Jahren wieder ein Buch.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Am Abend liest du zum ersten Mal seit Jahren wieder ein Buch.",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "lehrbuch"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach vierundzwanzig Stunden blinkt der Router wieder grün.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": {
-      "type": "card",
-      "text": "WIEDER ONLINE"
-     },
-     "see": "Nach vierundzwanzig Stunden blinkt der Router wieder grün.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "router"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sofort treffen Hunderte Nachrichten gleichzeitig auf deinem Handy ein.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Sofort treffen Hunderte Nachrichten gleichzeitig auf deinem Handy ein.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Übrigens: Fast alle Daten zwischen den Kontinenten laufen durch Kabel am Meeresgrund.",
-     "image": "",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Übrigens: Fast alle Daten zwischen den Kontinenten laufen durch Kabel am Meeresgrund.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "seekabel"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie sind kaum dicker als ein Gartenschlauch und zusammen über eineinhalb Millionen Kilometer lang.",
-     "image": "",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Sie sind kaum dicker als ein Gartenschlauch und zusammen über eineinhalb Millionen Kilometer lang.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "number",
-      "value": "1,5 MIO.",
-      "label": "KILOMETER SEEKABEL",
-      "dark": true
-     }
-    },
-    {
-     "text": "Die gute Nachricht: Einen Hauptschalter für das weltweite Netz gibt es nicht.",
-     "image": "",
-     "who": [],
-     "place": "worldmap",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Die gute Nachricht: Einen Hauptschalter für das weltweite Netz gibt es nicht.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wie lange würdest du ohne Netz durchhalten?",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "see": "Wie lange würdest du ohne Netz durchhalten?",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ]
-  },
-  "created": 1796744937.7745094
- },
  "2026-12-08 21:00": {
   "category": "comedy",
   "topic": "Vier peinliche Autofahrer-Momente, die jeder fürchtet",
@@ -3076,5 +2360,794 @@
   "needs": [],
   "title": "GTA und Street Fighter: Zwei legendäre Bugs wurden zu Kult-Features",
   "created": 1796811651.656089
+ },
+ "2026-12-09 21:00": {
+  "category": "motivation",
+  "topic": "Du hast kein Zeitproblem, du hast ein Fokusproblem.",
+  "trend": null,
+  "script": {
+   "title": "Du bist NICHT faul – das ist dein wahres Problem!",
+   "description": "Fokus oder Ausreden?\nWarum du deine Ziele verschiebst und was wirklich hilft.\nBist du heute noch produktiv oder scrollst du nur?",
+   "hashtags": [
+    "#shorts",
+    "#motivation",
+    "#mindset",
+    "#fokus",
+    "#produktivität",
+    "#erfolg",
+    "#tiktokgermany"
+   ],
+   "tags": [
+    "fokus",
+    "motivation deutsch",
+    "keine lust",
+    "faulheit überwinden",
+    "zeitmanagement",
+    "handysucht",
+    "disziplin aufbauen",
+    "lernen motivieren"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a stressed young guy looking at a glowing smartphone screen at night in a dark room, wide exaggerated eyes, high contrast digital glow, dramatic lighting, empty space in top third",
+    "text": "DU BIST NICHT FAUL"
+   },
+   "wishes": [
+    "handy",
+    "hantel",
+    "lehrbuch",
+    "türrahmen"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "gender": "m",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Du liegst nachts im Bett und starrst hypnotisiert auf dein glühendes Handy.",
+     "text": "Du bist nicht faul, du hast ein gewaltiges Fokusproblem.",
+     "image": "Young man lying in bed at night, smartphone glowing on his face, eyes wide open.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "close",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "abgelenkt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NICHT FAUL"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein riesiges Versprechen wird aufgebaut, während du vor vielen Aufgaben stehst.",
+     "text": "Und ein einziger kleiner Unterschied entscheidet ab heute über deinen gesamten Erfolg.",
+     "image": "Young man standing in front of a mountain of tasks, looking directly at camera.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Zukunft"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du sitzt am Schreibtisch, starrst aufs Handy und scrollst gedankenlos.",
+     "text": "Du willst lernen, aber dein Handy zieht dich wieder magisch an.",
+     "image": "Young man sitting at desk with books open, scrolling mindlessly on smartphone.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "phone",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Handy"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "ALLTAGS-FALLE"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Uhr zeigt drei Uhr nachts im dunklen Schlafzimmer.",
+     "text": "Plötzlich ist es drei Uhr nachts und du hast wieder nichts geschafft.",
+     "image": "Digital glowing clock in dark bedroom showing three AM.",
+     "who": [],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [
+      "clock"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "graphic",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "drei Uhr nachts"
+     ],
+     "graphic": {
+      "type": "timer",
+      "value": "03:00:00",
+      "kicker": "ZEIT VERSTRICHEN"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst ratlos im Zimmer und redest dir deine Ausreden ein.",
+     "text": "Du redest dir ein, dass du erst morgen richtig durchstarten kannst.",
+     "image": "Young man shrugging shoulders with guilty look in his bedroom.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "morgen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "AUSREDE",
+      "color": "red"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst vor einer verschlossenen Tür und zögerst aus Angst.",
+     "text": "Aber die echte Ursache ist deine Angst vor dem ersten Schritt.",
+     "image": "Young man standing in front of a giant heavy wooden door, looking hesitant.",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Angst"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Vergleich der Zeiteinteilung von Fokus zu Ablenkung.",
+     "text": "Du hast kein Zeitproblem, du hast schlichtweg ein massives Fokusproblem.",
+     "image": "Graphic comparison bar showing time versus focus.",
+     "who": [],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "graphic",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Fokusproblem"
+     ],
+     "graphic": {
+      "type": "compare",
+      "left": "ZEIT",
+      "right": "FOKUS",
+      "value": "24 Std",
+      "sub": "0 %"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst an der Ampel im Sturm, das Licht schaltet auf Grün.",
+     "text": "Du wartest ständig auf den perfekten Moment zum Loslegen.",
+     "image": "Young man standing under streetlamp waiting for traffic light to change.",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "backdrop": null,
+     "time": "night",
+     "weather": "rain",
+     "props": [
+      "trafficlight",
+      "streetlamp"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "perfekten Moment"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Finte: Du denkst, erfolgreiche Leute haben mehr Motivation. Falsch.",
+     "text": "Du denkst, andere haben mehr Disziplin. Falsch, sie haben Systeme.",
+     "image": "Young man pointing finger up in energetic realization.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Systeme"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "FINTE: FALSCH"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein riesiger Scheinwerfer richtet seinen Strahl direkt durch die Dunkelheit.",
+     "text": "Ein Scheinwerfer bündelt sein Licht und durchdringt jede tiefste Dunkelheit.",
+     "image": "Bright searchlight beam cutting through foggy night dark landscape.",
+     "who": [],
+     "place": "mountain",
+     "backdrop": {
+      "sky": "night",
+      "ground": "rock",
+      "elements": [
+       "mountains"
+      ]
+     },
+     "time": "night",
+     "weather": "",
+     "props": [
+      "searchlight"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "event",
+     "camera": "pan_up",
+     "sfx": "whoosh",
+     "highlight": [
+      "Scheinwerfer"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Streulicht wird mit einer riesigen Sonnenbrille abgeblockt.",
+     "text": "Ohne klare Ausrichtung verpufft deine Energie einfach in alle Richtungen.",
+     "image": "Light rays scattering everywhere in chaotic directions.",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "verpufft"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schiebst energisch deine Schreibtischlampe und das Handy zur Seite.",
+     "text": "Schritt eins: Eliminiere sofort alle störenden Auslöser aus deiner Umgebung.",
+     "image": "Young man forcefully pushing smartphone off his desk.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "phone",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Eliminiere"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "SCHRITT 1",
+      "text": "Reize entfernen"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Handy wird in eine Kiste gelegt und geschlossen.",
+     "text": "Lege dein Smartphone jetzt sofort in einen völlig anderen Raum.",
+     "image": "Young man placing phone inside a closed box on hallway table.",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "box",
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "anderen Raum"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Rehook: Wie startest du ohne Widerstand? Mit winzigen Schritten.",
+     "text": "Bleibt die Frage, wie du ohne Blockade endlich anfängst.",
+     "image": "Young man looking determinedly at a single page of a book.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "endlich anfängst"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Stoppuhr zählt fünf Minuten runter.",
+     "text": "Arbeite exakt fünf Minuten ohne Unterbrechung an deiner wichtigsten Aufgabe.",
+     "image": "Stopwatch counting five minutes on clean desk background.",
+     "who": [],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "clock"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "fünf Minuten"
+     ],
+     "graphic": {
+      "type": "timer",
+      "value": "05:00",
+      "kicker": "FOKUS-ZEIT"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schlägst motiviert das Lehrbuch auf und fängst an zu schreiben.",
+     "text": "Nach fünf Minuten läuft dein Motor von ganz alleine weiter.",
+     "image": "Young man sitting at desk writing concentrated in notebook.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "alleine weiter"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du läufst zügig eine Treppe auf den Berg hoch.",
+     "text": "Nicht morgen. Nicht nächste Woche. Nicht erst irgendwann. Jetzt.",
+     "image": "Young man running up steps towards a mountain top outdoor.",
+     "who": [
+      "du"
+     ],
+     "place": "mountain",
+     "backdrop": {
+      "sky": "day",
+      "ground": "rock",
+      "elements": [
+       "mountains"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "offleft",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "Jetzt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "JETZT."
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du erreichst den Gipfel und reißt die Arme siegreich hoch.",
+     "text": "Fokus ist eine Entscheidung, die du in diesem Moment triffst.",
+     "image": "Young man standing on summit of mountain with raised arms sunset.",
+     "who": [
+      "du"
+     ],
+     "place": "mountain",
+     "backdrop": {
+      "sky": "sunset",
+      "ground": "rock",
+      "elements": [
+       "mountains"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "Entscheidung"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "MERKSATZ",
+      "text": "Speicher das für harte Tage."
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schaust ernst und direkt in die Kamera, um die Schleife zu schließen.",
+     "text": "Speicher dir das für die harten Tage, denn genau dann vergisst du:",
+     "image": "Young man looking direct into camera with a powerful smile in his room.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "close",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "vergisst du"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Du bist NICHT faul – das ist dein wahres Problem!",
+  "created": 1796829910.4545217
  }
 }
