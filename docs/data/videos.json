@@ -13458,7 +13458,7 @@
   "id": 331,
   "category": "motivation",
   "topic": "Du hast kein Zeitproblem, du hast ein Fokusproblem.",
-  "status": "rendered",
+  "status": "discarded",
   "created": 1796843651.3426313,
   "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
   "description": "Dein Tag ist nicht zu kurz, er ist zerhackt.\nNach einer Unterbrechung dauert es im Schnitt über zwanzig Minuten, bis man wieder bei der Sache ist.\nDrei Schritte, mit denen du heute noch anfängst.\nWas lenkt dich am meisten ab?",
@@ -13492,6 +13492,7 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "error": "Bei der Prüfung verworfen: Prüfung: drei Sekunden ohne Wort, Satz und Bild liefen am Schluss auseinander – Neubau"
  }
 ]
