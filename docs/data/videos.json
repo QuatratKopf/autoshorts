@@ -13279,7 +13279,7 @@
   "id": 327,
   "category": "fakten",
   "topic": "Versteckte Programmierfehler, die zu Kult-Mechaniken wurden: Wie die Polizei in GTA und die Combos in Street Fighter 2 durch Zufall entstanden",
-  "status": "rendered",
+  "status": "discarded",
   "created": 1796831364.5068645,
   "title": "GTA und Street Fighter II: Zwei Fehler, die Kult wurden",
   "description": "Durchgedrehte Streifenwagen retteten Grand Theft Auto, und die Combos in Street Fighter II waren nie geplant.\nZwei Programmierfehler, die im Spiel bleiben durften – und zu Welterfolgen wurden.\nWelchen Fehler in einem Spiel liebst du bis heute?",
@@ -13315,6 +13315,7 @@
   },
   "thumb": true,
   "look": "cartoon",
-  "mp4": true
+  "mp4": true,
+  "error": "Bei der Prüfung verworfen: Schlusskarte abgeschnitten (ZWEI FEHLER, ZWEI), Jahreszahl lief von null hoch"
  }
 ]
