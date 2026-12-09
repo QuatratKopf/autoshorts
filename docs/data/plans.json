@@ -2081,7 +2081,9 @@
      "who_desc": "",
      "place_desc": "",
      "hud": "",
-     "status": ""
+     "status": "",
+     "_no_punch": true,
+     "_no_cut": true
     },
     {
      "see": "Du stehst im Wohnzimmer und hältst den Wecker.",
@@ -2255,42 +2257,8 @@
      "status": ""
     },
     {
-     "see": "Du stehst entschlossen im Park.",
-     "text": "Du brauchst nicht mehr Zeit.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "backdrop": null,
-     "time": "sunset",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "close",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
      "see": "Du sitzt ruhig auf dem Sofa.",
-     "text": "Du brauchst fünf Minuten, in denen dich nichts stört.",
+     "text": "Du brauchst nicht mehr Zeit, du brauchst fünf Minuten, in denen dich nichts stört.",
      "image": "",
      "who": [
       "du"
