@@ -13274,5 +13274,47 @@
   "slot": "2026-12-09 18:00",
   "review_at": 1796829560.7748663,
   "error": "Bei der Prüfung verworfen: Echter Personenname im Sprechertext, Füllsätze und erfundenes Zitat, Polizeiwagen rammt nicht, Passanten im Büro"
+ },
+ {
+  "id": 327,
+  "category": "fakten",
+  "topic": "Versteckte Programmierfehler, die zu Kult-Mechaniken wurden: Wie die Polizei in GTA und die Combos in Street Fighter 2 durch Zufall entstanden",
+  "status": "rendered",
+  "created": 1796831364.5068645,
+  "title": "GTA und Street Fighter II: Zwei Fehler, die Kult wurden",
+  "description": "Durchgedrehte Streifenwagen retteten Grand Theft Auto, und die Combos in Street Fighter II waren nie geplant.\nZwei Programmierfehler, die im Spiel bleiben durften – und zu Welterfolgen wurden.\nWelchen Fehler in einem Spiel liebst du bis heute?",
+  "hashtags": [
+   "#shorts",
+   "#gaming",
+   "#gta",
+   "#streetfighter",
+   "#gamingfakten",
+   "#retrospiele",
+   "#wissen",
+   "#fyp"
+  ],
+  "tags": [
+   "gta entstehung",
+   "race n chase",
+   "street fighter 2 combos",
+   "programmierfehler",
+   "gaming fakten",
+   "videospiel geschichte",
+   "retro spiele",
+   "dma design",
+   "capcom"
+  ],
+  "thumb_text": "FEHLER WURDE KULT",
+  "missing": null,
+  "cover_ms": 80740,
+  "duration": 80.6,
+  "providers": {
+   "text": "Prüfung",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true
  }
 ]
