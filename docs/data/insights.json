@@ -1,8 +1,8 @@
 {
- "updated": 1796844738.5828972,
+ "updated": 1796846589.1538737,
  "enough": true,
  "counted": 83,
- "total": 85,
+ "total": 86,
  "needed": 6,
  "categories": [
   {
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 13,
-   "avg_views": 1727,
+   "avg_views": 1728,
    "avg_likes": 45.8,
    "like_rate": 2.65,
-   "avg_score": 2443
+   "avg_score": 2446
   },
   {
    "slug": "whatif",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1927 Aufrufe, 2.25 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 968 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2173 zu 1567 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2174 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, dinge, gänsehaut, jeder."
  ],
  "words_good": [
@@ -143,8 +143,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "scheibe",
-  "klassikers"
+  "jede",
+  "eines"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3271,
-   "likes": 92,
+   "views": 3289,
+   "likes": 93,
    "comments": 1,
    "shares": 1,
-   "score": 4721
+   "score": 4754
   },
   {
    "id": 46,
