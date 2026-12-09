@@ -13374,7 +13374,7 @@
   "id": 329,
   "category": "motivation",
   "topic": "Du hast kein Zeitproblem, du hast ein Fokusproblem.",
-  "status": "review",
+  "status": "discarded",
   "created": 1796839910.500558,
   "title": "Du bist NICHT faul – das ist dein wahres Problem!",
   "description": "Fokus oder Ausreden?\nWarum du deine Ziele verschiebst und was wirklich hilft.\nBist du heute noch produktiv oder scrollst du nur?",
@@ -13410,6 +13410,7 @@
   "look": "cartoon",
   "mp4": true,
   "slot": "2026-12-09 21:00",
-  "review_at": 1796840315.0393882
+  "review_at": 1796840315.0393882,
+  "error": "Bei der Prüfung verworfen: Prüfung: Figur steht in neun Szenen nur herum, leere Sätze, Schluss bricht ab – Neubau mit eigenem Drehbuch"
  }
 ]
