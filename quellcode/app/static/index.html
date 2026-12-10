@@ -1064,6 +1064,8 @@ function applyLive() {
   const at = $("#liveAt"); if (at && LIVE?.at) at.textContent = "live · " + new Date(LIVE.at * 1000).toLocaleTimeString("de-DE", {hour: "2-digit", minute: "2-digit", second: "2-digit"});
 }
 function startLive() { if (liveTimer) return; liveAll(); liveTimer = setInterval(() => { if (document.visibilityState === "visible") liveAll(); }, 60000); }
+let VIDS_OPEN = (() => { try { return localStorage.getItem("as_vids_open") !== "0"; } catch (e) { return true; } })();
+let VIDS_ALL = (() => { try { return localStorage.getItem("as_vids_all") === "1"; } catch (e) { return false; } })();
 function viewDash() {
   startLive();
   const D = dayMap(), last14 = lastDays(14), last7 = lastDays(7), prev7 = lastDays(14).slice(0, 7);
@@ -1075,7 +1077,8 @@ function viewDash() {
   const w = sum(last7, x => x.yt + x.tt), pw = sum(prev7, x => x.yt + x.tt), chg = pw ? (w - pw) / pw * 100 : null;
   const today = D[dkey(new Date())] || {yt: 0, tt: 0, likes: 0};
   const fy = followers("youtube"), ft = followers("tiktok");
-  const published = rows.filter(v => ["published", "partial"].includes(v.status)).length;
+  const pubRows = rows.filter(v => ["published", "partial"].includes(v.status)), published = pubRows.length;
+  const shown = VIDS_ALL ? rows : pubRows;
   const bmax = Math.max(1, ...last14.map(k => D[k] ? D[k].yt + D[k].tt : 0));
   const byCat = {};
   rows.filter(v => ["published", "partial"].includes(v.status)).forEach(v => { const c = cat(v.category), k = v.category;
@@ -1122,15 +1125,23 @@ function viewDash() {
       ${nx ? `<div style="display:flex;gap:12px;align-items:center"><span style="width:48px;height:48px;border-radius:15px;background:var(--grad);display:grid;place-items:center;font-size:26px;flex:none">${esc(nx.c.emoji)}</span><div><b style="font-size:15px">${esc(nx.c.name)}</b><p class="hint" style="font-size:13px">${esc(nx.topic || "Thema sucht die KI selbst aus, ohne Wiederholungen.")}</p></div></div>` : `<div class="empty">Keine Kategorie aktiv.</div>`}
       <div class="sep"></div><h2 style="font-size:14px">Letzte Aufträge</h2><div class="runs" id="runsBox">${runsList()}</div></section>
   </div>
-  <section class="panel in" style="--i:6"><div class="section-h"><div><h2>Alle Videos</h2><p class="hint">Neueste zuerst. Fehlgeschlagene Uploads kannst du hier wiederholen.</p></div></div>
-    <div class="scroll">${rows.length ? `<table><thead><tr><th class="t">Video</th><th>Erstellt</th><th class="t">Status</th><th>YT Aufrufe</th><th>TT Aufrufe</th><th>Likes</th><th></th></tr></thead><tbody>
-    ${rows.map(v => { const st = STATUS[v.status] || [v.status, "mute"], c = cat(v.category);
+  <section class="panel in" style="--i:6"><div class="section-h" id="vidHead" role="button" tabindex="0" aria-expanded="${VIDS_OPEN}" style="cursor:pointer">
+      <div><h2>${VIDS_ALL ? "Alle Videos" : "Veröffentlichte Videos"} <span class="hint" style="font-weight:500">(${shown.length})</span></h2><p class="hint">Neueste zuerst.${VIDS_ALL ? " Fehlgeschlagene Uploads kannst du hier wiederholen." : ""}</p></div>
+      <div class="inline"><button class="btn sm" type="button" id="vidAll">${VIDS_ALL ? "Nur veröffentlichte" : `Auch nicht veröffentlichte (${rows.length - pubRows.length})`}</button><span aria-hidden="true" style="font-size:18px;transition:transform .2s;display:inline-block;transform:rotate(${VIDS_OPEN ? 180 : 0}deg)">▾</span></div></div>
+    <div class="scroll" ${VIDS_OPEN ? "" : "hidden"}>${shown.length ? `<table><thead><tr><th class="t">Video</th><th>Erstellt</th><th class="t">Status</th><th>YT Aufrufe</th><th>TT Aufrufe</th><th>Likes</th><th></th></tr></thead><tbody>
+    ${shown.map(v => { const st = STATUS[v.status] || [v.status, "mute"], c = cat(v.category);
       return `<tr><td class="t w" style="min-width:260px"><div class="vrow">${thumb(v)}<div class="tt"><b>${esc(v.title || v.topic || "…")}</b><div><span class="chip">${esc(c?.emoji || "")} ${esc(c?.name || v.category)}</span>${trendChip(v)}${v.yt_id ? `<a class="chip mute" href="https://youtube.com/shorts/${esc(v.yt_id)}" target="_blank" rel="noopener">YouTube ↗</a>` : ""}${v.tt_post_id ? `<span class="chip mute">TikTok ✓</span>` : ""}</div></div></div></td>
         <td>${fmtTs(v.created)}</td>
         <td class="t w" style="min-width:150px"><span class="chip ${st[1]}">${st[0]}</span>${v.yt_status && v.yt_status !== "public" ? `<div class="hint">YT: ${esc(v.yt_status)}</div>` : ""}${v.tt_status ? `<div class="hint">TT: ${esc(v.tt_status)}</div>` : ""}${v.error ? `<div class="hint neg">${esc(v.error.slice(0, 160))}</div>` : ""}</td>
         <td>${(x => x ? fmtN(x.views) : v.st.youtube ? fmtN(v.st.youtube.views) : "–")(LIVE?.youtube?.videos_live?.[v.yt_id])}</td><td>${(x => x ? fmtN(x.views) : v.st.tiktok ? fmtN(v.st.tiktok.views) : "–")(LIVE?.tiktok?.videos_live?.[ttUrl(v)])}</td><td>${fmtN(v.likes)}</td>
         <td><div class="inline">${v.mp4 && ["rendered", "partial", "error", "review", "discarded"].includes(v.status) ? `<button class="btn sm" onclick="dispatch({action:'upload',video_id:'${v.id}'},'Upload läuft')">Hochladen</button>` : ""}${v.mp4 ? `<a class="btn sm" href="${esc(mp4(v))}" target="_blank" rel="noopener">MP4</a>` : ""}</div></td></tr>`; }).join("")}
-    </tbody></table>` : `<div class="empty">Noch keine Videos. Im Studio kannst du sofort das erste erstellen.</div>`}</div></section>`;
+    </tbody></table>` : `<div class="empty">${VIDS_ALL ? "Noch keine Videos. Im Studio kannst du sofort das erste erstellen." : "Noch keine veröffentlichten Videos."}</div>`}</div></section>`;
+  const vh = $("#vidHead");                              // „Videos“ einklappen (merkt sich die App)
+  if (vh) { const tog = () => { VIDS_OPEN = !VIDS_OPEN; try { localStorage.setItem("as_vids_open", VIDS_OPEN ? "1" : "0"); } catch (e) {}
+      vh.setAttribute("aria-expanded", VIDS_OPEN); vh.nextElementSibling.hidden = !VIDS_OPEN;               // ohne Neuaufbau: die Seite springt nicht
+      const ar = vh.querySelector("span[aria-hidden]"); if (ar) ar.style.transform = `rotate(${VIDS_OPEN ? 180 : 0}deg)`; };
+    vh.onclick = e => { if (!e.target.closest("#vidAll")) tog(); }; vh.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); tog(); } }; }
+  if ($("#vidAll")) $("#vidAll").onclick = () => { VIDS_ALL = !VIDS_ALL; VIDS_OPEN = true; try { localStorage.setItem("as_vids_all", VIDS_ALL ? "1" : "0"); } catch (e) {} viewDash(); };
   const segs = (id, fn) => document.querySelectorAll(`#${id} button`).forEach(b => b.onclick = () => { document.querySelectorAll(`#${id} button`).forEach(x => x.setAttribute("aria-pressed", x === b)); fn(b.dataset.v); drawChart(); });
   segs("pSeg", v => PLAT = v); segs("rSeg", v => RANGE = +v);
   drawChart(); applyLive();

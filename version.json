@@ -1,6 +1,6 @@
 {
-  "version": "1.16.3",
-  "file": "releases/AutoShorts-1.16.3.cmd",
-  "sha256": "968fec01d9215edce6c6d0b3b48b1cd4e94bd7fc962db8b7ac3efcd12547765c",
-  "notes": "Kein kurz aufblitzendes Konsolenfenster mehr; klare Meldung bei abgelehntem Gemini-Schlüssel"
+  "version": "1.16.4",
+  "file": "releases/AutoShorts-1.16.4.cmd",
+  "sha256": "53727d69dd1970daab88eaa1b4dd933a02b171edfec03acfbdb2c71b61ba6538",
+  "notes": "Dashboard: zeigt nur veröffentlichte Videos (auf Wunsch alle), Liste lässt sich einklappen"
 }
