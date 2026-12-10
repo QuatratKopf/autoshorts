@@ -12698,8 +12698,8 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b16958fcb5243f8e17d69ba",
   "error": null,
-  "yt_thumb_at": 1796861109.0363746,
-  "yt_thumb_tries": 4,
+  "yt_thumb_at": 1796934398.4974205,
+  "yt_thumb_tries": 5,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7716519510748040481?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
@@ -13633,5 +13633,55 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch schatten. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 335,
+  "category": "grusel",
+  "topic": "Unerklärliche Phänomene in tiefen Höhlensystemen – Warum Taucher in Höhlen manchmal Schatten sehen, die nicht da sind",
+  "status": "published",
+  "created": 1796933504.1699123,
+  "title": "Höhlentaucher sehen oft rätselhafte Schatten",
+  "description": "Tief unter der Erde sehen Taucher manchmal Dinge, die nicht da sind.\nWärst du mutig genug für einen Tauchgang im Höhlensystem?",
+  "hashtags": [
+   "#shorts",
+   "#grusel",
+   "#tauchen",
+   "#hoehle",
+   "#mysteriös",
+   "#phänomen",
+   "#creepypasta",
+   "#fyp"
+  ],
+  "tags": [
+   "höhlentauchen",
+   "schatten im wasser",
+   "gruselgeschichte",
+   "unerklärliche phänomene",
+   "tiefsee grusel",
+   "stickstoffnarkose",
+   "höhlenmeer"
+  ],
+  "thumb_text": "SCHATTEN IN DER TIEFE",
+  "missing": null,
+  "cover_ms": 83860,
+  "yt_duration": 63.8,
+  "duration": 83.8,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b1b0a292698f889f6cce8d3",
+  "yt_status": "public",
+  "yt_id": "ZyC0wL1_594",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b1b0a292698f889f6cce8d3",
+  "error": null,
+  "yt_thumb_at": 1796934400.7542233,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

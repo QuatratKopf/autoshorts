@@ -1,859 +1,4 @@
 {
- "2026-12-09 21:00": {
-  "category": "motivation",
-  "topic": "Du hast kein Zeitproblem, du hast ein Fokusproblem.",
-  "trend": null,
-  "script": {
-   "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
-   "description": "Dein Tag ist nicht zu kurz, er ist zerhackt.\nNach einer Unterbrechung dauert es im Schnitt über zwanzig Minuten, bis man wieder bei der Sache ist.\nDrei Schritte, mit denen du heute noch anfängst.\nWas lenkt dich am meisten ab?",
-   "hashtags": [
-    "#shorts",
-    "#motivation",
-    "#fokus",
-    "#mindset",
-    "#produktivität",
-    "#lernen",
-    "#fyp"
-   ],
-   "tags": [
-    "fokus",
-    "motivation deutsch",
-    "konzentration",
-    "ablenkung",
-    "handy weglegen",
-    "prokrastination",
-    "zeitmanagement",
-    "lernen motivation"
-   ],
-   "thumbnail": {
-    "image": "Young person at a desk looking at a glowing smartphone, clock on the wall, flat cartoon, empty space in top third",
-    "text": "KEIN ZEITPROBLEM"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "schwarz",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "dunkelbraun",
-     "gender": "m",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Du liegst nachts im Bett und scrollst am Handy.",
-     "text": "Du hast kein Zeitproblem. Du hast ein Fokusproblem.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du gehst morgens durch den Park.",
-     "text": "Dein Tag hat vierundzwanzig Stunden, genau wie bei allen anderen.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "",
-       "emote": "",
-       "pos": "left",
-       "speaks": true,
-       "to": "right"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sitzt auf dem Sofa und starrst aufs Handy.",
-     "text": "Nur gehört dir deine Aufmerksamkeit fast nie am Stück.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sitzt am Schreibtisch und tippst am Computer.",
-     "text": "Forscher haben Menschen im Büro bei der Arbeit beobachtet.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schaust dich im Büro unruhig um.",
-     "text": "Etwa alle drei Minuten wechselten sie die Tätigkeit.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst im Büro und schaust aufs Handy.",
-     "text": "Mal eine Mail, mal ein Anruf, mal ein kurzer Blick aufs Handy.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "close",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst ratlos in der Küche.",
-     "text": "Und nach einer Unterbrechung waren sie lange raus.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst vor der Wanduhr und siehst besorgt auf die Uhr.",
-     "text": "Im Schnitt dauerte es über dreiundzwanzig Minuten, bis sie wieder an ihrer Aufgabe saßen.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "clock"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sitzt abends erschöpft auf der Bettkante.",
-     "text": "So fühlt sich ein ganzer Tag an wie keine Zeit.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du gehst abends traurig die Straße entlang.",
-     "text": "Dabei war die Zeit da. Sie war nur zerhackt.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "left",
-       "speaks": true,
-       "to": "right"
-      }
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst im Flur und denkst nach.",
-     "text": "Du bist also nicht faul. Du wirst nur ständig herausgerissen.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst fröhlich im Park.",
-     "text": "Die gute Nachricht: Fokus kannst du dir zurückholen.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du trägst das Handy durch den Flur zu einem Karton.",
-     "text": "Schritt eins: Leg dein Handy in ein anderes Zimmer, bevor du anfängst.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "",
-       "emote": "",
-       "pos": "left",
-       "speaks": true,
-       "hold": "phone",
-       "to": "right"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du hältst einen Stift in der Hand.",
-     "text": "Schritt zwei: Nimm einen Stift und schreib eine einzige Aufgabe auf. Nicht zehn, nur eine.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "stift"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du hältst einen Wecker in der Hand.",
-     "text": "Schritt drei: Stell dir einen Wecker auf fünf Minuten und fang einfach an.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "pos": 360,
-       "speaks": true,
-       "hold": "wecker"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "_no_punch": true,
-     "_no_cut": true
-    },
-    {
-     "see": "Du stehst im Wohnzimmer und hältst den Wecker.",
-     "text": "Kein Plan für den ganzen Tag. Nur diese fünf Minuten.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": 360,
-       "speaks": true,
-       "hold": "wecker"
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sitzt am Schreibtisch und tippst konzentriert am Laptop.",
-     "text": "Fünf Minuten schaffst du immer.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sitzt am Schreibtisch und arbeitest am Computer.",
-     "text": "Und wer einmal angefangen hat, bleibt meistens dran.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du rennst durch den Park.",
-     "text": "Mach danach eine echte Pause: Geh raus und lauf eine Runde.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst auf dem Berg und jubelst.",
-     "text": "Fokus ist kein Talent. Fokus ist eine Entscheidung.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cheer",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sitzt ruhig auf dem Sofa.",
-     "text": "Du brauchst nicht mehr Zeit, du brauchst fünf Minuten, in denen dich nichts stört.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du gehst abends zufrieden durch den Park.",
-     "text": "Mach das morgen wieder. Und übermorgen auch.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "backdrop": null,
-     "time": "sunset",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true,
-       "to": "right"
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du gehst entschlossen durch den Flur.",
-     "text": "Also leg das Handy weg und fang jetzt an.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true,
-       "to": "right"
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "Prüfung",
-  "remake": false,
-  "needs": [],
-  "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
-  "created": 1796829910.4545217
- },
  "2026-12-10 13:00": {
   "category": "tiere",
   "topic": "Wie trinken Fische eigentlich Ozeanwasser ohne zu vertrocknen? Der salzigste Trick im Tierreich",
@@ -3048,5 +2193,825 @@
   "needs": [],
   "title": "Höhlentaucher sehen oft rätselhafte Schatten",
   "created": 1796923604.2398515
+ },
+ "2026-12-11 13:00": {
+  "category": "vergleich",
+  "topic": "Zugbegleiter gegen Flugbegleiter: Wer verdient wirklich mehr?",
+  "trend": null,
+  "script": {
+   "title": "Zugbegleiter gegen Flugbegleiter: Wer verdient mehr?",
+   "description": "Zugbegleiter gegen Flugbegleiter im Gehaltsduell\nFinde heraus, wer am Ende des Monats reicher ist\nZu wem würdest du gehen? Schreib's in die Kommentare.",
+   "hashtags": [
+    "#shorts",
+    "#fyp",
+    "#viral",
+    "#gehalt",
+    "#beruf",
+    "#vergleich",
+    "#zug",
+    "#flugzeug"
+   ],
+   "tags": [
+    "zugbegleiter",
+    "flugbegleiter",
+    "gehalt",
+    "verdienst",
+    "beruf",
+    "vergleich",
+    "bahn",
+    "flug",
+    "geld",
+    "arbeit",
+    "einkommen"
+   ],
+   "thumbnail": {
+    "place": "germany",
+    "time": "day",
+    "actor": "zugbegleiter",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "train"
+    ],
+    "weather": "",
+    "image": "Close-up of a train conductor and a flight attendant standing side by side, looking at the camera with confident expressions, airport and train station background, high contrast, empty space in upper third for text",
+    "text": "WER VERDIENT MEHR?"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "zug": {
+     "shirt": "blau",
+     "hat": "cap",
+     "hair": "",
+     "glasses": false,
+     "skin": "hell"
+    },
+    "flug": {
+     "shirt": "rot",
+     "hat": "",
+     "hair": "bun",
+     "hair_color": "schwarz",
+     "gender": "w",
+     "glasses": false,
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Wer verdient im direkten Duell wirklich mehr?",
+     "image": "Train conductor and flight attendant standing back to back in a station, looking at each other",
+     "who": [
+      "zug",
+      "flug"
+     ],
+     "place": "germany",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Zugbegleiter",
+      "Flugbegleiter"
+     ],
+     "overlay": {
+      "type": "versus",
+      "left": "ZUG",
+      "right": "FLUG",
+      "kicker": "DUELL"
+     },
+     "see": "Duell-Einblendung mit Versus-Grafik",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "versus",
+      "left": "ZUG",
+      "right": "FLUG",
+      "kicker": "DUELL"
+     },
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Runde eins. Der Zugbegleiter kontrolliert Tickets und reist durch ganz Deutschland.",
+     "image": "Train conductor holding a ticket scanner in a train wagon",
+     "who": [
+      "zug"
+     ],
+     "place": "transit",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Zugbegleiter",
+      "Deutschland"
+     ],
+     "overlay": {
+      "type": "round",
+      "kicker": "RUNDE 1",
+      "text": "SCHAFFNER"
+     },
+     "see": "Zugbegleiter kontrolliert Tickets im Zug",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "zugbegleiter",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "zug",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Er verdient rund dreitausend Euro brutto im Monat als Festgehalt.",
+     "image": "Train conductor looking at a pay slip in an office",
+     "who": [
+      "zug"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "dreitausend Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "BRUTTO IM MONAT",
+      "value": 3000,
+      "unit": "EURO"
+     },
+     "see": "Zugbegleiter zeigt auf Gehalts-Grafik",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "zugbegleiter",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "zug",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach Steuern und Abzügen bleiben etwa zweitausend Euro netto übrig.",
+     "image": "Train conductor counting money at a table",
+     "who": [
+      "zug"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zweitausend Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NETTO"
+     },
+     "see": "Netto-Betrag als Grafik",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "number",
+      "kicker": "NETTO",
+      "value": "2.000 €",
+      "label": "MONAT"
+     },
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Runde zwei. Die Flugbegleiterin serviert Kaffee und fliegt um die ganze Welt.",
+     "image": "Flight attendant smiling with a coffee pot in an airplane cabin",
+     "who": [
+      "flug"
+     ],
+     "place": "airport",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Flugbegleiterin",
+      "Welt"
+     ],
+     "overlay": {
+      "type": "round",
+      "kicker": "RUNDE 2",
+      "text": "CREW"
+     },
+     "see": "Flugbegleiterin serviert Kaffee im Flugzeug",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "flugbegleiterin",
+       "action": "walk",
+       "emotion": "happy",
+       "hold": "cup",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "flug",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "airport",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ihr Grundgehalt liegt ebenfalls bei rund dreitausend Euro brutto.",
+     "image": "Flight attendant looking at a contract document",
+     "who": [
+      "flug"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "dreitausend Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "GRUNDGEHALT",
+      "value": 3000,
+      "unit": "EURO"
+     },
+     "see": "Flugbegleiterin zeigt auf Grundgehalt",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "flugbegleiterin",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "flug",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber sie bekommt Spesen und steuerfreie Zulagen für ferne Länder dazu.",
+     "image": "Flight attendant holding a suitcase with stamps on it",
+     "who": [
+      "flug"
+     ],
+     "place": "worldmap",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Spesen",
+      "Zulagen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "EXTRA GELD"
+     },
+     "see": "Weltkarte mit Spesen-Hinweis",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "map",
+      "text": "SPESEN & ZULAGEN",
+      "value": "germany,worldmap"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Damit landet sie bei echten vierhundert Euro mehr im Monat.",
+     "image": "Flight attendant smiling proudly with extra cash",
+     "who": [
+      "flug"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "vierhundert Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "ZUSATZ",
+      "value": 400,
+      "unit": "EURO"
+     },
+     "see": "Geld-Grafik zeigt vierhundert Euro mehr",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "number",
+      "kicker": "PLUS",
+      "value": "+400 €",
+      "label": "ZULAGE"
+     },
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zwischenstand im direkten Vergleich. Der Zug schlägt sich wacker.",
+     "image": "Scoreboard showing current points between train and flight",
+     "who": [],
+     "place": "germany",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Zwischenstand",
+      "Vergleich"
+     ],
+     "overlay": {
+      "type": "score",
+      "left": "ZUG",
+      "right": "FLUG",
+      "value": "1:1",
+      "kicker": "ZWISCHENSTAND"
+     },
+     "see": "Zwischenstand im direkten Vergleich",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "score",
+      "left": "ZUG",
+      "right": "FLUG",
+      "value": "1:1",
+      "kicker": "ZWISCHENSTAND"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fixkosten und Arbeitszeiten bestimmen, was vom Geld übrig bleibt.",
+     "image": "Train conductor looking tired at a clock on the wall",
+     "who": [
+      "zug"
+     ],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "tick",
+     "highlight": [
+      "Fixkosten",
+      "Arbeitszeiten"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "KOSTEN"
+     },
+     "see": "Rechnung und Kosten auf Karte",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "calendar",
+      "kicker": "FIXKOSTEN",
+      "value": "30",
+      "label": "TAGE"
+     },
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Warum zieht ausgerechnet der Zugbegleiter bei Verspätungen finanziell den Kürzeren?",
+     "image": "Train conductor looking at a delayed timetable on a platform",
+     "who": [
+      "zug"
+     ],
+     "place": "station",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Überstunden",
+      "Verspätungen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "VERSPÄTUNG"
+     },
+     "see": "Zugbegleiter schaut ratlos auf Verspätung",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "zugbegleiter",
+       "action": "shocked",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "zug",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "worried",
+     "who_desc": "",
+     "place_desc": "station",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Flugbegleiterin verbringt ihre Pausen in teuren Hotels weltweit.",
+     "image": "Flight attendant relaxing on a balcony with a city view",
+     "who": [
+      "flug"
+     ],
+     "place": "hallway",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Pausen",
+      "Hotels"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "HOTEL PAUSE"
+     },
+     "see": "Flugbegleiterin entspannt im Hotel",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "flugbegleiterin",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "flug",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Haken beim Zug. Jeder Tag bringt neue Pannen auf der Schiene.",
+     "image": "Train conductor holding his head in hands in a broken train",
+     "who": [
+      "zug"
+     ],
+     "place": "station",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "Haken",
+      "Pannen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "STRESS",
+      "color": "red"
+     },
+     "see": "Pannen auf der Schiene als Event",
+     "time": "day",
+     "weather": "storm",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "crowd": "worried",
+     "who_desc": "",
+     "place_desc": "station",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Haken beim Flug. Jetlag und ständiger Schlafmangel schlauchen extrem.",
+     "image": "Flight attendant yawning tiredly in an airplane galley",
+     "who": [
+      "flug"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Jetlag",
+      "Schlafmangel"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "MÜDE",
+      "color": "orange"
+     },
+     "see": "Müde Flugbegleiterin nach Jetlag",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "flugbegleiterin",
+       "action": "sleep",
+       "emotion": "sad",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "flug",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Rechnen wir die wöchentlichen Arbeitsstunden und den echten Stundenlohn aus.",
+     "image": "Calculator and money on a desk with a notepad",
+     "who": [],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Stundenlohn",
+      "Arbeitsstunden"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "RECHNUNG"
+     },
+     "see": "Stundenlohn-Rechnung als Grafik",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "number",
+      "kicker": "STUNDENLOHN",
+      "value": "20 €",
+      "label": "PRO STUNDE"
+     },
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Zugbegleiter kommt auf rund zwanzig Euro pro Stunde.",
+     "image": "Train conductor pointing at a wage calculation sheet",
+     "who": [
+      "zug"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zwanzig Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "LOHN PRO STUNDE",
+      "value": 20,
+      "unit": "EURO"
+     },
+     "see": "Zugbegleiter rechnet Stundenlohn aus",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "zugbegleiter",
+       "action": "think",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "zug",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Flugbegleiterin schlägt das dank der Spesen knapp.",
+     "image": "Flight attendant smiling next to a comparison chart",
+     "who": [
+      "flug"
+     ],
+     "place": "office",
+     "camera": "pan_right",
+     "sfx": "ding",
+     "highlight": [
+      "Spesen",
+      "knapp"
+     ],
+     "overlay": {
+      "type": "compare",
+      "left": "ZUG",
+      "right": "FLUG",
+      "value": "20 €",
+      "sub": "23 €"
+     },
+     "see": "Vergleich der Stundenlöhne",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "compare",
+      "left": "ZUG",
+      "right": "FLUG",
+      "value": "20 €",
+      "sub": "22 €"
+     },
+     "who_desc": "",
+     "place_desc": "office",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am Ende holt sich die Luftfahrt den Sieg in diesem Duell.",
+     "image": "Flight attendant holding a golden trophy in front of a plane",
+     "who": [
+      "flug"
+     ],
+     "place": "worldmap",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "Sieg",
+      "Duell"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEWINNER",
+      "color": "green"
+     },
+     "see": "Luftfahrt holt den Sieg",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "happy",
+     "crowd": "cheer",
+     "graphic": {
+      "type": "badge",
+      "kicker": "SIEGER",
+      "text": "LUFTFAHRT"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Flugbegleiter gewinnt knapp wegen der steuerfreien Zulagen.",
+     "image": "Flight attendant and train conductor waving at each other",
+     "who": [
+      "flug",
+      "zug"
+     ],
+     "place": "germany",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Zulagen",
+      "gewinnt"
+     ],
+     "overlay": {
+      "type": "score",
+      "left": "ZUG",
+      "right": "FLUG",
+      "value": "1:2",
+      "kicker": "ENDERGEBNIS"
+     },
+     "see": "Endstand des Duells",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "happy",
+     "graphic": {
+      "type": "score",
+      "left": "ZUG",
+      "right": "FLUG",
+      "value": "1:2",
+      "kicker": "ENDSTAND"
+     },
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Zugbegleiter gegen Flugbegleiter: Wer verdient mehr?",
+  "created": 1796934380.739278
  }
 }
