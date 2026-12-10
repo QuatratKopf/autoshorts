@@ -1,5 +1,5 @@
 {
- "updated": 1796925308.786727,
+ "updated": 1796927112.7125223,
  "enough": true,
  "counted": 86,
  "total": 86,
@@ -12,7 +12,7 @@
    "avg_views": 1546,
    "avg_likes": 72.0,
    "like_rate": 4.66,
-   "avg_score": 2654
+   "avg_score": 2655
   },
   {
    "slug": "comedy",
@@ -45,16 +45,16 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1723,
-   "avg_likes": 46.0,
-   "like_rate": 2.67,
-   "avg_score": 2443
+   "avg_views": 1724,
+   "avg_likes": 46.1,
+   "like_rate": 2.68,
+   "avg_score": 2447
   },
   {
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 18,
-   "avg_views": 1638,
+   "avg_views": 1639,
    "avg_likes": 42.3,
    "like_rate": 2.58,
    "avg_score": 2285
@@ -75,7 +75,7 @@
    "avg_views": 1431,
    "avg_likes": 35.9,
    "like_rate": 2.51,
-   "avg_score": 1999
+   "avg_score": 2000
   },
   {
    "slug": "storys",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1546 Aufrufe, 4.66 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 970 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2237 zu 1567 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2238 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, dinge, gänsehaut, jeder."
  ],
  "words_good": [
@@ -143,19 +143,29 @@
   "jeden",
   "countdown",
   "nummer",
-  "eines",
-  "scheibe"
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2524,
+   "views": 2526,
    "likes": 252,
    "comments": 0,
    "shares": 4,
-   "score": 6464
+   "score": 6466
+  },
+  {
+   "id": 314,
+   "title": "Periode früher: Was Frauen wirklich benutzten",
+   "category": "fakten",
+   "views": 3352,
+   "likes": 96,
+   "comments": 1,
+   "shares": 1,
+   "score": 4862
   },
   {
    "id": 168,
@@ -166,16 +176,6 @@
    "comments": 1,
    "shares": 0,
    "score": 4814
-  },
-  {
-   "id": 314,
-   "title": "Periode früher: Was Frauen wirklich benutzten",
-   "category": "fakten",
-   "views": 3329,
-   "likes": 94,
-   "comments": 1,
-   "shares": 1,
-   "score": 4809
   },
   {
    "id": 46,
