@@ -1,5 +1,5 @@
 {
- "updated": 1796936307.015697,
+ "updated": 1796938084.3172317,
  "enough": true,
  "counted": 86,
  "total": 87,
@@ -27,10 +27,10 @@
    "slug": "liebe",
    "name": "💕 Liebe",
    "n": 1,
-   "avg_views": 1536,
+   "avg_views": 1537,
    "avg_likes": 65.0,
    "like_rate": 4.23,
-   "avg_score": 2511
+   "avg_score": 2512
   },
   {
    "slug": "fakten",
@@ -72,7 +72,7 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 8,
-   "avg_views": 1431,
+   "avg_views": 1432,
    "avg_likes": 35.9,
    "like_rate": 2.51,
    "avg_score": 2000
@@ -144,7 +144,7 @@
   "countdown",
   "nummer",
   "eines",
-  "scheibe"
+  "jede"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3375,
+   "views": 3380,
    "likes": 94,
    "comments": 1,
    "shares": 1,
-   "score": 4855
+   "score": 4860
   },
   {
    "id": 168,
