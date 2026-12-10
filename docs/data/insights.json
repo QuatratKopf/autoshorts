@@ -1,5 +1,5 @@
 {
- "updated": 1796879105.799544,
+ "updated": 1796880901.2412562,
  "enough": true,
  "counted": 83,
  "total": 86,
@@ -108,7 +108,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 4,
-   "avg_views": 968,
+   "avg_views": 969,
    "avg_likes": 19.0,
    "like_rate": 1.96,
    "avg_score": 1261
@@ -126,7 +126,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1940 Aufrufe, 2.29 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 968 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 969 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2179 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, dinge, gänsehaut, jeder."
  ],
@@ -143,8 +143,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "eines",
-  "jede"
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3315,
+   "views": 3316,
    "likes": 94,
    "comments": 1,
    "shares": 1,
-   "score": 4795
+   "score": 4796
   },
   {
    "id": 46,
