@@ -12150,8 +12150,8 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b1436c502459eb481a167b7",
   "error": null,
-  "yt_thumb_at": 1796850201.0098777,
-  "yt_thumb_tries": 6,
+  "yt_thumb_at": 1796923402.1391335,
+  "yt_thumb_tries": 7,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7715852352674139425?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
@@ -12415,8 +12415,8 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b154db949c577a731e33b91",
   "error": null,
-  "yt_thumb_at": 1796850205.7612298,
-  "yt_thumb_tries": 6,
+  "yt_thumb_at": 1796923404.489928,
+  "yt_thumb_tries": 7,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7716159075314158887?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
@@ -13589,5 +13589,49 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch kieme, urin. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 334,
+  "category": "comedy",
+  "topic": "Warum wir über stolpernde Menschen lachen müssen – und wie mein eigenen Schatten mich auf der Straße gedemütigt hat",
+  "status": "rendered",
+  "created": 1796922402.3462358,
+  "title": "Warum wir lachen, wenn jemand stolpert (Mein Schatten-Drama)",
+  "description": "Ich wollte nur lässig laufen, aber mein Schatten hatte ganz andere Pläne für mich.\nLachst du sofort los oder hilft dein Gehirn?",
+  "hashtags": [
+   "#shorts",
+   "#comedy",
+   "#fail",
+   "#lustig",
+   "#storytime",
+   "#relatable",
+   "#deutsch",
+   "#viral"
+  ],
+  "tags": [
+   "stolpern",
+   "warum wir lachen",
+   "alltag comedy",
+   "schatten",
+   "peinliche momente",
+   "psychologie einfach erklärt",
+   "schadenfreude"
+  ],
+  "thumb_text": "SCHATTEN SCHLÄGT ZU",
+  "missing": [
+   "schatten"
+  ],
+  "cover_ms": 75237,
+  "yt_duration": 51.4,
+  "duration": 75.1,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch schatten. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]
