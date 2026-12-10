@@ -1,663 +1,4 @@
 {
- "2026-12-09 18:00": {
-  "category": "fakten",
-  "topic": "Versteckte Programmierfehler, die zu Kult-Mechaniken wurden: Wie die Polizei in GTA und die Combos in Street Fighter 2 durch Zufall entstanden",
-  "trend": null,
-  "provider": "Prüfung",
-  "remake": false,
-  "needs": [],
-  "title": "GTA und Street Fighter II: Zwei Fehler, die Kult wurden",
-  "created": 1796829965.7782423,
-  "script": {
-   "title": "GTA und Street Fighter II: Zwei Fehler, die Kult wurden",
-   "description": "Durchgedrehte Streifenwagen retteten Grand Theft Auto, und die Combos in Street Fighter II waren nie geplant.\nZwei Programmierfehler, die im Spiel bleiben durften – und zu Welterfolgen wurden.\nWelchen Fehler in einem Spiel liebst du bis heute?",
-   "hashtags": [
-    "#shorts",
-    "#gaming",
-    "#gta",
-    "#streetfighter",
-    "#gamingfakten",
-    "#retrospiele",
-    "#wissen",
-    "#fyp"
-   ],
-   "tags": [
-    "gta entstehung",
-    "race n chase",
-    "street fighter 2 combos",
-    "programmierfehler",
-    "gaming fakten",
-    "videospiel geschichte",
-    "retro spiele",
-    "dma design",
-    "capcom"
-   ],
-   "thumbnail": {
-    "place": "office",
-    "time": "day",
-    "actor": "dev",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "computer"
-    ],
-    "weather": "",
-    "image": "",
-    "text": "FEHLER WURDE KULT"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "dev": {
-     "shirt": "grau",
-     "hat": "",
-     "hair": "short",
-     "gender": "m",
-     "hair_color": "braun",
-     "skin": "hell",
-     "glasses": true
-    },
-    "du": {
-     "shirt": "rot",
-     "hat": "headphones",
-     "hair": "curly",
-     "gender": "m",
-     "hair_color": "schwarz",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Zwei der berühmtesten Ideen in Videospielen waren eigentlich Programmierfehler.",
-     "image": "",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Programmierfehler"
-     ],
-     "overlay": null,
-     "see": "Zwei der berühmtesten Ideen in Videospielen waren eigentlich Programmierfehler.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "game",
-      "sub": "chase",
-      "label": "2"
-     }
-    },
-    {
-     "text": "Der erste Fehler machte aus einem öden Rennspiel Grand Theft Auto.",
-     "image": "",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Grand Theft Auto"
-     ],
-     "overlay": null,
-     "see": "Der erste Fehler machte aus einem öden Rennspiel Grand Theft Auto.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "game",
-      "sub": "chase",
-      "label": "0"
-     }
-    },
-    {
-     "text": "Neunzehnhundertfünfundneunzig plante das Studio DMA Design in Schottland ein Spiel namens Race and Chase.",
-     "image": "",
-     "who": [
-      "dev"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Race and Chase"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "SCHOTTLAND 1995"
-     },
-     "see": "Neunzehnhundertfünfundneunzig plante das Studio DMA Design in Schottland ein Spiel namens Race and Chase.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "dev",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch es stürzte ständig ab, die Autos fuhren sich furchtbar, und der Geldgeber wollte das Spiel streichen.",
-     "image": "",
-     "who": [
-      "dev"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "streichen"
-     ],
-     "overlay": null,
-     "see": "Doch es stürzte ständig ab, die Autos fuhren sich furchtbar, und der Geldgeber wollte das Spiel streichen.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "dev",
-       "action": "facepalm",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dann ließ ein Fehler die Streifenwagen plötzlich durchdrehen.",
-     "image": "",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "durchdrehen"
-     ],
-     "overlay": null,
-     "see": "Dann ließ ein Fehler die Streifenwagen plötzlich durchdrehen.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "game",
-      "sub": "chase",
-      "label": "1"
-     }
-    },
-    {
-     "text": "Sie wollten mitten durch das Auto des Spielers fahren und rammten es von der Straße.",
-     "image": "",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "rammten"
-     ],
-     "overlay": null,
-     "see": "Sie wollten mitten durch das Auto des Spielers fahren und rammten es von der Straße.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "game",
-      "sub": "chase",
-      "label": "2"
-     }
-    },
-    {
-     "text": "Das Team fand genau das großartig, und der Fehler durfte bleiben.",
-     "image": "",
-     "who": [
-      "dev"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "großartig"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "DER FEHLER BLEIBT"
-     },
-     "see": "Das Team fand genau das großartig, und der Fehler durfte bleiben.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "dev",
-       "action": "cheer",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Neunzehnhundertsiebenundneunzig erschien daraus Grand Theft Auto.",
-     "image": "",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Grand Theft Auto"
-     ],
-     "overlay": null,
-     "see": "Neunzehnhundertsiebenundneunzig erschien daraus Grand Theft Auto.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "number",
-      "kicker": "ERSCHIENEN",
-      "value": "1997",
-      "label": "GRAND THEFT AUTO"
-     }
-    },
-    {
-     "text": "Der zweite Fehler steckt in Street Fighter zwei von Capcom, seit neunzehnhunderteinundneunzig in den Spielhallen.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "arcadehall",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Street Fighter zwei"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "SPIELHALLE 1991"
-     },
-     "see": "Der zweite Fehler steckt in Street Fighter zwei von Capcom, seit neunzehnhunderteinundneunzig in den Spielhallen.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "arcade",
-       "pos": 700
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Entwickler wollten nur, dass schwierige Spezialangriffe leichter gelingen.",
-     "image": "",
-     "who": [
-      "dev"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "leichter"
-     ],
-     "overlay": null,
-     "see": "Die Entwickler wollten nur, dass schwierige Spezialangriffe leichter gelingen.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "dev",
-       "action": "think",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb nahm das Spiel es mit dem Zeitpunkt der Eingabe nicht so genau.",
-     "image": "",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Eingabe"
-     ],
-     "overlay": null,
-     "see": "Deshalb nahm das Spiel es mit dem Zeitpunkt der Eingabe nicht so genau.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "game",
-      "sub": "fight",
-      "label": "0",
-      "kicker": "EINGABE"
-     }
-    },
-    {
-     "text": "Die Nebenwirkung: Am Spielautomaten ließ sich ein normaler Schlag abbrechen und sofort mit einem Spezialangriff verbinden.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "arcadehall",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Nebenwirkung"
-     ],
-     "overlay": null,
-     "see": "Die Nebenwirkung: Am Spielautomaten ließ sich ein normaler Schlag abbrechen und sofort mit einem Spezialangriff verbinden.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "arcade",
-       "pos": 700
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "surprised",
-       "emote": "!",
-       "pos": "left",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "So trifft Schlag auf Schlag, und der Gegner kann nicht mehr abwehren.",
-     "image": "",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Schlag auf Schlag"
-     ],
-     "overlay": null,
-     "see": "So trifft Schlag auf Schlag, und der Gegner kann nicht mehr abwehren.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "game",
-      "sub": "fight",
-      "label": "1"
-     }
-    },
-    {
-     "text": "Ein Entwickler bemerkte das beim Testen, hielt den Trick aber für viel zu schwer.",
-     "image": "",
-     "who": [
-      "dev"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zu schwer"
-     ],
-     "overlay": null,
-     "see": "Ein Entwickler bemerkte das beim Testen, hielt den Trick aber für viel zu schwer.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "dev",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Also blieb auch dieser Fehler drin, und in den Spielhallen lernten ihn die Spieler schnell.",
-     "image": "",
-     "who": [
-      "du"
-     ],
-     "place": "arcadehall",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Spielhallen"
-     ],
-     "overlay": null,
-     "see": "Also blieb auch dieser Fehler drin, und in den Spielhallen lernten ihn die Spieler schnell.",
-     "time": "day",
-     "weather": "",
-     "props": [
-      {
-       "type": "arcade",
-       "pos": 700
-      }
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cheer",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Combo war geboren, und heute gehört sie zu fast jedem Kampfspiel.",
-     "image": "",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Combo"
-     ],
-     "overlay": null,
-     "see": "Die Combo war geboren, und heute gehört sie zu fast jedem Kampfspiel.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": "",
-     "graphic": {
-      "type": "game",
-      "sub": "fight",
-      "label": "1"
-     }
-    },
-    {
-     "text": "Zwei Fehler, zwei Welterfolge: Manchmal ist ein Bug das Beste, was einem Spiel passieren kann.",
-     "image": "",
-     "who": [
-      "dev",
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Welterfolge"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ZWEI FEHLER, ZWEI WELTERFOLGE"
-     },
-     "see": "Zwei Fehler, zwei Welterfolge: Manchmal ist ein Bug das Beste, was einem Spiel passieren kann.",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "dev",
-       "action": "thumb",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "hold": "",
-       "speaks": true
-      },
-      {
-       "id": "du",
-       "action": "cheer",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ]
-  }
- },
  "2026-12-09 21:00": {
   "category": "motivation",
   "topic": "Du hast kein Zeitproblem, du hast ein Fokusproblem.",
@@ -2994,5 +2335,718 @@
   ],
   "title": "Warum wir lachen, wenn jemand stolpert (Mein Schatten-Drama)",
   "created": 1796905312.9277742
+ },
+ "2026-12-10 21:00": {
+  "category": "grusel",
+  "topic": "Unerklärliche Phänomene in tiefen Höhlensystemen – Warum Taucher in Höhlen manchmal Schatten sehen, die nicht da sind",
+  "trend": null,
+  "script": {
+   "title": "Höhlentaucher sehen oft rätselhafte Schatten",
+   "description": "Tief unter der Erde sehen Taucher manchmal Dinge, die nicht da sind.\nWärst du mutig genug für einen Tauchgang im Höhlensystem?",
+   "hashtags": [
+    "#shorts",
+    "#grusel",
+    "#tauchen",
+    "#hoehle",
+    "#mysteriös",
+    "#phänomen",
+    "#creepypasta",
+    "#fyp"
+   ],
+   "tags": [
+    "höhlentauchen",
+    "schatten im wasser",
+    "gruselgeschichte",
+    "unerklärliche phänomene",
+    "tiefsee grusel",
+    "stickstoffnarkose",
+    "höhlenmeer"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a terrified cave diver under dark water, flashlight beam cutting through the abyss, large shadowy figure lurking in the murky background",
+    "text": "SCHATTEN IN DER TIEFE"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "taucher": {
+     "shirt": "schwarz",
+     "hat": "helmet",
+     "hair": "",
+     "glasses": false,
+     "skin": "weiß",
+     "gender": "m"
+    },
+    "gehirn": {
+     "kind": "brain"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein Taucher gleitet mit Lampe durch eine völlig dunkele Höhle unter Wasser.",
+     "text": "Unerklärliche Schatten beobachten Taucher in tiefen Höhlensystemen.",
+     "image": "Diver floating in dark flooded cave, flashlight beam cutting through water",
+     "who": [
+      "taucher"
+     ],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "flashlight"
+     ],
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Schatten",
+      "beobachten"
+     ],
+     "hud": "TIEFENGANG · 40 METER",
+     "status": "DUNKELHEIT: 100%",
+     "overlay": {
+      "type": "card",
+      "text": "SCHATTEN IM WASSER"
+     },
+     "mood": "scary",
+     "shot": "wide",
+     "crowd": "",
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "taucher",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "cave"
+    },
+    {
+     "see": "Der Taucher sieht eine dunkle Gestalt am Rande seines Lichtkegels.",
+     "text": "Und das Schlimmste ist: Sie bewegen sich völlig synchron mit dir.",
+     "image": "Diver stopping as a dark figure mirrors his posture in the murky background",
+     "who": [
+      "taucher"
+     ],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "flashlight"
+     ],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "synchron"
+     ],
+     "status": "BEWEGUNG: SYNCHRON",
+     "overlay": null,
+     "mood": "tense",
+     "shot": "wide",
+     "crowd": "",
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "taucher",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "cave",
+     "hud": ""
+    },
+    {
+     "see": "Der Taucher leuchtet die Höhlenwand an, wo das Licht seltsam bricht.",
+     "text": "Viele Extremtaucher berichten von schemenhaften Gestalten in engen Felsspalten.",
+     "image": "Diver pointing torch directly at narrow rock crevice with suspicious shadow",
+     "who": [
+      "taucher"
+     ],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "flashlight"
+     ],
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Gestalten"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "BERICHTE VON TAUCHERN"
+     },
+     "mood": "tense",
+     "shot": "wide",
+     "crowd": "",
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "taucher",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "cave",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Nahaufnahme des Tauchers mit weit aufgerissenen Augen hinter der Maske.",
+     "text": "Du schwimmst weiter und spürst plötzlich einen kalten Druck am Rücken.",
+     "image": "Close-up of diver looking back nervously with wide eyes inside helmet",
+     "who": [
+      "taucher"
+     ],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "kalten Druck"
+     ],
+     "status": "PULS: 130 BPM",
+     "overlay": null,
+     "mood": "scary",
+     "shot": "close",
+     "crowd": "",
+     "actors": [
+      {
+       "id": "taucher",
+       "action": "walk",
+       "emotion": "scared",
+       "pos": "center"
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "cave",
+     "hud": ""
+    },
+    {
+     "see": "Eine Grafik zeigt einen rasenden Herzschlag-Impuls.",
+     "text": "Dein Herz schlägt schneller, doch deine Sauerstoffanzeige sinkt dramatisch schnell.",
+     "image": "Dein Herz schlägt schneller, doch deine Sauerstoffanzeige sinkt dramatisch schnell.",
+     "who": [],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Sauerstoffanzeige"
+     ],
+     "overlay": {
+      "type": "bar",
+      "label": "SAUERSTOFF",
+      "value": 35
+     },
+     "mood": "panic",
+     "shot": "graphic",
+     "graphic": {
+      "type": "pulse",
+      "value": "130",
+      "label": "HERZSCHLAG"
+     },
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "cave",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du denkst vielleicht, dass da unten unentdeckte Monsterechsen hausen.",
+     "text": "Du denkst sofort an unentdeckte Unterwassermonster in der dunklen Tiefe.",
+     "image": "Diver imagining a giant sea creature with teeth lurking in the dark",
+     "who": [
+      "taucher"
+     ],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Unterwassermonster"
+     ],
+     "overlay": null,
+     "mood": "tense",
+     "shot": "wide",
+     "crowd": "",
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "taucher",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "cave",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein rotes NEIN-Stempel-Symbol wird eingeblendet, als der Taucher den Kopf schüttelt.",
+     "text": "Falsch, die Ursache liegt nicht in der Höhle, sondern direkt im Gehirn.",
+     "image": "Diver shaking head while holding flashlight, pointing to his helmeted head",
+     "who": [
+      "taucher"
+     ],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "flashlight"
+     ],
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "im Gehirn"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FALSCH",
+      "color": "red"
+     },
+     "mood": "calm",
+     "shot": "wide",
+     "crowd": "",
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "taucher",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "cave",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn als animierte Figur schaut aufgeregt und drückt Alarmknöpfe.",
+     "text": "Vom Dreißig-Meter-Tiefenbereich an entsteht oft eine sogenannte Stickstoffnarkose.",
+     "image": "The brain character panicking and tapping glowing nodes inside a dark space",
+     "who": [
+      "gehirn"
+     ],
+     "place": "labor",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Stickstoffnarkose"
+     ],
+     "hud": "TIEFENGANG · 30 METER",
+     "overlay": {
+      "type": "tag",
+      "text": "TIEFENRAUSCH"
+     },
+     "mood": "calm",
+     "shot": "wide",
+     "crowd": "",
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "lab",
+     "status": ""
+    },
+    {
+     "see": "Eine Grafik vergleicht den Tiefenrausch mit Alkoholgehalt im Blut.",
+     "text": "Je zehn Meter Tiefe wirkt der Druck wie ein Glas Martini auf nüchternen Magen.",
+     "image": "Je zehn Meter Tiefe wirkt der Druck wie ein Glas Martini auf nüchternen Magen.",
+     "who": [],
+     "place": "labor",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Martini"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "+1 GLAS PRO 10M"
+     },
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "compare",
+      "left": "10 METER DRUCK",
+      "right": "1 GLAS ALKOHOL",
+      "value": "1 Bar",
+      "sub": "Gleicher Effekt"
+     },
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "lab",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zusätzlich wirft die eigene Taschenlampe Schwebeteilchen als verzerrte Schatten an die Felswand.",
+     "image": "Diver shining light on floating dust particles casting weird wall shadows",
+     "who": [
+      "taucher"
+     ],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "flashlight"
+     ],
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "verzerrte Schatten"
+     ],
+     "see": "Lichtstrahl trifft auf Schwebeteilchen im Wasser und erzeugt Schattenspiele.",
+     "overlay": null,
+     "mood": "tense",
+     "shot": "wide",
+     "crowd": "",
+     "actors": [
+      {
+       "id": "taucher",
+       "action": "look_around",
+       "emotion": "worried",
+       "pos": "center",
+       "hold": "flashlight"
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "cave",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Gehirn versucht die Flecken zu ordnen und baut daraus bedrohliche Gestalten.",
+     "image": "Brain character trying to fit puzzle pieces of dark shapes together nervously",
+     "who": [
+      "gehirn"
+     ],
+     "place": "labor",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "bedrohliche Gestalten"
+     ],
+     "see": "Das Gehirn versucht verzweifelt ein Muster in den dunklen Flecken zu erkennen.",
+     "overlay": {
+      "type": "note",
+      "title": "PAREIDOLIE",
+      "text": "Muster im Chaos sehen"
+     },
+     "mood": "calm",
+     "shot": "wide",
+     "crowd": "",
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "lab",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Doch wie erklärt man Schatten, die entgegen der eigenen Schwimmrichtung greifen?",
+     "image": "Diver frozen in shock as a shadow hand reaches against the water current",
+     "who": [
+      "taucher"
+     ],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "flashlight"
+     ],
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "entgegen"
+     ],
+     "see": "Ein Schatten bewegt sich entgegen der Richtung, in die der Taucher schwimmt.",
+     "status": "SCHATTEN: GREIFT",
+     "overlay": null,
+     "mood": "scary",
+     "shot": "wide",
+     "crowd": "",
+     "actors": [
+      {
+       "id": "taucher",
+       "action": "shocked",
+       "emotion": "scared",
+       "pos": "center"
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "cave",
+     "hud": ""
+    },
+    {
+     "text": "In engen Höhlensystemen kommt es immer wieder zu extremen Sinnestäuschungen.",
+     "image": "Diver's abandoned flashlight lying on underwater gravelly cave floor",
+     "who": [],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "flashlight"
+     ],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "spurlos"
+     ],
+     "see": "Eine verlassene Taschenlampe liegt einsam am Boden einer Tropfsteinhöhle.",
+     "overlay": {
+      "type": "tag",
+      "text": "MEXIKO 2022"
+     },
+     "mood": "scary",
+     "shot": "insert",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "cave",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dunkelheit und Einsamkeit verstärken die Angst vor dem Unbekannten.",
+     "image": "Camera display screen floating underwater with calm blue view",
+     "who": [],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [
+      "display"
+     ],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "ruhige Wasserfläche"
+     ],
+     "see": "Eine Unterwasserkamera am Boden nimmt das ruhige Wasser ohne Taucher auf.",
+     "overlay": null,
+     "mood": "tense",
+     "shot": "insert",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "cave",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "In solchen Momenten spielt der Kopf den Tauchern oft Streiche.",
+     "image": "A massive shadow silhouette of a giant hand covering the camera lens",
+     "who": [],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "dunkle Hand"
+     ],
+     "see": "Ein riesiger dunkler Schatten legt sich komplett über das Objektiv der Kamera.",
+     "overlay": {
+      "type": "card",
+      "text": "SINNESTÄUSCHUNG"
+     },
+     "mood": "scary",
+     "shot": "event",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "cave",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Angst lässt die eigene Ausrüstung plötzlich bedrohlich wirken.",
+     "image": "Diving equipment drifting slowly into a dark narrow rock tunnel",
+     "who": [],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "flashlight"
+     ],
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Labyrinth"
+     ],
+     "see": "Die Tauchausrüstung wird langsam in einen engen dunklen Tunnel hineingezogen.",
+     "overlay": null,
+     "mood": "scary",
+     "shot": "event",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "cave",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Forscher vermuten bis heute, dass Panik zu Orientierungsverlust führte.",
+     "image": "Scientists in lab coat looking at screen graphs attentively",
+     "who": [],
+     "place": "labor",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Orientierungsverlust"
+     ],
+     "see": "Forscher im Labor untersuchen Daten und Diagramme am Computerbildschirm.",
+     "overlay": {
+      "type": "note",
+      "title": "URSACHE",
+      "text": "Panik & Orientierungslosigkeit"
+     },
+     "mood": "calm",
+     "shot": "wide",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "lab",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber der Mann war ein erfahrener Profi mit über dreihundert Höhlentauchgängen.",
+     "image": "Aber der Mann war ein erfahrener Profi mit über dreihundert Höhlentauchgängen.",
+     "who": [],
+     "place": "labor",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "dreihundert"
+     ],
+     "see": "Eine Zahlen-Einblendung zeigt die enorm hohe Anzahl bisheriger Tauchgänge.",
+     "overlay": null,
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "ERFAHRUNG",
+      "value": "300+",
+      "label": "ERFOLGREICHE TAUCHGÄNGE"
+     },
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "lab",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wenn du also unter Wasser Schatten siehst, denk dran.",
+     "image": "Diver in pitch black cave water looking directly into the viewer's eyes",
+     "who": [
+      "taucher"
+     ],
+     "place": "unterwasser",
+     "backdrop": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "flashlight"
+     ],
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "denk dran"
+     ],
+     "see": "Der Taucher blickt direkt nach vorne in die Dunkelheit und hält die Lampe hoch.",
+     "overlay": null,
+     "mood": "scary",
+     "shot": "wide",
+     "crowd": "",
+     "actors": [
+      {
+       "id": "taucher",
+       "action": "think",
+       "emotion": "scared",
+       "pos": "center",
+       "hold": "flashlight"
+      }
+     ],
+     "who_desc": "",
+     "place_desc": "cave",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "TIEFENGANG · 40 METER",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Höhlentaucher sehen oft rätselhafte Schatten",
+  "created": 1796923604.2398515
  }
 }
