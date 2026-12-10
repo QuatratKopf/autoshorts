@@ -1,861 +1,4 @@
 {
- "2026-12-09 13:00": {
-  "category": "vergleich",
-  "topic": "Hundefriseur gegen Katzenpension: Wer verdient wirklich mehr?",
-  "trend": null,
-  "provider": "Prüfung",
-  "remake": false,
-  "needs": [],
-  "title": "Hundefriseur gegen Katzenpension: Wer verdient mehr?",
-  "created": 1796815000.0,
-  "script": {
-   "title": "Hundefriseur gegen Katzenpension: Wer verdient mehr?",
-   "description": "Jana frisiert Hunde, Lisa hütet Urlaubskatzen – wer nimmt am Ende mehr ein?\nEine Beispielrechnung mit üblichen Preisen: Preis pro Tier, ein voller Monat und das ganze Jahr.\nWas würdest du lieber machen: Hunde frisieren oder Katzen hüten?",
-   "hashtags": [
-    "#shorts",
-    "#vergleich",
-    "#hundefriseur",
-    "#katzenpension",
-    "#hunde",
-    "#katzen",
-    "#selbstständig",
-    "#geld"
-   ],
-   "tags": [
-    "hundefriseur",
-    "hundesalon",
-    "katzenpension",
-    "wer verdient mehr",
-    "tierbetreuung",
-    "selbstständig",
-    "beispielrechnung",
-    "hunde",
-    "katzen"
-   ],
-   "thumbnail": {
-    "place": "petsalon",
-    "time": "day",
-    "actor": "jana",
-    "action": "talk",
-    "emotion": "happy",
-    "props": [
-     "groomtable"
-    ],
-    "weather": "",
-    "image": "",
-    "text": "HUND ODER KATZE?"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "jana": {
-     "shirt": "türkis",
-     "hair": "curly",
-     "hair_color": "blond",
-     "gender": "w",
-     "skin": "hell"
-    },
-    "lisa": {
-     "shirt": "orange",
-     "hair": "bun",
-     "hair_color": "braun",
-     "gender": "w",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Hundefriseurin gegen Katzenpension: Wer verdient wirklich mehr?",
-     "image": "Hundefriseurin gegen Katzenpension: Wer verdient wirklich mehr?",
-     "who": [
-      "jana",
-      "lisa"
-     ],
-     "place": "plain",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Wer verdient"
-     ],
-     "overlay": {
-      "type": "versus",
-      "left": "HUNDESALON",
-      "right": "KATZENPENSION",
-      "kicker": "DUELL"
-     },
-     "see": "",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jana schneidet in ihrem Hundesalon einem Hund das Fell.",
-     "image": "Jana schneidet in ihrem Hundesalon einem Hund das Fell.",
-     "who": [
-      "jana"
-     ],
-     "place": "petsalon",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Hundesalon"
-     ],
-     "overlay": null,
-     "see": "Jana steht mit der Schere am Trimmtisch, darauf ein Hund",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "hold": "scissors",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Lisa führt eine Katzenpension mit zwölf Plätzen für Urlaubskatzen.",
-     "image": "Lisa führt eine Katzenpension mit zwölf Plätzen für Urlaubskatzen.",
-     "who": [
-      "lisa"
-     ],
-     "place": "catpension",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zwölf Plätzen"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "PLÄTZE",
-      "value": 12,
-      "unit": "KATZEN"
-     },
-     "see": "Lisa steht zwischen Kratzbaum und Katzen",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wichtig: Das ist eine Beispielrechnung mit angenommenen, aber üblichen Preisen.",
-     "image": "Wichtig: Das ist eine Beispielrechnung mit angenommenen, aber üblichen Preisen.",
-     "who": [
-      "jana",
-      "lisa"
-     ],
-     "place": "plain",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Beispielrechnung"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "BEISPIELRECHNUNG"
-     },
-     "see": "Jana und Lisa stehen nebeneinander",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "hold": "",
-       "speaks": true
-      },
-      {
-       "id": "lisa",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Runde eins: der Preis.",
-     "image": "Runde eins: der Preis.",
-     "who": [],
-     "place": "plain",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [],
-     "overlay": {
-      "type": "round",
-      "kicker": "RUNDE 1",
-      "text": "DER PREIS"
-     },
-     "see": "",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jana nimmt für einen kleinen Hund sechzig Euro: waschen, schneiden, föhnen.",
-     "image": "Jana nimmt für einen kleinen Hund sechzig Euro: waschen, schneiden, föhnen.",
-     "who": [
-      "jana"
-     ],
-     "place": "petsalon",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "sechzig Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "PRO HUND",
-      "value": 60,
-      "unit": "EURO"
-     },
-     "see": "Jana frisiert den Hund auf dem Trimmtisch",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "hold": "scissors",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Lisa bekommt pro Katze nur zwanzig Euro am Tag.",
-     "image": "Lisa bekommt pro Katze nur zwanzig Euro am Tag.",
-     "who": [
-      "lisa"
-     ],
-     "place": "catpension",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zwanzig Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "PRO KATZE AM TAG",
-      "value": 20,
-      "unit": "EURO"
-     },
-     "see": "Lisa in der Katzenpension neben zwei Katzen",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der erste Punkt geht an Jana.",
-     "image": "Der erste Punkt geht an Jana.",
-     "who": [
-      "jana"
-     ],
-     "place": "plain",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [],
-     "overlay": {
-      "type": "score",
-      "left": "JANA",
-      "right": "LISA",
-      "value": "1:0",
-      "kicker": "RUNDE 1"
-     },
-     "see": "",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Runde zwei: ein voller Monat.",
-     "image": "Runde zwei: ein voller Monat.",
-     "who": [],
-     "place": "plain",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [],
-     "overlay": {
-      "type": "round",
-      "kicker": "RUNDE 2",
-      "text": "VOLLER MONAT"
-     },
-     "see": "",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jana schafft fünf Hunde am Tag, an zwanzig Arbeitstagen.",
-     "image": "Jana schafft fünf Hunde am Tag, an zwanzig Arbeitstagen.",
-     "who": [
-      "jana"
-     ],
-     "place": "petsalon",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "fünf Hunde"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "HUNDE AM TAG",
-      "value": 5,
-      "unit": ""
-     },
-     "see": "Jana föhnt den Hund auf dem Trimmtisch",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "hold": "hairdryer",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das sind sechstausend Euro Umsatz im Monat.",
-     "image": "Das sind sechstausend Euro Umsatz im Monat.",
-     "who": [
-      "jana"
-     ],
-     "place": "plain",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "sechstausend Euro"
-     ],
-     "overlay": {
-      "type": "chart",
-      "kicker": "JANA",
-      "value": "6.000 €",
-      "label": "UMSATZ IM MONAT"
-     },
-     "see": "",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "In den Sommerferien ist Lisas Katzenpension ausgebucht: zwölf Katzen, dreißig Tage lang.",
-     "image": "In den Sommerferien ist Lisas Katzenpension ausgebucht: zwölf Katzen, dreißig Tage lang.",
-     "who": [
-      "lisa"
-     ],
-     "place": "catpension",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "ausgebucht"
-     ],
-     "overlay": null,
-     "see": "Lisa steht in der vollen Pension, überall Katzen",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das macht siebentausendzweihundert Euro, mehr als Janas sechstausend. Ausgleich!",
-     "image": "Das macht siebentausendzweihundert Euro, mehr als Janas sechstausend. Ausgleich!",
-     "who": [
-      "lisa"
-     ],
-     "place": "plain",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "siebentausendzweihundert Euro"
-     ],
-     "overlay": {
-      "type": "compare",
-      "left": "JANA",
-      "right": "LISA",
-      "value": "6.000 €",
-      "sub": "7.200 €"
-     },
-     "see": "",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Runde drei: das ganze Jahr.",
-     "image": "Runde drei: das ganze Jahr.",
-     "who": [],
-     "place": "plain",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [],
-     "overlay": {
-      "type": "round",
-      "kicker": "RUNDE 3",
-      "text": "DAS GANZE JAHR"
-     },
-     "see": "",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Außerhalb der Ferien bleibt bei Lisa oft die Hälfte der Plätze leer.",
-     "image": "Außerhalb der Ferien bleibt bei Lisa oft die Hälfte der Plätze leer.",
-     "who": [
-      "lisa"
-     ],
-     "place": "catpension",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Hälfte"
-     ],
-     "overlay": null,
-     "see": "Lisa steht traurig in der fast leeren Pension, nur eine Katze",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "idle",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Im Jahresschnitt nimmt Lisa nur dreitausendsechshundert Euro im Monat ein, Jana weiter sechstausend.",
-     "image": "Im Jahresschnitt nimmt Lisa nur dreitausendsechshundert Euro im Monat ein, Jana weiter sechstausend.",
-     "who": [
-      "lisa"
-     ],
-     "place": "plain",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dreitausendsechshundert Euro"
-     ],
-     "overlay": {
-      "type": "compare",
-      "left": "JANA",
-      "right": "LISA",
-      "value": "6.000 €",
-      "sub": "3.600 €"
-     },
-     "see": "",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jana hat dagegen immer Kundschaft, denn Fell wächst das ganze Jahr nach.",
-     "image": "Jana hat dagegen immer Kundschaft, denn Fell wächst das ganze Jahr nach.",
-     "who": [
-      "jana"
-     ],
-     "place": "petsalon",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Fell wächst"
-     ],
-     "overlay": null,
-     "see": "Jana schneidet gut gelaunt das Fell des Hundes",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "hold": "scissors",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Miete, Shampoo, Futter und Steuern gehen bei beiden noch ab.",
-     "image": "Miete, Shampoo, Futter und Steuern gehen bei beiden noch ab.",
-     "who": [
-      "jana",
-      "lisa"
-     ],
-     "place": "plain",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Miete"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "KOSTEN GEHEN NOCH AB"
-     },
-     "see": "Jana und Lisa schauen besorgt auf einen kleinen Geldstapel",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "idle",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "left",
-       "hold": "",
-       "speaks": true
-      },
-      {
-       "id": "lisa",
-       "action": "idle",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "right",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und Lisa hat nie frei: Ihre Katzen wollen auch sonntags und an Weihnachten Futter.",
-     "image": "Und Lisa hat nie frei: Ihre Katzen wollen auch sonntags und an Weihnachten Futter.",
-     "who": [
-      "lisa"
-     ],
-     "place": "catpension",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "nie frei"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NIE FREI"
-     },
-     "see": "Lisa füllt den Napf, Katzen warten",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "idle",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Außerdem braucht Lisa für ihre Pension eine Erlaubnis vom Veterinäramt.",
-     "image": "Außerdem braucht Lisa für ihre Pension eine Erlaubnis vom Veterinäramt.",
-     "who": [
-      "lisa"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Erlaubnis"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "ERLAUBNIS",
-      "color": "orange"
-     },
-     "see": "Lisa steht mit einem Formular im Amt",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "idle",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "hold": "paper",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Endstand: zwei zu eins für Jana.",
-     "image": "Endstand: zwei zu eins für Jana.",
-     "who": [
-      "jana"
-     ],
-     "place": "plain",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [],
-     "overlay": {
-      "type": "score",
-      "left": "JANA",
-      "right": "LISA",
-      "value": "2:1",
-      "kicker": "ENDSTAND"
-     },
-     "see": "",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Lisa lacht trotzdem: Ihr Arbeitsplatz schnurrt den ganzen Tag.",
-     "image": "Lisa lacht trotzdem: Ihr Arbeitsplatz schnurrt den ganzen Tag.",
-     "who": [
-      "lisa"
-     ],
-     "place": "catpension",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "schnurrt"
-     ],
-     "overlay": null,
-     "see": "Lisa lacht, die Katzen schnurren um sie herum",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "heart",
-       "pos": "center",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und du: lieber wie Jana Hunde frisieren oder wie Lisa Katzen hüten?",
-     "image": "Und du: lieber wie Jana Hunde frisieren oder wie Lisa Katzen hüten?",
-     "who": [
-      "jana",
-      "lisa"
-     ],
-     "place": "plain",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Hunde",
-      "Katzen"
-     ],
-     "overlay": null,
-     "see": "Jana und Lisa winken nebeneinander",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "hold": "",
-       "speaks": true
-      },
-      {
-       "id": "lisa",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "hold": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ]
-  }
- },
  "2026-12-09 18:00": {
   "category": "fakten",
   "topic": "Versteckte Programmierfehler, die zu Kult-Mechaniken wurden: Wie die Polizei in GTA und die Combos in Street Fighter 2 durch Zufall entstanden",
@@ -3074,5 +2217,782 @@
   ],
   "title": "Trinken Fische wirklich Ozeanwasser? Der salzigste Trick im Meer",
   "created": 1796840514.029699
+ },
+ "2026-12-10 18:00": {
+  "category": "comedy",
+  "topic": "Warum wir über stolpernde Menschen lachen müssen – und wie mein eigenen Schatten mich auf der Straße gedemütigt hat",
+  "trend": null,
+  "script": {
+   "title": "Warum wir lachen, wenn jemand stolpert (Mein Schatten-Drama)",
+   "description": "Ich wollte nur lässig laufen, aber mein Schatten hatte ganz andere Pläne für mich.\nLachst du sofort los oder hilft dein Gehirn?",
+   "hashtags": [
+    "#shorts",
+    "#comedy",
+    "#fail",
+    "#lustig",
+    "#storytime",
+    "#relatable",
+    "#deutsch",
+    "#viral"
+   ],
+   "tags": [
+    "stolpern",
+    "warum wir lachen",
+    "alltag comedy",
+    "schatten",
+    "peinliche momente",
+    "psychologie einfach erklärt",
+    "schadenfreude"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a young man tripping dramatically over nothing on a sidewalk, wide open eyes, comedic panicked expression, background minimalist street",
+    "text": "SCHATTEN SCHLÄGT ZU"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "rot",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "glasses": false,
+     "skin": "weiß",
+     "gender": "m"
+    },
+    "passant": {
+     "shirt": "blau",
+     "hat": "cap",
+     "hair": "",
+     "hair_color": "schwarz",
+     "glasses": false,
+     "skin": "mittel",
+     "gender": "m"
+    },
+    "schatten": {
+     "kind": "ghost"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein Mann geht selbstbewusst die Straße entlang",
+     "text": "Drei Gründe, warum wir alle lachen, wenn jemand mitten auf der Straße stolpert.",
+     "image": "Young man walking down the street with a very confident cool expression, arms swinging gently",
+     "who": [
+      "du"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "Drei Gründe"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "3 GRÜNDE"
+     },
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann bleibt hängen und macht einen Ausfallschritt",
+     "text": "Und der letzte Grund hat mich heute vor hundert Leuten komplett bloßgestellt.",
+     "image": "Young man suddenly trips, body leaning forward unnaturally, surprised face",
+     "who": [
+      "du"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "schuh"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "to": "right",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "bloßgestellt"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann schaut sich unruhig nach Menschen um",
+     "text": "Ich lief ganz entspannt durch die Stadt und fühlte mich wie der Hauptdarsteller.",
+     "image": "Young man adjusting his shirt, looking around with a smug smile",
+     "who": [
+      "du"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "to": "right",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "crowd": "walk",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Hauptdarsteller"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "HAUPTDARSTELLER"
+     },
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Sein eigener Schatten streckt ihm das Bein aus",
+     "text": "Plötzlich stellt mir mein eigener Schatten ein Bein, aber so richtig fies.",
+     "image": "Young man stumbling forward while a stylized shadow silhouette on the ground sticks out a foot",
+     "who": [
+      "du",
+      "schatten"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Schatten"
+     ],
+     "status": "SCHATTEN: BÖSE",
+     "overlay": null,
+     "who_desc": "; ",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": ""
+    },
+    {
+     "see": "Er rudert wild mit den Armen in der Luft",
+     "text": "Ich rudere mit den Armen wie ein Pinguin auf der Flucht.",
+     "image": "Young man flailing arms wildly in the air, legs in awkward position",
+     "who": [
+      "du"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Pinguin"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Passant schaut hin und lacht laut",
+     "text": "Erster Grund für das Lachen ist die plötzliche Zerstörung von absoluter Perfektion.",
+     "image": "A bystander pointing and laughing pointing at the stumbling guy",
+     "who": [
+      "passant"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "passant",
+       "action": "laugh",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "crowd": "watch",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Zerstörung"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "GRUND #1",
+      "text": "Zerstörung von Perfektion"
+     },
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik zeigt das Gehirn, das Entwarnung gibt",
+     "text": "Du wirkst eben noch unglaublich cool und in einer Sekunde wie ein nasser Sack.",
+     "image": "Animated graphic comparing cool walk vs funny fall",
+     "who": [],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "nasser Sack"
+     ],
+     "graphic": {
+      "type": "pulse",
+      "value": "1",
+      "label": "EINE SEKUNDE"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann rettet den Sturz in einen schnellen Lauf",
+     "text": "Ich versuchte natürlich so zu tun, als wäre ich einfach spontan losgejoggt.",
+     "image": "Young man awkwardly jogging forward with nervous smile, sweat drop on head",
+     "who": [
+      "du"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "left",
+       "to": "right",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "spontan losgejoggt"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Schatten grinst im Hintergrund",
+     "text": "Zweiter Grund: Dein Gehirn schüttet Stress aus, weil es eine Gefahr vermutet.",
+     "image": "Brain character looking shocked then relaxing with relief",
+     "who": [],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Stress"
+     ],
+     "graphic": {
+      "type": "badge",
+      "kicker": "GEHIRN-REAKTION",
+      "text": "STRESS-ENTLADUNG"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Schautafel Adrenalin strömt ins Herz",
+     "text": "Sieht das Gehirn dann, dass nichts Schlimmes passiert ist, entlädt sich die Spannung.",
+     "image": "Schautafel Adrenalin",
+     "who": [],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "adrenaline"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "insert",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Spannung"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "GRUND #2",
+      "text": "Erleichterung statt Panik"
+     },
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Passant lacht befreit auf",
+     "text": "Das Lachen ist also eigentlich nur ein riesiger Stein, der vom Herzen fällt.",
+     "image": "Bystander relaxing chest with hands out laughing happily",
+     "who": [
+      "passant"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "passant",
+       "action": "laugh",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Lachen"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann läuft wieder stramm und selbstbewusst",
+     "text": "Du denkst vielleicht, dass fiese Schadenfreude der Hauptgrund ist.",
+     "image": "Young man pointing finger as if explaining a theory",
+     "who": [
+      "du"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "to": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Schadenfreude"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Stempel FALSCH schlägt ins Bild",
+     "text": "Falsch, meistens schlägt unsere Empathie die fiese Schadenfreude.",
+     "image": "Graphic overlay indicating strong empathy win",
+     "who": [],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Falsch"
+     ],
+     "graphic": {
+      "type": "compare",
+      "left": "EMPATHIE",
+      "right": "SCHADENFREUDE",
+      "value": "85 %",
+      "sub": "15 %"
+     },
+     "overlay": {
+      "type": "stamp",
+      "text": "FALSCH",
+      "color": "red"
+     },
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann schaut zum zweiten Mal verunsichert nach unten",
+     "text": "Bleibt trotzdem die Frage, warum mein eigener Schatten mich so hassen kann.",
+     "image": "Young man looking angrily down at his dark shadow on the pavement",
+     "who": [
+      "du",
+      "schatten"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "angry",
+       "emote": "?",
+       "pos": "center",
+       "to": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "hassen"
+     ],
+     "status": "SCHATTEN: BÖSE",
+     "overlay": null,
+     "who_desc": "; ",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": ""
+    },
+    {
+     "see": "Er dreht sich um und sieht ein Schild",
+     "text": "Ich drehte mich um und sah das Schild von der Laterne direkt vor mir.",
+     "image": "Young man hitting a streetlamp pole, shocked expression",
+     "who": [
+      "du"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "streetlamp"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "to": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Laterne"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Schatten hebt beide Arme wie zum Jubel",
+     "text": "Dritter Grund: Wir lachen über die pure Ironie unseres eigenen Alltags.",
+     "image": "Silhouette of shadow cheering with hands up on the wall",
+     "who": [
+      "schatten"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "event",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Ironie"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "GRUND #3",
+      "text": "Pure Alltags-Ironie"
+     },
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Mann prallt leise gegen den Mülleimer",
+     "text": "Während ich noch angestrengt cool schaute, lag ich schon im Mülleimer.",
+     "image": "Young man headfirst in a street trash bin, feet sticking out upside down",
+     "who": [
+      "du"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "trash"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "sad",
+       "emote": "!",
+       "pos": "center",
+       "to": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "shot": "wide",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Mülleimer"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Menge ringsum bricht in Gelächter aus",
+     "text": "Fünfzig Passanten jubelten und mein Schatten verneigte sich feierlich vor der Menge.",
+     "image": "Crowd cheering and laughing around the trash bin while shadow bows",
+     "who": [
+      "passant",
+      "schatten"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "trash"
+     ],
+     "actors": [
+      {
+       "id": "passant",
+       "action": "laugh",
+       "emotion": "happy",
+       "emote": "music",
+       "pos": "right",
+       "to": "right",
+       "speaks": false,
+       "hold": ""
+      }
+     ],
+     "crowd": "cheer",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "verneigte sich"
+     ],
+     "status": "SCHATTEN: SIEGER",
+     "overlay": null,
+     "who_desc": "; ",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": ""
+    },
+    {
+     "see": "Der Mann steigt wieder auf und schaut direkt in die Kamera",
+     "text": "Genau deshalb suchen wir sofort nach Ausreden, wenn wir öffentlich stolpern.",
+     "image": "Young man stepping out of trash bin, brushing off shirt, facing front",
+     "who": [
+      "du"
+     ],
+     "place": "strasse",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "öffentlich stolpern"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "schatten"
+  ],
+  "title": "Warum wir lachen, wenn jemand stolpert (Mein Schatten-Drama)",
+  "created": 1796905312.9277742
  }
 }

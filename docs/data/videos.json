@@ -13131,8 +13131,8 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b185c45bbc9db3e06cbf859",
   "error": null,
-  "yt_thumb_at": 1796831762.8643148,
-  "yt_thumb_tries": 2,
+  "yt_thumb_at": 1796905332.792781,
+  "yt_thumb_tries": 3,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7717019478541815073?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
@@ -13544,5 +13544,50 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7717389635130903841?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 333,
+  "category": "tiere",
+  "topic": "Wie trinken Fische eigentlich Ozeanwasser ohne zu vertrocknen? Der salzigste Trick im Tierreich",
+  "status": "rendered",
+  "created": 1796904572.6895385,
+  "title": "Trinken Fische wirklich Ozeanwasser? Der salzigste Trick im Meer",
+  "description": "Warum vertrocknen Fische im Ozean eigentlich nicht?\nFische trinken den ganzen Tag extrem salziges Meerwasser und nutzen ein eingebautes Organ als Filter.\nWas meinst du: Würdest du Meerwasser im Notfall trinken?",
+  "hashtags": [
+   "#shorts",
+   "#tierfakten",
+   "#wissenschaft",
+   "#biologie",
+   "#fische",
+   "#meereswelt",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "trinken fische meereswasser",
+   "fische im ozean",
+   "tierwelt fakten",
+   "warum vertrocknen fische nicht",
+   "biologie erklärt",
+   "salzwasser trinken",
+   "meeresbiologie"
+  ],
+  "thumb_text": "TRINKEN SIE SALZWASSER?",
+  "missing": [
+   "kieme",
+   "urin"
+  ],
+  "cover_ms": 78145,
+  "yt_duration": 52.7,
+  "duration": 78.0,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch kieme, urin. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]

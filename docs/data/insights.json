@@ -1,7 +1,7 @@
 {
- "updated": 1796902752.2509086,
+ "updated": 1796905335.8549066,
  "enough": true,
- "counted": 84,
+ "counted": 85,
  "total": 86,
  "needed": 6,
  "categories": [
@@ -35,11 +35,11 @@
   {
    "slug": "fakten",
    "name": "💡 Fakten",
-   "n": 13,
-   "avg_views": 1731,
-   "avg_likes": 45.9,
-   "like_rate": 2.65,
-   "avg_score": 2450
+   "n": 14,
+   "avg_views": 1709,
+   "avg_likes": 45.0,
+   "like_rate": 2.63,
+   "avg_score": 2414
   },
   {
    "slug": "whatif",
@@ -48,7 +48,7 @@
    "avg_views": 1638,
    "avg_likes": 42.3,
    "like_rate": 2.58,
-   "avg_score": 2284
+   "avg_score": 2285
   },
   {
    "slug": "vergleich",
@@ -115,7 +115,7 @@
   }
  ],
  "weights": {
-  "fakten": 1.14,
+  "fakten": 1.13,
   "grusel": 0.83,
   "tiere": 0.93,
   "whatif": 1.07,
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🤪 Comedy (Ø 1947 Aufrufe, 2.29 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 969 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2180 zu 1567 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2177 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, dinge, gänsehaut, jeder."
  ],
  "words_good": [
@@ -143,8 +143,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "eines",
-  "jede"
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
