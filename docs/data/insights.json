@@ -1,5 +1,5 @@
 {
- "updated": 1796890030.1014137,
+ "updated": 1796891831.406468,
  "enough": true,
  "counted": 84,
  "total": 86,
@@ -9,10 +9,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
-   "avg_views": 1943,
+   "avg_views": 1947,
    "avg_likes": 44.5,
    "like_rate": 2.29,
-   "avg_score": 2629
+   "avg_score": 2633
   },
   {
    "slug": "liebe",
@@ -45,10 +45,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 18,
-   "avg_views": 1637,
+   "avg_views": 1638,
    "avg_likes": 42.3,
    "like_rate": 2.58,
-   "avg_score": 2283
+   "avg_score": 2284
   },
   {
    "slug": "motivation",
@@ -66,16 +66,16 @@
    "avg_views": 1430,
    "avg_likes": 35.9,
    "like_rate": 2.51,
-   "avg_score": 1998
+   "avg_score": 1999
   },
   {
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 7,
-   "avg_views": 1503,
+   "avg_views": 1504,
    "avg_likes": 31.3,
    "like_rate": 2.08,
-   "avg_score": 1981
+   "avg_score": 1982
   },
   {
    "slug": "storys",
@@ -115,7 +115,7 @@
   }
  ],
  "weights": {
-  "fakten": 1.15,
+  "fakten": 1.14,
   "grusel": 0.83,
   "tiere": 0.93,
   "whatif": 1.07,
@@ -125,7 +125,7 @@
   "nachricht": 0.59
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1943 Aufrufe, 2.29 % Likes).",
+  "Stärkste Kategorie: 🤪 Comedy (Ø 1947 Aufrufe, 2.29 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 969 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2176 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, dinge, gänsehaut, jeder."
@@ -143,8 +143,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "jede",
-  "eines"
+  "klassikers",
+  "jede"
  ],
  "top": [
   {
