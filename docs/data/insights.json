@@ -1,5 +1,5 @@
 {
- "updated": 1796900923.934179,
+ "updated": 1796902752.2509086,
  "enough": true,
  "counted": 84,
  "total": 86,
@@ -51,21 +51,21 @@
    "avg_score": 2284
   },
   {
+   "slug": "vergleich",
+   "name": "💰 Wer verdient mehr?",
+   "n": 7,
+   "avg_views": 1531,
+   "avg_likes": 32.0,
+   "like_rate": 2.09,
+   "avg_score": 2020
+  },
+  {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 6,
    "avg_views": 1382,
    "avg_likes": 42.0,
    "like_rate": 3.04,
-   "avg_score": 2019
-  },
-  {
-   "slug": "vergleich",
-   "name": "💰 Wer verdient mehr?",
-   "n": 7,
-   "avg_views": 1530,
-   "avg_likes": 32.0,
-   "like_rate": 2.09,
    "avg_score": 2019
   },
   {
