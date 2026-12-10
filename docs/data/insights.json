@@ -1,10 +1,19 @@
 {
- "updated": 1796914561.5054138,
+ "updated": 1796916370.4689522,
  "enough": true,
- "counted": 85,
+ "counted": 86,
  "total": 86,
  "needed": 6,
  "categories": [
+  {
+   "slug": "motivation",
+   "name": "🔥 Motivation",
+   "n": 7,
+   "avg_views": 1545,
+   "avg_likes": 71.9,
+   "like_rate": 4.65,
+   "avg_score": 2652
+  },
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
@@ -36,10 +45,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1710,
-   "avg_likes": 45.0,
-   "like_rate": 2.63,
-   "avg_score": 2415
+   "avg_views": 1722,
+   "avg_likes": 46.0,
+   "like_rate": 2.67,
+   "avg_score": 2442
   },
   {
    "slug": "whatif",
@@ -54,19 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 7,
-   "avg_views": 1531,
-   "avg_likes": 32.0,
-   "like_rate": 2.09,
-   "avg_score": 2020
-  },
-  {
-   "slug": "motivation",
-   "name": "🔥 Motivation",
-   "n": 6,
-   "avg_views": 1382,
-   "avg_likes": 42.0,
-   "like_rate": 3.04,
-   "avg_score": 2019
+   "avg_views": 1538,
+   "avg_likes": 32.6,
+   "like_rate": 2.12,
+   "avg_score": 2036
   },
   {
    "slug": "tiere",
@@ -115,19 +115,19 @@
   }
  ],
  "weights": {
-  "fakten": 1.13,
-  "grusel": 0.83,
-  "tiere": 0.93,
-  "whatif": 1.07,
-  "comedy": 1.23,
-  "vergleich": 0.94,
-  "motivation": 0.94,
-  "nachricht": 0.59
+  "fakten": 1.11,
+  "grusel": 0.81,
+  "tiere": 0.91,
+  "whatif": 1.04,
+  "comedy": 1.2,
+  "vergleich": 0.93,
+  "motivation": 1.21,
+  "nachricht": 0.57
  },
  "advice": [
-  "Stärkste Kategorie: 🤪 Comedy (Ø 1947 Aufrufe, 2.29 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1545 Aufrufe, 4.65 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 969 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2177 zu 1567 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2236 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, dinge, gänsehaut, jeder."
  ],
  "words_good": [
@@ -143,10 +143,20 @@
   "jeden",
   "countdown",
   "nummer",
-  "jede",
-  "eines"
+  "scheibe",
+  "jede"
  ],
  "top": [
+  {
+   "id": 332,
+   "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
+   "category": "motivation",
+   "views": 2524,
+   "likes": 251,
+   "comments": 0,
+   "shares": 4,
+   "score": 6449
+  },
   {
    "id": 168,
    "title": "Warum du ausgerechnet auf Beerdigungen lachen musst",
@@ -161,11 +171,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3321,
+   "views": 3317,
    "likes": 94,
    "comments": 1,
    "shares": 1,
-   "score": 4801
+   "score": 4797
   },
   {
    "id": 46,
@@ -186,16 +196,6 @@
    "comments": 0,
    "shares": 0,
    "score": 3214
-  },
-  {
-   "id": 124,
-   "title": "5 Dinge, die dein Gehirn tut, während du schläfst",
-   "category": "fakten",
-   "views": 2065,
-   "likes": 69,
-   "comments": 0,
-   "shares": 0,
-   "score": 3100
   }
  ],
  "flop": [
