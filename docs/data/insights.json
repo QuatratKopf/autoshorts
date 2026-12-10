@@ -1,5 +1,5 @@
 {
- "updated": 1796918166.3089252,
+ "updated": 1796919965.549728,
  "enough": true,
  "counted": 86,
  "total": 86,
@@ -10,9 +10,9 @@
    "name": "🔥 Motivation",
    "n": 7,
    "avg_views": 1545,
-   "avg_likes": 71.9,
-   "like_rate": 4.65,
-   "avg_score": 2652
+   "avg_likes": 72.0,
+   "like_rate": 4.66,
+   "avg_score": 2654
   },
   {
    "slug": "comedy",
@@ -21,7 +21,7 @@
    "avg_views": 1947,
    "avg_likes": 44.5,
    "like_rate": 2.29,
-   "avg_score": 2633
+   "avg_score": 2634
   },
   {
    "slug": "liebe",
@@ -125,7 +125,7 @@
   "nachricht": 0.57
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1545 Aufrufe, 4.65 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1545 Aufrufe, 4.66 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 969 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2236 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, dinge, gänsehaut, jeder."
@@ -143,7 +143,7 @@
   "jeden",
   "countdown",
   "nummer",
-  "scheibe",
+  "klassikers",
   "jede"
  ],
  "top": [
@@ -152,10 +152,10 @@
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
    "views": 2524,
-   "likes": 251,
+   "likes": 252,
    "comments": 0,
    "shares": 4,
-   "score": 6449
+   "score": 6464
   },
   {
    "id": 168,
