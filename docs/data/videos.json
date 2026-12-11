@@ -13792,5 +13792,47 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7718095025342549287?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 338,
+  "category": "fakten",
+  "topic": "4 geheime Dinge an Alltagsgegenständen, die fast jeder falsch nutzt",
+  "status": "rendered",
+  "created": 1797019277.6063974,
+  "title": "4 Dinge, die du garantiert falsch nutzt",
+  "description": "Nutzt du diese Alltagsgegenstände auch völlig falsch?\nManche Alltagsgegenstände haben geheime Funktionen, die fast niemand kennt.\nWelchen Trick kanntest du noch nicht?",
+  "hashtags": [
+   "#shorts",
+   "#lifehacks",
+   "#fakten",
+   "#wissen",
+   "#alltagshacks",
+   "#viral",
+   "#fyp"
+  ],
+  "tags": [
+   "lifehacks",
+   "alltagshacks",
+   "geheime funktionen",
+   "tipps und tricks",
+   "fakten",
+   "wissen"
+  ],
+  "thumb_text": "FALSCH GENUTZT!",
+  "missing": [
+   "kleidungsstück"
+  ],
+  "cover_ms": 66440,
+  "yt_duration": 50.6,
+  "duration": 66.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch kleidungsstück. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]

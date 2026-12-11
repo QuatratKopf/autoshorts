@@ -1,717 +1,4 @@
 {
- "2026-12-10 21:00": {
-  "category": "grusel",
-  "topic": "Unerklärliche Phänomene in tiefen Höhlensystemen – Warum Taucher in Höhlen manchmal Schatten sehen, die nicht da sind",
-  "trend": null,
-  "script": {
-   "title": "Höhlentaucher sehen oft rätselhafte Schatten",
-   "description": "Tief unter der Erde sehen Taucher manchmal Dinge, die nicht da sind.\nWärst du mutig genug für einen Tauchgang im Höhlensystem?",
-   "hashtags": [
-    "#shorts",
-    "#grusel",
-    "#tauchen",
-    "#hoehle",
-    "#mysteriös",
-    "#phänomen",
-    "#creepypasta",
-    "#fyp"
-   ],
-   "tags": [
-    "höhlentauchen",
-    "schatten im wasser",
-    "gruselgeschichte",
-    "unerklärliche phänomene",
-    "tiefsee grusel",
-    "stickstoffnarkose",
-    "höhlenmeer"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a terrified cave diver under dark water, flashlight beam cutting through the abyss, large shadowy figure lurking in the murky background",
-    "text": "SCHATTEN IN DER TIEFE"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "taucher": {
-     "shirt": "schwarz",
-     "hat": "helmet",
-     "hair": "",
-     "glasses": false,
-     "skin": "weiß",
-     "gender": "m"
-    },
-    "gehirn": {
-     "kind": "brain"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Ein Taucher gleitet mit Lampe durch eine völlig dunkele Höhle unter Wasser.",
-     "text": "Unerklärliche Schatten beobachten Taucher in tiefen Höhlensystemen.",
-     "image": "Diver floating in dark flooded cave, flashlight beam cutting through water",
-     "who": [
-      "taucher"
-     ],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "flashlight"
-     ],
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Schatten",
-      "beobachten"
-     ],
-     "hud": "TIEFENGANG · 40 METER",
-     "status": "DUNKELHEIT: 100%",
-     "overlay": {
-      "type": "card",
-      "text": "SCHATTEN IM WASSER"
-     },
-     "mood": "scary",
-     "shot": "wide",
-     "crowd": "",
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "taucher",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "cave"
-    },
-    {
-     "see": "Der Taucher sieht eine dunkle Gestalt am Rande seines Lichtkegels.",
-     "text": "Und das Schlimmste ist: Sie bewegen sich völlig synchron mit dir.",
-     "image": "Diver stopping as a dark figure mirrors his posture in the murky background",
-     "who": [
-      "taucher"
-     ],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "flashlight"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "synchron"
-     ],
-     "status": "BEWEGUNG: SYNCHRON",
-     "overlay": null,
-     "mood": "tense",
-     "shot": "wide",
-     "crowd": "",
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "taucher",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "cave",
-     "hud": ""
-    },
-    {
-     "see": "Der Taucher leuchtet die Höhlenwand an, wo das Licht seltsam bricht.",
-     "text": "Viele Extremtaucher berichten von schemenhaften Gestalten in engen Felsspalten.",
-     "image": "Diver pointing torch directly at narrow rock crevice with suspicious shadow",
-     "who": [
-      "taucher"
-     ],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "flashlight"
-     ],
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Gestalten"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "BERICHTE VON TAUCHERN"
-     },
-     "mood": "tense",
-     "shot": "wide",
-     "crowd": "",
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "taucher",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "cave",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Nahaufnahme des Tauchers mit weit aufgerissenen Augen hinter der Maske.",
-     "text": "Du schwimmst weiter und spürst plötzlich einen kalten Druck am Rücken.",
-     "image": "Close-up of diver looking back nervously with wide eyes inside helmet",
-     "who": [
-      "taucher"
-     ],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "kalten Druck"
-     ],
-     "status": "PULS: 130 BPM",
-     "overlay": null,
-     "mood": "scary",
-     "shot": "close",
-     "crowd": "",
-     "actors": [
-      {
-       "id": "taucher",
-       "action": "walk",
-       "emotion": "scared",
-       "pos": "center"
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "cave",
-     "hud": ""
-    },
-    {
-     "see": "Eine Grafik zeigt einen rasenden Herzschlag-Impuls.",
-     "text": "Dein Herz schlägt schneller, doch deine Sauerstoffanzeige sinkt dramatisch schnell.",
-     "image": "Dein Herz schlägt schneller, doch deine Sauerstoffanzeige sinkt dramatisch schnell.",
-     "who": [],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Sauerstoffanzeige"
-     ],
-     "overlay": {
-      "type": "bar",
-      "label": "SAUERSTOFF",
-      "value": 35
-     },
-     "mood": "panic",
-     "shot": "graphic",
-     "graphic": {
-      "type": "pulse",
-      "value": "130",
-      "label": "HERZSCHLAG"
-     },
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "cave",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du denkst vielleicht, dass da unten unentdeckte Monsterechsen hausen.",
-     "text": "Du denkst sofort an unentdeckte Unterwassermonster in der dunklen Tiefe.",
-     "image": "Diver imagining a giant sea creature with teeth lurking in the dark",
-     "who": [
-      "taucher"
-     ],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Unterwassermonster"
-     ],
-     "overlay": null,
-     "mood": "tense",
-     "shot": "wide",
-     "crowd": "",
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "taucher",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "cave",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein rotes NEIN-Stempel-Symbol wird eingeblendet, als der Taucher den Kopf schüttelt.",
-     "text": "Falsch, die Ursache liegt nicht in der Höhle, sondern direkt im Gehirn.",
-     "image": "Diver shaking head while holding flashlight, pointing to his helmeted head",
-     "who": [
-      "taucher"
-     ],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "flashlight"
-     ],
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "im Gehirn"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "FALSCH",
-      "color": "red"
-     },
-     "mood": "calm",
-     "shot": "wide",
-     "crowd": "",
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "taucher",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "cave",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Gehirn als animierte Figur schaut aufgeregt und drückt Alarmknöpfe.",
-     "text": "Vom Dreißig-Meter-Tiefenbereich an entsteht oft eine sogenannte Stickstoffnarkose.",
-     "image": "The brain character panicking and tapping glowing nodes inside a dark space",
-     "who": [
-      "gehirn"
-     ],
-     "place": "labor",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Stickstoffnarkose"
-     ],
-     "hud": "TIEFENGANG · 30 METER",
-     "overlay": {
-      "type": "tag",
-      "text": "TIEFENRAUSCH"
-     },
-     "mood": "calm",
-     "shot": "wide",
-     "crowd": "",
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "gehirn",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "lab",
-     "status": ""
-    },
-    {
-     "see": "Eine Grafik vergleicht den Tiefenrausch mit Alkoholgehalt im Blut.",
-     "text": "Je zehn Meter Tiefe wirkt der Druck wie ein Glas Martini auf nüchternen Magen.",
-     "image": "Je zehn Meter Tiefe wirkt der Druck wie ein Glas Martini auf nüchternen Magen.",
-     "who": [],
-     "place": "labor",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Martini"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "+1 GLAS PRO 10M"
-     },
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "compare",
-      "left": "10 METER DRUCK",
-      "right": "1 GLAS ALKOHOL",
-      "value": "1 Bar",
-      "sub": "Gleicher Effekt"
-     },
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "lab",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zusätzlich wirft die eigene Taschenlampe Schwebeteilchen als verzerrte Schatten an die Felswand.",
-     "image": "Diver shining light on floating dust particles casting weird wall shadows",
-     "who": [
-      "taucher"
-     ],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "flashlight"
-     ],
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "verzerrte Schatten"
-     ],
-     "see": "Lichtstrahl trifft auf Schwebeteilchen im Wasser und erzeugt Schattenspiele.",
-     "overlay": null,
-     "mood": "tense",
-     "shot": "wide",
-     "crowd": "",
-     "actors": [
-      {
-       "id": "taucher",
-       "action": "look_around",
-       "emotion": "worried",
-       "pos": "center",
-       "hold": "flashlight"
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "cave",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein Gehirn versucht die Flecken zu ordnen und baut daraus bedrohliche Gestalten.",
-     "image": "Brain character trying to fit puzzle pieces of dark shapes together nervously",
-     "who": [
-      "gehirn"
-     ],
-     "place": "labor",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "bedrohliche Gestalten"
-     ],
-     "see": "Das Gehirn versucht verzweifelt ein Muster in den dunklen Flecken zu erkennen.",
-     "overlay": {
-      "type": "note",
-      "title": "PAREIDOLIE",
-      "text": "Muster im Chaos sehen"
-     },
-     "mood": "calm",
-     "shot": "wide",
-     "crowd": "",
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "gehirn",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "lab",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch wie erklärt man Schatten, die entgegen der eigenen Schwimmrichtung greifen?",
-     "image": "Diver frozen in shock as a shadow hand reaches against the water current",
-     "who": [
-      "taucher"
-     ],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "flashlight"
-     ],
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "entgegen"
-     ],
-     "see": "Ein Schatten bewegt sich entgegen der Richtung, in die der Taucher schwimmt.",
-     "status": "SCHATTEN: GREIFT",
-     "overlay": null,
-     "mood": "scary",
-     "shot": "wide",
-     "crowd": "",
-     "actors": [
-      {
-       "id": "taucher",
-       "action": "shocked",
-       "emotion": "scared",
-       "pos": "center"
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "cave",
-     "hud": ""
-    },
-    {
-     "text": "In engen Höhlensystemen kommt es immer wieder zu extremen Sinnestäuschungen.",
-     "image": "Diver's abandoned flashlight lying on underwater gravelly cave floor",
-     "who": [],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "flashlight"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "spurlos"
-     ],
-     "see": "Eine verlassene Taschenlampe liegt einsam am Boden einer Tropfsteinhöhle.",
-     "overlay": {
-      "type": "tag",
-      "text": "MEXIKO 2022"
-     },
-     "mood": "scary",
-     "shot": "insert",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "cave",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dunkelheit und Einsamkeit verstärken die Angst vor dem Unbekannten.",
-     "image": "Camera display screen floating underwater with calm blue view",
-     "who": [],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [
-      "display"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "ruhige Wasserfläche"
-     ],
-     "see": "Eine Unterwasserkamera am Boden nimmt das ruhige Wasser ohne Taucher auf.",
-     "overlay": null,
-     "mood": "tense",
-     "shot": "insert",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "cave",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "In solchen Momenten spielt der Kopf den Tauchern oft Streiche.",
-     "image": "A massive shadow silhouette of a giant hand covering the camera lens",
-     "who": [],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "dunkle Hand"
-     ],
-     "see": "Ein riesiger dunkler Schatten legt sich komplett über das Objektiv der Kamera.",
-     "overlay": {
-      "type": "card",
-      "text": "SINNESTÄUSCHUNG"
-     },
-     "mood": "scary",
-     "shot": "event",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "cave",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Angst lässt die eigene Ausrüstung plötzlich bedrohlich wirken.",
-     "image": "Diving equipment drifting slowly into a dark narrow rock tunnel",
-     "who": [],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "flashlight"
-     ],
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Labyrinth"
-     ],
-     "see": "Die Tauchausrüstung wird langsam in einen engen dunklen Tunnel hineingezogen.",
-     "overlay": null,
-     "mood": "scary",
-     "shot": "event",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "cave",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Forscher vermuten bis heute, dass Panik zu Orientierungsverlust führte.",
-     "image": "Scientists in lab coat looking at screen graphs attentively",
-     "who": [],
-     "place": "labor",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Orientierungsverlust"
-     ],
-     "see": "Forscher im Labor untersuchen Daten und Diagramme am Computerbildschirm.",
-     "overlay": {
-      "type": "note",
-      "title": "URSACHE",
-      "text": "Panik & Orientierungslosigkeit"
-     },
-     "mood": "calm",
-     "shot": "wide",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "lab",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber der Mann war ein erfahrener Profi mit über dreihundert Höhlentauchgängen.",
-     "image": "Aber der Mann war ein erfahrener Profi mit über dreihundert Höhlentauchgängen.",
-     "who": [],
-     "place": "labor",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "dreihundert"
-     ],
-     "see": "Eine Zahlen-Einblendung zeigt die enorm hohe Anzahl bisheriger Tauchgänge.",
-     "overlay": null,
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "ERFAHRUNG",
-      "value": "300+",
-      "label": "ERFOLGREICHE TAUCHGÄNGE"
-     },
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "lab",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wenn du also unter Wasser Schatten siehst, denk dran.",
-     "image": "Diver in pitch black cave water looking directly into the viewer's eyes",
-     "who": [
-      "taucher"
-     ],
-     "place": "unterwasser",
-     "backdrop": null,
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "flashlight"
-     ],
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "denk dran"
-     ],
-     "see": "Der Taucher blickt direkt nach vorne in die Dunkelheit und hält die Lampe hoch.",
-     "overlay": null,
-     "mood": "scary",
-     "shot": "wide",
-     "crowd": "",
-     "actors": [
-      {
-       "id": "taucher",
-       "action": "think",
-       "emotion": "scared",
-       "pos": "center",
-       "hold": "flashlight"
-      }
-     ],
-     "who_desc": "",
-     "place_desc": "cave",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "TIEFENGANG · 40 METER",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Höhlentaucher sehen oft rätselhafte Schatten",
-  "created": 1796923604.2398515
- },
  "2026-12-11 13:00": {
   "category": "vergleich",
   "topic": "Zugbegleiter gegen Flugbegleiter: Wer verdient wirklich mehr?",
@@ -2975,5 +2262,809 @@
   ],
   "title": "4 Dinge, die du garantiert falsch nutzt",
   "created": 1797009284.2702053
+ },
+ "2026-12-12 13:00": {
+  "category": "motivation",
+  "topic": "Du wartest nicht auf den richtigen Moment, du hast nur Angst davor, gesehen zu werden",
+  "trend": null,
+  "script": {
+   "title": "Angst vor dem Start? Warum du wirklich wartest",
+   "description": "Du wartest nicht auf den perfekten Moment, du hast Angst!\nWarum wir alle unsere Träume aufschieben und was wirklich hilft.\nMachst du den ersten Schritt heute oder erst Montag?",
+   "hashtags": [
+    "#shorts",
+    "#motivation",
+    "#mindset",
+    "#fokus",
+    "#disziplin",
+    "#erfolg",
+    "#viral"
+   ],
+   "tags": [
+    "motivation deutsch",
+    "aufschieberitis",
+    "prokrastination",
+    "mindset tagesroutine",
+    "fokus",
+    "erfolg mindset",
+    "angst vor scheitern",
+    "selbstdisziplin"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a young person standing before a massive glowing door, hesitant hand reaching forward, high contrast, wide space at top",
+    "text": "ANGST STATT FAUL?"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "lila",
+     "hat": "",
+     "hair": "curly",
+     "gender": "w",
+     "hair_color": "dunkelbraun",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Die Hauptfigur liegt nachts im Bett und starrt aufs helle Handy-Display",
+     "text": "Du bist absolut nicht faul. Du hast einfach nur riesige Angst.",
+     "image": "Character lying in bed in a dark bedroom, glowing phone illuminating face, stressed expression",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Angst"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "3:12 UHR"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur schaut unschlüssig auf den Wecker",
+     "text": "Und der beste Trick deines Gehirns lautet ab sofort: Abwarten.",
+     "image": "Character sitting up on bed, looking at an alarm clock on nightstand nervously",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "wecker"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "pos": "left",
+       "speaks": false
+      },
+      {
+       "id": "gehirn",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "right",
+       "speaks": true,
+       "say": "ABWARTEN!"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Abwarten"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Handy zeigt unzählige Benachrichtigungen",
+     "text": "Du scrollst bis drei Uhr nachts durch sinnlose Videos.",
+     "image": "Character holding phone, screen showing dozens of colorful app notifications",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "close",
+     "camera": "pan_up",
+     "sfx": "whoosh",
+     "highlight": [
+      "scrollst"
+     ],
+     "overlay": {
+      "type": "phone",
+      "title": "3:00 UHR",
+      "items": [
+       "TikTok: Noch 1 Video",
+       "YouTube: Viral Reel"
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur sitzt überfordert vor Büchern am Schreibtisch",
+     "text": "Du redest dir ein, dass noch nicht der richtige Moment ist.",
+     "image": "Character sitting at desk full of heavy books, head in hands",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "sad",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "richtige"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Kalender zeigt, wie Tage vergehen",
+     "text": "Erst nächsten Montag. Erst nach den Prüfungen. Erst im neuen Jahr.",
+     "image": "A calendar hanging on wall with days being crossed out fast",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "kalender"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "graphic",
+     "camera": "shake",
+     "sfx": "pop",
+     "highlight": [
+      "Montag"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "VERSCHOBEN",
+      "color": "red"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur starrt verzweifelt auf einen überfüllten Kalender",
+     "text": "Aber dieser perfekte Moment kommt niemals, denn was bremst dich wirklich?",
+     "image": "Character staring at wall full of calendar sheets, shrugging in frustration",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "kalender"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "niemals"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Schloss symbolisiert die Blockade im Kopf",
+     "text": "Was dich wirklich bremst, ist der Schrecken vor Fehlern.",
+     "image": "Character standing before a giant floating padlock, hesitant to touch it",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "vorhängeschloss"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "shot": "wide",
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "Fehlern"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ANGST VOR FEHLERN"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Menschen schauen auf die Hauptfigur, die mitten im Raum steht",
+     "text": "Du hast Angst, dass andere dein Versuchen bewerten oder lachen.",
+     "image": "Character standing center stage in dark room while shadow figures watch",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "watch",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "bewerten"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur rennt schweißgebadet auf der Stelle",
+     "text": "Du denkst, Talent entscheidet alles – falsch, Erfolg gehört den peinlichen Anfängern.",
+     "image": "Character running on a treadmill, looking exhausted",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "falsch"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FALSCH",
+      "color": "red"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Vergleich zwischen Reden und Handeln",
+     "text": "Erfolg gehört den Leuten, die einfach peinlich anfangen.",
+     "image": "Character holding a sign reading GO while stumbling forward cheerfully",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "offleft",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "walk",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "pan_left",
+     "sfx": "ding",
+     "highlight": [
+      "anfangen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "EINFACH MACHEN"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik über tägliche kleine Schritte",
+     "text": "Ein Prozent pro Tag reicht völlig, aber wie startest du heute sofort?",
+     "image": "A bar chart rapidly rising up to top",
+     "who": [],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Ein Prozent"
+     ],
+     "overlay": null,
+     "graphic": {
+      "type": "chart",
+      "kicker": "FORTSCHRITT",
+      "value": "+3700%",
+      "label": "PRO JAHR"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur schaltet den Flugmodus am Handy ein",
+     "text": "Schalte heute dein Handy für exakt dreißig Minuten stumm.",
+     "image": "Character pressing airplane mode button on phone with clear focus",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "close",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "stumm"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "30 MINUTEN FOKUS"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur schreibt konzentriert ein Wort in ein Heft",
+     "text": "Schreibe nur einen einzigen Satz für dein großes Projekt auf.",
+     "image": "Character writing determinedly in a notebook on a clean desk",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table",
+      "stift"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "einzigen Satz"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur zieht Sportkleidung an und schnürt Schuhe",
+     "text": "Mach genau fünf Liegestütze direkt jetzt auf dem Boden.",
+     "image": "Character doing push-ups on carpet with determined face",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "schuh"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "jetzt"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "LIEGESTÜTZE",
+      "value": 5
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur geht festen Schrittes durch eine offene Tür",
+     "text": "Warte nicht auf Mut, denn Mut entsteht erst beim Gehen.",
+     "image": "Character stepping through a bright open doorway into light",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "offleft",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "pan_right",
+     "sfx": "ding",
+     "highlight": [
+      "Mut"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur steht stolz oben auf einem Gipfel",
+     "text": "Niemand kümmert sich um deine Fehler so sehr wie du.",
+     "image": "Character standing on mountain top looking over valley confidently",
+     "who": [
+      "du"
+     ],
+     "place": "mountain",
+     "backdrop": {
+      "sky": "sunset",
+      "ground": "rock",
+      "elements": [
+       "mountains"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Fehler"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur hebt jubelnd die Arme",
+     "text": "Unperfekt gestartet schlägt jedes Mal das perfekte Nachdenken.",
+     "image": "Character celebrating in front of desk with arms raised high",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "dance",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Unperfekt"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "MERKSATZ",
+      "text": "Einfach anfangen!"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Notizzettel mit der Aufschrift für schwere Tage",
+     "text": "Speicher dir dieses Video für deine ganz harten Tage ab.",
+     "image": "Character holding a bookmark card in front of camera",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "day",
+     "weather": "",
+     "props": [
+      "post-it"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "close",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Speicher"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur schaut entschlossen in die Kamera",
+     "text": "Denn du bist wirklich nicht faul.",
+     "image": "Character looking directly at camera with a confident nod",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "backdrop": null,
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "close",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "nicht faul"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "JETZT STARTEN"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Angst vor dem Start? Warum du wirklich wartest",
+  "created": 1797019787.5589135
  }
 }

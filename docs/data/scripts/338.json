@@ -1,0 +1,394 @@
+{
+ "title": "4 Dinge, die du garantiert falsch nutzt",
+ "scenes": [
+  {
+   "text": "Vier Alltagsgegenstände, die du dein ganzes Leben lang falsch benutzt.",
+   "see": "Du stehst überrascht in der Küche und zeigst auf vier Gegenstände.",
+   "place": "kitchen",
+   "props": [
+    {
+     "type": "glass"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "event"
+  },
+  {
+   "text": "Und der letzte Trick spart dir ab heute bei jedem Einkauf bares Geld.",
+   "see": "Du hältst überrascht eine Getränkedose in der Hand.",
+   "place": "kitchen",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "dose",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Erstens: Das Loch im Dosenlaschen-Verschluss ist nicht nur zum Öffnen da.",
+   "see": "Nahaufnahme der Dose mit Strohhalm in der Lasche.",
+   "place": "kitchen",
+   "props": [
+    {
+     "type": "cans"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm"
+  },
+  {
+   "text": "Dreh die Lasche um, steck den Strohhalm durch, und er schwimmt nie wieder hoch.",
+   "see": "Du drehst die Lasche herum und steckst den Halm durch.",
+   "place": "kitchen",
+   "props": [
+    {
+     "type": "lib_strohhalm"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "dose",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Die Kohlensäure drückt leichte Plastikhalme nämlich sonst ständig nach oben.",
+   "see": "Ein Strohhalm steigt durch Kohlensäure aus der Dose auf.",
+   "place": "kitchen",
+   "props": [
+    {
+     "type": "glass"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "event",
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "AUFTRIEB"
+   }
+  },
+  {
+   "text": "Zweitens: Kennst du die kleinen Seitenteile an der Alufolien-Packung?",
+   "see": "Du stehst nachdenklich vor einem Alufolien-Karton.",
+   "place": "kitchen",
+   "props": [
+    {
+     "type": "lib_alufolie"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "box",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Wenn du die eingedrückten Laschen nach innen schiebst, bleibt die Rolle fest in der Schachtel.",
+   "see": "Du drückst die Lasche an der Seite des Kartons ein.",
+   "place": "kitchen",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "box",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "happy",
+   "overlay": {
+    "type": "note",
+    "title": "GEHEIM-TAB",
+    "text": "Reindrücken hält die Rolle"
+   }
+  },
+  {
+   "text": "Du denkst, das ist Deko? Falsch, ohne die Sperre rollt dir das Teil ständig auf den Boden.",
+   "see": "Du ziehst wütend an einer Alufolie und die ganze Rolle fliegt heraus.",
+   "place": "kitchen",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "worried",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Drittens: Der Pappbehälter vom Asia-Lieferservice ist kein tiefer Topf.",
+   "see": "Du sitzt im Wohnzimmer mit einer Asia-Food-Box.",
+   "place": "livingroom",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "box",
+     "facing": "left",
+     "say": "",
+     "pos": 800
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Man kann die Kanten auseinanderklappen und hat sofort einen flachen Pappteller vor sich.",
+   "see": "Du faltest die Box auseinander, sodass sie ein flacher Teller wird.",
+   "place": "livingroom",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "box",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "happy"
+  },
+  {
+   "text": "Das spart dir nach jedem Essen mindestens fünf Minuten nervigen Abwasch.",
+   "see": "Vergleichs-Grafik zwischen Abwasch und Teller-Falten.",
+   "place": "livingroom",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "number",
+    "kicker": "ABWASCH",
+    "value": "5 Min.",
+    "label": ""
+   }
+  },
+  {
+   "text": "Viertens: Die kleinen Stoffstreifen mit Zusatzknopf an neuer Kleidung.",
+   "see": "Du schaust neugierig auf ein kleines Schild an einem Kleidungsstück.",
+   "place": "livingroom",
+   "props": [
+    {
+     "type": "lib_stoffstreifen"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Die meisten glauben, das Stück ist als Flickzeug gedacht.",
+   "see": "Du schüttelst ungläubig den Kopf.",
+   "place": "livingroom",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Stimmt aber gar nicht, es ist ein Testfeld für dein Waschmittel.",
+   "see": "Stempel VERSTECKT blendet sich über einem Waschmittel-Symbol ein.",
+   "place": "livingroom",
+   "props": [
+    {
+     "type": "lib_waschmittel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "event",
+   "mood": "calm",
+   "overlay": {
+    "type": "stamp",
+    "color": "purple",
+    "text": "TESTFELD"
+   }
+  },
+  {
+   "text": "So testest du Fleckenentferner, bevor du dir deinen achtziger Euro Pulli ruinierst.",
+   "see": "Eine ruinierte, eingelaufene Jacke liegt in einer Waschmaschine.",
+   "place": "kitchen",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "shot": "insert",
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "ACHTZIG EURO GESPART"
+   }
+  },
+  {
+   "text": "Im Jahr verkaufen Hersteller weltweit Milliarden solcher Textilmuster.",
+   "see": "Ein Kalender-Zähler zeigt gespartes Geld durch ruinierte Kleidung.",
+   "place": "kitchen",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "number",
+    "kicker": "WELTWEITE PRODUKTION",
+    "value": "MILLIARDEN",
+    "label": "TEXTILMUSTER",
+    "dark": false
+   }
+  },
+  {
+   "text": "Jetzt weißt du Bescheid und nutzt diese Dinge endlich richtig.",
+   "see": "Du schaust lachend und zufrieden in die Kamera.",
+   "place": "kitchen",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "letter",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "happy"
+  },
+  {
+   "text": "Und das schützt dich vor lauter Fehlern, wie etwa diesen.",
+   "see": "Du deutest mit der Hand in den Kreis zurück zum Anfang.",
+   "place": "kitchen",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  }
+ ]
+}
