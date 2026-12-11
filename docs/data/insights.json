@@ -1,5 +1,5 @@
 {
- "updated": 1796986738.9992127,
+ "updated": 1796988552.6003458,
  "enough": true,
  "counted": 86,
  "total": 87,
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1741,
+   "avg_views": 1743,
    "avg_likes": 47.4,
    "like_rate": 2.72,
-   "avg_score": 2482
+   "avg_score": 2485
   },
   {
    "slug": "mysterien",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 7,
-   "avg_views": 1544,
+   "avg_views": 1543,
    "avg_likes": 33.0,
    "like_rate": 2.14,
-   "avg_score": 2048
+   "avg_score": 2047
   },
   {
    "slug": "tiere",
@@ -74,7 +74,7 @@
    "n": 8,
    "avg_views": 1432,
    "avg_likes": 35.9,
-   "like_rate": 2.51,
+   "like_rate": 2.5,
    "avg_score": 2000
   },
   {
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 5,
-   "avg_views": 1254,
+   "avg_views": 1255,
    "avg_likes": 34.0,
    "like_rate": 2.71,
-   "avg_score": 1782
+   "avg_score": 1783
   },
   {
    "slug": "musik",
@@ -143,7 +143,7 @@
   "jeden",
   "countdown",
   "nummer",
-  "scheibe",
+  "klassikers",
   "jede"
  ],
  "top": [
@@ -151,21 +151,21 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2719,
+   "views": 2718,
    "likes": 265,
    "comments": 0,
    "shares": 4,
-   "score": 6854
+   "score": 6853
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3414,
+   "views": 3413,
    "likes": 94,
    "comments": 1,
    "shares": 1,
-   "score": 4894
+   "score": 4893
   },
   {
    "id": 168,
