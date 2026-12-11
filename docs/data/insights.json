@@ -1,5 +1,5 @@
 {
- "updated": 1796981345.6312952,
+ "updated": 1796983149.588493,
  "enough": true,
  "counted": 86,
  "total": 87,
@@ -18,10 +18,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
-   "avg_views": 1948,
+   "avg_views": 1949,
    "avg_likes": 44.5,
    "like_rate": 2.29,
-   "avg_score": 2634
+   "avg_score": 2635
   },
   {
    "slug": "liebe",
@@ -38,8 +38,8 @@
    "n": 14,
    "avg_views": 1739,
    "avg_likes": 47.4,
-   "like_rate": 2.72,
-   "avg_score": 2479
+   "like_rate": 2.73,
+   "avg_score": 2480
   },
   {
    "slug": "mysterien",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 7,
-   "avg_views": 1542,
-   "avg_likes": 32.7,
-   "like_rate": 2.12,
-   "avg_score": 2042
+   "avg_views": 1543,
+   "avg_likes": 32.9,
+   "like_rate": 2.13,
+   "avg_score": 2044
   },
   {
    "slug": "tiere",
@@ -120,7 +120,7 @@
   "tiere": 0.91,
   "whatif": 1.03,
   "comedy": 1.19,
-  "vergleich": 0.92,
+  "vergleich": 0.93,
   "motivation": 1.23,
   "nachricht": 0.57
  },
@@ -143,29 +143,29 @@
   "jeden",
   "countdown",
   "nummer",
-  "klassikers",
-  "scheibe"
+  "scheibe",
+  "eines"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2719,
+   "views": 2718,
    "likes": 265,
    "comments": 0,
    "shares": 4,
-   "score": 6854
+   "score": 6853
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3410,
+   "views": 3412,
    "likes": 94,
    "comments": 1,
    "shares": 1,
-   "score": 4890
+   "score": 4892
   },
   {
    "id": 168,
