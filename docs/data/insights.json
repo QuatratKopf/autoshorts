@@ -1,5 +1,5 @@
 {
- "updated": 1797009304.106715,
+ "updated": 1797011178.3962805,
  "enough": true,
  "counted": 87,
  "total": 89,
@@ -36,7 +36,7 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1747,
+   "avg_views": 1748,
    "avg_likes": 47.6,
    "like_rate": 2.72,
    "avg_score": 2491
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1261,
+   "avg_views": 1264,
    "avg_likes": 33.7,
-   "like_rate": 2.67,
-   "avg_score": 1786
+   "like_rate": 2.66,
+   "avg_score": 1789
   },
   {
    "slug": "musik",
@@ -143,29 +143,29 @@
   "jeden",
   "countdown",
   "nummer",
-  "klassikers",
-  "eines"
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2724,
+   "views": 2723,
    "likes": 265,
    "comments": 0,
    "shares": 4,
-   "score": 6859
+   "score": 6858
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3445,
+   "views": 3450,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 4955
+   "score": 4960
   },
   {
    "id": 168,
