@@ -1,5 +1,5 @@
 {
- "updated": 1797025570.5932796,
+ "updated": 1797027373.9384758,
  "enough": true,
  "counted": 87,
  "total": 89,
@@ -9,7 +9,7 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 7,
-   "avg_views": 1575,
+   "avg_views": 1576,
    "avg_likes": 73.9,
    "like_rate": 4.69,
    "avg_score": 2712
@@ -18,7 +18,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
-   "avg_views": 1950,
+   "avg_views": 1951,
    "avg_likes": 44.8,
    "like_rate": 2.3,
    "avg_score": 2641
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1747,
+   "avg_views": 1749,
    "avg_likes": 47.6,
    "like_rate": 2.72,
-   "avg_score": 2491
+   "avg_score": 2492
   },
   {
    "slug": "mysterien",
@@ -54,16 +54,16 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 18,
-   "avg_views": 1639,
+   "avg_views": 1640,
    "avg_likes": 42.4,
    "like_rate": 2.59,
-   "avg_score": 2289
+   "avg_score": 2290
   },
   {
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 7,
-   "avg_views": 1551,
+   "avg_views": 1550,
    "avg_likes": 33.0,
    "like_rate": 2.13,
    "avg_score": 2054
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1294,
+   "avg_views": 1296,
    "avg_likes": 34.3,
    "like_rate": 2.65,
-   "avg_score": 1828
+   "avg_score": 1832
   },
   {
    "slug": "musik",
@@ -125,9 +125,9 @@
   "nachricht": 0.57
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1575 Aufrufe, 4.69 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1576 Aufrufe, 4.69 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 971 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2251 zu 1567 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2252 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, dinge, jeder, gänsehaut."
  ],
  "words_good": [
@@ -140,10 +140,10 @@
   "remix",
   "spiegel",
   "unbekannte",
-  "bekanntes",
-  "glas",
   "lied",
+  "bekanntes",
   "erkennst",
+  "glas",
   "jeden"
  ],
  "top": [
@@ -151,21 +151,21 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2723,
+   "views": 2726,
    "likes": 265,
    "comments": 0,
    "shares": 4,
-   "score": 6858
+   "score": 6861
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3445,
+   "views": 3462,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 4955
+   "score": 4972
   },
   {
    "id": 168,
