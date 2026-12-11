@@ -13540,8 +13540,8 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b19acdc1f3450a526a5205a",
   "error": null,
-  "yt_thumb_at": 1796919961.9733856,
-  "yt_thumb_tries": 2,
+  "yt_thumb_at": 1796992214.7590854,
+  "yt_thumb_tries": 3,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7717389635130903841?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
@@ -13684,5 +13684,59 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7717773614782696743?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 336,
+  "category": "vergleich",
+  "topic": "Zugbegleiter gegen Flugbegleiter: Wer verdient wirklich mehr?",
+  "status": "published",
+  "created": 1796991255.2387857,
+  "title": "Zugbegleiter gegen Flugbegleiter: Wer verdient mehr?",
+  "description": "Zugbegleiter gegen Flugbegleiter im Gehaltsduell\nFinde heraus, wer am Ende des Monats reicher ist\nZu wem würdest du gehen? Schreib's in die Kommentare.",
+  "hashtags": [
+   "#shorts",
+   "#fyp",
+   "#viral",
+   "#gehalt",
+   "#beruf",
+   "#vergleich",
+   "#zug",
+   "#flugzeug"
+  ],
+  "tags": [
+   "zugbegleiter",
+   "flugbegleiter",
+   "gehalt",
+   "verdienst",
+   "beruf",
+   "vergleich",
+   "bahn",
+   "flug",
+   "geld",
+   "arbeit",
+   "einkommen"
+  ],
+  "thumb_text": "WER VERDIENT MEHR?",
+  "missing": null,
+  "cover_ms": 72589,
+  "yt_duration": 56.8,
+  "duration": 72.5,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b1beb31e32ca191e02af60b",
+  "yt_status": "public",
+  "yt_id": "eTSJxndqysU",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b1beb31e32ca191e02af60b",
+  "error": null,
+  "yt_thumb_at": 1796992216.5588121,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

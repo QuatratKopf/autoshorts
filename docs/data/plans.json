@@ -1,709 +1,4 @@
 {
- "2026-12-10 13:00": {
-  "category": "tiere",
-  "topic": "Wie trinken Fische eigentlich Ozeanwasser ohne zu vertrocknen? Der salzigste Trick im Tierreich",
-  "trend": null,
-  "script": {
-   "title": "Trinken Fische wirklich Ozeanwasser? Der salzigste Trick im Meer",
-   "description": "Warum vertrocknen Fische im Ozean eigentlich nicht?\nFische trinken den ganzen Tag extrem salziges Meerwasser und nutzen ein eingebautes Organ als Filter.\nWas meinst du: Würdest du Meerwasser im Notfall trinken?",
-   "hashtags": [
-    "#shorts",
-    "#tierfakten",
-    "#wissenschaft",
-    "#biologie",
-    "#fische",
-    "#meereswelt",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "trinken fische meereswasser",
-    "fische im ozean",
-    "tierwelt fakten",
-    "warum vertrocknen fische nicht",
-    "biologie erklärt",
-    "salzwasser trinken",
-    "meeresbiologie"
-   ],
-   "thumbnail": {
-    "place": "underwater",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "glass",
-     "fish"
-    ],
-    "weather": "",
-    "image": "Close-up of a blue cartoon fish inside clear ocean water, holding a tiny glass of saltwater with a straw, wide shocked eyes, light shimmering through water",
-    "text": "TRINKEN SIE SALZWASSER?"
-   },
-   "wishes": [
-    "meersalz"
-   ],
-   "toon": true,
-   "cast": {
-    "fisch": {
-     "kind": "fish",
-     "speaks": true
-    },
-    "du": {
-     "shirt": "blau",
-     "hair": "curly",
-     "hair_color": "braun",
-     "gender": "w",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Ein Taucher schaut fasziniert auf einen Schwarm Fische im Meer.",
-     "text": "Drei tierische Tricks sorgen dafür, dass Fische im Salzwasser nicht vertrocknen.",
-     "image": "Cartoon fish holding a tiny glass of water in deep sea, looking directly at camera.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "drei"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "3 TRICKS"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Nahaufnahme eines Kiemensystems, das wie ein technisches Filterwerk blinkt.",
-     "text": "Und der letzte Trick funktioniert fast wie eine eingebaute Filteranlage.",
-     "image": "Girl on beach looking at a glass of ocean water with a worried expression.",
-     "who": [
-      "du"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Filteranlage"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [
-      "fish"
-     ],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Person versucht Meerwasser zu trinken und spuckt es entsetzt aus.",
-     "text": "Wenn du einen Liter Meerwasser trinkst, verlierst du mehr Wasser als du aufnimmst.",
-     "image": "Girl in kitchen spitting out salty water from a glass with shocked face.",
-     "who": [
-      "du"
-     ],
-     "place": "beach",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "verlierst"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "GEFÄHRLICH"
-     },
-     "time": "day",
-     "props": [
-      "glass"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik: Menschliche Nieren arbeiten überlastet, rote Warnzeichen blinken.",
-     "text": "Deine Nieren schaffen es schlicht nicht, so viel Salz wieder auszuscheiden.",
-     "image": "Graphic displaying human kidney outline with high salt icons around it.",
-     "who": [],
-     "place": "hospital",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Nieren"
-     ],
-     "shot": "wide",
-     "graphic": {
-      "type": "compare",
-      "left": "KÖRPER",
-      "right": "MEER",
-      "value": "0,9 %",
-      "sub": "3,5 %"
-     },
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Gegenüberstellung: Mensch schwitzt am Strand, Fisch schwimmt entspannt im Meer.",
-     "text": "Meeresfische haben aber genau das umgekehrte Problem wie wir Menschen.",
-     "image": "Cartoon fish sucking ocean water rapidly with wide open mouth.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "umgekehrte"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "fisch",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafische Veranschaulichung: Wassermoleküle strömen durch Osmose aus der Fischhaut.",
-     "text": "Wegen der Osmose zieht das salzige Wasser ständig Feuchtigkeit aus ihrem Körper.",
-     "image": "Diagram showing arrows pulling water out of a fish body into blue ocean.",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Osmose"
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "FEUCHTIGKEITSVERLUST",
-      "value": "24/7",
-      "label": "DURCH OSMOSE"
-     },
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Fisch saugt ununterbrochen große Mengen Meerwasser in sich hinein.",
-     "text": "Trick Nummer eins lautet also: Fische trinken pausenlos riesige Mengen Ozeanwasser.",
-     "image": "Fish gulping down streams of ocean water continuously with determined face.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "pausenlos"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "TRICK #1",
-      "text": "Pausenlos trinken"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Person kratzt sich verwirrt am Kopf und zeigt auf den Fisch.",
-     "text": "Du denkst vielleicht, sie pinkeln das meiste Salz einfach wieder aus.",
-     "image": "Girl holding tiny sample tube, looking confused with eyebrows raised.",
-     "who": [
-      "du"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "pinkeln"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein großes rotes X erscheint, die Figur schüttelt energisch den Kopf.",
-     "text": "Falsch, das wäre ein riesiger Fehler.",
-     "image": "Fish shaking head side to side with cross eyes and fins crossed.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Falsch"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "FALSCH",
-      "color": "red"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Detailaufnahme der Kiemen, die aktiv weiße Salzpartikel abgeben.",
-     "text": "Trick Nummer zwei: Sie scheiden das meiste Salz direkt über die Kiemen aus.",
-     "image": "Fish proudly pointing at glowing bright red gills on its side.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Kiemen"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "TRICK #2",
-      "text": "Salz über Kiemen abgeben"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Zelluläre Ebene: Chloridzellen befördern Salzionen kraftvoll nach außen.",
-     "text": "Spezielle Chloridzellen pumpen dort die Salzionen mit voller Kraft zurück ins Meer.",
-     "image": "Microscopic view of specialized cells pumping out tiny salt crystals.",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Chloridzellen"
-     ],
-     "shot": "insert",
-     "props": [
-      "chloridzelle"
-     ],
-     "overlay": null,
-     "time": "day",
-     "actors": [],
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Zwei Teelöffel Salz schweben im Wasser neben einer Fragezeichen-Grafik.",
-     "text": "Das entspricht pro Tag zwei gehäuften Teelöffeln Meersalz, aber wohin fließt der verbleibende Rest?",
-     "image": "Pile of salt on ocean floor with fish standing proudly next to it.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zwei"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "SALZAUSSTOSS",
-      "value": 2,
-      "unit": "TEELÖFFEL",
-      "sub": "PRO TAG"
-     },
-     "time": "day",
-     "props": [
-      "pile"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Fisch schwimmt nah an die Kamera, während sein Innenleben aufleuchtet.",
-     "text": "Aber was passiert mit dem restlichen Salz im Fischkörper?",
-     "image": "Girl staring at chalk board with math symbols, looking puzzled.",
-     "who": [
-      "du"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "restlichen"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Fisch-Niere scheidet hochkonzentrierte Salzverbindungen ab.",
-     "text": "Hier kommt der dritte Trick: Ihre Nieren produzieren extrem konzentrierten Urin.",
-     "image": "Fish pointing at tiny drop of highly concentrated liquid.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dritte"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "TRICK #3",
-      "text": "Konzentrierter Urin"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Wasser-Tröpfchen bleiben im Körper des Fisches gefangen.",
-     "text": "So verlieren sie so gut wie kein kostbares Wasser an die Umgebung.",
-     "image": "Graphic showcasing water drop shielded safely inside fish body.",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "kostbares"
-     ],
-     "shot": "wide",
-     "graphic": {
-      "type": "badge",
-      "kicker": "EFFIZIENZ",
-      "text": "99% WASSER GESICHERT"
-     },
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Futuristische Entsalzungsanlage als Symbolbild über dem Fisch.",
-     "text": "Ihre Organe arbeiten also ständig als hochmoderne Entsalzungsanlage.",
-     "image": "Fish wearing sunglasses floating happily in crystal clear ocean water.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Entsalzungsanlage"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "SUPERKRAFT"
-     },
-     "time": "day",
-     "props": [
-      "generator"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Süßwasserfisch im See schüttelt den Kopf und verweigert das Trinken.",
-     "text": "Süßwasserfische trinken übrigens fast gar nichts, weil sie sonst platzen würden.",
-     "image": "Freshwater fish swollen like a balloon looking scared at tiny water drop.",
-     "who": [],
-     "place": "lake",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "platzen"
-     ],
-     "shot": "wide",
-     "props": [],
-     "overlay": null,
-     "time": "day",
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "shake",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die drei Tricks werden auf einer Tafel im Wasser zusammengefasst.",
-     "text": "Am Ende bleiben also genau drei Anpassungen, die das Überleben sichern.",
-     "image": "Girl nodding happily while holding up three fingers in kitchen.",
-     "who": [
-      "du"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "drei"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "kieme",
-   "teelöffel",
-   "urin"
-  ],
-  "title": "Trinken Fische wirklich Ozeanwasser? Der salzigste Trick im Meer",
-  "created": 1796840514.029699
- },
  "2026-12-10 18:00": {
   "category": "comedy",
   "topic": "Warum wir über stolpernde Menschen lachen müssen – und wie mein eigenen Schatten mich auf der Straße gedemütigt hat",
@@ -3013,5 +2308,820 @@
   "needs": [],
   "title": "Zugbegleiter gegen Flugbegleiter: Wer verdient mehr?",
   "created": 1796934380.739278
+ },
+ "2026-12-11 18:00": {
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, dein altes Tastenhandy aus der Schublade zu holen – bis am letzten Tag eine Sprachnachricht von dir selbst eingeht, die von gestern stammt.",
+  "trend": null,
+  "script": {
+   "title": "Eine unbekannte Nummer schickt dir einen Countdown",
+   "description": "Was würdest du tun, wenn dir eine fremde Nummer schreibt?\nEin unheimlicher Countdown verlangt seltsame Dinge.\nBefolgst du die Anweisungen bis zum Schluss?",
+   "hashtags": [
+    "#shorts",
+    "#fyp",
+    "#viral",
+    "#mystery",
+    "#creepy",
+    "#storytime",
+    "#grusel",
+    "#tiktokgermany"
+   ],
+   "tags": [
+    "unbekannte nummer",
+    "mystery story",
+    "gruselgeschichte",
+    "countdown",
+    "tastenhandy",
+    "kurzgeschichte",
+    "spuk",
+    "nachrichten",
+    "mysteriös"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a teenager looking terrified in a dark bedroom at night, glowing blue phone light illuminating face, holding a retro button phone",
+    "text": "SCHRECKLICHE NACHRICHT"
+   },
+   "wishes": [
+    "tastenhandy"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grau",
+     "hat": "",
+     "hair": "",
+     "glasses": false,
+     "skin": "hell",
+     "gender": "m",
+     "hair_color": "braun"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Du liegst nachts im Bett und erschrickst wegen deines aufleuchtenden Handys.",
+     "text": "Eine unbekannte Nummer schickt dir einen tödlichen Countdown.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "vibriert",
+      "unbekannte"
+     ],
+     "hud": "TAG 1 · 3:12 UHR",
+     "status": "STATUS: NORMALE NACHT",
+     "overlay": null,
+     "shot": "close",
+     "who_details": [
+      "du"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "image": "Eine unbekannte Nummer schickt dir einen tödlichen Countdown.",
+     "who_desc": "",
+     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window"
+    },
+    {
+     "see": "Eine gruselige Chat-Nachricht erscheint auf dem Display im dunklen Zimmer.",
+     "text": "Du liest die kurzen Zeilen im dunklen Zimmer. Öffne niemals die Tür.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "niemals",
+      "Tür"
+     ],
+     "overlay": {
+      "type": "message",
+      "kicker": "UNBEKANNT",
+      "lines": [
+       "In sieben Tagen",
+       "beginnt es.",
+       "Hol dein altes Handy.",
+       "!Öffne niemals die Tür."
+      ]
+     },
+     "shot": "graphic",
+     "graphic": {
+      "type": "message",
+      "kicker": "UNBEKANNT",
+      "lines": [
+       "In sieben Tagen",
+       "beginnt es.",
+       "Hol dein altes Handy.",
+       "!Öffne niemals die Tür."
+      ]
+     },
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "scary",
+     "image": "Du liest die kurzen Zeilen im dunklen Zimmer. Öffne niemals die Tür.",
+     "who_desc": "",
+     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du hältst es für einen Scherz und löschst die Nachricht sofort wieder.",
+     "see": "Du schüttelst den Kopf und wischst die Nachricht auf dem Handy weg.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Scherz",
+      "löschst"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GELÖSCHT",
+      "color": "red"
+     },
+     "shot": "wide",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "image": "Du hältst es für einen Scherz und löschst die Nachricht sofort wieder.",
+     "who_desc": "",
+     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Doch direkt danach vibriert das Handy erneut. Der Absender kennt deine Geheimnisse.",
+     "see": "Das Handy leuchtet wieder auf und du schaust unruhig darauf.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "vibriert",
+      "Geheimnisse"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ER WEISS ALLES"
+     },
+     "shot": "close",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "image": "Doch direkt danach vibriert das Handy erneut. Der Absender kennt deine Geheimnisse.",
+     "who_desc": "",
+     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "In deinem Kühlschrank liegt eine halbe Pizza. Und ein kaputter Regenschirm.",
+     "see": "Du stehst in der Küche vor dem geöffneten Kühlschrank und starrst hinein.",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Kühlschrank",
+      "Regenschirm"
+     ],
+     "hud": "TAG 1 · 3:15 UHR",
+     "overlay": null,
+     "shot": "wide",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "fridge",
+      "pizza",
+      "umbrella"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "image": "In deinem Kühlschrank liegt eine halbe Pizza. Und ein kaputter Regenschirm.",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Du prüfst nach. Es stimmt genau. Dir läuft es eiskalt den Rücken runter.",
+     "see": "Du schaust ungläubig auf die Pizza und den Schirm im Kühlschrank.",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "stimmt",
+      "eiskalt"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "VOLLTREFFER"
+     },
+     "shot": "wide",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "fridge"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "image": "Du prüfst nach. Es stimmt genau. Dir läuft es eiskalt den Rücken runter.",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sieben Tage verbleiben noch. Der eigentliche Countdown beginnt genau jetzt.",
+     "see": "Eine große schwarze Kapitelkarte kündigt den Countdown an.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Sieben Tage",
+      "Countdown"
+     ],
+     "hud": "TAG 1",
+     "status": "COUNTDOWN: 7 TAGE",
+     "overlay": {
+      "type": "chapter",
+      "value": "7",
+      "text": "TAGE ÜBRIG"
+     },
+     "shot": "graphic",
+     "graphic": {
+      "type": "chapter",
+      "value": "7",
+      "text": "TAGE ÜBRIG"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "image": "Sieben Tage verbleiben noch. Der eigentliche Countdown beginnt genau jetzt.",
+     "who_desc": "",
+     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window"
+    },
+    {
+     "text": "Erste Anweisung. Such dein altes Tastenhandy ganz unten in der Schublade.",
+     "see": "Du wühlst verunsichert in deiner Schreibtischschublade.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Anweisung",
+      "Tastenhandy"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "BEFEHL #1",
+      "text": "Alttelefon suchen"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "image": "Erste Anweisung. Such dein altes Tastenhandy ganz unten in der Schublade.",
+     "who_desc": "",
+     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du findest das alte Gerät tatsächlich tief unter deinen alten Schulsachen.",
+     "see": "Du ziehst ein altes Knochen-Handy staubig aus der Schublade.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "findest",
+      "Gerät"
+     ],
+     "status": "STATUS: HANDY GEFUNDEN",
+     "overlay": null,
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "tastenhandy"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "tastenhandy"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "image": "Du findest das alte Gerät tatsächlich tief unter deinen alten Schulsachen.",
+     "who_desc": "",
+     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
+     "hud": ""
+    },
+    {
+     "text": "Fünf Tage noch. Kaufe dreihundert Dosen Suppe und verstecke alles.",
+     "see": "Die Kapitelkarte springt weiter auf Tag fünf.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Fünf Tage",
+      "Dosen"
+     ],
+     "hud": "TAG 3",
+     "status": "COUNTDOWN: 5 TAGE",
+     "overlay": {
+      "type": "chapter",
+      "value": "5",
+      "text": "TAGE ÜBRIG"
+     },
+     "shot": "graphic",
+     "graphic": {
+      "type": "chapter",
+      "value": "5",
+      "text": "TAGE ÜBRIG"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "image": "Fünf Tage noch. Kaufe dreihundert Dosen Suppe und verstecke alles.",
+     "who_desc": "",
+     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window"
+    },
+    {
+     "text": "Du schleppst kistenweise Konserven nach Hause. Was passiert hier bloß?",
+     "see": "Du schiebst einen überfüllten Einkaufswagen voller Dosen durch den Supermarkt.",
+     "who": [
+      "du"
+     ],
+     "place": "supermarket",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Konserven",
+      "passiert"
+     ],
+     "status": "DOSEN: 300 STÜCK",
+     "overlay": {
+      "type": "counter",
+      "label": "DOSEN VORRAT",
+      "value": 300,
+      "unit": "STÜCK"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "cart",
+      "cans"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "left",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "watch",
+     "mood": "tense",
+     "image": "Du schleppst kistenweise Konserven nach Hause. Was passiert hier bloß?",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Drei Tage verbleiben. Gehe in den Keller und suche eine Geheimtür.",
+     "see": "Die Kapitelkarte wechselt düster zu Tag drei.",
+     "who": [],
+     "place": "basement",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Drei Tage",
+      "Geheimtür"
+     ],
+     "hud": "TAG 5",
+     "status": "COUNTDOWN: 3 TAGE",
+     "overlay": {
+      "type": "chapter",
+      "value": "3",
+      "text": "TAGE ÜBRIG"
+     },
+     "shot": "graphic",
+     "graphic": {
+      "type": "chapter",
+      "value": "3",
+      "text": "TAGE ÜBRIG"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "scary",
+     "image": "Drei Tage verbleiben. Gehe in den Keller und suche eine Geheimtür.",
+     "who_desc": "",
+     "place_desc": "Dimly lit basement, stone walls, dusty shelves, wooden floorboards"
+    },
+    {
+     "text": "Hinter alten Holzbrettern entdeckst du eine Eisentür, aber wer hat sie verschlossen?",
+     "see": "Du leuchtest mit einer Taschenlampe im dunklen Keller auf eine alte Tür.",
+     "who": [
+      "du"
+     ],
+     "place": "basement",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Holzbrettern",
+      "Eisentür"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "VERSTECK"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "door",
+      "dielenbrett"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "flashlight"
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "image": "Hinter alten Holzbrettern entdeckst du eine Eisentür, aber wer hat sie verschlossen?",
+     "who_desc": "",
+     "place_desc": "Dimly lit basement, stone walls, dusty shelves, wooden floorboards",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sag niemandem etwas davon. Aber der Nachbar schaut schon misstrauisch.",
+     "see": "Ein älterer Nachbar beobachtet dich scharf im Flur.",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "niemandem",
+      "misstrauisch"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "WARNUNG",
+      "text": "Schweigen halten"
+     },
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "image": "Sag niemandem etwas davon. Aber der Nachbar schaut schon misstrauisch.",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein einziger Tag verbleibt. Im Fernsehen läuft eine komische Eilmeldung.",
+     "see": "Eine Nachrichtensendung berichtet auf dem TV über Vorfälle.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Ein einziger",
+      "Eilmeldung"
+     ],
+     "hud": "TAG 7",
+     "status": "COUNTDOWN: 1 TAG",
+     "overlay": {
+      "type": "news",
+      "kicker": "EILMELDUNG",
+      "text": "RÄTSELHAFTE SIGNALE",
+      "sub": "Bundesweite Verwirrung"
+     },
+     "shot": "graphic",
+     "graphic": {
+      "type": "news",
+      "kicker": "EILMELDUNG",
+      "text": "RÄTSELHAFTE SIGNALE",
+      "sub": "Bundesweite Verwirrung"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "image": "Ein einziger Tag verbleibt. Im Fernsehen läuft eine komische Eilmeldung.",
+     "who_desc": "",
+     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window"
+    },
+    {
+     "text": "Das alte Tastenhandy fängt plötzlich laut an zu piepen.",
+     "see": "Das kleine Tastenhandy auf dem Tisch leuchtet grell auf und wackelt.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Tastenhandy",
+      "piepen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ANRUF"
+     },
+     "shot": "wide",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "tastenhandy"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "image": "Das alte Tastenhandy fängt plötzlich laut an zu piepen.",
+     "who_desc": "",
+     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Eine Sprachnachricht geht ein. Du drückst zitternd auf Wiedergabe.",
+     "see": "Du hältst das Tastenhandy nah an dein Ohr.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "close",
+     "sfx": "none",
+     "highlight": [
+      "Sprachnachricht",
+      "Wiedergabe"
+     ],
+     "status": "AUDIO: LÄUFT",
+     "overlay": null,
+     "shot": "close",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "tastenhandy"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true,
+       "hold": "tastenhandy"
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "image": "Eine Sprachnachricht geht ein. Du drückst zitternd auf Wiedergabe.",
+     "who_desc": "",
+     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
+     "hud": ""
+    },
+    {
+     "text": "Es ist deine eigene Stimme von gestern. Lass die Tür zu.",
+     "see": "Du starrst voller Panik auf das kleine Telefon in deiner Hand.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "eigene Stimme",
+      "Tür zu"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "DEINE STIMME!"
+     },
+     "shot": "wide",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "tastenhandy"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "tastenhandy"
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "image": "Es ist deine eigene Stimme von gestern. Lass die Tür zu.",
+     "who_desc": "",
+     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Plötzlich klopft es laut an deiner Zimmertür. Drei Uhr zwölf.",
+     "see": "Du drehst dich erschrocken zur Zimmertür um, während es klopft.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "klopft",
+      "Drei Uhr zwölf"
+     ],
+     "hud": "3:12 UHR",
+     "overlay": {
+      "type": "choice",
+      "a": "Tür öffnen",
+      "b": "Im Bett verstecken"
+     },
+     "shot": "wide",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "image": "Plötzlich klopft es laut an deiner Zimmertür. Drei Uhr zwölf.",
+     "who_desc": "",
+     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
+     "status": ""
+    }
+   ],
+   "hud": "TAG 1 · 3:12 UHR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Eine unbekannte Nummer schickt dir einen Countdown",
+  "created": 1796992195.1076007
  }
 }
