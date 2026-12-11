@@ -1,5 +1,5 @@
 {
- "updated": 1797011178.3962805,
+ "updated": 1797012969.3539436,
  "enough": true,
  "counted": 87,
  "total": 89,
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1264,
+   "avg_views": 1267,
    "avg_likes": 33.7,
    "like_rate": 2.66,
-   "avg_score": 1789
+   "avg_score": 1792
   },
   {
    "slug": "musik",
@@ -143,8 +143,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "scheibe",
-  "klassikers"
+  "eines",
+  "scheibe"
  ],
  "top": [
   {
