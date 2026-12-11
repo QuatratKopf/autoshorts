@@ -1,5 +1,5 @@
 {
- "updated": 1797021987.1425745,
+ "updated": 1797023775.516677,
  "enough": true,
  "counted": 87,
  "total": 89,
@@ -18,7 +18,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
-   "avg_views": 1950,
+   "avg_views": 1951,
    "avg_likes": 44.8,
    "like_rate": 2.3,
    "avg_score": 2641
@@ -141,9 +141,9 @@
   "spiegel",
   "unbekannte",
   "bekanntes",
-  "glas",
   "lied",
   "erkennst",
+  "glas",
   "jeden"
  ],
  "top": [
