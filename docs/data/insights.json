@@ -1,5 +1,5 @@
 {
- "updated": 1796950689.235844,
+ "updated": 1796952481.1371224,
  "enough": true,
  "counted": 86,
  "total": 87,
@@ -63,7 +63,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 7,
-   "avg_views": 1541,
+   "avg_views": 1542,
    "avg_likes": 32.7,
    "like_rate": 2.12,
    "avg_score": 2041
@@ -143,8 +143,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "jede",
-  "eines"
+  "klassikers",
+  "scheibe"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3403,
+   "views": 3406,
    "likes": 94,
    "comments": 1,
    "shares": 1,
-   "score": 4883
+   "score": 4886
   },
   {
    "id": 168,
