@@ -1,5 +1,5 @@
 {
- "updated": 1796947088.9675615,
+ "updated": 1796948885.0312574,
  "enough": true,
  "counted": 86,
  "total": 87,
@@ -57,7 +57,7 @@
    "avg_views": 1639,
    "avg_likes": 42.3,
    "like_rate": 2.58,
-   "avg_score": 2286
+   "avg_score": 2285
   },
   {
    "slug": "vergleich",
@@ -66,7 +66,7 @@
    "avg_views": 1541,
    "avg_likes": 32.7,
    "like_rate": 2.12,
-   "avg_score": 2041
+   "avg_score": 2040
   },
   {
    "slug": "tiere",
@@ -143,8 +143,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "klassikers",
-  "eines"
+  "eines",
+  "jede"
  ],
  "top": [
   {
@@ -181,11 +181,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2632,
+   "views": 2631,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3532
+   "score": 3531
   },
   {
    "id": 77,
