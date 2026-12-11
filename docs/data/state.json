@@ -1,7 +1,6 @@
 {
- "last_category": "nachricht",
+ "last_category": "fakten",
  "done_slots": [
-  "2026-11-21 18:00",
   "2026-11-21 21:00",
   "2026-11-22 13:00",
   "2026-11-22 18:00",
@@ -60,7 +59,8 @@
   "2026-12-10 13:00",
   "2026-12-10 18:00",
   "2026-12-10 21:00",
-  "2026-12-11 13:00"
+  "2026-12-11 13:00",
+  "2026-12-11 18:00"
  ],
  "used_queue": [
   "qkv0cbgez",
@@ -77,31 +77,31 @@
   "qrsauuc3k",
   "qa5v1ywsb"
  ],
- "last_stats": 1797006675.2893245,
- "next_id": 337,
+ "last_stats": 1797009304.1067042,
+ "next_id": 338,
  "connected": {
   "youtube": {
    "name": "Wissens Wert 💬",
    "since": "2026-11-10"
   }
  },
- "voice_wps": 2.575,
+ "voice_wps": 2.54,
  "last_trends": 1797006675.294862,
  "tiktok_handle": "wissens..wert",
  "last_poster": {
   "hero": "",
-  "palette": 1,
-  "video": 336
+  "palette": 3,
+  "video": 337
  },
  "cat_credit": {
-  "fakten": 3.9400000000000057,
-  "tiere": 0.47000000000000064,
-  "whatif": -0.8599999999999957,
-  "comedy": 0.06000000000000316,
-  "vergleich": -2.6099999999999954,
-  "motivation": 2.1200000000000037,
-  "grusel": -2.0999999999999996,
-  "nachricht": -3.5999999999999988
+  "fakten": -2.7099999999999946,
+  "tiere": 1.3800000000000008,
+  "whatif": 0.18000000000000438,
+  "comedy": 1.2600000000000031,
+  "vergleich": -1.6799999999999953,
+  "motivation": 3.3500000000000036,
+  "grusel": -1.3299999999999996,
+  "nachricht": -3.029999999999999
  },
  "bounce_songs": [
   "cc:a0374037-c7fc-4467-94de-28d2e36fc183",

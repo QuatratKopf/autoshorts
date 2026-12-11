@@ -13739,5 +13739,57 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7718021034808528161?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 337,
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, dein altes Tastenhandy aus der Schublade zu holen – bis am letzten Tag eine Sprachnachricht von dir selbst eingeht, die von gestern stammt.",
+  "status": "published",
+  "created": 1797008642.4483852,
+  "title": "Eine unbekannte Nummer schickt dir einen Countdown",
+  "description": "Was würdest du tun, wenn dir eine fremde Nummer schreibt?\nEin unheimlicher Countdown verlangt seltsame Dinge.\nBefolgst du die Anweisungen bis zum Schluss?",
+  "hashtags": [
+   "#shorts",
+   "#fyp",
+   "#viral",
+   "#mystery",
+   "#creepy",
+   "#storytime",
+   "#grusel",
+   "#tiktokgermany"
+  ],
+  "tags": [
+   "unbekannte nummer",
+   "mystery story",
+   "gruselgeschichte",
+   "countdown",
+   "tastenhandy",
+   "kurzgeschichte",
+   "spuk",
+   "nachrichten",
+   "mysteriös"
+  ],
+  "thumb_text": "SCHRECKLICHE NACHRICHT",
+  "missing": null,
+  "cover_ms": 81087,
+  "yt_duration": 73.1,
+  "duration": 81.0,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "noir",
+  "mp4": true,
+  "zernio_id": "6b1c2e7d850353ade667690d",
+  "yt_status": "public",
+  "yt_id": "reETKxp_6CA",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b1c2e7d850353ade667690d",
+  "error": null,
+  "yt_thumb_at": 1797009301.7252667,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

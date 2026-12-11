@@ -1,781 +1,4 @@
 {
- "2026-12-10 18:00": {
-  "category": "comedy",
-  "topic": "Warum wir über stolpernde Menschen lachen müssen – und wie mein eigenen Schatten mich auf der Straße gedemütigt hat",
-  "trend": null,
-  "script": {
-   "title": "Warum wir lachen, wenn jemand stolpert (Mein Schatten-Drama)",
-   "description": "Ich wollte nur lässig laufen, aber mein Schatten hatte ganz andere Pläne für mich.\nLachst du sofort los oder hilft dein Gehirn?",
-   "hashtags": [
-    "#shorts",
-    "#comedy",
-    "#fail",
-    "#lustig",
-    "#storytime",
-    "#relatable",
-    "#deutsch",
-    "#viral"
-   ],
-   "tags": [
-    "stolpern",
-    "warum wir lachen",
-    "alltag comedy",
-    "schatten",
-    "peinliche momente",
-    "psychologie einfach erklärt",
-    "schadenfreude"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a young man tripping dramatically over nothing on a sidewalk, wide open eyes, comedic panicked expression, background minimalist street",
-    "text": "SCHATTEN SCHLÄGT ZU"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "rot",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "dunkelbraun",
-     "glasses": false,
-     "skin": "weiß",
-     "gender": "m"
-    },
-    "passant": {
-     "shirt": "blau",
-     "hat": "cap",
-     "hair": "",
-     "hair_color": "schwarz",
-     "glasses": false,
-     "skin": "mittel",
-     "gender": "m"
-    },
-    "schatten": {
-     "kind": "ghost"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Ein Mann geht selbstbewusst die Straße entlang",
-     "text": "Drei Gründe, warum wir alle lachen, wenn jemand mitten auf der Straße stolpert.",
-     "image": "Young man walking down the street with a very confident cool expression, arms swinging gently",
-     "who": [
-      "du"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "pan_right",
-     "sfx": "whoosh",
-     "highlight": [
-      "Drei Gründe"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "3 GRÜNDE"
-     },
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann bleibt hängen und macht einen Ausfallschritt",
-     "text": "Und der letzte Grund hat mich heute vor hundert Leuten komplett bloßgestellt.",
-     "image": "Young man suddenly trips, body leaning forward unnaturally, surprised face",
-     "who": [
-      "du"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "schuh"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "fall",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "to": "right",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "bloßgestellt"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann schaut sich unruhig nach Menschen um",
-     "text": "Ich lief ganz entspannt durch die Stadt und fühlte mich wie der Hauptdarsteller.",
-     "image": "Young man adjusting his shirt, looking around with a smug smile",
-     "who": [
-      "du"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "to": "right",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "crowd": "walk",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Hauptdarsteller"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "HAUPTDARSTELLER"
-     },
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Sein eigener Schatten streckt ihm das Bein aus",
-     "text": "Plötzlich stellt mir mein eigener Schatten ein Bein, aber so richtig fies.",
-     "image": "Young man stumbling forward while a stylized shadow silhouette on the ground sticks out a foot",
-     "who": [
-      "du",
-      "schatten"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "fall",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Schatten"
-     ],
-     "status": "SCHATTEN: BÖSE",
-     "overlay": null,
-     "who_desc": "; ",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": ""
-    },
-    {
-     "see": "Er rudert wild mit den Armen in der Luft",
-     "text": "Ich rudere mit den Armen wie ein Pinguin auf der Flucht.",
-     "image": "Young man flailing arms wildly in the air, legs in awkward position",
-     "who": [
-      "du"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Pinguin"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Passant schaut hin und lacht laut",
-     "text": "Erster Grund für das Lachen ist die plötzliche Zerstörung von absoluter Perfektion.",
-     "image": "A bystander pointing and laughing pointing at the stumbling guy",
-     "who": [
-      "passant"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "passant",
-       "action": "laugh",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "to": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "crowd": "watch",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Zerstörung"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "GRUND #1",
-      "text": "Zerstörung von Perfektion"
-     },
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zeigt das Gehirn, das Entwarnung gibt",
-     "text": "Du wirkst eben noch unglaublich cool und in einer Sekunde wie ein nasser Sack.",
-     "image": "Animated graphic comparing cool walk vs funny fall",
-     "who": [],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "nasser Sack"
-     ],
-     "graphic": {
-      "type": "pulse",
-      "value": "1",
-      "label": "EINE SEKUNDE"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann rettet den Sturz in einen schnellen Lauf",
-     "text": "Ich versuchte natürlich so zu tun, als wäre ich einfach spontan losgejoggt.",
-     "image": "Young man awkwardly jogging forward with nervous smile, sweat drop on head",
-     "who": [
-      "du"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "left",
-       "to": "right",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "spontan losgejoggt"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Schatten grinst im Hintergrund",
-     "text": "Zweiter Grund: Dein Gehirn schüttet Stress aus, weil es eine Gefahr vermutet.",
-     "image": "Brain character looking shocked then relaxing with relief",
-     "who": [],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Stress"
-     ],
-     "graphic": {
-      "type": "badge",
-      "kicker": "GEHIRN-REAKTION",
-      "text": "STRESS-ENTLADUNG"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Schautafel Adrenalin strömt ins Herz",
-     "text": "Sieht das Gehirn dann, dass nichts Schlimmes passiert ist, entlädt sich die Spannung.",
-     "image": "Schautafel Adrenalin",
-     "who": [],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "adrenaline"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "insert",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Spannung"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "GRUND #2",
-      "text": "Erleichterung statt Panik"
-     },
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Passant lacht befreit auf",
-     "text": "Das Lachen ist also eigentlich nur ein riesiger Stein, der vom Herzen fällt.",
-     "image": "Bystander relaxing chest with hands out laughing happily",
-     "who": [
-      "passant"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "passant",
-       "action": "laugh",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "to": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Lachen"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann läuft wieder stramm und selbstbewusst",
-     "text": "Du denkst vielleicht, dass fiese Schadenfreude der Hauptgrund ist.",
-     "image": "Young man pointing finger as if explaining a theory",
-     "who": [
-      "du"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "to": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Schadenfreude"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Stempel FALSCH schlägt ins Bild",
-     "text": "Falsch, meistens schlägt unsere Empathie die fiese Schadenfreude.",
-     "image": "Graphic overlay indicating strong empathy win",
-     "who": [],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Falsch"
-     ],
-     "graphic": {
-      "type": "compare",
-      "left": "EMPATHIE",
-      "right": "SCHADENFREUDE",
-      "value": "85 %",
-      "sub": "15 %"
-     },
-     "overlay": {
-      "type": "stamp",
-      "text": "FALSCH",
-      "color": "red"
-     },
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann schaut zum zweiten Mal verunsichert nach unten",
-     "text": "Bleibt trotzdem die Frage, warum mein eigener Schatten mich so hassen kann.",
-     "image": "Young man looking angrily down at his dark shadow on the pavement",
-     "who": [
-      "du",
-      "schatten"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "angry",
-       "emote": "?",
-       "pos": "center",
-       "to": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "hassen"
-     ],
-     "status": "SCHATTEN: BÖSE",
-     "overlay": null,
-     "who_desc": "; ",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": ""
-    },
-    {
-     "see": "Er dreht sich um und sieht ein Schild",
-     "text": "Ich drehte mich um und sah das Schild von der Laterne direkt vor mir.",
-     "image": "Young man hitting a streetlamp pole, shocked expression",
-     "who": [
-      "du"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "streetlamp"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "to": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Laterne"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Schatten hebt beide Arme wie zum Jubel",
-     "text": "Dritter Grund: Wir lachen über die pure Ironie unseres eigenen Alltags.",
-     "image": "Silhouette of shadow cheering with hands up on the wall",
-     "who": [
-      "schatten"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "event",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Ironie"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "GRUND #3",
-      "text": "Pure Alltags-Ironie"
-     },
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann prallt leise gegen den Mülleimer",
-     "text": "Während ich noch angestrengt cool schaute, lag ich schon im Mülleimer.",
-     "image": "Young man headfirst in a street trash bin, feet sticking out upside down",
-     "who": [
-      "du"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "trash"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "fall",
-       "emotion": "sad",
-       "emote": "!",
-       "pos": "center",
-       "to": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "shot": "wide",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Mülleimer"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Menge ringsum bricht in Gelächter aus",
-     "text": "Fünfzig Passanten jubelten und mein Schatten verneigte sich feierlich vor der Menge.",
-     "image": "Crowd cheering and laughing around the trash bin while shadow bows",
-     "who": [
-      "passant",
-      "schatten"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "trash"
-     ],
-     "actors": [
-      {
-       "id": "passant",
-       "action": "laugh",
-       "emotion": "happy",
-       "emote": "music",
-       "pos": "right",
-       "to": "right",
-       "speaks": false,
-       "hold": ""
-      }
-     ],
-     "crowd": "cheer",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "verneigte sich"
-     ],
-     "status": "SCHATTEN: SIEGER",
-     "overlay": null,
-     "who_desc": "; ",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": ""
-    },
-    {
-     "see": "Der Mann steigt wieder auf und schaut direkt in die Kamera",
-     "text": "Genau deshalb suchen wir sofort nach Ausreden, wenn wir öffentlich stolpern.",
-     "image": "Young man stepping out of trash bin, brushing off shirt, facing front",
-     "who": [
-      "du"
-     ],
-     "place": "strasse",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "to": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "öffentlich stolpern"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "city street with sidewalk, modern shop fronts, bright sunny day",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "schatten"
-  ],
-  "title": "Warum wir lachen, wenn jemand stolpert (Mein Schatten-Drama)",
-  "created": 1796905312.9277742
- },
  "2026-12-10 21:00": {
   "category": "grusel",
   "topic": "Unerklärliche Phänomene in tiefen Höhlensystemen – Warum Taucher in Höhlen manchmal Schatten sehen, die nicht da sind",
@@ -3123,5 +2346,634 @@
   "needs": [],
   "title": "Eine unbekannte Nummer schickt dir einen Countdown",
   "created": 1796992195.1076007
+ },
+ "2026-12-11 21:00": {
+  "category": "fakten",
+  "topic": "4 geheime Dinge an Alltagsgegenständen, die fast jeder falsch nutzt",
+  "trend": null,
+  "script": {
+   "title": "4 Dinge, die du garantiert falsch nutzt",
+   "description": "Nutzt du diese Alltagsgegenstände auch völlig falsch?\nManche Alltagsgegenstände haben geheime Funktionen, die fast niemand kennt.\nWelchen Trick kanntest du noch nicht?",
+   "hashtags": [
+    "#shorts",
+    "#lifehacks",
+    "#fakten",
+    "#wissen",
+    "#alltagshacks",
+    "#viral",
+    "#fyp"
+   ],
+   "tags": [
+    "lifehacks",
+    "alltagshacks",
+    "geheime funktionen",
+    "tipps und tricks",
+    "fakten",
+    "wissen"
+   ],
+   "thumbnail": {
+    "image": "Close-up cartoon illustration of a character staring in total shock at a takeaway paper Chinese food container unfolded into a flat plate, dramatic background lighting, strong contrast",
+    "text": "FALSCH GENUTZT!"
+   },
+   "wishes": [
+    "dose"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "lila",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "gender": "w",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Du stehst überrascht in der Küche und zeigst auf vier Gegenstände.",
+     "text": "Vier Alltagsgegenstände, die du dein ganzes Leben lang falsch benutzt.",
+     "image": "Character in the kitchen pointing at everyday items on the counter with a shocked face",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Vier",
+      "falsch"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du hältst überrascht eine Getränkedose in der Hand.",
+     "text": "Und der letzte Trick spart dir ab heute bei jedem Einkauf bares Geld.",
+     "image": "Character holds a soda can, looking amazed",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "bares Geld"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "dose"
+      }
+     ],
+     "mood": "calm",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "clear": false,
+     "see": "Nahaufnahme der Dose mit Strohhalm in der Lasche.",
+     "text": "Erstens: Das Loch im Dosenlaschen-Verschluss ist nicht nur zum Öffnen da.",
+     "image": "Close-up of a soda can tab flipped over holding a straw",
+     "who": [],
+     "place": "kitchen",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Erstens",
+      "Dosenlaschen-Verschluss"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "TRICK 1"
+     },
+     "actors": [],
+     "mood": "calm",
+     "shot": "insert",
+     "props": [
+      "dose"
+     ],
+     "who_desc": "",
+     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du drehst die Lasche herum und steckst den Halm durch.",
+     "text": "Dreh die Lasche um, steck den Strohhalm durch, und er schwimmt nie wieder hoch.",
+     "image": "Character turning the soda tab and inserting a straw smoothly",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Strohhalm",
+      "nie wieder"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true,
+       "hold": "dose"
+      }
+     ],
+     "mood": "happy",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Strohhalm steigt durch Kohlensäure aus der Dose auf.",
+     "text": "Die Kohlensäure drückt leichte Plastikhalme nämlich sonst ständig nach oben.",
+     "image": "Physics diagram showing carbonation bubbles pushing a straw upwards",
+     "who": [],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zwei Bar"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "AUFTRIEB"
+     },
+     "actors": [],
+     "mood": "calm",
+     "shot": "event",
+     "graphic": {
+      "type": "number",
+      "kicker": "DRUCK IN DER DOSE",
+      "value": "2 BAR",
+      "label": "KRAFT NACH OBEN"
+     },
+     "props": [
+      "dose",
+      "glass"
+     ],
+     "who_desc": "",
+     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst nachdenklich vor einem Alufolien-Karton.",
+     "text": "Zweitens: Kennst du die kleinen Seitenteile an der Alufolien-Packung?",
+     "image": "Character looking closely at the side of an aluminum foil box",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Zweitens",
+      "Alufolien-Packung"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "TRICK 2"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true,
+       "hold": "box"
+      }
+     ],
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du drückst die Lasche an der Seite des Kartons ein.",
+     "text": "Wenn du die eingedrückten Laschen nach innen schiebst, bleibt die Rolle fest in der Schachtel.",
+     "image": "Hands pushing in the cardboard side tabs of a foil box",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Rolle fest"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "GEHEIM-TAB",
+      "text": "Reindrücken hält die Rolle"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "box"
+      }
+     ],
+     "mood": "happy",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du ziehst wütend an einer Alufolie und die ganze Rolle fliegt heraus.",
+     "text": "Du denkst, das ist Deko? Falsch, ohne die Sperre rollt dir das Teil ständig auf den Boden.",
+     "image": "Character accidentally dropping the whole foil roll on the floor in frustration",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Falsch",
+      "auf den Boden"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "worried",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du sitzt im Wohnzimmer mit einer Asia-Food-Box.",
+     "text": "Drittens: Der Pappbehälter vom Asia-Lieferservice ist kein tiefer Topf.",
+     "image": "Character sitting with a takeout box on the sofa",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Drittens",
+      "Asia-Lieferservice"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "TRICK 3"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "box"
+      }
+     ],
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "Cozy cartoon living room with a green sofa and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du faltest die Box auseinander, sodass sie ein flacher Teller wird.",
+     "text": "Man kann die Kanten auseinanderklappen und hat sofort einen flachen Pappteller vor sich.",
+     "image": "Character unfolding the takeaway container into a flat plate",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "flachen Pappteller"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "box"
+      }
+     ],
+     "mood": "happy",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "Cozy cartoon living room with a green sofa and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Vergleichs-Grafik zwischen Abwasch und Teller-Falten.",
+     "text": "Das spart dir nach jedem Essen mindestens fünf Minuten nervigen Abwasch.",
+     "image": "Graphic comparison showing washing dishes vs unfolding cardboard plate",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "fünf Minuten"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "ZEIT GESPART",
+      "sub": "PRO ESSEN",
+      "unit": "MINUTEN",
+      "value": 5
+     },
+     "actors": [],
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "compare",
+      "kicker": "ZEITAUFWAND",
+      "left": "ABWASCH",
+      "right": "TELLER",
+      "sub": "5 Min.",
+      "value": "5 Min."
+     },
+     "who_desc": "",
+     "place_desc": "Cozy cartoon living room with a green sofa and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schaust neugierig auf ein kleines Schild an einem Kleidungsstück.",
+     "text": "Viertens: Die kleinen Stoffstreifen mit Zusatzknopf an neuer Kleidung.",
+     "image": "Character closely inspecting the extra fabric swatch attached to new clothes",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Viertens",
+      "Stoffstreifen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "TRICK 4"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "Cozy cartoon living room with a green sofa and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schüttelst ungläubig den Kopf.",
+     "text": "Die meisten glauben, das Stück ist als Flickzeug gedacht.",
+     "image": "Character holding a needle and thread looking confused",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Flickzeug"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "calm",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "Cozy cartoon living room with a green sofa and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Stempel VERSTECKT blendet sich über einem Waschmittel-Symbol ein.",
+     "text": "Stimmt aber gar nicht, es ist ein Testfeld für dein Waschmittel.",
+     "image": "Icon of laundry detergent bottle with a large checkmark",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Testfeld",
+      "Waschmittel"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "color": "purple",
+      "text": "TESTFELD"
+     },
+     "actors": [],
+     "mood": "calm",
+     "shot": "event",
+     "who_desc": "",
+     "place_desc": "Cozy cartoon living room with a green sofa and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine ruinierte, eingelaufene Jacke liegt in einer Waschmaschine.",
+     "text": "So testest du Fleckenentferner, bevor du dir deinen achtziger Euro Pulli ruinierst.",
+     "image": "A ruined shrunk sweater inside a washing machine",
+     "who": [],
+     "place": "kitchen",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "achtzig Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ACHTZIG EURO GESPART"
+     },
+     "actors": [],
+     "mood": "tense",
+     "shot": "insert",
+     "props": [
+      "jacke"
+     ],
+     "who_desc": "",
+     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Kalender-Zähler zeigt gespartes Geld durch ruinierte Kleidung.",
+     "text": "Im Jahr verkaufen Hersteller weltweit Milliarden solcher Textilmuster.",
+     "image": "Global map showing icons of textile swatches popping up everywhere",
+     "who": [],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Milliarden"
+     ],
+     "overlay": null,
+     "actors": [],
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "WELTWEITE PRODUKTION",
+      "label": "TEXTILMUSTER",
+      "value": "BILLIONEN"
+     },
+     "who_desc": "",
+     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schaust lachend und zufrieden in die Kamera.",
+     "text": "Jetzt weißt du Bescheid und nutzt diese Dinge endlich richtig.",
+     "image": "Character smiling confidently at the camera",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "endlich richtig"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "happy",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du deutest mit der Hand in den Kreis zurück zum Anfang.",
+     "text": "Und das schützt dich vor lauter Fehlern, wie etwa diesen.",
+     "image": "Character making a looping gesture towards the viewer with a wink",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "Fehlern"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "SCHLEIFE!"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "happy",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "strohhalm",
+   "alufolie",
+   "kleidungsstück",
+   "waschmittel"
+  ],
+  "title": "4 Dinge, die du garantiert falsch nutzt",
+  "created": 1797009284.2702053
  }
 }

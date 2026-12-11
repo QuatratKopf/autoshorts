@@ -1,8 +1,8 @@
 {
- "updated": 1797006675.2927294,
+ "updated": 1797009304.106715,
  "enough": true,
  "counted": 87,
- "total": 88,
+ "total": 89,
  "needed": 6,
  "categories": [
   {
@@ -21,7 +21,7 @@
    "avg_views": 1949,
    "avg_likes": 44.5,
    "like_rate": 2.29,
-   "avg_score": 2635
+   "avg_score": 2636
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1746,
+   "avg_views": 1747,
    "avg_likes": 47.6,
    "like_rate": 2.72,
-   "avg_score": 2490
+   "avg_score": 2491
   },
   {
    "slug": "mysterien",
@@ -66,7 +66,7 @@
    "avg_views": 1550,
    "avg_likes": 33.0,
    "like_rate": 2.13,
-   "avg_score": 2053
+   "avg_score": 2054
   },
   {
    "slug": "tiere",
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1177,
-   "avg_likes": 32.5,
-   "like_rate": 2.76,
-   "avg_score": 1685
+   "avg_views": 1261,
+   "avg_likes": 33.7,
+   "like_rate": 2.67,
+   "avg_score": 1786
   },
   {
    "slug": "musik",
@@ -108,7 +108,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 4,
-   "avg_views": 970,
+   "avg_views": 971,
    "avg_likes": 19.0,
    "like_rate": 1.96,
    "avg_score": 1263
@@ -116,25 +116,25 @@
  ],
  "weights": {
   "fakten": 1.13,
-  "grusel": 0.77,
+  "grusel": 0.81,
   "tiere": 0.91,
   "whatif": 1.04,
-  "comedy": 1.2,
+  "comedy": 1.19,
   "vergleich": 0.93,
   "motivation": 1.23,
   "nachricht": 0.57
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1575 Aufrufe, 4.69 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 970 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2239 zu 1567 Punkte).",
-  "Wörter in starken Titeln: vier, dinge, gänsehaut, jeder."
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 971 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2247 zu 1567 Punkte).",
+  "Wörter in starken Titeln: vier, dinge, jeder, gänsehaut."
  ],
  "words_good": [
   "vier",
   "dinge",
-  "gänsehaut",
-  "jeder"
+  "jeder",
+  "gänsehaut"
  ],
  "words_bad": [
   "spiegel",
@@ -143,29 +143,29 @@
   "jeden",
   "countdown",
   "nummer",
-  "eines",
-  "klassikers"
+  "klassikers",
+  "eines"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2722,
+   "views": 2724,
    "likes": 265,
    "comments": 0,
    "shares": 4,
-   "score": 6857
+   "score": 6859
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3435,
+   "views": 3445,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 4945
+   "score": 4955
   },
   {
    "id": 168,

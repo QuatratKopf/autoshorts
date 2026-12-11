@@ -1,0 +1,547 @@
+{
+ "title": "Eine unbekannte Nummer schickt dir einen Countdown",
+ "scenes": [
+  {
+   "text": "Eine unbekannte Nummer schickt dir einen tödlichen Countdown.",
+   "see": "Du liegst nachts im Bett und erschrickst wegen deines aufleuchtenden Handys.",
+   "place": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "fridge"
+    },
+    {
+     "type": "pizza"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "stamp",
+    "text": "TÖDLICH",
+    "color": "red"
+   },
+   "hud": "TAG 1",
+   "status": "STATUS: NORMALE NACHT"
+  },
+  {
+   "text": "Du liest die kurzen Zeilen im dunklen Zimmer. Öffne niemals die Tür.",
+   "see": "Eine gruselige Chat-Nachricht erscheint auf dem Display im dunklen Zimmer.",
+   "place": "zimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "message",
+    "kicker": "UNBEKANNT",
+    "dark": false,
+    "lines": [
+     "In sieben Tagen",
+     "beginnt es.",
+     "Hol dein altes Handy.",
+     "!Öffne niemals die",
+     "!Tür."
+    ]
+   }
+  },
+  {
+   "text": "Du hältst es für einen Scherz und löschst die Nachricht sofort wieder.",
+   "see": "Du schüttelst den Kopf und wischst die Nachricht auf dem Handy weg.",
+   "place": "zimmer",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Doch direkt danach vibriert das Handy erneut. Der Absender kennt deine Geheimnisse.",
+   "see": "Das Handy leuchtet wieder auf und du schaust unruhig darauf.",
+   "place": "zimmer",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "ER WEISS ALLES"
+   }
+  },
+  {
+   "text": "In deinem Kühlschrank liegt eine halbe Pizza. Und ein kaputter Regenschirm.",
+   "see": "Du stehst in der Küche vor dem geöffneten Kühlschrank und starrst hinein.",
+   "place": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "fridge_open_schirm",
+     "pos": "right"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 330,
+     "to": ""
+    }
+   ],
+   "mood": "tense",
+   "hud": "TAG 1"
+  },
+  {
+   "text": "Du prüfst nach. Es stimmt genau. Dir läuft es eiskalt den Rücken runter.",
+   "see": "Du schaust ungläubig auf die Pizza und den Schirm im Kühlschrank.",
+   "place": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "fridge_open_schirm",
+     "pos": "right"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": "left",
+     "to": ""
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Sieben Tage verbleiben noch. Der eigentliche Countdown beginnt genau jetzt.",
+   "see": "Eine große schwarze Kapitelkarte kündigt den Countdown an.",
+   "place": "zimmer",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "7",
+    "text": "TAGE ÜBRIG",
+    "dark": false
+   },
+   "hud": "TAG 1",
+   "status": "COUNTDOWN: 7 TAGE"
+  },
+  {
+   "text": "Erste Anweisung. Such dein altes Tastenhandy ganz unten in der Schublade.",
+   "see": "Du wühlst verunsichert in deiner Schreibtischschublade.",
+   "place": "zimmer",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "note",
+    "title": "BEFEHL #1",
+    "text": "Alttelefon suchen"
+   }
+  },
+  {
+   "text": "Du findest das alte Gerät tatsächlich tief unter deinen alten Schulsachen.",
+   "see": "Du ziehst ein altes Knochen-Handy staubig aus der Schublade.",
+   "place": "zimmer",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "",
+     "emote": "!",
+     "kind": "",
+     "hold": "tastenhandy",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "status": "STATUS: HANDY GEFUNDEN"
+  },
+  {
+   "text": "Fünf Tage noch. Kaufe dreihundert Dosen Suppe und verstecke alles.",
+   "see": "Die Kapitelkarte springt weiter auf Tag fünf.",
+   "place": "zimmer",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_suppe"
+    },
+    {
+     "type": "cans"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "5",
+    "text": "TAGE ÜBRIG",
+    "dark": false
+   },
+   "hud": "TAG 3",
+   "status": "COUNTDOWN: 5 TAGE"
+  },
+  {
+   "text": "Du schleppst kistenweise Konserven nach Hause. Was passiert hier bloß?",
+   "see": "Du schiebst einen überfüllten Einkaufswagen voller Dosen durch den Supermarkt.",
+   "place": "supermarket",
+   "time": "day",
+   "props": [
+    {
+     "type": "cart"
+    },
+    {
+     "type": "cans"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "worried",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "watch"
+  },
+  {
+   "text": "Drei Tage verbleiben. Gehe in den Keller und suche eine Geheimtür.",
+   "see": "Die Kapitelkarte wechselt düster zu Tag drei.",
+   "place": "basement",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "chapter",
+    "value": "3",
+    "text": "TAGE ÜBRIG",
+    "dark": false
+   },
+   "hud": "TAG 5",
+   "status": "COUNTDOWN: 3 TAGE"
+  },
+  {
+   "text": "Hinter alten Holzbrettern entdeckst du eine Eisentür, aber wer hat sie verschlossen?",
+   "see": "Du leuchtest mit einer Taschenlampe im dunklen Keller auf eine alte Tür.",
+   "place": "basement",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    },
+    {
+     "type": "dielenbrett"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "flashlight",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Sag niemandem etwas davon. Aber der Nachbar schaut schon misstrauisch.",
+   "see": "Ein älterer Nachbar beobachtet dich scharf im Flur.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "door",
+     "pos": 800
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "worried",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Ein einziger Tag verbleibt. Im Fernsehen läuft eine komische Eilmeldung.",
+   "see": "Eine Nachrichtensendung berichtet auf dem TV über Vorfälle.",
+   "place": "zimmer",
+   "time": "day",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "news",
+    "kicker": "EILMELDUNG",
+    "sub": "Bundesweite Verwirrung",
+    "text": "RÄTSELHAFTE SIGNALE",
+    "dark": false,
+    "tv": true
+   },
+   "hud": "TAG 7",
+   "status": "COUNTDOWN: 1 TAG"
+  },
+  {
+   "text": "Das alte Tastenhandy fängt plötzlich laut an zu piepen.",
+   "see": "Das kleine Tastenhandy auf dem Tisch leuchtet grell auf und wackelt.",
+   "place": "zimmer",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "ANRUF"
+   }
+  },
+  {
+   "text": "Eine Sprachnachricht geht ein. Du drückst zitternd auf Wiedergabe.",
+   "see": "Du hältst das Tastenhandy nah an dein Ohr.",
+   "place": "zimmer",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "tastenhandy",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary",
+   "status": "AUDIO: LÄUFT"
+  },
+  {
+   "text": "Es ist deine eigene Stimme von gestern. Lass die Tür zu.",
+   "see": "Du starrst voller Panik auf das kleine Telefon in deiner Hand.",
+   "place": "zimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "tastenhandy",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "DEINE STIMME!"
+   }
+  },
+  {
+   "text": "Plötzlich klopft es laut an deiner Zimmertür. Drei Uhr zwölf.",
+   "see": "Du drehst dich erschrocken zur Zimmertür um, während es klopft.",
+   "place": "hallway",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    },
+    {
+     "type": "clock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "hud": "3:12 UHR"
+  }
+ ]
+}
