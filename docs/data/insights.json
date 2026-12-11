@@ -1,5 +1,5 @@
 {
- "updated": 1796994071.3142817,
+ "updated": 1796995864.8356884,
  "enough": true,
  "counted": 86,
  "total": 88,
@@ -36,8 +36,8 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1745,
-   "avg_likes": 47.4,
+   "avg_views": 1744,
+   "avg_likes": 47.5,
    "like_rate": 2.72,
    "avg_score": 2486
   },
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 7,
-   "avg_views": 1550,
+   "avg_views": 1544,
    "avg_likes": 33.0,
-   "like_rate": 2.13,
-   "avg_score": 2053
+   "like_rate": 2.14,
+   "avg_score": 2048
   },
   {
    "slug": "tiere",
@@ -143,8 +143,8 @@
   "jeden",
   "countdown",
   "nummer",
-  "klassikers",
-  "jede"
+  "jede",
+  "eines"
  ],
  "top": [
   {
@@ -162,10 +162,10 @@
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
    "views": 3417,
-   "likes": 94,
+   "likes": 95,
    "comments": 1,
    "shares": 1,
-   "score": 4897
+   "score": 4912
   },
   {
    "id": 168,
