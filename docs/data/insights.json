@@ -1,5 +1,5 @@
 {
- "updated": 1797068885.6176288,
+ "updated": 1797070751.4722724,
  "enough": true,
  "counted": 88,
  "total": 89,
@@ -9,9 +9,9 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 7,
-   "avg_views": 1576,
+   "avg_views": 1577,
    "avg_likes": 73.9,
-   "like_rate": 4.69,
+   "like_rate": 4.68,
    "avg_score": 2713
   },
   {
@@ -93,7 +93,7 @@
    "avg_views": 1328,
    "avg_likes": 34.8,
    "like_rate": 2.62,
-   "avg_score": 1870
+   "avg_score": 1871
   },
   {
    "slug": "musik",
@@ -125,7 +125,7 @@
   "nachricht": 0.57
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1576 Aufrufe, 4.69 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1577 Aufrufe, 4.68 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 971 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2254 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
@@ -140,10 +140,10 @@
   "remix",
   "spiegel",
   "unbekannte",
-  "lied",
   "bekanntes",
-  "glas",
+  "lied",
   "erkennst",
+  "glas",
   "jeden"
  ],
  "top": [
@@ -151,21 +151,21 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2728,
+   "views": 2732,
    "likes": 265,
    "comments": 0,
    "shares": 4,
-   "score": 6863
+   "score": 6867
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3498,
+   "views": 3499,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5008
+   "score": 5009
   },
   {
    "id": 168,
