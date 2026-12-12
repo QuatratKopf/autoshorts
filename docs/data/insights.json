@@ -1,8 +1,8 @@
 {
- "updated": 1797076158.852313,
+ "updated": 1797077945.9479563,
  "enough": true,
  "counted": 88,
- "total": 89,
+ "total": 90,
  "needed": 6,
  "categories": [
   {
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 8,
-   "avg_views": 1564,
+   "avg_views": 1565,
    "avg_likes": 31.5,
    "like_rate": 2.01,
-   "avg_score": 2044
+   "avg_score": 2045
   },
   {
    "slug": "tiere",
@@ -93,7 +93,7 @@
    "avg_views": 1328,
    "avg_likes": 34.8,
    "like_rate": 2.62,
-   "avg_score": 1870
+   "avg_score": 1871
   },
   {
    "slug": "musik",
@@ -141,8 +141,8 @@
   "spiegel",
   "unbekannte",
   "erkennst",
-  "glas",
   "lied",
+  "glas",
   "bekanntes",
   "jeden"
  ],
@@ -151,11 +151,11 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2731,
+   "views": 2733,
    "likes": 265,
    "comments": 0,
    "shares": 4,
-   "score": 6866
+   "score": 6868
   },
   {
    "id": 314,
