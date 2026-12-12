@@ -1,7 +1,7 @@
 {
- "updated": 1797061630.7741764,
+ "updated": 1797063490.6351056,
  "enough": true,
- "counted": 87,
+ "counted": 88,
  "total": 89,
  "needed": 6,
  "categories": [
@@ -62,11 +62,11 @@
   {
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
-   "n": 7,
-   "avg_views": 1552,
-   "avg_likes": 33.1,
-   "like_rate": 2.14,
-   "avg_score": 2058
+   "n": 8,
+   "avg_views": 1563,
+   "avg_likes": 31.5,
+   "like_rate": 2.01,
+   "avg_score": 2043
   },
   {
    "slug": "tiere",
@@ -119,15 +119,15 @@
   "grusel": 0.84,
   "tiere": 0.9,
   "whatif": 1.03,
-  "comedy": 1.19,
-  "vergleich": 0.93,
-  "motivation": 1.22,
+  "comedy": 1.2,
+  "vergleich": 0.92,
+  "motivation": 1.23,
   "nachricht": 0.57
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1576 Aufrufe, 4.69 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 971 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2256 zu 1567 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2253 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -140,10 +140,10 @@
   "remix",
   "spiegel",
   "unbekannte",
-  "erkennst",
-  "glas",
   "bekanntes",
   "lied",
+  "glas",
+  "erkennst",
   "jeden"
  ],
  "top": [
