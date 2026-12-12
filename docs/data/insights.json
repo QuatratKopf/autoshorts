@@ -1,5 +1,5 @@
 {
- "updated": 1797095858.9587662,
+ "updated": 1797097821.811424,
  "enough": true,
  "counted": 89,
  "total": 90,
@@ -9,7 +9,7 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 7,
-   "avg_views": 1577,
+   "avg_views": 1578,
    "avg_likes": 74.0,
    "like_rate": 4.69,
    "avg_score": 2716
@@ -18,10 +18,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
-   "avg_views": 1959,
-   "avg_likes": 45.5,
-   "like_rate": 2.32,
-   "avg_score": 2659
+   "avg_views": 1962,
+   "avg_likes": 45.7,
+   "like_rate": 2.33,
+   "avg_score": 2666
   },
   {
    "slug": "liebe",
@@ -36,7 +36,7 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1753,
+   "avg_views": 1752,
    "avg_likes": 47.6,
    "like_rate": 2.71,
    "avg_score": 2496
@@ -54,10 +54,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 18,
-   "avg_views": 1640,
+   "avg_views": 1641,
    "avg_likes": 42.4,
    "like_rate": 2.59,
-   "avg_score": 2290
+   "avg_score": 2291
   },
   {
    "slug": "vergleich",
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1330,
-   "avg_likes": 35.0,
-   "like_rate": 2.63,
-   "avg_score": 1874
+   "avg_views": 1331,
+   "avg_likes": 35.3,
+   "like_rate": 2.65,
+   "avg_score": 1881
   },
   {
    "slug": "musik",
@@ -108,26 +108,26 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 5,
-   "avg_views": 1053,
+   "avg_views": 1058,
    "avg_likes": 21.2,
-   "like_rate": 2.01,
-   "avg_score": 1377
+   "like_rate": 2.0,
+   "avg_score": 1382
   }
  ],
  "weights": {
   "fakten": 1.13,
   "grusel": 0.85,
-  "tiere": 0.91,
-  "whatif": 1.04,
+  "tiere": 0.9,
+  "whatif": 1.03,
   "comedy": 1.2,
   "vergleich": 0.92,
   "motivation": 1.23,
   "nachricht": 0.62
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1577 Aufrufe, 4.69 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1053 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2250 zu 1567 Punkte).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1578 Aufrufe, 4.69 % Likes).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1058 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2252 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -144,28 +144,28 @@
   "remix",
   "jeden",
   "schickt",
-  "jede"
+  "klassikers"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2736,
+   "views": 2737,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6886
+   "score": 6887
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3515,
+   "views": 3510,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5025
+   "score": 5020
   },
   {
    "id": 168,
@@ -191,11 +191,11 @@
    "id": 323,
    "title": "Vier Autofahrer-Momente, die jeder hasst",
    "category": "comedy",
-   "views": 1954,
-   "likes": 87,
+   "views": 1977,
+   "likes": 90,
    "comments": 1,
    "shares": 0,
-   "score": 3289
+   "score": 3357
   }
  ],
  "flop": [
