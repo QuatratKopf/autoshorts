@@ -1,633 +1,4 @@
 {
- "2026-12-11 21:00": {
-  "category": "fakten",
-  "topic": "4 geheime Dinge an Alltagsgegenständen, die fast jeder falsch nutzt",
-  "trend": null,
-  "script": {
-   "title": "4 Dinge, die du garantiert falsch nutzt",
-   "description": "Nutzt du diese Alltagsgegenstände auch völlig falsch?\nManche Alltagsgegenstände haben geheime Funktionen, die fast niemand kennt.\nWelchen Trick kanntest du noch nicht?",
-   "hashtags": [
-    "#shorts",
-    "#lifehacks",
-    "#fakten",
-    "#wissen",
-    "#alltagshacks",
-    "#viral",
-    "#fyp"
-   ],
-   "tags": [
-    "lifehacks",
-    "alltagshacks",
-    "geheime funktionen",
-    "tipps und tricks",
-    "fakten",
-    "wissen"
-   ],
-   "thumbnail": {
-    "image": "Close-up cartoon illustration of a character staring in total shock at a takeaway paper Chinese food container unfolded into a flat plate, dramatic background lighting, strong contrast",
-    "text": "FALSCH GENUTZT!"
-   },
-   "wishes": [
-    "dose"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "lila",
-     "hair": "curly",
-     "hair_color": "dunkelbraun",
-     "gender": "w",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Du stehst überrascht in der Küche und zeigst auf vier Gegenstände.",
-     "text": "Vier Alltagsgegenstände, die du dein ganzes Leben lang falsch benutzt.",
-     "image": "Character in the kitchen pointing at everyday items on the counter with a shocked face",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Vier",
-      "falsch"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "tense",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du hältst überrascht eine Getränkedose in der Hand.",
-     "text": "Und der letzte Trick spart dir ab heute bei jedem Einkauf bares Geld.",
-     "image": "Character holds a soda can, looking amazed",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "bares Geld"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "dose"
-      }
-     ],
-     "mood": "calm",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "clear": false,
-     "see": "Nahaufnahme der Dose mit Strohhalm in der Lasche.",
-     "text": "Erstens: Das Loch im Dosenlaschen-Verschluss ist nicht nur zum Öffnen da.",
-     "image": "Close-up of a soda can tab flipped over holding a straw",
-     "who": [],
-     "place": "kitchen",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Erstens",
-      "Dosenlaschen-Verschluss"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "TRICK 1"
-     },
-     "actors": [],
-     "mood": "calm",
-     "shot": "insert",
-     "props": [
-      "dose"
-     ],
-     "who_desc": "",
-     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du drehst die Lasche herum und steckst den Halm durch.",
-     "text": "Dreh die Lasche um, steck den Strohhalm durch, und er schwimmt nie wieder hoch.",
-     "image": "Character turning the soda tab and inserting a straw smoothly",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Strohhalm",
-      "nie wieder"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true,
-       "hold": "dose"
-      }
-     ],
-     "mood": "happy",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Strohhalm steigt durch Kohlensäure aus der Dose auf.",
-     "text": "Die Kohlensäure drückt leichte Plastikhalme nämlich sonst ständig nach oben.",
-     "image": "Physics diagram showing carbonation bubbles pushing a straw upwards",
-     "who": [],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zwei Bar"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "AUFTRIEB"
-     },
-     "actors": [],
-     "mood": "calm",
-     "shot": "event",
-     "graphic": {
-      "type": "number",
-      "kicker": "DRUCK IN DER DOSE",
-      "value": "2 BAR",
-      "label": "KRAFT NACH OBEN"
-     },
-     "props": [
-      "dose",
-      "glass"
-     ],
-     "who_desc": "",
-     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst nachdenklich vor einem Alufolien-Karton.",
-     "text": "Zweitens: Kennst du die kleinen Seitenteile an der Alufolien-Packung?",
-     "image": "Character looking closely at the side of an aluminum foil box",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Zweitens",
-      "Alufolien-Packung"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "TRICK 2"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true,
-       "hold": "box"
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du drückst die Lasche an der Seite des Kartons ein.",
-     "text": "Wenn du die eingedrückten Laschen nach innen schiebst, bleibt die Rolle fest in der Schachtel.",
-     "image": "Hands pushing in the cardboard side tabs of a foil box",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Rolle fest"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "GEHEIM-TAB",
-      "text": "Reindrücken hält die Rolle"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "box"
-      }
-     ],
-     "mood": "happy",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du ziehst wütend an einer Alufolie und die ganze Rolle fliegt heraus.",
-     "text": "Du denkst, das ist Deko? Falsch, ohne die Sperre rollt dir das Teil ständig auf den Boden.",
-     "image": "Character accidentally dropping the whole foil roll on the floor in frustration",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Falsch",
-      "auf den Boden"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "worried",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "tense",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du sitzt im Wohnzimmer mit einer Asia-Food-Box.",
-     "text": "Drittens: Der Pappbehälter vom Asia-Lieferservice ist kein tiefer Topf.",
-     "image": "Character sitting with a takeout box on the sofa",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Drittens",
-      "Asia-Lieferservice"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "TRICK 3"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "box"
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "Cozy cartoon living room with a green sofa and warm lighting",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du faltest die Box auseinander, sodass sie ein flacher Teller wird.",
-     "text": "Man kann die Kanten auseinanderklappen und hat sofort einen flachen Pappteller vor sich.",
-     "image": "Character unfolding the takeaway container into a flat plate",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "flachen Pappteller"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "box"
-      }
-     ],
-     "mood": "happy",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "Cozy cartoon living room with a green sofa and warm lighting",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Vergleichs-Grafik zwischen Abwasch und Teller-Falten.",
-     "text": "Das spart dir nach jedem Essen mindestens fünf Minuten nervigen Abwasch.",
-     "image": "Graphic comparison showing washing dishes vs unfolding cardboard plate",
-     "who": [],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "fünf Minuten"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "ZEIT GESPART",
-      "sub": "PRO ESSEN",
-      "unit": "MINUTEN",
-      "value": 5
-     },
-     "actors": [],
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "compare",
-      "kicker": "ZEITAUFWAND",
-      "left": "ABWASCH",
-      "right": "TELLER",
-      "sub": "5 Min.",
-      "value": "5 Min."
-     },
-     "who_desc": "",
-     "place_desc": "Cozy cartoon living room with a green sofa and warm lighting",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schaust neugierig auf ein kleines Schild an einem Kleidungsstück.",
-     "text": "Viertens: Die kleinen Stoffstreifen mit Zusatzknopf an neuer Kleidung.",
-     "image": "Character closely inspecting the extra fabric swatch attached to new clothes",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Viertens",
-      "Stoffstreifen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "TRICK 4"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "Cozy cartoon living room with a green sofa and warm lighting",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schüttelst ungläubig den Kopf.",
-     "text": "Die meisten glauben, das Stück ist als Flickzeug gedacht.",
-     "image": "Character holding a needle and thread looking confused",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Flickzeug"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "calm",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "Cozy cartoon living room with a green sofa and warm lighting",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Stempel VERSTECKT blendet sich über einem Waschmittel-Symbol ein.",
-     "text": "Stimmt aber gar nicht, es ist ein Testfeld für dein Waschmittel.",
-     "image": "Icon of laundry detergent bottle with a large checkmark",
-     "who": [],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Testfeld",
-      "Waschmittel"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "color": "purple",
-      "text": "TESTFELD"
-     },
-     "actors": [],
-     "mood": "calm",
-     "shot": "event",
-     "who_desc": "",
-     "place_desc": "Cozy cartoon living room with a green sofa and warm lighting",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine ruinierte, eingelaufene Jacke liegt in einer Waschmaschine.",
-     "text": "So testest du Fleckenentferner, bevor du dir deinen achtziger Euro Pulli ruinierst.",
-     "image": "A ruined shrunk sweater inside a washing machine",
-     "who": [],
-     "place": "kitchen",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "achtzig Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ACHTZIG EURO GESPART"
-     },
-     "actors": [],
-     "mood": "tense",
-     "shot": "insert",
-     "props": [
-      "jacke"
-     ],
-     "who_desc": "",
-     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Kalender-Zähler zeigt gespartes Geld durch ruinierte Kleidung.",
-     "text": "Im Jahr verkaufen Hersteller weltweit Milliarden solcher Textilmuster.",
-     "image": "Global map showing icons of textile swatches popping up everywhere",
-     "who": [],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Milliarden"
-     ],
-     "overlay": null,
-     "actors": [],
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "WELTWEITE PRODUKTION",
-      "label": "TEXTILMUSTER",
-      "value": "BILLIONEN"
-     },
-     "who_desc": "",
-     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schaust lachend und zufrieden in die Kamera.",
-     "text": "Jetzt weißt du Bescheid und nutzt diese Dinge endlich richtig.",
-     "image": "Character smiling confidently at the camera",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "endlich richtig"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "happy",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du deutest mit der Hand in den Kreis zurück zum Anfang.",
-     "text": "Und das schützt dich vor lauter Fehlern, wie etwa diesen.",
-     "image": "Character making a looping gesture towards the viewer with a wink",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "Fehlern"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "SCHLEIFE!"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "happy",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "Modern cartoon kitchen with light blue tiles, wooden counter, simple clean design",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "strohhalm",
-   "alufolie",
-   "kleidungsstück",
-   "waschmittel"
-  ],
-  "title": "4 Dinge, die du garantiert falsch nutzt",
-  "created": 1797009284.2702053
- },
  "2026-12-12 13:00": {
   "category": "motivation",
   "topic": "Du wartest nicht auf den richtigen Moment, du hast nur Angst davor, gesehen zu werden",
@@ -2970,5 +2341,634 @@
   ],
   "title": "Warum dieser Vogel vergaß, wie man fliegt und wie Parfüm duftet",
   "created": 1797095844.4848754
+ },
+ "2026-12-13 13:00": {
+  "category": "whatif",
+  "topic": "Was wäre, wenn alle Gesetze für 24 Stunden aufgehoben wären?",
+  "trend": null,
+  "script": {
+   "title": "Was wäre, wenn alle Gesetze für 24 Stunden weg wären?",
+   "description": "Wir spielen dieses verrückte Szenario Schritt für Schritt durch.\nWürdest du dich überhaupt noch auf die Straße trauen?",
+   "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#gedankenspiel",
+    "#physik",
+    "#zukunft",
+    "#viral",
+    "#foryou",
+    "#deutsch"
+   ],
+   "tags": [
+    "gesetze",
+    "was waere wenn",
+    "24 stunden",
+    "chaos",
+    "gesellschaft",
+    "gedankenspiel",
+    "zukunft"
+   ],
+   "thumbnail": {
+    "place": "street",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "trafficlight"
+    ],
+    "weather": "",
+    "image": "Close-up of a calendar page with a big red X, blurred chaotic city background, dramatic expression",
+    "text": "KEINE GESETZE MEHR"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "rot",
+     "hat": "",
+     "hair": "short",
+     "hair_color": "braun",
+     "gender": "m",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Keine Gesetze mehr für vierundzwanzig Stunden auf der ganzen Welt.",
+     "image": "Man standing by a window at night looking out at the city streets",
+     "who": [
+      "du"
+     ],
+     "place": "worldmap",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "vierundzwanzig Stunden",
+      "kein einziges Gesetz"
+     ],
+     "hud": "TAG 1 · 00:00 UHR",
+     "status": "GESETZE: 0",
+     "overlay": {
+      "type": "card",
+      "text": "24 STUNDEN"
+     },
+     "see": "Weltkugel zeigt die Erdkugel bei Tag ohne Gesetze",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "In den ersten zehn Sekunden passiert absolut gar nichts, weil jeder einfach komplett verwirrt auf sein Handy starrt.",
+     "image": "Man looking confused at his glowing smartphone in the dark room",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "absolut gar nichts",
+      "verwirrt"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "counter",
+      "label": "SEKUNDEN OHNE REGELN",
+      "value": 10,
+      "unit": "SEK.",
+      "sub": "RUHE VOR DEM STURM"
+     },
+     "see": "Du starrst verwirrt im Wohnzimmer auf dein Handy",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A modern living room with a sofa, TV, and a window showing the street"
+    },
+    {
+     "text": "Aber nach fünf Minuten rollen die ersten Autos bei Rot über die Ampel und das große Hupen beginnt.",
+     "image": "Cars driving through a red traffic light on a dark street",
+     "who": [],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "bei Rot",
+      "Hupen beginnt"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Autos rollen bei Rot über die Ampel auf der Straße",
+     "time": "day",
+     "props": [
+      "car",
+      "trafficlight"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "crowd": "panic",
+     "who_desc": "",
+     "place_desc": "City street with closed shops and empty road under a grey sky"
+    },
+    {
+     "text": "Nach einer Stunde stehen die ersten Supermärkte offen, weil niemand mehr die Kasse bewacht.",
+     "image": "Supermarket entrance with empty guard post and open doors",
+     "who": [],
+     "place": "supermarket_empty",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Supermärkte offen",
+      "niemand bewacht"
+     ],
+     "hud": "",
+     "status": "KASSE: LEER",
+     "overlay": {
+      "type": "stamp",
+      "text": "GRATIS",
+      "color": "orange"
+     },
+     "see": "Supermärkte stehen offen ohne Bewachung mit leeren Kassen",
+     "time": "day",
+     "props": [
+      "shelf",
+      "kasse"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "crowd": "worried",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Plötzlich bricht der komplette Zahlungsverkehr ein, denn ohne Vertrauen bricht jede Wirtschaft sofort in sich zusammen.",
+     "image": "Digital chart crashing down sharply on computer monitors in an office",
+     "who": [],
+     "place": "serverroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Zahlungsverkehr ein",
+      "Wirtschaft zusammen"
+     ],
+     "hud": "",
+     "status": "BÖRSE: -100%",
+     "overlay": {
+      "type": "chart",
+      "kicker": "WIRTSCHAFT",
+      "value": "0",
+      "label": "EURO"
+     },
+     "see": "Grafik zeigt den zusammenbrechenden Zahlungsverkehr",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Nach sechs Stunden schalten alle Kraftwerke auf Notbetrieb, weil Techniker aus Angst zu Hause bleiben.",
+     "image": "Control room with flashing red warning lights and empty desks",
+     "who": [],
+     "place": "controlroom",
+     "camera": "pan_right",
+     "sfx": "tick",
+     "highlight": [
+      "Kraftwerke auf Notbetrieb",
+      "Angst zu Hause"
+     ],
+     "hud": "",
+     "status": "STROM: 50%",
+     "overlay": {
+      "type": "bar",
+      "label": "STROMNETZ",
+      "value": 50
+     },
+     "see": "Kraftwerk schaltet auf Notbetrieb im Kontrollraum",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A dark control room with blinking screens and computer monitors"
+    },
+    {
+     "text": "Das bedeutet nach zwölf Stunden kompletter Blackout in den großen Metropolen.",
+     "image": "City skyline turning completely dark at night",
+     "who": [],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "kompletter Blackout",
+      "großen Metropolen"
+     ],
+     "hud": "TAG 1 · 12:00 UHR",
+     "status": "LICHT: AUS",
+     "overlay": {
+      "type": "city",
+      "kicker": "BERLIN",
+      "text": "ALLES DUNKEL",
+      "dark": true
+     },
+     "see": "Kompletter Blackout in den großen Metropolen bei Nacht",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "City street with closed shops and empty road under a grey sky"
+    },
+    {
+     "text": "Und genau jetzt beginnt die Psychologie der Angst, denn wer draußen ist, wird sofort zum Ziel.",
+     "image": "Man hiding behind a wall looking scared on a dark street",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Psychologie der Angst",
+      "zum Ziel"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Du schaust ängstlich aus dem Fenster in die dunkle Straße",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "A modern living room with a sofa, TV, and a window showing the street"
+    },
+    {
+     "text": "Nach achtzehn Stunden verbarrikadieren sich fast alle Menschen in ihren Häusern und verriegeln jede Tür.",
+     "image": "Heavy wooden door barricaded with furniture inside a dark room",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "verbarrikadieren sich",
+      "verriegeln jede Tür"
+     ],
+     "hud": "",
+     "status": "TÜR: DICHT",
+     "overlay": {
+      "type": "tag",
+      "text": "VERBARRIKADIERT"
+     },
+     "see": "Menschen verbarrikadieren Türen in ihren Häusern",
+     "time": "night",
+     "props": [
+      "door",
+      "box"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Niemand wagt es mehr, einen Fuß auf die Straße zu setzen, weil das Risiko tödlich ist.",
+     "image": "Empty dark street with blowing wind and debris",
+     "who": [],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Niemand wagt es",
+      "Risiko tödlich"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Niemand wagt es, einen Fuß auf die dunkle Straße zu setzen",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "City street with closed shops and empty road under a grey sky"
+    },
+    {
+     "text": "Nach dreiundzwanzig Stunden herrscht auf den Straßen gespenstische Stille wie nach einer nuklearen Katastrophe.",
+     "image": "Deserted grey highway under a cloudy sky",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "gespenstische Stille",
+      "Katastrophe"
+     ],
+     "hud": "TAG 1 · 23:00 UHR",
+     "status": "STILLE: 100%",
+     "overlay": {
+      "type": "card",
+      "text": "FAST GESCHAFFT"
+     },
+     "see": "Gespenstische Stille auf menschenleeren Straßen bei Nacht",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "City street with closed shops and empty road under a grey sky"
+    },
+    {
+     "text": "Bis kurz vor Ablauf der Frist plötzlich wieder alle Uhren auf null springen.",
+     "image": "Digital clock showing twenty-three fifty-nine with red glowing numbers",
+     "who": [],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Uhr auf null",
+      "springen"
+     ],
+     "hud": "",
+     "status": "ZEIT: 23:59",
+     "overlay": {
+      "type": "timer",
+      "value": "00:01:00",
+      "kicker": "RESTZEIT"
+     },
+     "see": "Uhren springen auf null kurz vor Ablauf der Frist",
+     "time": "night",
+     "props": [
+      "clock"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A modern living room with a sofa, TV, and a window showing the street"
+    },
+    {
+     "text": "Das Gesetz ist zurück und augenblicklich stehen überall wieder die Cops.",
+     "image": "Police cars with flashing blue lights lining up on the street",
+     "who": [],
+     "place": "street",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Gesetz ist zurück",
+      "stehen die Cops"
+     ],
+     "hud": "TAG 2 · 00:00 UHR",
+     "status": "GESETZE: DA",
+     "overlay": {
+      "type": "stamp",
+      "text": "POLIZEI",
+      "color": "blue"
+     },
+     "see": "Polizei steht wieder überall auf den Straßen",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": "City street with closed shops and empty road under a grey sky"
+    },
+    {
+     "text": "Aber die Rechnungen für diesen einen Tag werden erst in den nächsten Wochen präsentiert.",
+     "image": "Stacks of paperwork and bills piling up on a wooden desk",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Rechnungen",
+      "nächsten Wochen"
+     ],
+     "hud": "",
+     "status": "RECHNUNG: HOCH",
+     "overlay": {
+      "type": "card",
+      "text": "DIE FOLGEN"
+     },
+     "see": "Rechnungen und Dokumente liegen auf einem Tisch",
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Denn Vertrauen baut man in Sekunden ab, aber es dauert Jahre, um es wieder aufzubauen.",
+     "image": "Man staring at cracked glass reflection in a mirror",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Vertrauen baut man ab",
+      "dauert Jahre"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "card",
+      "text": "JAHRE AUFBAU"
+     },
+     "see": "Du denkst nachdenklich im Raum nach über Vertrauen",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Das zeigt uns, dass unsere Regeln nicht uns einengen, sondern uns vor uns selbst schützen.",
+     "image": "Large scale balancing a book of laws and a heavy iron weight",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "uns nicht einengen",
+      "vor uns schützen"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "tag",
+      "text": "DER SCHUTZ"
+     },
+     "see": "Gesetzbuch liegt sicher auf einem Holzpult",
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Deshalb bricht bei jeder echten Krise sofort das fragile Fundament unseres Alltags zusammen.",
+     "image": "House of cards collapsing on a wooden table",
+     "who": [],
+     "place": "street",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "fragile Fundament",
+      "zusammen"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Das Fundament des Alltags bricht in einer Krise zusammen",
+     "time": "day",
+     "weather": "storm",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "crowd": "panic",
+     "who_desc": "",
+     "place_desc": "City street with closed shops and empty road under a grey sky"
+    },
+    {
+     "text": "Am Ende bleibt nur die Erkenntnis, dass Ordnung uns erst die Freiheit schenkt.",
+     "image": "Sun rising over a calm peaceful city street in the morning light",
+     "who": [
+      "du"
+     ],
+     "place": "worldmap",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "Ordnung",
+      "Freiheit schenkt"
+     ],
+     "hud": "",
+     "status": "ENDE",
+     "overlay": {
+      "type": "card",
+      "text": "ORDNUNG IST FREIHEIT"
+     },
+     "see": "Erkenntnis über Ordnung und Freiheit auf der Welt",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Wer das vergisst, erlebt die Hölle.",
+     "image": "Man looking thoughtfully out of the bright window into the new day",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "vergisst",
+      "erlebt die Hölle"
+     ],
+     "hud": "",
+     "status": "SCHLEIFE",
+     "overlay": null,
+     "see": "Du schaust erschrocken in die dunkle Kamera",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "A modern living room with a sofa, TV, and a window showing the street"
+    }
+   ],
+   "hud": "TAG 1 · 00:00 UHR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Was wäre, wenn alle Gesetze für 24 Stunden weg wären?",
+  "created": 1797106434.9809527
  }
 }

@@ -13929,5 +13929,52 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch dünger. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 341,
+  "category": "tiere",
+  "topic": "Der Kakapo: Warum der seltsamste Papagei der Welt vergaß, wie man fliegt, und wieso er wie ein altes Parfüm riecht",
+  "status": "published",
+  "created": 1797105916.0284407,
+  "title": "Warum dieser Vogel vergaß, wie man fliegt und wie Parfüm duftet",
+  "description": "Kennst du den seltsamsten Papagei der Welt?\nEr kann nicht fliegen und riecht wie altes Parfüm.\nHattest du schon mal ein Haustier?",
+  "hashtags": [
+   "#shorts",
+   "#tierfakten",
+   "#kakapo",
+   "#biologie",
+   "#tiere",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "kakapo",
+   "papagei",
+   "vogel",
+   "flugunfähig",
+   "tierfakten",
+   "biologie",
+   "neuseeland",
+   "seltsame tiere"
+  ],
+  "thumb_text": "DER SELTSAMSTE VOGEL",
+  "missing": null,
+  "cover_ms": 66441,
+  "yt_duration": 56.7,
+  "duration": 66.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b1daad04d8e91e25aa93b6b",
+  "yt_status": "Zernio: published",
+  "yt_id": "Gxzk9WfrFZ4",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b1daad04d8e91e25aa93b6b",
+  "error": null
  }
 ]
