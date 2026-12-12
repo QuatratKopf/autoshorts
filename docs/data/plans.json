@@ -1,819 +1,4 @@
 {
- "2026-12-11 18:00": {
-  "category": "nachricht",
-  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, dein altes Tastenhandy aus der Schublade zu holen – bis am letzten Tag eine Sprachnachricht von dir selbst eingeht, die von gestern stammt.",
-  "trend": null,
-  "script": {
-   "title": "Eine unbekannte Nummer schickt dir einen Countdown",
-   "description": "Was würdest du tun, wenn dir eine fremde Nummer schreibt?\nEin unheimlicher Countdown verlangt seltsame Dinge.\nBefolgst du die Anweisungen bis zum Schluss?",
-   "hashtags": [
-    "#shorts",
-    "#fyp",
-    "#viral",
-    "#mystery",
-    "#creepy",
-    "#storytime",
-    "#grusel",
-    "#tiktokgermany"
-   ],
-   "tags": [
-    "unbekannte nummer",
-    "mystery story",
-    "gruselgeschichte",
-    "countdown",
-    "tastenhandy",
-    "kurzgeschichte",
-    "spuk",
-    "nachrichten",
-    "mysteriös"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a teenager looking terrified in a dark bedroom at night, glowing blue phone light illuminating face, holding a retro button phone",
-    "text": "SCHRECKLICHE NACHRICHT"
-   },
-   "wishes": [
-    "tastenhandy"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "grau",
-     "hat": "",
-     "hair": "",
-     "glasses": false,
-     "skin": "hell",
-     "gender": "m",
-     "hair_color": "braun"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Du liegst nachts im Bett und erschrickst wegen deines aufleuchtenden Handys.",
-     "text": "Eine unbekannte Nummer schickt dir einen tödlichen Countdown.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "vibriert",
-      "unbekannte"
-     ],
-     "hud": "TAG 1 · 3:12 UHR",
-     "status": "STATUS: NORMALE NACHT",
-     "overlay": null,
-     "shot": "close",
-     "who_details": [
-      "du"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "scary",
-     "image": "Eine unbekannte Nummer schickt dir einen tödlichen Countdown.",
-     "who_desc": "",
-     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window"
-    },
-    {
-     "see": "Eine gruselige Chat-Nachricht erscheint auf dem Display im dunklen Zimmer.",
-     "text": "Du liest die kurzen Zeilen im dunklen Zimmer. Öffne niemals die Tür.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "niemals",
-      "Tür"
-     ],
-     "overlay": {
-      "type": "message",
-      "kicker": "UNBEKANNT",
-      "lines": [
-       "In sieben Tagen",
-       "beginnt es.",
-       "Hol dein altes Handy.",
-       "!Öffne niemals die Tür."
-      ]
-     },
-     "shot": "graphic",
-     "graphic": {
-      "type": "message",
-      "kicker": "UNBEKANNT",
-      "lines": [
-       "In sieben Tagen",
-       "beginnt es.",
-       "Hol dein altes Handy.",
-       "!Öffne niemals die Tür."
-      ]
-     },
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "scary",
-     "image": "Du liest die kurzen Zeilen im dunklen Zimmer. Öffne niemals die Tür.",
-     "who_desc": "",
-     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du hältst es für einen Scherz und löschst die Nachricht sofort wieder.",
-     "see": "Du schüttelst den Kopf und wischst die Nachricht auf dem Handy weg.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Scherz",
-      "löschst"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GELÖSCHT",
-      "color": "red"
-     },
-     "shot": "wide",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "image": "Du hältst es für einen Scherz und löschst die Nachricht sofort wieder.",
-     "who_desc": "",
-     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch direkt danach vibriert das Handy erneut. Der Absender kennt deine Geheimnisse.",
-     "see": "Das Handy leuchtet wieder auf und du schaust unruhig darauf.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "vibriert",
-      "Geheimnisse"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ER WEISS ALLES"
-     },
-     "shot": "close",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "image": "Doch direkt danach vibriert das Handy erneut. Der Absender kennt deine Geheimnisse.",
-     "who_desc": "",
-     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "In deinem Kühlschrank liegt eine halbe Pizza. Und ein kaputter Regenschirm.",
-     "see": "Du stehst in der Küche vor dem geöffneten Kühlschrank und starrst hinein.",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Kühlschrank",
-      "Regenschirm"
-     ],
-     "hud": "TAG 1 · 3:15 UHR",
-     "overlay": null,
-     "shot": "wide",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "fridge",
-      "pizza",
-      "umbrella"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "image": "In deinem Kühlschrank liegt eine halbe Pizza. Und ein kaputter Regenschirm.",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Du prüfst nach. Es stimmt genau. Dir läuft es eiskalt den Rücken runter.",
-     "see": "Du schaust ungläubig auf die Pizza und den Schirm im Kühlschrank.",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "stimmt",
-      "eiskalt"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "VOLLTREFFER"
-     },
-     "shot": "wide",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "fridge"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "scary",
-     "image": "Du prüfst nach. Es stimmt genau. Dir läuft es eiskalt den Rücken runter.",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sieben Tage verbleiben noch. Der eigentliche Countdown beginnt genau jetzt.",
-     "see": "Eine große schwarze Kapitelkarte kündigt den Countdown an.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Sieben Tage",
-      "Countdown"
-     ],
-     "hud": "TAG 1",
-     "status": "COUNTDOWN: 7 TAGE",
-     "overlay": {
-      "type": "chapter",
-      "value": "7",
-      "text": "TAGE ÜBRIG"
-     },
-     "shot": "graphic",
-     "graphic": {
-      "type": "chapter",
-      "value": "7",
-      "text": "TAGE ÜBRIG"
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "image": "Sieben Tage verbleiben noch. Der eigentliche Countdown beginnt genau jetzt.",
-     "who_desc": "",
-     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window"
-    },
-    {
-     "text": "Erste Anweisung. Such dein altes Tastenhandy ganz unten in der Schublade.",
-     "see": "Du wühlst verunsichert in deiner Schreibtischschublade.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Anweisung",
-      "Tastenhandy"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "BEFEHL #1",
-      "text": "Alttelefon suchen"
-     },
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "image": "Erste Anweisung. Such dein altes Tastenhandy ganz unten in der Schublade.",
-     "who_desc": "",
-     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du findest das alte Gerät tatsächlich tief unter deinen alten Schulsachen.",
-     "see": "Du ziehst ein altes Knochen-Handy staubig aus der Schublade.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "findest",
-      "Gerät"
-     ],
-     "status": "STATUS: HANDY GEFUNDEN",
-     "overlay": null,
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "tastenhandy"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "tastenhandy"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "image": "Du findest das alte Gerät tatsächlich tief unter deinen alten Schulsachen.",
-     "who_desc": "",
-     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
-     "hud": ""
-    },
-    {
-     "text": "Fünf Tage noch. Kaufe dreihundert Dosen Suppe und verstecke alles.",
-     "see": "Die Kapitelkarte springt weiter auf Tag fünf.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Fünf Tage",
-      "Dosen"
-     ],
-     "hud": "TAG 3",
-     "status": "COUNTDOWN: 5 TAGE",
-     "overlay": {
-      "type": "chapter",
-      "value": "5",
-      "text": "TAGE ÜBRIG"
-     },
-     "shot": "graphic",
-     "graphic": {
-      "type": "chapter",
-      "value": "5",
-      "text": "TAGE ÜBRIG"
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "image": "Fünf Tage noch. Kaufe dreihundert Dosen Suppe und verstecke alles.",
-     "who_desc": "",
-     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window"
-    },
-    {
-     "text": "Du schleppst kistenweise Konserven nach Hause. Was passiert hier bloß?",
-     "see": "Du schiebst einen überfüllten Einkaufswagen voller Dosen durch den Supermarkt.",
-     "who": [
-      "du"
-     ],
-     "place": "supermarket",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Konserven",
-      "passiert"
-     ],
-     "status": "DOSEN: 300 STÜCK",
-     "overlay": {
-      "type": "counter",
-      "label": "DOSEN VORRAT",
-      "value": 300,
-      "unit": "STÜCK"
-     },
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "cart",
-      "cans"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "left",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "watch",
-     "mood": "tense",
-     "image": "Du schleppst kistenweise Konserven nach Hause. Was passiert hier bloß?",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": ""
-    },
-    {
-     "text": "Drei Tage verbleiben. Gehe in den Keller und suche eine Geheimtür.",
-     "see": "Die Kapitelkarte wechselt düster zu Tag drei.",
-     "who": [],
-     "place": "basement",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Drei Tage",
-      "Geheimtür"
-     ],
-     "hud": "TAG 5",
-     "status": "COUNTDOWN: 3 TAGE",
-     "overlay": {
-      "type": "chapter",
-      "value": "3",
-      "text": "TAGE ÜBRIG"
-     },
-     "shot": "graphic",
-     "graphic": {
-      "type": "chapter",
-      "value": "3",
-      "text": "TAGE ÜBRIG"
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "scary",
-     "image": "Drei Tage verbleiben. Gehe in den Keller und suche eine Geheimtür.",
-     "who_desc": "",
-     "place_desc": "Dimly lit basement, stone walls, dusty shelves, wooden floorboards"
-    },
-    {
-     "text": "Hinter alten Holzbrettern entdeckst du eine Eisentür, aber wer hat sie verschlossen?",
-     "see": "Du leuchtest mit einer Taschenlampe im dunklen Keller auf eine alte Tür.",
-     "who": [
-      "du"
-     ],
-     "place": "basement",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Holzbrettern",
-      "Eisentür"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "VERSTECK"
-     },
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "door",
-      "dielenbrett"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "flashlight"
-      }
-     ],
-     "crowd": "",
-     "mood": "scary",
-     "image": "Hinter alten Holzbrettern entdeckst du eine Eisentür, aber wer hat sie verschlossen?",
-     "who_desc": "",
-     "place_desc": "Dimly lit basement, stone walls, dusty shelves, wooden floorboards",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sag niemandem etwas davon. Aber der Nachbar schaut schon misstrauisch.",
-     "see": "Ein älterer Nachbar beobachtet dich scharf im Flur.",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "niemandem",
-      "misstrauisch"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "WARNUNG",
-      "text": "Schweigen halten"
-     },
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "image": "Sag niemandem etwas davon. Aber der Nachbar schaut schon misstrauisch.",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein einziger Tag verbleibt. Im Fernsehen läuft eine komische Eilmeldung.",
-     "see": "Eine Nachrichtensendung berichtet auf dem TV über Vorfälle.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Ein einziger",
-      "Eilmeldung"
-     ],
-     "hud": "TAG 7",
-     "status": "COUNTDOWN: 1 TAG",
-     "overlay": {
-      "type": "news",
-      "kicker": "EILMELDUNG",
-      "text": "RÄTSELHAFTE SIGNALE",
-      "sub": "Bundesweite Verwirrung"
-     },
-     "shot": "graphic",
-     "graphic": {
-      "type": "news",
-      "kicker": "EILMELDUNG",
-      "text": "RÄTSELHAFTE SIGNALE",
-      "sub": "Bundesweite Verwirrung"
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "image": "Ein einziger Tag verbleibt. Im Fernsehen läuft eine komische Eilmeldung.",
-     "who_desc": "",
-     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window"
-    },
-    {
-     "text": "Das alte Tastenhandy fängt plötzlich laut an zu piepen.",
-     "see": "Das kleine Tastenhandy auf dem Tisch leuchtet grell auf und wackelt.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "Tastenhandy",
-      "piepen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ANRUF"
-     },
-     "shot": "wide",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "tastenhandy"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "scary",
-     "image": "Das alte Tastenhandy fängt plötzlich laut an zu piepen.",
-     "who_desc": "",
-     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Eine Sprachnachricht geht ein. Du drückst zitternd auf Wiedergabe.",
-     "see": "Du hältst das Tastenhandy nah an dein Ohr.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "close",
-     "sfx": "none",
-     "highlight": [
-      "Sprachnachricht",
-      "Wiedergabe"
-     ],
-     "status": "AUDIO: LÄUFT",
-     "overlay": null,
-     "shot": "close",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "tastenhandy"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true,
-       "hold": "tastenhandy"
-      }
-     ],
-     "crowd": "",
-     "mood": "scary",
-     "image": "Eine Sprachnachricht geht ein. Du drückst zitternd auf Wiedergabe.",
-     "who_desc": "",
-     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
-     "hud": ""
-    },
-    {
-     "text": "Es ist deine eigene Stimme von gestern. Lass die Tür zu.",
-     "see": "Du starrst voller Panik auf das kleine Telefon in deiner Hand.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "eigene Stimme",
-      "Tür zu"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "DEINE STIMME!"
-     },
-     "shot": "wide",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "tastenhandy"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "tastenhandy"
-      }
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "image": "Es ist deine eigene Stimme von gestern. Lass die Tür zu.",
-     "who_desc": "",
-     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Plötzlich klopft es laut an deiner Zimmertür. Drei Uhr zwölf.",
-     "see": "Du drehst dich erschrocken zur Zimmertür um, während es klopft.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "klopft",
-      "Drei Uhr zwölf"
-     ],
-     "hud": "3:12 UHR",
-     "overlay": {
-      "type": "choice",
-      "a": "Tür öffnen",
-      "b": "Im Bett verstecken"
-     },
-     "shot": "wide",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "image": "Plötzlich klopft es laut an deiner Zimmertür. Drei Uhr zwölf.",
-     "who_desc": "",
-     "place_desc": "Dark teenage bedroom at night, single bed, desk with drawer, blue moonlight through window",
-     "status": ""
-    }
-   ],
-   "hud": "TAG 1 · 3:12 UHR",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Eine unbekannte Nummer schickt dir einen Countdown",
-  "created": 1796992195.1076007
- },
  "2026-12-11 21:00": {
   "category": "fakten",
   "topic": "4 geheime Dinge an Alltagsgegenständen, die fast jeder falsch nutzt",
@@ -3004,5 +2189,786 @@
   ],
   "title": "Vier verrückte Gesetze und meine Wand, die mich verklagt",
   "created": 1797077761.0479426
+ },
+ "2026-12-12 21:00": {
+  "category": "tiere",
+  "topic": "Der Kakapo: Warum der seltsamste Papagei der Welt vergaß, wie man fliegt, und wieso er wie ein altes Parfüm riecht",
+  "trend": null,
+  "script": {
+   "title": "Warum dieser Vogel vergaß, wie man fliegt und wie Parfüm duftet",
+   "description": "Kennst du den seltsamsten Papagei der Welt?\nEr kann nicht fliegen und riecht wie altes Parfüm.\nHattest du schon mal ein Haustier?",
+   "hashtags": [
+    "#shorts",
+    "#tierfakten",
+    "#kakapo",
+    "#biologie",
+    "#tiere",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "kakapo",
+    "papagei",
+    "vogel",
+    "flugunfähig",
+    "tierfakten",
+    "biologie",
+    "neuseeland",
+    "seltsame tiere"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a giant chubby green flightless parrot with a confused face, holding a perfume bottle in its claw, jungle background",
+    "text": "DER SELTSAMSTE VOGEL"
+   },
+   "wishes": [
+    "parfümflasche"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hair": "short",
+     "hair_color": "braun",
+     "skin": "hell",
+     "gender": "m"
+    },
+    "kakapo": {
+     "kind": "bird",
+     "speaks": true
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein dicker grüner Kakapo stürzt von einem Ast ab",
+     "text": "Drei Fakten über den Kakapo, die absolut unmöglich klingen.",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "kakapo",
+       "action": "fall",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Kakapo"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "3 FAKTEN"
+     },
+     "image": "Drei Fakten über den Kakapo, die absolut unmöglich klingen.",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Kakapo sitzt am Boden und riecht süßlich",
+     "text": "Und der letzte Fakt erklärt, warum er wie ein Parfüm riecht.",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "parfümflasche"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "insert",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Parfüm"
+     ],
+     "overlay": null,
+     "image": "Und der letzte Fakt erklärt, warum er wie ein Parfüm riecht.",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik kündigt Punkt eins an",
+     "text": "Erstens: Dieser Vogel wiegt bis zu vier Kilo.",
+     "place": "labor",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "vier Kilo"
+     ],
+     "graphic": {
+      "type": "number",
+      "kicker": "GEWICHT",
+      "value": "4 KG",
+      "label": "SCHWERSTER PAPAGEI"
+     },
+     "overlay": null,
+     "image": "Erstens: Dieser Vogel wiegt bis zu vier Kilo.",
+     "who_desc": "",
+     "place_desc": "lab",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du vergleichst den Kakapo mit einer Waage",
+     "text": "Damit ist er der schwerste Papagei der ganzen Welt.",
+     "place": "labor",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "scale"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "kakapo",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "schwerste"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "REKORD",
+      "color": "green"
+     },
+     "image": "Damit ist er der schwerste Papagei der ganzen Welt.",
+     "who_desc": "",
+     "place_desc": "lab",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Kakapo hüpft tollpatschig auf einen Baum",
+     "text": "Weil es in Neuseeland früher keine Feinde gab, verlernte er das Fliegen.",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "tree"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "event",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Fliegen"
+     ],
+     "overlay": null,
+     "image": "Weil es in Neuseeland früher keine Feinde gab, verlernte er das Fliegen.",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Kakapo springt von einem Ast und klettert wieder hoch",
+     "text": "Stattdessen klettert er auf hohe Bäume und springt einfach herunter.",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "kakapo",
+       "action": "fall",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "pan_up",
+     "sfx": "whoosh",
+     "highlight": [
+      "klettert"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "KEIN FLIEGEN"
+     },
+     "image": "Stattdessen klettert er auf hohe Bäume und springt einfach herunter.",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Vogel fällt wie ein Stein zu Boden",
+     "text": "Er segelt ein paar Meter und landet ungebremst im Gebüsch.",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "kakapo",
+       "action": "cower",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Gebüsch"
+     ],
+     "overlay": null,
+     "image": "Er segelt ein paar Meter und landet ungebremst im Gebüsch.",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du stehst überrascht vor einer Duftwolke",
+     "text": "Aber das ist noch nicht das Verrückteste an diesem Vogel.",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Verrückteste"
+     ],
+     "overlay": null,
+     "image": "Aber das ist noch nicht das Verrückteste an diesem Vogel.",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Schautafel über das Alter von Vögeln",
+     "text": "Zweitens: Er wird problemlos bis zu neunzig Jahre alt.",
+     "place": "labor",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "neunzig Jahre"
+     ],
+     "graphic": {
+      "type": "compare",
+      "left": "MENSCH",
+      "right": "KAKAPO",
+      "value": "80",
+      "sub": "90"
+     },
+     "overlay": null,
+     "image": "Zweitens: Er wird problemlos bis zu neunzig Jahre alt.",
+     "who_desc": "",
+     "place_desc": "lab",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Kakapo sitzt friedlich auf einem Ast",
+     "text": "Er hat einen extrem langsamen Stoffwechsel und verbraucht kaum Energie.",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "kakapo",
+       "action": "sleep",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Stoffwechsel"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ENERGIESPARER"
+     },
+     "image": "Er hat einen extrem langsamen Stoffwechsel und verbraucht kaum Energie.",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Kakapo schläft ruhig bei Nacht",
+     "text": "Du denkst, er stirbt in der Wildnis schnell?",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "night",
+      "ground": "grass",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Wildnis"
+     ],
+     "overlay": null,
+     "image": "Du denkst, er stirbt in der Wildnis schnell?",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Finte: Kakapo überlebt durch seine grüne Tarnung perfekt",
+     "text": "Falsch! Ohne eingeschleppte Raubtiere hatte er gar keine biologischen Feinde.",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "kakapo",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "keine Feinde"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "KEINE FEINDE",
+      "color": "green"
+     },
+     "image": "Falsch! Ohne eingeschleppte Raubtiere hatte er gar keine biologischen Feinde.",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Parfümflasche schwebt neben dem Kakapo",
+     "text": "Drittens: Er duftet intensiv nach Honig, Blumen und altem Holz.",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "parfümflasche"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "insert",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Honig"
+     ],
+     "overlay": null,
+     "image": "Drittens: Er duftet intensiv nach Honig, Blumen und altem Holz.",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schnupperst erstaunt am Gefieder des Vogels",
+     "text": "Forscher beschreiben den Geruch wie ein edles historisches Parfüm.",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "blink",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "kakapo",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "historisches Parfüm"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "DUFT-PROFIL",
+      "text": "Süß und harzig"
+     },
+     "image": "Forscher beschreiben den Geruch wie ein edles historisches Parfüm.",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Große Grafik zeigt das Fragezeichen zum Geruch",
+     "text": "Doch warum riecht ausgerechnet ein Bodenvogel so auffällig gut?",
+     "place": "labor",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "graphic",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Geruch"
+     ],
+     "graphic": {
+      "type": "question",
+      "text": "WARUM SO SÜSS?"
+     },
+     "overlay": null,
+     "image": "Doch warum riecht ausgerechnet ein Bodenvogel so auffällig gut?",
+     "who_desc": "",
+     "place_desc": "lab",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Kakapo gibt Signale im dunklen Wald ab",
+     "text": "Der starke Duft hilft den Tieren, sich in der Nacht zu finden.",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "night",
+      "ground": "grass",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "kakapo",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "music",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Nacht"
+     ],
+     "overlay": null,
+     "image": "Der starke Duft hilft den Tieren, sich in der Nacht zu finden.",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Raubtier schnüffelt den Geruch im Wald",
+     "text": "Leider riechen auch Katzen und Marder diesen süßen Duft kilometerweit.",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "night",
+      "ground": "grass",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "kakapo",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "süßen Duft"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "GEFAHR"
+     },
+     "image": "Leider riechen auch Katzen und Marder diesen süßen Duft kilometerweit.",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Zähler zeigt die kleine verbleibende Population an",
+     "text": "Heute gibt es weltweit nur noch rund zweihundertfünfundfünfzig dieser Vögel.",
+     "place": "labor",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "sad",
+     "shot": "graphic",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "zweihundertfünfundfünfzig"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "KAKAPOS WELTWEIT",
+      "value": 255,
+      "unit": "EXEMPLARE"
+     },
+     "image": "Heute gibt es weltweit nur noch rund zweihundertfünfundfünfzig dieser Vögel.",
+     "who_desc": "",
+     "place_desc": "lab",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Kakapo schaut stolz und plump in die Kamera",
+     "text": "Ein Parfümvogel, der nicht fliegen kann, bleibt eben absolut einmalig.",
+     "place": "dschungel",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "kakapo",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "einmalig"
+     ],
+     "overlay": null,
+     "image": "Ein Parfümvogel, der nicht fliegen kann, bleibt eben absolut einmalig.",
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "kakapo",
+   "papagei",
+   "parfümflakon"
+  ],
+  "title": "Warum dieser Vogel vergaß, wie man fliegt und wie Parfüm duftet",
+  "created": 1797095844.4848754
  }
 }

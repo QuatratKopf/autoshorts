@@ -1,0 +1,528 @@
+{
+ "title": "Vier verrückte Gesetze und meine Wand, die mich verklagt",
+ "scenes": [
+  {
+   "text": "Vier absurd echte Gesetze, die fast jeder deutsche Teenager unwissend bricht.",
+   "see": "Eine junge Frau liest schockiert in einem riesigen Gesetzbuch",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "gesetzbuch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "TEENAGER-GESETZE"
+   }
+  },
+  {
+   "text": "Und das letzte sorgt dafür, dass deine eigene Zimmerpflanze dich theoretisch anzeigen könnte.",
+   "see": "Ein gruseliges kleines Monster im Blumentopf starrt die Hauptfigur an",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "sprout"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "pflanze",
+     "speaks": true,
+     "action": "point",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "ANZEIGE!",
+     "pos": "right"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Nummer eins: Wer nach zweiundzwanzig Uhr extrem laute Musik hört, stört die gesetzliche Nachtruhe.",
+   "see": "Nahaufnahme einer riesigen flimmernden Bassbox",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "bassbox"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "worried",
+     "emote": "music",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "NUMMER EINS"
+   }
+  },
+  {
+   "text": "Deshalb schlich ich nachts wie ein Ninja zur Küche, um Wasser zu trinken.",
+   "see": "Die Hauptfigur schleicht wie ein Ninja durch die dunkle Küche",
+   "place": "kitchen",
+   "time": "night",
+   "weather": "dark",
+   "props": [
+    {
+     "type": "glass"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "glass",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du denkst, er kühlt nur? Falsch, mein Kühlschrank brummte plötzlich extrem laut.",
+   "see": "Der Kühlschrank fängt plötzlich laut an zu wackeln und zu brummen",
+   "place": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "fridge"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Nummer zwei: Wer sonntags den Rasen mäht oder laut heimwerkt, bricht die Sonntagsruhe.",
+   "see": "Ein Verbotsschild für Heimwerken am Sonntag im Garten",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "sign"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "note",
+    "title": "REGEL #2",
+    "text": "Ruhestörung am Sonntag"
+   }
+  },
+  {
+   "text": "Also summte ich nur noch extrem leise wie ein verwirrter Staubsauger.",
+   "see": "Die Hauptfigur summt ängstlich mit vorgehaltenem Mund im Wohnzimmer",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Das fand mein Nachbar allerdings gar nicht lustig und klopfte laut gegen die Wand.",
+   "see": "Der Nachbar klopft wütend an die Zimmerwand",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "nachbar",
+     "speaks": true,
+     "action": "point",
+     "emotion": "angry",
+     "emote": "anger",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer drei: Das Bemalen von Gehwegen kann ohne Erlaubnis als Sachbeschädigung gelten.",
+   "see": "Bunte Straßenmalkreide liegt auf dem Gehweg",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "streetlamp"
+    },
+    {
+     "type": "lib_gehweg"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "KUNST ODER STRAFE"
+   }
+  },
+  {
+   "text": "Daraufhin formierte sich eine anonyme Omi-Gruppe und starrte mich böse an.",
+   "see": "Eine grimmige Oma starrt die Hauptfigur auf der Straße an",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "oma",
+     "speaks": true,
+     "action": "point",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Die Omas zückten sofort ihre Handys für ein Beweisfoto.",
+   "see": "Die Oma zückt blitzschnell ihr Handy für ein Foto",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "oma",
+     "speaks": true,
+     "action": "point",
+     "emotion": "angry",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Deshalb rannte ich panisch zurück in mein Zimmer und schloss die Tür.",
+   "see": "Die Hauptfigur rennt in Panik durch die Flurtür",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer vier: Tiere müssen nach dem Tierschutzgesetz artgerecht gehalten und gepflegt werden.",
+   "see": "Ein dickes Gesetzbuch zum Tierschutz liegt auf dem Tisch",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "gesetzbuch"
+    },
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "note",
+    "title": "TIERSCHUTZ",
+    "text": "Tierschutzgesetz"
+   }
+  },
+  {
+   "text": "Meine Monstera hatte nämlich heimlich einen Anwalt angerufen.",
+   "see": "Das Pflanzenschreck-Monster hält ein winziges Telefon in der Hand",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "pflanze",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Mein Bruder stand plötzlich im Flur und erinnerte mich streng ans Gießen.",
+   "see": "Der Bruder steht streng mahnend im Flur mit einer Gießkanne",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "gießkanne"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "freeze",
+     "emotion": "worried",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "bruder",
+     "speaks": true,
+     "action": "point",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "gießkanne",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Ich schwitzte Blut und Wasser und bot ihm sofort meinen letzten Keks an.",
+   "see": "Die Hauptfigur schwitzt zitternd und bietet dem Bruder panisch einen Keks an",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_keks"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Er lehnte ab und meinte, die Pflanze brauche jetzt dringend Wasser und Dünger.",
+   "see": "Der Bruder zeigt belehrend auf die verdurstende Pflanze",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "sprout"
+    }
+   ],
+   "actors": [
+    {
+     "id": "bruder",
+     "speaks": true,
+     "action": "point",
+     "emotion": "angry",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Da merkte ich erst, wie schnell man aus Versehen gegen Regeln verstoßen kann.",
+   "see": "Die Hauptfigur fasst sich nachdenklich und ungläubig an den Kopf",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}

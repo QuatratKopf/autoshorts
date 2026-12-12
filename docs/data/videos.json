@@ -13885,5 +13885,49 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7718389294175440161?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 340,
+  "category": "comedy",
+  "topic": "Vier absurd echte Gesetze, die jeder deutsche Teenager unwissend bricht – und wie meine eigene Zimmerpflanze mich deswegen anzeigen wollte",
+  "status": "rendered",
+  "created": 1797095109.4543846,
+  "title": "Vier verrückte Gesetze und meine Wand, die mich verklagt",
+  "description": "Welches Gesetz brichst du jeden Tag ohne es zu wissen?\nIch wollte nur chillen, aber plötzlich wollte mich mein Zimmer besetzen.\nSchreib in die Kommentare: Wie oft wurdest du schon von Möbeln angezeigt?",
+  "hashtags": [
+   "#shorts",
+   "#deutsch",
+   "#comedy",
+   "#gesetze",
+   "#alltag",
+   "#fyp",
+   "#viral",
+   "#humor"
+  ],
+  "tags": [
+   "gesetze",
+   "zimmerpflanze",
+   "alltag",
+   "comedy",
+   "teenager",
+   "eskalation",
+   "wohnung"
+  ],
+  "thumb_text": "HAUSHALTSPLANTAGE ANGEZEIGT",
+  "missing": [
+   "dünger"
+  ],
+  "cover_ms": 75199,
+  "yt_duration": 52.3,
+  "duration": 75.1,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch dünger. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]
