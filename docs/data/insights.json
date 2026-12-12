@@ -1,5 +1,5 @@
 {
- "updated": 1797115810.0268276,
+ "updated": 1797117674.381048,
  "enough": true,
  "counted": 89,
  "total": 91,
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 5,
-   "avg_views": 1060,
+   "avg_views": 1062,
    "avg_likes": 21.2,
    "like_rate": 2.0,
-   "avg_score": 1384
+   "avg_score": 1386
   }
  ],
  "weights": {
@@ -122,11 +122,11 @@
   "comedy": 1.2,
   "vergleich": 0.92,
   "motivation": 1.23,
-  "nachricht": 0.62
+  "nachricht": 0.63
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1579 Aufrufe, 4.69 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1060 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1062 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2253 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
@@ -142,9 +142,9 @@
   "nummer",
   "spiegel",
   "remix",
-  "jeden",
   "schickt",
-  "jede"
+  "jeden",
+  "klassikers"
  ],
  "top": [
   {
@@ -181,11 +181,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2634,
+   "views": 2633,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3534
+   "score": 3533
   },
   {
    "id": 323,
