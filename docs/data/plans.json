@@ -1,824 +1,4 @@
 {
- "2026-12-11 13:00": {
-  "category": "vergleich",
-  "topic": "Zugbegleiter gegen Flugbegleiter: Wer verdient wirklich mehr?",
-  "trend": null,
-  "script": {
-   "title": "Zugbegleiter gegen Flugbegleiter: Wer verdient mehr?",
-   "description": "Zugbegleiter gegen Flugbegleiter im Gehaltsduell\nFinde heraus, wer am Ende des Monats reicher ist\nZu wem würdest du gehen? Schreib's in die Kommentare.",
-   "hashtags": [
-    "#shorts",
-    "#fyp",
-    "#viral",
-    "#gehalt",
-    "#beruf",
-    "#vergleich",
-    "#zug",
-    "#flugzeug"
-   ],
-   "tags": [
-    "zugbegleiter",
-    "flugbegleiter",
-    "gehalt",
-    "verdienst",
-    "beruf",
-    "vergleich",
-    "bahn",
-    "flug",
-    "geld",
-    "arbeit",
-    "einkommen"
-   ],
-   "thumbnail": {
-    "place": "germany",
-    "time": "day",
-    "actor": "zugbegleiter",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "train"
-    ],
-    "weather": "",
-    "image": "Close-up of a train conductor and a flight attendant standing side by side, looking at the camera with confident expressions, airport and train station background, high contrast, empty space in upper third for text",
-    "text": "WER VERDIENT MEHR?"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "zug": {
-     "shirt": "blau",
-     "hat": "cap",
-     "hair": "",
-     "glasses": false,
-     "skin": "hell"
-    },
-    "flug": {
-     "shirt": "rot",
-     "hat": "",
-     "hair": "bun",
-     "hair_color": "schwarz",
-     "gender": "w",
-     "glasses": false,
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Wer verdient im direkten Duell wirklich mehr?",
-     "image": "Train conductor and flight attendant standing back to back in a station, looking at each other",
-     "who": [
-      "zug",
-      "flug"
-     ],
-     "place": "germany",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Zugbegleiter",
-      "Flugbegleiter"
-     ],
-     "overlay": {
-      "type": "versus",
-      "left": "ZUG",
-      "right": "FLUG",
-      "kicker": "DUELL"
-     },
-     "see": "Duell-Einblendung mit Versus-Grafik",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "versus",
-      "left": "ZUG",
-      "right": "FLUG",
-      "kicker": "DUELL"
-     },
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Runde eins. Der Zugbegleiter kontrolliert Tickets und reist durch ganz Deutschland.",
-     "image": "Train conductor holding a ticket scanner in a train wagon",
-     "who": [
-      "zug"
-     ],
-     "place": "transit",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Zugbegleiter",
-      "Deutschland"
-     ],
-     "overlay": {
-      "type": "round",
-      "kicker": "RUNDE 1",
-      "text": "SCHAFFNER"
-     },
-     "see": "Zugbegleiter kontrolliert Tickets im Zug",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "zugbegleiter",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "zug",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Er verdient rund dreitausend Euro brutto im Monat als Festgehalt.",
-     "image": "Train conductor looking at a pay slip in an office",
-     "who": [
-      "zug"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "dreitausend Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "BRUTTO IM MONAT",
-      "value": 3000,
-      "unit": "EURO"
-     },
-     "see": "Zugbegleiter zeigt auf Gehalts-Grafik",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "zugbegleiter",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "zug",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach Steuern und Abzügen bleiben etwa zweitausend Euro netto übrig.",
-     "image": "Train conductor counting money at a table",
-     "who": [
-      "zug"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zweitausend Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NETTO"
-     },
-     "see": "Netto-Betrag als Grafik",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "number",
-      "kicker": "NETTO",
-      "value": "2.000 €",
-      "label": "MONAT"
-     },
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Runde zwei. Die Flugbegleiterin serviert Kaffee und fliegt um die ganze Welt.",
-     "image": "Flight attendant smiling with a coffee pot in an airplane cabin",
-     "who": [
-      "flug"
-     ],
-     "place": "airport",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Flugbegleiterin",
-      "Welt"
-     ],
-     "overlay": {
-      "type": "round",
-      "kicker": "RUNDE 2",
-      "text": "CREW"
-     },
-     "see": "Flugbegleiterin serviert Kaffee im Flugzeug",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "flugbegleiterin",
-       "action": "walk",
-       "emotion": "happy",
-       "hold": "cup",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "flug",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "airport",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ihr Grundgehalt liegt ebenfalls bei rund dreitausend Euro brutto.",
-     "image": "Flight attendant looking at a contract document",
-     "who": [
-      "flug"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dreitausend Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "GRUNDGEHALT",
-      "value": 3000,
-      "unit": "EURO"
-     },
-     "see": "Flugbegleiterin zeigt auf Grundgehalt",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "flugbegleiterin",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "flug",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber sie bekommt Spesen und steuerfreie Zulagen für ferne Länder dazu.",
-     "image": "Flight attendant holding a suitcase with stamps on it",
-     "who": [
-      "flug"
-     ],
-     "place": "worldmap",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Spesen",
-      "Zulagen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "EXTRA GELD"
-     },
-     "see": "Weltkarte mit Spesen-Hinweis",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "map",
-      "text": "SPESEN & ZULAGEN",
-      "value": "germany,worldmap"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Damit landet sie bei echten vierhundert Euro mehr im Monat.",
-     "image": "Flight attendant smiling proudly with extra cash",
-     "who": [
-      "flug"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "vierhundert Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "ZUSATZ",
-      "value": 400,
-      "unit": "EURO"
-     },
-     "see": "Geld-Grafik zeigt vierhundert Euro mehr",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "number",
-      "kicker": "PLUS",
-      "value": "+400 €",
-      "label": "ZULAGE"
-     },
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zwischenstand im direkten Vergleich. Der Zug schlägt sich wacker.",
-     "image": "Scoreboard showing current points between train and flight",
-     "who": [],
-     "place": "germany",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Zwischenstand",
-      "Vergleich"
-     ],
-     "overlay": {
-      "type": "score",
-      "left": "ZUG",
-      "right": "FLUG",
-      "value": "1:1",
-      "kicker": "ZWISCHENSTAND"
-     },
-     "see": "Zwischenstand im direkten Vergleich",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "score",
-      "left": "ZUG",
-      "right": "FLUG",
-      "value": "1:1",
-      "kicker": "ZWISCHENSTAND"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Fixkosten und Arbeitszeiten bestimmen, was vom Geld übrig bleibt.",
-     "image": "Train conductor looking tired at a clock on the wall",
-     "who": [
-      "zug"
-     ],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "tick",
-     "highlight": [
-      "Fixkosten",
-      "Arbeitszeiten"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "KOSTEN"
-     },
-     "see": "Rechnung und Kosten auf Karte",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "calendar",
-      "kicker": "FIXKOSTEN",
-      "value": "30",
-      "label": "TAGE"
-     },
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Warum zieht ausgerechnet der Zugbegleiter bei Verspätungen finanziell den Kürzeren?",
-     "image": "Train conductor looking at a delayed timetable on a platform",
-     "who": [
-      "zug"
-     ],
-     "place": "station",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Überstunden",
-      "Verspätungen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "VERSPÄTUNG"
-     },
-     "see": "Zugbegleiter schaut ratlos auf Verspätung",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "zugbegleiter",
-       "action": "shocked",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "zug",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "worried",
-     "who_desc": "",
-     "place_desc": "station",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Flugbegleiterin verbringt ihre Pausen in teuren Hotels weltweit.",
-     "image": "Flight attendant relaxing on a balcony with a city view",
-     "who": [
-      "flug"
-     ],
-     "place": "hallway",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Pausen",
-      "Hotels"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "HOTEL PAUSE"
-     },
-     "see": "Flugbegleiterin entspannt im Hotel",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "flugbegleiterin",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "flug",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Haken beim Zug. Jeder Tag bringt neue Pannen auf der Schiene.",
-     "image": "Train conductor holding his head in hands in a broken train",
-     "who": [
-      "zug"
-     ],
-     "place": "station",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "Haken",
-      "Pannen"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "STRESS",
-      "color": "red"
-     },
-     "see": "Pannen auf der Schiene als Event",
-     "time": "day",
-     "weather": "storm",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "crowd": "worried",
-     "who_desc": "",
-     "place_desc": "station",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Haken beim Flug. Jetlag und ständiger Schlafmangel schlauchen extrem.",
-     "image": "Flight attendant yawning tiredly in an airplane galley",
-     "who": [
-      "flug"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Jetlag",
-      "Schlafmangel"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "MÜDE",
-      "color": "orange"
-     },
-     "see": "Müde Flugbegleiterin nach Jetlag",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "flugbegleiterin",
-       "action": "sleep",
-       "emotion": "sad",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "flug",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Rechnen wir die wöchentlichen Arbeitsstunden und den echten Stundenlohn aus.",
-     "image": "Calculator and money on a desk with a notepad",
-     "who": [],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "Stundenlohn",
-      "Arbeitsstunden"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "RECHNUNG"
-     },
-     "see": "Stundenlohn-Rechnung als Grafik",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "number",
-      "kicker": "STUNDENLOHN",
-      "value": "20 €",
-      "label": "PRO STUNDE"
-     },
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Zugbegleiter kommt auf rund zwanzig Euro pro Stunde.",
-     "image": "Train conductor pointing at a wage calculation sheet",
-     "who": [
-      "zug"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zwanzig Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "LOHN PRO STUNDE",
-      "value": 20,
-      "unit": "EURO"
-     },
-     "see": "Zugbegleiter rechnet Stundenlohn aus",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "zugbegleiter",
-       "action": "think",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "zug",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Flugbegleiterin schlägt das dank der Spesen knapp.",
-     "image": "Flight attendant smiling next to a comparison chart",
-     "who": [
-      "flug"
-     ],
-     "place": "office",
-     "camera": "pan_right",
-     "sfx": "ding",
-     "highlight": [
-      "Spesen",
-      "knapp"
-     ],
-     "overlay": {
-      "type": "compare",
-      "left": "ZUG",
-      "right": "FLUG",
-      "value": "20 €",
-      "sub": "23 €"
-     },
-     "see": "Vergleich der Stundenlöhne",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "compare",
-      "left": "ZUG",
-      "right": "FLUG",
-      "value": "20 €",
-      "sub": "22 €"
-     },
-     "who_desc": "",
-     "place_desc": "office",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am Ende holt sich die Luftfahrt den Sieg in diesem Duell.",
-     "image": "Flight attendant holding a golden trophy in front of a plane",
-     "who": [
-      "flug"
-     ],
-     "place": "worldmap",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "Sieg",
-      "Duell"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEWINNER",
-      "color": "green"
-     },
-     "see": "Luftfahrt holt den Sieg",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "happy",
-     "crowd": "cheer",
-     "graphic": {
-      "type": "badge",
-      "kicker": "SIEGER",
-      "text": "LUFTFAHRT"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Flugbegleiter gewinnt knapp wegen der steuerfreien Zulagen.",
-     "image": "Flight attendant and train conductor waving at each other",
-     "who": [
-      "flug",
-      "zug"
-     ],
-     "place": "germany",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Zulagen",
-      "gewinnt"
-     ],
-     "overlay": {
-      "type": "score",
-      "left": "ZUG",
-      "right": "FLUG",
-      "value": "1:2",
-      "kicker": "ENDERGEBNIS"
-     },
-     "see": "Endstand des Duells",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "happy",
-     "graphic": {
-      "type": "score",
-      "left": "ZUG",
-      "right": "FLUG",
-      "value": "1:2",
-      "kicker": "ENDSTAND"
-     },
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Zugbegleiter gegen Flugbegleiter: Wer verdient mehr?",
-  "created": 1796934380.739278
- },
  "2026-12-11 18:00": {
   "category": "nachricht",
   "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, dein altes Tastenhandy aus der Schublade zu holen – bis am letzten Tag eine Sprachnachricht von dir selbst eingeht, die von gestern stammt.",
@@ -3066,5 +2246,763 @@
   "needs": [],
   "title": "Angst vor dem Start? Warum du wirklich wartest",
   "created": 1797019787.5589135
+ },
+ "2026-12-12 18:00": {
+  "category": "comedy",
+  "topic": "Vier absurd echte Gesetze, die jeder deutsche Teenager unwissend bricht – und wie meine eigene Zimmerpflanze mich deswegen anzeigen wollte",
+  "trend": null,
+  "script": {
+   "title": "Vier verrückte Gesetze und meine Wand, die mich verklagt",
+   "description": "Welches Gesetz brichst du jeden Tag ohne es zu wissen?\nIch wollte nur chillen, aber plötzlich wollte mich mein Zimmer besetzen.\nSchreib in die Kommentare: Wie oft wurdest du schon von Möbeln angezeigt?",
+   "hashtags": [
+    "#shorts",
+    "#deutsch",
+    "#comedy",
+    "#gesetze",
+    "#alltag",
+    "#fyp",
+    "#viral",
+    "#humor"
+   ],
+   "tags": [
+    "gesetze",
+    "zimmerpflanze",
+    "alltag",
+    "comedy",
+    "teenager",
+    "eskalation",
+    "wohnung"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "gesetzbuch"
+    ],
+    "weather": "",
+    "image": "Close-up of a houseplant with a tiny angry face and a huge law book, dramatic lighting, empty space in the upper third for text",
+    "text": "HAUSHALTSPLANTAGE ANGEZEIGT"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grün",
+     "hat": "",
+     "hair": "curly",
+     "gender": "w",
+     "hair_color": "braun",
+     "skin": "hell"
+    },
+    "pflanze": {
+     "kind": "monster",
+     "speaks": true
+    }
+   },
+   "scenes": [
+    {
+     "text": "Vier absurd echte Gesetze, die fast jeder deutsche Teenager unwissend bricht.",
+     "image": "Du sitting on the bed looking at a thick law book with a confused expression",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Vier",
+      "Gesetze"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "TEENAGER-GESETZE"
+     },
+     "see": "Eine junge Frau liest schockiert in einem riesigen Gesetzbuch",
+     "time": "day",
+     "props": [
+      "gesetzbuch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und das letzte sorgt dafür, dass deine eigene Zimmerpflanze dich theoretisch anzeigen könnte.",
+     "image": "Pflanze looking menacingly towards du with angry glowing eyes",
+     "who": [
+      "pflanze"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Zimmerpflanze",
+      "anzeigt"
+     ],
+     "overlay": null,
+     "see": "Ein gruseliges kleines Monster im Blumentopf starrt die Hauptfigur an",
+     "time": "day",
+     "props": [
+      "sprout"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "left",
+       "speaks": false
+      },
+      {
+       "id": "pflanze",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "right",
+       "speaks": true,
+       "say": "ANZEIGE!"
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer eins: Wer nach zweiundzwanzig Uhr extrem laute Musik hört, stört die gesetzliche Nachtruhe.",
+     "image": "Du tiptoeing quietly in the hallway holding breath",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "pan_left",
+     "sfx": "tick",
+     "highlight": [
+      "Nachtruhe"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NUMMER EINS"
+     },
+     "see": "Nahaufnahme einer riesigen flimmernden Bassbox",
+     "time": "night",
+     "props": [
+      "bassbox"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "worried",
+       "emote": "music",
+       "pos": "center",
+       "speaks": true,
+       "hold": ""
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb schlich ich nachts wie ein Ninja zur Küche, um Wasser zu trinken.",
+     "image": "Du crawling on the kitchen floor like a ninja",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Ninja"
+     ],
+     "overlay": null,
+     "see": "Die Hauptfigur schleicht wie ein Ninja durch die dunkle Küche",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "glass"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "offleft",
+       "to": "center",
+       "speaks": true,
+       "hold": "glass"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, er kühlt nur? Falsch, mein Kühlschrank brummte plötzlich extrem laut.",
+     "image": "Fridge standing in front of the kitchen door with arms crossed and angry face",
+     "who": [],
+     "place": "kitchen",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Kühlschrank",
+      "Polizei"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "NACHTRUHE",
+      "color": "red"
+     },
+     "see": "Der Kühlschrank fängt plötzlich laut an zu wackeln und zu brummen",
+     "time": "night",
+     "props": [
+      "fridge"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer zwei: Wer sonntags den Rasen mäht oder laut heimwerkt, bricht die Sonntagsruhe.",
+     "image": "Du in the bathroom singing into a shampoo bottle with panicked eyes",
+     "who": [
+      "du"
+     ],
+     "place": "park",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Dusche",
+      "Lizenz"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "REGEL #2",
+      "text": "Ruhestörung am Sonntag"
+     },
+     "see": "Ein Verbotsschild für Heimwerken am Sonntag im Garten",
+     "time": "day",
+     "props": [
+      "sign"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Also summte ich nur noch extrem leise wie ein verwirrter Staubsauger.",
+     "image": "Du standing silently with lips zipped shut in the bathroom",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Staubsauger"
+     ],
+     "overlay": null,
+     "see": "Die Hauptfigur summt ängstlich mit vorgehaltenem Mund im Wohnzimmer",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das fand mein Nachbar allerdings gar nicht lustig und klopfte laut gegen die Wand.",
+     "image": "Showerhead bending sideways with a sad grumpy face",
+     "who": [],
+     "place": "bedroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Duschkopf",
+      "beleidigt"
+     ],
+     "overlay": null,
+     "see": "Der Nachbar klopft wütend an die Zimmerwand",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "left",
+       "speaks": false
+      },
+      {
+       "id": "nachbar",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "anger",
+       "pos": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer drei: Das Bemalen von Gehwegen kann ohne Erlaubnis als Sachbeschädigung gelten.",
+     "image": "Du drawing a tiny smiley on the sidewalk with chalk and looking around nervously",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Kreide",
+      "illegale Kunst"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "KUNST ODER STRAFE"
+     },
+     "see": "Bunte Straßenmalkreide liegt auf dem Gehweg",
+     "time": "day",
+     "props": [
+      "streetlamp"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Daraufhin formierte sich eine anonyme Omi-Gruppe und starrte mich böse an.",
+     "image": "A group of elderly neighbors standing with folded arms staring strictly",
+     "who": [],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Omi-Gruppe"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "ACHTUNG"
+     },
+     "see": "Eine grimmige Oma starrt die Hauptfigur auf der Straße an",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "left",
+       "speaks": false
+      },
+      {
+       "id": "oma",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Omas zückten sofort ihre Handys für ein Beweisfoto.",
+     "image": "Elderly neighbors holding up phones taking photos aggressively",
+     "who": [],
+     "place": "street",
+     "camera": "shake",
+     "sfx": "pop",
+     "highlight": [
+      "Beweisfoto"
+     ],
+     "overlay": null,
+     "see": "Die Oma zückt blitzschnell ihr Handy für ein Foto",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "oma",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb rannte ich panisch zurück in mein Zimmer und schloss die Tür.",
+     "image": "Du running into the bedroom and slamming the door shut",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "panisch"
+     ],
+     "overlay": null,
+     "see": "Die Hauptfigur rennt in Panik durch die Flurtür",
+     "time": "day",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "offright",
+       "to": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer vier: Tiere müssen nach dem Tierschutzgesetz artgerecht gehalten und gepflegt werden.",
+     "image": "Pflanze pointing a tiny leaf like a lawyer at du",
+     "who": [
+      "pflanze"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Paragraf",
+      "Zimmerpflanzen"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "TIERSCHUTZ",
+      "text": "Tierschutzgesetz"
+     },
+     "see": "Ein dickes Gesetzbuch zum Tierschutz liegt auf dem Tisch",
+     "time": "day",
+     "props": [
+      "gesetzbuch",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Meine Monstera hatte nämlich heimlich einen Anwalt angerufen.",
+     "image": "Pflanze holding a miniature smartphone to its stem",
+     "who": [
+      "pflanze"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Monstera",
+      "Anwalt"
+     ],
+     "overlay": null,
+     "see": "Das Pflanzenschreck-Monster hält ein winziges Telefon in der Hand",
+     "time": "day",
+     "props": [
+      "sprout"
+     ],
+     "actors": [
+      {
+       "id": "pflanze",
+       "action": "talk",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mein Bruder stand plötzlich im Flur und erinnerte mich streng ans Gießen.",
+     "image": "A small stern cactus dressed in a tiny business suit holding a clipboard",
+     "who": [],
+     "place": "hallway",
+     "camera": "pan_left",
+     "sfx": "boom",
+     "highlight": [
+      "Wasserrechnung"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "VORLAGE",
+      "color": "orange"
+     },
+     "see": "Der Bruder steht streng mahnend im Flur mit einer Gießkanne",
+     "time": "day",
+     "props": [
+      "gießkanne"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "left",
+       "speaks": false
+      },
+      {
+       "id": "bruder",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "right",
+       "speaks": true,
+       "hold": "gießkanne"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ich schwitzte Blut und Wasser und bot ihm sofort meinen letzten Keks an.",
+     "image": "Du sweating profusely holding out a single cookie to the cactus lawyer",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Keks"
+     ],
+     "overlay": null,
+     "see": "Die Hauptfigur schwitzt zitternd und bietet dem Bruder panisch einen Keks an",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Er lehnte ab und meinte, die Pflanze brauche jetzt dringend Wasser und Dünger.",
+     "image": "The cactus lawyer shaking its head firmly with crossed arms",
+     "who": [],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Dünger"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "300 GRAMM"
+     },
+     "see": "Der Bruder zeigt belehrend auf die verdurstende Pflanze",
+     "time": "day",
+     "props": [
+      "sprout"
+     ],
+     "actors": [
+      {
+       "id": "bruder",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Da merkte ich erst, wie schnell man aus Versehen gegen Regeln verstoßen kann.",
+     "image": "Carpet rolling itself up and walking out of the room on little feet",
+     "who": [],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "Teppich",
+      "Mietvertrag"
+     ],
+     "overlay": null,
+     "see": "Die Hauptfigur fasst sich nachdenklich und ungläubig an den Kopf",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "rasenmäher",
+   "gehweg",
+   "keks",
+   "dünger"
+  ],
+  "title": "Vier verrückte Gesetze und meine Wand, die mich verklagt",
+  "created": 1797077761.0479426
  }
 }

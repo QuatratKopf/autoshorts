@@ -13834,5 +13834,52 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch kleidungsstück. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 339,
+  "category": "motivation",
+  "topic": "Du wartest nicht auf den richtigen Moment, du hast nur Angst davor, gesehen zu werden",
+  "status": "published",
+  "created": 1797077053.9065824,
+  "title": "Angst vor dem Start? Warum du wirklich wartest",
+  "description": "Du wartest nicht auf den perfekten Moment, du hast Angst!\nWarum wir alle unsere Träume aufschieben und was wirklich hilft.\nMachst du den ersten Schritt heute oder erst Montag?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#mindset",
+   "#fokus",
+   "#disziplin",
+   "#erfolg",
+   "#viral"
+  ],
+  "tags": [
+   "motivation deutsch",
+   "aufschieberitis",
+   "prokrastination",
+   "mindset tagesroutine",
+   "fokus",
+   "erfolg mindset",
+   "angst vor scheitern",
+   "selbstdisziplin"
+  ],
+  "thumb_text": "ANGST STATT FAUL?",
+  "missing": null,
+  "cover_ms": 66433,
+  "yt_duration": 51.7,
+  "duration": 66.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b1d3a1820b48af576d11567",
+  "yt_status": "Zernio: published",
+  "yt_id": "D_uAyjBQbGY",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b1d3a1820b48af576d11567",
+  "error": null
  }
 ]

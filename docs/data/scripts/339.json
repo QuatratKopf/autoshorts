@@ -1,0 +1,460 @@
+{
+ "title": "Angst vor dem Start? Warum du wirklich wartest",
+ "scenes": [
+  {
+   "text": "Du bist absolut nicht faul. Du hast einfach nur riesige Angst.",
+   "see": "Die Hauptfigur liegt nachts im Bett und starrt aufs helle Handy-Display",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Und der beste Trick deines Gehirns lautet ab sofort: Abwarten.",
+   "see": "Die Hauptfigur schaut unschlüssig auf den Wecker",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "wecker"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "think",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "gehirn",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "ABWARTEN!",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du scrollst bis drei Uhr nachts durch sinnlose Videos.",
+   "see": "Das Handy zeigt unzählige Benachrichtigungen",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Du redest dir ein, dass noch nicht der richtige Moment ist.",
+   "see": "Die Hauptfigur sitzt überfordert vor Büchern am Schreibtisch",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Erst nächsten Montag. Erst nach den Prüfungen. Erst im neuen Jahr.",
+   "see": "Ein Kalender zeigt, wie Tage vergehen",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": "center",
+     "emotion": "worried",
+     "emote": "none"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Aber dieser perfekte Moment kommt niemals, denn was bremst dich wirklich?",
+   "see": "Die Hauptfigur starrt verzweifelt auf einen überfüllten Kalender",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "kalender"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "angry",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Was dich wirklich bremst, ist der Schrecken vor Fehlern.",
+   "see": "Ein Schloss symbolisiert die Blockade im Kopf",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "vorhängeschloss"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Du hast Angst, dass andere dein Versuchen bewerten oder lachen.",
+   "see": "Menschen schauen auf die Hauptfigur, die mitten im Raum steht",
+   "place": "classroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du denkst, Talent entscheidet alles – falsch, Erfolg gehört den peinlichen Anfängern.",
+   "see": "Die Hauptfigur rennt schweißgebadet auf der Stelle",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Erfolg gehört den Leuten, die einfach peinlich anfangen.",
+   "see": "Ein Vergleich zwischen Reden und Handeln",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "happy",
+   "crowd": "walk"
+  },
+  {
+   "text": "Ein Prozent pro Tag reicht völlig, aber wie startest du heute sofort?",
+   "see": "Grafik über tägliche kleine Schritte",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "pos": "center",
+     "emotion": "",
+     "emote": "none"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Schalte heute dein Handy für exakt dreißig Minuten stumm.",
+   "see": "Die Hauptfigur schaltet den Flugmodus am Handy ein",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Schreibe nur einen einzigen Satz für dein großes Projekt auf.",
+   "see": "Die Hauptfigur schreibt konzentriert ein Wort in ein Heft",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "stift",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Mach genau fünf Liegestütze direkt jetzt auf dem Boden.",
+   "see": "Die Hauptfigur zieht Sportkleidung an und schnürt Schuhe",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Warte nicht auf Mut, denn Mut entsteht erst beim Gehen.",
+   "see": "Die Hauptfigur geht festen Schrittes durch eine offene Tür",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Niemand kümmert sich um deine Fehler so sehr wie du.",
+   "see": "Die Hauptfigur steht stolz oben auf einem Gipfel",
+   "place": "mountain",
+   "backdrop": {
+    "sky": "sunset",
+    "ground": "rock",
+    "elements": [
+     "mountains"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "wave",
+     "emotion": "happy",
+     "pos": "center",
+     "emote": "none"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Unperfekt gestartet schlägt jedes Mal das perfekte Nachdenken.",
+   "see": "Die Hauptfigur hebt jubelnd die Arme",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "dance",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Speicher dir dieses Video für deine ganz harten Tage ab.",
+   "see": "Ein Notizzettel mit der Aufschrift für schwere Tage",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "post-it"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Denn du bist wirklich nicht faul.",
+   "see": "Die Hauptfigur schaut entschlossen in die Kamera",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}
