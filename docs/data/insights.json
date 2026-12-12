@@ -1,5 +1,5 @@
 {
- "updated": 1797039966.1912398,
+ "updated": 1797041769.828307,
  "enough": true,
  "counted": 87,
  "total": 89,
@@ -63,7 +63,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 7,
-   "avg_views": 1551,
+   "avg_views": 1552,
    "avg_likes": 33.1,
    "like_rate": 2.14,
    "avg_score": 2057
@@ -140,9 +140,9 @@
   "remix",
   "spiegel",
   "unbekannte",
-  "bekanntes",
   "lied",
   "glas",
+  "bekanntes",
   "erkennst",
   "jeden"
  ],
