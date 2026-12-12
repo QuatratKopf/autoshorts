@@ -1,5 +1,5 @@
 {
- "updated": 1797045368.5398152,
+ "updated": 1797047169.8090312,
  "enough": true,
  "counted": 87,
  "total": 89,
@@ -90,7 +90,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1327,
+   "avg_views": 1328,
    "avg_likes": 34.8,
    "like_rate": 2.62,
    "avg_score": 1870
@@ -141,8 +141,8 @@
   "spiegel",
   "unbekannte",
   "lied",
-  "glas",
   "erkennst",
+  "glas",
   "bekanntes",
   "jeden"
  ],
