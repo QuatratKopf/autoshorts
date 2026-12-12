@@ -1,5 +1,5 @@
 {
- "updated": 1797081546.5584269,
+ "updated": 1797083352.0528316,
  "enough": true,
  "counted": 89,
  "total": 90,
@@ -9,9 +9,9 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 7,
-   "avg_views": 1576,
+   "avg_views": 1577,
    "avg_likes": 73.9,
-   "like_rate": 4.69,
+   "like_rate": 4.68,
    "avg_score": 2713
   },
   {
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1751,
+   "avg_views": 1752,
    "avg_likes": 47.6,
-   "like_rate": 2.72,
-   "avg_score": 2495
+   "like_rate": 2.71,
+   "avg_score": 2496
   },
   {
    "slug": "mysterien",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 8,
-   "avg_views": 1564,
+   "avg_views": 1565,
    "avg_likes": 31.5,
    "like_rate": 2.01,
-   "avg_score": 2044
+   "avg_score": 2045
   },
   {
    "slug": "tiere",
@@ -90,7 +90,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1329,
+   "avg_views": 1330,
    "avg_likes": 35.0,
    "like_rate": 2.63,
    "avg_score": 1874
@@ -125,7 +125,7 @@
   "nachricht": 0.62
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1576 Aufrufe, 4.69 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1577 Aufrufe, 4.68 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1051 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2250 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
@@ -138,34 +138,34 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "jeden",
   "schickt",
-  "eines"
+  "jede"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2728,
+   "views": 2733,
    "likes": 265,
    "comments": 0,
    "shares": 4,
-   "score": 6863
+   "score": 6868
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3498,
+   "views": 3510,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5008
+   "score": 5020
   },
   {
    "id": 168,
