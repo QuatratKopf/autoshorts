@@ -1,5 +1,5 @@
 {
- "updated": 1797088741.821512,
+ "updated": 1797090550.6390426,
  "enough": true,
  "counted": 89,
  "total": 90,
@@ -18,10 +18,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
-   "avg_views": 1960,
+   "avg_views": 1959,
    "avg_likes": 45.5,
    "like_rate": 2.32,
-   "avg_score": 2660
+   "avg_score": 2659
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1753,
+   "avg_views": 1752,
    "avg_likes": 47.6,
-   "like_rate": 2.71,
-   "avg_score": 2496
+   "like_rate": 2.72,
+   "avg_score": 2495
   },
   {
    "slug": "mysterien",
@@ -54,10 +54,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 18,
-   "avg_views": 1641,
+   "avg_views": 1640,
    "avg_likes": 42.4,
    "like_rate": 2.59,
-   "avg_score": 2291
+   "avg_score": 2290
   },
   {
    "slug": "vergleich",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 5,
-   "avg_views": 1055,
+   "avg_views": 1053,
    "avg_likes": 21.2,
    "like_rate": 2.01,
-   "avg_score": 1379
+   "avg_score": 1377
   }
  ],
  "weights": {
@@ -126,8 +126,8 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1577 Aufrufe, 4.69 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1055 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2251 zu 1567 Punkte).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1053 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2250 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -138,8 +138,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "jeden",
@@ -151,21 +151,21 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2735,
+   "views": 2736,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6885
+   "score": 6886
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3515,
+   "views": 3501,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5025
+   "score": 5011
   },
   {
    "id": 168,
