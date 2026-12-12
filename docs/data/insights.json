@@ -1,5 +1,5 @@
 {
- "updated": 1797086954.3221915,
+ "updated": 1797088741.821512,
  "enough": true,
  "counted": 89,
  "total": 90,
@@ -10,9 +10,9 @@
    "name": "🔥 Motivation",
    "n": 7,
    "avg_views": 1577,
-   "avg_likes": 73.9,
-   "like_rate": 4.68,
-   "avg_score": 2714
+   "avg_likes": 74.0,
+   "like_rate": 4.69,
+   "avg_score": 2716
   },
   {
    "slug": "comedy",
@@ -54,10 +54,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 18,
-   "avg_views": 1640,
+   "avg_views": 1641,
    "avg_likes": 42.4,
    "like_rate": 2.59,
-   "avg_score": 2290
+   "avg_score": 2291
   },
   {
    "slug": "vergleich",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 5,
-   "avg_views": 1054,
+   "avg_views": 1055,
    "avg_likes": 21.2,
    "like_rate": 2.01,
-   "avg_score": 1378
+   "avg_score": 1379
   }
  ],
  "weights": {
@@ -125,9 +125,9 @@
   "nachricht": 0.62
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1577 Aufrufe, 4.68 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1054 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2250 zu 1567 Punkte).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1577 Aufrufe, 4.69 % Likes).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1055 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2251 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -144,18 +144,18 @@
   "remix",
   "jeden",
   "schickt",
-  "jede"
+  "klassikers"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2734,
-   "likes": 265,
+   "views": 2735,
+   "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6869
+   "score": 6885
   },
   {
    "id": 314,
