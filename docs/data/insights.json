@@ -1,5 +1,5 @@
 {
- "updated": 1797032759.4470685,
+ "updated": 1797034575.5931108,
  "enough": true,
  "counted": 87,
  "total": 89,
@@ -18,10 +18,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
-   "avg_views": 1951,
-   "avg_likes": 44.8,
+   "avg_views": 1953,
+   "avg_likes": 45.0,
    "like_rate": 2.3,
-   "avg_score": 2641
+   "avg_score": 2646
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1750,
+   "avg_views": 1751,
    "avg_likes": 47.6,
    "like_rate": 2.72,
-   "avg_score": 2493
+   "avg_score": 2494
   },
   {
    "slug": "mysterien",
@@ -54,19 +54,19 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 18,
-   "avg_views": 1639,
+   "avg_views": 1640,
    "avg_likes": 42.4,
    "like_rate": 2.59,
-   "avg_score": 2289
+   "avg_score": 2290
   },
   {
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 7,
-   "avg_views": 1551,
-   "avg_likes": 33.0,
-   "like_rate": 2.13,
-   "avg_score": 2054
+   "avg_views": 1552,
+   "avg_likes": 33.1,
+   "like_rate": 2.14,
+   "avg_score": 2057
   },
   {
    "slug": "tiere",
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1307,
-   "avg_likes": 34.3,
-   "like_rate": 2.63,
-   "avg_score": 1842
+   "avg_views": 1327,
+   "avg_likes": 34.8,
+   "like_rate": 2.62,
+   "avg_score": 1870
   },
   {
    "slug": "musik",
@@ -116,34 +116,34 @@
  ],
  "weights": {
   "fakten": 1.13,
-  "grusel": 0.83,
+  "grusel": 0.84,
   "tiere": 0.9,
   "whatif": 1.03,
   "comedy": 1.19,
   "vergleich": 0.93,
-  "motivation": 1.23,
+  "motivation": 1.22,
   "nachricht": 0.57
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1576 Aufrufe, 4.69 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 971 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2253 zu 1567 Punkte).",
-  "Wörter in starken Titeln: vier, dinge, jeder, gänsehaut."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2256 zu 1567 Punkte).",
+  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
   "vier",
-  "dinge",
   "jeder",
+  "dinge",
   "gänsehaut"
  ],
  "words_bad": [
   "remix",
   "spiegel",
   "unbekannte",
+  "glas",
+  "bekanntes",
   "erkennst",
   "lied",
-  "bekanntes",
-  "glas",
   "jeden"
  ],
  "top": [
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3475,
+   "views": 3494,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 4985
+   "score": 5004
   },
   {
    "id": 168,
