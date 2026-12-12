@@ -1,5 +1,5 @@
 {
- "updated": 1797070751.4722724,
+ "updated": 1797072549.825883,
  "enough": true,
  "counted": 88,
  "total": 89,
@@ -93,7 +93,7 @@
    "avg_views": 1328,
    "avg_likes": 34.8,
    "like_rate": 2.62,
-   "avg_score": 1871
+   "avg_score": 1870
   },
   {
    "slug": "musik",
@@ -140,10 +140,10 @@
   "remix",
   "spiegel",
   "unbekannte",
+  "glas",
+  "erkennst",
   "bekanntes",
   "lied",
-  "erkennst",
-  "glas",
   "jeden"
  ],
  "top": [
@@ -151,11 +151,11 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2732,
+   "views": 2731,
    "likes": 265,
    "comments": 0,
    "shares": 4,
-   "score": 6867
+   "score": 6866
   },
   {
    "id": 314,
