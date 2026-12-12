@@ -1,5 +1,5 @@
 {
- "updated": 1797047169.8090312,
+ "updated": 1797048979.822064,
  "enough": true,
  "counted": 87,
  "total": 89,
@@ -39,7 +39,7 @@
    "avg_views": 1751,
    "avg_likes": 47.6,
    "like_rate": 2.72,
-   "avg_score": 2494
+   "avg_score": 2495
   },
   {
    "slug": "mysterien",
@@ -66,7 +66,7 @@
    "avg_views": 1552,
    "avg_likes": 33.1,
    "like_rate": 2.14,
-   "avg_score": 2057
+   "avg_score": 2058
   },
   {
    "slug": "tiere",
@@ -140,9 +140,9 @@
   "remix",
   "spiegel",
   "unbekannte",
-  "lied",
   "erkennst",
   "glas",
+  "lied",
   "bekanntes",
   "jeden"
  ],
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3494,
+   "views": 3497,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5004
+   "score": 5007
   },
   {
    "id": 168,
