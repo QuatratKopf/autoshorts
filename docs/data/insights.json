@@ -1,5 +1,5 @@
 {
- "updated": 1797092350.8764029,
+ "updated": 1797094147.522835,
  "enough": true,
  "counted": 89,
  "total": 90,
@@ -18,10 +18,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
-   "avg_views": 1960,
+   "avg_views": 1959,
    "avg_likes": 45.5,
    "like_rate": 2.32,
-   "avg_score": 2660
+   "avg_score": 2659
   },
   {
    "slug": "liebe",
@@ -54,10 +54,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 18,
-   "avg_views": 1641,
+   "avg_views": 1640,
    "avg_likes": 42.4,
    "like_rate": 2.59,
-   "avg_score": 2291
+   "avg_score": 2290
   },
   {
    "slug": "vergleich",
@@ -93,7 +93,7 @@
    "avg_views": 1330,
    "avg_likes": 35.0,
    "like_rate": 2.63,
-   "avg_score": 1875
+   "avg_score": 1874
   },
   {
    "slug": "musik",
@@ -108,16 +108,16 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 5,
-   "avg_views": 1055,
+   "avg_views": 1053,
    "avg_likes": 21.2,
    "like_rate": 2.01,
-   "avg_score": 1379
+   "avg_score": 1377
   }
  ],
  "weights": {
   "fakten": 1.13,
   "grusel": 0.85,
-  "tiere": 0.9,
+  "tiere": 0.91,
   "whatif": 1.04,
   "comedy": 1.2,
   "vergleich": 0.92,
@@ -126,8 +126,8 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1577 Aufrufe, 4.69 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1055 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2251 zu 1567 Punkte).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1053 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2250 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -138,13 +138,13 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "jeden",
   "schickt",
-  "jede"
+  "klassikers"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3518,
+   "views": 3515,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5028
+   "score": 5025
   },
   {
    "id": 168,
