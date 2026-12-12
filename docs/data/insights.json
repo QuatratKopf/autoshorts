@@ -1,5 +1,5 @@
 {
- "updated": 1797050761.4464054,
+ "updated": 1797052564.1647022,
  "enough": true,
  "counted": 87,
  "total": 89,
@@ -18,10 +18,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
-   "avg_views": 1953,
+   "avg_views": 1954,
    "avg_likes": 45.0,
    "like_rate": 2.3,
-   "avg_score": 2646
+   "avg_score": 2647
   },
   {
    "slug": "liebe",
@@ -140,10 +140,10 @@
   "remix",
   "spiegel",
   "unbekannte",
+  "bekanntes",
   "glas",
   "erkennst",
   "lied",
-  "bekanntes",
   "jeden"
  ],
  "top": [
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3495,
+   "views": 3497,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5005
+   "score": 5007
   },
   {
    "id": 168,
