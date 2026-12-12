@@ -12698,8 +12698,8 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b16958fcb5243f8e17d69ba",
   "error": null,
-  "yt_thumb_at": 1797006669.9243917,
-  "yt_thumb_tries": 6,
+  "yt_thumb_at": 1797079751.3870373,
+  "yt_thumb_tries": 7,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7716519510748040481?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
@@ -13680,8 +13680,8 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b1b0a292698f889f6cce8d3",
   "error": null,
-  "yt_thumb_at": 1797006672.4347336,
-  "yt_thumb_tries": 2,
+  "yt_thumb_at": 1797079753.7585552,
+  "yt_thumb_tries": 3,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7717773614782696743?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
@@ -13883,6 +13883,7 @@
   "error": null,
   "yt_thumb_at": 1797077943.0379648,
   "yt_thumb_tries": 1,
-  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
+  "tt_url": "https://www.tiktok.com/@wissens..wert/video/7718389294175440161?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": 1797077945.9479563,
+ "updated": 1797079755.9258993,
  "enough": true,
  "counted": 88,
  "total": 90,
@@ -18,10 +18,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
-   "avg_views": 1957,
-   "avg_likes": 45.3,
-   "like_rate": 2.31,
-   "avg_score": 2654
+   "avg_views": 1959,
+   "avg_likes": 45.5,
+   "like_rate": 2.32,
+   "avg_score": 2659
   },
   {
    "slug": "liebe",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 8,
-   "avg_views": 1565,
+   "avg_views": 1564,
    "avg_likes": 31.5,
    "like_rate": 2.01,
-   "avg_score": 2045
+   "avg_score": 2044
   },
   {
    "slug": "tiere",
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1328,
-   "avg_likes": 34.8,
-   "like_rate": 2.62,
-   "avg_score": 1871
+   "avg_views": 1329,
+   "avg_likes": 35.0,
+   "like_rate": 2.63,
+   "avg_score": 1874
   },
   {
    "slug": "musik",
@@ -116,7 +116,7 @@
  ],
  "weights": {
   "fakten": 1.13,
-  "grusel": 0.84,
+  "grusel": 0.85,
   "tiere": 0.9,
   "whatif": 1.03,
   "comedy": 1.2,
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1577 Aufrufe, 4.68 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 971 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2254 zu 1567 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2255 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -140,10 +140,10 @@
   "remix",
   "spiegel",
   "unbekannte",
-  "erkennst",
-  "lied",
   "glas",
+  "erkennst",
   "bekanntes",
+  "lied",
   "jeden"
  ],
  "top": [
@@ -151,11 +151,11 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2733,
+   "views": 2731,
    "likes": 265,
    "comments": 0,
    "shares": 4,
-   "score": 6868
+   "score": 6866
   },
   {
    "id": 314,
@@ -191,11 +191,11 @@
    "id": 323,
    "title": "Vier Autofahrer-Momente, die jeder hasst",
    "category": "comedy",
-   "views": 1928,
-   "likes": 85,
+   "views": 1954,
+   "likes": 87,
    "comments": 1,
    "shares": 0,
-   "score": 3233
+   "score": 3289
   }
  ],
  "flop": [
