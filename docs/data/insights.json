@@ -1,5 +1,5 @@
 {
- "updated": 1797085144.3817627,
+ "updated": 1797086954.3221915,
  "enough": true,
  "counted": 89,
  "total": 90,
@@ -12,16 +12,16 @@
    "avg_views": 1577,
    "avg_likes": 73.9,
    "like_rate": 4.68,
-   "avg_score": 2713
+   "avg_score": 2714
   },
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
-   "avg_views": 1959,
+   "avg_views": 1960,
    "avg_likes": 45.5,
    "like_rate": 2.32,
-   "avg_score": 2659
+   "avg_score": 2660
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1752,
+   "avg_views": 1753,
    "avg_likes": 47.6,
-   "like_rate": 2.72,
-   "avg_score": 2495
+   "like_rate": 2.71,
+   "avg_score": 2496
   },
   {
    "slug": "mysterien",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 5,
-   "avg_views": 1053,
+   "avg_views": 1054,
    "avg_likes": 21.2,
    "like_rate": 2.01,
-   "avg_score": 1377
+   "avg_score": 1378
   }
  ],
  "weights": {
@@ -126,7 +126,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1577 Aufrufe, 4.68 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1053 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1054 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2250 zu 1567 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
@@ -144,28 +144,28 @@
   "remix",
   "jeden",
   "schickt",
-  "scheibe"
+  "jede"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2733,
+   "views": 2734,
    "likes": 265,
    "comments": 0,
    "shares": 4,
-   "score": 6868
+   "score": 6869
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3501,
+   "views": 3515,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5011
+   "score": 5025
   },
   {
    "id": 168,
