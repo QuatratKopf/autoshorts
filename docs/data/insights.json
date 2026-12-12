@@ -1,5 +1,5 @@
 {
- "updated": 1797063490.6351056,
+ "updated": 1797065291.0027504,
  "enough": true,
  "counted": 88,
  "total": 89,
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 8,
-   "avg_views": 1563,
+   "avg_views": 1564,
    "avg_likes": 31.5,
    "like_rate": 2.01,
-   "avg_score": 2043
+   "avg_score": 2044
   },
   {
    "slug": "tiere",
@@ -140,8 +140,8 @@
   "remix",
   "spiegel",
   "unbekannte",
-  "bekanntes",
   "lied",
+  "bekanntes",
   "glas",
   "erkennst",
   "jeden"
