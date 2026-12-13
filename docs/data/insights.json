@@ -1,5 +1,5 @@
 {
- "updated": 1797132121.829981,
+ "updated": 1797133927.9708622,
  "enough": true,
  "counted": 89,
  "total": 91,
@@ -12,7 +12,7 @@
    "avg_views": 1580,
    "avg_likes": 74.0,
    "like_rate": 4.68,
-   "avg_score": 2718
+   "avg_score": 2719
   },
   {
    "slug": "comedy",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 5,
-   "avg_views": 1063,
+   "avg_views": 1064,
    "avg_likes": 21.2,
    "like_rate": 1.99,
-   "avg_score": 1387
+   "avg_score": 1388
   }
  ],
  "weights": {
@@ -126,7 +126,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1580 Aufrufe, 4.68 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1063 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1064 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2254 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
@@ -151,11 +151,11 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2751,
+   "views": 2754,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6901
+   "score": 6904
   },
   {
    "id": 314,
