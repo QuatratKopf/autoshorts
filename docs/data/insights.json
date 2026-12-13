@@ -1,5 +1,5 @@
 {
- "updated": 1797130332.6709132,
+ "updated": 1797132121.829981,
  "enough": true,
  "counted": 89,
  "total": 91,
@@ -36,7 +36,7 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1756,
+   "avg_views": 1757,
    "avg_likes": 47.6,
    "like_rate": 2.71,
    "avg_score": 2500
@@ -138,13 +138,13 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
   "jeden",
-  "jede"
+  "scheibe"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3564,
+   "views": 3572,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5074
+   "score": 5082
   },
   {
    "id": 168,
@@ -181,11 +181,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2636,
+   "views": 2639,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3536
+   "score": 3539
   },
   {
    "id": 323,
