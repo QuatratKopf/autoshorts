@@ -1,5 +1,5 @@
 {
- "updated": 1797123134.4893303,
+ "updated": 1797124927.8937018,
  "enough": true,
  "counted": 89,
  "total": 91,
@@ -138,13 +138,13 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
   "jeden",
-  "jede"
+  "klassikers"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3564,
+   "views": 3566,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5074
+   "score": 5076
   },
   {
    "id": 168,
@@ -181,11 +181,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2636,
+   "views": 2639,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3536
+   "score": 3539
   },
   {
    "id": 323,
