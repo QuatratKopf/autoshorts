@@ -1,5 +1,5 @@
 {
- "updated": 1797155527.5020428,
+ "updated": 1797157322.7002656,
  "enough": true,
  "counted": 90,
  "total": 91,
@@ -21,7 +21,7 @@
    "avg_views": 1962,
    "avg_likes": 45.7,
    "like_rate": 2.33,
-   "avg_score": 2666
+   "avg_score": 2667
   },
   {
    "slug": "liebe",
@@ -142,9 +142,9 @@
   "nummer",
   "countdown",
   "spiegel",
+  "erkennst",
   "bekanntes",
-  "glas",
-  "erkennst"
+  "lied"
  ],
  "top": [
   {
