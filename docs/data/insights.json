@@ -1,5 +1,5 @@
 {
- "updated": 1797150129.4300685,
+ "updated": 1797151940.7713358,
  "enough": true,
  "counted": 90,
  "total": 91,
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 8,
-   "avg_views": 1566,
+   "avg_views": 1574,
    "avg_likes": 31.9,
    "like_rate": 2.03,
-   "avg_score": 2052
+   "avg_score": 2059
   },
   {
    "slug": "tiere",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1610 Aufrufe, 5.0 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1064 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2272 zu 1568 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2273 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -139,12 +139,12 @@
  "words_bad": [
   "remix",
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "bekanntes",
-  "erkennst",
-  "glas"
+  "glas",
+  "lied"
  ],
  "top": [
   {
