@@ -1,5 +1,5 @@
 {
- "updated": 1797124927.8937018,
+ "updated": 1797126739.7086117,
  "enough": true,
  "counted": 89,
  "total": 91,
@@ -9,9 +9,9 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 7,
-   "avg_views": 1579,
+   "avg_views": 1580,
    "avg_likes": 74.0,
-   "like_rate": 4.69,
+   "like_rate": 4.68,
    "avg_score": 2718
   },
   {
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1333,
+   "avg_views": 1334,
    "avg_likes": 35.7,
-   "like_rate": 2.68,
-   "avg_score": 1888
+   "like_rate": 2.67,
+   "avg_score": 1889
   },
   {
    "slug": "musik",
@@ -125,7 +125,7 @@
   "nachricht": 0.63
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1579 Aufrufe, 4.69 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1580 Aufrufe, 4.68 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1063 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2254 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
@@ -138,34 +138,34 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
   "jeden",
-  "klassikers"
+  "scheibe"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2748,
+   "views": 2751,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6898
+   "score": 6901
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3566,
+   "views": 3564,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5076
+   "score": 5074
   },
   {
    "id": 168,
@@ -181,11 +181,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2639,
+   "views": 2636,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3539
+   "score": 3536
   },
   {
    "id": 323,
