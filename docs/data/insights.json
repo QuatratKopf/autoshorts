@@ -1,5 +1,5 @@
 {
- "updated": 1797119528.321477,
+ "updated": 1797121324.1530576,
  "enough": true,
  "counted": 89,
  "total": 91,
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1756,
+   "avg_views": 1754,
    "avg_likes": 47.6,
    "like_rate": 2.71,
-   "avg_score": 2499
+   "avg_score": 2498
   },
   {
    "slug": "mysterien",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 5,
-   "avg_views": 1063,
+   "avg_views": 1060,
    "avg_likes": 21.2,
-   "like_rate": 1.99,
-   "avg_score": 1387
+   "like_rate": 2.0,
+   "avg_score": 1384
   }
  ],
  "weights": {
@@ -122,12 +122,12 @@
   "comedy": 1.2,
   "vergleich": 0.92,
   "motivation": 1.23,
-  "nachricht": 0.63
+  "nachricht": 0.62
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1579 Aufrufe, 4.69 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1063 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2254 zu 1568 Punkte).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1060 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2253 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -142,9 +142,9 @@
   "countdown",
   "spiegel",
   "remix",
-  "schickt",
   "jeden",
-  "klassikers"
+  "schickt",
+  "eines"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3558,
+   "views": 3541,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5068
+   "score": 5051
   },
   {
    "id": 168,
