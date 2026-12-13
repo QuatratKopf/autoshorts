@@ -1,5 +1,5 @@
 {
- "updated": 1797151940.7713358,
+ "updated": 1797153738.5620384,
  "enough": true,
  "counted": 90,
  "total": 91,
@@ -39,7 +39,7 @@
    "avg_views": 1757,
    "avg_likes": 47.6,
    "like_rate": 2.71,
-   "avg_score": 2500
+   "avg_score": 2501
   },
   {
    "slug": "mysterien",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 8,
-   "avg_views": 1574,
-   "avg_likes": 31.9,
-   "like_rate": 2.03,
-   "avg_score": 2059
+   "avg_views": 1577,
+   "avg_likes": 31.8,
+   "like_rate": 2.01,
+   "avg_score": 2061
   },
   {
    "slug": "tiere",
@@ -143,8 +143,8 @@
   "countdown",
   "spiegel",
   "bekanntes",
-  "glas",
-  "lied"
+  "lied",
+  "erkennst"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3572,
+   "views": 3578,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5082
+   "score": 5088
   },
   {
    "id": 168,
@@ -181,11 +181,11 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1819,
+   "views": 1822,
    "likes": 126,
    "comments": 0,
    "shares": 0,
-   "score": 3709
+   "score": 3712
   },
   {
    "id": 46,
