@@ -1,5 +1,5 @@
 {
- "updated": 1797182650.2765906,
+ "updated": 1797184457.9992294,
  "enough": true,
  "counted": 91,
  "total": 92,
@@ -12,7 +12,7 @@
    "avg_views": 1612,
    "avg_likes": 80.8,
    "like_rate": 5.01,
-   "avg_score": 2848
+   "avg_score": 2849
   },
   {
    "slug": "comedy",
@@ -57,7 +57,7 @@
    "avg_views": 1642,
    "avg_likes": 42.4,
    "like_rate": 2.59,
-   "avg_score": 2292
+   "avg_score": 2290
   },
   {
    "slug": "vergleich",
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1338,
-   "avg_likes": 36.3,
-   "like_rate": 2.72,
-   "avg_score": 1903
+   "avg_views": 1339,
+   "avg_likes": 36.8,
+   "like_rate": 2.75,
+   "avg_score": 1911
   },
   {
    "slug": "musik",
@@ -116,11 +116,11 @@
  ],
  "weights": {
   "fakten": 1.12,
-  "grusel": 0.85,
+  "grusel": 0.86,
   "tiere": 0.88,
   "whatif": 1.03,
   "comedy": 1.2,
-  "vergleich": 0.93,
+  "vergleich": 0.92,
   "motivation": 1.28,
   "nachricht": 0.62
  },
@@ -137,14 +137,14 @@
   "gänsehaut"
  ],
  "words_bad": [
-  "remix",
   "unbekannte",
   "countdown",
   "nummer",
   "spiegel",
-  "bekanntes",
-  "glas",
-  "erkennst"
+  "remix",
+  "schickt",
+  "jeden",
+  "scheibe"
  ],
  "top": [
   {
@@ -181,11 +181,11 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1832,
+   "views": 1833,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3737
+   "score": 3738
   },
   {
    "id": 46,
