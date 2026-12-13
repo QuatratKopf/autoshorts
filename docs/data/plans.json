@@ -1,808 +1,4 @@
 {
- "2026-12-12 13:00": {
-  "category": "motivation",
-  "topic": "Du wartest nicht auf den richtigen Moment, du hast nur Angst davor, gesehen zu werden",
-  "trend": null,
-  "script": {
-   "title": "Angst vor dem Start? Warum du wirklich wartest",
-   "description": "Du wartest nicht auf den perfekten Moment, du hast Angst!\nWarum wir alle unsere Träume aufschieben und was wirklich hilft.\nMachst du den ersten Schritt heute oder erst Montag?",
-   "hashtags": [
-    "#shorts",
-    "#motivation",
-    "#mindset",
-    "#fokus",
-    "#disziplin",
-    "#erfolg",
-    "#viral"
-   ],
-   "tags": [
-    "motivation deutsch",
-    "aufschieberitis",
-    "prokrastination",
-    "mindset tagesroutine",
-    "fokus",
-    "erfolg mindset",
-    "angst vor scheitern",
-    "selbstdisziplin"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a young person standing before a massive glowing door, hesitant hand reaching forward, high contrast, wide space at top",
-    "text": "ANGST STATT FAUL?"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "lila",
-     "hat": "",
-     "hair": "curly",
-     "gender": "w",
-     "hair_color": "dunkelbraun",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Die Hauptfigur liegt nachts im Bett und starrt aufs helle Handy-Display",
-     "text": "Du bist absolut nicht faul. Du hast einfach nur riesige Angst.",
-     "image": "Character lying in bed in a dark bedroom, glowing phone illuminating face, stressed expression",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [
-      "clock"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Angst"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "3:12 UHR"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur schaut unschlüssig auf den Wecker",
-     "text": "Und der beste Trick deines Gehirns lautet ab sofort: Abwarten.",
-     "image": "Character sitting up on bed, looking at an alarm clock on nightstand nervously",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "wecker"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "pos": "left",
-       "speaks": false
-      },
-      {
-       "id": "gehirn",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "right",
-       "speaks": true,
-       "say": "ABWARTEN!"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Abwarten"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Handy zeigt unzählige Benachrichtigungen",
-     "text": "Du scrollst bis drei Uhr nachts durch sinnlose Videos.",
-     "image": "Character holding phone, screen showing dozens of colorful app notifications",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "close",
-     "camera": "pan_up",
-     "sfx": "whoosh",
-     "highlight": [
-      "scrollst"
-     ],
-     "overlay": {
-      "type": "phone",
-      "title": "3:00 UHR",
-      "items": [
-       "TikTok: Noch 1 Video",
-       "YouTube: Viral Reel"
-      ]
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur sitzt überfordert vor Büchern am Schreibtisch",
-     "text": "Du redest dir ein, dass noch nicht der richtige Moment ist.",
-     "image": "Character sitting at desk full of heavy books, head in hands",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "sad",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "richtige"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Kalender zeigt, wie Tage vergehen",
-     "text": "Erst nächsten Montag. Erst nach den Prüfungen. Erst im neuen Jahr.",
-     "image": "A calendar hanging on wall with days being crossed out fast",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "kalender"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "graphic",
-     "camera": "shake",
-     "sfx": "pop",
-     "highlight": [
-      "Montag"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "VERSCHOBEN",
-      "color": "red"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur starrt verzweifelt auf einen überfüllten Kalender",
-     "text": "Aber dieser perfekte Moment kommt niemals, denn was bremst dich wirklich?",
-     "image": "Character staring at wall full of calendar sheets, shrugging in frustration",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "kalender"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "niemals"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Schloss symbolisiert die Blockade im Kopf",
-     "text": "Was dich wirklich bremst, ist der Schrecken vor Fehlern.",
-     "image": "Character standing before a giant floating padlock, hesitant to touch it",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "vorhängeschloss"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "scary",
-     "shot": "wide",
-     "camera": "pan_right",
-     "sfx": "whoosh",
-     "highlight": [
-      "Fehlern"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ANGST VOR FEHLERN"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Menschen schauen auf die Hauptfigur, die mitten im Raum steht",
-     "text": "Du hast Angst, dass andere dein Versuchen bewerten oder lachen.",
-     "image": "Character standing center stage in dark room while shadow figures watch",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "watch",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "bewerten"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur rennt schweißgebadet auf der Stelle",
-     "text": "Du denkst, Talent entscheidet alles – falsch, Erfolg gehört den peinlichen Anfängern.",
-     "image": "Character running on a treadmill, looking exhausted",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "falsch"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "FALSCH",
-      "color": "red"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Vergleich zwischen Reden und Handeln",
-     "text": "Erfolg gehört den Leuten, die einfach peinlich anfangen.",
-     "image": "Character holding a sign reading GO while stumbling forward cheerfully",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "offleft",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "walk",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "pan_left",
-     "sfx": "ding",
-     "highlight": [
-      "anfangen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "EINFACH MACHEN"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik über tägliche kleine Schritte",
-     "text": "Ein Prozent pro Tag reicht völlig, aber wie startest du heute sofort?",
-     "image": "A bar chart rapidly rising up to top",
-     "who": [],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Ein Prozent"
-     ],
-     "overlay": null,
-     "graphic": {
-      "type": "chart",
-      "kicker": "FORTSCHRITT",
-      "value": "+3700%",
-      "label": "PRO JAHR"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur schaltet den Flugmodus am Handy ein",
-     "text": "Schalte heute dein Handy für exakt dreißig Minuten stumm.",
-     "image": "Character pressing airplane mode button on phone with clear focus",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "close",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "stumm"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "30 MINUTEN FOKUS"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur schreibt konzentriert ein Wort in ein Heft",
-     "text": "Schreibe nur einen einzigen Satz für dein großes Projekt auf.",
-     "image": "Character writing determinedly in a notebook on a clean desk",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table",
-      "stift"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "einzigen Satz"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur zieht Sportkleidung an und schnürt Schuhe",
-     "text": "Mach genau fünf Liegestütze direkt jetzt auf dem Boden.",
-     "image": "Character doing push-ups on carpet with determined face",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "schuh"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "jetzt"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "LIEGESTÜTZE",
-      "value": 5
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur geht festen Schrittes durch eine offene Tür",
-     "text": "Warte nicht auf Mut, denn Mut entsteht erst beim Gehen.",
-     "image": "Character stepping through a bright open doorway into light",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "offleft",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "pan_right",
-     "sfx": "ding",
-     "highlight": [
-      "Mut"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur steht stolz oben auf einem Gipfel",
-     "text": "Niemand kümmert sich um deine Fehler so sehr wie du.",
-     "image": "Character standing on mountain top looking over valley confidently",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "backdrop": {
-      "sky": "sunset",
-      "ground": "rock",
-      "elements": [
-       "mountains"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Fehler"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur hebt jubelnd die Arme",
-     "text": "Unperfekt gestartet schlägt jedes Mal das perfekte Nachdenken.",
-     "image": "Character celebrating in front of desk with arms raised high",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "dance",
-       "emotion": "happy",
-       "emote": "heart",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Unperfekt"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "MERKSATZ",
-      "text": "Einfach anfangen!"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Notizzettel mit der Aufschrift für schwere Tage",
-     "text": "Speicher dir dieses Video für deine ganz harten Tage ab.",
-     "image": "Character holding a bookmark card in front of camera",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "backdrop": null,
-     "time": "day",
-     "weather": "",
-     "props": [
-      "post-it"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "close",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Speicher"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur schaut entschlossen in die Kamera",
-     "text": "Denn du bist wirklich nicht faul.",
-     "image": "Character looking directly at camera with a confident nod",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "backdrop": null,
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "close",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "nicht faul"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "JETZT STARTEN"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Angst vor dem Start? Warum du wirklich wartest",
-  "created": 1797019787.5589135
- },
  "2026-12-12 18:00": {
   "category": "comedy",
   "topic": "Vier absurd echte Gesetze, die jeder deutsche Teenager unwissend bricht – und wie meine eigene Zimmerpflanze mich deswegen anzeigen wollte",
@@ -2970,5 +2166,736 @@
   "needs": [],
   "title": "Was wäre, wenn alle Gesetze für 24 Stunden weg wären?",
   "created": 1797106434.9809527
+ },
+ "2026-12-13 18:00": {
+  "category": "fakten",
+  "topic": "Warum manche Soldaten im Ernstfall Platzpatronen erhalten",
+  "trend": null,
+  "script": {
+   "title": "Warum manche Soldaten im Ernstfall Platzpatronen bekommen",
+   "description": "Schießen manche Soldaten extra mit Platzpatronen?\nDer wahre Grund liegt tief in der menschlichen Psyche verborgen.\nWürdest du im Ernstfall abdrücken?",
+   "hashtags": [
+    "#shorts",
+    "#fakten",
+    "#geschichte",
+    "#wissen",
+    "#psychologie",
+    "#bundeswehr",
+    "#viral"
+   ],
+   "tags": [
+    "platzpatronen",
+    "soldaten fakten",
+    "psychologie",
+    "warum platzpatronen",
+    "militär geschichte",
+    "hemmung schießen",
+    "geschichtsfakten"
+   ],
+   "thumbnail": {
+    "place": "camp",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "pistole"
+    ],
+    "weather": "",
+    "image": "Close-up of a young soldier in uniform holding a rifle, looking extremely shocked and hesitant, military shooting range background",
+    "text": "SCHÜSSE OHNE KUGELN?"
+   },
+   "wishes": [
+    "patrone"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grün",
+     "hat": "helmet",
+     "hair": "",
+     "gender": "m",
+     "hair_color": "braun",
+     "skin": "hell"
+    },
+    "soldat2": {
+     "shirt": "grün",
+     "hat": "helmet",
+     "hair": "",
+     "gender": "m",
+     "hair_color": "schwarz",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein Soldat schaut überrascht auf ein Magazin voller Platzpatronen im Militärlager.",
+     "text": "Warum manche Soldaten im Ernstfall nur Platzpatronen erhalten.",
+     "image": "Young soldier in military helmet aiming a rifle, looking extremely anxious and nervous",
+     "who": [
+      "du"
+     ],
+     "place": "camp",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Platzpatronen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "PLATZPATRONEN?"
+     },
+     "time": "day",
+     "props": [
+      "magazin",
+      "pistole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik eines fragezeichnestarken psychologischen Konzepts.",
+     "text": "Das ist kein Fehler, sondern eine eiskalte psychologische Taktik.",
+     "image": "Graphic overlay of a military secret file icon",
+     "who": [],
+     "place": "camp",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Taktik"
+     ],
+     "shot": "graphic",
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "mood": "tense",
+     "graphic": {
+      "type": "question",
+      "text": "PSYCHOLOGIE?"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Forscher betrachtet Akten und Dokumente nach dem Weltkrieg.",
+     "text": "Nach dem Zweiten Weltkrieg deckten Forscher eine verstörende Tatsache auf.",
+     "image": "Historical newspaper headline coming into view",
+     "who": [],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Zweiten Weltkrieg"
+     ],
+     "shot": "wide",
+     "graphic": {
+      "type": "news",
+      "kicker": "HISTORIE 1947",
+      "text": "NUR WENIGE SCHIESSEN",
+      "sub": "Militärstudie enthüllt Hemmungen"
+     },
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "table",
+      "lehrbuch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Statistik-Grafik zeigt 85 Prozent der Soldaten an.",
+     "text": "Bis zu fünfundachtzig Prozent aller Soldaten schossen gar nicht auf den Feind.",
+     "image": "High counter showing eighty-five percent",
+     "who": [],
+     "place": "camp",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "fünfundachtzig Prozent"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "2. WELTKRIEG",
+      "value": "85%",
+      "label": "SCHOSSEN NICHT"
+     },
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein zitternder Soldat hält seine Waffe schräg nach oben in den Himmel.",
+     "text": "Sie zielten extra drüber oder schüttelten nur nervös ihre Waffen.",
+     "image": "Soldier intentionally aiming high up into the empty sky",
+     "who": [
+      "du"
+     ],
+     "place": "ruins",
+     "camera": "pan_up",
+     "sfx": "none",
+     "highlight": [
+      "drüber"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "ABSICHT",
+      "color": "orange"
+     },
+     "time": "day",
+     "weather": "smoke",
+     "props": [
+      "pistole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Nahaufnahme eines Gehirns als Figur, das schockiert den Kopf schüttelt.",
+     "text": "Warum blockiert der menschliche Verstand das gezielte Töten so stark?",
+     "image": "Brain symbol showing high stress and blockages",
+     "who": [],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "blockiert"
+     ],
+     "shot": "close",
+     "overlay": {
+      "type": "card",
+      "text": "PSYCHOLOGISCHE SPERRE"
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Zwei Strategen am Taktiktisch im Kontrollraum hecken einen Plan aus.",
+     "text": "Also erfanden die Strategen eine geniale psychologische Finte.",
+     "image": "Close-up of a shiny brass cartridge shell on a dark metallic surface",
+     "who": [],
+     "place": "controlroom",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Finte"
+     ],
+     "shot": "wide",
+     "props": [
+      "table"
+     ],
+     "overlay": null,
+     "time": "day",
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "soldat2",
+       "action": "think",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Kiste voller Munition steht im Fokus.",
+     "text": "Du denkst vielleicht, man wollte einfach nur teure Munition sparen.",
+     "image": "Main character looking thoughtful, holding money notes",
+     "who": [
+      "du"
+     ],
+     "place": "camp",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Munition sparen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "FALSCHE VERMUTUNG"
+     },
+     "time": "day",
+     "props": [
+      "crate",
+      "money"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Soldat greift sich nachdenklich an die Brust.",
+     "text": "Falsch, es geht um reine Psychologie und das eigene Gewissen.",
+     "image": "Main character shaking head aggressively",
+     "who": [
+      "du"
+     ],
+     "place": "camp",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Falsch"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FALSCH!",
+      "color": "red"
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Drei Soldaten stehen nebeneinander in einer Reihe.",
+     "text": "Einem Exekutionskommando gibt man gemischte Patronen völlig anonym.",
+     "image": "Two soldiers standing side by side receiving ammunition boxes",
+     "who": [
+      "du",
+      "soldat2"
+     ],
+     "place": "camp",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "anonym"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "ANONYMITÄT",
+      "text": "Niemand weiß, wer scharf lädt."
+     },
+     "time": "day",
+     "props": [
+      "pistole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "soldat2",
+       "action": "freeze",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Große Patrone als Einzelansicht im Vordergrund.",
+     "text": "Niemand weiß im Voraus, wer eine Platzpatrone geladen hat.",
+     "image": "Soldier looking closely at rifle magazine in confusion",
+     "who": [
+      "du"
+     ],
+     "place": "camp",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Niemand weiß"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "magazin"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Soldat drückt ohne Zögern entschlossen auf den Abzug.",
+     "text": "Dadurch drückt jeder Soldat ohne zu zögern den Abzug durch.",
+     "image": "Two soldiers standing shoulder to shoulder pulling the triggers",
+     "who": [
+      "du",
+      "soldat2"
+     ],
+     "place": "camp",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Abzug durch"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "KEIN ZÖGERN"
+     },
+     "time": "day",
+     "props": [
+      "pistole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein harmloser kleiner Knall mit Qualmwolke tritt aus der Waffe aus.",
+     "text": "Denn jeder redet sich ein, dass sein Schuss nur ein harmloser Knall war.",
+     "image": "Muzzle flash effect, high action tension scene",
+     "who": [
+      "du"
+     ],
+     "place": "camp",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "harmloser Knall"
+     ],
+     "mood": "calm",
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "pistole",
+      "smoke"
+     ],
+     "actors": [],
+     "shot": "event",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Soldat atmet erleichtert aus und beruhigt sich.",
+     "text": "Das Gewissen bleibt sauber und die eigene Schuld schrumpft extrem.",
+     "image": "Soldier placing hand over heart, breathing out in relief",
+     "who": [
+      "du"
+     ],
+     "place": "camp",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Gewissen bleibt sauber"
+     ],
+     "overlay": {
+      "type": "bar",
+      "label": "SCHULDGEFÜHL",
+      "value": 10
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafische Frage zur Funktionsweise heutiger Waffen.",
+     "text": "Bleibt die Frage, ob heutige Waffen immer noch so funktionieren.",
+     "image": "Large floating question mark in dark shooting room",
+     "who": [],
+     "place": "camp",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "heutige Waffen"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "question",
+      "text": "HEUTE NOCH SO?"
+     },
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Soldat absolviert ein hochmodernes Zieltraining auf der Farm.",
+     "text": "Modernes Training baut diese psychologische Hemmung heute fast komplett ab.",
+     "image": "Modern high tech target practice screen in background",
+     "who": [
+      "du"
+     ],
+     "place": "farm",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Lade-Hemmung"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "MODERNES TRAINING"
+     },
+     "time": "day",
+     "props": [
+      "pistole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "angry",
+       "emote": "",
+       "pos": "left",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Symbolische Darstellung: Ein Herz schwebt geschützt vor Kälte.",
+     "text": "Der Trick schützt also nicht die Waffe, sondern die Seele.",
+     "image": "Soldier standing silently, thoughtful expression",
+     "who": [
+      "du"
+     ],
+     "place": "camp",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Seele"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "SCHUTZ FÜR DIE SEELE"
+     },
+     "time": "day",
+     "props": [
+      "herz"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "love",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Soldat schaut ungläubig auf eine Knallpatrone in seinen Händen.",
+     "text": "Trotzdem kann es dir passieren, dass du im Notfall nur Knaller hast.",
+     "image": "Soldier holding plastic dummy ammunition with confused smile",
+     "who": [
+      "du"
+     ],
+     "place": "camp",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Notfall"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "magazin"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Soldat steht ratlos mit erhobener Waffe im Feld.",
+     "text": "Und genau deshalb stehst du plötzlich da mit deiner Waffe.",
+     "image": "Soldier looking startled right into the camera",
+     "who": [
+      "du"
+     ],
+     "place": "fields",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "deiner Waffe"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "pistole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "worried",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "patrone",
+   "gewehr",
+   "aktenstapel"
+  ],
+  "title": "Warum manche Soldaten im Ernstfall Platzpatronen bekommen",
+  "created": 1797164529.6802654
  }
 }

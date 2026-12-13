@@ -13980,5 +13980,55 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7718513211149995303?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 342,
+  "category": "whatif",
+  "topic": "Was wäre, wenn alle Gesetze für 24 Stunden aufgehoben wären?",
+  "status": "published",
+  "created": 1797163643.2342665,
+  "title": "Was wäre, wenn alle Gesetze für 24 Stunden weg wären?",
+  "description": "Wir spielen dieses verrückte Szenario Schritt für Schritt durch.\nWürdest du dich überhaupt noch auf die Straße trauen?",
+  "hashtags": [
+   "#shorts",
+   "#whatif",
+   "#gedankenspiel",
+   "#physik",
+   "#zukunft",
+   "#viral",
+   "#foryou",
+   "#deutsch"
+  ],
+  "tags": [
+   "gesetze",
+   "was waere wenn",
+   "24 stunden",
+   "chaos",
+   "gesellschaft",
+   "gedankenspiel",
+   "zukunft"
+  ],
+  "thumb_text": "KEINE GESETZE MEHR",
+  "missing": null,
+  "cover_ms": 84749,
+  "yt_duration": 67.7,
+  "duration": 84.6,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b1e8c5a2e656401717b4cab",
+  "yt_status": "public",
+  "yt_id": "mJaroiCEcQg",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b1e8c5a2e656401717b4cab",
+  "error": null,
+  "yt_thumb_at": 1797164548.0621705,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]
