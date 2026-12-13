@@ -1,5 +1,5 @@
 {
- "updated": 1797191709.6264272,
+ "updated": 1797193517.4108515,
  "enough": true,
  "counted": 91,
  "total": 92,
@@ -38,8 +38,8 @@
    "n": 14,
    "avg_views": 1760,
    "avg_likes": 47.6,
-   "like_rate": 2.71,
-   "avg_score": 2505
+   "like_rate": 2.7,
+   "avg_score": 2503
   },
   {
    "slug": "mysterien",
@@ -72,7 +72,7 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 9,
-   "avg_views": 1412,
+   "avg_views": 1413,
    "avg_likes": 35.0,
    "like_rate": 2.48,
    "avg_score": 1964
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1612 Aufrufe, 5.0 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1066 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2269 zu 1568 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2268 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -144,7 +144,7 @@
   "remix",
   "schickt",
   "jeden",
-  "scheibe"
+  "klassikers"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3613,
-   "likes": 97,
+   "views": 3609,
+   "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5138
+   "score": 5119
   },
   {
    "id": 168,
@@ -191,11 +191,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2650,
+   "views": 2648,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3550
+   "score": 3548
   }
  ],
  "flop": [
