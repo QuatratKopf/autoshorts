@@ -1,7 +1,7 @@
 {
- "updated": 1797177248.61739,
+ "updated": 1797179054.3355258,
  "enough": true,
- "counted": 90,
+ "counted": 91,
  "total": 92,
  "needed": 6,
  "categories": [
@@ -66,16 +66,16 @@
    "avg_views": 1578,
    "avg_likes": 31.8,
    "like_rate": 2.01,
-   "avg_score": 2061
+   "avg_score": 2062
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
-   "n": 8,
-   "avg_views": 1434,
-   "avg_likes": 35.9,
-   "like_rate": 2.5,
-   "avg_score": 2002
+   "n": 9,
+   "avg_views": 1408,
+   "avg_likes": 35.0,
+   "like_rate": 2.49,
+   "avg_score": 1960
   },
   {
    "slug": "storys",
@@ -117,17 +117,17 @@
  "weights": {
   "fakten": 1.12,
   "grusel": 0.85,
-  "tiere": 0.9,
+  "tiere": 0.88,
   "whatif": 1.03,
-  "comedy": 1.19,
-  "vergleich": 0.92,
-  "motivation": 1.27,
+  "comedy": 1.2,
+  "vergleich": 0.93,
+  "motivation": 1.28,
   "nachricht": 0.62
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1612 Aufrufe, 5.01 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1066 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2275 zu 1568 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2267 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -143,8 +143,8 @@
   "nummer",
   "spiegel",
   "erkennst",
-  "bekanntes",
-  "lied"
+  "lied",
+  "glas"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3598,
+   "views": 3600,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5108
+   "score": 5110
   },
   {
    "id": 168,
@@ -181,11 +181,11 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1828,
+   "views": 1830,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3733
+   "score": 3735
   },
   {
    "id": 46,
