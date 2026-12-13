@@ -1,5 +1,5 @@
 {
- "updated": 1797188116.6431515,
+ "updated": 1797189905.682676,
  "enough": true,
  "counted": 91,
  "total": 92,
@@ -12,7 +12,7 @@
    "avg_views": 1612,
    "avg_likes": 80.6,
    "like_rate": 5.0,
-   "avg_score": 2847
+   "avg_score": 2846
   },
   {
    "slug": "comedy",
@@ -38,8 +38,8 @@
    "n": 14,
    "avg_views": 1760,
    "avg_likes": 47.6,
-   "like_rate": 2.7,
-   "avg_score": 2503
+   "like_rate": 2.71,
+   "avg_score": 2505
   },
   {
    "slug": "mysterien",
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 9,
-   "avg_views": 1412,
+   "avg_views": 1407,
    "avg_likes": 35.0,
-   "like_rate": 2.48,
-   "avg_score": 1964
+   "like_rate": 2.49,
+   "avg_score": 1959
   },
   {
    "slug": "storys",
@@ -138,13 +138,13 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
   "jeden",
-  "scheibe"
+  "jede"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3609,
-   "likes": 96,
+   "views": 3613,
+   "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5119
+   "score": 5138
   },
   {
    "id": 168,
@@ -181,11 +181,11 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1833,
+   "views": 1829,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3738
+   "score": 3734
   },
   {
    "id": 46,
