@@ -1,5 +1,5 @@
 {
- "updated": 1797164550.782845,
+ "updated": 1797166446.9341536,
  "enough": true,
  "counted": 90,
  "total": 92,
@@ -90,10 +90,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1336,
+   "avg_views": 1338,
    "avg_likes": 36.3,
    "like_rate": 2.72,
-   "avg_score": 1901
+   "avg_score": 1903
   },
   {
    "slug": "musik",
@@ -139,12 +139,12 @@
  "words_bad": [
   "remix",
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
-  "bekanntes",
-  "erkennst",
-  "glas"
+  "lied",
+  "glas",
+  "erkennst"
  ],
  "top": [
   {
@@ -191,11 +191,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2645,
+   "views": 2646,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3545
+   "score": 3546
   }
  ],
  "flop": [
