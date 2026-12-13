@@ -1,5 +1,5 @@
 {
- "updated": 1797135719.2984636,
+ "updated": 1797137534.8272274,
  "enough": true,
  "counted": 89,
  "total": 91,
@@ -12,7 +12,7 @@
    "avg_views": 1580,
    "avg_likes": 74.0,
    "like_rate": 4.68,
-   "avg_score": 2718
+   "avg_score": 2719
   },
   {
    "slug": "comedy",
@@ -99,7 +99,7 @@
    "slug": "musik",
    "name": "🎵 Musik-Kugel",
    "n": 6,
-   "avg_views": 1234,
+   "avg_views": 1235,
    "avg_likes": 11.5,
    "like_rate": 0.93,
    "avg_score": 1442
@@ -144,18 +144,18 @@
   "remix",
   "schickt",
   "jeden",
-  "eines"
+  "klassikers"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2751,
+   "views": 2754,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6901
+   "score": 6904
   },
   {
    "id": 314,
