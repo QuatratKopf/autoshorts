@@ -1,5 +1,5 @@
 {
- "updated": 1797159134.5031552,
+ "updated": 1797160931.859252,
  "enough": true,
  "counted": 90,
  "total": 91,
@@ -36,7 +36,7 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1757,
+   "avg_views": 1758,
    "avg_likes": 47.6,
    "like_rate": 2.71,
    "avg_score": 2501
@@ -139,12 +139,12 @@
  "words_bad": [
   "remix",
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "erkennst",
-  "bekanntes",
-  "glas"
+  "glas",
+  "bekanntes"
  ],
  "top": [
   {
