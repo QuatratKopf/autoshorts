@@ -1,5 +1,5 @@
 {
- "updated": 1797189905.682676,
+ "updated": 1797191709.6264272,
  "enough": true,
  "counted": 91,
  "total": 92,
@@ -12,7 +12,7 @@
    "avg_views": 1612,
    "avg_likes": 80.6,
    "like_rate": 5.0,
-   "avg_score": 2846
+   "avg_score": 2847
   },
   {
    "slug": "comedy",
@@ -27,10 +27,10 @@
    "slug": "liebe",
    "name": "💕 Liebe",
    "n": 1,
-   "avg_views": 1541,
+   "avg_views": 1542,
    "avg_likes": 65.0,
    "like_rate": 4.22,
-   "avg_score": 2516
+   "avg_score": 2517
   },
   {
    "slug": "fakten",
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 9,
-   "avg_views": 1407,
+   "avg_views": 1412,
    "avg_likes": 35.0,
-   "like_rate": 2.49,
-   "avg_score": 1959
+   "like_rate": 2.48,
+   "avg_score": 1964
   },
   {
    "slug": "storys",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1612 Aufrufe, 5.0 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1066 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2268 zu 1568 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2269 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -138,13 +138,13 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
   "jeden",
-  "jede"
+  "scheibe"
  ],
  "top": [
   {
@@ -181,21 +181,21 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1829,
+   "views": 1833,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3734
+   "score": 3738
   },
   {
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2648,
+   "views": 2650,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3548
+   "score": 3550
   }
  ],
  "flop": [
