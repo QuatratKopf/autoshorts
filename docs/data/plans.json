@@ -1,785 +1,4 @@
 {
- "2026-12-12 21:00": {
-  "category": "tiere",
-  "topic": "Der Kakapo: Warum der seltsamste Papagei der Welt vergaß, wie man fliegt, und wieso er wie ein altes Parfüm riecht",
-  "trend": null,
-  "script": {
-   "title": "Warum dieser Vogel vergaß, wie man fliegt und wie Parfüm duftet",
-   "description": "Kennst du den seltsamsten Papagei der Welt?\nEr kann nicht fliegen und riecht wie altes Parfüm.\nHattest du schon mal ein Haustier?",
-   "hashtags": [
-    "#shorts",
-    "#tierfakten",
-    "#kakapo",
-    "#biologie",
-    "#tiere",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "kakapo",
-    "papagei",
-    "vogel",
-    "flugunfähig",
-    "tierfakten",
-    "biologie",
-    "neuseeland",
-    "seltsame tiere"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a giant chubby green flightless parrot with a confused face, holding a perfume bottle in its claw, jungle background",
-    "text": "DER SELTSAMSTE VOGEL"
-   },
-   "wishes": [
-    "parfümflasche"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hair": "short",
-     "hair_color": "braun",
-     "skin": "hell",
-     "gender": "m"
-    },
-    "kakapo": {
-     "kind": "bird",
-     "speaks": true
-    }
-   },
-   "scenes": [
-    {
-     "see": "Ein dicker grüner Kakapo stürzt von einem Ast ab",
-     "text": "Drei Fakten über den Kakapo, die absolut unmöglich klingen.",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "kakapo",
-       "action": "fall",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Kakapo"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "3 FAKTEN"
-     },
-     "image": "Drei Fakten über den Kakapo, die absolut unmöglich klingen.",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Kakapo sitzt am Boden und riecht süßlich",
-     "text": "Und der letzte Fakt erklärt, warum er wie ein Parfüm riecht.",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "parfümflasche"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "insert",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Parfüm"
-     ],
-     "overlay": null,
-     "image": "Und der letzte Fakt erklärt, warum er wie ein Parfüm riecht.",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik kündigt Punkt eins an",
-     "text": "Erstens: Dieser Vogel wiegt bis zu vier Kilo.",
-     "place": "labor",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "vier Kilo"
-     ],
-     "graphic": {
-      "type": "number",
-      "kicker": "GEWICHT",
-      "value": "4 KG",
-      "label": "SCHWERSTER PAPAGEI"
-     },
-     "overlay": null,
-     "image": "Erstens: Dieser Vogel wiegt bis zu vier Kilo.",
-     "who_desc": "",
-     "place_desc": "lab",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du vergleichst den Kakapo mit einer Waage",
-     "text": "Damit ist er der schwerste Papagei der ganzen Welt.",
-     "place": "labor",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "scale"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "kakapo",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "schwerste"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "REKORD",
-      "color": "green"
-     },
-     "image": "Damit ist er der schwerste Papagei der ganzen Welt.",
-     "who_desc": "",
-     "place_desc": "lab",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Kakapo hüpft tollpatschig auf einen Baum",
-     "text": "Weil es in Neuseeland früher keine Feinde gab, verlernte er das Fliegen.",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "tree"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "event",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Fliegen"
-     ],
-     "overlay": null,
-     "image": "Weil es in Neuseeland früher keine Feinde gab, verlernte er das Fliegen.",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Kakapo springt von einem Ast und klettert wieder hoch",
-     "text": "Stattdessen klettert er auf hohe Bäume und springt einfach herunter.",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "kakapo",
-       "action": "fall",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "pan_up",
-     "sfx": "whoosh",
-     "highlight": [
-      "klettert"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "KEIN FLIEGEN"
-     },
-     "image": "Stattdessen klettert er auf hohe Bäume und springt einfach herunter.",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Vogel fällt wie ein Stein zu Boden",
-     "text": "Er segelt ein paar Meter und landet ungebremst im Gebüsch.",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "kakapo",
-       "action": "cower",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Gebüsch"
-     ],
-     "overlay": null,
-     "image": "Er segelt ein paar Meter und landet ungebremst im Gebüsch.",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst überrascht vor einer Duftwolke",
-     "text": "Aber das ist noch nicht das Verrückteste an diesem Vogel.",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Verrückteste"
-     ],
-     "overlay": null,
-     "image": "Aber das ist noch nicht das Verrückteste an diesem Vogel.",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Schautafel über das Alter von Vögeln",
-     "text": "Zweitens: Er wird problemlos bis zu neunzig Jahre alt.",
-     "place": "labor",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "neunzig Jahre"
-     ],
-     "graphic": {
-      "type": "compare",
-      "left": "MENSCH",
-      "right": "KAKAPO",
-      "value": "80",
-      "sub": "90"
-     },
-     "overlay": null,
-     "image": "Zweitens: Er wird problemlos bis zu neunzig Jahre alt.",
-     "who_desc": "",
-     "place_desc": "lab",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Kakapo sitzt friedlich auf einem Ast",
-     "text": "Er hat einen extrem langsamen Stoffwechsel und verbraucht kaum Energie.",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "kakapo",
-       "action": "sleep",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Stoffwechsel"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ENERGIESPARER"
-     },
-     "image": "Er hat einen extrem langsamen Stoffwechsel und verbraucht kaum Energie.",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Kakapo schläft ruhig bei Nacht",
-     "text": "Du denkst, er stirbt in der Wildnis schnell?",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "night",
-      "ground": "grass",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Wildnis"
-     ],
-     "overlay": null,
-     "image": "Du denkst, er stirbt in der Wildnis schnell?",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Finte: Kakapo überlebt durch seine grüne Tarnung perfekt",
-     "text": "Falsch! Ohne eingeschleppte Raubtiere hatte er gar keine biologischen Feinde.",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "kakapo",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "keine Feinde"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "KEINE FEINDE",
-      "color": "green"
-     },
-     "image": "Falsch! Ohne eingeschleppte Raubtiere hatte er gar keine biologischen Feinde.",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Parfümflasche schwebt neben dem Kakapo",
-     "text": "Drittens: Er duftet intensiv nach Honig, Blumen und altem Holz.",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "parfümflasche"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "insert",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Honig"
-     ],
-     "overlay": null,
-     "image": "Drittens: Er duftet intensiv nach Honig, Blumen und altem Holz.",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schnupperst erstaunt am Gefieder des Vogels",
-     "text": "Forscher beschreiben den Geruch wie ein edles historisches Parfüm.",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "blink",
-       "emotion": "happy",
-       "emote": "heart",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "kakapo",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "historisches Parfüm"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "DUFT-PROFIL",
-      "text": "Süß und harzig"
-     },
-     "image": "Forscher beschreiben den Geruch wie ein edles historisches Parfüm.",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Große Grafik zeigt das Fragezeichen zum Geruch",
-     "text": "Doch warum riecht ausgerechnet ein Bodenvogel so auffällig gut?",
-     "place": "labor",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "graphic",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Geruch"
-     ],
-     "graphic": {
-      "type": "question",
-      "text": "WARUM SO SÜSS?"
-     },
-     "overlay": null,
-     "image": "Doch warum riecht ausgerechnet ein Bodenvogel so auffällig gut?",
-     "who_desc": "",
-     "place_desc": "lab",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Kakapo gibt Signale im dunklen Wald ab",
-     "text": "Der starke Duft hilft den Tieren, sich in der Nacht zu finden.",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "night",
-      "ground": "grass",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "kakapo",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "music",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Nacht"
-     ],
-     "overlay": null,
-     "image": "Der starke Duft hilft den Tieren, sich in der Nacht zu finden.",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Raubtier schnüffelt den Geruch im Wald",
-     "text": "Leider riechen auch Katzen und Marder diesen süßen Duft kilometerweit.",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "night",
-      "ground": "grass",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "kakapo",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "scary",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "süßen Duft"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "GEFAHR"
-     },
-     "image": "Leider riechen auch Katzen und Marder diesen süßen Duft kilometerweit.",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Zähler zeigt die kleine verbleibende Population an",
-     "text": "Heute gibt es weltweit nur noch rund zweihundertfünfundfünfzig dieser Vögel.",
-     "place": "labor",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "sad",
-     "shot": "graphic",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "zweihundertfünfundfünfzig"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "KAKAPOS WELTWEIT",
-      "value": 255,
-      "unit": "EXEMPLARE"
-     },
-     "image": "Heute gibt es weltweit nur noch rund zweihundertfünfundfünfzig dieser Vögel.",
-     "who_desc": "",
-     "place_desc": "lab",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Kakapo schaut stolz und plump in die Kamera",
-     "text": "Ein Parfümvogel, der nicht fliegen kann, bleibt eben absolut einmalig.",
-     "place": "dschungel",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "kakapo",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "heart",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "einmalig"
-     ],
-     "overlay": null,
-     "image": "Ein Parfümvogel, der nicht fliegen kann, bleibt eben absolut einmalig.",
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "kakapo",
-   "papagei",
-   "parfümflakon"
-  ],
-  "title": "Warum dieser Vogel vergaß, wie man fliegt und wie Parfüm duftet",
-  "created": 1797095844.4848754
- },
  "2026-12-13 13:00": {
   "category": "whatif",
   "topic": "Was wäre, wenn alle Gesetze für 24 Stunden aufgehoben wären?",
@@ -2905,5 +2124,643 @@
   ],
   "title": "Smart-Repair gegen Autowaschanlage: Wer verdient mehr?",
   "created": 1797182299.611879
+ },
+ "2026-12-14 13:00": {
+  "category": "grusel",
+  "topic": "Vier unheimliche Schulgeschichten, die sich wirklich ereignet haben",
+  "trend": null,
+  "script": {
+   "title": "Vier unheimliche Schulgeschichten, die wirklich passierten",
+   "description": "Was in diesen Klassenzimmern passierte, lässt dich nie wieder allein im Raum sein.\nVier verlassene Schulen, seltsame Geräusche und echte Vorfälle, die bis heute niemand erklären kann.\nGlaubst du an Geister oder hast du eine logische Erklärung dafür?",
+   "hashtags": [
+    "#shorts",
+    "#grusel",
+    "#creepy",
+    "#geschichte",
+    "#schulpasta",
+    "#foryou",
+    "#viral"
+   ],
+   "tags": [
+    "schulgeschichten",
+    "gruselgeschichten",
+    "wahr",
+    "paranormal",
+    "mystery",
+    "klassenraum",
+    "angst",
+    "geister"
+   ],
+   "thumbnail": {
+    "place": "hallway",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "cctv"
+    ],
+    "weather": "cold",
+    "image": "Close up of a terrified student in a dark classroom, dramatic side lighting, empty desks behind, wide eyes, minimalist vector style",
+    "text": "SCHULGEHEIMNISSE"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hair": "curly",
+     "hair_color_attr": "schwarz",
+     "gender": "w",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Vier unheimliche Schulgeschichten, die sich wirklich so ereignet haben.",
+     "image": "A dark empty classroom at night with flickering lights",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "Vier",
+      "unheimliche"
+     ],
+     "hud": "FALL 1",
+     "overlay": {
+      "type": "card",
+      "text": "WAHRE FÄLLE"
+     },
+     "status": "STATUS: BEREIT",
+     "see": "Vier unheimliche Schulgeschichten, die sich wirklich so ereignet haben.",
+     "time": "day",
+     "props": [
+      "lehrbuch"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark classroom with rows of wooden desks and a blackboard"
+    },
+    {
+     "text": "In einer alten Schule in England hörten Schüler jede Nacht Schritte auf dem Flur.",
+     "image": "A long dark school hallway with lockers on both sides",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Schritte"
+     ],
+     "overlay": null,
+     "see": "Schüler in einer alten Schule in England hören nachts Schritte auf dem Flur.",
+     "time": "night",
+     "weather": "cold",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Doch die Flure waren jede Nacht komplett menschenleer und abgesperrt.",
+     "image": "An empty dark hallway with locked doors and cold blue light",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "menschenleer"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "ENGLAND"
+     },
+     "see": "Die Flure sind jede Nacht komplett menschenleer und abgesperrt.",
+     "time": "night",
+     "props": [
+      "door"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Eine Überwachungskamera filmte schließlich, wie sich eine schwere Holztür von selbst öffnete.",
+     "image": "A security camera view of a heavy wooden door swinging open slowly",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "Holztür"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "VIDEOBEWEIS"
+     },
+     "see": "Eine Überwachungskamera filmt, wie sich eine schwere Holztür von selbst öffnet.",
+     "time": "night",
+     "props": [
+      "cctv",
+      "door"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Niemand war im Raum zu sehen, aber die Temperatur sank sofort spürbar ab.",
+     "image": "A cold room with visible breath in the air near a wooden desk",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Temperatur"
+     ],
+     "overlay": {
+      "type": "thermo",
+      "value": 10
+     },
+     "see": "Niemand ist im Raum zu sehen, aber die Temperatur sinkt sofort spürbar ab.",
+     "time": "night",
+     "weather": "cold",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer zwei führt uns in ein Internat, in dem nachts die Klaviere von allein spielten.",
+     "image": "An old piano in a dark assembly hall playing by itself",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "pan_right",
+     "sfx": "ding",
+     "highlight": [
+      "Klaviere"
+     ],
+     "hud": "FALL 2",
+     "overlay": {
+      "type": "tag",
+      "text": "INTERNAT"
+     },
+     "see": "Nummer zwei führt in ein Internat, in dem nachts die Klaviere von allein spielen.",
+     "time": "night",
+     "props": [
+      "table"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
+     "status": ""
+    },
+    {
+     "text": "Lehrer kontrollierten die Tasten und fanden alte Notenblätter auf dem Boden.",
+     "image": "Sheet music scattered on the floor next to an old wooden piano",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Notenblätter"
+     ],
+     "overlay": null,
+     "see": "Lehrer kontrollieren die Tasten und finden alte Notenblätter auf dem Boden.",
+     "time": "night",
+     "props": [
+      "box"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Auf den Blättern standen seltsame Zeichen, die niemand zuordnen konnte.",
+     "image": "An old paper with handwritten names under yellow lamp light",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "verstorben"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "RÄTSEL",
+      "color": "red"
+     },
+     "see": "Auf den Blättern stehen seltsame Zeichen, die niemand zuordnen kann.",
+     "time": "night",
+     "props": [
+      "box"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Kein einziger Schlüssel passte zu dem verschlossenen Raum im Musikzimmer.",
+     "image": "A heavy locked door with no visible keyhole",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Schlüssel"
+     ],
+     "overlay": null,
+     "see": "Kein einziger Schlüssel passt zu dem verschlossenen Raum im Musikzimmer.",
+     "time": "night",
+     "props": [
+      "box"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer drei passierte in einer Turnhalle während einer späten Sportstunde.",
+     "image": "A dark school gym with basketball hoops hanging from the ceiling",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "pan_left",
+     "sfx": "whoosh",
+     "highlight": [
+      "Turnhalle"
+     ],
+     "hud": "FALL 3",
+     "overlay": {
+      "type": "tag",
+      "text": "SPORTHALLE"
+     },
+     "see": "Nummer drei passiert in einer Turnhalle während einer späten Sportstunde.",
+     "time": "night",
+     "props": [
+      "table"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
+     "status": ""
+    },
+    {
+     "text": "Alle Fenster waren fest verschlossen, doch plötzlich wehte ein eiskalter Windstoß durch die Halle.",
+     "image": "Closed windows rattling while heavy wind blows inside the gym",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Windstoß"
+     ],
+     "overlay": null,
+     "see": "Alle Fenster sind fest verschlossen, doch plötzlich weht ein eiskalter Windstoß durch die Halle.",
+     "time": "night",
+     "weather": "wind",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nasse Fußspuren führten im Kreis herum, aber wer lief da unsichtbar?",
+     "image": "Wet footprints appearing on the gym floor out of nowhere",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Fußspuren"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NASS"
+     },
+     "see": "Nasse Fußspuren führen im Kreis herum, aber wer läuft da unsichtbar?",
+     "time": "night",
+     "props": [
+      "box"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Niemand befand sich außer den Schülern in dem abgeriegelten Gebäude.",
+     "image": "A locked entrance door with iron bars and dark shadows",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "abgeriegelten"
+     ],
+     "overlay": null,
+     "see": "Niemand befindet sich außer den Schülern in dem abgeriegelten Gebäude.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer vier ist die unheimlichste Geschichte von allen.",
+     "image": "A dark hallway with a single flickering lightbulb at the end",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "vierte"
+     ],
+     "hud": "FALL 4",
+     "overlay": {
+      "type": "tag",
+      "text": "FINALE"
+     },
+     "see": "Nummer vier ist die unheimlichste Geschichte von allen.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
+     "status": ""
+    },
+    {
+     "text": "In einem alten Klassenzimmer schrieb die Kreidetafel nachts von ganz allein.",
+     "image": "A dark chalkboard with white chalk writing words by itself",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Kreidetafel"
+     ],
+     "overlay": null,
+     "see": "In einem alten Klassenzimmer schreibt die Kreidetafel nachts von ganz allein.",
+     "time": "night",
+     "props": [
+      "table"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dort stand der Name des nächsten kranken Kindes, aber wer schrieb das?",
+     "image": "A name written in white chalk on a dark green chalkboard",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "krank"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "WARNUNG",
+      "text": "NAME LESEN"
+     },
+     "see": "Dort steht der Name des nächsten kranken Kindes, aber wer schreibt das?",
+     "time": "night",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Schulleitung ließ die Tafel daraufhin gründlich untersuchen und abschließen.",
+     "image": "Workers removing a brick wall in an old empty classroom",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "abreißen"
+     ],
+     "overlay": null,
+     "see": "Die Schulleitung lässt die Tafel daraufhin gründlich untersuchen und abschließen.",
+     "time": "night",
+     "props": [
+      "box"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Doch am nächsten Tag stand der Name wieder dort und diesmal war es deiner.",
+     "image": "A chalkboard with a name written in glowing white chalk close up",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "deiner"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "DEIN NAME"
+     },
+     "see": "Doch am nächsten Tag steht der Name wieder dort und diesmal ist es deiner.",
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "SCHULE · NACHT",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "klavier",
+   "turnhalle",
+   "fußspur",
+   "kreidetafel"
+  ],
+  "title": "Vier unheimliche Schulgeschichten, die wirklich passierten",
+  "created": 1797193167.7750158
  }
 }

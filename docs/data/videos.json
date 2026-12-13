@@ -14075,5 +14075,47 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch patrone, gewehr. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 344,
+  "category": "vergleich",
+  "topic": "Smart-Repair-Werkstatt gegen Autowaschanlage: Wer verdient wirklich mehr?",
+  "status": "rendered",
+  "created": 1797192624.0565867,
+  "title": "Smart-Repair gegen Autowaschanlage: Wer verdient mehr?",
+  "description": "Smart-Repair oder Autowaschanlage?\nWir rechnen nach, wer von beiden am Monatsende wirklich das dickste Konto hat.\nZu wem würdest du mit deinem Auto fahren? Schreib's in die Kommentare.",
+  "hashtags": [
+   "#shorts",
+   "#viral",
+   "#auto",
+   "#business",
+   "#geld",
+   "#vergleich",
+   "#deutschland"
+  ],
+  "tags": [
+   "smart repair",
+   "autowaschanlage",
+   "geld verdienen",
+   "vergleich",
+   "werkstatt",
+   "autos"
+  ],
+  "thumb_text": "WER VERDIENT MEHR?",
+  "missing": [
+   "polstiermaschine"
+  ],
+  "cover_ms": 66219,
+  "yt_duration": 57.3,
+  "duration": 66.1,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch polstiermaschine. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]
