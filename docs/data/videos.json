@@ -14031,5 +14031,49 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7718761180038253863?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 343,
+  "category": "fakten",
+  "topic": "Warum manche Soldaten im Ernstfall Platzpatronen erhalten",
+  "status": "rendered",
+  "created": 1797181750.3952959,
+  "title": "Warum manche Soldaten im Ernstfall Platzpatronen bekommen",
+  "description": "Schießen manche Soldaten extra mit Platzpatronen?\nDer wahre Grund liegt tief in der menschlichen Psyche verborgen.\nWürdest du im Ernstfall abdrücken?",
+  "hashtags": [
+   "#shorts",
+   "#fakten",
+   "#geschichte",
+   "#wissen",
+   "#psychologie",
+   "#bundeswehr",
+   "#viral"
+  ],
+  "tags": [
+   "platzpatronen",
+   "soldaten fakten",
+   "psychologie",
+   "warum platzpatronen",
+   "militär geschichte",
+   "hemmung schießen",
+   "geschichtsfakten"
+  ],
+  "thumb_text": "SCHÜSSE OHNE KUGELN?",
+  "missing": [
+   "patrone",
+   "gewehr"
+  ],
+  "cover_ms": 72389,
+  "yt_duration": 64.9,
+  "duration": 72.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch patrone, gewehr. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]

@@ -1,762 +1,4 @@
 {
- "2026-12-12 18:00": {
-  "category": "comedy",
-  "topic": "Vier absurd echte Gesetze, die jeder deutsche Teenager unwissend bricht – und wie meine eigene Zimmerpflanze mich deswegen anzeigen wollte",
-  "trend": null,
-  "script": {
-   "title": "Vier verrückte Gesetze und meine Wand, die mich verklagt",
-   "description": "Welches Gesetz brichst du jeden Tag ohne es zu wissen?\nIch wollte nur chillen, aber plötzlich wollte mich mein Zimmer besetzen.\nSchreib in die Kommentare: Wie oft wurdest du schon von Möbeln angezeigt?",
-   "hashtags": [
-    "#shorts",
-    "#deutsch",
-    "#comedy",
-    "#gesetze",
-    "#alltag",
-    "#fyp",
-    "#viral",
-    "#humor"
-   ],
-   "tags": [
-    "gesetze",
-    "zimmerpflanze",
-    "alltag",
-    "comedy",
-    "teenager",
-    "eskalation",
-    "wohnung"
-   ],
-   "thumbnail": {
-    "place": "bedroom",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "gesetzbuch"
-    ],
-    "weather": "",
-    "image": "Close-up of a houseplant with a tiny angry face and a huge law book, dramatic lighting, empty space in the upper third for text",
-    "text": "HAUSHALTSPLANTAGE ANGEZEIGT"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "grün",
-     "hat": "",
-     "hair": "curly",
-     "gender": "w",
-     "hair_color": "braun",
-     "skin": "hell"
-    },
-    "pflanze": {
-     "kind": "monster",
-     "speaks": true
-    }
-   },
-   "scenes": [
-    {
-     "text": "Vier absurd echte Gesetze, die fast jeder deutsche Teenager unwissend bricht.",
-     "image": "Du sitting on the bed looking at a thick law book with a confused expression",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Vier",
-      "Gesetze"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "TEENAGER-GESETZE"
-     },
-     "see": "Eine junge Frau liest schockiert in einem riesigen Gesetzbuch",
-     "time": "day",
-     "props": [
-      "gesetzbuch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und das letzte sorgt dafür, dass deine eigene Zimmerpflanze dich theoretisch anzeigen könnte.",
-     "image": "Pflanze looking menacingly towards du with angry glowing eyes",
-     "who": [
-      "pflanze"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Zimmerpflanze",
-      "anzeigt"
-     ],
-     "overlay": null,
-     "see": "Ein gruseliges kleines Monster im Blumentopf starrt die Hauptfigur an",
-     "time": "day",
-     "props": [
-      "sprout"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "left",
-       "speaks": false
-      },
-      {
-       "id": "pflanze",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "right",
-       "speaks": true,
-       "say": "ANZEIGE!"
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer eins: Wer nach zweiundzwanzig Uhr extrem laute Musik hört, stört die gesetzliche Nachtruhe.",
-     "image": "Du tiptoeing quietly in the hallway holding breath",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "pan_left",
-     "sfx": "tick",
-     "highlight": [
-      "Nachtruhe"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NUMMER EINS"
-     },
-     "see": "Nahaufnahme einer riesigen flimmernden Bassbox",
-     "time": "night",
-     "props": [
-      "bassbox"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "worried",
-       "emote": "music",
-       "pos": "center",
-       "speaks": true,
-       "hold": ""
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb schlich ich nachts wie ein Ninja zur Küche, um Wasser zu trinken.",
-     "image": "Du crawling on the kitchen floor like a ninja",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Ninja"
-     ],
-     "overlay": null,
-     "see": "Die Hauptfigur schleicht wie ein Ninja durch die dunkle Küche",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "glass"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "offleft",
-       "to": "center",
-       "speaks": true,
-       "hold": "glass"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, er kühlt nur? Falsch, mein Kühlschrank brummte plötzlich extrem laut.",
-     "image": "Fridge standing in front of the kitchen door with arms crossed and angry face",
-     "who": [],
-     "place": "kitchen",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Kühlschrank",
-      "Polizei"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "NACHTRUHE",
-      "color": "red"
-     },
-     "see": "Der Kühlschrank fängt plötzlich laut an zu wackeln und zu brummen",
-     "time": "night",
-     "props": [
-      "fridge"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer zwei: Wer sonntags den Rasen mäht oder laut heimwerkt, bricht die Sonntagsruhe.",
-     "image": "Du in the bathroom singing into a shampoo bottle with panicked eyes",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Dusche",
-      "Lizenz"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "REGEL #2",
-      "text": "Ruhestörung am Sonntag"
-     },
-     "see": "Ein Verbotsschild für Heimwerken am Sonntag im Garten",
-     "time": "day",
-     "props": [
-      "sign"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Also summte ich nur noch extrem leise wie ein verwirrter Staubsauger.",
-     "image": "Du standing silently with lips zipped shut in the bathroom",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Staubsauger"
-     ],
-     "overlay": null,
-     "see": "Die Hauptfigur summt ängstlich mit vorgehaltenem Mund im Wohnzimmer",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das fand mein Nachbar allerdings gar nicht lustig und klopfte laut gegen die Wand.",
-     "image": "Showerhead bending sideways with a sad grumpy face",
-     "who": [],
-     "place": "bedroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Duschkopf",
-      "beleidigt"
-     ],
-     "overlay": null,
-     "see": "Der Nachbar klopft wütend an die Zimmerwand",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "left",
-       "speaks": false
-      },
-      {
-       "id": "nachbar",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "anger",
-       "pos": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer drei: Das Bemalen von Gehwegen kann ohne Erlaubnis als Sachbeschädigung gelten.",
-     "image": "Du drawing a tiny smiley on the sidewalk with chalk and looking around nervously",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Kreide",
-      "illegale Kunst"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "KUNST ODER STRAFE"
-     },
-     "see": "Bunte Straßenmalkreide liegt auf dem Gehweg",
-     "time": "day",
-     "props": [
-      "streetlamp"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Daraufhin formierte sich eine anonyme Omi-Gruppe und starrte mich böse an.",
-     "image": "A group of elderly neighbors standing with folded arms staring strictly",
-     "who": [],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Omi-Gruppe"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ACHTUNG"
-     },
-     "see": "Eine grimmige Oma starrt die Hauptfigur auf der Straße an",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "left",
-       "speaks": false
-      },
-      {
-       "id": "oma",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Omas zückten sofort ihre Handys für ein Beweisfoto.",
-     "image": "Elderly neighbors holding up phones taking photos aggressively",
-     "who": [],
-     "place": "street",
-     "camera": "shake",
-     "sfx": "pop",
-     "highlight": [
-      "Beweisfoto"
-     ],
-     "overlay": null,
-     "see": "Die Oma zückt blitzschnell ihr Handy für ein Foto",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "oma",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb rannte ich panisch zurück in mein Zimmer und schloss die Tür.",
-     "image": "Du running into the bedroom and slamming the door shut",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "panisch"
-     ],
-     "overlay": null,
-     "see": "Die Hauptfigur rennt in Panik durch die Flurtür",
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "offright",
-       "to": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer vier: Tiere müssen nach dem Tierschutzgesetz artgerecht gehalten und gepflegt werden.",
-     "image": "Pflanze pointing a tiny leaf like a lawyer at du",
-     "who": [
-      "pflanze"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Paragraf",
-      "Zimmerpflanzen"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "TIERSCHUTZ",
-      "text": "Tierschutzgesetz"
-     },
-     "see": "Ein dickes Gesetzbuch zum Tierschutz liegt auf dem Tisch",
-     "time": "day",
-     "props": [
-      "gesetzbuch",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Meine Monstera hatte nämlich heimlich einen Anwalt angerufen.",
-     "image": "Pflanze holding a miniature smartphone to its stem",
-     "who": [
-      "pflanze"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Monstera",
-      "Anwalt"
-     ],
-     "overlay": null,
-     "see": "Das Pflanzenschreck-Monster hält ein winziges Telefon in der Hand",
-     "time": "day",
-     "props": [
-      "sprout"
-     ],
-     "actors": [
-      {
-       "id": "pflanze",
-       "action": "talk",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mein Bruder stand plötzlich im Flur und erinnerte mich streng ans Gießen.",
-     "image": "A small stern cactus dressed in a tiny business suit holding a clipboard",
-     "who": [],
-     "place": "hallway",
-     "camera": "pan_left",
-     "sfx": "boom",
-     "highlight": [
-      "Wasserrechnung"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "VORLAGE",
-      "color": "orange"
-     },
-     "see": "Der Bruder steht streng mahnend im Flur mit einer Gießkanne",
-     "time": "day",
-     "props": [
-      "gießkanne"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "left",
-       "speaks": false
-      },
-      {
-       "id": "bruder",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "right",
-       "speaks": true,
-       "hold": "gießkanne"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ich schwitzte Blut und Wasser und bot ihm sofort meinen letzten Keks an.",
-     "image": "Du sweating profusely holding out a single cookie to the cactus lawyer",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Keks"
-     ],
-     "overlay": null,
-     "see": "Die Hauptfigur schwitzt zitternd und bietet dem Bruder panisch einen Keks an",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Er lehnte ab und meinte, die Pflanze brauche jetzt dringend Wasser und Dünger.",
-     "image": "The cactus lawyer shaking its head firmly with crossed arms",
-     "who": [],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Dünger"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "300 GRAMM"
-     },
-     "see": "Der Bruder zeigt belehrend auf die verdurstende Pflanze",
-     "time": "day",
-     "props": [
-      "sprout"
-     ],
-     "actors": [
-      {
-       "id": "bruder",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Da merkte ich erst, wie schnell man aus Versehen gegen Regeln verstoßen kann.",
-     "image": "Carpet rolling itself up and walking out of the room on little feet",
-     "who": [],
-     "place": "bedroom",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "Teppich",
-      "Mietvertrag"
-     ],
-     "overlay": null,
-     "see": "Die Hauptfigur fasst sich nachdenklich und ungläubig an den Kopf",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "rasenmäher",
-   "gehweg",
-   "keks",
-   "dünger"
-  ],
-  "title": "Vier verrückte Gesetze und meine Wand, die mich verklagt",
-  "created": 1797077761.0479426
- },
  "2026-12-12 21:00": {
   "category": "tiere",
   "topic": "Der Kakapo: Warum der seltsamste Papagei der Welt vergaß, wie man fliegt, und wieso er wie ein altes Parfüm riecht",
@@ -2897,5 +2139,771 @@
   ],
   "title": "Warum manche Soldaten im Ernstfall Platzpatronen bekommen",
   "created": 1797164529.6802654
+ },
+ "2026-12-13 21:00": {
+  "category": "vergleich",
+  "topic": "Smart-Repair-Werkstatt gegen Autowaschanlage: Wer verdient wirklich mehr?",
+  "trend": null,
+  "script": {
+   "title": "Smart-Repair gegen Autowaschanlage: Wer verdient mehr?",
+   "description": "Smart-Repair oder Autowaschanlage?\nWir rechnen nach, wer von beiden am Monatsende wirklich das dickste Konto hat.\nZu wem würdest du mit deinem Auto fahren? Schreib's in die Kommentare.",
+   "hashtags": [
+    "#shorts",
+    "#viral",
+    "#auto",
+    "#business",
+    "#geld",
+    "#vergleich",
+    "#deutschland"
+   ],
+   "tags": [
+    "smart repair",
+    "autowaschanlage",
+    "geld verdienen",
+    "vergleich",
+    "werkstatt",
+    "autos"
+   ],
+   "thumbnail": {
+    "place": "garage",
+    "time": "day",
+    "actor": "tim",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "car"
+    ],
+    "weather": "",
+    "image": "Close up of a mechanic looking shocked next to a sparkling clean car, high contrast",
+    "text": "WER VERDIENT MEHR?"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "tim": {
+     "shirt": "blau",
+     "hat": "cap",
+     "hair": "",
+     "hair_color": "braun",
+     "gender": "m",
+     "skin": "hell"
+    },
+    "jana": {
+     "shirt": "rot",
+     "hat": "",
+     "hair": "ponytail",
+     "hair_color": "blond",
+     "gender": "w",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Smart-Repair gegen Waschanlage: Wer verdient wirklich mehr?",
+     "image": "Tim standing in a garage next to a car, looking confident",
+     "who": [
+      "tim"
+     ],
+     "place": "garage",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Smart-Repair",
+      "Autowaschanlage"
+     ],
+     "overlay": {
+      "type": "versus",
+      "left": "SMART-REPAIR",
+      "right": "WASCHANLAGE",
+      "kicker": "DUELL"
+     },
+     "see": "Tim steht in der Werkstatt vor einem Auto.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "tim",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A modern car workshop with tools on the wall and a lift",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am Ende entscheidet eine überraschende Zahl über den wahren Sieger.",
+     "image": "Tim holding a tool and pointing at a dent on a car door",
+     "who": [
+      "tim"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "einhundertfünfzig Euro"
+     ],
+     "overlay": null,
+     "see": "Eine große Zahl leuchtet als Grafik auf.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "number",
+      "kicker": "FAZIT",
+      "value": "1",
+      "label": "SIEGER"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Material und Miete kosten ihn davon nur etwa dreißig Prozent.",
+     "image": "Tim looking at an invoice and shaking his head slightly",
+     "who": [
+      "tim"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "dreißig Prozent"
+     ],
+     "overlay": null,
+     "see": "Tim rechnet an einem Tisch mit Material und Miete.",
+     "time": "day",
+     "props": [
+      "money",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "tim",
+       "action": "talk",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Bei vier Kunden am Tag landet Tim bei Gewinn, aber was bleibt Jana?",
+     "image": "Tim smiling while working on a shiny bumper",
+     "who": [
+      "tim"
+     ],
+     "place": "garage",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "vier Kunden"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "KUNDEN",
+      "value": 4,
+      "unit": "PRO TAG"
+     },
+     "see": "Tim schaut auf seinen Gewinn des Tages.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "tim",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A modern car workshop with tools on the wall and a lift",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Runde zwei, Jana wäscht in ihrer Waschanlage Autos für je zehn Euro.",
+     "image": "Jana standing in front of a big automated car wash smiling",
+     "who": [
+      "jana"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "zehn Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "10 € PRO WÄSCHE"
+     },
+     "see": "Jana wäscht in ihrer Waschanlage ein Auto für zehn Euro.",
+     "time": "day",
+     "props": [
+      "car",
+      "faucet"
+     ],
+     "actors": [
+      {
+       "id": "jana",
+       "action": "work",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": " wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A busy street with a modern car wash and shops",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dafür läuft das Band fast den ganzen Tag durch.",
+     "image": "Cars moving through a soapy wash tunnel",
+     "who": [],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "ganzen Tag"
+     ],
+     "overlay": null,
+     "see": "Das Band in der Waschanlage läuft den ganzen Tag.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A busy street with a modern car wash and shops",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jana knackt locker fünfzig Autos am Tag, wenn das Wetter mitmacht.",
+     "image": "Jana counting money with a happy expression",
+     "who": [
+      "jana"
+     ],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "pop",
+     "highlight": [
+      "fünfzig Autos"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "WÄSCHEN",
+      "value": 50,
+      "unit": "PRO TAG"
+     },
+     "see": "Jana zählt viele Autos bei gutem Wetter.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "jana",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "A busy street with a modern car wash and shops",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zwischenstand, wer holt sich am Ende die Krone im Monat.",
+     "image": "Tim and Jana standing side by side looking at the scoreboard",
+     "who": [
+      "tim",
+      "jana"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Zwischenstand"
+     ],
+     "overlay": {
+      "type": "score",
+      "left": "TIM",
+      "right": "JANA",
+      "value": "1:1",
+      "kicker": "ZWISCHENSTAND"
+     },
+     "see": "Ein Punktestand zeigt den Zwischenstand.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "score",
+      "left": "TIM",
+      "right": "JANA",
+      "value": "1:1",
+      "kicker": "ZWISCHENSTAND"
+     },
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Rechnen wir die Fixkosten für Tim aus mit Material und Steuern.",
+     "image": "Tim looking closely at a tablet showing numbers",
+     "who": [
+      "tim"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Fixkosten"
+     ],
+     "overlay": null,
+     "see": "Tim rechnet seine Fixkosten mit Material und Steuern aus.",
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "tim",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Tim schafft im Monat rund achtzig Aufträge und kommt auf viel Umsatz.",
+     "image": "Tim polishing a bright red car hood",
+     "who": [
+      "tim"
+     ],
+     "place": "garage",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "achtzig Aufträge"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "UMSATZ",
+      "value": 12000,
+      "unit": "€ IM MONAT"
+     },
+     "see": "Tim schafft im Monat viele Aufträge.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "tim",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A modern car workshop with tools on the wall and a lift",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach Abzügen bleiben ihm davon zirka sechstausend Euro Gewinn.",
+     "image": "Tim showing his thumb up with a proud smile",
+     "who": [
+      "tim"
+     ],
+     "place": "garage",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "sechstausend Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "6.000 € GEWINN"
+     },
+     "see": "Nach Abzügen bleibt Tim ein fester Gewinn.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "tim",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "A modern car workshop with tools on the wall and a lift",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jana wäscht im Monat bei starken Tagen tausend Autos durch.",
+     "image": "Water spraying over a car in the wash tunnel",
+     "who": [],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "tausend Autos"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "WÄSCHEN",
+      "value": 1000,
+      "unit": "PRO MONAT"
+     },
+     "see": "Jana wäscht an starken Tagen tausend Autos.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "jana",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A busy street with a modern car wash and shops",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das ergibt zehntausend Euro Umsatz, doch reicht das für den Sieg?",
+     "image": "Jana standing at the cash register counting bills",
+     "who": [
+      "jana"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "zehntausend Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "10.000 € UMSATZ"
+     },
+     "see": "Jana blickt auf den großen Monatsumsatz.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "jana",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "A busy street with a modern car wash and shops",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, die Waschstraße bringt mehr, doch Strom und Wasser fressen alles.",
+     "image": "Jana looking shocked at a huge electricity bill",
+     "who": [
+      "jana"
+     ],
+     "place": "street",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Strom und Wasser"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "HOHE FIXKOSTEN"
+     },
+     "see": "Strom und Wasser fressen den Umsatz der Waschstraße.",
+     "time": "day",
+     "props": [
+      "faucet"
+     ],
+     "actors": [
+      {
+       "id": "jana",
+       "action": "shocked",
+       "emotion": "sad",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A busy street with a modern car wash and shops",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am Ende bleiben Jana von den zehntausend Euro nur viertausend hängen.",
+     "image": "Jana holding a smaller stack of money looking sad",
+     "who": [
+      "jana"
+     ],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "viertausend"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "4.000 € GEWINN"
+     },
+     "see": "Jana zählt das Geld, das nach allen Kosten übrig bleibt.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "jana",
+       "action": "sad",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "A busy street with a modern car wash and shops",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Tim arbeitet zwar mit feinen Händen, doch seine Marge ist stabiler.",
+     "image": "Tim using a small brush on a scratch very carefully",
+     "who": [
+      "tim"
+     ],
+     "place": "garage",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Marge ist stabiler"
+     ],
+     "overlay": null,
+     "see": "Tim arbeitet präzise und hat eine stabile Marge.",
+     "time": "day",
+     "props": [
+      "wrench"
+     ],
+     "actors": [
+      {
+       "id": "tim",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A modern car workshop with tools on the wall and a lift",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jana kämpft jeden Monat mit den steigenden Kosten für die Anlage.",
+     "image": "Jana looking at the big machine with a worried face",
+     "who": [
+      "jana"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "steigenden Kosten"
+     ],
+     "overlay": null,
+     "see": "Jana kämpft mit den steigenden Kosten für die Anlage.",
+     "time": "day",
+     "props": [
+      "faucet"
+     ],
+     "actors": [
+      {
+       "id": "jana",
+       "action": "shake",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A busy street with a modern car wash and shops",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Gewinner dieses Duells steht nach allen Abzügen fest.",
+     "image": "Tim holding a trophy proudly in his workshop",
+     "who": [
+      "tim"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Gewinner"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEWINNER",
+      "color": "green"
+     },
+     "see": "Der Gewinner des Duells wird verkündet.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "happy",
+     "graphic": {
+      "type": "score",
+      "left": "TIM",
+      "right": "JANA",
+      "value": "SIEGER: TIM",
+      "kicker": "ERGEBNIS"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Smart-Repair schlägt die Waschanlage beim monatlichen Gewinn knapp.",
+     "image": "Tim smiling next to his shiny tool cart",
+     "who": [
+      "tim"
+     ],
+     "place": "garage",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Smart-Repair"
+     ],
+     "overlay": null,
+     "see": "Tim feiert knapp den Sieg beim monatlichen Gewinn.",
+     "time": "day",
+     "props": [
+      "money",
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "tim",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "A modern car workshop with tools on the wall and a lift",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "polstiermaschine",
+   "waschanlage",
+   "rechner"
+  ],
+  "title": "Smart-Repair gegen Autowaschanlage: Wer verdient mehr?",
+  "created": 1797182299.611879
  }
 }
