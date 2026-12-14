@@ -1,7 +1,7 @@
 {
- "updated": 1797235146.7115712,
+ "updated": 1797236960.3849835,
  "enough": true,
- "counted": 91,
+ "counted": 92,
  "total": 92,
  "needed": 6,
  "categories": [
@@ -53,11 +53,11 @@
   {
    "slug": "whatif",
    "name": "🤯 What If",
-   "n": 18,
-   "avg_views": 1642,
-   "avg_likes": 42.4,
-   "like_rate": 2.58,
-   "avg_score": 2291
+   "n": 19,
+   "avg_views": 1646,
+   "avg_likes": 42.6,
+   "like_rate": 2.59,
+   "avg_score": 2298
   },
   {
    "slug": "vergleich",
@@ -119,15 +119,15 @@
   "grusel": 0.86,
   "tiere": 0.88,
   "whatif": 1.03,
-  "comedy": 1.2,
+  "comedy": 1.19,
   "vergleich": 0.92,
-  "motivation": 1.28,
+  "motivation": 1.27,
   "nachricht": 0.62
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1613 Aufrufe, 5.0 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1066 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2270 zu 1568 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2272 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -139,12 +139,12 @@
  "words_bad": [
   "remix",
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
-  "glas",
   "erkennst",
-  "lied"
+  "lied",
+  "glas"
  ],
  "top": [
   {
