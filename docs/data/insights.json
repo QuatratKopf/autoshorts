@@ -1,5 +1,5 @@
 {
- "updated": 1797242363.1760175,
+ "updated": 1797244149.3801775,
  "enough": true,
  "counted": 92,
  "total": 92,
@@ -75,7 +75,7 @@
    "avg_views": 1418,
    "avg_likes": 35.0,
    "like_rate": 2.47,
-   "avg_score": 1970
+   "avg_score": 1969
   },
   {
    "slug": "storys",
@@ -142,9 +142,9 @@
   "countdown",
   "nummer",
   "spiegel",
-  "lied",
   "bekanntes",
-  "glas"
+  "glas",
+  "lied"
  ],
  "top": [
   {
