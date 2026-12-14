@@ -1,5 +1,5 @@
 {
- "updated": 1797262383.153096,
+ "updated": 1797264200.4066973,
  "enough": true,
  "counted": 92,
  "total": 92,
@@ -54,7 +54,7 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 19,
-   "avg_views": 1646,
+   "avg_views": 1645,
    "avg_likes": 42.6,
    "like_rate": 2.59,
    "avg_score": 2298
@@ -142,9 +142,9 @@
   "countdown",
   "nummer",
   "spiegel",
-  "lied",
-  "erkennst",
-  "bekanntes"
+  "bekanntes",
+  "glas",
+  "erkennst"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3648,
+   "views": 3651,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5173
+   "score": 5176
   },
   {
    "id": 168,
