@@ -1,770 +1,4 @@
 {
- "2026-12-13 21:00": {
-  "category": "vergleich",
-  "topic": "Smart-Repair-Werkstatt gegen Autowaschanlage: Wer verdient wirklich mehr?",
-  "trend": null,
-  "script": {
-   "title": "Smart-Repair gegen Autowaschanlage: Wer verdient mehr?",
-   "description": "Smart-Repair oder Autowaschanlage?\nWir rechnen nach, wer von beiden am Monatsende wirklich das dickste Konto hat.\nZu wem würdest du mit deinem Auto fahren? Schreib's in die Kommentare.",
-   "hashtags": [
-    "#shorts",
-    "#viral",
-    "#auto",
-    "#business",
-    "#geld",
-    "#vergleich",
-    "#deutschland"
-   ],
-   "tags": [
-    "smart repair",
-    "autowaschanlage",
-    "geld verdienen",
-    "vergleich",
-    "werkstatt",
-    "autos"
-   ],
-   "thumbnail": {
-    "place": "garage",
-    "time": "day",
-    "actor": "tim",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "car"
-    ],
-    "weather": "",
-    "image": "Close up of a mechanic looking shocked next to a sparkling clean car, high contrast",
-    "text": "WER VERDIENT MEHR?"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "tim": {
-     "shirt": "blau",
-     "hat": "cap",
-     "hair": "",
-     "hair_color": "braun",
-     "gender": "m",
-     "skin": "hell"
-    },
-    "jana": {
-     "shirt": "rot",
-     "hat": "",
-     "hair": "ponytail",
-     "hair_color": "blond",
-     "gender": "w",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Smart-Repair gegen Waschanlage: Wer verdient wirklich mehr?",
-     "image": "Tim standing in a garage next to a car, looking confident",
-     "who": [
-      "tim"
-     ],
-     "place": "garage",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Smart-Repair",
-      "Autowaschanlage"
-     ],
-     "overlay": {
-      "type": "versus",
-      "left": "SMART-REPAIR",
-      "right": "WASCHANLAGE",
-      "kicker": "DUELL"
-     },
-     "see": "Tim steht in der Werkstatt vor einem Auto.",
-     "time": "day",
-     "props": [
-      "car"
-     ],
-     "actors": [
-      {
-       "id": "tim",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A modern car workshop with tools on the wall and a lift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am Ende entscheidet eine überraschende Zahl über den wahren Sieger.",
-     "image": "Tim holding a tool and pointing at a dent on a car door",
-     "who": [
-      "tim"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "einhundertfünfzig Euro"
-     ],
-     "overlay": null,
-     "see": "Eine große Zahl leuchtet als Grafik auf.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "graphic": {
-      "type": "number",
-      "kicker": "FAZIT",
-      "value": "1",
-      "label": "SIEGER"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Material und Miete kosten ihn davon nur etwa dreißig Prozent.",
-     "image": "Tim looking at an invoice and shaking his head slightly",
-     "who": [
-      "tim"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dreißig Prozent"
-     ],
-     "overlay": null,
-     "see": "Tim rechnet an einem Tisch mit Material und Miete.",
-     "time": "day",
-     "props": [
-      "money",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "tim",
-       "action": "talk",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bei vier Kunden am Tag landet Tim bei Gewinn, aber was bleibt Jana?",
-     "image": "Tim smiling while working on a shiny bumper",
-     "who": [
-      "tim"
-     ],
-     "place": "garage",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "vier Kunden"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "KUNDEN",
-      "value": 4,
-      "unit": "PRO TAG"
-     },
-     "see": "Tim schaut auf seinen Gewinn des Tages.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "tim",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A modern car workshop with tools on the wall and a lift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Runde zwei, Jana wäscht in ihrer Waschanlage Autos für je zehn Euro.",
-     "image": "Jana standing in front of a big automated car wash smiling",
-     "who": [
-      "jana"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "zehn Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "10 € PRO WÄSCHE"
-     },
-     "see": "Jana wäscht in ihrer Waschanlage ein Auto für zehn Euro.",
-     "time": "day",
-     "props": [
-      "car",
-      "faucet"
-     ],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "work",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": " wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A busy street with a modern car wash and shops",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dafür läuft das Band fast den ganzen Tag durch.",
-     "image": "Cars moving through a soapy wash tunnel",
-     "who": [],
-     "place": "street",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "ganzen Tag"
-     ],
-     "overlay": null,
-     "see": "Das Band in der Waschanlage läuft den ganzen Tag.",
-     "time": "day",
-     "props": [
-      "car"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A busy street with a modern car wash and shops",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jana knackt locker fünfzig Autos am Tag, wenn das Wetter mitmacht.",
-     "image": "Jana counting money with a happy expression",
-     "who": [
-      "jana"
-     ],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "pop",
-     "highlight": [
-      "fünfzig Autos"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "WÄSCHEN",
-      "value": 50,
-      "unit": "PRO TAG"
-     },
-     "see": "Jana zählt viele Autos bei gutem Wetter.",
-     "time": "day",
-     "props": [
-      "car"
-     ],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "A busy street with a modern car wash and shops",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zwischenstand, wer holt sich am Ende die Krone im Monat.",
-     "image": "Tim and Jana standing side by side looking at the scoreboard",
-     "who": [
-      "tim",
-      "jana"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Zwischenstand"
-     ],
-     "overlay": {
-      "type": "score",
-      "left": "TIM",
-      "right": "JANA",
-      "value": "1:1",
-      "kicker": "ZWISCHENSTAND"
-     },
-     "see": "Ein Punktestand zeigt den Zwischenstand.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "score",
-      "left": "TIM",
-      "right": "JANA",
-      "value": "1:1",
-      "kicker": "ZWISCHENSTAND"
-     },
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Rechnen wir die Fixkosten für Tim aus mit Material und Steuern.",
-     "image": "Tim looking closely at a tablet showing numbers",
-     "who": [
-      "tim"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Fixkosten"
-     ],
-     "overlay": null,
-     "see": "Tim rechnet seine Fixkosten mit Material und Steuern aus.",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "tim",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Tim schafft im Monat rund achtzig Aufträge und kommt auf viel Umsatz.",
-     "image": "Tim polishing a bright red car hood",
-     "who": [
-      "tim"
-     ],
-     "place": "garage",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "achtzig Aufträge"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "UMSATZ",
-      "value": 12000,
-      "unit": "€ IM MONAT"
-     },
-     "see": "Tim schafft im Monat viele Aufträge.",
-     "time": "day",
-     "props": [
-      "car"
-     ],
-     "actors": [
-      {
-       "id": "tim",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A modern car workshop with tools on the wall and a lift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach Abzügen bleiben ihm davon zirka sechstausend Euro Gewinn.",
-     "image": "Tim showing his thumb up with a proud smile",
-     "who": [
-      "tim"
-     ],
-     "place": "garage",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "sechstausend Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "6.000 € GEWINN"
-     },
-     "see": "Nach Abzügen bleibt Tim ein fester Gewinn.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "tim",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "A modern car workshop with tools on the wall and a lift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jana wäscht im Monat bei starken Tagen tausend Autos durch.",
-     "image": "Water spraying over a car in the wash tunnel",
-     "who": [],
-     "place": "street",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "tausend Autos"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "WÄSCHEN",
-      "value": 1000,
-      "unit": "PRO MONAT"
-     },
-     "see": "Jana wäscht an starken Tagen tausend Autos.",
-     "time": "day",
-     "props": [
-      "car"
-     ],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A busy street with a modern car wash and shops",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das ergibt zehntausend Euro Umsatz, doch reicht das für den Sieg?",
-     "image": "Jana standing at the cash register counting bills",
-     "who": [
-      "jana"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "zehntausend Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "10.000 € UMSATZ"
-     },
-     "see": "Jana blickt auf den großen Monatsumsatz.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "A busy street with a modern car wash and shops",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, die Waschstraße bringt mehr, doch Strom und Wasser fressen alles.",
-     "image": "Jana looking shocked at a huge electricity bill",
-     "who": [
-      "jana"
-     ],
-     "place": "street",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Strom und Wasser"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "HOHE FIXKOSTEN"
-     },
-     "see": "Strom und Wasser fressen den Umsatz der Waschstraße.",
-     "time": "day",
-     "props": [
-      "faucet"
-     ],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "shocked",
-       "emotion": "sad",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A busy street with a modern car wash and shops",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am Ende bleiben Jana von den zehntausend Euro nur viertausend hängen.",
-     "image": "Jana holding a smaller stack of money looking sad",
-     "who": [
-      "jana"
-     ],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "viertausend"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "4.000 € GEWINN"
-     },
-     "see": "Jana zählt das Geld, das nach allen Kosten übrig bleibt.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "sad",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "A busy street with a modern car wash and shops",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Tim arbeitet zwar mit feinen Händen, doch seine Marge ist stabiler.",
-     "image": "Tim using a small brush on a scratch very carefully",
-     "who": [
-      "tim"
-     ],
-     "place": "garage",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Marge ist stabiler"
-     ],
-     "overlay": null,
-     "see": "Tim arbeitet präzise und hat eine stabile Marge.",
-     "time": "day",
-     "props": [
-      "wrench"
-     ],
-     "actors": [
-      {
-       "id": "tim",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A modern car workshop with tools on the wall and a lift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jana kämpft jeden Monat mit den steigenden Kosten für die Anlage.",
-     "image": "Jana looking at the big machine with a worried face",
-     "who": [
-      "jana"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "steigenden Kosten"
-     ],
-     "overlay": null,
-     "see": "Jana kämpft mit den steigenden Kosten für die Anlage.",
-     "time": "day",
-     "props": [
-      "faucet"
-     ],
-     "actors": [
-      {
-       "id": "jana",
-       "action": "shake",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A busy street with a modern car wash and shops",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Gewinner dieses Duells steht nach allen Abzügen fest.",
-     "image": "Tim holding a trophy proudly in his workshop",
-     "who": [
-      "tim"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Gewinner"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEWINNER",
-      "color": "green"
-     },
-     "see": "Der Gewinner des Duells wird verkündet.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "happy",
-     "graphic": {
-      "type": "score",
-      "left": "TIM",
-      "right": "JANA",
-      "value": "SIEGER: TIM",
-      "kicker": "ERGEBNIS"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Smart-Repair schlägt die Waschanlage beim monatlichen Gewinn knapp.",
-     "image": "Tim smiling next to his shiny tool cart",
-     "who": [
-      "tim"
-     ],
-     "place": "garage",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Smart-Repair"
-     ],
-     "overlay": null,
-     "see": "Tim feiert knapp den Sieg beim monatlichen Gewinn.",
-     "time": "day",
-     "props": [
-      "money",
-      "car"
-     ],
-     "actors": [
-      {
-       "id": "tim",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "A modern car workshop with tools on the wall and a lift",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "polstiermaschine",
-   "waschanlage",
-   "rechner"
-  ],
-  "title": "Smart-Repair gegen Autowaschanlage: Wer verdient mehr?",
-  "created": 1797182299.611879
- },
  "2026-12-14 13:00": {
   "category": "grusel",
   "topic": "Vier unheimliche Schulgeschichten, die sich wirklich ereignet haben",
@@ -2923,5 +2157,746 @@
   ],
   "title": "Vier Dating App Momente und mein Smartphone als Buch",
   "created": 1797268578.5683036
+ },
+ "2026-12-15 13:00": {
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Uhren in der Wohnung anzuhalten – bis am letzten Tag eine Uhr rückwärts läuft und deine eigene Stimme aus der Wand spricht.",
+  "trend": null,
+  "script": {
+   "title": "Unbekannte Nachricht blockiert alle Uhren",
+   "description": "Eine fremde Nummer schickt dir einen unheimlichen Countdown und seltsame Befehle.\nWürdest du den Anweisungen folgen?",
+   "hashtags": [
+    "#shorts",
+    "#mystery",
+    "#countdown",
+    "#creepy",
+    "#storytime",
+    "#fyp",
+    "#viral",
+    "#geheimnis"
+   ],
+   "tags": [
+    "unbekannte nummer",
+    "countdown",
+    "Mystery-Geschichte",
+    "Smartphone-Thriller",
+    "gruselig",
+    "zeit",
+    "uhr"
+   ],
+   "thumbnail": {
+    "place": "livingroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "clock"
+    ],
+    "weather": "",
+    "image": "Close up of a dark room with a glowing smartphone showing countdown numbers, spooky atmosphere, high contrast",
+    "text": "UNBEKANNTE NUMMER"
+   },
+   "wishes": [
+    "Uhr",
+    "Pizza",
+    "Regenschirm",
+    "Bargeld",
+    "Dose",
+    "Fernseher"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hat": "",
+     "hair": "long",
+     "hair_color": "schwarz",
+     "skin": "hell",
+     "gender": "w"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Eine unbekannte Nummer schickt dir einen unheimlichen Countdown.",
+     "image": "Close up of a hand holding a glowing smartphone in a dark bedroom at night.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Handy",
+      "vibriert"
+     ],
+     "hud": "3:12 UHR",
+     "status": "TAGE: 7",
+     "overlay": null,
+     "see": "Ein gruseliger Countdown erscheint als eingehende Nachricht auf dem Smartphone im dunklen Zimmer.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "scary",
+     "graphic": {
+      "type": "phone",
+      "mode": "lock",
+      "value": "00:00",
+      "kicker": "UNBEKANNT",
+      "text": "Stoppe alle Uhren. Der Countdown läuft."
+     },
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Befolgst du die Anweisung nicht, passiert am letzten Tag etwas Schreckliches.",
+     "image": "A glowing smartphone screen showing a mysterious text message in a dark room.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "unbekannte",
+      "Nachricht"
+     ],
+     "overlay": null,
+     "see": "Ein Countdown-Symbol warnt vor den Folgen, wenn die Anweisung missachtet wird.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "scary",
+     "graphic": {
+      "type": "chapter",
+      "value": "7",
+      "text": "TAGE ÜBRIG"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du hältst das Ganze für einen schlechten Scherz und löschst sie.",
+     "image": "A person swiping on a smartphone to delete a message while sitting on the bed.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "pop",
+     "highlight": [
+      "Scherz",
+      "löschst"
+     ],
+     "overlay": null,
+     "see": "Du stehst im Schlafzimmer, lachst ungläubig und löschst die unheimliche Nachricht auf deinem Handy.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "laugh",
+       "emotion": "happy",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Doch direkt danach kommt der Beweis, dass der Absender alles weiß.",
+     "image": "A person looking shocked at the smartphone screen as a new notification appears.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Beweis",
+      "alles weiß"
+     ],
+     "overlay": {
+      "type": "chapter",
+      "value": "7",
+      "text": "TAGE ÜBRIG"
+     },
+     "see": "Das Handy flackert auf und zeigt sofort eine neue Drohnachricht des Absenders.",
+     "time": "night",
+     "props": [
+      "display"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "message",
+      "kicker": "UNBEKANNT",
+      "lines": [
+       "Ich weiß, dass du gelöscht hast.",
+       "Ich weiß alles über dich.",
+       "!Du kannst nicht entkommen."
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Plötzlich weiß der Absender Details aus deinem Privatleben, die niemand kennen kann.",
+     "image": "An open fridge revealing a half eaten pizza and a broken umbrella inside.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Kühlschrank",
+      "Pizza"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "ERFÜLLT",
+      "text": "GEHEIMNISSE"
+     },
+     "see": "Du starrst geschockt auf das Display, auf dem persönliche Geheinisse stehen.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du prüfst den Inhalt und musst schockiert feststellen, dass es stimmt.",
+     "image": "A person staring in disbelief at the open fridge with the exact items.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "prüfst",
+      "stimmt"
+     ],
+     "overlay": null,
+     "see": "Deine Hände zittern, während du die beängstigenden Details auf dem Bildschirm liest.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am nächsten Tag kommt die nächste Anweisung auf dein Handy.",
+     "image": "Smartphone screen showing a new text instruction while lying on a wooden table.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "nächsten Tag",
+      "Anweisung"
+     ],
+     "status": "TAGE: 5",
+     "overlay": {
+      "type": "chapter",
+      "value": "5",
+      "text": "TAGE ÜBRIG"
+     },
+     "see": "Am nächsten Morgen trifft die nächste bedrohliche SMS ein.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "chapter",
+      "value": "TAG 2",
+      "text": "NEUE ANWEISUNG"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Du sollst sofort Bargeld abheben und niemandem etwas davon erzählen.",
+     "image": "A person standing at an ATM in the dark street withdrawing a stack of cash.",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Bargeld",
+      "niemandem"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "GELD ABGEHOBEN",
+      "value": 500,
+      "unit": "EURO"
+     },
+     "see": "Du hebst gehetzt Geldscheine am Geldautomaten in der Bank ab und siehst dich ängstlich um.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Besonders deinem Nachbarn darfst du unter keinen Umständen vertrauen.",
+     "image": "A person looking cautiously through the window blinds at the neighboring house.",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Nachbarn",
+      "vertrauen"
+     ],
+     "overlay": null,
+     "see": "Du weichst auf dem Flur vor deinem Nachbarn zurück und schließt misstrauisch die Tür.",
+     "time": "day",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein weiterer Tag vergeht und der Countdown tickt gnadenlos weiter.",
+     "image": "A close up of a ticking wall clock in the hallway with dim lighting.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Countdown",
+      "tickt"
+     ],
+     "status": "TAGE: 3",
+     "overlay": {
+      "type": "chapter",
+      "value": "3",
+      "text": "TAGE ÜBRIG"
+     },
+     "see": "Ein Countdown-Timer läuft unbarmherzig weiter ab.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "timer",
+      "value": "24:00:00",
+      "kicker": "DIE ZEIT LÄUFT"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Die neue Nachricht befiehlt dir, dreihundert Dosen im Keller zu verstecken.",
+     "image": "A person stacking hundreds of canned food boxes in a dark basement.",
+     "who": [
+      "du"
+     ],
+     "place": "basement",
+     "camera": "pan_up",
+     "sfx": "none",
+     "highlight": [
+      "dreihundert",
+      "Dosen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "300 DOSEN"
+     },
+     "see": "Eine Nachricht fordert, hunderte Vorratsdosen im Keller einzulagern.",
+     "time": "day",
+     "props": [
+      "cans"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du schleppst schwere Kisten in den Keller, während die Zeit knapp wird.",
+     "image": "A person carrying a heavy cardboard box down the basement stairs.",
+     "who": [
+      "du"
+     ],
+     "place": "basement",
+     "camera": "shake",
+     "sfx": "none",
+     "highlight": [
+      "schwere Kisten",
+      "schwitzt"
+     ],
+     "overlay": null,
+     "see": "Keuchend schleppst du schwere Konservenkisten über die steile Kellertreppe.",
+     "time": "day",
+     "props": [
+      "box",
+      "cans"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jede einzelne Anweisung wirft sofort eine neue, beunruhigende Frage auf.",
+     "image": "A person sitting at the kitchen table holding their head, looking overwhelmed.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Anweisung",
+      "Frage"
+     ],
+     "status": "TAGE: 1",
+     "overlay": {
+      "type": "chapter",
+      "value": "1",
+      "text": "TAG ÜBRIG"
+     },
+     "see": "Ein großes Fragezeichen verdeutlicht die bohrenden Rätselfragen in deinem Kopf.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "question",
+      "text": "WER STECKT DAHINTER?"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Plötzlich werden die Nachbarn draußen auf der Straße extrem misstrauisch.",
+     "image": "Several people standing outside on the street, whispering and pointing at a house.",
+     "who": [],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Nachbarn",
+      "misstrauisch"
+     ],
+     "overlay": null,
+     "see": "Draußen auf der Straße stehen Menschen zusammen und starren misstrauisch zu deinem Fenster hoch.",
+     "time": "day",
+     "props": [
+      "streetlamp"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "worried",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Im Fernsehen läuft eine seltsame Eilmeldung über mysteriöse Vorfälle.",
+     "image": "A television screen showing a breaking news banner in a dark living room.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Fernsehen",
+      "Eilmeldung"
+     ],
+     "overlay": {
+      "type": "news",
+      "kicker": "WARNUNG",
+      "text": "EILMELDUNG",
+      "sub": "SENDER DEAKTIVIERT"
+     },
+     "see": "Im Fernsehen flimmert eine unheimliche Eilmeldung über unerklärliche Geschehnisse.",
+     "time": "night",
+     "props": [
+      "tv"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "scary",
+     "graphic": {
+      "type": "news",
+      "kicker": "EILMELDUNG",
+      "text": "MYSTERIÖSE PHÄNOMENE",
+      "sub": "Uhren verhalten sich weltweit seltsam"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der letzte Tag bricht an und alle Uhren in der Wohnung stoppen.",
+     "image": "Multiple clocks on the wall all stopping at exactly twelve o clock.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "boom",
+     "highlight": [
+      "letzte Tag",
+      "Uhren stoppen"
+     ],
+     "overlay": {
+      "type": "pulse",
+      "value": "0",
+      "label": "ZEIT GESTOPPT"
+     },
+     "see": "Der Puls-Grafik-Effekt verdeutlicht den Moment, in dem alle Uhren gleichzeitig stehen bleiben.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "scary",
+     "graphic": {
+      "type": "pulse",
+      "value": "0",
+      "label": "ALLE UHREN STEHEN STILL"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Eine alte Wanduhr läuft plötzlich rückwärts, aber wer hat sie manipuliert?",
+     "image": "Close up of an antique wall clock with hands spinning backwards rapidly.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Wanduhr",
+      "rückwärts"
+     ],
+     "overlay": null,
+     "see": "Eine alte Wanduhr dreht ihre Zeiger plötzlich rasend schnell gegen den Uhrzeigersinn.",
+     "time": "night",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aus der kahlen Wand ertönt plötzlich deine eigene, fremde Stimme.",
+     "image": "A person pressing their ear against the livingroom wall with a terrified expression.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Wand",
+      "eigene Stimme"
+     ],
+     "overlay": {
+      "type": "voice",
+      "kicker": "AUDIO AUS DER WAND"
+     },
+     "see": "Du drückst dich erschrocken an die Wand, aus der eine verzerrte Stimme dringt.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "graphic",
+     "mood": "scary",
+     "graphic": {
+      "type": "voice",
+      "kicker": "STIMME AUS DER WAND",
+      "sub": "air"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Nachricht kam die ganze Zeit von dir selbst aus der Zukunft.",
+     "image": "A person staring wide eyed at the wall as the mysterious voice speaks.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Zukunft",
+      "von dir selbst"
+     ],
+     "overlay": null,
+     "see": "Die Enthüllung wird klar: Die Nachrichten stammten aus deiner eigenen Zukunft.",
+     "time": "night",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pupils",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "3:12 UHR",
+   "countdown": {
+    "label": "TAGE ÜBRIG",
+    "seconds": 604800
+   }
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Unbekannte Nachricht blockiert alle Uhren",
+  "created": 1797279553.2538824
  }
 }

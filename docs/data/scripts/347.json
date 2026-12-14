@@ -1,0 +1,511 @@
+{
+ "title": "Vier Dating App Momente und mein Smartphone als Buch",
+ "scenes": [
+  {
+   "text": "Vier extrem peinliche Dating-App-Momente der Generation Z.",
+   "see": "Du sitzt im Schlafzimmer und betrachtest dein Smartphone mit vier peinlichen Dating-Momenten.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Nummer eins ist der Klassiker, bei dem man die falsche Person anschreibt.",
+   "see": "Du schreibst versehentlich die falsche Person an und starrst geschockt auf das Display.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du tippst stundenlang und merkst zu spät, dass der Chat völlig falsch ist.",
+   "see": "Du tippst stundenlang in den falschen Chat und merkst es zu spät.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "FALSCHER CHAT"
+   }
+  },
+  {
+   "text": "Nummer zwei passiert, wenn die Autokorrektur aus harmlosen Wörtern absolute Katastrophen macht.",
+   "see": "Die Autokorrektur verwandelt ein harmloses Wort in eine Katastrophe.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "NUMMER ZWEI"
+   }
+  },
+  {
+   "text": "Du denkst, ein nettes Hallo sei sicher – Falsch, es wird zur Heiratsantrag Drohung.",
+   "see": "Ein nettes Hallo wird plötzlich zur Heiratsantrag-Drohung.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer drei ist das peinliche Versehen mit dem Screenshot aus dem fremden Profil.",
+   "see": "Du machst einen Screenshot von einem fremden Profil und versehentliches Teilen droht.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "mood": "calm",
+   "crowd": "walk",
+   "overlay": {
+    "type": "tag",
+    "text": "NUMMER DREI"
+   }
+  },
+  {
+   "text": "Du wolltest es nur der besten Freundin zeigen und schickst es direkt an das Date.",
+   "see": "Du wolltest das Bild nur der Freundin zeigen, schickst es aber direkt an das Date.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer vier ist der Moment, in dem die Sprachnachricht im unpassendsten Augenblick abspielt.",
+   "see": "Die Sprachnachricht spielt im unpassendsten Augenblick ab.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    },
+    {
+     "type": "lib_sprachnachricht"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "watch",
+   "overlay": {
+    "type": "tag",
+    "text": "NUMMER VIER"
+   }
+  },
+  {
+   "text": "Mitten in der stillsten Vorlesung dröhnte plötzlich der peinlichste Flirtversuch durch den ganzen Raum.",
+   "see": "Mitten in der stillsten Vorlesung dröhnt der Flirtversuch durch den ganzen Raum.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "card",
+    "text": "VOLLER FEHLER"
+   }
+  },
+  {
+   "text": "Aber mein eigenes Smartphone fand diese Sammlung offenbar so unfassbar gut und absolut unterhaltsam.",
+   "see": "Dein Smartphone findet diese Sammlung absolut unterhaltsam.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Es hat einfach alle meine peinlichen Nachrichten gesammelt und im Internet als Bestseller veröffentlicht.",
+   "see": "Es sammelt alle Nachrichten und veröffentlicht sie als Bestseller im Internet.",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "tag",
+    "text": "NEUES BUCH"
+   }
+  },
+  {
+   "text": "Heute Morgen lag das fertige Taschenbuch im Briefkasten und trug stolz meinen vollständigen Namen darauf.",
+   "see": "Heute Morgen liegt das fertige Taschenbuch im Briefkasten mit deinem Namen darauf.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "briefkasten"
+    },
+    {
+     "type": "buch"
+    }
+   ],
+   "shot": "event",
+   "mood": "calm"
+  },
+  {
+   "text": "Auf dem Cover prangte mein absolut bescheuertstes Autokorrektur Missgeschick in riesigen goldenen Buchstaben.",
+   "see": "Auf dem Cover prangt das bescheuertste Autokorrektur-Missgeschick in goldenen Buchstaben.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "buch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sad",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "buch",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "BESTSELLER"
+   }
+  },
+  {
+   "text": "Mein treuer Wecker meinte dazu nur trocken, dass ich wohl endlich literarischen Erfolg habe.",
+   "see": "Dein treuer Wecker meint trocken, dass du endlich literarischen Erfolg hast.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_wecker"
+    }
+   ],
+   "actors": [
+    {
+     "id": "wecker",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "Erfolg!",
+     "pos": "right"
+    },
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Sogar meine Waschmaschine hat sich im Gruppenchat sofort für das tolle Hörbuch bedankt.",
+   "see": "Sogar deine Waschmaschine bedankt sich im Gruppenchat für das tolle Hörbuch.",
+   "place": "bathroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "waschmaschine",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "heart",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "Toll!",
+     "pos": "right"
+    },
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Der Verlag plant angeblich schon eine weltweite Trilogie über meine absoluten Fehlschläge beim Daten.",
+   "see": "Der Verlag plant angeblich schon eine weltweite Trilogie über deine Date-Fehlschläge.",
+   "place": "worldmap",
+   "time": "day",
+   "actors": [
+    {
+     "id": "waschmaschine",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Die Verkaufszahlen explodieren gerade in Rekordzeit und schlagen sogar alle bekannten Romane im Handel.",
+   "see": "Die Verkaufszahlen explodieren in Rekordzeit und schlagen alle bekannten Romane.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "happy",
+   "graphic": {
+    "type": "chart",
+    "kicker": "VERKÄUFE",
+    "dark": false
+   }
+  },
+  {
+   "text": "Mein Smartphone tippt im Hintergrund schon fleißig am zweiten Teil über schlechte Pick up Lines.",
+   "see": "Dein Smartphone tippt im Hintergrund fleißig am zweiten Teil über schlechte Pick-up Lines.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "TEIL ZWEI"
+   }
+  },
+  {
+   "text": "Wer braucht schon eine glückliche Beziehung, wenn man stattdessen viraler Literatur Bestsellerautor ist.",
+   "see": "Wer braucht schon eine glückliche Beziehung, wenn man stattdessen viraler Literatur-Bestsellerautor ist.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "buch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "heart",
+     "kind": "",
+     "hold": "buch",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "happy"
+  }
+ ]
+}

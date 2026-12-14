@@ -14212,5 +14212,50 @@
   "yt_thumb_at": 1797269678.8316195,
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
+ },
+ {
+  "id": 347,
+  "category": "comedy",
+  "topic": "Vier peinliche Dating-App-Momente, die jeder aus der Generation Z kennt – und warum mein eigenes Smartphone am Ende meine peinlichsten Nachrichten als Buch veröffentlicht hat",
+  "status": "rendered",
+  "created": 1797278895.5296104,
+  "title": "Vier Dating App Momente und mein Smartphone als Buch",
+  "description": "Erlebe vier peinliche Dating App Momente.\nMein eigenes Smartphone hat meine Nachrichten als Buch veröffentlicht.\nLiest du deine Chats vorher noch einmal durch?",
+  "hashtags": [
+   "#shorts",
+   "#dating",
+   "#comedy",
+   "#beziehungen",
+   "#smartphone",
+   "#lustig",
+   "#foryou",
+   "#viral"
+  ],
+  "tags": [
+   "dating app",
+   "smartphone",
+   "peinlich",
+   "chat",
+   "beziehung",
+   "comedy",
+   "generation z",
+   "lustige geschichten"
+  ],
+  "thumb_text": "MEIN HANDY SCHREIBT EIN BUCH",
+  "missing": [
+   "screenshot"
+  ],
+  "cover_ms": 91799,
+  "yt_duration": 51.0,
+  "duration": 91.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch screenshot. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]
