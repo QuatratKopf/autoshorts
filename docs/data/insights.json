@@ -1,5 +1,5 @@
 {
- "updated": 1797256946.0902617,
+ "updated": 1797258736.2510023,
  "enough": true,
  "counted": 92,
  "total": 92,
@@ -142,9 +142,9 @@
   "nummer",
   "countdown",
   "spiegel",
+  "bekanntes",
   "lied",
-  "erkennst",
-  "bekanntes"
+  "erkennst"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3649,
+   "views": 3650,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5174
+   "score": 5175
   },
   {
    "id": 168,
@@ -181,11 +181,11 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1840,
+   "views": 1839,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3745
+   "score": 3744
   },
   {
    "id": 46,
