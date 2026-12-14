@@ -1,5 +1,5 @@
 {
- "updated": 1797233289.5535042,
+ "updated": 1797235146.7115712,
  "enough": true,
  "counted": 91,
  "total": 92,
@@ -75,7 +75,7 @@
    "avg_views": 1417,
    "avg_likes": 35.0,
    "like_rate": 2.47,
-   "avg_score": 1968
+   "avg_score": 1969
   },
   {
    "slug": "storys",
@@ -139,12 +139,12 @@
  "words_bad": [
   "remix",
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
-  "lied",
+  "glas",
   "erkennst",
-  "bekanntes"
+  "lied"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3645,
+   "views": 3646,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5170
+   "score": 5171
   },
   {
    "id": 168,
