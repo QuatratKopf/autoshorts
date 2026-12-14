@@ -1,5 +1,5 @@
 {
- "updated": 1797217023.4749506,
+ "updated": 1797218825.3417602,
  "enough": true,
  "counted": 91,
  "total": 92,
@@ -72,7 +72,7 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 9,
-   "avg_views": 1416,
+   "avg_views": 1417,
    "avg_likes": 35.0,
    "like_rate": 2.47,
    "avg_score": 1968
@@ -90,7 +90,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1340,
+   "avg_views": 1339,
    "avg_likes": 36.8,
    "like_rate": 2.75,
    "avg_score": 1912
@@ -142,8 +142,8 @@
   "nummer",
   "countdown",
   "spiegel",
+  "glas",
   "erkennst",
-  "bekanntes",
   "lied"
  ],
  "top": [
