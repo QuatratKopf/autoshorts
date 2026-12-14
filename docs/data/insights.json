@@ -1,5 +1,5 @@
 {
- "updated": 1797290467.6123576,
+ "updated": 1797292285.0240242,
  "enough": true,
  "counted": 92,
  "total": 93,
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 9,
-   "avg_views": 1423,
+   "avg_views": 1424,
    "avg_likes": 35.1,
    "like_rate": 2.47,
-   "avg_score": 1976
+   "avg_score": 1977
   },
   {
    "slug": "storys",
@@ -138,13 +138,13 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
   "jeden",
-  "scheibe"
+  "eines"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3655,
+   "views": 3656,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5180
+   "score": 5181
   },
   {
    "id": 168,
