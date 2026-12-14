@@ -1,0 +1,410 @@
+{
+ "title": "Du bist nicht faul, du bist unerfüllt.",
+ "scenes": [
+  {
+   "text": "Du bist nicht faul, du bist einfach nur unerfüllt.",
+   "see": "Du sitzt traurig im dunklen Schlafzimmer.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "sad",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 475
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Jeden Tag dasselbe Spiel. Du wachst auf und funktionierst nur noch.",
+   "see": "Du wachst morgens erschöpft im Bett auf.",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "pant",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du scrollst bis drei Uhr nachts durch fremde Leben.",
+   "see": "Du scrollst nachts im Bett durch dein Handy.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Weil dein eigenes sich gerade verdammt leer anfühlt.",
+   "see": "Du blickst leer aus dem Fenster im Wohnzimmer.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "sad",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Du wartest auf den perfekten Moment für den ersten Schritt.",
+   "see": "Du stehst zögernd im Flur vor der Haustür.",
+   "place": "hallway",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Aber der Moment kommt nicht. Er wartet nämlich auf dich.",
+   "see": "Du blickst entschlossen nach draußen in die Stadt.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Genug Ausreden. Nicht nächste Woche. Nicht morgen. Jetzt.",
+   "see": "Du nimmst entschlossen deine Tasche in die Hand.",
+   "place": "hallway",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "bag",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Dein Kopf schreit nach Abenteuer, aber dein Körper sitzt fest.",
+   "see": "Dein Kopf schmerzt vor Ideen, während du am Schreibtisch sitzt.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Schluss mit dem ewigen Aufschieben von deinen echten Träumen.",
+   "see": "Du schiebst alte Notizen vom Tisch.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du denkst, Angst ist dein Feind. Falsch, das größere Risiko ist Stillstand.",
+   "see": "Du schaust ängstlich auf den leeren Stuhl.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "chair"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Jeder große Erfolg beginnt mit einem winzigen, unperfekten Anfang.",
+   "see": "Du machst einen kleinen, unsicheren Schritt nach vorn.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Vergleich dein Kapitel eins nicht mit dem Finale von anderen.",
+   "see": "Du schaust gedankenvoll in den Park.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du musst nicht alles wissen. Du musst nur anfangen.",
+   "see": "Du drückst auf den Start-Knopf am Computer.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Ersetze das endlose Scrollen durch echte Taten.",
+   "see": "Du legst das Handy weg und nimmst ein Buch.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "sofa"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Dein Potenzial wartet darauf, endlich von dir geweckt zu werden.",
+   "see": "Du ballst die Hände voller Energie.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Nimm dir den Raum, den du verdienst in dieser Welt.",
+   "see": "Du breitest auf dem Balkon die Arme aus.",
+   "place": "balcony",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Schreib deine eigene Geschichte, statt nur die von anderen zu lesen.",
+   "see": "Du schreibst eifrig in dein Notizbuch.",
+   "place": "desk",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Speicher dir das für die harten Tage.",
+   "see": "Du lächelst zufrieden in die Kamera.",
+   "place": "desk",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 750
+    }
+   ],
+   "shot": "close",
+   "mood": "happy"
+  }
+ ]
+}

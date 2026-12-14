@@ -1,735 +1,4 @@
 {
- "2026-12-13 18:00": {
-  "category": "fakten",
-  "topic": "Warum manche Soldaten im Ernstfall Platzpatronen erhalten",
-  "trend": null,
-  "script": {
-   "title": "Warum manche Soldaten im Ernstfall Platzpatronen bekommen",
-   "description": "Schießen manche Soldaten extra mit Platzpatronen?\nDer wahre Grund liegt tief in der menschlichen Psyche verborgen.\nWürdest du im Ernstfall abdrücken?",
-   "hashtags": [
-    "#shorts",
-    "#fakten",
-    "#geschichte",
-    "#wissen",
-    "#psychologie",
-    "#bundeswehr",
-    "#viral"
-   ],
-   "tags": [
-    "platzpatronen",
-    "soldaten fakten",
-    "psychologie",
-    "warum platzpatronen",
-    "militär geschichte",
-    "hemmung schießen",
-    "geschichtsfakten"
-   ],
-   "thumbnail": {
-    "place": "camp",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "pistole"
-    ],
-    "weather": "",
-    "image": "Close-up of a young soldier in uniform holding a rifle, looking extremely shocked and hesitant, military shooting range background",
-    "text": "SCHÜSSE OHNE KUGELN?"
-   },
-   "wishes": [
-    "patrone"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "grün",
-     "hat": "helmet",
-     "hair": "",
-     "gender": "m",
-     "hair_color": "braun",
-     "skin": "hell"
-    },
-    "soldat2": {
-     "shirt": "grün",
-     "hat": "helmet",
-     "hair": "",
-     "gender": "m",
-     "hair_color": "schwarz",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Ein Soldat schaut überrascht auf ein Magazin voller Platzpatronen im Militärlager.",
-     "text": "Warum manche Soldaten im Ernstfall nur Platzpatronen erhalten.",
-     "image": "Young soldier in military helmet aiming a rifle, looking extremely anxious and nervous",
-     "who": [
-      "du"
-     ],
-     "place": "camp",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Platzpatronen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "PLATZPATRONEN?"
-     },
-     "time": "day",
-     "props": [
-      "magazin",
-      "pistole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik eines fragezeichnestarken psychologischen Konzepts.",
-     "text": "Das ist kein Fehler, sondern eine eiskalte psychologische Taktik.",
-     "image": "Graphic overlay of a military secret file icon",
-     "who": [],
-     "place": "camp",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Taktik"
-     ],
-     "shot": "graphic",
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "mood": "tense",
-     "graphic": {
-      "type": "question",
-      "text": "PSYCHOLOGIE?"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Forscher betrachtet Akten und Dokumente nach dem Weltkrieg.",
-     "text": "Nach dem Zweiten Weltkrieg deckten Forscher eine verstörende Tatsache auf.",
-     "image": "Historical newspaper headline coming into view",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Zweiten Weltkrieg"
-     ],
-     "shot": "wide",
-     "graphic": {
-      "type": "news",
-      "kicker": "HISTORIE 1947",
-      "text": "NUR WENIGE SCHIESSEN",
-      "sub": "Militärstudie enthüllt Hemmungen"
-     },
-     "overlay": null,
-     "time": "day",
-     "props": [
-      "table",
-      "lehrbuch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Statistik-Grafik zeigt 85 Prozent der Soldaten an.",
-     "text": "Bis zu fünfundachtzig Prozent aller Soldaten schossen gar nicht auf den Feind.",
-     "image": "High counter showing eighty-five percent",
-     "who": [],
-     "place": "camp",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "fünfundachtzig Prozent"
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "2. WELTKRIEG",
-      "value": "85%",
-      "label": "SCHOSSEN NICHT"
-     },
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein zitternder Soldat hält seine Waffe schräg nach oben in den Himmel.",
-     "text": "Sie zielten extra drüber oder schüttelten nur nervös ihre Waffen.",
-     "image": "Soldier intentionally aiming high up into the empty sky",
-     "who": [
-      "du"
-     ],
-     "place": "ruins",
-     "camera": "pan_up",
-     "sfx": "none",
-     "highlight": [
-      "drüber"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "ABSICHT",
-      "color": "orange"
-     },
-     "time": "day",
-     "weather": "smoke",
-     "props": [
-      "pistole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Nahaufnahme eines Gehirns als Figur, das schockiert den Kopf schüttelt.",
-     "text": "Warum blockiert der menschliche Verstand das gezielte Töten so stark?",
-     "image": "Brain symbol showing high stress and blockages",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "blockiert"
-     ],
-     "shot": "close",
-     "overlay": {
-      "type": "card",
-      "text": "PSYCHOLOGISCHE SPERRE"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "gehirn",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Zwei Strategen am Taktiktisch im Kontrollraum hecken einen Plan aus.",
-     "text": "Also erfanden die Strategen eine geniale psychologische Finte.",
-     "image": "Close-up of a shiny brass cartridge shell on a dark metallic surface",
-     "who": [],
-     "place": "controlroom",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Finte"
-     ],
-     "shot": "wide",
-     "props": [
-      "table"
-     ],
-     "overlay": null,
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "soldat2",
-       "action": "think",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Kiste voller Munition steht im Fokus.",
-     "text": "Du denkst vielleicht, man wollte einfach nur teure Munition sparen.",
-     "image": "Main character looking thoughtful, holding money notes",
-     "who": [
-      "du"
-     ],
-     "place": "camp",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Munition sparen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "FALSCHE VERMUTUNG"
-     },
-     "time": "day",
-     "props": [
-      "crate",
-      "money"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Soldat greift sich nachdenklich an die Brust.",
-     "text": "Falsch, es geht um reine Psychologie und das eigene Gewissen.",
-     "image": "Main character shaking head aggressively",
-     "who": [
-      "du"
-     ],
-     "place": "camp",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Falsch"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "FALSCH!",
-      "color": "red"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "pant",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Drei Soldaten stehen nebeneinander in einer Reihe.",
-     "text": "Einem Exekutionskommando gibt man gemischte Patronen völlig anonym.",
-     "image": "Two soldiers standing side by side receiving ammunition boxes",
-     "who": [
-      "du",
-      "soldat2"
-     ],
-     "place": "camp",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "anonym"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "ANONYMITÄT",
-      "text": "Niemand weiß, wer scharf lädt."
-     },
-     "time": "day",
-     "props": [
-      "pistole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "soldat2",
-       "action": "freeze",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Große Patrone als Einzelansicht im Vordergrund.",
-     "text": "Niemand weiß im Voraus, wer eine Platzpatrone geladen hat.",
-     "image": "Soldier looking closely at rifle magazine in confusion",
-     "who": [
-      "du"
-     ],
-     "place": "camp",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Niemand weiß"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [
-      "magazin"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Soldat drückt ohne Zögern entschlossen auf den Abzug.",
-     "text": "Dadurch drückt jeder Soldat ohne zu zögern den Abzug durch.",
-     "image": "Two soldiers standing shoulder to shoulder pulling the triggers",
-     "who": [
-      "du",
-      "soldat2"
-     ],
-     "place": "camp",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Abzug durch"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "KEIN ZÖGERN"
-     },
-     "time": "day",
-     "props": [
-      "pistole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein harmloser kleiner Knall mit Qualmwolke tritt aus der Waffe aus.",
-     "text": "Denn jeder redet sich ein, dass sein Schuss nur ein harmloser Knall war.",
-     "image": "Muzzle flash effect, high action tension scene",
-     "who": [
-      "du"
-     ],
-     "place": "camp",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "harmloser Knall"
-     ],
-     "mood": "calm",
-     "overlay": null,
-     "time": "day",
-     "props": [
-      "pistole",
-      "smoke"
-     ],
-     "actors": [],
-     "shot": "event",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Soldat atmet erleichtert aus und beruhigt sich.",
-     "text": "Das Gewissen bleibt sauber und die eigene Schuld schrumpft extrem.",
-     "image": "Soldier placing hand over heart, breathing out in relief",
-     "who": [
-      "du"
-     ],
-     "place": "camp",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Gewissen bleibt sauber"
-     ],
-     "overlay": {
-      "type": "bar",
-      "label": "SCHULDGEFÜHL",
-      "value": 10
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafische Frage zur Funktionsweise heutiger Waffen.",
-     "text": "Bleibt die Frage, ob heutige Waffen immer noch so funktionieren.",
-     "image": "Large floating question mark in dark shooting room",
-     "who": [],
-     "place": "camp",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "heutige Waffen"
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "question",
-      "text": "HEUTE NOCH SO?"
-     },
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Soldat absolviert ein hochmodernes Zieltraining auf der Farm.",
-     "text": "Modernes Training baut diese psychologische Hemmung heute fast komplett ab.",
-     "image": "Modern high tech target practice screen in background",
-     "who": [
-      "du"
-     ],
-     "place": "farm",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Lade-Hemmung"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "MODERNES TRAINING"
-     },
-     "time": "day",
-     "props": [
-      "pistole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "angry",
-       "emote": "",
-       "pos": "left",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Symbolische Darstellung: Ein Herz schwebt geschützt vor Kälte.",
-     "text": "Der Trick schützt also nicht die Waffe, sondern die Seele.",
-     "image": "Soldier standing silently, thoughtful expression",
-     "who": [
-      "du"
-     ],
-     "place": "camp",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Seele"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "SCHUTZ FÜR DIE SEELE"
-     },
-     "time": "day",
-     "props": [
-      "herz"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "love",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Soldat schaut ungläubig auf eine Knallpatrone in seinen Händen.",
-     "text": "Trotzdem kann es dir passieren, dass du im Notfall nur Knaller hast.",
-     "image": "Soldier holding plastic dummy ammunition with confused smile",
-     "who": [
-      "du"
-     ],
-     "place": "camp",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Notfall"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [
-      "magazin"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Soldat steht ratlos mit erhobener Waffe im Feld.",
-     "text": "Und genau deshalb stehst du plötzlich da mit deiner Waffe.",
-     "image": "Soldier looking startled right into the camera",
-     "who": [
-      "du"
-     ],
-     "place": "fields",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "deiner Waffe"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [
-      "pistole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "worried",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "patrone",
-   "gewehr",
-   "aktenstapel"
-  ],
-  "title": "Warum manche Soldaten im Ernstfall Platzpatronen bekommen",
-  "created": 1797164529.6802654
- },
  "2026-12-13 21:00": {
   "category": "vergleich",
   "topic": "Smart-Repair-Werkstatt gegen Autowaschanlage: Wer verdient wirklich mehr?",
@@ -2850,5 +2119,809 @@
   "needs": [],
   "title": "Du bist nicht faul. Du bist nur unerfüllt.",
   "created": 1797251416.662487
+ },
+ "2026-12-14 21:00": {
+  "category": "comedy",
+  "topic": "Vier peinliche Dating-App-Momente, die jeder aus der Generation Z kennt – und warum mein eigenes Smartphone am Ende meine peinlichsten Nachrichten als Buch veröffentlicht hat",
+  "trend": null,
+  "script": {
+   "title": "Vier Dating App Momente und mein Smartphone als Buch",
+   "description": "Erlebe vier peinliche Dating App Momente.\nMein eigenes Smartphone hat meine Nachrichten als Buch veröffentlicht.\nLiest du deine Chats vorher noch einmal durch?",
+   "hashtags": [
+    "#shorts",
+    "#dating",
+    "#comedy",
+    "#beziehungen",
+    "#smartphone",
+    "#lustig",
+    "#foryou",
+    "#viral"
+   ],
+   "tags": [
+    "dating app",
+    "smartphone",
+    "peinlich",
+    "chat",
+    "beziehung",
+    "comedy",
+    "generation z",
+    "lustige geschichten"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "phone"
+    ],
+    "weather": "",
+    "image": "Close-up of a smartphone with angry face expression, glowing red screen, holding a book, neutral background",
+    "text": "MEIN HANDY SCHREIBT EIN BUCH"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "schwarz",
+     "gender": "w",
+     "skin": "hell"
+    },
+    "smartphone": {
+     "kind": "robot",
+     "shirt": "grau"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Vier extrem peinliche Dating-App-Momente der Generation Z.",
+     "image": "A person swiping frantically on a glowing smartphone in a dark room.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Dating App"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NUMMER EINS"
+     },
+     "see": "Du sitzt im Schlafzimmer und betrachtest dein Smartphone mit vier peinlichen Dating-Momenten.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer eins ist der Klassiker, bei dem man die falsche Person anschreibt.",
+     "image": "A person holding their head in shock while looking at a phone screen.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "falsche Person"
+     ],
+     "overlay": null,
+     "see": "Du schreibst versehentlich die falsche Person an und starrst geschockt auf das Display.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du tippst stundenlang und merkst zu spät, dass der Chat völlig falsch ist.",
+     "image": "Fingers typing furiously on a smartphone keyboard with error signs.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "stundenlang"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "FALSCHER CHAT"
+     },
+     "see": "Du tippst stundenlang in den falschen Chat und merkst es zu spät.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer zwei passiert, wenn die Autokorrektur aus harmlosen Wörtern absolute Katastrophen macht.",
+     "image": "A smartphone floating in the air with angry eyes and tiny warning signs.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_left",
+     "sfx": "ding",
+     "highlight": [
+      "Autokorrektur"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NUMMER ZWEI"
+     },
+     "see": "Die Autokorrektur verwandelt ein harmloses Wort in eine Katastrophe.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, ein nettes Hallo sei sicher – Falsch, es wird zur Heiratsantrag Drohung.",
+     "image": "A person staring in absolute disbelief at the glowing phone display.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Heiratsantrag"
+     ],
+     "overlay": null,
+     "see": "Ein nettes Hallo wird plötzlich zur Heiratsantrag-Drohung.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer drei ist das peinliche Versehen mit dem Screenshot aus dem fremden Profil.",
+     "image": "A glowing phone screen showing a red screenshot notification icon.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "Screenshot"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NUMMER DREI"
+     },
+     "see": "Du machst einen Screenshot von einem fremden Profil und versehentliches Teilen droht.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "worried",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du wolltest es nur der besten Freundin zeigen und schickst es direkt an das Date.",
+     "image": "A person dropping the phone on the floor in absolute panic.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "direkt an das Date"
+     ],
+     "overlay": null,
+     "see": "Du wolltest das Bild nur der Freundin zeigen, schickst es aber direkt an das Date.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer vier ist der Moment, in dem die Sprachnachricht im unpassendsten Augenblick abspielt.",
+     "image": "A smartphone playing audio waves loudly while sitting on a quiet table.",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "pan_right",
+     "sfx": "tick",
+     "highlight": [
+      "Sprachnachricht"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NUMMER VIER"
+     },
+     "see": "Die Sprachnachricht spielt im unpassendsten Augenblick ab.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mitten in der stillsten Vorlesung dröhnte plötzlich der peinlichste Flirtversuch durch den ganzen Raum.",
+     "image": "A person covering their red face with both hands in a classroom.",
+     "who": [
+      "du"
+     ],
+     "place": "classroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Vorlesung"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "VOLLER FEHLER"
+     },
+     "see": "Mitten in der stillsten Vorlesung dröhnt der Flirtversuch durch den ganzen Raum.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "worried",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber mein eigenes Smartphone fand diese Sammlung offenbar so unfassbar gut und absolut unterhaltsam.",
+     "image": "A smartphone standing on legs with a tiny top hat and a proud grin.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "unfassbar gut"
+     ],
+     "overlay": null,
+     "see": "Dein Smartphone findet diese Sammlung absolut unterhaltsam.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es hat einfach alle meine peinlichen Nachrichten gesammelt und im Internet als Bestseller veröffentlicht.",
+     "image": "A thick printed book with a glowing smartphone icon on the cover page.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "Bestseller"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NEUES BUCH"
+     },
+     "see": "Es sammelt alle Nachrichten und veröffentlicht sie als Bestseller im Internet.",
+     "time": "day",
+     "props": [
+      "phone",
+      "buch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Heute Morgen lag das fertige Taschenbuch im Briefkasten und trug stolz meinen vollständigen Namen darauf.",
+     "image": "A printed book lying on the floor with a big red question mark above it.",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Taschenbuch"
+     ],
+     "overlay": null,
+     "see": "Heute Morgen liegt das fertige Taschenbuch im Briefkasten mit deinem Namen darauf.",
+     "time": "day",
+     "props": [
+      "briefkasten",
+      "buch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Auf dem Cover prangte mein absolut bescheuertstes Autokorrektur Missgeschick in riesigen goldenen Buchstaben.",
+     "image": "A person staring at a shiny golden book cover with wide open eyes.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "goldenen Buchstaben"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "BESTSELLER"
+     },
+     "see": "Auf dem Cover prangt das bescheuertste Autokorrektur-Missgeschick in goldenen Buchstaben.",
+     "time": "day",
+     "props": [
+      "buch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sad",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "buch"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mein treuer Wecker meinte dazu nur trocken, dass ich wohl endlich literarischen Erfolg habe.",
+     "image": "An alarm clock with small arms crossed, standing next to the printed book.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "pan_left",
+     "sfx": "tick",
+     "highlight": [
+      "literarischen Erfolg"
+     ],
+     "overlay": null,
+     "see": "Dein treuer Wecker meint trocken, dass du endlich literarischen Erfolg hast.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "wecker",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": true,
+       "say": "Erfolg!"
+      },
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "left",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sogar meine Waschmaschine hat sich im Gruppenchat sofort für das tolle Hörbuch bedankt.",
+     "image": "A washing machine shaking with rhythmic bubbles and a tiny speaker icon floating.",
+     "who": [
+      "du"
+     ],
+     "place": "bathroom",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Hörbuch"
+     ],
+     "overlay": null,
+     "see": "Sogar deine Waschmaschine bedankt sich im Gruppenchat für das tolle Hörbuch.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "waschmaschine",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "right",
+       "speaks": true,
+       "say": "Toll!"
+      },
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "left",
+       "speaks": false,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Verlag plant angeblich schon eine weltweite Trilogie über meine absoluten Fehlschläge beim Daten.",
+     "image": "A stack of multiple identical books growing bigger on the desk automatically.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "weltweite Trilogie"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "BÜCHER",
+      "value": 3,
+      "unit": "MILLIONEN"
+     },
+     "see": "Der Verlag plant angeblich schon eine weltweite Trilogie über deine Date-Fehlschläge.",
+     "time": "day",
+     "props": [
+      "buch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "buch"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Verkaufszahlen explodieren gerade in Rekordzeit und schlagen sogar alle bekannten Romane im Handel.",
+     "image": "A financial chart shooting straight up towards the ceiling with glowing green lines.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Verkaufszahlen"
+     ],
+     "overlay": null,
+     "see": "Die Verkaufszahlen explodieren in Rekordzeit und schlagen alle bekannten Romane.",
+     "time": "day",
+     "props": [
+      "buch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mein Smartphone tippt im Hintergrund schon fleißig am zweiten Teil über schlechte Pick up Lines.",
+     "image": "A smartphone typing furiously on its own screen with tiny animated fingers.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zweiten Teil"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "TEIL ZWEI"
+     },
+     "see": "Dein Smartphone tippt im Hintergrund fleißig am zweiten Teil über schlechte Pick-up Lines.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wer braucht schon eine glückliche Beziehung, wenn man stattdessen viraler Literatur Bestsellerautor ist.",
+     "image": "A person proudly holding the printed book while standing in confetti.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Bestsellerautor"
+     ],
+     "overlay": null,
+     "see": "Wer braucht schon eine glückliche Beziehung, wenn man stattdessen viraler Literatur-Bestsellerautor ist.",
+     "time": "day",
+     "props": [
+      "buch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "center",
+       "speaks": true,
+       "hold": "buch"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "screenshot",
+   "sprachnachricht"
+  ],
+  "title": "Vier Dating App Momente und mein Smartphone als Buch",
+  "created": 1797268578.5683036
  }
 }

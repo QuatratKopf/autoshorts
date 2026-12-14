@@ -14161,5 +14161,52 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch klavier. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 346,
+  "category": "motivation",
+  "topic": "Du bist nicht müde, du bist nur unerfüllt",
+  "status": "published",
+  "created": 1797267870.8094964,
+  "title": "Du bist nicht faul, du bist unerfüllt.",
+  "description": "Du bist nicht faul.\nWarum du abends nur noch am Handy hängst und wie du das änderst.\nScrollen oder endlich loslegen?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#mindset",
+   "#genz",
+   "#foryou",
+   "#viral",
+   "#ziele"
+  ],
+  "tags": [
+   "motivation",
+   "unerfüllt",
+   "prokrastination",
+   "handysucht",
+   "fokus",
+   "mindset",
+   "leben verändern",
+   "produktivität"
+  ],
+  "thumb_text": "DU BIST NICHT FAUL",
+  "missing": null,
+  "cover_ms": 66431,
+  "yt_duration": 56.0,
+  "duration": 66.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b2023780a8601a2f47a0517",
+  "yt_status": "Zernio: published",
+  "yt_id": "Iet-n6VHcO4",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b2023780a8601a2f47a0517",
+  "error": null
  }
 ]
