@@ -1,5 +1,5 @@
 {
- "updated": 1797265994.9132211,
+ "updated": 1797267681.0063097,
  "enough": true,
  "counted": 92,
  "total": 92,
@@ -12,7 +12,7 @@
    "avg_views": 1613,
    "avg_likes": 80.6,
    "like_rate": 5.0,
-   "avg_score": 2848
+   "avg_score": 2847
   },
   {
    "slug": "comedy",
@@ -54,7 +54,7 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 19,
-   "avg_views": 1645,
+   "avg_views": 1646,
    "avg_likes": 42.6,
    "like_rate": 2.59,
    "avg_score": 2298
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 9,
-   "avg_views": 1419,
-   "avg_likes": 35.0,
+   "avg_views": 1420,
+   "avg_likes": 35.1,
    "like_rate": 2.47,
-   "avg_score": 1970
+   "avg_score": 1973
   },
   {
    "slug": "storys",
@@ -139,33 +139,33 @@
  "words_bad": [
   "remix",
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
-  "erkennst",
   "lied",
-  "glas"
+  "glas",
+  "bekanntes"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2757,
+   "views": 2755,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6907
+   "score": 6905
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3651,
+   "views": 3654,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5176
+   "score": 5179
   },
   {
    "id": 168,
