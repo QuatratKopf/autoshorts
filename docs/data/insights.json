@@ -1,5 +1,5 @@
 {
- "updated": 1797253332.9810863,
+ "updated": 1797255146.0725276,
  "enough": true,
  "counted": 92,
  "total": 92,
@@ -72,7 +72,7 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 9,
-   "avg_views": 1418,
+   "avg_views": 1419,
    "avg_likes": 35.0,
    "like_rate": 2.47,
    "avg_score": 1970
@@ -139,12 +139,12 @@
  "words_bad": [
   "remix",
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
-  "lied",
   "glas",
-  "erkennst"
+  "erkennst",
+  "bekanntes"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3648,
+   "views": 3649,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5173
+   "score": 5174
   },
   {
    "id": 168,
@@ -181,11 +181,11 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1839,
+   "views": 1840,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3744
+   "score": 3745
   },
   {
    "id": 46,
