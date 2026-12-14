@@ -1,5 +1,5 @@
 {
- "updated": 1797211628.483887,
+ "updated": 1797213425.613347,
  "enough": true,
  "counted": 91,
  "total": 92,
@@ -36,7 +36,7 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1762,
+   "avg_views": 1763,
    "avg_likes": 47.6,
    "like_rate": 2.7,
    "avg_score": 2507
@@ -90,7 +90,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1339,
+   "avg_views": 1340,
    "avg_likes": 36.8,
    "like_rate": 2.75,
    "avg_score": 1912
@@ -142,9 +142,9 @@
   "nummer",
   "countdown",
   "spiegel",
-  "lied",
+  "bekanntes",
   "glas",
-  "bekanntes"
+  "erkennst"
  ],
  "top": [
   {
