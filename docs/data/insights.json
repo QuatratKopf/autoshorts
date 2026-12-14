@@ -1,8 +1,8 @@
 {
- "updated": 1797267681.0063097,
+ "updated": 1797269681.8894641,
  "enough": true,
  "counted": 92,
- "total": 92,
+ "total": 93,
  "needed": 6,
  "categories": [
   {
@@ -12,7 +12,7 @@
    "avg_views": 1613,
    "avg_likes": 80.6,
    "like_rate": 5.0,
-   "avg_score": 2847
+   "avg_score": 2848
   },
   {
    "slug": "comedy",
@@ -54,8 +54,8 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 19,
-   "avg_views": 1646,
-   "avg_likes": 42.6,
+   "avg_views": 1645,
+   "avg_likes": 42.7,
    "like_rate": 2.59,
    "avg_score": 2298
   },
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 9,
-   "avg_views": 1420,
+   "avg_views": 1421,
    "avg_likes": 35.1,
    "like_rate": 2.47,
-   "avg_score": 1973
+   "avg_score": 1974
   },
   {
    "slug": "storys",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1613 Aufrufe, 5.0 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1067 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2273 zu 1568 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2274 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -139,12 +139,12 @@
  "words_bad": [
   "remix",
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
+  "erkennst",
   "lied",
-  "glas",
-  "bekanntes"
+  "glas"
  ],
  "top": [
   {
@@ -181,11 +181,11 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1839,
+   "views": 1841,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3744
+   "score": 3746
   },
   {
    "id": 46,
