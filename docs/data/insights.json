@@ -1,5 +1,5 @@
 {
- "updated": 1797275113.9765923,
+ "updated": 1797276915.5773973,
  "enough": true,
  "counted": 92,
  "total": 93,
@@ -21,7 +21,7 @@
    "avg_views": 1964,
    "avg_likes": 45.7,
    "like_rate": 2.33,
-   "avg_score": 2669
+   "avg_score": 2668
   },
   {
    "slug": "liebe",
@@ -137,14 +137,14 @@
   "gänsehaut"
  ],
  "words_bad": [
-  "remix",
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
-  "bekanntes",
-  "erkennst",
-  "lied"
+  "remix",
+  "schickt",
+  "jeden",
+  "eines"
  ],
  "top": [
   {
