@@ -1,5 +1,5 @@
 {
- "updated": 1797271515.458805,
+ "updated": 1797273312.8476834,
  "enough": true,
  "counted": 92,
  "total": 93,
@@ -21,7 +21,7 @@
    "avg_views": 1964,
    "avg_likes": 45.7,
    "like_rate": 2.33,
-   "avg_score": 2668
+   "avg_score": 2669
   },
   {
    "slug": "liebe",
@@ -139,12 +139,12 @@
  "words_bad": [
   "remix",
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
-  "glas",
   "bekanntes",
-  "lied"
+  "lied",
+  "glas"
  ],
  "top": [
   {
