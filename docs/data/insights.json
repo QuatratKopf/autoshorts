@@ -1,5 +1,5 @@
 {
- "updated": 1797281470.8239405,
+ "updated": 1797283282.714614,
  "enough": true,
  "counted": 92,
  "total": 93,
@@ -18,10 +18,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
-   "avg_views": 1965,
+   "avg_views": 1964,
    "avg_likes": 45.7,
    "like_rate": 2.33,
-   "avg_score": 2669
+   "avg_score": 2668
   },
   {
    "slug": "liebe",
@@ -36,7 +36,7 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1764,
+   "avg_views": 1763,
    "avg_likes": 47.6,
    "like_rate": 2.7,
    "avg_score": 2508
@@ -57,7 +57,7 @@
    "avg_views": 1646,
    "avg_likes": 42.7,
    "like_rate": 2.59,
-   "avg_score": 2299
+   "avg_score": 2298
   },
   {
    "slug": "vergleich",
@@ -66,13 +66,13 @@
    "avg_views": 1587,
    "avg_likes": 32.0,
    "like_rate": 2.02,
-   "avg_score": 2075
+   "avg_score": 2074
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 9,
-   "avg_views": 1423,
+   "avg_views": 1422,
    "avg_likes": 35.1,
    "like_rate": 2.47,
    "avg_score": 1976
@@ -138,13 +138,13 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
   "jeden",
-  "scheibe"
+  "eines"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3655,
+   "views": 3654,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5180
+   "score": 5179
   },
   {
    "id": 168,
