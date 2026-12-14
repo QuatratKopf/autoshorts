@@ -1,633 +1,4 @@
 {
- "2026-12-13 13:00": {
-  "category": "whatif",
-  "topic": "Was wäre, wenn alle Gesetze für 24 Stunden aufgehoben wären?",
-  "trend": null,
-  "script": {
-   "title": "Was wäre, wenn alle Gesetze für 24 Stunden weg wären?",
-   "description": "Wir spielen dieses verrückte Szenario Schritt für Schritt durch.\nWürdest du dich überhaupt noch auf die Straße trauen?",
-   "hashtags": [
-    "#shorts",
-    "#whatif",
-    "#gedankenspiel",
-    "#physik",
-    "#zukunft",
-    "#viral",
-    "#foryou",
-    "#deutsch"
-   ],
-   "tags": [
-    "gesetze",
-    "was waere wenn",
-    "24 stunden",
-    "chaos",
-    "gesellschaft",
-    "gedankenspiel",
-    "zukunft"
-   ],
-   "thumbnail": {
-    "place": "street",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "trafficlight"
-    ],
-    "weather": "",
-    "image": "Close-up of a calendar page with a big red X, blurred chaotic city background, dramatic expression",
-    "text": "KEINE GESETZE MEHR"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "rot",
-     "hat": "",
-     "hair": "short",
-     "hair_color": "braun",
-     "gender": "m",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Keine Gesetze mehr für vierundzwanzig Stunden auf der ganzen Welt.",
-     "image": "Man standing by a window at night looking out at the city streets",
-     "who": [
-      "du"
-     ],
-     "place": "worldmap",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "vierundzwanzig Stunden",
-      "kein einziges Gesetz"
-     ],
-     "hud": "TAG 1 · 00:00 UHR",
-     "status": "GESETZE: 0",
-     "overlay": {
-      "type": "card",
-      "text": "24 STUNDEN"
-     },
-     "see": "Weltkugel zeigt die Erdkugel bei Tag ohne Gesetze",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "In den ersten zehn Sekunden passiert absolut gar nichts, weil jeder einfach komplett verwirrt auf sein Handy starrt.",
-     "image": "Man looking confused at his glowing smartphone in the dark room",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "absolut gar nichts",
-      "verwirrt"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "counter",
-      "label": "SEKUNDEN OHNE REGELN",
-      "value": 10,
-      "unit": "SEK.",
-      "sub": "RUHE VOR DEM STURM"
-     },
-     "see": "Du starrst verwirrt im Wohnzimmer auf dein Handy",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A modern living room with a sofa, TV, and a window showing the street"
-    },
-    {
-     "text": "Aber nach fünf Minuten rollen die ersten Autos bei Rot über die Ampel und das große Hupen beginnt.",
-     "image": "Cars driving through a red traffic light on a dark street",
-     "who": [],
-     "place": "street",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "bei Rot",
-      "Hupen beginnt"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Autos rollen bei Rot über die Ampel auf der Straße",
-     "time": "day",
-     "props": [
-      "car",
-      "trafficlight"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "City street with closed shops and empty road under a grey sky"
-    },
-    {
-     "text": "Nach einer Stunde stehen die ersten Supermärkte offen, weil niemand mehr die Kasse bewacht.",
-     "image": "Supermarket entrance with empty guard post and open doors",
-     "who": [],
-     "place": "supermarket_empty",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Supermärkte offen",
-      "niemand bewacht"
-     ],
-     "hud": "",
-     "status": "KASSE: LEER",
-     "overlay": {
-      "type": "stamp",
-      "text": "GRATIS",
-      "color": "orange"
-     },
-     "see": "Supermärkte stehen offen ohne Bewachung mit leeren Kassen",
-     "time": "day",
-     "props": [
-      "shelf",
-      "kasse"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "crowd": "worried",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Plötzlich bricht der komplette Zahlungsverkehr ein, denn ohne Vertrauen bricht jede Wirtschaft sofort in sich zusammen.",
-     "image": "Digital chart crashing down sharply on computer monitors in an office",
-     "who": [],
-     "place": "serverroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Zahlungsverkehr ein",
-      "Wirtschaft zusammen"
-     ],
-     "hud": "",
-     "status": "BÖRSE: -100%",
-     "overlay": {
-      "type": "chart",
-      "kicker": "WIRTSCHAFT",
-      "value": "0",
-      "label": "EURO"
-     },
-     "see": "Grafik zeigt den zusammenbrechenden Zahlungsverkehr",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Nach sechs Stunden schalten alle Kraftwerke auf Notbetrieb, weil Techniker aus Angst zu Hause bleiben.",
-     "image": "Control room with flashing red warning lights and empty desks",
-     "who": [],
-     "place": "controlroom",
-     "camera": "pan_right",
-     "sfx": "tick",
-     "highlight": [
-      "Kraftwerke auf Notbetrieb",
-      "Angst zu Hause"
-     ],
-     "hud": "",
-     "status": "STROM: 50%",
-     "overlay": {
-      "type": "bar",
-      "label": "STROMNETZ",
-      "value": 50
-     },
-     "see": "Kraftwerk schaltet auf Notbetrieb im Kontrollraum",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A dark control room with blinking screens and computer monitors"
-    },
-    {
-     "text": "Das bedeutet nach zwölf Stunden kompletter Blackout in den großen Metropolen.",
-     "image": "City skyline turning completely dark at night",
-     "who": [],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "kompletter Blackout",
-      "großen Metropolen"
-     ],
-     "hud": "TAG 1 · 12:00 UHR",
-     "status": "LICHT: AUS",
-     "overlay": {
-      "type": "city",
-      "kicker": "BERLIN",
-      "text": "ALLES DUNKEL",
-      "dark": true
-     },
-     "see": "Kompletter Blackout in den großen Metropolen bei Nacht",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "City street with closed shops and empty road under a grey sky"
-    },
-    {
-     "text": "Und genau jetzt beginnt die Psychologie der Angst, denn wer draußen ist, wird sofort zum Ziel.",
-     "image": "Man hiding behind a wall looking scared on a dark street",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Psychologie der Angst",
-      "zum Ziel"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Du schaust ängstlich aus dem Fenster in die dunkle Straße",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "A modern living room with a sofa, TV, and a window showing the street"
-    },
-    {
-     "text": "Nach achtzehn Stunden verbarrikadieren sich fast alle Menschen in ihren Häusern und verriegeln jede Tür.",
-     "image": "Heavy wooden door barricaded with furniture inside a dark room",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "verbarrikadieren sich",
-      "verriegeln jede Tür"
-     ],
-     "hud": "",
-     "status": "TÜR: DICHT",
-     "overlay": {
-      "type": "tag",
-      "text": "VERBARRIKADIERT"
-     },
-     "see": "Menschen verbarrikadieren Türen in ihren Häusern",
-     "time": "night",
-     "props": [
-      "door",
-      "box"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Niemand wagt es mehr, einen Fuß auf die Straße zu setzen, weil das Risiko tödlich ist.",
-     "image": "Empty dark street with blowing wind and debris",
-     "who": [],
-     "place": "street",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Niemand wagt es",
-      "Risiko tödlich"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Niemand wagt es, einen Fuß auf die dunkle Straße zu setzen",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "City street with closed shops and empty road under a grey sky"
-    },
-    {
-     "text": "Nach dreiundzwanzig Stunden herrscht auf den Straßen gespenstische Stille wie nach einer nuklearen Katastrophe.",
-     "image": "Deserted grey highway under a cloudy sky",
-     "who": [],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "gespenstische Stille",
-      "Katastrophe"
-     ],
-     "hud": "TAG 1 · 23:00 UHR",
-     "status": "STILLE: 100%",
-     "overlay": {
-      "type": "card",
-      "text": "FAST GESCHAFFT"
-     },
-     "see": "Gespenstische Stille auf menschenleeren Straßen bei Nacht",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "City street with closed shops and empty road under a grey sky"
-    },
-    {
-     "text": "Bis kurz vor Ablauf der Frist plötzlich wieder alle Uhren auf null springen.",
-     "image": "Digital clock showing twenty-three fifty-nine with red glowing numbers",
-     "who": [],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "Uhr auf null",
-      "springen"
-     ],
-     "hud": "",
-     "status": "ZEIT: 23:59",
-     "overlay": {
-      "type": "timer",
-      "value": "00:01:00",
-      "kicker": "RESTZEIT"
-     },
-     "see": "Uhren springen auf null kurz vor Ablauf der Frist",
-     "time": "night",
-     "props": [
-      "clock"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A modern living room with a sofa, TV, and a window showing the street"
-    },
-    {
-     "text": "Das Gesetz ist zurück und augenblicklich stehen überall wieder die Cops.",
-     "image": "Police cars with flashing blue lights lining up on the street",
-     "who": [],
-     "place": "street",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Gesetz ist zurück",
-      "stehen die Cops"
-     ],
-     "hud": "TAG 2 · 00:00 UHR",
-     "status": "GESETZE: DA",
-     "overlay": {
-      "type": "stamp",
-      "text": "POLIZEI",
-      "color": "blue"
-     },
-     "see": "Polizei steht wieder überall auf den Straßen",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "City street with closed shops and empty road under a grey sky"
-    },
-    {
-     "text": "Aber die Rechnungen für diesen einen Tag werden erst in den nächsten Wochen präsentiert.",
-     "image": "Stacks of paperwork and bills piling up on a wooden desk",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Rechnungen",
-      "nächsten Wochen"
-     ],
-     "hud": "",
-     "status": "RECHNUNG: HOCH",
-     "overlay": {
-      "type": "card",
-      "text": "DIE FOLGEN"
-     },
-     "see": "Rechnungen und Dokumente liegen auf einem Tisch",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Denn Vertrauen baut man in Sekunden ab, aber es dauert Jahre, um es wieder aufzubauen.",
-     "image": "Man staring at cracked glass reflection in a mirror",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Vertrauen baut man ab",
-      "dauert Jahre"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "card",
-      "text": "JAHRE AUFBAU"
-     },
-     "see": "Du denkst nachdenklich im Raum nach über Vertrauen",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Das zeigt uns, dass unsere Regeln nicht uns einengen, sondern uns vor uns selbst schützen.",
-     "image": "Large scale balancing a book of laws and a heavy iron weight",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "uns nicht einengen",
-      "vor uns schützen"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "tag",
-      "text": "DER SCHUTZ"
-     },
-     "see": "Gesetzbuch liegt sicher auf einem Holzpult",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Deshalb bricht bei jeder echten Krise sofort das fragile Fundament unseres Alltags zusammen.",
-     "image": "House of cards collapsing on a wooden table",
-     "who": [],
-     "place": "street",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "fragile Fundament",
-      "zusammen"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Das Fundament des Alltags bricht in einer Krise zusammen",
-     "time": "day",
-     "weather": "storm",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "City street with closed shops and empty road under a grey sky"
-    },
-    {
-     "text": "Am Ende bleibt nur die Erkenntnis, dass Ordnung uns erst die Freiheit schenkt.",
-     "image": "Sun rising over a calm peaceful city street in the morning light",
-     "who": [
-      "du"
-     ],
-     "place": "worldmap",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "Ordnung",
-      "Freiheit schenkt"
-     ],
-     "hud": "",
-     "status": "ENDE",
-     "overlay": {
-      "type": "card",
-      "text": "ORDNUNG IST FREIHEIT"
-     },
-     "see": "Erkenntnis über Ordnung und Freiheit auf der Welt",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Wer das vergisst, erlebt die Hölle.",
-     "image": "Man looking thoughtfully out of the bright window into the new day",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "vergisst",
-      "erlebt die Hölle"
-     ],
-     "hud": "",
-     "status": "SCHLEIFE",
-     "overlay": null,
-     "see": "Du schaust erschrocken in die dunkle Kamera",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "A modern living room with a sofa, TV, and a window showing the street"
-    }
-   ],
-   "hud": "TAG 1 · 00:00 UHR",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Was wäre, wenn alle Gesetze für 24 Stunden weg wären?",
-  "created": 1797106434.9809527
- },
  "2026-12-13 18:00": {
   "category": "fakten",
   "topic": "Warum manche Soldaten im Ernstfall Platzpatronen erhalten",
@@ -2762,5 +2133,722 @@
   ],
   "title": "Vier unheimliche Schulgeschichten, die wirklich passierten",
   "created": 1797193167.7750158
+ },
+ "2026-12-14 18:00": {
+  "category": "motivation",
+  "topic": "Du bist nicht müde, du bist nur unerfüllt",
+  "trend": null,
+  "script": {
+   "title": "Du bist nicht faul. Du bist nur unerfüllt.",
+   "description": "Du bist nicht faul. Du bist einfach nur unerfüllt.\nErfahre, warum dein Gehirn nach Sinn sucht und wie du aus dem Trott ausbrichst.\nScrollst du noch oder lebst du schon?",
+   "hashtags": [
+    "#shorts",
+    "#fyp",
+    "#viral",
+    "#motivation",
+    "#mindset",
+    "#selbstvertrauen",
+    "#erfolg"
+   ],
+   "tags": [
+    "motivation",
+    "mindset",
+    "disziplin",
+    "fokus",
+    "ziele erreichen",
+    "persönlichkeitsentwicklung",
+    "produktivität",
+    "erfolg",
+    "leben verändern",
+    "lebenssinn"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "phone"
+    ],
+    "weather": "",
+    "image": "Close-up of a young person staring blankly at a glowing phone screen in a dark room, exaggerated tired facial expression, strong contrast, empty space in the upper third for text",
+    "text": "DU BIST NICHT FAUL"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "schwarz",
+     "gender": "w",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Du bist nicht faul. Du bist einfach nur unerfüllt.",
+     "image": "A young person lying in bed at night, staring blankly at a glowing smartphone screen, dark room.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "nicht faul",
+      "abgelenkt"
+     ],
+     "overlay": null,
+     "see": "Du sitzt im Schlafzimmer auf dem Bett und schaust erschöpft.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Dark messy bedroom with a bed, a desk, and scattered clothes, blue night light",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und genau dieser Irrtum zerstört gerade deinen Alltag.",
+     "image": "The person sits up abruptly in bed, looking determined, holding the phone tightly.",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Jetzt"
+     ],
+     "overlay": null,
+     "see": "Du stehst im Flur und betrachtest dein Handy.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du scrollst bis drei Uhr nachts durch Videos.",
+     "image": "Close-up of thumbs frantically swiping on a bright phone screen in the dark.",
+     "who": [],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "tick",
+     "highlight": [
+      "drei Uhr"
+     ],
+     "overlay": {
+      "type": "phone",
+      "mode": "lock",
+      "value": "03:00",
+      "kicker": "NACHT",
+      "text": "Noch ein Video."
+     },
+     "see": "Du liegst nachts im Bett und scrollst auf dem Smartphone.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Dark messy bedroom with a bed, a desk, and scattered clothes, blue night light",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Akku stirbt, aber du machst einfach weiter.",
+     "image": "The phone screen flickers and shows a low battery warning while the person watches intently.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "weiter"
+     ],
+     "overlay": null,
+     "see": "Das Handy-Display flackert im dunklen Zimmer.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sad",
+       "emotion": "sad",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Dark messy bedroom with a bed, a desk, and scattered clothes, blue night light",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am nächsten Morgen quälst du dich aus den Federn.",
+     "image": "The person stumbles out of bed, looking exhausted and rubbing their tired eyes.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "quälst du dich"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "07:00 UHR"
+     },
+     "see": "Du quälst dich morgens im Schlafzimmer aus dem Bett.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "bed"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "Dark messy bedroom with a bed, a desk, and scattered clothes, blue night light",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du suchst stundenlang Ausreden für deine Angst.",
+     "image": "The person paces nervously around the room, staring at the floor with folded arms.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Ausreden",
+      "Angst"
+     ],
+     "overlay": null,
+     "see": "Du stehst im Wohnzimmer und suchst nach Ausreden.",
+     "time": "day",
+     "props": [
+      "sofa"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Angst vor dem allerersten echten Schritt.",
+     "image": "The person stands right in front of the closed bedroom door, hesitant to open it.",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "ersten Schritt"
+     ],
+     "overlay": null,
+     "see": "Du stehst vor der Haustür und zögerst.",
+     "time": "day",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, dir fehlt einfach nur die nötige Disziplin.",
+     "image": "The person sits at the desk, looking at a blank notebook with a disappointed expression.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Disziplin"
+     ],
+     "overlay": null,
+     "see": "Du sitzt am Schreibtisch und denkst nach.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Falsch. Dein Gehirn will einfach nur echten Sinn.",
+     "image": "A stylized brain glowing softly in the air in front of the person.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "echten Sinn"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ECHTER SINN"
+     },
+     "see": "Das Gehirn leuchtet als rosa Symbol im Kopf auf.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein leerer Tag erzeugt pure mentale Erschöpfung.",
+     "image": "Grey dust particles floating in a quiet, uninspiring room, no movement.",
+     "who": [],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "mentale Leere"
+     ],
+     "overlay": null,
+     "see": "Du sitzt erschöpft am Küchentisch.",
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du bist nicht müde. Du bist nur unerfüllt.",
+     "image": "The person looks out the window into the bright daylight, realizing something important.",
+     "who": [
+      "du"
+     ],
+     "place": "bathroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "unerfüllt"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "UNERFÜLLT",
+      "color": "orange"
+     },
+     "see": "Du schaust in den Spiegel im Badezimmer.",
+     "time": "day",
+     "props": [
+      "glass"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Schluss mit dem ständigen Warten auf den perfekten Moment.",
+     "image": "The person slams a notebook shut with a sudden burst of energy and determination.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Schluss"
+     ],
+     "overlay": null,
+     "see": "Du stehst entschlossen im Wohnzimmer auf.",
+     "time": "day",
+     "props": [
+      "sofa"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der perfekte Moment existiert nämlich überhaupt nicht.",
+     "image": "A calendar page flipping rapidly on the desk, showing days flying past.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "existiert nicht"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "HEUTE"
+     },
+     "see": "Die Uhr tickt an der Wand.",
+     "time": "day",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es gibt nur diesen einen winzigen Augenblick.",
+     "image": "The person puts on shoes quickly, standing by the hallway door ready to leave.",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "winzigen Augenblick"
+     ],
+     "overlay": null,
+     "see": "Du stehst im Flur und machst den ersten Schritt.",
+     "time": "day",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fang einfach an. Mach die erste kleine Aufgabe.",
+     "image": "The person opens the door and steps outside into the fresh air and sunlight.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "pan_left",
+     "sfx": "ding",
+     "highlight": [
+      "Fang einfach an"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ERSTER SCHRITT"
+     },
+     "see": "Du greifst nach dem Stift auf dem Tisch.",
+     "time": "day",
+     "props": [
+      "stift"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Schreib diesen einen wichtigen Satz auf das Papier.",
+     "image": "Close-up of a hand writing down a clear goal with a pen on crisp white paper.",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Satz auf"
+     ],
+     "overlay": null,
+     "see": "Du schreibst einen Satz auf das Papier.",
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Geh raus und atme die kalte Luft ein.",
+     "image": "The person takes a deep breath outside, chest expanding, looking up at the sky.",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Geh raus"
+     ],
+     "overlay": null,
+     "see": "Du gehst nach draußen in die kalte Luft.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "offleft",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jeder große Weg beginnt mit einem winzigen Schritt.",
+     "image": "A pair of sneakers walking forward along a clear path in a green park.",
+     "who": [],
+     "place": "park",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "winzigen Schritt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "LOS GEHTS"
+     },
+     "see": "Du gehst vorwärts auf einem großen Weg.",
+     "time": "day",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Du bist nicht faul. Du bist nur unerfüllt.",
+  "created": 1797251416.662487
  }
 }
