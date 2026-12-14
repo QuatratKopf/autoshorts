@@ -1,5 +1,5 @@
 {
- "updated": 1797251440.1248648,
+ "updated": 1797253332.9810863,
  "enough": true,
  "counted": 92,
  "total": 92,
@@ -27,10 +27,10 @@
    "slug": "liebe",
    "name": "💕 Liebe",
    "n": 1,
-   "avg_views": 1542,
+   "avg_views": 1543,
    "avg_likes": 65.0,
-   "like_rate": 4.22,
-   "avg_score": 2517
+   "like_rate": 4.21,
+   "avg_score": 2518
   },
   {
    "slug": "fakten",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 8,
-   "avg_views": 1580,
-   "avg_likes": 31.8,
-   "like_rate": 2.01,
-   "avg_score": 2064
+   "avg_views": 1587,
+   "avg_likes": 32.0,
+   "like_rate": 2.02,
+   "avg_score": 2074
   },
   {
    "slug": "tiere",
@@ -120,14 +120,14 @@
   "tiere": 0.88,
   "whatif": 1.03,
   "comedy": 1.19,
-  "vergleich": 0.92,
-  "motivation": 1.28,
+  "vergleich": 0.93,
+  "motivation": 1.27,
   "nachricht": 0.62
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1613 Aufrufe, 5.0 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1067 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2272 zu 1568 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2273 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -139,11 +139,11 @@
  "words_bad": [
   "remix",
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "lied",
-  "bekanntes",
+  "glas",
   "erkennst"
  ],
  "top": [
@@ -181,11 +181,11 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1838,
+   "views": 1839,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3743
+   "score": 3744
   },
   {
    "id": 46,
