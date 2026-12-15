@@ -1,5 +1,5 @@
 {
- "updated": 1797361035.555223,
+ "updated": 1797362854.8691943,
  "enough": true,
  "counted": 93,
  "total": 95,
@@ -9,10 +9,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 9,
-   "avg_views": 1532,
+   "avg_views": 1533,
    "avg_likes": 79.3,
    "like_rate": 5.18,
-   "avg_score": 2753
+   "avg_score": 2754
   },
   {
    "slug": "comedy",
@@ -21,7 +21,7 @@
    "avg_views": 1966,
    "avg_likes": 45.8,
    "like_rate": 2.33,
-   "avg_score": 2671
+   "avg_score": 2672
   },
   {
    "slug": "liebe",
@@ -125,7 +125,7 @@
   "nachricht": 0.62
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1532 Aufrufe, 5.18 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1533 Aufrufe, 5.18 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1067 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2272 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
@@ -139,10 +139,10 @@
  "words_bad": [
   "remix",
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
-  "lied",
+  "erkennst",
   "bekanntes",
   "glas"
  ],
@@ -171,21 +171,21 @@
    "id": 168,
    "title": "Warum du ausgerechnet auf Beerdigungen lachen musst",
    "category": "comedy",
-   "views": 3962,
+   "views": 3963,
    "likes": 55,
    "comments": 1,
    "shares": 0,
-   "score": 4817
+   "score": 4818
   },
   {
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1852,
+   "views": 1853,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3757
+   "score": 3758
   },
   {
    "id": 46,
