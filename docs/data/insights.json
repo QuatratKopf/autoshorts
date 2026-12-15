@@ -1,5 +1,5 @@
 {
- "updated": 1797348450.0942547,
+ "updated": 1797350233.3989425,
  "enough": true,
  "counted": 93,
  "total": 94,
@@ -12,7 +12,7 @@
    "avg_views": 1531,
    "avg_likes": 79.3,
    "like_rate": 5.18,
-   "avg_score": 2752
+   "avg_score": 2753
   },
   {
    "slug": "comedy",
@@ -143,8 +143,8 @@
   "nummer",
   "spiegel",
   "glas",
-  "erkennst",
-  "bekanntes"
+  "bekanntes",
+  "erkennst"
  ],
  "top": [
   {
