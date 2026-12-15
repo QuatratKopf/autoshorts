@@ -1,5 +1,5 @@
 {
- "updated": 1797350233.3989425,
+ "updated": 1797352051.2272239,
  "enough": true,
  "counted": 93,
  "total": 94,
@@ -12,16 +12,16 @@
    "avg_views": 1531,
    "avg_likes": 79.3,
    "like_rate": 5.18,
-   "avg_score": 2753
+   "avg_score": 2752
   },
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 11,
    "avg_views": 1966,
-   "avg_likes": 45.7,
+   "avg_likes": 45.8,
    "like_rate": 2.33,
-   "avg_score": 2670
+   "avg_score": 2671
   },
   {
    "slug": "liebe",
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1531 Aufrufe, 5.18 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1067 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2271 zu 1568 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2272 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -142,9 +142,9 @@
   "countdown",
   "nummer",
   "spiegel",
-  "glas",
+  "erkennst",
   "bekanntes",
-  "erkennst"
+  "glas"
  ],
  "top": [
   {
