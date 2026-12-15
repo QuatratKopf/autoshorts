@@ -1,5 +1,5 @@
 {
- "updated": 1797366477.5958347,
+ "updated": 1797368361.9188871,
  "enough": true,
  "counted": 93,
  "total": 96,
@@ -9,10 +9,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 9,
-   "avg_views": 1533,
+   "avg_views": 1532,
    "avg_likes": 79.3,
    "like_rate": 5.18,
-   "avg_score": 2754
+   "avg_score": 2753
   },
   {
    "slug": "comedy",
@@ -21,7 +21,16 @@
    "avg_views": 1966,
    "avg_likes": 45.8,
    "like_rate": 2.33,
-   "avg_score": 2672
+   "avg_score": 2671
+  },
+  {
+   "slug": "fakten",
+   "name": "💡 Fakten",
+   "n": 14,
+   "avg_views": 1776,
+   "avg_likes": 48.7,
+   "like_rate": 2.74,
+   "avg_score": 2536
   },
   {
    "slug": "liebe",
@@ -31,15 +40,6 @@
    "avg_likes": 65.0,
    "like_rate": 4.21,
    "avg_score": 2518
-  },
-  {
-   "slug": "fakten",
-   "name": "💡 Fakten",
-   "n": 14,
-   "avg_views": 1764,
-   "avg_likes": 47.6,
-   "like_rate": 2.7,
-   "avg_score": 2509
   },
   {
    "slug": "mysterien",
@@ -115,19 +115,19 @@
   }
  ],
  "weights": {
-  "fakten": 1.12,
-  "grusel": 0.86,
-  "tiere": 0.89,
+  "fakten": 1.13,
+  "grusel": 0.85,
+  "tiere": 0.88,
   "whatif": 1.03,
-  "comedy": 1.2,
+  "comedy": 1.19,
   "vergleich": 0.93,
   "motivation": 1.23,
   "nachricht": 0.62
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1533 Aufrufe, 5.18 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1532 Aufrufe, 5.18 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1067 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2272 zu 1568 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2276 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -142,9 +142,9 @@
   "countdown",
   "nummer",
   "spiegel",
+  "bekanntes",
   "lied",
-  "glas",
-  "erkennst"
+  "glas"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3660,
+   "views": 3658,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5185
+   "score": 5183
   },
   {
    "id": 168,
@@ -181,11 +181,11 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1853,
+   "views": 1852,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3758
+   "score": 3757
   },
   {
    "id": 46,
