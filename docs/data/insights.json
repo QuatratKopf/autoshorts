@@ -1,5 +1,5 @@
 {
- "updated": 1797329314.6668468,
+ "updated": 1797331090.155359,
  "enough": true,
  "counted": 92,
  "total": 93,
@@ -65,7 +65,7 @@
    "n": 8,
    "avg_views": 1588,
    "avg_likes": 32.0,
-   "like_rate": 2.02,
+   "like_rate": 2.01,
    "avg_score": 2076
   },
   {
@@ -127,7 +127,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1615 Aufrufe, 4.99 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1067 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2274 zu 1568 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2275 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -138,13 +138,13 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
   "jeden",
-  "klassikers"
+  "jede"
  ],
  "top": [
   {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3656,
+   "views": 3657,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5181
+   "score": 5182
   },
   {
    "id": 168,
