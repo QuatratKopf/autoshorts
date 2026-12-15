@@ -14257,5 +14257,55 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch screenshot. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 348,
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Uhren in der Wohnung anzuhalten – bis am letzten Tag eine Uhr rückwärts läuft und deine eigene Stimme aus der Wand spricht.",
+  "status": "published",
+  "created": 1797336507.0078957,
+  "title": "Unbekannte Nachricht blockiert alle Uhren",
+  "description": "Eine fremde Nummer schickt dir einen unheimlichen Countdown und seltsame Befehle.\nWürdest du den Anweisungen folgen?",
+  "hashtags": [
+   "#shorts",
+   "#mystery",
+   "#countdown",
+   "#creepy",
+   "#storytime",
+   "#fyp",
+   "#viral",
+   "#geheimnis"
+  ],
+  "tags": [
+   "unbekannte nummer",
+   "countdown",
+   "Mystery-Geschichte",
+   "Smartphone-Thriller",
+   "gruselig",
+   "zeit",
+   "uhr"
+  ],
+  "thumb_text": "UNBEKANNTE NUMMER",
+  "missing": null,
+  "cover_ms": 81089,
+  "yt_duration": 53.9,
+  "duration": 81.0,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "noir",
+  "mp4": true,
+  "zernio_id": "6b21303c5caad4fbeaa5245d",
+  "yt_status": "public",
+  "yt_id": "lK3leXn1slQ",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b21303c5caad4fbeaa5245d",
+  "error": null,
+  "yt_thumb_at": 1797337483.0696528,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

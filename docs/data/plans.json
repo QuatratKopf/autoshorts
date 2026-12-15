@@ -1,642 +1,4 @@
 {
- "2026-12-14 13:00": {
-  "category": "grusel",
-  "topic": "Vier unheimliche Schulgeschichten, die sich wirklich ereignet haben",
-  "trend": null,
-  "script": {
-   "title": "Vier unheimliche Schulgeschichten, die wirklich passierten",
-   "description": "Was in diesen Klassenzimmern passierte, lässt dich nie wieder allein im Raum sein.\nVier verlassene Schulen, seltsame Geräusche und echte Vorfälle, die bis heute niemand erklären kann.\nGlaubst du an Geister oder hast du eine logische Erklärung dafür?",
-   "hashtags": [
-    "#shorts",
-    "#grusel",
-    "#creepy",
-    "#geschichte",
-    "#schulpasta",
-    "#foryou",
-    "#viral"
-   ],
-   "tags": [
-    "schulgeschichten",
-    "gruselgeschichten",
-    "wahr",
-    "paranormal",
-    "mystery",
-    "klassenraum",
-    "angst",
-    "geister"
-   ],
-   "thumbnail": {
-    "place": "hallway",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "cctv"
-    ],
-    "weather": "cold",
-    "image": "Close up of a terrified student in a dark classroom, dramatic side lighting, empty desks behind, wide eyes, minimalist vector style",
-    "text": "SCHULGEHEIMNISSE"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hair": "curly",
-     "hair_color_attr": "schwarz",
-     "gender": "w",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Vier unheimliche Schulgeschichten, die sich wirklich so ereignet haben.",
-     "image": "A dark empty classroom at night with flickering lights",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "Vier",
-      "unheimliche"
-     ],
-     "hud": "FALL 1",
-     "overlay": {
-      "type": "card",
-      "text": "WAHRE FÄLLE"
-     },
-     "status": "STATUS: BEREIT",
-     "see": "Vier unheimliche Schulgeschichten, die sich wirklich so ereignet haben.",
-     "time": "day",
-     "props": [
-      "lehrbuch"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "dark classroom with rows of wooden desks and a blackboard"
-    },
-    {
-     "text": "In einer alten Schule in England hörten Schüler jede Nacht Schritte auf dem Flur.",
-     "image": "A long dark school hallway with lockers on both sides",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Schritte"
-     ],
-     "overlay": null,
-     "see": "Schüler in einer alten Schule in England hören nachts Schritte auf dem Flur.",
-     "time": "night",
-     "weather": "cold",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shiver",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch die Flure waren jede Nacht komplett menschenleer und abgesperrt.",
-     "image": "An empty dark hallway with locked doors and cold blue light",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "menschenleer"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ENGLAND"
-     },
-     "see": "Die Flure sind jede Nacht komplett menschenleer und abgesperrt.",
-     "time": "night",
-     "props": [
-      "door"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Eine Überwachungskamera filmte schließlich, wie sich eine schwere Holztür von selbst öffnete.",
-     "image": "A security camera view of a heavy wooden door swinging open slowly",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "Holztür"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "VIDEOBEWEIS"
-     },
-     "see": "Eine Überwachungskamera filmt, wie sich eine schwere Holztür von selbst öffnet.",
-     "time": "night",
-     "props": [
-      "cctv",
-      "door"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Niemand war im Raum zu sehen, aber die Temperatur sank sofort spürbar ab.",
-     "image": "A cold room with visible breath in the air near a wooden desk",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Temperatur"
-     ],
-     "overlay": {
-      "type": "thermo",
-      "value": 10
-     },
-     "see": "Niemand ist im Raum zu sehen, aber die Temperatur sinkt sofort spürbar ab.",
-     "time": "night",
-     "weather": "cold",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shiver",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer zwei führt uns in ein Internat, in dem nachts die Klaviere von allein spielten.",
-     "image": "An old piano in a dark assembly hall playing by itself",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "pan_right",
-     "sfx": "ding",
-     "highlight": [
-      "Klaviere"
-     ],
-     "hud": "FALL 2",
-     "overlay": {
-      "type": "tag",
-      "text": "INTERNAT"
-     },
-     "see": "Nummer zwei führt in ein Internat, in dem nachts die Klaviere von allein spielen.",
-     "time": "night",
-     "props": [
-      "table"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
-     "status": ""
-    },
-    {
-     "text": "Lehrer kontrollierten die Tasten und fanden alte Notenblätter auf dem Boden.",
-     "image": "Sheet music scattered on the floor next to an old wooden piano",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Notenblätter"
-     ],
-     "overlay": null,
-     "see": "Lehrer kontrollieren die Tasten und finden alte Notenblätter auf dem Boden.",
-     "time": "night",
-     "props": [
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Auf den Blättern standen seltsame Zeichen, die niemand zuordnen konnte.",
-     "image": "An old paper with handwritten names under yellow lamp light",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "verstorben"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "RÄTSEL",
-      "color": "red"
-     },
-     "see": "Auf den Blättern stehen seltsame Zeichen, die niemand zuordnen kann.",
-     "time": "night",
-     "props": [
-      "box"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Kein einziger Schlüssel passte zu dem verschlossenen Raum im Musikzimmer.",
-     "image": "A heavy locked door with no visible keyhole",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Schlüssel"
-     ],
-     "overlay": null,
-     "see": "Kein einziger Schlüssel passt zu dem verschlossenen Raum im Musikzimmer.",
-     "time": "night",
-     "props": [
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer drei passierte in einer Turnhalle während einer späten Sportstunde.",
-     "image": "A dark school gym with basketball hoops hanging from the ceiling",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "pan_left",
-     "sfx": "whoosh",
-     "highlight": [
-      "Turnhalle"
-     ],
-     "hud": "FALL 3",
-     "overlay": {
-      "type": "tag",
-      "text": "SPORTHALLE"
-     },
-     "see": "Nummer drei passiert in einer Turnhalle während einer späten Sportstunde.",
-     "time": "night",
-     "props": [
-      "table"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
-     "status": ""
-    },
-    {
-     "text": "Alle Fenster waren fest verschlossen, doch plötzlich wehte ein eiskalter Windstoß durch die Halle.",
-     "image": "Closed windows rattling while heavy wind blows inside the gym",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Windstoß"
-     ],
-     "overlay": null,
-     "see": "Alle Fenster sind fest verschlossen, doch plötzlich weht ein eiskalter Windstoß durch die Halle.",
-     "time": "night",
-     "weather": "wind",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nasse Fußspuren führten im Kreis herum, aber wer lief da unsichtbar?",
-     "image": "Wet footprints appearing on the gym floor out of nowhere",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "Fußspuren"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NASS"
-     },
-     "see": "Nasse Fußspuren führen im Kreis herum, aber wer läuft da unsichtbar?",
-     "time": "night",
-     "props": [
-      "box"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Niemand befand sich außer den Schülern in dem abgeriegelten Gebäude.",
-     "image": "A locked entrance door with iron bars and dark shadows",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "abgeriegelten"
-     ],
-     "overlay": null,
-     "see": "Niemand befindet sich außer den Schülern in dem abgeriegelten Gebäude.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer vier ist die unheimlichste Geschichte von allen.",
-     "image": "A dark hallway with a single flickering lightbulb at the end",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "vierte"
-     ],
-     "hud": "FALL 4",
-     "overlay": {
-      "type": "tag",
-      "text": "FINALE"
-     },
-     "see": "Nummer vier ist die unheimlichste Geschichte von allen.",
-     "time": "night",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
-     "status": ""
-    },
-    {
-     "text": "In einem alten Klassenzimmer schrieb die Kreidetafel nachts von ganz allein.",
-     "image": "A dark chalkboard with white chalk writing words by itself",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Kreidetafel"
-     ],
-     "overlay": null,
-     "see": "In einem alten Klassenzimmer schreibt die Kreidetafel nachts von ganz allein.",
-     "time": "night",
-     "props": [
-      "table"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dort stand der Name des nächsten kranken Kindes, aber wer schrieb das?",
-     "image": "A name written in white chalk on a dark green chalkboard",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "krank"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "WARNUNG",
-      "text": "NAME LESEN"
-     },
-     "see": "Dort steht der Name des nächsten kranken Kindes, aber wer schreibt das?",
-     "time": "night",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Schulleitung ließ die Tafel daraufhin gründlich untersuchen und abschließen.",
-     "image": "Workers removing a brick wall in an old empty classroom",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "pan_right",
-     "sfx": "whoosh",
-     "highlight": [
-      "abreißen"
-     ],
-     "overlay": null,
-     "see": "Die Schulleitung lässt die Tafel daraufhin gründlich untersuchen und abschließen.",
-     "time": "night",
-     "props": [
-      "box"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch am nächsten Tag stand der Name wieder dort und diesmal war es deiner.",
-     "image": "A chalkboard with a name written in glowing white chalk close up",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "deiner"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "DEIN NAME"
-     },
-     "see": "Doch am nächsten Tag steht der Name wieder dort und diesmal ist es deiner.",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "dark classroom with rows of wooden desks and a blackboard",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "SCHULE · NACHT",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "klavier",
-   "turnhalle",
-   "fußspur",
-   "kreidetafel"
-  ],
-  "title": "Vier unheimliche Schulgeschichten, die wirklich passierten",
-  "created": 1797193167.7750158
- },
  "2026-12-14 18:00": {
   "category": "motivation",
   "topic": "Du bist nicht müde, du bist nur unerfüllt",
@@ -2898,5 +2260,763 @@
   "needs": [],
   "title": "Unbekannte Nachricht blockiert alle Uhren",
   "created": 1797279553.2538824
+ },
+ "2026-12-15 18:00": {
+  "category": "whatif",
+  "topic": "Was wäre, wenn die Sahara plötzlich ein riesiger Ozean wäre?",
+  "trend": null,
+  "script": {
+   "title": "Was wenn die Sahara plötzlich ein Ozean wäre?",
+   "description": "Was passiert, wenn die Sahara flutet?\nVon gigantischen Regenstürmen bis zum Kollaps des Amazonas – das passiert wirklich.\nWürdest du am neuen Wüstenmeer Urlaub machen?",
+   "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#science",
+    "#wissen",
+    "#lernen",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "sahara",
+    "ozean",
+    "was wäre wenn",
+    "klima",
+    "erde",
+    "wissenschaft",
+    "wüste",
+    "umwelt"
+   ],
+   "thumbnail": {
+    "image": "Wide shot of a blue ocean overflowing sand dunes in a desert, stylized vibrant cartoon art, extreme perspective, bright daylight",
+    "text": "SAHARA WIRD OZEAN"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "rot",
+     "hat": "",
+     "hair": "short",
+     "hair_color": "braun",
+     "skin": "weiß",
+     "gender": "m"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Das Meer spült plötzlich über riesige Sanddünen der Sahara.",
+     "text": "Die Sahara verwandelt sich in einen riesigen Ozean.",
+     "image": "Ocean waves rushing over massive desert sand dunes under a bright sun",
+     "who": [],
+     "place": "wueste",
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "dunes",
+       "sea"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "wave"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "event",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "riesiger Ozean"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "WAS WÄRE WENN"
+     },
+     "who_desc": "",
+     "place_desc": "desert",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik zeigt die gewaltige Fläche der Sahara.",
+     "text": "Neun Millionen Quadratkilometer Sand würden auf einen Schlag komplett unter Wasser stehen.",
+     "image": "A map highlight of Africa turning completely blue",
+     "who": [],
+     "place": "worldmap",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "FLÄCHE SAHARA",
+      "value": "9 MIO.",
+      "label": "QUADRATKILOMETER"
+     },
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Neun Millionen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "9 MIO. KM²"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "setting": "Tag 1",
+     "see": "Die Hauptfigur steht am neuen Ufer und weicht schockiert den Wogen aus.",
+     "text": "Gewaltige Dampfmengen steigen auf, während sich das Wasser in die Wüstensenken erstreckt.",
+     "image": "Character on sandy beach stepping back as massive steam rises from ocean waves",
+     "who": [
+      "du"
+     ],
+     "place": "wueste",
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "sea"
+      ]
+     },
+     "time": "day",
+     "weather": "steam",
+     "props": [
+      "wave"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "verdampfen"
+     ],
+     "hud": "SEKUNDE 1 · WÜSTENMEER",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "desert",
+     "status": ""
+    },
+    {
+     "see": "Riesige dunkle Regenwolken türmen sich auf.",
+     "text": "Riesige Dampfwolken steigen auf und verdunkeln sofort den gesamten Himmel über Nordafrika.",
+     "image": "Giant dark stormclouds building up rapidly over the desert coastline",
+     "who": [],
+     "place": "wueste",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "sand",
+      "elements": [
+       "sea"
+      ]
+     },
+     "time": "day",
+     "weather": "storm",
+     "props": [
+      "stormcloud"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "event",
+     "camera": "pan_up",
+     "sfx": "none",
+     "highlight": [
+      "Dampfwolken"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NORDAFRIKA"
+     },
+     "who_desc": "",
+     "place_desc": "desert",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Starkregen geht auf eine südeuropäische Stadt nieder.",
+     "text": "Nach wenigen Tagen brechen in Südeuropa monatelange Regenfälle und gigantische Unwetter aus.",
+     "image": "Heavy rain pouring over a city, streets flooded",
+     "who": [
+      "du"
+     ],
+     "place": "stadt",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "road",
+      "elements": [
+       "street"
+      ]
+     },
+     "time": "day",
+     "weather": "rain",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "left",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "crowd": "panic",
+     "mood": "panic",
+     "shot": "wide",
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "Regenfälle"
+     ],
+     "hud": "TAG 3 · SÜDEUROPA",
+     "status": "REGEN: EXTREM",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "street"
+    },
+    {
+     "see": "Grafik zeigt das Absinken der weltweiten Temperaturen.",
+     "text": "Das neue Binnenmeer kühlt aber auch das globale Klima spürbar ab.",
+     "image": "Temperature scale dropping fast",
+     "who": [],
+     "place": "lab",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "GLOBALE TEMPERATUR",
+      "value": "-2",
+      "label": "GRAD CELSIUS"
+     },
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "kühlt"
+     ],
+     "overlay": {
+      "type": "thermo",
+      "value": 18
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Sahara ergrünt langsam mit kleinen Pflanzen am Ufer.",
+     "text": "Die einst trockene Region verwandelt sich also überraschend rasch in ein grünes Tropenparadies.",
+     "image": "Green sprouts growing quickly on sand next to sea water",
+     "who": [
+      "du"
+     ],
+     "place": "wueste",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "sea",
+       "flowers"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "sprout"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "camera": "zoom_out",
+     "sfx": "pop",
+     "highlight": [
+      "Tropenparadies"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "desert",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik vergleicht die Erwartung mit der düsteren Wahrheit.",
+     "text": "Du denkst, das rettet unseren Planeten vor der Erderwärmung?",
+     "image": "Versus graphic comparing a green earth and a collapsing ecosystem",
+     "who": [],
+     "place": "lab",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "graphic",
+     "graphic": {
+      "type": "versus",
+      "left": "RETTUNG",
+      "right": "KOLLAPS",
+      "kicker": "DIE FINTE"
+     },
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Erderwärmung"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Hauptfigur schüttelt den Kopf vor der Weltkarte.",
+     "text": "Falsch, denn genau hier beginnt die eigentliche Katastrophe.",
+     "image": "Character points at world map with serious look",
+     "who": [
+      "du"
+     ],
+     "place": "worldmap",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "Katastrophe"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEFAHR",
+      "color": "red"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Staub steigt symbolisch aus der ausgetrockneten Wüste auf.",
+     "text": "Bisher weht der Sand der Sahara nämlich als wichtiger Dünger über den Atlantik.",
+     "image": "Dust clouds blowing from desert rocks over sea water",
+     "who": [],
+     "place": "wueste",
+     "backdrop": {
+      "sky": "haze",
+      "ground": "sand",
+      "elements": [
+       "dunes"
+      ]
+     },
+     "time": "day",
+     "weather": "wind",
+     "props": [
+      "cloud"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "event",
+     "camera": "pan_left",
+     "sfx": "whoosh",
+     "highlight": [
+      "Dünger"
+     ],
+     "hud": "JAHR 1 · ATLANTIK",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "desert",
+     "status": ""
+    },
+    {
+     "see": "Zähler zeigt die gewaltige Phosphormenge im Staub.",
+     "text": "Rund zweiundzwanzigtausend Tonnen Phosphor landen so jedes Jahr im südamerikanischen Regenwald.",
+     "image": "Counter displaying 22000 tons of phosphorus fertilizer",
+     "who": [],
+     "place": "lab",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "counter",
+      "label": "PHOSPHOR PRO JAHR",
+      "value": 22000,
+      "unit": "TONNEN",
+      "sub": "DÜNGER FÜR DEN AMAZONAS"
+     },
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "zweiundzwanzigtausend Tonnen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "22.000 TONNEN"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein vertrocknender Regenwald mit abgestorbenen Bäumen.",
+     "text": "Ohne diesen Nährstoff bricht der Amazonas-Regenwald nach wenigen Jahren komplett zusammen.",
+     "image": "Dry tropical forest with dying trees under hazy sky",
+     "who": [
+      "du"
+     ],
+     "place": "urwald",
+     "backdrop": {
+      "sky": "haze",
+      "ground": "dry",
+      "elements": [
+       "deadtrees"
+      ]
+     },
+     "time": "day",
+     "weather": "heat",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "sad",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "sad",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Amazonas-Regenwald"
+     ],
+     "hud": "JAHR 5 · AMAZONAS",
+     "status": "DÜNGER: 0%",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "forest"
+    },
+    {
+     "see": "Baumstämme brechen im kargen Urwald zusammen.",
+     "text": "Millionen Pflanzen sterben ab, weil dem Boden schlagartig die Nährstoffe fehlen.",
+     "image": "Dead trees collapsing in dry rainforest soil",
+     "who": [],
+     "place": "urwald",
+     "backdrop": {
+      "sky": "haze",
+      "ground": "dry",
+      "elements": [
+       "deadtrees",
+       "rocks"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "sad",
+     "shot": "event",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Nährstoffe"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das globale Klimasystem gerät ins Schwanken.",
+     "text": "Dadurch fällt die größte grüne Lunge unserer Erde endgültig als Sauerstoffproduzent aus.",
+     "image": "Earth globe with Amazon area turning brown and dry",
+     "who": [],
+     "place": "worldmap",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "event",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Sauerstoffproduzent"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "LUNGE DER ERDE"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Hauptfigur ringt nach Luft in verharster Landschaft.",
+     "text": "Der weltweite Sauerstoffgehalt sinkt und der CO2-Wert in der Luft schießt steil nach oben.",
+     "image": "Character panting heavily in dry cracked landscape",
+     "who": [
+      "du"
+     ],
+     "place": "urwald",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "cracks",
+      "elements": [
+       "deadtrees"
+      ]
+     },
+     "time": "day",
+     "weather": "heat",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "CO2-Wert"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "forest",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik zeigt das drastische CO2-Wachstum auf einem Diagramm.",
+     "text": "Das könnte den weltweiten Treibhauseffekt langfristig noch weiter verstärken.",
+     "image": "Rising chart graph showing CO2 level doubling",
+     "who": [],
+     "place": "lab",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "graphic",
+     "graphic": {
+      "type": "chart",
+      "kicker": "CO2-GEHALT",
+      "value": "200%",
+      "label": "TREIBHAUSEFFEKT",
+      "dark": true
+     },
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "verdoppeln"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "MEHR CO2"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Dürre breitet sich weltweit aus.",
+     "text": "Global entstehen neue riesige Dürrezonen auf allen anderen Kontinenten.",
+     "image": "Cracked dry earth under intense sun in desert landscape",
+     "who": [],
+     "place": "wueste",
+     "backdrop": {
+      "sky": "haze",
+      "ground": "cracks",
+      "elements": [
+       "rocks"
+      ]
+     },
+     "time": "day",
+     "weather": "heat",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "event",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Dürrezonen"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "desert",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Hauptfigur blickt verzweifelt auf eine verdörrte Landschaft.",
+     "text": "Ein einziges verändertes Ökosystem bringt also das gesamte Weltklima komplett aus dem Gleichgewicht.",
+     "image": "Character standing on cracked dry ground looking confused and worried",
+     "who": [
+      "du"
+     ],
+     "place": "wueste",
+     "backdrop": {
+      "sky": "day",
+      "ground": "cracks",
+      "elements": []
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Gleichgewicht"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "KLIMA-FAKT",
+      "text": "ALLES IST VERNETZT"
+     },
+     "who_desc": "",
+     "place_desc": "desert",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Sahara verwandelt sich in der Einbildung wieder fluchtartig in Wasser.",
+     "text": "Und genau deshalb bleibt die verrückte Frage spannend.",
+     "image": "Character looking at ocean water starting to flood the desert again",
+     "who": [
+      "du"
+     ],
+     "place": "wueste",
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "dunes",
+       "sea"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "props": [
+      "wave"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "wave",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "verrückte Frage"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "desert",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Was wenn die Sahara plötzlich ein Ozean wäre?",
+  "created": 1797337465.8945618
  }
 }

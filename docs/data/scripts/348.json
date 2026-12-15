@@ -1,0 +1,442 @@
+{
+ "title": "Unbekannte Nachricht blockiert alle Uhren",
+ "scenes": [
+  {
+   "text": "Eine unbekannte Nummer schickt dir einen unheimlichen Countdown.",
+   "see": "Ein gruseliger Countdown erscheint als eingehende Nachricht auf dem Smartphone im dunklen Zimmer.",
+   "place": "bedroom",
+   "time": "night",
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "phone",
+    "kicker": "UNBEKANNT",
+    "value": "00:00",
+    "text": "Stoppe alle Uhren. Der Countdown läuft.",
+    "dark": false,
+    "mode": "lock"
+   }
+  },
+  {
+   "text": "Befolgst du die Anweisung nicht, passiert am letzten Tag etwas Schreckliches.",
+   "see": "Ein Countdown-Symbol warnt vor den Folgen, wenn die Anweisung missachtet wird.",
+   "place": "bedroom",
+   "time": "night",
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "chapter",
+    "value": "7",
+    "text": "TAGE ÜBRIG",
+    "dark": false
+   }
+  },
+  {
+   "text": "Du hältst das Ganze für einen schlechten Scherz und löschst sie.",
+   "see": "Du stehst im Schlafzimmer, lachst ungläubig und löschst die unheimliche Nachricht auf deinem Handy.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "laugh",
+     "emotion": "happy",
+     "emote": "?",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Doch direkt danach kommt der Beweis, dass der Absender alles weiß.",
+   "see": "Das Handy flackert auf und zeigt sofort eine neue Drohnachricht des Absenders.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried",
+     "hold": "phone"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "message",
+    "kicker": "UNBEKANNT",
+    "dark": false,
+    "lines": [
+     "Ich weiß, dass du",
+     "gelöscht hast.",
+     "Ich weiß alles über",
+     "dich.",
+     "!Du kannst nicht",
+     "!entkommen."
+    ]
+   }
+  },
+  {
+   "text": "Plötzlich weiß der Absender Details aus deinem Privatleben, die niemand kennen kann.",
+   "see": "Du starrst geschockt auf das Display, auf dem persönliche Geheinisse stehen.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Du prüfst den Inhalt und musst schockiert feststellen, dass es stimmt.",
+   "see": "Deine Hände zittern, während du die beängstigenden Details auf dem Bildschirm liest.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Am nächsten Tag kommt die nächste Anweisung auf dein Handy.",
+   "see": "Am nächsten Morgen trifft die nächste bedrohliche SMS ein.",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "TAG 2",
+    "text": "NEUE ANWEISUNG",
+    "dark": false
+   }
+  },
+  {
+   "text": "Du sollst sofort Bargeld abheben und niemandem etwas davon erzählen.",
+   "see": "Du hebst gehetzt Geldscheine am Geldautomaten in der Bank ab und siehst dich ängstlich um.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried"
+  },
+  {
+   "text": "Besonders deinem Nachbarn darfst du unter keinen Umständen vertrauen.",
+   "see": "Du weichst auf dem Flur vor deinem Nachbarn zurück und schließt misstrauisch die Tür.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Ein weiterer Tag vergeht und der Countdown tickt gnadenlos weiter.",
+   "see": "Ein Countdown-Timer läuft unbarmherzig weiter ab.",
+   "place": "hallway",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "pos": "center",
+     "emotion": "worried",
+     "emote": ""
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Die neue Nachricht befiehlt dir, dreihundert Dosen im Keller zu verstecken.",
+   "see": "Eine Nachricht fordert, hunderte Vorratsdosen im Keller einzulagern.",
+   "place": "basement",
+   "time": "day",
+   "props": [
+    {
+     "type": "cans"
+    }
+   ],
+   "shot": "insert",
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "300 DOSEN"
+   }
+  },
+  {
+   "text": "Du schleppst schwere Kisten in den Keller, während die Zeit knapp wird.",
+   "see": "Keuchend schleppst du schwere Konservenkisten über die steile Kellertreppe.",
+   "place": "basement",
+   "time": "day",
+   "props": [
+    {
+     "type": "box"
+    },
+    {
+     "type": "cans"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "pant",
+     "emotion": "worried",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Jede einzelne Anweisung wirft sofort eine neue, beunruhigende Frage auf.",
+   "see": "Ein großes Fragezeichen verdeutlicht die bohrenden Rätselfragen in deinem Kopf.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "1",
+    "text": "TAG ÜBRIG",
+    "dark": false
+   },
+   "status": "TAGE: 1"
+  },
+  {
+   "text": "Plötzlich werden die Nachbarn draußen auf der Straße extrem misstrauisch.",
+   "see": "Draußen auf der Straße stehen Menschen zusammen und starren misstrauisch zu deinem Fenster hoch.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "streetlamp"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried"
+  },
+  {
+   "text": "Im Fernsehen läuft eine seltsame Eilmeldung über mysteriöse Vorfälle.",
+   "see": "Im Fernsehen flimmert eine unheimliche Eilmeldung über unerklärliche Geschehnisse.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "news",
+    "kicker": "EILMELDUNG",
+    "sub": "Uhren verhalten sich weltweit seltsam",
+    "text": "MYSTERIÖSE PHÄNOMENE",
+    "dark": false,
+    "tv": true
+   }
+  },
+  {
+   "text": "Der letzte Tag bricht an und alle Uhren in der Wohnung stoppen.",
+   "see": "Der Puls-Grafik-Effekt verdeutlicht den Moment, in dem alle Uhren gleichzeitig stehen bleiben.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "pos": "center",
+     "emotion": "scared",
+     "emote": ""
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Eine alte Wanduhr läuft plötzlich rückwärts, aber wer hat sie manipuliert?",
+   "see": "Eine alte Wanduhr dreht ihre Zeiger plötzlich rasend schnell gegen den Uhrzeigersinn.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Aus der kahlen Wand ertönt plötzlich deine eigene, fremde Stimme.",
+   "see": "Du drückst dich erschrocken an die Wand, aus der eine verzerrte Stimme dringt.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "voice",
+    "kicker": "STIMME AUS DER WAND",
+    "sub": "air",
+    "dark": false
+   }
+  },
+  {
+   "text": "Die Nachricht kam die ganze Zeit von dir selbst aus der Zukunft.",
+   "see": "Die Enthüllung wird klar: Die Nachrichten stammten aus deiner eigenen Zukunft.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "clock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "pupils",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  }
+ ]
+}
