@@ -1,8 +1,8 @@
 {
- "updated": 1797353829.649645,
+ "updated": 1797355545.4549885,
  "enough": true,
  "counted": 93,
- "total": 94,
+ "total": 95,
  "needed": 6,
  "categories": [
   {
@@ -72,10 +72,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 9,
-   "avg_views": 1424,
+   "avg_views": 1425,
    "avg_likes": 35.1,
-   "like_rate": 2.47,
-   "avg_score": 1977
+   "like_rate": 2.46,
+   "avg_score": 1978
   },
   {
    "slug": "storys",
@@ -142,9 +142,9 @@
   "countdown",
   "nummer",
   "spiegel",
+  "glas",
   "lied",
-  "bekanntes",
-  "glas"
+  "erkennst"
  ],
  "top": [
   {

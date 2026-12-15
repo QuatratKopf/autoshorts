@@ -1,721 +1,4 @@
 {
- "2026-12-14 18:00": {
-  "category": "motivation",
-  "topic": "Du bist nicht müde, du bist nur unerfüllt",
-  "trend": null,
-  "script": {
-   "title": "Du bist nicht faul. Du bist nur unerfüllt.",
-   "description": "Du bist nicht faul. Du bist einfach nur unerfüllt.\nErfahre, warum dein Gehirn nach Sinn sucht und wie du aus dem Trott ausbrichst.\nScrollst du noch oder lebst du schon?",
-   "hashtags": [
-    "#shorts",
-    "#fyp",
-    "#viral",
-    "#motivation",
-    "#mindset",
-    "#selbstvertrauen",
-    "#erfolg"
-   ],
-   "tags": [
-    "motivation",
-    "mindset",
-    "disziplin",
-    "fokus",
-    "ziele erreichen",
-    "persönlichkeitsentwicklung",
-    "produktivität",
-    "erfolg",
-    "leben verändern",
-    "lebenssinn"
-   ],
-   "thumbnail": {
-    "place": "bedroom",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "phone"
-    ],
-    "weather": "",
-    "image": "Close-up of a young person staring blankly at a glowing phone screen in a dark room, exaggerated tired facial expression, strong contrast, empty space in the upper third for text",
-    "text": "DU BIST NICHT FAUL"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "schwarz",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "schwarz",
-     "gender": "w",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Du bist nicht faul. Du bist einfach nur unerfüllt.",
-     "image": "A young person lying in bed at night, staring blankly at a glowing smartphone screen, dark room.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "nicht faul",
-      "abgelenkt"
-     ],
-     "overlay": null,
-     "see": "Du sitzt im Schlafzimmer auf dem Bett und schaust erschöpft.",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dark messy bedroom with a bed, a desk, and scattered clothes, blue night light",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und genau dieser Irrtum zerstört gerade deinen Alltag.",
-     "image": "The person sits up abruptly in bed, looking determined, holding the phone tightly.",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Jetzt"
-     ],
-     "overlay": null,
-     "see": "Du stehst im Flur und betrachtest dein Handy.",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du scrollst bis drei Uhr nachts durch Videos.",
-     "image": "Close-up of thumbs frantically swiping on a bright phone screen in the dark.",
-     "who": [],
-     "place": "bedroom",
-     "camera": "shake",
-     "sfx": "tick",
-     "highlight": [
-      "drei Uhr"
-     ],
-     "overlay": {
-      "type": "phone",
-      "mode": "lock",
-      "value": "03:00",
-      "kicker": "NACHT",
-      "text": "Noch ein Video."
-     },
-     "see": "Du liegst nachts im Bett und scrollst auf dem Smartphone.",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dark messy bedroom with a bed, a desk, and scattered clothes, blue night light",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Akku stirbt, aber du machst einfach weiter.",
-     "image": "The phone screen flickers and shows a low battery warning while the person watches intently.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "weiter"
-     ],
-     "overlay": null,
-     "see": "Das Handy-Display flackert im dunklen Zimmer.",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dark messy bedroom with a bed, a desk, and scattered clothes, blue night light",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am nächsten Morgen quälst du dich aus den Federn.",
-     "image": "The person stumbles out of bed, looking exhausted and rubbing their tired eyes.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "quälst du dich"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "07:00 UHR"
-     },
-     "see": "Du quälst dich morgens im Schlafzimmer aus dem Bett.",
-     "time": "day",
-     "weather": "cold",
-     "props": [
-      "bed"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shiver",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "Dark messy bedroom with a bed, a desk, and scattered clothes, blue night light",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du suchst stundenlang Ausreden für deine Angst.",
-     "image": "The person paces nervously around the room, staring at the floor with folded arms.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Ausreden",
-      "Angst"
-     ],
-     "overlay": null,
-     "see": "Du stehst im Wohnzimmer und suchst nach Ausreden.",
-     "time": "day",
-     "props": [
-      "sofa"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Angst vor dem allerersten echten Schritt.",
-     "image": "The person stands right in front of the closed bedroom door, hesitant to open it.",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "ersten Schritt"
-     ],
-     "overlay": null,
-     "see": "Du stehst vor der Haustür und zögerst.",
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, dir fehlt einfach nur die nötige Disziplin.",
-     "image": "The person sits at the desk, looking at a blank notebook with a disappointed expression.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Disziplin"
-     ],
-     "overlay": null,
-     "see": "Du sitzt am Schreibtisch und denkst nach.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Falsch. Dein Gehirn will einfach nur echten Sinn.",
-     "image": "A stylized brain glowing softly in the air in front of the person.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "echten Sinn"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ECHTER SINN"
-     },
-     "see": "Das Gehirn leuchtet als rosa Symbol im Kopf auf.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein leerer Tag erzeugt pure mentale Erschöpfung.",
-     "image": "Grey dust particles floating in a quiet, uninspiring room, no movement.",
-     "who": [],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "mentale Leere"
-     ],
-     "overlay": null,
-     "see": "Du sitzt erschöpft am Küchentisch.",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du bist nicht müde. Du bist nur unerfüllt.",
-     "image": "The person looks out the window into the bright daylight, realizing something important.",
-     "who": [
-      "du"
-     ],
-     "place": "bathroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "unerfüllt"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "UNERFÜLLT",
-      "color": "orange"
-     },
-     "see": "Du schaust in den Spiegel im Badezimmer.",
-     "time": "day",
-     "props": [
-      "glass"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Schluss mit dem ständigen Warten auf den perfekten Moment.",
-     "image": "The person slams a notebook shut with a sudden burst of energy and determination.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Schluss"
-     ],
-     "overlay": null,
-     "see": "Du stehst entschlossen im Wohnzimmer auf.",
-     "time": "day",
-     "props": [
-      "sofa"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der perfekte Moment existiert nämlich überhaupt nicht.",
-     "image": "A calendar page flipping rapidly on the desk, showing days flying past.",
-     "who": [],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "existiert nicht"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "HEUTE"
-     },
-     "see": "Die Uhr tickt an der Wand.",
-     "time": "day",
-     "props": [
-      "clock"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Es gibt nur diesen einen winzigen Augenblick.",
-     "image": "The person puts on shoes quickly, standing by the hallway door ready to leave.",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "winzigen Augenblick"
-     ],
-     "overlay": null,
-     "see": "Du stehst im Flur und machst den ersten Schritt.",
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Fang einfach an. Mach die erste kleine Aufgabe.",
-     "image": "The person opens the door and steps outside into the fresh air and sunlight.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "pan_left",
-     "sfx": "ding",
-     "highlight": [
-      "Fang einfach an"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ERSTER SCHRITT"
-     },
-     "see": "Du greifst nach dem Stift auf dem Tisch.",
-     "time": "day",
-     "props": [
-      "stift"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Schreib diesen einen wichtigen Satz auf das Papier.",
-     "image": "Close-up of a hand writing down a clear goal with a pen on crisp white paper.",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Satz auf"
-     ],
-     "overlay": null,
-     "see": "Du schreibst einen Satz auf das Papier.",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Geh raus und atme die kalte Luft ein.",
-     "image": "The person takes a deep breath outside, chest expanding, looking up at the sky.",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Geh raus"
-     ],
-     "overlay": null,
-     "see": "Du gehst nach draußen in die kalte Luft.",
-     "time": "day",
-     "weather": "cold",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "offleft",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jeder große Weg beginnt mit einem winzigen Schritt.",
-     "image": "A pair of sneakers walking forward along a clear path in a green park.",
-     "who": [],
-     "place": "park",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "winzigen Schritt"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "LOS GEHTS"
-     },
-     "see": "Du gehst vorwärts auf einem großen Weg.",
-     "time": "day",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Du bist nicht faul. Du bist nur unerfüllt.",
-  "created": 1797251416.662487
- },
  "2026-12-14 21:00": {
   "category": "comedy",
   "topic": "Vier peinliche Dating-App-Momente, die jeder aus der Generation Z kennt – und warum mein eigenes Smartphone am Ende meine peinlichsten Nachrichten als Buch veröffentlicht hat",
@@ -3018,5 +2301,683 @@
   "needs": [],
   "title": "Was wenn die Sahara plötzlich ein Ozean wäre?",
   "created": 1797337465.8945618
+ },
+ "2026-12-15 21:00": {
+  "category": "tiere",
+  "topic": "Das Tier, das im dunklen Ozean leuchtet und mit einem eigenen Bio-Scheinwerfer seine Beute blendet",
+  "trend": null,
+  "script": {
+   "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
+   "description": "Ein Tier leuchtet im Ozean und macht Jagd\nIn dreitausend Metern Tiefe nutzt dieses Wesen Biolumineszenz wie eine Taschenlampe.\nWürdest du lieber im All oder in der Tiefsee tauchen?",
+   "hashtags": [
+    "#shorts",
+    "#tierfakten",
+    "#tiefsee",
+    "#wissen",
+    "#lernenauf-tiktok",
+    "#viral"
+   ],
+   "tags": [
+    "Tiefsee",
+    "Biolumineszenz",
+    "Tierwelt",
+    "Tierfakten",
+    "Anglerfisch",
+    "Meeresbewohner",
+    "Ozean",
+    "Wissenschaft"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a deep sea anglerfish luring prey with its glowing light in pitch black water",
+    "text": "LICHT IN DER TIEFE"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "gender": "w",
+     "skin": "hell"
+    },
+    "fisch": {
+     "kind": "angler",
+     "speaks": true
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein Tiefsee-Anglerfisch nutzt ein leuchtendes Organ als Köder in vollkommener Dunkelheit.",
+     "text": "Drei erstaunliche Tiefsee-Superkräfte, die wie Science-Fiction klingen.",
+     "image": "Drei erstaunliche Tiefsee-Superkräfte, die wie Science-Fiction klingen.",
+     "who": [],
+     "place": "underwater",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Superkräfte"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "event",
+     "overlay": {
+      "type": "card",
+      "text": "3 SUPERKRÄFTE"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Anglerfisch schwimmt im tiefen Ozean und lässt seine Angel leuchten.",
+     "text": "Und das letzte Tier blendet seine Beute mit einem eigenen Scheinwerfer.",
+     "image": "Und das letzte Tier blendet seine Beute mit einem eigenen Scheinwerfer.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Scheinwerfer"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "lure",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik zeigt extremen Wasserdruck in tausend Metern Tiefe.",
+     "text": "In zweitausend Metern Tiefe herrscht absolute Dunkelheit und gigantischer Druck.",
+     "image": "In zweitausend Metern Tiefe herrscht absolute Dunkelheit und gigantischer Druck.",
+     "who": [],
+     "place": "ozean",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Dunkelheit"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "TIEFE",
+      "value": "2.000 m",
+      "label": "DRUCK UND DUNKELHEIT"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "underwater",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Tiefsee-Anglerfisch lässt seine Leuchtangel im Dunkeln zappeln.",
+     "text": "Erstens, der Tiefsee-Anglerfisch lockt Beute mit leuchtenden Bakterien an.",
+     "image": "Erstens, der Tiefsee-Anglerfisch lockt Beute mit leuchtenden Bakterien an.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Anglerfisch"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "lure",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": {
+      "type": "tag",
+      "text": "NUMMER 1"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Fisch wartet ruhig, während ein kleinerer Fisch zum Licht schwimmt.",
+     "text": "Diese Bakterien erzeugen chemisches Licht ganz ohne Energieverlust durch Hitze.",
+     "image": "Diese Bakterien erzeugen chemisches Licht ganz ohne Energieverlust durch Hitze.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Bakterien"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Taucher blickt fasziniert auf die biolumineszenten Wesen im Wasser.",
+     "text": "Du denkst vielleicht, dass alle Meeresbewohner dort unten blind sind.",
+     "image": "Du denkst vielleicht, dass alle Meeresbewohner dort unten blind sind.",
+     "who": [
+      "du"
+     ],
+     "place": "underwater",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "blind"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "idle",
+       "emotion": "",
+       "emote": "?",
+       "pos": "center",
+       "to": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Nahaufnahme des Anglerfisches, wie er im Dunkeln genau hinseiht.",
+     "text": "Falsch, viele haben extrem empfindliche Augen für schwaches Licht entwickelt.",
+     "image": "Falsch, viele haben extrem empfindliche Augen für schwaches Licht entwickelt.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Falsch"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "idle",
+       "emotion": "",
+       "emote": "!",
+       "pos": "center",
+       "to": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "close",
+     "overlay": {
+      "type": "stamp",
+      "text": "FALSCH",
+      "color": "red"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik vergleicht die Effizienz von Glühbirnen mit Bio-Licht.",
+     "text": "Zweitens ist Bio-Licht fast zu hundert Prozent effizient.",
+     "image": "Zweitens ist Bio-Licht fast zu hundert Prozent effizient.",
+     "who": [],
+     "place": "ozean",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "effizient"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "compare",
+      "left": "LAMPEN",
+      "right": "BIO-LICHT",
+      "value": "10 %",
+      "sub": "99 %"
+     },
+     "overlay": {
+      "type": "tag",
+      "text": "NUMMER 2"
+     },
+     "who_desc": "",
+     "place_desc": "underwater",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Glühbirne verliert meiste Energie als Wärme.",
+     "text": "Unsere normalen Glühbirnen verwandeln meistens neunzig Prozent der Energie in Wärme.",
+     "image": "Unsere normalen Glühbirnen verwandeln meistens neunzig Prozent der Energie in Wärme.",
+     "who": [],
+     "place": "lab",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Wärme"
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [
+      "glühbirne"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "insert",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Tiefsee-Anglerfisch leuchtet kalt und hell ohne Wärme.",
+     "text": "Die Natur erschafft Licht ohne jegliche Verschwendung.",
+     "image": "Die Natur erschafft Licht ohne jegliche Verschwendung.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Natur"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik zur Temperatur in der Tiefsee knapp über dem Gefrierpunkt.",
+     "text": "Aber wie überleben diese Tiere bei minus einem Grad Wassertemperatur?",
+     "image": "Aber wie überleben diese Tiere bei minus einem Grad Wassertemperatur?",
+     "who": [],
+     "place": "ozean",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Wassertemperatur"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "graphic",
+     "graphic": {
+      "type": "question",
+      "text": "WIE ÜBERLEBEN?"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "underwater",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Anglerfisch schwimmt langsam durch das eisige Wasser.",
+     "text": "Sie senken ihren Stoffwechsel auf ein absolutes Minimum ab.",
+     "image": "Sie senken ihren Stoffwechsel auf ein absolutes Minimum ab.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Stoffwechsel"
+     ],
+     "time": "night",
+     "weather": "cold",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right",
+       "to": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": {
+      "type": "thermo",
+      "value": -1
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein kleiner Fisch schwimmt arglos auf die leuchtende Angel zu.",
+     "text": "Drittens nutzt der Anglerfisch seine Leuchte als perfekte Falle.",
+     "image": "Drittens nutzt der Anglerfisch seine Leuchte als perfekte Falle.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Falle"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "lure",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "overlay": {
+      "type": "tag",
+      "text": "NUMMER 3"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Köder leuchtet hell im dunklen Wasser.",
+     "text": "Er lässt die Angel direkt vor seinem riesigen Maul baumeln.",
+     "image": "Er lässt die Angel direkt vor seinem riesigen Maul baumeln.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Maul"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "lure",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "close",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Beutefisch wird vom Licht angezogen und kommt immer näher.",
+     "text": "Die Beute wird neugierig und schwimmt direkt ins Licht.",
+     "image": "Die Beute wird neugierig und schwimmt direkt ins Licht.",
+     "who": [],
+     "place": "underwater",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "neugierig"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "prey",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Anglerfisch reißt blitzschnell sein riesiges Maul auf.",
+     "text": "Mit einem kräftigen Unterdruck saugt er das Opfer auf.",
+     "image": "Mit einem kräftigen Unterdruck saugt er das Opfer auf.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Unterdruck"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "gape",
+       "emotion": "",
+       "emote": "!",
+       "pos": "center",
+       "to": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "shot": "wide",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Fischesmagen ist extrem dehnbar und nimmt große Nahrung auf.",
+     "text": "Sein Magen kann sich sogar verdoppeln, um riesige Mahlzeiten zu verdauen.",
+     "image": "Sein Magen kann sich sogar verdoppeln, um riesige Mahlzeiten zu verdauen.",
+     "who": [
+      "fisch"
+     ],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Magen"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "fisch",
+       "action": "full",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "to": "center",
+       "speaks": false
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": {
+      "type": "card",
+      "text": "DOPPELTE GRÖSSE"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik fasst die unublichen Phänomene der Natur zusammen.",
+     "text": "Diese Tiere beweisen, wie anpassungsfähig das Leben im Ozean ist.",
+     "image": "Diese Tiere beweisen, wie anpassungsfähig das Leben im Ozean ist.",
+     "who": [],
+     "place": "ozean",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "anpassungsfähig"
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "badge",
+      "kicker": "FASZINIEREND",
+      "text": "TIEFSEE-LEBEN"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "underwater",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "bakterium"
+  ],
+  "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
+  "created": 1797355520.5495358
  }
 }
