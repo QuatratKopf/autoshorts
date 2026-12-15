@@ -14359,5 +14359,54 @@
   "yt_thumb_at": 1797355543.2723417,
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
+ },
+ {
+  "id": 350,
+  "category": "tiere",
+  "topic": "Das Tier, das im dunklen Ozean leuchtet und mit einem eigenen Bio-Scheinwerfer seine Beute blendet",
+  "status": "published",
+  "created": 1797365610.556184,
+  "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
+  "description": "Ein Tier leuchtet im Ozean und macht Jagd\nIn dreitausend Metern Tiefe nutzt dieses Wesen Biolumineszenz wie eine Taschenlampe.\nWürdest du lieber im All oder in der Tiefsee tauchen?",
+  "hashtags": [
+   "#shorts",
+   "#tierfakten",
+   "#tiefsee",
+   "#wissen",
+   "#lernenauf-tiktok",
+   "#viral"
+  ],
+  "tags": [
+   "Tiefsee",
+   "Biolumineszenz",
+   "Tierwelt",
+   "Tierfakten",
+   "Anglerfisch",
+   "Meeresbewohner",
+   "Ozean",
+   "Wissenschaft"
+  ],
+  "thumb_text": "LICHT IN DER TIEFE",
+  "missing": null,
+  "cover_ms": 72969,
+  "yt_duration": 60.2,
+  "duration": 72.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b21a21652fa7e9558a72b1b",
+  "yt_status": "public",
+  "yt_id": "q4b7IhbdoLQ",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b21a21652fa7e9558a72b1b",
+  "error": null,
+  "yt_thumb_at": 1797366474.1706238,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

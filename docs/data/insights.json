@@ -1,8 +1,8 @@
 {
- "updated": 1797364691.6202989,
+ "updated": 1797366477.5958347,
  "enough": true,
  "counted": 93,
- "total": 95,
+ "total": 96,
  "needed": 6,
  "categories": [
   {
@@ -142,9 +142,9 @@
   "countdown",
   "nummer",
   "spiegel",
-  "erkennst",
-  "bekanntes",
-  "lied"
+  "lied",
+  "glas",
+  "erkennst"
  ],
  "top": [
   {
