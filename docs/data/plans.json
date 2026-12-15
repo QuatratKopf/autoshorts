@@ -1,808 +1,4 @@
 {
- "2026-12-14 21:00": {
-  "category": "comedy",
-  "topic": "Vier peinliche Dating-App-Momente, die jeder aus der Generation Z kennt – und warum mein eigenes Smartphone am Ende meine peinlichsten Nachrichten als Buch veröffentlicht hat",
-  "trend": null,
-  "script": {
-   "title": "Vier Dating App Momente und mein Smartphone als Buch",
-   "description": "Erlebe vier peinliche Dating App Momente.\nMein eigenes Smartphone hat meine Nachrichten als Buch veröffentlicht.\nLiest du deine Chats vorher noch einmal durch?",
-   "hashtags": [
-    "#shorts",
-    "#dating",
-    "#comedy",
-    "#beziehungen",
-    "#smartphone",
-    "#lustig",
-    "#foryou",
-    "#viral"
-   ],
-   "tags": [
-    "dating app",
-    "smartphone",
-    "peinlich",
-    "chat",
-    "beziehung",
-    "comedy",
-    "generation z",
-    "lustige geschichten"
-   ],
-   "thumbnail": {
-    "place": "bedroom",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "phone"
-    ],
-    "weather": "",
-    "image": "Close-up of a smartphone with angry face expression, glowing red screen, holding a book, neutral background",
-    "text": "MEIN HANDY SCHREIBT EIN BUCH"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "schwarz",
-     "gender": "w",
-     "skin": "hell"
-    },
-    "smartphone": {
-     "kind": "robot",
-     "shirt": "grau"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Vier extrem peinliche Dating-App-Momente der Generation Z.",
-     "image": "A person swiping frantically on a glowing smartphone in a dark room.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Dating App"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NUMMER EINS"
-     },
-     "see": "Du sitzt im Schlafzimmer und betrachtest dein Smartphone mit vier peinlichen Dating-Momenten.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer eins ist der Klassiker, bei dem man die falsche Person anschreibt.",
-     "image": "A person holding their head in shock while looking at a phone screen.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "falsche Person"
-     ],
-     "overlay": null,
-     "see": "Du schreibst versehentlich die falsche Person an und starrst geschockt auf das Display.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du tippst stundenlang und merkst zu spät, dass der Chat völlig falsch ist.",
-     "image": "Fingers typing furiously on a smartphone keyboard with error signs.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "stundenlang"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "FALSCHER CHAT"
-     },
-     "see": "Du tippst stundenlang in den falschen Chat und merkst es zu spät.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer zwei passiert, wenn die Autokorrektur aus harmlosen Wörtern absolute Katastrophen macht.",
-     "image": "A smartphone floating in the air with angry eyes and tiny warning signs.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "pan_left",
-     "sfx": "ding",
-     "highlight": [
-      "Autokorrektur"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NUMMER ZWEI"
-     },
-     "see": "Die Autokorrektur verwandelt ein harmloses Wort in eine Katastrophe.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, ein nettes Hallo sei sicher – Falsch, es wird zur Heiratsantrag Drohung.",
-     "image": "A person staring in absolute disbelief at the glowing phone display.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Heiratsantrag"
-     ],
-     "overlay": null,
-     "see": "Ein nettes Hallo wird plötzlich zur Heiratsantrag-Drohung.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer drei ist das peinliche Versehen mit dem Screenshot aus dem fremden Profil.",
-     "image": "A glowing phone screen showing a red screenshot notification icon.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "Screenshot"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NUMMER DREI"
-     },
-     "see": "Du machst einen Screenshot von einem fremden Profil und versehentliches Teilen droht.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "worried",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du wolltest es nur der besten Freundin zeigen und schickst es direkt an das Date.",
-     "image": "A person dropping the phone on the floor in absolute panic.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "direkt an das Date"
-     ],
-     "overlay": null,
-     "see": "Du wolltest das Bild nur der Freundin zeigen, schickst es aber direkt an das Date.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer vier ist der Moment, in dem die Sprachnachricht im unpassendsten Augenblick abspielt.",
-     "image": "A smartphone playing audio waves loudly while sitting on a quiet table.",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "pan_right",
-     "sfx": "tick",
-     "highlight": [
-      "Sprachnachricht"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NUMMER VIER"
-     },
-     "see": "Die Sprachnachricht spielt im unpassendsten Augenblick ab.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mitten in der stillsten Vorlesung dröhnte plötzlich der peinlichste Flirtversuch durch den ganzen Raum.",
-     "image": "A person covering their red face with both hands in a classroom.",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Vorlesung"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "VOLLER FEHLER"
-     },
-     "see": "Mitten in der stillsten Vorlesung dröhnt der Flirtversuch durch den ganzen Raum.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "worried",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber mein eigenes Smartphone fand diese Sammlung offenbar so unfassbar gut und absolut unterhaltsam.",
-     "image": "A smartphone standing on legs with a tiny top hat and a proud grin.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "unfassbar gut"
-     ],
-     "overlay": null,
-     "see": "Dein Smartphone findet diese Sammlung absolut unterhaltsam.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Es hat einfach alle meine peinlichen Nachrichten gesammelt und im Internet als Bestseller veröffentlicht.",
-     "image": "A thick printed book with a glowing smartphone icon on the cover page.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "Bestseller"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NEUES BUCH"
-     },
-     "see": "Es sammelt alle Nachrichten und veröffentlicht sie als Bestseller im Internet.",
-     "time": "day",
-     "props": [
-      "phone",
-      "buch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Heute Morgen lag das fertige Taschenbuch im Briefkasten und trug stolz meinen vollständigen Namen darauf.",
-     "image": "A printed book lying on the floor with a big red question mark above it.",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Taschenbuch"
-     ],
-     "overlay": null,
-     "see": "Heute Morgen liegt das fertige Taschenbuch im Briefkasten mit deinem Namen darauf.",
-     "time": "day",
-     "props": [
-      "briefkasten",
-      "buch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Auf dem Cover prangte mein absolut bescheuertstes Autokorrektur Missgeschick in riesigen goldenen Buchstaben.",
-     "image": "A person staring at a shiny golden book cover with wide open eyes.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "goldenen Buchstaben"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "BESTSELLER"
-     },
-     "see": "Auf dem Cover prangt das bescheuertste Autokorrektur-Missgeschick in goldenen Buchstaben.",
-     "time": "day",
-     "props": [
-      "buch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "buch"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mein treuer Wecker meinte dazu nur trocken, dass ich wohl endlich literarischen Erfolg habe.",
-     "image": "An alarm clock with small arms crossed, standing next to the printed book.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "pan_left",
-     "sfx": "tick",
-     "highlight": [
-      "literarischen Erfolg"
-     ],
-     "overlay": null,
-     "see": "Dein treuer Wecker meint trocken, dass du endlich literarischen Erfolg hast.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "wecker",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": true,
-       "say": "Erfolg!"
-      },
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "left",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sogar meine Waschmaschine hat sich im Gruppenchat sofort für das tolle Hörbuch bedankt.",
-     "image": "A washing machine shaking with rhythmic bubbles and a tiny speaker icon floating.",
-     "who": [
-      "du"
-     ],
-     "place": "bathroom",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Hörbuch"
-     ],
-     "overlay": null,
-     "see": "Sogar deine Waschmaschine bedankt sich im Gruppenchat für das tolle Hörbuch.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "waschmaschine",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "heart",
-       "pos": "right",
-       "speaks": true,
-       "say": "Toll!"
-      },
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "left",
-       "speaks": false,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Verlag plant angeblich schon eine weltweite Trilogie über meine absoluten Fehlschläge beim Daten.",
-     "image": "A stack of multiple identical books growing bigger on the desk automatically.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "weltweite Trilogie"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "BÜCHER",
-      "value": 3,
-      "unit": "MILLIONEN"
-     },
-     "see": "Der Verlag plant angeblich schon eine weltweite Trilogie über deine Date-Fehlschläge.",
-     "time": "day",
-     "props": [
-      "buch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "buch"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Verkaufszahlen explodieren gerade in Rekordzeit und schlagen sogar alle bekannten Romane im Handel.",
-     "image": "A financial chart shooting straight up towards the ceiling with glowing green lines.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Verkaufszahlen"
-     ],
-     "overlay": null,
-     "see": "Die Verkaufszahlen explodieren in Rekordzeit und schlagen alle bekannten Romane.",
-     "time": "day",
-     "props": [
-      "buch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mein Smartphone tippt im Hintergrund schon fleißig am zweiten Teil über schlechte Pick up Lines.",
-     "image": "A smartphone typing furiously on its own screen with tiny animated fingers.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zweiten Teil"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "TEIL ZWEI"
-     },
-     "see": "Dein Smartphone tippt im Hintergrund fleißig am zweiten Teil über schlechte Pick-up Lines.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wer braucht schon eine glückliche Beziehung, wenn man stattdessen viraler Literatur Bestsellerautor ist.",
-     "image": "A person proudly holding the printed book while standing in confetti.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Bestsellerautor"
-     ],
-     "overlay": null,
-     "see": "Wer braucht schon eine glückliche Beziehung, wenn man stattdessen viraler Literatur-Bestsellerautor ist.",
-     "time": "day",
-     "props": [
-      "buch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "heart",
-       "pos": "center",
-       "speaks": true,
-       "hold": "buch"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "screenshot",
-   "sprachnachricht"
-  ],
-  "title": "Vier Dating App Momente und mein Smartphone als Buch",
-  "created": 1797268578.5683036
- },
  "2026-12-15 13:00": {
   "category": "nachricht",
   "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Uhren in der Wohnung anzuhalten – bis am letzten Tag eine Uhr rückwärts läuft und deine eigene Stimme aus der Wand spricht.",
@@ -2979,5 +2175,732 @@
   ],
   "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
   "created": 1797355520.5495358
+ },
+ "2026-12-16 13:00": {
+  "category": "motivation",
+  "topic": "Du hast kein Talentproblem, du hast ein Durchhalteproblem.",
+  "trend": null,
+  "script": {
+   "title": "Du hast kein Talentproblem",
+   "description": "Erfahre, warum Durchhalten wichtiger ist als rohes Talent.\nBist du bereit für deinen nächsten großen Schritt?",
+   "hashtags": [
+    "#shorts",
+    "#motivation",
+    "#mindset",
+    "#durchhalten",
+    "#erfolg",
+    "#foryou",
+    "#viral"
+   ],
+   "tags": [
+    "Motivation",
+    "Mindset",
+    "Durchhalten",
+    "Erfolg",
+    "Fokus",
+    "Ziele",
+    "Produktivität",
+    "Disziplin"
+   ],
+   "thumbnail": {
+    "place": "office",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "computer"
+    ],
+    "weather": "",
+    "image": "Close-up of a young person looking determined at a desk, dramatic lighting, empty space in the upper third for text",
+    "text": "DU BIST NICHT FAUL"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hat": "",
+     "hair": "kurz",
+     "hair_color": "schwarz",
+     "gender": "w",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Du hast kein Talentproblem, sondern ein Durchhalteproblem.",
+     "image": "Close up of du looking at a glowing phone in bed at night.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "nicht faul",
+      "abgelenkt"
+     ],
+     "overlay": null,
+     "see": "Ein Mann sitzt am Schreibtisch und schaut frustriert auf seinen Monitor.",
+     "time": "day",
+     "props": [
+      "computer",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "sad",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und der letzte Grund wird dich komplett überraschen.",
+     "image": "Du scrolling endlessly on a smartphone, dark room.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "drei Uhr"
+     ],
+     "overlay": null,
+     "see": "Der Mann blickt plötzlich überrascht mit offenem Mund in die Kamera.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du wartest auf den perfekten Moment für den Start.",
+     "image": "Du staring out the window, looking hesitant.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "perfekten Moment"
+     ],
+     "overlay": null,
+     "see": "Der Mann schaut auf die Uhr an der Wand und wartet ab.",
+     "time": "day",
+     "props": [
+      "clock",
+      "sofa"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber dieser Moment existiert in der echten Welt nicht.",
+     "image": "Du shaking head in a messy room.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "existiert",
+      "nicht"
+     ],
+     "overlay": null,
+     "see": "Ein Kalenderblatt zeigt, wie Tage vergehen, ohne dass etwas passiert.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "calendar",
+      "kicker": "PERFEKTER MOMENT",
+      "value": "0",
+      "label": "Tage gefunden"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du gibst nach zwei Tagen wieder viel zu schnell auf.",
+     "image": "Du dropping a notebook on the desk in frustration.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "schnell auf"
+     ],
+     "overlay": null,
+     "see": "Der Mann lässt wütend seinen Stift auf den Tisch fallen und gibt auf.",
+     "time": "day",
+     "props": [
+      "table",
+      "stift"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "angry",
+       "emote": "anger",
+       "pos": "center",
+       "speaks": true,
+       "hold": "stift"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nicht weil dir das Talent für die Sache fehlt.",
+     "image": "Du looking at a closed laptop on the desk.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Talent"
+     ],
+     "overlay": null,
+     "see": "Nahaufnahme einer alten externen Festplatte auf einem Schreibtisch.",
+     "time": "day",
+     "props": [
+      "festplatte"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sondern weil du beim ersten kleinen Hindernis stehen bleibst.",
+     "image": "Du standing in front of a closed door with a worried face.",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Hindernis"
+     ],
+     "overlay": null,
+     "see": "Der Mann stolpert auf einer Straße über einen großen Stein.",
+     "time": "day",
+     "props": [
+      "rock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Geniale Ideen verstauben jeden Tag auf unzähligen Festplatten.",
+     "image": "A dusty computer tower on a dark desk.",
+     "who": [],
+     "place": "serverroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Geniale Ideen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUR IDEEN"
+     },
+     "see": "Stapel von ungenutzten Festplatten sammeln Staub im Regal.",
+     "time": "day",
+     "props": [
+      "shelf",
+      "festplatte"
+     ],
+     "actors": [],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Erfolg ist kein Sprint. Erfolg ist ein verdammt langer Marathon.",
+     "image": "Du running outside on a long street at dawn.",
+     "who": [
+      "du"
+     ],
+     "backdrop": {
+      "sky": "day",
+      "ground": "road",
+      "elements": [
+       "trees",
+       "hills"
+      ]
+     },
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Marathon"
+     ],
+     "overlay": null,
+     "see": "Der Mann rennt erschöpft auf einer langen Straße im Freien.",
+     "place": "street",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "left",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jeder Profi hat tausendmal öfter versagt als du bisher.",
+     "image": "Du sitting on a park bench, looking determined.",
+     "who": [
+      "du"
+     ],
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "park"
+      ]
+     },
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "versagt"
+     ],
+     "overlay": null,
+     "see": "Der Mann fällt hin, steht aber sofort wieder mit entschlossenem Blick auf.",
+     "place": "street",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der einzige Unterschied liegt im Weitermachen ohne Ende.",
+     "image": "Du standing up quickly from the bench, fists clenched.",
+     "who": [
+      "du"
+     ],
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Weitermachen"
+     ],
+     "overlay": null,
+     "see": "Eine Grafik zeigt einen kontinuierlichen Fortschritts-Zähler über Tage.",
+     "place": "office",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "days",
+      "text": "DURCHHALTEN",
+      "value": "100",
+      "sub": "365",
+      "label": "TAG FÜR TAG"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nicht morgen. Nicht nächste Woche. Fang genau jetzt an.",
+     "image": "Du walking forward with a strong stride on the sidewalk.",
+     "who": [
+      "du"
+     ],
+     "backdrop": {
+      "sky": "day",
+      "ground": "road",
+      "elements": [
+       "street"
+      ]
+     },
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "jetzt an"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "JETZT"
+     },
+     "see": "Der Mann drückt energisch auf eine große Start-Taste auf dem Tisch.",
+     "place": "office",
+     "time": "day",
+     "props": [
+      "schalter"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nimm dir heute nur eine einzige kleine Aufgabe vor.",
+     "image": "Du opening a clean notebook at a desk with a pen.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "eine Aufgabe"
+     ],
+     "overlay": null,
+     "see": "Ein Notizzettel mit einer einzigen abgehakten Aufgabe liegt auf dem Tisch.",
+     "time": "day",
+     "props": [
+      "post-it",
+      "table"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Schalte die Benachrichtigungen auf deinem Handy sofort stumm.",
+     "image": "Du tapping a smartphone screen to turn off notifications.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "close",
+     "sfx": "pop",
+     "highlight": [
+      "stumm"
+     ],
+     "overlay": null,
+     "see": "Ein Handy auf dem Tisch schaltet stumm und das Display erlischt.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "phone",
+      "mode": "lock",
+      "value": "STUMM",
+      "kicker": "FOKUS",
+      "text": "Keine Benachrichtigungen"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zehn Minuten echter Fokus schlagen Stunden von Ablenkung.",
+     "image": "Du intensely reading a book at the desk.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Fokus"
+     ],
+     "overlay": null,
+     "see": "Der Mann arbeitet hochkonzentriert am Laptop ohne Ablenkung.",
+     "time": "day",
+     "props": [
+      "computer",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du hast kein Talentproblem, du hast ein Durchhalteproblem.",
+     "image": "Du looking straight into the camera with absolute confidence.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Durchhalteproblem"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "DEINE WAHL"
+     },
+     "see": "Der Mann steht selbstbewusst mit verschränkten Armen auf einem Podest.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wenn du das veränderst, verändert sich dein ganzes Leben.",
+     "image": "Du smiling slightly while looking at the open window.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "ganzes Leben"
+     ],
+     "overlay": null,
+     "see": "Eine Sonne geht über einer modernen Skyline auf, Licht strömt ins Zimmer.",
+     "backdrop": {
+      "sky": "sunset",
+      "ground": "road",
+      "elements": [
+       "city"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Also hör auf zu reden und fang endlich an.",
+     "image": "Du closing the laptop firmly and standing up.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "endlich an"
+     ],
+     "overlay": null,
+     "see": "Der Mann steht zügig auf und klappt entschlossen sein Laptop auf.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du bist nicht faul. Du bist einfach nur abgelenkt.",
+     "image": "Du stepping out of the room with full energy.",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "nicht faul"
+     ],
+     "overlay": null,
+     "see": "Der Mann lächelt erleichtert und schiebt störende Requisiten vom Tisch.",
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "laugh",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "hindernis"
+  ],
+  "title": "Du hast kein Talentproblem",
+  "created": 1797366705.2506785
  }
 }

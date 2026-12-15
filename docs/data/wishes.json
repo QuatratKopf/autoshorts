@@ -1335,5 +1335,9 @@
  "bakterium": {
   "n": 1,
   "last": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee"
+ },
+ "hindernis": {
+  "n": 1,
+  "last": "Du hast kein Talentproblem"
  }
 }
