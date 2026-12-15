@@ -1,5 +1,5 @@
 {
- "updated": 1797375555.0361881,
+ "updated": 1797377361.4541779,
  "enough": true,
  "counted": 93,
  "total": 96,
@@ -75,7 +75,7 @@
    "avg_views": 1425,
    "avg_likes": 35.1,
    "like_rate": 2.46,
-   "avg_score": 1978
+   "avg_score": 1979
   },
   {
    "slug": "storys",
@@ -142,9 +142,9 @@
   "countdown",
   "nummer",
   "spiegel",
-  "glas",
+  "bekanntes",
   "erkennst",
-  "lied"
+  "glas"
  ],
  "top": [
   {
@@ -171,11 +171,11 @@
    "id": 168,
    "title": "Warum du ausgerechnet auf Beerdigungen lachen musst",
    "category": "comedy",
-   "views": 3963,
+   "views": 3964,
    "likes": 55,
    "comments": 1,
    "shares": 0,
-   "score": 4818
+   "score": 4819
   },
   {
    "id": 339,
