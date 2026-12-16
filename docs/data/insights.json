@@ -1,5 +1,5 @@
 {
- "updated": 1797434486.4328098,
+ "updated": 1797436291.379404,
  "enough": true,
  "counted": 95,
  "total": 97,
@@ -66,7 +66,7 @@
    "avg_views": 1590,
    "avg_likes": 32.1,
    "like_rate": 2.02,
-   "avg_score": 2080
+   "avg_score": 2079
   },
   {
    "slug": "tiere",
@@ -110,8 +110,8 @@
    "n": 6,
    "avg_views": 999,
    "avg_likes": 19.8,
-   "like_rate": 1.98,
-   "avg_score": 1302
+   "like_rate": 1.99,
+   "avg_score": 1301
   }
  ],
  "weights": {
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3666,
+   "views": 3664,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5191
+   "score": 5189
   },
   {
    "id": 168,
