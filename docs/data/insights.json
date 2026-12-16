@@ -1,5 +1,5 @@
 {
- "updated": 1797429096.2738237,
+ "updated": 1797430873.0224626,
  "enough": true,
  "counted": 95,
  "total": 97,
@@ -110,8 +110,8 @@
    "n": 6,
    "avg_views": 999,
    "avg_likes": 19.8,
-   "like_rate": 1.99,
-   "avg_score": 1301
+   "like_rate": 1.98,
+   "avg_score": 1302
   }
  ],
  "weights": {
@@ -138,8 +138,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
@@ -181,11 +181,11 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1857,
+   "views": 1859,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3762
+   "score": 3764
   },
   {
    "id": 46,
