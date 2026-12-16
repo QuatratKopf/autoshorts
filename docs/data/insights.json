@@ -1,5 +1,5 @@
 {
- "updated": 1797417137.4108078,
+ "updated": 1797419001.9256623,
  "enough": true,
  "counted": 94,
  "total": 96,
@@ -108,7 +108,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 6,
-   "avg_views": 998,
+   "avg_views": 999,
    "avg_likes": 19.8,
    "like_rate": 1.99,
    "avg_score": 1301
@@ -122,11 +122,11 @@
   "comedy": 1.2,
   "vergleich": 0.93,
   "motivation": 1.24,
-  "nachricht": 0.59
+  "nachricht": 0.58
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1535 Aufrufe, 5.17 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 998 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 999 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2261 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
@@ -181,11 +181,11 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1856,
+   "views": 1857,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3761
+   "score": 3762
   },
   {
    "id": 46,
