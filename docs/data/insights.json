@@ -1,5 +1,5 @@
 {
- "updated": 1797438092.4669535,
+ "updated": 1797439877.8323553,
  "enough": true,
  "counted": 96,
  "total": 97,
@@ -138,8 +138,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
@@ -213,11 +213,11 @@
    "id": 350,
    "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
    "category": "tiere",
-   "views": 260,
+   "views": 259,
    "likes": 9,
    "comments": 0,
    "shares": 0,
-   "score": 395
+   "score": 394
   },
   {
    "id": 44,
