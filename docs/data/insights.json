@@ -1,5 +1,5 @@
 {
- "updated": 1797456492.6061852,
+ "updated": 1797458311.1609206,
  "enough": true,
  "counted": 96,
  "total": 99,
@@ -111,7 +111,7 @@
    "avg_views": 1001,
    "avg_likes": 19.8,
    "like_rate": 1.98,
-   "avg_score": 1303
+   "avg_score": 1304
   }
  ],
  "weights": {
@@ -138,8 +138,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
