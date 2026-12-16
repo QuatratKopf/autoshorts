@@ -1,5 +1,5 @@
 {
- "updated": 1797384560.9807117,
+ "updated": 1797386366.4031115,
  "enough": true,
  "counted": 93,
  "total": 96,
@@ -139,23 +139,23 @@
  "words_bad": [
   "remix",
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "lied",
-  "erkennst",
-  "glas"
+  "glas",
+  "bekanntes"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2755,
+   "views": 2758,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6905
+   "score": 6908
   },
   {
    "id": 314,
