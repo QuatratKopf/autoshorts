@@ -1,8 +1,8 @@
 {
- "updated": 1797449847.0526807,
+ "updated": 1797452795.4982889,
  "enough": true,
  "counted": 96,
- "total": 98,
+ "total": 99,
  "needed": 6,
  "categories": [
   {
@@ -11,7 +11,7 @@
    "n": 9,
    "avg_views": 1536,
    "avg_likes": 79.3,
-   "like_rate": 5.16,
+   "like_rate": 5.17,
    "avg_score": 2757
   },
   {
@@ -90,7 +90,7 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 10,
-   "avg_views": 1309,
+   "avg_views": 1310,
    "avg_likes": 32.5,
    "like_rate": 2.48,
    "avg_score": 1821
@@ -111,7 +111,7 @@
    "avg_views": 1000,
    "avg_likes": 19.8,
    "like_rate": 1.98,
-   "avg_score": 1302
+   "avg_score": 1303
   }
  ],
  "weights": {
@@ -122,10 +122,10 @@
   "comedy": 1.22,
   "vergleich": 0.95,
   "motivation": 1.26,
-  "nachricht": 0.59
+  "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1536 Aufrufe, 5.16 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1536 Aufrufe, 5.17 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1000 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2223 zu 1569 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
@@ -213,11 +213,11 @@
    "id": 350,
    "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
    "category": "tiere",
-   "views": 264,
+   "views": 267,
    "likes": 9,
    "comments": 0,
    "shares": 0,
-   "score": 399
+   "score": 402
   },
   {
    "id": 44,

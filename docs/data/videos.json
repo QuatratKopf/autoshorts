@@ -14509,6 +14509,57 @@
   "error": null,
   "yt_thumb_at": 1797441622.0110292,
   "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
+  "tt_url": "https://www.tiktok.com/@wissens..wert/video/7719951779789671713?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 353,
+  "category": "comedy",
+  "topic": "Vier peinliche Momente beim Gaming, die jeder kennt – und warum meine eigene Spielekonsole mich am Ende aus dem Zimmer geworfen hat",
+  "status": "published",
+  "created": 1797452020.365506,
+  "title": "Vier peinliche Gaming-Momente, die JEDER kennt",
+  "description": "Erkennst du dich in diesen vier peinlichen Gaming-Momenten wieder?\nVom Wutanfall bis zur stummen Konsole – diese Situationen hat jeder Gamer erlebt.\nWelcher Moment ist dir am häufigsten passiert?",
+  "hashtags": [
+   "#shorts",
+   "#gaming",
+   "#gamer",
+   "#zocken",
+   "#lustig",
+   "#relatable",
+   "#comedy",
+   "#fyp"
+  ],
+  "tags": [
+   "gaming peinlich",
+   "gamer momente",
+   "zocken lustig",
+   "konsole peinlich",
+   "ragequit",
+   "gaming meme",
+   "deutsch gaming"
+  ],
+  "thumb_text": "PEINLICHE GAMING-MOMENTE",
+  "missing": null,
+  "cover_ms": 77999,
+  "yt_duration": 63.7,
+  "duration": 77.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b22f2fc931dc8a1e0a60276",
+  "yt_status": "public",
+  "yt_id": "aI4etMWCN5Q",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b22f2fc931dc8a1e0a60276",
+  "error": null,
+  "yt_thumb_at": 1797452792.3906941,
+  "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

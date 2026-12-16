@@ -1,682 +1,4 @@
 {
- "2026-12-15 21:00": {
-  "category": "tiere",
-  "topic": "Das Tier, das im dunklen Ozean leuchtet und mit einem eigenen Bio-Scheinwerfer seine Beute blendet",
-  "trend": null,
-  "script": {
-   "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
-   "description": "Ein Tier leuchtet im Ozean und macht Jagd\nIn dreitausend Metern Tiefe nutzt dieses Wesen Biolumineszenz wie eine Taschenlampe.\nWürdest du lieber im All oder in der Tiefsee tauchen?",
-   "hashtags": [
-    "#shorts",
-    "#tierfakten",
-    "#tiefsee",
-    "#wissen",
-    "#lernenauf-tiktok",
-    "#viral"
-   ],
-   "tags": [
-    "Tiefsee",
-    "Biolumineszenz",
-    "Tierwelt",
-    "Tierfakten",
-    "Anglerfisch",
-    "Meeresbewohner",
-    "Ozean",
-    "Wissenschaft"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a deep sea anglerfish luring prey with its glowing light in pitch black water",
-    "text": "LICHT IN DER TIEFE"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "dunkelbraun",
-     "gender": "w",
-     "skin": "hell"
-    },
-    "fisch": {
-     "kind": "angler",
-     "speaks": true
-    }
-   },
-   "scenes": [
-    {
-     "see": "Ein Tiefsee-Anglerfisch nutzt ein leuchtendes Organ als Köder in vollkommener Dunkelheit.",
-     "text": "Drei erstaunliche Tiefsee-Superkräfte, die wie Science-Fiction klingen.",
-     "image": "Drei erstaunliche Tiefsee-Superkräfte, die wie Science-Fiction klingen.",
-     "who": [],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Superkräfte"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "event",
-     "overlay": {
-      "type": "card",
-      "text": "3 SUPERKRÄFTE"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Anglerfisch schwimmt im tiefen Ozean und lässt seine Angel leuchten.",
-     "text": "Und das letzte Tier blendet seine Beute mit einem eigenen Scheinwerfer.",
-     "image": "Und das letzte Tier blendet seine Beute mit einem eigenen Scheinwerfer.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Scheinwerfer"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "lure",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "to": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zeigt extremen Wasserdruck in tausend Metern Tiefe.",
-     "text": "In zweitausend Metern Tiefe herrscht absolute Dunkelheit und gigantischer Druck.",
-     "image": "In zweitausend Metern Tiefe herrscht absolute Dunkelheit und gigantischer Druck.",
-     "who": [],
-     "place": "ozean",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Dunkelheit"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "TIEFE",
-      "value": "2.000 m",
-      "label": "DRUCK UND DUNKELHEIT"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "underwater",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Tiefsee-Anglerfisch lässt seine Leuchtangel im Dunkeln zappeln.",
-     "text": "Erstens, der Tiefsee-Anglerfisch lockt Beute mit leuchtenden Bakterien an.",
-     "image": "Erstens, der Tiefsee-Anglerfisch lockt Beute mit leuchtenden Bakterien an.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Anglerfisch"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "lure",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "to": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "overlay": {
-      "type": "tag",
-      "text": "NUMMER 1"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Fisch wartet ruhig, während ein kleinerer Fisch zum Licht schwimmt.",
-     "text": "Diese Bakterien erzeugen chemisches Licht ganz ohne Energieverlust durch Hitze.",
-     "image": "Diese Bakterien erzeugen chemisches Licht ganz ohne Energieverlust durch Hitze.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Bakterien"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "to": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Taucher blickt fasziniert auf die biolumineszenten Wesen im Wasser.",
-     "text": "Du denkst vielleicht, dass alle Meeresbewohner dort unten blind sind.",
-     "image": "Du denkst vielleicht, dass alle Meeresbewohner dort unten blind sind.",
-     "who": [
-      "du"
-     ],
-     "place": "underwater",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "blind"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "idle",
-       "emotion": "",
-       "emote": "?",
-       "pos": "center",
-       "to": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Nahaufnahme des Anglerfisches, wie er im Dunkeln genau hinseiht.",
-     "text": "Falsch, viele haben extrem empfindliche Augen für schwaches Licht entwickelt.",
-     "image": "Falsch, viele haben extrem empfindliche Augen für schwaches Licht entwickelt.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Falsch"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "idle",
-       "emotion": "",
-       "emote": "!",
-       "pos": "center",
-       "to": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "close",
-     "overlay": {
-      "type": "stamp",
-      "text": "FALSCH",
-      "color": "red"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik vergleicht die Effizienz von Glühbirnen mit Bio-Licht.",
-     "text": "Zweitens ist Bio-Licht fast zu hundert Prozent effizient.",
-     "image": "Zweitens ist Bio-Licht fast zu hundert Prozent effizient.",
-     "who": [],
-     "place": "ozean",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "effizient"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "compare",
-      "left": "LAMPEN",
-      "right": "BIO-LICHT",
-      "value": "10 %",
-      "sub": "99 %"
-     },
-     "overlay": {
-      "type": "tag",
-      "text": "NUMMER 2"
-     },
-     "who_desc": "",
-     "place_desc": "underwater",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Glühbirne verliert meiste Energie als Wärme.",
-     "text": "Unsere normalen Glühbirnen verwandeln meistens neunzig Prozent der Energie in Wärme.",
-     "image": "Unsere normalen Glühbirnen verwandeln meistens neunzig Prozent der Energie in Wärme.",
-     "who": [],
-     "place": "lab",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Wärme"
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [
-      "glühbirne"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "insert",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Tiefsee-Anglerfisch leuchtet kalt und hell ohne Wärme.",
-     "text": "Die Natur erschafft Licht ohne jegliche Verschwendung.",
-     "image": "Die Natur erschafft Licht ohne jegliche Verschwendung.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Natur"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "to": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zur Temperatur in der Tiefsee knapp über dem Gefrierpunkt.",
-     "text": "Aber wie überleben diese Tiere bei minus einem Grad Wassertemperatur?",
-     "image": "Aber wie überleben diese Tiere bei minus einem Grad Wassertemperatur?",
-     "who": [],
-     "place": "ozean",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Wassertemperatur"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "graphic",
-     "graphic": {
-      "type": "question",
-      "text": "WIE ÜBERLEBEN?"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "underwater",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Anglerfisch schwimmt langsam durch das eisige Wasser.",
-     "text": "Sie senken ihren Stoffwechsel auf ein absolutes Minimum ab.",
-     "image": "Sie senken ihren Stoffwechsel auf ein absolutes Minimum ab.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Stoffwechsel"
-     ],
-     "time": "night",
-     "weather": "cold",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right",
-       "to": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "overlay": {
-      "type": "thermo",
-      "value": -1
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein kleiner Fisch schwimmt arglos auf die leuchtende Angel zu.",
-     "text": "Drittens nutzt der Anglerfisch seine Leuchte als perfekte Falle.",
-     "image": "Drittens nutzt der Anglerfisch seine Leuchte als perfekte Falle.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Falle"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "lure",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "to": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "overlay": {
-      "type": "tag",
-      "text": "NUMMER 3"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Köder leuchtet hell im dunklen Wasser.",
-     "text": "Er lässt die Angel direkt vor seinem riesigen Maul baumeln.",
-     "image": "Er lässt die Angel direkt vor seinem riesigen Maul baumeln.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Maul"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "lure",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "to": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "close",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Beutefisch wird vom Licht angezogen und kommt immer näher.",
-     "text": "Die Beute wird neugierig und schwimmt direkt ins Licht.",
-     "image": "Die Beute wird neugierig und schwimmt direkt ins Licht.",
-     "who": [],
-     "place": "underwater",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "neugierig"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "prey",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "to": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Anglerfisch reißt blitzschnell sein riesiges Maul auf.",
-     "text": "Mit einem kräftigen Unterdruck saugt er das Opfer auf.",
-     "image": "Mit einem kräftigen Unterdruck saugt er das Opfer auf.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Unterdruck"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "gape",
-       "emotion": "",
-       "emote": "!",
-       "pos": "center",
-       "to": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "shot": "wide",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Fischesmagen ist extrem dehnbar und nimmt große Nahrung auf.",
-     "text": "Sein Magen kann sich sogar verdoppeln, um riesige Mahlzeiten zu verdauen.",
-     "image": "Sein Magen kann sich sogar verdoppeln, um riesige Mahlzeiten zu verdauen.",
-     "who": [
-      "fisch"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Magen"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "fisch",
-       "action": "full",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "to": "center",
-       "speaks": false
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "overlay": {
-      "type": "card",
-      "text": "DOPPELTE GRÖSSE"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik fasst die unublichen Phänomene der Natur zusammen.",
-     "text": "Diese Tiere beweisen, wie anpassungsfähig das Leben im Ozean ist.",
-     "image": "Diese Tiere beweisen, wie anpassungsfähig das Leben im Ozean ist.",
-     "who": [],
-     "place": "ozean",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "anpassungsfähig"
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "badge",
-      "kicker": "FASZINIEREND",
-      "text": "TIEFSEE-LEBEN"
-     },
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "underwater",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "bakterium"
-  ],
-  "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
-  "created": 1797355520.5495358
- },
  "2026-12-16 13:00": {
   "category": "motivation",
   "topic": "Du hast kein Talentproblem, du hast ein Durchhalteproblem.",
@@ -3012,5 +2334,767 @@
   ],
   "title": "Vier peinliche Gaming-Momente, die JEDER kennt",
   "created": 1797441595.2219934
+ },
+ "2026-12-17 13:00": {
+  "category": "grusel",
+  "topic": "Vier unheimliche psychologische Experimente, die den Verstand an die Grenzen bringen",
+  "trend": null,
+  "script": {
+   "title": "4 psychologische Experimente, die den Verstand brechen",
+   "description": "Diese vier Experimente bringen dein Gehirn an die absolute Grenze.",
+   "hashtags": [
+    "#shorts",
+    "#psychologie",
+    "#grusel",
+    "#experimente",
+    "#wissen",
+    "#creepy",
+    "#viral"
+   ],
+   "tags": [
+    "psychologische experimente",
+    "gruselige fakten",
+    "gehirn-illusionen",
+    "isolations-experiment",
+    "verstand grenzen",
+    "psychologie fakten",
+    "creepy geschichten"
+   ],
+   "thumbnail": {
+    "place": "dark",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "candle"
+    ],
+    "weather": "dark",
+    "image": "Close-up of a person staring in terror at a dark mirror, eyes widened in panic, ominous shadow behind, strong vignette effect",
+    "text": "VERSTAND AM ENDE"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grau",
+     "hat": "",
+     "hair": "short",
+     "hair_color": "dunkelbraun",
+     "gender": "m",
+     "skin": "weiß"
+    },
+    "forscher": {
+     "shirt": "weiß",
+     "hat": "",
+     "hair": "short",
+     "hair_color": "grau",
+     "gender": "m",
+     "skin": "weiß"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein dunkles Zimmer mit einer Kerze auf dem Tisch, die Hauptfigur sitzt am Tisch.",
+     "text": "Vier unheimliche psychologische Experimente, die deinen Verstand brechen.",
+     "image": "Character looking nervous in a dark room",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Vier",
+      "Experimente"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "4 EXPERIMENTE"
+     },
+     "time": "night",
+     "props": [
+      "candle",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn als rosa Figur leuchtet im Kopf auf und erzeugt bunte Lichtwellen.",
+     "text": "Und das letzte zeigt, wie leicht dein Gehirn Halluzinationen erzeugt.",
+     "image": "Character scared looking at a clock on the wall",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Halluzinationen"
+     ],
+     "overlay": null,
+     "time": "night",
+     "props": [
+      "display"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein völlig dunkler Raum ohne Licht und ohne Geräusche.",
+     "text": "Nummer eins: Das Isolations-Experiment in völliger Dunkelheit ohne jedes Geräusch.",
+     "image": "Scientist standing next to a sealed heavy door",
+     "who": [
+      "forscher"
+     ],
+     "place": "basement",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Isolations-Experiment"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "1. ISOLATION"
+     },
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "A dim pitch-black windowless room with plain walls",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur sitzt im dunklen Zimmer und hält sich die Ohren zu, weil sie Töne hört.",
+     "text": "Schon nach drei Stunden ohne Reize beginnt dein Gehirn eigene Geräusche zu erfinden.",
+     "image": "Character sitting alone on floor in pure darkness looking wide-eyed",
+     "who": [
+      "du"
+     ],
+     "place": "basement",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "drei Stunden"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "ISOLATION",
+      "value": 3,
+      "unit": "STUNDEN"
+     },
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "A dim pitch-black windowless room with plain walls",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur hört im dunklen Zimmer seltsame Schritte und erschrickt.",
+     "text": "Versuchspersonen hörten plötzlich Schritte, Flüstern oder ihr eigenes laut schlagendes Herz.",
+     "image": "Character cowering with hands over ears in fear",
+     "who": [
+      "du"
+     ],
+     "place": "basement",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Flüstern"
+     ],
+     "overlay": null,
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "A dim pitch-black windowless room with plain walls",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur sitzt im hellen Zimmer und denkt nach.",
+     "text": "Aber warum passiert das überhaupt in solch einer extremen Stille?",
+     "image": "Brain character trembling in shock",
+     "who": [],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Stille"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "WARUM?"
+     },
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Gehirn-Symbol dreht den Empfangsregler voll auf.",
+     "text": "Weil dem Gehirn Input fehlt, dreht es den eigenen Empfangs-Regler voll auf.",
+     "image": "Graphic overlay of brain signal processing",
+     "who": [],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Input fehlt"
+     ],
+     "overlay": {
+      "type": "bar",
+      "label": "EMPFINDLICHKEIT",
+      "value": 100
+     },
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A stark white sterile psychology laboratory with isolated test chambers",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Gummihand liegt auf dem Tisch neben der echten Hand.",
+     "text": "Nummer zwei: Die Gummihand-Illusion täuscht deine Wahrnehmung in wenigen Minuten.",
+     "image": "Character sitting at table looking at a fake rubber hand next to real hand",
+     "who": [
+      "du"
+     ],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Gummihand-Illusion"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "2. GUMMIHAND"
+     },
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A stark white sterile psychology laboratory with isolated test chambers",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Forscher streichelt zeitgleich die echte Hand und die Kunsthand.",
+     "text": "Der Forscher streichelt zeitgleich die echte Hand und die Kunsthand aus Gummi.",
+     "image": "Scientist using a brush on artificial hand while character watches",
+     "who": [
+      "du",
+      "forscher"
+     ],
+     "place": "lab",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Kunsthand"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "A stark white sterile psychology laboratory with isolated test chambers",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Hammer schlägt plötzlich auf die Gummihand auf dem Tisch.",
+     "text": "Schlägt man plötzlich mit einem Hammer auf die Gummihand, zuckst du extrem zusammen.",
+     "image": "Scientist quickly raising a hammer over the fake hand, character flinching hard",
+     "who": [
+      "du",
+      "forscher"
+     ],
+     "place": "lab",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Hammer"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "SCHMERZ-REFLEX",
+      "color": "red"
+     },
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "; ",
+     "place_desc": "A stark white sterile psychology laboratory with isolated test chambers",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur zieht erschrocken die Hände zurück und atmet schwer.",
+     "text": "Du fühlst einen heftigen Schreck, obwohl deinen eigenen Fingern absolut nichts passiert ist.",
+     "image": "Character looking shocked at real hands, trembling slightly",
+     "who": [
+      "du"
+     ],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "echten Schmerz"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A stark white sterile psychology laboratory with isolated test chambers",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein einzelner heller Lichtpunkt leuchtet in einem völlig dunklen Raum.",
+     "text": "Nummer drei: Der autokinetische Effekt lässt einen festen Lichtpunkt im Dunkeln wandern.",
+     "image": "Dark room with a single tiny glowing dot on wall",
+     "who": [],
+     "place": "basement",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Lichtpunkt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "3. LICHTPUNKT"
+     },
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "candle"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A dim pitch-black windowless room with plain walls",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur starrt fest auf den Lichtpunkt im dunklen Raum.",
+     "text": "Starrst du den Punkt lange an, glaubt dein Verstand, er würde sich bewegen.",
+     "image": "Character staring intensely at a glowing dot in dark basement",
+     "who": [
+      "du"
+     ],
+     "place": "basement",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "bewegen"
+     ],
+     "overlay": null,
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A dim pitch-black windowless room with plain walls",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Augen der Hauptfigur bewegen sich leicht und das Gehirn korrigiert das Bild falsch.",
+     "text": "In Wahrheit wackeln nur deine Augen ganz leicht, aber dein Gehirn korrigiert falsch.",
+     "image": "Graphic overlay of eye movement tracking dots",
+     "who": [],
+     "place": "basement",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Augen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "AUGEN-MUSTER"
+     },
+     "time": "night",
+     "props": [
+      "auge"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "blink",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A dim pitch-black windowless room with plain walls",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Badezimmer mit einem Spiegel bei schwachem und dämmrigem Licht.",
+     "text": "Nummer vier: Der Troxler-Effekt im Spiegel bei schwachem und dämmrigem Licht.",
+     "image": "Character looking into bathroom mirror in dim light",
+     "who": [
+      "du"
+     ],
+     "place": "bathroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Troxler-Effekt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "4. SPIEGEL"
+     },
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "glasscheibe"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "stand",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur starrt in den Spiegel, und das Gesicht im Spiegel beginnt zu verblassen.",
+     "text": "Starrst du eine Minute in deine eigenen Augen, verblasst plötzlich dein Gesicht.",
+     "image": "Close up of mirror reflection where edges of face seem strange",
+     "who": [
+      "du"
+     ],
+     "place": "bathroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "eine Minute"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "DAUER",
+      "value": 60,
+      "unit": "SEKUNDEN"
+     },
+     "time": "night",
+     "props": [
+      "glasscheibe"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Im Spiegelbild erscheint plötzlich eine monsterartige Fratze statt des eigenen Gesichts.",
+     "text": "Stattdessen siehst du monsterartige Fratzen oder völlig fremde Züge im Spiegelbild.",
+     "image": "Character staring horrified as mirror reflection distorts into dark shape",
+     "who": [
+      "du"
+     ],
+     "place": "bathroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Fratzen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "HALLUZINATION",
+      "color": "purple"
+     },
+     "time": "night",
+     "props": [
+      "glasscheibe"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur weicht erschrocken vom Spiegel zurück und hält sich die Hände vor den Mund.",
+     "text": "Du denkst, das liegt an Geistern oder Dämonen in der Dunkelheit.",
+     "image": "Character looking relieved, wiping sweat from forehead",
+     "who": [
+      "du"
+     ],
+     "place": "bathroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Geistern"
+     ],
+     "overlay": null,
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn blendet im hellen Licht unveränderte Reize aus und baut Muster ein.",
+     "text": "Falsch: Dein Gehirn blendet unveränderte Reize einfach aus und baut unheimliche Muster ein.",
+     "image": "Character turning light off in dark bedroom, look of curiosity",
+     "who": [
+      "du"
+     ],
+     "place": "lab",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "unheimliche Muster"
+     ],
+     "overlay": {
+      "type": "choice",
+      "a": "Im Dunkeln testen",
+      "b": "Licht anlassen"
+     },
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A stark white sterile psychology laboratory with isolated test chambers",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "dunkelkammer",
+   "gummihand"
+  ],
+  "title": "4 psychologische Experimente, die den Verstand brechen",
+  "created": 1797452774.0965543
  }
 }

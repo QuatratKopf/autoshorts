@@ -1,0 +1,549 @@
+{
+ "title": "Vier peinliche Gaming-Momente, die JEDER kennt",
+ "scenes": [
+  {
+   "text": "Vier peinliche Gaming-Momente, die du garantiert schon erlebt hast.",
+   "see": "Ein Gamer sitzt am Schreibtisch im Schlafzimmer und zockt aufgeregt an der Konsole",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "konsole"
+    },
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "card",
+    "text": "TOP 4 MOMENTE"
+   }
+  },
+  {
+   "text": "Und der letzte hat mir Hausverbot im eigenen Zimmer eingebracht.",
+   "see": "Der Gamer wird von seiner Konsole aus der Zimmer door geschoben",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "SCHLIMMSTER MOMENT"
+   }
+  },
+  {
+   "text": "Nummer eins: Du schreist deinen Teamkollegen minutenlang im Sprachchat an.",
+   "see": "Der Gamer meckert wild ins Headset an seinem Schreibtisch",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "angry",
+     "emote": "anger",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "MOMENT 1"
+   }
+  },
+  {
+   "text": "Aber du merkst erst nach zehn Minuten, dass dein Mikrofon stumm war.",
+   "see": "Nahaufnahme vom Mikrofon mit einem rot leuchtenden Stumm-Symbol",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "mikrofon"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm",
+   "overlay": {
+    "type": "stamp",
+    "text": "STUMMGESCHALTET",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Also hast du dich ganz allein in deinem Zimmer heißgeredet.",
+   "see": "Der Gamer sitzt alleine im Zimmer und redet hitzig mit der Wand",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "chair"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Nummer zwei: Du feierst einen epischen Sieg mit dreihundert Puls.",
+   "see": "Der Gamer springt jubelnd vom Stuhl auf und feiert vor dem Bildschirm",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "dance",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "card",
+    "text": "MOMENT 2"
+   }
+  },
+  {
+   "text": "Weil du denkst, du hättest den schwersten Gegner besiegt.",
+   "see": "Auf dem Fernseher ist ein Pixel-Kampf gegen einen riesigen Gegner zu sehen",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "happy"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "happy",
+   "graphic": {
+    "type": "game",
+    "label": "1",
+    "sub": "fight",
+    "dark": false
+   }
+  },
+  {
+   "text": "Aber dann war es nur das Tutorial-Training gegen einen Bot.",
+   "see": "Der Fernseher zeigt den Schriftzug TUTORIAL COMPLETED",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "stamp",
+    "text": "NUR EIN BOT",
+    "color": "orange"
+   }
+  },
+  {
+   "text": "Du denkst, niemand hat deine peinliche Jubelwelle gesehen.",
+   "see": "Der Gamer sieht sich erleichtert um und wischt sich den Schweiß von der Stirn",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "happy"
+  },
+  {
+   "text": "Falsch: Deine Mutter stand stumm mit der Wäsche in der Tür.",
+   "see": "Die Mutter steht mit einem Wäschekorb in der offenen Zimmertür und starrt ihn an",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mama",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "shocked",
+     "emote": "...",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense",
+   "graphic": {
+    "type": "phone",
+    "kicker": "Mama",
+    "sub": "...",
+    "text": "Alles gut bei dir da oben?",
+    "dark": false,
+    "mode": "chat"
+   }
+  },
+  {
+   "text": "Nummer drei: Du verlierst ein Match wegen schrecklicher Verzögerung.",
+   "see": "Der Spielfigur auf dem Bildschirm stockt, der Gamer schlägt wütend auf den Tisch",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "tv"
+    },
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "angry",
+     "emote": "anger",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "MOMENT 3"
+   }
+  },
+  {
+   "text": "Also fluchst du auf die lahmste Internetleitung im ganzen Land.",
+   "see": "Der Gamer zeigt wütend aus dem Fenster auf die Straße",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "router"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "angry",
+     "emote": "anger",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "graphic": {
+    "type": "chart",
+    "kicker": "INTERNET-SPEED",
+    "label": "ABGESTÜRZT",
+    "dark": true
+   }
+  },
+  {
+   "text": "Dabei lag das Kabel locker am Boden und du hast es mit dem Fuß selbst gezogen.",
+   "see": "Nahaufnahme vom LAN-Kabel am Boden, das vom Fuß des Gamers herausgezogen wird",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Und Nummer vier: Du zockst nachts um drei Uhr nur noch eine letzte Runde.",
+   "see": "Der Gamer zockt im dunklen Zimmer um drei Uhr nachts, eine Uhr an der Wand zeigt 03:00",
+   "place": "bedroom",
+   "time": "night",
+   "weather": "dark",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 475
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Die Konsole meinte nur: Wer um drei Uhr früh immer noch verliert, braucht Schlaf.",
+   "see": "Die Spielekonsole bekommt Augen und schaut den Gamer streng an",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "konsole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Meine Konsole hat sich daraufhin stummgeschaltet, das Spiel beendet und den Strom abgedreht.",
+   "see": "Der Fernseher wird schlagartig schwarz und das Licht der Konsole geht aus",
+   "place": "bedroom",
+   "time": "night",
+   "weather": "dark",
+   "props": [
+    {
+     "type": "tv"
+    },
+    {
+     "type": "konsole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Danach flog die Sicherung raus und ich saß im dunklen Zimmer.",
+   "see": "Komplette Dunkelheit im Zimmer, der Gamer sitzt hilflos im Finstern",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "scared",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 750
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Jetzt stehe ich am Sicherungskasten und passe das nächste Mal besser auf.",
+   "see": "Der Gamer steht mit einer Taschenlampe am Sicherungskasten im Flur und legt den Schalter um",
+   "place": "hallway",
+   "time": "night",
+   "props": [
+    {
+     "type": "sicherungskasten"
+    },
+    {
+     "type": "flashlight"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Das waren vier peinliche Gaming-Momente, die absolut jeder Gamer kennt.",
+   "see": "Der Gamer grinst in die Kamera und hebt den Daumen",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "konsole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "heart",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "card",
+    "text": "KENNST DU DAS?"
+   }
+  }
+ ]
+}
