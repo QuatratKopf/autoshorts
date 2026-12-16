@@ -1,7 +1,7 @@
 {
- "updated": 1797408143.0870812,
+ "updated": 1797409934.1234784,
  "enough": true,
- "counted": 93,
+ "counted": 94,
  "total": 96,
  "needed": 6,
  "categories": [
@@ -107,27 +107,27 @@
   {
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
-   "n": 5,
-   "avg_views": 1068,
-   "avg_likes": 21.2,
+   "n": 6,
+   "avg_views": 998,
+   "avg_likes": 19.8,
    "like_rate": 1.99,
-   "avg_score": 1392
+   "avg_score": 1301
   }
  ],
  "weights": {
-  "fakten": 1.13,
-  "grusel": 0.85,
-  "tiere": 0.88,
+  "fakten": 1.14,
+  "grusel": 0.86,
+  "tiere": 0.89,
   "whatif": 1.03,
-  "comedy": 1.19,
+  "comedy": 1.2,
   "vergleich": 0.93,
-  "motivation": 1.23,
-  "nachricht": 0.62
+  "motivation": 1.24,
+  "nachricht": 0.59
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1535 Aufrufe, 5.17 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1068 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2277 zu 1568 Punkte).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 998 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2261 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -137,14 +137,14 @@
   "gänsehaut"
  ],
  "words_bad": [
-  "remix",
   "unbekannte",
   "countdown",
   "nummer",
   "spiegel",
-  "bekanntes",
-  "glas",
-  "lied"
+  "remix",
+  "schickt",
+  "jeden",
+  "nachricht"
  ],
  "top": [
   {
