@@ -14409,5 +14409,55 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7719629531518143783?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 351,
+  "category": "motivation",
+  "topic": "Du hast kein Talentproblem, du hast ein Durchhalteproblem.",
+  "status": "published",
+  "created": 1797422651.3553722,
+  "title": "Du hast kein Talentproblem",
+  "description": "Erfahre, warum Durchhalten wichtiger ist als rohes Talent.\nBist du bereit für deinen nächsten großen Schritt?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#mindset",
+   "#durchhalten",
+   "#erfolg",
+   "#foryou",
+   "#viral"
+  ],
+  "tags": [
+   "Motivation",
+   "Mindset",
+   "Durchhalten",
+   "Erfolg",
+   "Fokus",
+   "Ziele",
+   "Produktivität",
+   "Disziplin"
+  ],
+  "thumb_text": "DU BIST NICHT FAUL",
+  "missing": null,
+  "cover_ms": 66432,
+  "yt_duration": 53.6,
+  "duration": 66.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b22802812187b23dac9eddf",
+  "yt_status": "public",
+  "yt_id": "saSQy-WAoyw",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b22802812187b23dac9eddf",
+  "error": null,
+  "yt_thumb_at": 1797423569.2740016,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]
