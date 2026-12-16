@@ -1,7 +1,7 @@
 {
- "updated": 1797425491.828495,
+ "updated": 1797427279.8224418,
  "enough": true,
- "counted": 94,
+ "counted": 95,
  "total": 97,
  "needed": 6,
  "categories": [
@@ -53,11 +53,11 @@
   {
    "slug": "whatif",
    "name": "🤯 What If",
-   "n": 19,
-   "avg_views": 1646,
-   "avg_likes": 42.7,
-   "like_rate": 2.59,
-   "avg_score": 2299
+   "n": 20,
+   "avg_views": 1589,
+   "avg_likes": 40.9,
+   "like_rate": 2.57,
+   "avg_score": 2214
   },
   {
    "slug": "vergleich",
@@ -115,19 +115,19 @@
   }
  ],
  "weights": {
-  "fakten": 1.14,
-  "grusel": 0.86,
-  "tiere": 0.89,
-  "whatif": 1.03,
-  "comedy": 1.2,
-  "vergleich": 0.93,
-  "motivation": 1.24,
-  "nachricht": 0.58
+  "fakten": 1.15,
+  "grusel": 0.87,
+  "tiere": 0.9,
+  "whatif": 1.0,
+  "comedy": 1.21,
+  "vergleich": 0.94,
+  "motivation": 1.25,
+  "nachricht": 0.59
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1535 Aufrufe, 5.17 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 999 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2261 zu 1568 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2242 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
