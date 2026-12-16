@@ -1,0 +1,569 @@
+{
+ "title": "Sneaker-Reseller vs. Shisha-Bar-Besitzer: Wer ist reich?",
+ "scenes": [
+  {
+   "text": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient wirklich mehr?",
+   "see": "Sam mit einem Sneaker und Ali mit einer Shisha stehen sich gegenüber",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "schuh"
+    },
+    {
+     "type": "lib_shisha"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sam",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "schuh",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "ali",
+     "speaks": false,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "versus",
+    "kicker": "DAS DUELL",
+    "left": "SAM (SNEAKER)",
+    "right": "ALI (SHISHA)",
+    "dark": false
+   }
+  },
+  {
+   "text": "Die Antwort überrascht, denn einer von beiden schuftet fast umsonst.",
+   "see": "Vergleichsgrafik zwischen Sam und Ali zeigt ein großes Fragezeichen",
+   "place": "street",
+   "time": "day",
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "card",
+    "text": "EINER SCHUFTET UMSONST"
+   }
+  },
+  {
+   "text": "Sam verkauft ein Paar seltene Sneaker im Schnitt für zweihundertfünfzig Euro.",
+   "see": "Sam hält einen wertvollen Sneaker in der Hand und präsentiert ihn stolz",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "schuh"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sam",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "schuh",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "card",
+    "text": "250 € / PAAR"
+   }
+  },
+  {
+   "text": "Grob gerechnet kostet der Schuh im Einkauf aber schon einhundertachtzig Euro.",
+   "see": "Grafik zum Einkaufspreis von Sams Sneaker",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_schuh"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sam",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "compare",
+    "value": "250 €",
+    "sub": "180 €",
+    "left": "VERKAUF",
+    "right": "EINKAUF",
+    "dark": false
+   }
+  },
+  {
+   "text": "Nach Gebühren und Versand bleiben ihm etwa fünfzig Euro Gewinn pro Verkauf.",
+   "see": "Sam verpackt ein Paket am Tisch",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "box"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sam",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 475
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "GEWINN: 50 €"
+   }
+  },
+  {
+   "text": "Ali nimmt pro Pfeife fünfzehn Euro und verkauft täglich achtzig Stück.",
+   "see": "Ali bereitet in seiner Bar eine Pfeife vor und ist beschäftigt",
+   "place": "restaurant",
+   "time": "night",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "ali",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "lib_shisha",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "happy",
+   "crowd": "walk",
+   "graphic": {
+    "type": "number",
+    "value": "15",
+    "label": "EURO",
+    "dark": false
+   }
+  },
+  {
+   "text": "Sein Tabak und die Kohle kosten pro Kopf aber nicht mal zwei Euro.",
+   "see": "Tabak und Kohle liegen als Ware auf dem Tisch",
+   "place": "restaurant",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "box"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "compare",
+    "value": "2 €",
+    "sub": "15 €",
+    "left": "MATERIAL",
+    "right": "PREIS",
+    "dark": false
+   }
+  },
+  {
+   "text": "Dazu kommt sein eigener Running Gag: Jeder Gast bekommt kostenlosen Tee serviert.",
+   "see": "Ali serviert einem Gast freundlich ein Glas Tee",
+   "place": "restaurant",
+   "time": "night",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "lib_tee"
+    }
+   ],
+   "actors": [
+    {
+     "id": "ali",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "heart",
+     "kind": "",
+     "hold": "cup",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "happy",
+   "crowd": "walk"
+  },
+  {
+   "text": "Vergleichen wir den monatlichen Gewinn der beiden vor Steuern.",
+   "see": "Grafik kündigt den monatlichen Gewinnvergleich an",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "sam",
+     "action": "walk",
+     "pos": "offright",
+     "emotion": "worried",
+     "to": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "round",
+    "kicker": "MONATSGEWINN",
+    "text": "VOR STEUERN",
+    "dark": false
+   }
+  },
+  {
+   "text": "Sam macht bei fünfzig Verkäufen im Monat etwa zweitausendfünfhundert Euro Gewinn.",
+   "see": "Grafik zeigt Sams Monatsgewinn",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sam",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "money",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "graphic": {
+    "type": "number",
+    "kicker": "SAM (SNEAKER)",
+    "value": "2.500 €",
+    "label": "GEWINN / MONAT",
+    "dark": false
+   },
+   "overlay": {
+    "type": "counter",
+    "label": "SAM GEWINN",
+    "value": 2500,
+    "unit": "€ / MONAT"
+   }
+  },
+  {
+   "text": "Ali macht nach allen Fixkosten rund dreizehntausend Euro Profit im selben Zeitraum.",
+   "see": "Grafik zeigt Alis Monatsgewinn im Vergleich",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "happy",
+   "crowd": "cheer",
+   "graphic": {
+    "type": "number",
+    "kicker": "ALI (SHISHA BAR)",
+    "value": "13.000 €",
+    "label": "PROFIT / MONAT",
+    "dark": false
+   }
+  },
+  {
+   "text": "Ali fährt deshalb bereits einen dicken Sportwagen als Beweis.",
+   "see": "Ali steigt stolz vor seiner Bar in einen schicken Sportwagen",
+   "place": "street",
+   "time": "night",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "ali",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Aber jetzt kommt der Haken bei diesem Vergleich.",
+   "see": "Sam und Ali stehen wieder im Bild, Sam wirkt gelassen, Ali mürrisch",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "sam",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "ali",
+     "speaks": false,
+     "action": "cower",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "DER HAKEN"
+   }
+  },
+  {
+   "text": "Sam arbeitet nur zehn Stunden die Woche gemütlich vom Laptop aus.",
+   "see": "Sam sitzt entspannt mit dem Laptop im Zimmer",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    },
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sam",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 475
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 10,
+    "unit": "STUNDEN"
+   }
+  },
+  {
+   "text": "Ali schuftet siebzig Stunden, hat Nachtschichten und ständig Ärger mit Behörden.",
+   "see": "Ali wischt müde nachts den Boden seiner Bar",
+   "place": "restaurant",
+   "time": "night",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "ali",
+     "speaks": true,
+     "action": "shiver",
+     "emotion": "sad",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 70,
+    "unit": "STUNDEN"
+   }
+  },
+  {
+   "text": "Du denkst, Ali gewinnt locker. Falsch – sein Stundenlohn ist überraschend ähnlich.",
+   "see": "Grafik vergleicht den tatsächlichen Stundenlohn beider Personen",
+   "place": "restaurant",
+   "time": "night",
+   "actors": [
+    {
+     "id": "ali",
+     "action": "think",
+     "pos": "center",
+     "emotion": "worried",
+     "emote": "?"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "cheer"
+  },
+  {
+   "text": "Sam kommt umgerechnet auf über sechzig Euro die Stunde, Ali nur auf gut vierzig.",
+   "see": "Sam lacht entspannt und zeigt auf seine Uhr",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "clock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sam",
+     "speaks": true,
+     "action": "laugh",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 60,
+    "unit": "EURO"
+   }
+  },
+  {
+   "text": "Sam ist der heimliche Stundenlohn-Sieger in diesem Duell.",
+   "see": "Grafik verkündet den Sieger des Stundenlohn-Duells",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "happy",
+   "crowd": "cheer",
+   "graphic": {
+    "type": "podium",
+    "kicker": "STUNDENLOHN-SIEGER",
+    "text": "SAM",
+    "left": "ALI",
+    "dark": false
+   }
+  },
+  {
+   "text": "Zu wem würdest du gehen?",
+   "see": "Sam und Ali schauen den Zuschauer direkt an",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "sam",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "ali",
+     "speaks": false,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "choice",
+    "a": "Sneaker-Reseller Sam",
+    "b": "Shisha-Bar Ali"
+   }
+  }
+ ]
+}

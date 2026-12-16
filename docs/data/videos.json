@@ -13881,8 +13881,8 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b1d3a1820b48af576d11567",
   "error": null,
-  "yt_thumb_at": 1797368358.2250113,
-  "yt_thumb_tries": 5,
+  "yt_thumb_at": 1797441619.8905268,
+  "yt_thumb_tries": 6,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7718389294175440161?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
@@ -14460,5 +14460,55 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7719873681400368423?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 352,
+  "category": "vergleich",
+  "topic": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient wirklich mehr?",
+  "status": "published",
+  "created": 1797440806.8651564,
+  "title": "Sneaker-Reseller vs. Shisha-Bar-Besitzer: Wer ist reich?",
+  "description": "Reseller gegen Gastronom: Wer macht im Alltag mehr Profit?\nVergleiche Einnahmen, Ausgaben und den echten Stundenlohn.\nSchreib deine Meinung in die Kommentare!",
+  "hashtags": [
+   "#shorts",
+   "#finanzen",
+   "#business",
+   "#geld",
+   "#vergleich",
+   "#reseller",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "wer verdient mehr",
+   "sneaker reseller profit",
+   "shisha bar gewinn",
+   "business vergleich",
+   "finanzen gen z",
+   "stundenlohn",
+   "selbstständig gewinn"
+  ],
+  "thumb_text": "WER IST REICHER?",
+  "missing": null,
+  "cover_ms": 69107,
+  "yt_duration": 52.7,
+  "duration": 69.0,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b22c72932a4cd2adfab68e9",
+  "yt_status": "public",
+  "yt_id": "7SQaXeEI2tA",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b22c72932a4cd2adfab68e9",
+  "error": null,
+  "yt_thumb_at": 1797441622.0110292,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

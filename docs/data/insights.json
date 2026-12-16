@@ -1,18 +1,18 @@
 {
- "updated": 1797439877.8323553,
+ "updated": 1797441625.9683368,
  "enough": true,
  "counted": 96,
- "total": 97,
+ "total": 98,
  "needed": 6,
  "categories": [
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 9,
-   "avg_views": 1535,
+   "avg_views": 1536,
    "avg_likes": 79.3,
    "like_rate": 5.17,
-   "avg_score": 2756
+   "avg_score": 2757
   },
   {
    "slug": "comedy",
@@ -93,7 +93,7 @@
    "avg_views": 1309,
    "avg_likes": 32.5,
    "like_rate": 2.48,
-   "avg_score": 1820
+   "avg_score": 1821
   },
   {
    "slug": "musik",
@@ -108,7 +108,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 6,
-   "avg_views": 999,
+   "avg_views": 1000,
    "avg_likes": 19.8,
    "like_rate": 1.98,
    "avg_score": 1302
@@ -125,8 +125,8 @@
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1535 Aufrufe, 5.17 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 999 Aufrufe) – kommt seltener dran.",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1536 Aufrufe, 5.17 % Likes).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1000 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2222 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
@@ -151,11 +151,11 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2759,
+   "views": 2761,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6909
+   "score": 6911
   },
   {
    "id": 314,
@@ -213,11 +213,11 @@
    "id": 350,
    "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
    "category": "tiere",
-   "views": 259,
+   "views": 264,
    "likes": 9,
    "comments": 0,
    "shares": 0,
-   "score": 394
+   "score": 399
   },
   {
    "id": 44,

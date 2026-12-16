@@ -1,762 +1,4 @@
 {
- "2026-12-15 18:00": {
-  "category": "whatif",
-  "topic": "Was wäre, wenn die Sahara plötzlich ein riesiger Ozean wäre?",
-  "trend": null,
-  "script": {
-   "title": "Was wenn die Sahara plötzlich ein Ozean wäre?",
-   "description": "Was passiert, wenn die Sahara flutet?\nVon gigantischen Regenstürmen bis zum Kollaps des Amazonas – das passiert wirklich.\nWürdest du am neuen Wüstenmeer Urlaub machen?",
-   "hashtags": [
-    "#shorts",
-    "#whatif",
-    "#science",
-    "#wissen",
-    "#lernen",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "sahara",
-    "ozean",
-    "was wäre wenn",
-    "klima",
-    "erde",
-    "wissenschaft",
-    "wüste",
-    "umwelt"
-   ],
-   "thumbnail": {
-    "image": "Wide shot of a blue ocean overflowing sand dunes in a desert, stylized vibrant cartoon art, extreme perspective, bright daylight",
-    "text": "SAHARA WIRD OZEAN"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "rot",
-     "hat": "",
-     "hair": "short",
-     "hair_color": "braun",
-     "skin": "weiß",
-     "gender": "m"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Das Meer spült plötzlich über riesige Sanddünen der Sahara.",
-     "text": "Die Sahara verwandelt sich in einen riesigen Ozean.",
-     "image": "Ocean waves rushing over massive desert sand dunes under a bright sun",
-     "who": [],
-     "place": "wueste",
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "dunes",
-       "sea"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "wave"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "event",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "riesiger Ozean"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "WAS WÄRE WENN"
-     },
-     "who_desc": "",
-     "place_desc": "desert",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zeigt die gewaltige Fläche der Sahara.",
-     "text": "Neun Millionen Quadratkilometer Sand würden auf einen Schlag komplett unter Wasser stehen.",
-     "image": "A map highlight of Africa turning completely blue",
-     "who": [],
-     "place": "worldmap",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "FLÄCHE SAHARA",
-      "value": "9 MIO.",
-      "label": "QUADRATKILOMETER"
-     },
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Neun Millionen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "9 MIO. KM²"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "setting": "Tag 1",
-     "see": "Die Hauptfigur steht am neuen Ufer und weicht schockiert den Wogen aus.",
-     "text": "Gewaltige Dampfmengen steigen auf, während sich das Wasser in die Wüstensenken erstreckt.",
-     "image": "Character on sandy beach stepping back as massive steam rises from ocean waves",
-     "who": [
-      "du"
-     ],
-     "place": "wueste",
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "sea"
-      ]
-     },
-     "time": "day",
-     "weather": "steam",
-     "props": [
-      "wave"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "verdampfen"
-     ],
-     "hud": "SEKUNDE 1 · WÜSTENMEER",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "desert",
-     "status": ""
-    },
-    {
-     "see": "Riesige dunkle Regenwolken türmen sich auf.",
-     "text": "Riesige Dampfwolken steigen auf und verdunkeln sofort den gesamten Himmel über Nordafrika.",
-     "image": "Giant dark stormclouds building up rapidly over the desert coastline",
-     "who": [],
-     "place": "wueste",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "sand",
-      "elements": [
-       "sea"
-      ]
-     },
-     "time": "day",
-     "weather": "storm",
-     "props": [
-      "stormcloud"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "event",
-     "camera": "pan_up",
-     "sfx": "none",
-     "highlight": [
-      "Dampfwolken"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NORDAFRIKA"
-     },
-     "who_desc": "",
-     "place_desc": "desert",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Starkregen geht auf eine südeuropäische Stadt nieder.",
-     "text": "Nach wenigen Tagen brechen in Südeuropa monatelange Regenfälle und gigantische Unwetter aus.",
-     "image": "Heavy rain pouring over a city, streets flooded",
-     "who": [
-      "du"
-     ],
-     "place": "stadt",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "road",
-      "elements": [
-       "street"
-      ]
-     },
-     "time": "day",
-     "weather": "rain",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "left",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "crowd": "panic",
-     "mood": "panic",
-     "shot": "wide",
-     "camera": "pan_right",
-     "sfx": "whoosh",
-     "highlight": [
-      "Regenfälle"
-     ],
-     "hud": "TAG 3 · SÜDEUROPA",
-     "status": "REGEN: EXTREM",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "street"
-    },
-    {
-     "see": "Grafik zeigt das Absinken der weltweiten Temperaturen.",
-     "text": "Das neue Binnenmeer kühlt aber auch das globale Klima spürbar ab.",
-     "image": "Temperature scale dropping fast",
-     "who": [],
-     "place": "lab",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "GLOBALE TEMPERATUR",
-      "value": "-2",
-      "label": "GRAD CELSIUS"
-     },
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "kühlt"
-     ],
-     "overlay": {
-      "type": "thermo",
-      "value": 18
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Sahara ergrünt langsam mit kleinen Pflanzen am Ufer.",
-     "text": "Die einst trockene Region verwandelt sich also überraschend rasch in ein grünes Tropenparadies.",
-     "image": "Green sprouts growing quickly on sand next to sea water",
-     "who": [
-      "du"
-     ],
-     "place": "wueste",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "sea",
-       "flowers"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "sprout"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "camera": "zoom_out",
-     "sfx": "pop",
-     "highlight": [
-      "Tropenparadies"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "desert",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik vergleicht die Erwartung mit der düsteren Wahrheit.",
-     "text": "Du denkst, das rettet unseren Planeten vor der Erderwärmung?",
-     "image": "Versus graphic comparing a green earth and a collapsing ecosystem",
-     "who": [],
-     "place": "lab",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "graphic",
-     "graphic": {
-      "type": "versus",
-      "left": "RETTUNG",
-      "right": "KOLLAPS",
-      "kicker": "DIE FINTE"
-     },
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Erderwärmung"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Hauptfigur schüttelt den Kopf vor der Weltkarte.",
-     "text": "Falsch, denn genau hier beginnt die eigentliche Katastrophe.",
-     "image": "Character points at world map with serious look",
-     "who": [
-      "du"
-     ],
-     "place": "worldmap",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "Katastrophe"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEFAHR",
-      "color": "red"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Staub steigt symbolisch aus der ausgetrockneten Wüste auf.",
-     "text": "Bisher weht der Sand der Sahara nämlich als wichtiger Dünger über den Atlantik.",
-     "image": "Dust clouds blowing from desert rocks over sea water",
-     "who": [],
-     "place": "wueste",
-     "backdrop": {
-      "sky": "haze",
-      "ground": "sand",
-      "elements": [
-       "dunes"
-      ]
-     },
-     "time": "day",
-     "weather": "wind",
-     "props": [
-      "cloud"
-     ],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "event",
-     "camera": "pan_left",
-     "sfx": "whoosh",
-     "highlight": [
-      "Dünger"
-     ],
-     "hud": "JAHR 1 · ATLANTIK",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "desert",
-     "status": ""
-    },
-    {
-     "see": "Zähler zeigt die gewaltige Phosphormenge im Staub.",
-     "text": "Rund zweiundzwanzigtausend Tonnen Phosphor landen so jedes Jahr im südamerikanischen Regenwald.",
-     "image": "Counter displaying 22000 tons of phosphorus fertilizer",
-     "who": [],
-     "place": "lab",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "counter",
-      "label": "PHOSPHOR PRO JAHR",
-      "value": 22000,
-      "unit": "TONNEN",
-      "sub": "DÜNGER FÜR DEN AMAZONAS"
-     },
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "zweiundzwanzigtausend Tonnen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "22.000 TONNEN"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein vertrocknender Regenwald mit abgestorbenen Bäumen.",
-     "text": "Ohne diesen Nährstoff bricht der Amazonas-Regenwald nach wenigen Jahren komplett zusammen.",
-     "image": "Dry tropical forest with dying trees under hazy sky",
-     "who": [
-      "du"
-     ],
-     "place": "urwald",
-     "backdrop": {
-      "sky": "haze",
-      "ground": "dry",
-      "elements": [
-       "deadtrees"
-      ]
-     },
-     "time": "day",
-     "weather": "heat",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "sad",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "sad",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Amazonas-Regenwald"
-     ],
-     "hud": "JAHR 5 · AMAZONAS",
-     "status": "DÜNGER: 0%",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "forest"
-    },
-    {
-     "see": "Baumstämme brechen im kargen Urwald zusammen.",
-     "text": "Millionen Pflanzen sterben ab, weil dem Boden schlagartig die Nährstoffe fehlen.",
-     "image": "Dead trees collapsing in dry rainforest soil",
-     "who": [],
-     "place": "urwald",
-     "backdrop": {
-      "sky": "haze",
-      "ground": "dry",
-      "elements": [
-       "deadtrees",
-       "rocks"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "sad",
-     "shot": "event",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Nährstoffe"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das globale Klimasystem gerät ins Schwanken.",
-     "text": "Dadurch fällt die größte grüne Lunge unserer Erde endgültig als Sauerstoffproduzent aus.",
-     "image": "Earth globe with Amazon area turning brown and dry",
-     "who": [],
-     "place": "worldmap",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "event",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Sauerstoffproduzent"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "LUNGE DER ERDE"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Hauptfigur ringt nach Luft in verharster Landschaft.",
-     "text": "Der weltweite Sauerstoffgehalt sinkt und der CO2-Wert in der Luft schießt steil nach oben.",
-     "image": "Character panting heavily in dry cracked landscape",
-     "who": [
-      "du"
-     ],
-     "place": "urwald",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "cracks",
-      "elements": [
-       "deadtrees"
-      ]
-     },
-     "time": "day",
-     "weather": "heat",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "pant",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "CO2-Wert"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "forest",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zeigt das drastische CO2-Wachstum auf einem Diagramm.",
-     "text": "Das könnte den weltweiten Treibhauseffekt langfristig noch weiter verstärken.",
-     "image": "Rising chart graph showing CO2 level doubling",
-     "who": [],
-     "place": "lab",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "graphic",
-     "graphic": {
-      "type": "chart",
-      "kicker": "CO2-GEHALT",
-      "value": "200%",
-      "label": "TREIBHAUSEFFEKT",
-      "dark": true
-     },
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "verdoppeln"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "MEHR CO2"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Dürre breitet sich weltweit aus.",
-     "text": "Global entstehen neue riesige Dürrezonen auf allen anderen Kontinenten.",
-     "image": "Cracked dry earth under intense sun in desert landscape",
-     "who": [],
-     "place": "wueste",
-     "backdrop": {
-      "sky": "haze",
-      "ground": "cracks",
-      "elements": [
-       "rocks"
-      ]
-     },
-     "time": "day",
-     "weather": "heat",
-     "props": [],
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "event",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Dürrezonen"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "desert",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Hauptfigur blickt verzweifelt auf eine verdörrte Landschaft.",
-     "text": "Ein einziges verändertes Ökosystem bringt also das gesamte Weltklima komplett aus dem Gleichgewicht.",
-     "image": "Character standing on cracked dry ground looking confused and worried",
-     "who": [
-      "du"
-     ],
-     "place": "wueste",
-     "backdrop": {
-      "sky": "day",
-      "ground": "cracks",
-      "elements": []
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Gleichgewicht"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "KLIMA-FAKT",
-      "text": "ALLES IST VERNETZT"
-     },
-     "who_desc": "",
-     "place_desc": "desert",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Sahara verwandelt sich in der Einbildung wieder fluchtartig in Wasser.",
-     "text": "Und genau deshalb bleibt die verrückte Frage spannend.",
-     "image": "Character looking at ocean water starting to flood the desert again",
-     "who": [
-      "du"
-     ],
-     "place": "wueste",
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "dunes",
-       "sea"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "props": [
-      "wave"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "verrückte Frage"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "desert",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Was wenn die Sahara plötzlich ein Ozean wäre?",
-  "created": 1797337465.8945618
- },
  "2026-12-15 21:00": {
   "category": "tiere",
   "topic": "Das Tier, das im dunklen Ozean leuchtet und mit einem eigenen Bio-Scheinwerfer seine Beute blendet",
@@ -2991,5 +2233,784 @@
   ],
   "title": "Sneaker-Reseller vs. Shisha-Bar-Besitzer: Wer ist reich?",
   "created": 1797423547.6382592
+ },
+ "2026-12-16 21:00": {
+  "category": "comedy",
+  "topic": "Vier peinliche Momente beim Gaming, die jeder kennt – und warum meine eigene Spielekonsole mich am Ende aus dem Zimmer geworfen hat",
+  "trend": null,
+  "script": {
+   "title": "Vier peinliche Gaming-Momente, die JEDER kennt",
+   "description": "Erkennst du dich in diesen vier peinlichen Gaming-Momenten wieder?\nVom Wutanfall bis zur stummen Konsole – diese Situationen hat jeder Gamer erlebt.\nWelcher Moment ist dir am häufigsten passiert?",
+   "hashtags": [
+    "#shorts",
+    "#gaming",
+    "#gamer",
+    "#zocken",
+    "#lustig",
+    "#relatable",
+    "#comedy",
+    "#fyp"
+   ],
+   "tags": [
+    "gaming peinlich",
+    "gamer momente",
+    "zocken lustig",
+    "konsole peinlich",
+    "ragequit",
+    "gaming meme",
+    "deutsch gaming"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "konsole"
+    ],
+    "weather": "",
+    "image": "Close-up of a young gamer sitting in front of a glowing TV in a dark bedroom, screaming in extreme embarrassment while holding a gaming controller, high contrast comic style.",
+    "text": "PEINLICHE GAMING-MOMENTE"
+   },
+   "wishes": [
+    "konsole"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "lila",
+     "hat": "headphones",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "gender": "w",
+     "skin": "hell"
+    },
+    "konsole": {
+     "kind": "robot"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein Gamer sitzt am Schreibtisch im Schlafzimmer und zockt aufgeregt an der Konsole",
+     "text": "Vier peinliche Gaming-Momente, die du garantiert schon erlebt hast.",
+     "image": "The main character sits at her desk, holding her face in shock while looking at a glowing monitor.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Gaming-Momente"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "TOP 4 MOMENTE"
+     },
+     "time": "day",
+     "props": [
+      "konsole",
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer wird von seiner Konsole aus der Zimmer door geschoben",
+     "text": "Und der letzte hat mir Hausverbot im eigenen Zimmer eingebracht.",
+     "image": "Close-up of the main character looking nervous with a sweating emote over her head.",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Hausverbot"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "SCHLIMMSTER MOMENT"
+     },
+     "time": "day",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer meckert wild ins Headset an seinem Schreibtisch",
+     "text": "Nummer eins: Du schreist deinen Teamkollegen minutenlang im Sprachchat an.",
+     "image": "The main character screams loudly into her headset mic, aggressively pressing buttons on her controller.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Nummer eins"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "MOMENT 1"
+     },
+     "time": "day",
+     "props": [
+      "konsole",
+      "mikrofon"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "angry",
+       "emote": "anger",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Nahaufnahme vom Mikrofon mit einem rot leuchtenden Stumm-Symbol",
+     "text": "Aber du merkst erst nach zehn Minuten, dass dein Mikrofon stumm war.",
+     "image": "The main character freezes in shock, staring down at her glowing mute button.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "stumm war"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "STUMMGESCHALTET",
+      "color": "red"
+     },
+     "time": "day",
+     "props": [
+      "mikrofon"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer sitzt alleine im Zimmer und redet hitzig mit der Wand",
+     "text": "Also hast du dich ganz allein in deinem Zimmer heißgeredet.",
+     "image": "The main character slumps in her gaming chair, looking awkwardly at the ceiling.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "ganz allein"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "chair"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer springt jubelnd vom Stuhl auf und feiert vor dem Bildschirm",
+     "text": "Nummer zwei: Du feierst einen epischen Sieg mit dreihundert Puls.",
+     "image": "The main character jumps up from her chair, cheering with hands in the air.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "pop",
+     "highlight": [
+      "Nummer zwei"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "MOMENT 2"
+     },
+     "time": "day",
+     "props": [
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "dance",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Auf dem Fernseher ist ein Pixel-Kampf gegen einen riesigen Gegner zu sehen",
+     "text": "Weil du denkst, du hättest den schwersten Gegner besiegt.",
+     "image": "Weil du denkst, du hättest den schwersten Gegner besiegt.",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "schwersten Gegner"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "game",
+      "sub": "fight",
+      "label": "1"
+     },
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Fernseher zeigt den Schriftzug TUTORIAL COMPLETED",
+     "text": "Aber dann war es nur das Tutorial-Training gegen einen Bot.",
+     "image": "The main character blinks rapidly with a giant question mark emote above her head.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Bot"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "NUR EIN BOT",
+      "color": "orange"
+     },
+     "time": "day",
+     "props": [
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer sieht sich erleichtert um und wischt sich den Schweiß von der Stirn",
+     "text": "Du denkst, niemand hat deine peinliche Jubelwelle gesehen.",
+     "image": "The main character facepalms at her desk.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "niemand"
+     ],
+     "overlay": null,
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Mutter steht mit einem Wäschekorb in der offenen Zimmertür und starrt ihn an",
+     "text": "Falsch: Deine Mutter stand stumm mit der Wäsche in der Tür.",
+     "image": "Falsch: Deine Mutter stand stumm mit der Wäsche in der Tür.",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Mutter"
+     ],
+     "shot": "wide",
+     "graphic": {
+      "type": "phone",
+      "mode": "chat",
+      "kicker": "Mama",
+      "text": "Alles gut bei dir da oben?",
+      "sub": "..."
+     },
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "mama",
+       "action": "idle",
+       "emotion": "shocked",
+       "emote": "...",
+       "pos": "left",
+       "speaks": false
+      },
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "right",
+       "speaks": true
+      }
+     ],
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Spielfigur auf dem Bildschirm stockt, der Gamer schlägt wütend auf den Tisch",
+     "text": "Nummer drei: Du verlierst ein Match wegen schrecklicher Verzögerung.",
+     "image": "The main character grinds her teeth in anger, pointing at the TV screen.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "none",
+     "highlight": [
+      "Nummer drei"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "MOMENT 3"
+     },
+     "time": "day",
+     "props": [
+      "tv",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "angry",
+       "emote": "anger",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer zeigt wütend aus dem Fenster auf die Straße",
+     "text": "Also fluchst du auf die lahmste Internetleitung im ganzen Land.",
+     "image": "Also fluchst du auf die lahmste Internetleitung im ganzen Land.",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Internetleitung"
+     ],
+     "shot": "wide",
+     "graphic": {
+      "type": "chart",
+      "kicker": "INTERNET-SPEED",
+      "value": "0 Mbit",
+      "label": "ABGESTÜRZT",
+      "dark": true
+     },
+     "overlay": null,
+     "time": "day",
+     "props": [
+      "router"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "anger",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Nahaufnahme vom LAN-Kabel am Boden, das vom Fuß des Gamers herausgezogen wird",
+     "text": "Dabei lag das Kabel locker am Boden und du hast es mit dem Fuß selbst gezogen.",
+     "image": "Close-up of a loose ethernet cable sitting disconnected on the floor.",
+     "who": [],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "selbst gezogen"
+     ],
+     "shot": "insert",
+     "props": [
+      "stecker"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "EIGENVERSCHULDEN",
+      "color": "purple"
+     },
+     "time": "day",
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer zockt im dunklen Zimmer um drei Uhr nachts, eine Uhr an der Wand zeigt 03:00",
+     "text": "Und Nummer vier: Du zockst nachts um drei Uhr nur noch eine letzte Runde.",
+     "image": "The main character plays intently, dark room lit only by the monitor glow.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Nummer vier"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "3:00 UHR NACHTS"
+     },
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "clock",
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Spielekonsole bekommt Augen und schaut den Gamer streng an",
+     "text": "Die Konsole meinte nur: Wer um drei Uhr früh immer noch verliert, braucht Schlaf.",
+     "image": "The interactive alarm clock character glares angrily at the main character.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Wecker"
+     ],
+     "overlay": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "konsole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Fernseher wird schlagartig schwarz und das Licht der Konsole geht aus",
+     "text": "Meine Konsole hat sich daraufhin stummgeschaltet, das Spiel beendet und den Strom abgedreht.",
+     "image": "The console character presses its own power button, turning the room pitch dark.",
+     "who": [
+      "konsole"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Strom abgedreht"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "RAGEQUIT",
+      "color": "red"
+     },
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "tv",
+      "konsole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Komplette Dunkelheit im Zimmer, der Gamer sitzt hilflos im Finstern",
+     "text": "Danach flog die Sicherung raus und ich saß im dunklen Zimmer.",
+     "image": "The console robot character pushes the main character out into the hallway.",
+     "who": [
+      "du",
+      "konsole"
+     ],
+     "place": "bedroom",
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "verriegelte"
+     ],
+     "overlay": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer steht mit einer Taschenlampe am Sicherungskasten im Flur und legt den Schalter um",
+     "text": "Jetzt stehe ich am Sicherungskasten und passe das nächste Mal besser auf.",
+     "image": "The main character stands sad in the dark hallway outside her closed bedroom door.",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "verzeiht"
+     ],
+     "overlay": null,
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "sicherungskasten",
+      "flashlight"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer grinst in die Kamera und hebt den Daumen",
+     "text": "Das waren vier peinliche Gaming-Momente, die absolut jeder Gamer kennt.",
+     "image": "The main character shrugs her shoulders awkwardly in the hallway.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Gamer kennt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "KENNST DU DAS?"
+     },
+     "time": "day",
+     "props": [
+      "konsole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "waschmaschine",
+   "netzwerkkabel"
+  ],
+  "title": "Vier peinliche Gaming-Momente, die JEDER kennt",
+  "created": 1797441595.2219934
  }
 }
