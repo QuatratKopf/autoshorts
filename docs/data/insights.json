@@ -1,5 +1,5 @@
 {
- "updated": 1797413537.2196746,
+ "updated": 1797415358.9953108,
  "enough": true,
  "counted": 94,
  "total": 96,
@@ -111,7 +111,7 @@
    "avg_views": 998,
    "avg_likes": 19.8,
    "like_rate": 1.99,
-   "avg_score": 1300
+   "avg_score": 1301
   }
  ],
  "weights": {
@@ -122,7 +122,7 @@
   "comedy": 1.2,
   "vergleich": 0.93,
   "motivation": 1.24,
-  "nachricht": 0.58
+  "nachricht": 0.59
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1535 Aufrufe, 5.17 % Likes).",
