@@ -1,5 +1,5 @@
 {
- "updated": 1797432678.0497801,
+ "updated": 1797434486.4328098,
  "enough": true,
  "counted": 95,
  "total": 97,
@@ -66,7 +66,7 @@
    "avg_views": 1590,
    "avg_likes": 32.1,
    "like_rate": 2.02,
-   "avg_score": 2079
+   "avg_score": 2080
   },
   {
    "slug": "tiere",
@@ -138,8 +138,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
