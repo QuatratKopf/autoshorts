@@ -1,5 +1,5 @@
 {
- "updated": 1797406337.8756607,
+ "updated": 1797408143.0870812,
  "enough": true,
  "counted": 93,
  "total": 96,
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 5,
-   "avg_views": 1067,
+   "avg_views": 1068,
    "avg_likes": 21.2,
    "like_rate": 1.99,
-   "avg_score": 1391
+   "avg_score": 1392
   }
  ],
  "weights": {
@@ -126,7 +126,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1535 Aufrufe, 5.17 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1067 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1068 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2277 zu 1568 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
@@ -139,12 +139,12 @@
  "words_bad": [
   "remix",
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "bekanntes",
-  "erkennst",
-  "glas"
+  "glas",
+  "lied"
  ],
  "top": [
   {
