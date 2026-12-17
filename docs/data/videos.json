@@ -14209,8 +14209,8 @@
   "tt_publish_id": "zernio:6b2023780a8601a2f47a0517",
   "error": null,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7719208825642880295?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-  "yt_thumb_at": 1797415339.6061466,
-  "yt_thumb_tries": 3,
+  "yt_thumb_at": 1797488950.8902767,
+  "yt_thumb_tries": 4,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  },
  {
