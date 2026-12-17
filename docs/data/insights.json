@@ -1,27 +1,27 @@
 {
- "updated": 1797525408.226509,
+ "updated": 1797528648.0997186,
  "enough": true,
  "counted": 99,
- "total": 99,
+ "total": 100,
  "needed": 6,
  "categories": [
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 10,
-   "avg_views": 1488,
+   "avg_views": 1489,
    "avg_likes": 77.9,
-   "like_rate": 5.24,
-   "avg_score": 2684
+   "like_rate": 5.23,
+   "avg_score": 2686
   },
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 12,
-   "avg_views": 1900,
+   "avg_views": 1901,
    "avg_likes": 45.2,
    "like_rate": 2.38,
-   "avg_score": 2597
+   "avg_score": 2598
   },
   {
    "slug": "fakten",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 9,
-   "avg_views": 1539,
+   "avg_views": 1540,
    "avg_likes": 30.9,
    "like_rate": 2.01,
-   "avg_score": 2009
+   "avg_score": 2010
   },
   {
    "slug": "storys",
@@ -91,9 +91,9 @@
    "name": "🐾 Tierwelt",
    "n": 10,
    "avg_views": 1311,
-   "avg_likes": 32.5,
-   "like_rate": 2.48,
-   "avg_score": 1822
+   "avg_likes": 32.6,
+   "like_rate": 2.49,
+   "avg_score": 1824
   },
   {
    "slug": "musik",
@@ -125,21 +125,21 @@
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1488 Aufrufe, 5.24 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1489 Aufrufe, 5.23 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1001 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2208 zu 1569 Punkte).",
-  "Wörter in starken Titeln: dinge, gänsehaut, körper, deinem."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2209 zu 1569 Punkte).",
+  "Wörter in starken Titeln: dinge, gänsehaut, deinem, körper."
  ],
  "words_good": [
   "dinge",
   "gänsehaut",
-  "körper",
-  "deinem"
+  "deinem",
+  "körper"
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
@@ -203,11 +203,11 @@
    "id": 350,
    "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
    "category": "tiere",
-   "views": 273,
-   "likes": 9,
+   "views": 278,
+   "likes": 10,
    "comments": 0,
    "shares": 0,
-   "score": 408
+   "score": 428
   },
   {
    "id": 196,

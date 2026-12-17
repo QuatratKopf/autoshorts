@@ -1,834 +1,4 @@
 {
- "2026-12-16 18:00": {
-  "category": "vergleich",
-  "topic": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient wirklich mehr?",
-  "trend": null,
-  "script": {
-   "title": "Sneaker-Reseller vs. Shisha-Bar-Besitzer: Wer ist reich?",
-   "description": "Reseller gegen Gastronom: Wer macht im Alltag mehr Profit?\nVergleiche Einnahmen, Ausgaben und den echten Stundenlohn.\nSchreib deine Meinung in die Kommentare!",
-   "hashtags": [
-    "#shorts",
-    "#finanzen",
-    "#business",
-    "#geld",
-    "#vergleich",
-    "#reseller",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "wer verdient mehr",
-    "sneaker reseller profit",
-    "shisha bar gewinn",
-    "business vergleich",
-    "finanzen gen z",
-    "stundenlohn",
-    "selbstständig gewinn"
-   ],
-   "thumbnail": {
-    "place": "street",
-    "time": "day",
-    "actor": "ali",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "car",
-     "schuh"
-    ],
-    "weather": "",
-    "image": "Close-up of a young sneaker reseller holding a rare limited shoe looking shocked next to a barbershop-style shisha bar owner holding a bill, bold contrast",
-    "text": "WER IST REICHER?"
-   },
-   "wishes": [
-    "sneakerbox",
-    "shisha",
-    "uhr"
-   ],
-   "toon": true,
-   "cast": {
-    "sam": {
-     "shirt": "rot",
-     "hat": "cap",
-     "hair": "",
-     "glasses": false,
-     "skin": "hell",
-     "gender": "m",
-     "hair_color": "schwarz"
-    },
-    "ali": {
-     "shirt": "grau",
-     "hat": "",
-     "hair": "curly",
-     "glasses": false,
-     "skin": "mittel",
-     "gender": "m",
-     "hair_color": "schwarz"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient wirklich mehr?",
-     "image": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient wirklich mehr?",
-     "see": "Sam mit einem Sneaker und Ali mit einer Shisha stehen sich gegenüber",
-     "who": [
-      "sam",
-      "ali"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "erfolgreicher"
-     ],
-     "overlay": {
-      "type": "versus",
-      "left": "SAM (SNEAKER)",
-      "right": "ALI (SHISHA)",
-      "kicker": "DAS DUELL"
-     },
-     "time": "day",
-     "props": [
-      "schuh"
-     ],
-     "actors": [
-      {
-       "id": "sam",
-       "action": "look_around",
-       "emotion": "",
-       "emote": "",
-       "pos": "left",
-       "speaks": true,
-       "hold": "schuh"
-      },
-      {
-       "id": "ali",
-       "action": "look_around",
-       "emotion": "",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "A busy city street in Germany with neon shop fronts",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Antwort überrascht, denn einer von beiden schuftet fast umsonst.",
-     "image": "Die Antwort überrascht, denn einer von beiden schuftet fast umsonst.",
-     "see": "Vergleichsgrafik zwischen Sam und Ali zeigt ein großes Fragezeichen",
-     "who": [
-      "sam"
-     ],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "umsonst"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "EINER SCHUFTET UMSONST"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "graphic": {
-      "type": "versus",
-      "left": "SNEAKER",
-      "right": "SHISHA",
-      "kicker": "DAS DUELL"
-     },
-     "who_desc": "",
-     "place_desc": "A busy city street in Germany with neon shop fronts",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sam verkauft ein Paar seltene Sneaker im Schnitt für zweihundertfünfzig Euro.",
-     "image": "Sam verkauft ein Paar seltene Sneaker im Schnitt für zweihundertfünfzig Euro.",
-     "see": "Sam hält einen wertvollen Sneaker in der Hand und präsentiert ihn stolz",
-     "who": [
-      "sam"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "zweihundertfünfzig"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "250 € / PAAR"
-     },
-     "time": "day",
-     "props": [
-      "schuh"
-     ],
-     "actors": [
-      {
-       "id": "sam",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "schuh"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Grob gerechnet kostet der Schuh im Einkauf aber schon einhundertachtzig Euro.",
-     "image": "Grob gerechnet kostet der Schuh im Einkauf aber schon einhundertachtzig Euro.",
-     "see": "Grafik zum Einkaufspreis von Sams Sneaker",
-     "who": [
-      "sam"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "einhundertachtzig"
-     ],
-     "overlay": {
-      "type": "compare",
-      "left": "EINKAUF",
-      "right": "VERKAUF",
-      "value": "180 €",
-      "sub": "250 €"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "compare",
-      "left": "VERKAUF",
-      "right": "EINKAUF",
-      "value": "250 €",
-      "sub": "180 €"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach Gebühren und Versand bleiben ihm etwa fünfzig Euro Gewinn pro Verkauf.",
-     "image": "Nach Gebühren und Versand bleiben ihm etwa fünfzig Euro Gewinn pro Verkauf.",
-     "see": "Sam verpackt ein Paket am Tisch",
-     "who": [
-      "sam"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "fünfzig"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "GEWINN: 50 €"
-     },
-     "time": "day",
-     "props": [
-      "box",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "sam",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ali nimmt pro Pfeife fünfzehn Euro und verkauft täglich achtzig Stück.",
-     "image": "Ali nimmt pro Pfeife fünfzehn Euro und verkauft täglich achtzig Stück.",
-     "see": "Ali bereitet in seiner Bar eine Pfeife vor und ist beschäftigt",
-     "who": [
-      "ali"
-     ],
-     "place": "restaurant",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "achtzig"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "PFEIFEN PRO TAG",
-      "value": 80,
-      "unit": "STÜCK"
-     },
-     "time": "night",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "ali",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sein Tabak und die Kohle kosten pro Kopf aber nicht mal zwei Euro.",
-     "image": "Sein Tabak und die Kohle kosten pro Kopf aber nicht mal zwei Euro.",
-     "see": "Tabak und Kohle liegen als Ware auf dem Tisch",
-     "who": [
-      "ali"
-     ],
-     "place": "restaurant",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "zwei"
-     ],
-     "overlay": {
-      "type": "compare",
-      "left": "MATERIAL",
-      "right": "PREIS",
-      "value": "2 €",
-      "sub": "15 €"
-     },
-     "time": "day",
-     "props": [
-      "table",
-      "box"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dazu kommt sein eigener Running Gag: Jeder Gast bekommt kostenlosen Tee serviert.",
-     "image": "Dazu kommt sein eigener Running Gag: Jeder Gast bekommt kostenlosen Tee serviert.",
-     "see": "Ali serviert einem Gast freundlich ein Glas Tee",
-     "who": [
-      "ali"
-     ],
-     "place": "restaurant",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Tee"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "GRATIS TEE"
-     },
-     "time": "night",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "ali",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "heart",
-       "pos": "left",
-       "speaks": true,
-       "hold": "cup"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Vergleichen wir den monatlichen Gewinn der beiden vor Steuern.",
-     "image": "Vergleichen wir den monatlichen Gewinn der beiden vor Steuern.",
-     "see": "Grafik kündigt den monatlichen Gewinnvergleich an",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Gewinn"
-     ],
-     "overlay": {
-      "type": "compare",
-      "left": "RESALE",
-      "right": "SHISHA",
-      "value": "2.500 €",
-      "sub": "18.000 €"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "graphic": {
-      "type": "round",
-      "kicker": "MONATSGEWINN",
-      "text": "VOR STEUERN"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sam macht bei fünfzig Verkäufen im Monat etwa zweitausendfünfhundert Euro Gewinn.",
-     "image": "Sam macht bei fünfzig Verkäufen im Monat etwa zweitausendfünfhundert Euro Gewinn.",
-     "see": "Grafik zeigt Sams Monatsgewinn",
-     "who": [
-      "sam"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zweitausendfünfhundert"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "SAM GEWINN",
-      "value": 2500,
-      "unit": "€ / MONAT"
-     },
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "sam",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true,
-       "hold": "money"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "graphic": {
-      "type": "number",
-      "kicker": "SAM (SNEAKER)",
-      "value": "2.500 €",
-      "label": "GEWINN / MONAT"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ali macht nach allen Fixkosten rund dreizehntausend Euro Profit im selben Zeitraum.",
-     "image": "Ali macht nach allen Fixkosten rund dreizehntausend Euro Profit im selben Zeitraum.",
-     "see": "Grafik zeigt Alis Monatsgewinn im Vergleich",
-     "who": [
-      "ali"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "dreizehntausend"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "ALI PROFIT",
-      "value": 13000,
-      "unit": "€ / MONAT"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "happy",
-     "graphic": {
-      "type": "number",
-      "kicker": "ALI (SHISHA BAR)",
-      "value": "13.000 €",
-      "label": "PROFIT / MONAT"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ali fährt deshalb bereits einen dicken Sportwagen als Beweis.",
-     "image": "Ali fährt deshalb bereits einen dicken Sportwagen als Beweis.",
-     "see": "Ali steigt stolz vor seiner Bar in einen schicken Sportwagen",
-     "who": [
-      "ali"
-     ],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Sportwagen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "STATUSSYMBOL"
-     },
-     "time": "night",
-     "props": [
-      "car"
-     ],
-     "actors": [
-      {
-       "id": "ali",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "A busy city street in Germany with neon shop fronts",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber jetzt kommt der Haken bei diesem Vergleich.",
-     "image": "Aber jetzt kommt der Haken bei diesem Vergleich.",
-     "see": "Sam und Ali stehen wieder im Bild, Sam wirkt gelassen, Ali mürrisch",
-     "who": [
-      "sam",
-      "ali"
-     ],
-     "place": "street",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Haken"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "DER HAKEN"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "sam",
-       "action": "think",
-       "emotion": "",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "ali",
-       "action": "cower",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "; ",
-     "place_desc": "A busy city street in Germany with neon shop fronts",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sam arbeitet nur zehn Stunden die Woche gemütlich vom Laptop aus.",
-     "image": "Sam arbeitet nur zehn Stunden die Woche gemütlich vom Laptop aus.",
-     "see": "Sam sitzt entspannt mit dem Laptop im Zimmer",
-     "who": [
-      "sam"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zehn"
-     ],
-     "overlay": {
-      "type": "timer",
-      "value": "10:00:00",
-      "kicker": "ARBEITSZEIT / WECHEL"
-     },
-     "time": "day",
-     "props": [
-      "computer",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "sam",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ali schuftet siebzig Stunden, hat Nachtschichten und ständig Ärger mit Behörden.",
-     "image": "Ali schuftet siebzig Stunden, hat Nachtschichten und ständig Ärger mit Behörden.",
-     "see": "Ali wischt müde nachts den Boden seiner Bar",
-     "who": [
-      "ali"
-     ],
-     "place": "restaurant",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "siebzig"
-     ],
-     "overlay": {
-      "type": "timer",
-      "value": "70:00:00",
-      "kicker": "ARBEITSZEIT / WECHEL"
-     },
-     "time": "night",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "ali",
-       "action": "shiver",
-       "emotion": "sad",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, Ali gewinnt locker. Falsch – sein Stundenlohn ist überraschend ähnlich.",
-     "image": "Du denkst, Ali gewinnt locker. Falsch – sein Stundenlohn ist überraschend ähnlich.",
-     "see": "Grafik vergleicht den tatsächlichen Stundenlohn beider Personen",
-     "who": [
-      "sam",
-      "ali"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Stundenlohn"
-     ],
-     "overlay": {
-      "type": "compare",
-      "left": "SAM / STUNDE",
-      "right": "ALI / STUNDE",
-      "value": "62 €",
-      "sub": "46 €"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "graphic": {
-      "type": "compare",
-      "left": "SAM (STUNDE)",
-      "right": "ALI (STUNDE)",
-      "value": "60 €",
-      "sub": "40 €"
-     },
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sam kommt umgerechnet auf über sechzig Euro die Stunde, Ali nur auf gut vierzig.",
-     "image": "Sam kommt umgerechnet auf über sechzig Euro die Stunde, Ali nur auf gut vierzig.",
-     "see": "Sam lacht entspannt und zeigt auf seine Uhr",
-     "who": [
-      "sam"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "sechzig"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "SAM: 62 € / STUNDE"
-     },
-     "time": "day",
-     "props": [
-      "clock"
-     ],
-     "actors": [
-      {
-       "id": "sam",
-       "action": "laugh",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sam ist der heimliche Stundenlohn-Sieger in diesem Duell.",
-     "image": "Sam ist der heimliche Stundenlohn-Sieger in diesem Duell.",
-     "see": "Grafik verkündet den Sieger des Stundenlohn-Duells",
-     "who": [
-      "sam"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Sieger"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEWINNER",
-      "color": "green"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "happy",
-     "graphic": {
-      "type": "podium",
-      "kicker": "STUNDENLOHN-SIEGER",
-      "text": "SAM",
-      "left": "ALI",
-      "right": ""
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zu wem würdest du gehen?",
-     "image": "Zu wem würdest du gehen?",
-     "see": "Sam und Ali schauen den Zuschauer direkt an",
-     "who": [
-      "sam",
-      "ali"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "gehen"
-     ],
-     "overlay": {
-      "type": "choice",
-      "a": "Sneaker-Reseller Sam",
-      "b": "Shisha-Bar Ali"
-     },
-     "time": "day",
-     "props": [
-      "schuh",
-      "car"
-     ],
-     "actors": [
-      {
-       "id": "sam",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "ali",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "A busy city street in Germany with neon shop fronts",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "BATTLE · WER VERDIENT MEHR?",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "shisha",
-   "wasserpfeife",
-   "tee"
-  ],
-  "title": "Sneaker-Reseller vs. Shisha-Bar-Besitzer: Wer ist reich?",
-  "created": 1797423547.6382592
- },
  "2026-12-16 21:00": {
   "category": "comedy",
   "topic": "Vier peinliche Momente beim Gaming, die jeder kennt – und warum meine eigene Spielekonsole mich am Ende aus dem Zimmer geworfen hat",
@@ -2896,5 +2066,667 @@
   ],
   "title": "Was passiert, wenn der kürzeste Tag niemals endet",
   "created": 1797510824.7458475
+ },
+ "2026-12-17 21:00": {
+  "category": "motivation",
+  "topic": "Du bist nicht gestresst – du drückst dich nur vor der einen wichtigen Aufgabe.",
+  "trend": null,
+  "script": {
+   "title": "Du bist nicht faul. Du bist abgelenkt.",
+   "description": "Du drückst dich schon wieder vor der Arbeit?\nSchau dir an, wie du dein Gehirn austrickst und endlich startest.\nWirst du heute noch fertig oder scrollst du weiter?",
+   "hashtags": [
+    "#shorts",
+    "#motivation",
+    "#foryou",
+    "#mindset",
+    "#produktivität",
+    "#viral",
+    "#foryoupage"
+   ],
+   "tags": [
+    "produktivität",
+    "motivation",
+    "fokus",
+    "aufschieben",
+    "prokrastination",
+    "disziplin",
+    "ziele",
+    "erfolg"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "phone"
+    ],
+    "weather": "",
+    "image": "Close-up of a young person staring at a glowing smartphone in a dark room, stressed facial expression, high contrast",
+    "text": "DU BIST NICHT FAUL"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hat": "",
+     "hair": "kurz",
+     "gender": "m",
+     "hair_color": "schwarz",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Du bist nicht faul, du bist nur meisterhaft abgelenkt.",
+     "image": "Young person sitting at a desk, looking overwhelmed at a laptop screen",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "faul",
+      "abgelenkt"
+     ],
+     "overlay": null,
+     "see": "Du sitzt am Schreibtisch im Schlafzimmer und schaust abgelenkt auf dein Handy",
+     "time": "day",
+     "props": [
+      "phone",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jeden Tag dasselbe Spiel im hellen Zimmer.",
+     "image": "Person staring blankly at the wall with crossed arms",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Dasselbe",
+      "Spiel"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "JEDEN TAG"
+     },
+     "see": "Die Sonne scheint hell durch das Fenster in das ruhige Zimmer",
+     "time": "day",
+     "props": [
+      "computer",
+      "table"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du willst arbeiten, aber das Handy lockt.",
+     "image": "Person reaching out for a glowing smartphone on the desk",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Handy",
+      "lockt"
+     ],
+     "overlay": null,
+     "see": "Du versuchst zu arbeiten, aber das Handy auf dem Tisch blinkt verlockend",
+     "time": "day",
+     "props": [
+      "phone",
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nur kurz die Nachrichten checken vor dem Start.",
+     "image": "Close-up of fingers swiping fast on a smartphone screen",
+     "who": [],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "kurz",
+      "Nachrichten"
+     ],
+     "overlay": {
+      "type": "phone",
+      "mode": "chat",
+      "kicker": "Chat",
+      "text": "Hey, was machst du?",
+      "sub": "Nix wichtiges."
+     },
+     "see": "Du nimmst das Handy in die Hand, um kurz die Nachrichten zu lesen",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aus fünf Minuten werden plötzlich drei Stunden.",
+     "image": "Person scrolling endlessly on the phone with a shocked face",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "drei",
+      "Stunden"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "STUNDEN WEG",
+      "value": 3.0,
+      "unit": "H"
+     },
+     "see": "Die Uhr an der Wand springt rasant vorwärts, während du scrollst",
+     "time": "day",
+     "props": [
+      "clock"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es ist drei Uhr nachts im dunklen Raum.",
+     "image": "Dark bedroom illuminated only by a harsh phone light on a tired face",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "drei",
+      "Uhr"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "03:00 UHR"
+     },
+     "see": "Es ist dunkel draußen, die Uhr zeigt drei Uhr nachts im Schlafzimmer",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "clock",
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die wichtige Aufgabe wartet noch immer unberührt.",
+     "image": "A closed laptop sitting under a huge dust layer on the desk",
+     "who": [],
+     "place": "bedroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Aufgabe",
+      "wartet"
+     ],
+     "overlay": null,
+     "see": "Der Laptop auf dem Schreibtisch ist noch immer zugeklappt und unberührt",
+     "time": "night",
+     "props": [
+      "computer"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, du hast Angst vor harter Arbeit? Falsch.",
+     "image": "Person standing up abruptly from the chair with a determined look",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "keine",
+      "Angst"
+     ],
+     "overlay": null,
+     "see": "Du schüttelst den Kopf und denkst über deine vermeintliche Angst nach",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du hast Angst vor dem ersten falschen Schritt, oder?",
+     "image": "Person looking down at an empty white sheet of paper",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "ersten",
+      "Schritt"
+     ],
+     "overlay": null,
+     "see": "Du schaust verwirrt und fragst dich, ob das wirklich der Grund ist",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Gehirn will Sicherheit und null Risiko.",
+     "image": "Brain glowing inside a cartoon head icon on a digital poster",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Sicherheit",
+      "null"
+     ],
+     "overlay": null,
+     "see": "Ein pinkes Gehirn erscheint symbolisch im Raum und will Sicherheit",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Also erfindest du tausend Ausreden für später.",
+     "image": "Person counting reasons on fingers while shaking the head",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "tausend",
+      "Ausreden"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "AUSREDEN",
+      "text": "Mache ich morgen."
+     },
+     "see": "Du schreibst dir einen Zettel voller Ausreden für später",
+     "time": "night",
+     "props": [
+      "post-it"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nicht morgen. Nicht nächste Woche. Jetzt.",
+     "image": "Person slamming both hands flat down on the wooden desk",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "Nicht",
+      "Jetzt"
+     ],
+     "overlay": null,
+     "see": "Du ballst die Faust und entschließt dich, jetzt sofort zu starten",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fang einfach an, egal wie schlecht es wird.",
+     "image": "Fingers typing wildly on the computer keyboard with sparks flying",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "none",
+     "highlight": [
+      "einfach",
+      "an"
+     ],
+     "overlay": null,
+     "see": "Du setzt dich entschlossen an den Laptop und tippst drauf los",
+     "time": "night",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der erste Entwurf darf komplett Müll sein.",
+     "image": "A messy page full of crossed-out words and scribbles",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "erste",
+      "Entwurf"
+     ],
+     "overlay": null,
+     "see": "Auf dem Bildschirm erscheint ein chaotischer Text voller Fehler",
+     "time": "night",
+     "props": [
+      "computer"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Hauptsache, das Rad fängt an zu rollen.",
+     "image": "A small gear starting to turn slowly and picking up massive speed",
+     "who": [],
+     "place": "bedroom",
+     "camera": "pan_right",
+     "sfx": "ding",
+     "highlight": [
+      "Hauptsache",
+      "rollen"
+     ],
+     "overlay": null,
+     "see": "Ein Zahnrad auf dem Bildschirm beginnt sich endlich zu drehen",
+     "time": "night",
+     "props": [
+      "computer"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zwei Minuten Fokus schlagen Stunden langes Warten.",
+     "image": "A stopwatch ticking fast in the corner of the bright room",
+     "who": [],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Zwei",
+      "Minuten"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "2 MINUTEN"
+     },
+     "see": "Eine Stoppuhr läuft ab und zeigt zwei fokussierte Minuten",
+     "time": "night",
+     "props": [
+      "stoppuhr"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Schalte das Handy stumm und leg es weg.",
+     "image": "Hand tossing a smartphone far away into a dark drawer",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "stumm",
+      "weg"
+     ],
+     "overlay": null,
+     "see": "Du schaltest das Handy stumm und legst es weit weg in die Schublade",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du bist stärker als deine billigen Ablenkungen.",
+     "image": "Person flexing arms with a confident smile facing the camera",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "stärker",
+      "Ablenkungen"
+     ],
+     "overlay": null,
+     "see": "Du lächelst stolz und konzentrierst dich voll auf deine Arbeit",
+     "time": "night",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Du bist nicht faul. Du bist abgelenkt.",
+  "created": 1797528627.9554803
  }
 }
