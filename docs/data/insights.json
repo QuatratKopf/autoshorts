@@ -1,5 +1,5 @@
 {
- "updated": 1797505160.2556658,
+ "updated": 1797506953.1479099,
  "enough": true,
  "counted": 97,
  "total": 99,
@@ -9,7 +9,7 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 10,
-   "avg_views": 1486,
+   "avg_views": 1487,
    "avg_likes": 77.8,
    "like_rate": 5.23,
    "avg_score": 2682
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 8,
-   "avg_views": 1591,
+   "avg_views": 1592,
    "avg_likes": 32.1,
    "like_rate": 2.02,
-   "avg_score": 2080
+   "avg_score": 2081
   },
   {
    "slug": "storys",
@@ -125,7 +125,7 @@
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1486 Aufrufe, 5.23 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1487 Aufrufe, 5.23 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1001 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2221 zu 1569 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
