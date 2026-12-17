@@ -1,5 +1,5 @@
 {
- "updated": 1797544034.6196098,
+ "updated": 1797545853.6344497,
  "enough": true,
  "counted": 99,
  "total": 101,
@@ -9,7 +9,7 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 10,
-   "avg_views": 1491,
+   "avg_views": 1492,
    "avg_likes": 77.9,
    "like_rate": 5.22,
    "avg_score": 2688
@@ -48,7 +48,7 @@
    "avg_views": 1818,
    "avg_likes": 40.5,
    "like_rate": 2.23,
-   "avg_score": 2456
+   "avg_score": 2455
   },
   {
    "slug": "whatif",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 9,
-   "avg_views": 1541,
+   "avg_views": 1542,
    "avg_likes": 30.9,
    "like_rate": 2.0,
-   "avg_score": 2011
+   "avg_score": 2012
   },
   {
    "slug": "storys",
@@ -93,7 +93,7 @@
    "avg_views": 1312,
    "avg_likes": 32.6,
    "like_rate": 2.48,
-   "avg_score": 1826
+   "avg_score": 1825
   },
   {
    "slug": "musik",
@@ -111,7 +111,7 @@
    "avg_views": 1002,
    "avg_likes": 20.0,
    "like_rate": 2.0,
-   "avg_score": 1306
+   "avg_score": 1307
   }
  ],
  "weights": {
@@ -125,16 +125,16 @@
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1491 Aufrufe, 5.22 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1492 Aufrufe, 5.22 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1002 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2210 zu 1569 Punkte).",
-  "Wörter in starken Titeln: dinge, gänsehaut, deinem, körper."
+  "Wörter in starken Titeln: dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
   "dinge",
   "gänsehaut",
-  "deinem",
-  "körper"
+  "körper",
+  "deinem"
  ],
  "words_bad": [
   "unbekannte",
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3676,
+   "views": 3677,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5201
+   "score": 5202
   },
   {
    "id": 168,
@@ -203,11 +203,11 @@
    "id": 350,
    "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
    "category": "tiere",
-   "views": 283,
+   "views": 284,
    "likes": 10,
    "comments": 0,
    "shares": 0,
-   "score": 433
+   "score": 434
   },
   {
    "id": 196,
