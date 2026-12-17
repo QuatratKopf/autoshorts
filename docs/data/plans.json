@@ -1,731 +1,4 @@
 {
- "2026-12-16 13:00": {
-  "category": "motivation",
-  "topic": "Du hast kein Talentproblem, du hast ein Durchhalteproblem.",
-  "trend": null,
-  "script": {
-   "title": "Du hast kein Talentproblem",
-   "description": "Erfahre, warum Durchhalten wichtiger ist als rohes Talent.\nBist du bereit für deinen nächsten großen Schritt?",
-   "hashtags": [
-    "#shorts",
-    "#motivation",
-    "#mindset",
-    "#durchhalten",
-    "#erfolg",
-    "#foryou",
-    "#viral"
-   ],
-   "tags": [
-    "Motivation",
-    "Mindset",
-    "Durchhalten",
-    "Erfolg",
-    "Fokus",
-    "Ziele",
-    "Produktivität",
-    "Disziplin"
-   ],
-   "thumbnail": {
-    "place": "office",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "computer"
-    ],
-    "weather": "",
-    "image": "Close-up of a young person looking determined at a desk, dramatic lighting, empty space in the upper third for text",
-    "text": "DU BIST NICHT FAUL"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "schwarz",
-     "hat": "",
-     "hair": "kurz",
-     "hair_color": "schwarz",
-     "gender": "w",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Du hast kein Talentproblem, sondern ein Durchhalteproblem.",
-     "image": "Close up of du looking at a glowing phone in bed at night.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "nicht faul",
-      "abgelenkt"
-     ],
-     "overlay": null,
-     "see": "Ein Mann sitzt am Schreibtisch und schaut frustriert auf seinen Monitor.",
-     "time": "day",
-     "props": [
-      "computer",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "sad",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und der letzte Grund wird dich komplett überraschen.",
-     "image": "Du scrolling endlessly on a smartphone, dark room.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "drei Uhr"
-     ],
-     "overlay": null,
-     "see": "Der Mann blickt plötzlich überrascht mit offenem Mund in die Kamera.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du wartest auf den perfekten Moment für den Start.",
-     "image": "Du staring out the window, looking hesitant.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "perfekten Moment"
-     ],
-     "overlay": null,
-     "see": "Der Mann schaut auf die Uhr an der Wand und wartet ab.",
-     "time": "day",
-     "props": [
-      "clock",
-      "sofa"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber dieser Moment existiert in der echten Welt nicht.",
-     "image": "Du shaking head in a messy room.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "existiert",
-      "nicht"
-     ],
-     "overlay": null,
-     "see": "Ein Kalenderblatt zeigt, wie Tage vergehen, ohne dass etwas passiert.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "calendar",
-      "kicker": "PERFEKTER MOMENT",
-      "value": "0",
-      "label": "Tage gefunden"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du gibst nach zwei Tagen wieder viel zu schnell auf.",
-     "image": "Du dropping a notebook on the desk in frustration.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "schnell auf"
-     ],
-     "overlay": null,
-     "see": "Der Mann lässt wütend seinen Stift auf den Tisch fallen und gibt auf.",
-     "time": "day",
-     "props": [
-      "table",
-      "stift"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "angry",
-       "emote": "anger",
-       "pos": "center",
-       "speaks": true,
-       "hold": "stift"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nicht weil dir das Talent für die Sache fehlt.",
-     "image": "Du looking at a closed laptop on the desk.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Talent"
-     ],
-     "overlay": null,
-     "see": "Nahaufnahme einer alten externen Festplatte auf einem Schreibtisch.",
-     "time": "day",
-     "props": [
-      "festplatte"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sondern weil du beim ersten kleinen Hindernis stehen bleibst.",
-     "image": "Du standing in front of a closed door with a worried face.",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Hindernis"
-     ],
-     "overlay": null,
-     "see": "Der Mann stolpert auf einer Straße über einen großen Stein.",
-     "time": "day",
-     "props": [
-      "rock"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "fall",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Geniale Ideen verstauben jeden Tag auf unzähligen Festplatten.",
-     "image": "A dusty computer tower on a dark desk.",
-     "who": [],
-     "place": "serverroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Geniale Ideen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NUR IDEEN"
-     },
-     "see": "Stapel von ungenutzten Festplatten sammeln Staub im Regal.",
-     "time": "day",
-     "props": [
-      "shelf",
-      "festplatte"
-     ],
-     "actors": [],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Erfolg ist kein Sprint. Erfolg ist ein verdammt langer Marathon.",
-     "image": "Du running outside on a long street at dawn.",
-     "who": [
-      "du"
-     ],
-     "backdrop": {
-      "sky": "day",
-      "ground": "road",
-      "elements": [
-       "trees",
-       "hills"
-      ]
-     },
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Marathon"
-     ],
-     "overlay": null,
-     "see": "Der Mann rennt erschöpft auf einer langen Straße im Freien.",
-     "place": "street",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "left",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jeder Profi hat tausendmal öfter versagt als du bisher.",
-     "image": "Du sitting on a park bench, looking determined.",
-     "who": [
-      "du"
-     ],
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "park"
-      ]
-     },
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "versagt"
-     ],
-     "overlay": null,
-     "see": "Der Mann fällt hin, steht aber sofort wieder mit entschlossenem Blick auf.",
-     "place": "street",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der einzige Unterschied liegt im Weitermachen ohne Ende.",
-     "image": "Du standing up quickly from the bench, fists clenched.",
-     "who": [
-      "du"
-     ],
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Weitermachen"
-     ],
-     "overlay": null,
-     "see": "Eine Grafik zeigt einen kontinuierlichen Fortschritts-Zähler über Tage.",
-     "place": "office",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "days",
-      "text": "DURCHHALTEN",
-      "value": "100",
-      "sub": "365",
-      "label": "TAG FÜR TAG"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nicht morgen. Nicht nächste Woche. Fang genau jetzt an.",
-     "image": "Du walking forward with a strong stride on the sidewalk.",
-     "who": [
-      "du"
-     ],
-     "backdrop": {
-      "sky": "day",
-      "ground": "road",
-      "elements": [
-       "street"
-      ]
-     },
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "jetzt an"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "JETZT"
-     },
-     "see": "Der Mann drückt energisch auf eine große Start-Taste auf dem Tisch.",
-     "place": "office",
-     "time": "day",
-     "props": [
-      "schalter"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nimm dir heute nur eine einzige kleine Aufgabe vor.",
-     "image": "Du opening a clean notebook at a desk with a pen.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "eine Aufgabe"
-     ],
-     "overlay": null,
-     "see": "Ein Notizzettel mit einer einzigen abgehakten Aufgabe liegt auf dem Tisch.",
-     "time": "day",
-     "props": [
-      "post-it",
-      "table"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Schalte die Benachrichtigungen auf deinem Handy sofort stumm.",
-     "image": "Du tapping a smartphone screen to turn off notifications.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "close",
-     "sfx": "pop",
-     "highlight": [
-      "stumm"
-     ],
-     "overlay": null,
-     "see": "Ein Handy auf dem Tisch schaltet stumm und das Display erlischt.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "phone",
-      "mode": "lock",
-      "value": "STUMM",
-      "kicker": "FOKUS",
-      "text": "Keine Benachrichtigungen"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zehn Minuten echter Fokus schlagen Stunden von Ablenkung.",
-     "image": "Du intensely reading a book at the desk.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Fokus"
-     ],
-     "overlay": null,
-     "see": "Der Mann arbeitet hochkonzentriert am Laptop ohne Ablenkung.",
-     "time": "day",
-     "props": [
-      "computer",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du hast kein Talentproblem, du hast ein Durchhalteproblem.",
-     "image": "Du looking straight into the camera with absolute confidence.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Durchhalteproblem"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "DEINE WAHL"
-     },
-     "see": "Der Mann steht selbstbewusst mit verschränkten Armen auf einem Podest.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wenn du das veränderst, verändert sich dein ganzes Leben.",
-     "image": "Du smiling slightly while looking at the open window.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "ganzes Leben"
-     ],
-     "overlay": null,
-     "see": "Eine Sonne geht über einer modernen Skyline auf, Licht strömt ins Zimmer.",
-     "backdrop": {
-      "sky": "sunset",
-      "ground": "road",
-      "elements": [
-       "city"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Also hör auf zu reden und fang endlich an.",
-     "image": "Du closing the laptop firmly and standing up.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "endlich an"
-     ],
-     "overlay": null,
-     "see": "Der Mann steht zügig auf und klappt entschlossen sein Laptop auf.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du bist nicht faul. Du bist einfach nur abgelenkt.",
-     "image": "Du stepping out of the room with full energy.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "nicht faul"
-     ],
-     "overlay": null,
-     "see": "Der Mann lächelt erleichtert und schiebt störende Requisiten vom Tisch.",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "laugh",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "hindernis"
-  ],
-  "title": "Du hast kein Talentproblem",
-  "created": 1797366705.2506785
- },
  "2026-12-16 18:00": {
   "category": "vergleich",
   "topic": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient wirklich mehr?",
@@ -3096,5 +2369,532 @@
   ],
   "title": "4 psychologische Experimente, die den Verstand brechen",
   "created": 1797452774.0965543
+ },
+ "2026-12-17 18:00": {
+  "category": "whatif",
+  "topic": "Was wäre, wenn der kürzeste Tag des Jahres plötzlich niemals enden würde?",
+  "trend": {
+   "title": "21. dezember",
+   "source": "Google Trends",
+   "news": [
+    {
+     "title": "Wintersonnenwende: Kürzester Tag des Jahres – so schnell gewinnen wir danach Tageslicht zurück",
+     "url": "https://www.fr.de/hessen/wintersonnenwende-kuerzester-tag-des-jahres-und-sonnenlauf-zr-94639699.html",
+     "source": "Frankfurter Rundschau"
+    },
+    {
+     "title": "Abends endlich wieder länger hell: Deutschland-Karte zeigt regionale Unterschiede",
+     "url": "https://www.chip.de/news/forschung-wissen/abends-endlich-wieder-laenger-hell-deutschland-karte-zeigt-regionale-unterschiede_a0c17d49-9856-4de8-9f00-cef1fecc08ba.html",
+     "source": "CHIP"
+    },
+    {
+     "title": "Wintersonnenwende: Kürzester Tag bringt kaum 8 Stunden Licht – ab wann es in NRW wieder zulegt",
+     "url": "https://www.wa.de/nordrhein-westfalen/wintersonnenwende-2026-in-nrw-kuerzester-tag-des-jahres-zr-94641670.html",
+     "source": "WA.de"
+    }
+   ],
+   "summary": ""
+  },
+  "script": {
+   "title": "Was passiert, wenn der kürzeste Tag niemals endet",
+   "description": "Was wäre, wenn der kürzeste Tag des Jahres plötzlich für immer bleibt?\nDu erlebst die extremen Folgen für die Erde hautnah\nHättest du Angst vor der ewigen Dunkelheit?",
+   "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#wissenschaft",
+    "#wintersonnenwende",
+    "#physics",
+    "#earth",
+    "#foryou",
+    "#viral"
+   ],
+   "tags": [
+    "kürzester tag",
+    "wintersonnenwende",
+    "erdachse",
+    "was wäre wenn",
+    "physik",
+    "astronomie",
+    "sonnenlicht",
+    "polarkreis"
+   ],
+   "thumbnail": {
+    "image": "Close-up of earth globe frozen on one side with dark shadows, dramatic lighting, empty space in upper third",
+    "text": "EWIGE NACHT?"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "short",
+     "hair_color": "braun",
+     "gender": "m",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Wenn der kürzeste Tag des Jahres plötzlich niemals endet.",
+     "image": "A dark room with a window showing a frozen winter landscape under a very low sun",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "kürzester Tag"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "21. DEZEMBER"
+     },
+     "time": "day",
+     "weather": "dark",
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "speaks": true
+      }
+     ],
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A modern cozy living room with a window showing a dark winter night outside",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und dieser Zustand würde sich ab Sekunde eins weltweit festsetzen.",
+     "image": "A dark street in a German city at twilight with streetlights on",
+     "who": [],
+     "place": "street",
+     "backdrop": {
+      "sky": "sunset",
+      "ground": "snow",
+      "elements": [
+       "city",
+       "street"
+      ]
+     },
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Sekunde eins"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach nur vierundzwanzig Stunden ohne echte Sonne sinken die Temperaturen drastisch ab.",
+     "image": "A thermometer showing freezing temperatures outside a frosty window",
+     "who": [],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "vierundzwanzig Stunden"
+     ],
+     "overlay": {
+      "type": "thermo",
+      "value": -15
+     },
+     "who_desc": "",
+     "place_desc": "A modern cozy living room with a window showing a dark winter night outside",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Weil die Neigung der Erdachse einfriert, bekommt Mitteleuropa kaum noch acht Stunden Restwärme.",
+     "image": "A glowing earth globe tilted at an extreme angle in space",
+     "who": [],
+     "place": "space",
+     "backdrop": {
+      "sky": "night",
+      "ground": "ice",
+      "elements": []
+     },
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Erdachse"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ACHT STUNDEN"
+     },
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach dreißig Tagen frieren die ersten großen Flüsse und Seen komplett zu.",
+     "image": "A frozen river stretching to the horizon under a cold gray sky",
+     "who": [],
+     "place": "river",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "ice",
+      "elements": [
+       "river",
+       "trees"
+      ]
+     },
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "dreißig Tagen"
+     ],
+     "overlay": {
+      "type": "days",
+      "text": "SEE FRIERT EIN",
+      "value": "30",
+      "sub": "30",
+      "label": "TAG"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Pflanzen stellen die Photosynthese ein, weil das spärliche Dämmerlicht nicht mehr ausreicht.",
+     "image": "A withered green plant in a pot near a dark window",
+     "who": [],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "deadtrees"
+      ]
+     },
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Photosynthese"
+     ],
+     "overlay": null,
+     "weather": "dark",
+     "actors": [],
+     "shot": "event",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, die Natur passt sich an? Falsch, nach einem halben Jahr kollabieren die Ernten.",
+     "image": "A barren farm field covered in frost and dead crops",
+     "who": [],
+     "place": "farm",
+     "backdrop": {
+      "sky": "haze",
+      "ground": "soil",
+      "elements": [
+       "farm",
+       "fields",
+       "deadtrees"
+      ]
+     },
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "halben Jahr"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "PLEITE",
+      "color": "red"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Supermärkte melden leere Regale, da der Nachschub aus den wärmeren Regionen stockt.",
+     "image": "An empty supermarket aisle with bare metal shelves",
+     "who": [],
+     "place": "supermarket_empty",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "leere Regale"
+     ],
+     "overlay": {
+      "type": "checklist",
+      "title": "VORRÄTE",
+      "items": [
+       [
+        "Getreide",
+        false
+       ],
+       [
+        "Gemüse",
+        false
+       ]
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Gleichzeitig leidet der menschliche Körper extrem unter dem permanenten Vitamin D Mangel.",
+     "image": "A person sitting indoors looking tired and rubbing their forehead",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "close",
+     "sfx": "none",
+     "highlight": [
+      "Vitamin D Mangel"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "sad",
+       "speaks": true
+      }
+     ],
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "A modern cozy living room with a window showing a dark winter night outside",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach einem Jahr sinkt die Temperatur um zwanzig Grad, was macht das mit den Ozeanen?",
+     "image": "A snowy landscape with thick ice sheets covering houses",
+     "who": [],
+     "place": "snow",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "snow",
+      "elements": [
+       "village",
+       "glacier"
+      ]
+     },
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "zwanzig Grad"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "-20 GRAD"
+     },
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Meere beginnen an den Küsten zu vereisen und blockieren jeglichen Schiffsverkehr.",
+     "image": "A cargo ship trapped in thick coastal sea ice",
+     "who": [],
+     "place": "harbor",
+     "backdrop": {
+      "sky": "night",
+      "ground": "ice",
+      "elements": [
+       "harbor",
+       "sea"
+      ]
+     },
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "vereisen"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Energienetze brechen zusammen, weil Millionen Menschen gleichzeitig mit Strom heizen müssen.",
+     "image": "A large power substation with snow and frozen transformers",
+     "who": [],
+     "place": "substation",
+     "backdrop": {
+      "sky": "night",
+      "ground": "snow",
+      "elements": [
+       "powerplant",
+       "powerlines"
+      ]
+     },
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Energienetze"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "BLACKOUT",
+      "color": "red"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach zwei Jahren wandern ganze Völker in Richtung Äquator aus.",
+     "image": "A long line of people walking southward through a snowy mountain pass",
+     "who": [],
+     "place": "mountain",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "snow",
+      "elements": [
+       "mountains",
+       "road"
+      ]
+     },
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Äquator"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ZWEI JAHRE"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dort gibt es zumindest noch ein minimales Zeitfenster mit schwachem Dämmerlicht.",
+     "image": "A weak orange glow on the horizon of a dry southern landscape",
+     "who": [],
+     "place": "desert",
+     "backdrop": {
+      "sky": "sunset",
+      "ground": "dry",
+      "elements": [
+       "dunes"
+      ]
+     },
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Dämmerlicht"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach fünf Jahren gleicht die Erde einem tiefgefrorenen Eisball im All.",
+     "image": "The planet Earth covered in white ice viewed from deep space",
+     "who": [],
+     "place": "space",
+     "backdrop": {
+      "sky": "night",
+      "ground": "ice",
+      "elements": []
+     },
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Eisball"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "FÜNF JAHRE"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Keine Ernte, kein Sommer und keine Rettung mehr in Sicht.",
+     "image": "An abandoned frozen city buried under massive snowdrifts",
+     "who": [],
+     "place": "snow",
+     "backdrop": {
+      "sky": "night",
+      "ground": "snow",
+      "elements": [
+       "city",
+       "ruins"
+      ]
+     },
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "keine Rettung"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein ewiger Dezember klingt erst gemütlich, bis die Heizung ausbleibt",
+     "image": "A person shivering under a thick blanket in a cold room with frost on the walls",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "close",
+     "sfx": "none",
+     "highlight": [
+      "Heizung ausbleibt"
+     ],
+     "overlay": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "A modern cozy living room with a window showing a dark winter night outside",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "thermometer"
+  ],
+  "title": "Was passiert, wenn der kürzeste Tag niemals endet",
+  "created": 1797510824.7458475
  }
 }

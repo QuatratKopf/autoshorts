@@ -1,0 +1,560 @@
+{
+ "title": "4 psychologische Experimente, die den Verstand brechen",
+ "scenes": [
+  {
+   "text": "Vier unheimliche psychologische Experimente, die deinen Verstand brechen.",
+   "see": "Ein dunkles Zimmer mit einer Kerze auf dem Tisch, die Hauptfigur sitzt am Tisch.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "candle"
+    },
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 475
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "4 EXPERIMENTE"
+   }
+  },
+  {
+   "text": "Und das letzte zeigt, wie leicht dein Gehirn Halluzinationen erzeugt.",
+   "see": "Das Gehirn als rosa Figur leuchtet im Kopf auf und erzeugt bunte Lichtwellen.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": 250
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 800,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer eins: Das Isolations-Experiment in völliger Dunkelheit ohne jedes Geräusch.",
+   "see": "Ein völlig dunkler Raum ohne Licht und ohne Geräusche.",
+   "place": "lab",
+   "time": "night",
+   "weather": "dark",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "1. ISOLATION"
+   }
+  },
+  {
+   "text": "Schon nach drei Stunden ohne Reize beginnt dein Gehirn eigene Geräusche zu erfinden.",
+   "see": "Die Hauptfigur sitzt im dunklen Zimmer und hält sich die Ohren zu, weil sie Töne hört.",
+   "place": "basement",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary",
+   "overlay": {
+    "type": "counter",
+    "label": "ISOLATION",
+    "value": 3,
+    "unit": "STUNDEN"
+   }
+  },
+  {
+   "text": "Versuchspersonen hörten plötzlich Schritte, Flüstern oder ihr eigenes laut schlagendes Herz.",
+   "see": "Die Hauptfigur hört im dunklen Zimmer seltsame Schritte und erschrickt.",
+   "place": "basement",
+   "time": "night",
+   "props": [
+    {
+     "type": "lib_herz"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Aber warum passiert das überhaupt in solch einer extremen Stille?",
+   "see": "Die Hauptfigur sitzt im hellen Zimmer und denkt nach.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "overlay": {
+    "type": "card",
+    "text": "WARUM?"
+   }
+  },
+  {
+   "text": "Weil dem Gehirn Input fehlt, dreht es den eigenen Empfangs-Regler voll auf.",
+   "see": "Ein Gehirn-Symbol dreht den Empfangsregler voll auf.",
+   "place": "lab",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "pos": 250,
+     "emotion": "worried"
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 800,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer zwei: Die Gummihand-Illusion täuscht deine Wahrnehmung in wenigen Minuten.",
+   "see": "Eine Gummihand liegt auf dem Tisch neben der echten Hand.",
+   "place": "lab",
+   "time": "night",
+   "props": [
+    {
+     "type": "lib_gummihand"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "2. GUMMIHAND"
+   }
+  },
+  {
+   "text": "Der Forscher streichelt zeitgleich die echte Hand und die Kunsthand aus Gummi.",
+   "see": "Ein Forscher streichelt zeitgleich die echte Hand und die Kunsthand.",
+   "place": "lab",
+   "time": "night",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Schlägt man plötzlich mit einem Hammer auf die Gummihand, zuckst du extrem zusammen.",
+   "see": "Ein Hammer schlägt plötzlich auf die Gummihand auf dem Tisch.",
+   "place": "lab",
+   "time": "night",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "lib_gummihand"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "shocked",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Du fühlst einen heftigen Schreck, obwohl deinen eigenen Fingern absolut nichts passiert ist.",
+   "see": "Die Hauptfigur zieht erschrocken die Hände zurück und atmet schwer.",
+   "place": "lab",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "pant",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer drei: Der autokinetische Effekt lässt einen festen Lichtpunkt im Dunkeln wandern.",
+   "see": "Ein einzelner heller Lichtpunkt leuchtet in einem völlig dunklen Raum.",
+   "place": "basement",
+   "time": "night",
+   "weather": "dark",
+   "props": [
+    {
+     "type": "candle"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "worried",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "3. LICHTPUNKT"
+   }
+  },
+  {
+   "text": "Starrst du den Punkt lange an, glaubt dein Verstand, er würde sich bewegen.",
+   "see": "Die Hauptfigur starrt fest auf den Lichtpunkt im dunklen Raum.",
+   "place": "basement",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "In Wahrheit wackeln nur deine Augen ganz leicht, aber dein Gehirn korrigiert falsch.",
+   "see": "Die Augen der Hauptfigur bewegen sich leicht und das Gehirn korrigiert das Bild falsch.",
+   "place": "basement",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "blink",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 250
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 800,
+     "action": "talk",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "tag",
+    "text": "AUGEN-MUSTER"
+   }
+  },
+  {
+   "text": "Nummer vier: Der Troxler-Effekt im Spiegel bei schwachem und dämmrigem Licht.",
+   "see": "Ein Badezimmer mit einem Spiegel bei schwachem und dämmrigem Licht.",
+   "place": "hallway",
+   "time": "night",
+   "props": [
+    {
+     "type": "mirror",
+     "pos": "right"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "stand",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": "left",
+     "to": ""
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "4. SPIEGEL"
+   }
+  },
+  {
+   "text": "Starrst du eine Minute in deine eigenen Augen, verblasst plötzlich dein Gesicht.",
+   "see": "Die Hauptfigur starrt in den Spiegel, und das Gesicht im Spiegel beginnt zu verblassen.",
+   "place": "bathroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "glasscheibe"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Stattdessen siehst du monsterartige Fratzen oder völlig fremde Züge im Spiegelbild.",
+   "see": "Im Spiegelbild erscheint plötzlich eine monsterartige Fratze statt des eigenen Gesichts.",
+   "place": "bathroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "pos": "center",
+     "speaks": false,
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "kind": ""
+    }
+   ],
+   "shot": "mirror",
+   "mood": "scary"
+  },
+  {
+   "text": "Du denkst, das liegt an Geistern oder Dämonen in der Dunkelheit.",
+   "see": "Die Hauptfigur weicht erschrocken vom Spiegel zurück und hält sich die Hände vor den Mund.",
+   "place": "bathroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Falsch: Dein Gehirn blendet unveränderte Reize einfach aus und baut unheimliche Muster ein.",
+   "see": "Das Gehirn blendet im hellen Licht unveränderte Reize aus und baut Muster ein.",
+   "place": "lab",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 250
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 800,
+     "action": "talk",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false
+    }
+   ],
+   "mood": "scary"
+  }
+ ]
+}
