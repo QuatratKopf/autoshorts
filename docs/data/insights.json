@@ -1,7 +1,7 @@
 {
- "updated": 1797523707.055412,
+ "updated": 1797525408.226509,
  "enough": true,
- "counted": 98,
+ "counted": 99,
  "total": 99,
  "needed": 6,
  "categories": [
@@ -17,11 +17,11 @@
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
-   "n": 11,
-   "avg_views": 1967,
-   "avg_likes": 45.8,
-   "like_rate": 2.33,
-   "avg_score": 2672
+   "n": 12,
+   "avg_views": 1900,
+   "avg_likes": 45.2,
+   "like_rate": 2.38,
+   "avg_score": 2597
   },
   {
    "slug": "fakten",
@@ -115,11 +115,11 @@
   }
  ],
  "weights": {
-  "fakten": 1.16,
+  "fakten": 1.17,
   "grusel": 0.88,
   "tiere": 0.84,
   "whatif": 1.02,
-  "comedy": 1.23,
+  "comedy": 1.19,
   "vergleich": 0.92,
   "motivation": 1.23,
   "nachricht": 0.6
@@ -127,24 +127,24 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1488 Aufrufe, 5.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1001 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2213 zu 1569 Punkte).",
-  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2208 zu 1569 Punkte).",
+  "Wörter in starken Titeln: dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
-  "vier",
-  "jeder",
   "dinge",
-  "gänsehaut"
+  "gänsehaut",
+  "körper",
+  "deinem"
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
   "jeden",
-  "nachricht"
+  "gaming"
  ],
  "top": [
   {
