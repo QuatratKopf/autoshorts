@@ -1,0 +1,441 @@
+{
+ "title": "Du bist nicht gestresst – du drückst dich nur",
+ "scenes": [
+  {
+   "text": "Du bist nicht gestresst. Du drückst dich nur vor einer Aufgabe.",
+   "see": "Du bist im Schlafzimmer und schaust traurig",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Und die letzte Ausrede bringt dich um deinen gesamten Schlaf.",
+   "see": "Du liegst nachts im Bett und machst dir Sorgen",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Es ist drei Uhr nachts. Du scrollst durch TikTok, obwohl du müde bist.",
+   "see": "Du sitzt nachts am Tisch und schaust aufs Handy",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Jedes Video zieht vorbei. Jede Sekunde schiebst du das Problem weiter nach hinten.",
+   "see": "Du sitzt am Schreibtisch und schiebst das Handy weg",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Die Angst vor dem ersten Schritt ist größer als die Arbeit selbst.",
+   "see": "Du starrst ängstlich auf einen Zettel",
+   "place": "office",
+   "time": "night",
+   "props": [
+    {
+     "type": "post-it"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Weil du perfekt sein willst. Weil du versagen könntest.",
+   "see": "Du sitzt im Büro und denkst nach",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Also tust du gar nichts. Und nennst es Erholung.",
+   "see": "Du lehnst dich entspannt zurück",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "sofa"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "left",
+     "say": "",
+     "pos": 800
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Das ist keine Pause. Das ist pure Vermeidung.",
+   "see": "Du schüttelst den Kopf über dich selbst",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Und jeden Tag wächst der Berg in deinem Kopf ein Stück höher.",
+   "see": "Ein riesiger Aktenstapel wächst vor dir",
+   "place": "mountain",
+   "time": "night",
+   "props": [
+    {
+     "type": "aktenstapel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nicht morgen. Nicht nächste Woche. Jetzt.",
+   "see": "Du stehst auf und entschließt dich zu handeln",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Mach diesen einen Schritt. Öffne das Dokument. Schreib diesen einen Satz.",
+   "see": "Du tippst wild auf der Tastatur",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Der Anfang tut weh. Aber das Gefühl danach ist unbezahlbar.",
+   "see": "Du atmest erleichtert aus",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "pant",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Plötzlich schmilzt der Druck. Plötzlich ist die Last weg.",
+   "see": "Der Druck fällt von dir ab",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Du hast es geschafft. Du bist stärker als dein innerer Schweinehund.",
+   "see": "Du reckst stolz die Faust in die Luft",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Hör auf, dich selbst zu sabotieren. Du kannst das.",
+   "see": "Du lächelst entschlossen in die Kamera",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 750
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Fang an. Bevor die Zeit abläuft.",
+   "see": "Eine Stoppuhr läuft ab",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "worried",
+     "pos": "center",
+     "speaks": true,
+     "emote": "none"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Jeder große Weg beginnt mit einem einzigen winzigen Klick.",
+   "see": "Du klickst auf die Computermaus",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "maus"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du wirst stolz auf dich sein. Genau heute Abend.",
+   "see": "Du bist überglücklich am Abend",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "dance",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Speicher dir das für die harten Tage.",
+   "see": "Du speicherst das Video ab",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  }
+ ]
+}

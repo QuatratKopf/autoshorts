@@ -14661,5 +14661,56 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7720323467022732583?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 356,
+  "category": "motivation",
+  "topic": "Du bist nicht gestresst – du drückst dich nur vor der einen wichtigen Aufgabe.",
+  "status": "published",
+  "created": 1797537783.426108,
+  "title": "Du bist nicht gestresst – du drückst dich nur",
+  "description": "Fühlst du dich ständig überfordert oder schiebst wichtige Dinge auf?\nErfahre, warum deine angebliche Erholung in Wahrheit nur pure Vermeidung ist und wie du heute noch den ersten Schritt machst.\nSchreib in die Kommentare: Was schiebst du schon viel zu lange vor dich hin?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#mindset",
+   "#prokrastination",
+   "#fokus",
+   "#produktivität",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "motivation",
+   "aufschieben",
+   "prokrastination",
+   "fokus",
+   "produktivität",
+   "mindset",
+   "ziele erreichen",
+   "disziplin"
+  ],
+  "thumb_text": "DU BIST NICHT GESTRESST",
+  "missing": null,
+  "cover_ms": 66443,
+  "yt_duration": 55.6,
+  "duration": 66.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b2441f1a548066929ec0a5e",
+  "yt_status": "public",
+  "yt_id": "i31H0j3GELo",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b2441f1a548066929ec0a5e",
+  "error": null,
+  "yt_thumb_at": 1797538483.077278,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]
