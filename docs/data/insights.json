@@ -1,5 +1,5 @@
 {
- "updated": 1797545853.6344497,
+ "updated": 1797547634.5511057,
  "enough": true,
  "counted": 99,
  "total": 101,
@@ -48,7 +48,7 @@
    "avg_views": 1818,
    "avg_likes": 40.5,
    "like_rate": 2.23,
-   "avg_score": 2455
+   "avg_score": 2456
   },
   {
    "slug": "whatif",
@@ -128,18 +128,18 @@
   "Stärkste Kategorie: 🔥 Motivation (Ø 1492 Aufrufe, 5.22 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1002 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2210 zu 1569 Punkte).",
-  "Wörter in starken Titeln: dinge, gänsehaut, körper, deinem."
+  "Wörter in starken Titeln: dinge, gänsehaut, deinem, körper."
  ],
  "words_good": [
   "dinge",
   "gänsehaut",
-  "körper",
-  "deinem"
+  "deinem",
+  "körper"
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3677,
+   "views": 3679,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5202
+   "score": 5204
   },
   {
    "id": 168,
