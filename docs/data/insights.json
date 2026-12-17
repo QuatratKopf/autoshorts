@@ -1,5 +1,5 @@
 {
- "updated": 1797542242.0739558,
+ "updated": 1797544034.6196098,
  "enough": true,
  "counted": 99,
  "total": 101,
@@ -48,7 +48,7 @@
    "avg_views": 1818,
    "avg_likes": 40.5,
    "like_rate": 2.23,
-   "avg_score": 2455
+   "avg_score": 2456
   },
   {
    "slug": "whatif",
@@ -93,7 +93,7 @@
    "avg_views": 1312,
    "avg_likes": 32.6,
    "like_rate": 2.48,
-   "avg_score": 1825
+   "avg_score": 1826
   },
   {
    "slug": "musik",
@@ -127,19 +127,19 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1491 Aufrufe, 5.22 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1002 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2209 zu 1569 Punkte).",
-  "Wörter in starken Titeln: dinge, gänsehaut, körper, deinem."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2210 zu 1569 Punkte).",
+  "Wörter in starken Titeln: dinge, gänsehaut, deinem, körper."
  ],
  "words_good": [
   "dinge",
   "gänsehaut",
-  "körper",
-  "deinem"
+  "deinem",
+  "körper"
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
@@ -203,11 +203,11 @@
    "id": 350,
    "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
    "category": "tiere",
-   "views": 279,
+   "views": 283,
    "likes": 10,
    "comments": 0,
    "shares": 0,
-   "score": 429
+   "score": 433
   },
   {
    "id": 196,
