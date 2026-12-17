@@ -1,5 +1,5 @@
 {
- "updated": 1797518304.8262866,
+ "updated": 1797520099.3239279,
  "enough": true,
  "counted": 98,
  "total": 99,
@@ -11,8 +11,8 @@
    "n": 10,
    "avg_views": 1488,
    "avg_likes": 77.9,
-   "like_rate": 5.23,
-   "avg_score": 2685
+   "like_rate": 5.24,
+   "avg_score": 2684
   },
   {
    "slug": "comedy",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 9,
-   "avg_views": 1540,
+   "avg_views": 1539,
    "avg_likes": 30.9,
    "like_rate": 2.01,
-   "avg_score": 2010
+   "avg_score": 2009
   },
   {
    "slug": "storys",
@@ -125,7 +125,7 @@
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1488 Aufrufe, 5.23 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1488 Aufrufe, 5.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1001 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2213 zu 1569 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
@@ -138,8 +138,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
@@ -203,11 +203,11 @@
    "id": 350,
    "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
    "category": "tiere",
-   "views": 274,
+   "views": 273,
    "likes": 9,
    "comments": 0,
    "shares": 0,
-   "score": 409
+   "score": 408
   },
   {
    "id": 196,
