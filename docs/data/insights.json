@@ -1,5 +1,5 @@
 {
- "updated": 1797532339.1665542,
+ "updated": 1797534147.2430649,
  "enough": true,
  "counted": 99,
  "total": 100,
@@ -9,7 +9,7 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 10,
-   "avg_views": 1491,
+   "avg_views": 1490,
    "avg_likes": 77.9,
    "like_rate": 5.23,
    "avg_score": 2687
@@ -65,7 +65,7 @@
    "n": 9,
    "avg_views": 1541,
    "avg_likes": 30.9,
-   "like_rate": 2.0,
+   "like_rate": 2.01,
    "avg_score": 2011
   },
   {
@@ -90,10 +90,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 10,
-   "avg_views": 1311,
+   "avg_views": 1312,
    "avg_likes": 32.6,
    "like_rate": 2.49,
-   "avg_score": 1824
+   "avg_score": 1825
   },
   {
    "slug": "musik",
@@ -125,16 +125,16 @@
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1491 Aufrufe, 5.23 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1490 Aufrufe, 5.23 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1002 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2209 zu 1569 Punkte).",
-  "Wörter in starken Titeln: dinge, gänsehaut, deinem, körper."
+  "Wörter in starken Titeln: dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
   "dinge",
   "gänsehaut",
-  "deinem",
-  "körper"
+  "körper",
+  "deinem"
  ],
  "words_bad": [
   "unbekannte",
@@ -203,11 +203,11 @@
    "id": 350,
    "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
    "category": "tiere",
-   "views": 278,
+   "views": 280,
    "likes": 10,
    "comments": 0,
    "shares": 0,
-   "score": 428
+   "score": 430
   },
   {
    "id": 196,
