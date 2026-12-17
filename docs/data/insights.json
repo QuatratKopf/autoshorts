@@ -1,5 +1,5 @@
 {
- "updated": 1797499755.8213346,
+ "updated": 1797501570.0947382,
  "enough": true,
  "counted": 97,
  "total": 99,
@@ -90,7 +90,7 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 10,
-   "avg_views": 1310,
+   "avg_views": 1311,
    "avg_likes": 32.5,
    "like_rate": 2.48,
    "avg_score": 1822
@@ -200,21 +200,21 @@
  ],
  "flop": [
   {
+   "id": 350,
+   "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
+   "category": "tiere",
+   "views": 273,
+   "likes": 9,
+   "comments": 0,
+   "shares": 0,
+   "score": 408
+  },
+  {
    "id": 196,
    "title": "Jede Scheibe ein Ton: Lo-Fi-Remix eines Klassikers",
    "category": "musik",
    "views": 362,
    "likes": 3,
-   "comments": 0,
-   "shares": 0,
-   "score": 407
-  },
-  {
-   "id": 350,
-   "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
-   "category": "tiere",
-   "views": 272,
-   "likes": 9,
    "comments": 0,
    "shares": 0,
    "score": 407
