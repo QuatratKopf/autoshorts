@@ -1,5 +1,5 @@
 {
- "updated": 1797512896.0292563,
+ "updated": 1797514702.25918,
  "enough": true,
  "counted": 98,
  "total": 99,
@@ -9,7 +9,7 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 10,
-   "avg_views": 1487,
+   "avg_views": 1488,
    "avg_likes": 77.9,
    "like_rate": 5.24,
    "avg_score": 2684
@@ -27,7 +27,7 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1777,
+   "avg_views": 1778,
    "avg_likes": 48.7,
    "like_rate": 2.74,
    "avg_score": 2538
@@ -81,7 +81,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1340,
+   "avg_views": 1341,
    "avg_likes": 36.8,
    "like_rate": 2.75,
    "avg_score": 1913
@@ -125,7 +125,7 @@
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1487 Aufrufe, 5.24 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1488 Aufrufe, 5.24 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1001 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2213 zu 1569 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3674,
+   "views": 3675,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5199
+   "score": 5200
   },
   {
    "id": 168,
