@@ -1297,7 +1297,7 @@
   "last": "Warum manche Soldaten im Ernstfall Platzpatronen bekommen"
  },
  "polstiermaschine": {
-  "n": 1,
+  "n": 2,
   "last": "Smart-Repair gegen Autowaschanlage: Wer verdient mehr?"
  },
  "waschanlage": {
@@ -1391,5 +1391,13 @@
  "wäschekorb": {
   "n": 1,
   "last": "Socken-Gewerkschaft übernimmt mein Zimmer"
+ },
+ "beule": {
+  "n": 1,
+  "last": "Smart-Repair gegen Autowaschanlage: Wer verdient mehr?"
+ },
+ "hochdruckreiniger": {
+  "n": 1,
+  "last": "Smart-Repair gegen Autowaschanlage: Wer verdient mehr?"
  }
 }

@@ -1,666 +1,4 @@
 {
- "2026-12-17 21:00": {
-  "category": "motivation",
-  "topic": "Du bist nicht gestresst – du drückst dich nur vor der einen wichtigen Aufgabe.",
-  "trend": null,
-  "script": {
-   "title": "Du bist nicht faul. Du bist abgelenkt.",
-   "description": "Du drückst dich schon wieder vor der Arbeit?\nSchau dir an, wie du dein Gehirn austrickst und endlich startest.\nWirst du heute noch fertig oder scrollst du weiter?",
-   "hashtags": [
-    "#shorts",
-    "#motivation",
-    "#foryou",
-    "#mindset",
-    "#produktivität",
-    "#viral",
-    "#foryoupage"
-   ],
-   "tags": [
-    "produktivität",
-    "motivation",
-    "fokus",
-    "aufschieben",
-    "prokrastination",
-    "disziplin",
-    "ziele",
-    "erfolg"
-   ],
-   "thumbnail": {
-    "place": "bedroom",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "phone"
-    ],
-    "weather": "",
-    "image": "Close-up of a young person staring at a glowing smartphone in a dark room, stressed facial expression, high contrast",
-    "text": "DU BIST NICHT FAUL"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "schwarz",
-     "hat": "",
-     "hair": "kurz",
-     "gender": "m",
-     "hair_color": "schwarz",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Du bist nicht faul, du bist nur meisterhaft abgelenkt.",
-     "image": "Young person sitting at a desk, looking overwhelmed at a laptop screen",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "faul",
-      "abgelenkt"
-     ],
-     "overlay": null,
-     "see": "Du sitzt am Schreibtisch im Schlafzimmer und schaust abgelenkt auf dein Handy",
-     "time": "day",
-     "props": [
-      "phone",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jeden Tag dasselbe Spiel im hellen Zimmer.",
-     "image": "Person staring blankly at the wall with crossed arms",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Dasselbe",
-      "Spiel"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "JEDEN TAG"
-     },
-     "see": "Die Sonne scheint hell durch das Fenster in das ruhige Zimmer",
-     "time": "day",
-     "props": [
-      "computer",
-      "table"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du willst arbeiten, aber das Handy lockt.",
-     "image": "Person reaching out for a glowing smartphone on the desk",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Handy",
-      "lockt"
-     ],
-     "overlay": null,
-     "see": "Du versuchst zu arbeiten, aber das Handy auf dem Tisch blinkt verlockend",
-     "time": "day",
-     "props": [
-      "phone",
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nur kurz die Nachrichten checken vor dem Start.",
-     "image": "Close-up of fingers swiping fast on a smartphone screen",
-     "who": [],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "kurz",
-      "Nachrichten"
-     ],
-     "overlay": {
-      "type": "phone",
-      "mode": "chat",
-      "kicker": "Chat",
-      "text": "Hey, was machst du?",
-      "sub": "Nix wichtiges."
-     },
-     "see": "Du nimmst das Handy in die Hand, um kurz die Nachrichten zu lesen",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aus fünf Minuten werden plötzlich drei Stunden.",
-     "image": "Person scrolling endlessly on the phone with a shocked face",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "drei",
-      "Stunden"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "STUNDEN WEG",
-      "value": 3.0,
-      "unit": "H"
-     },
-     "see": "Die Uhr an der Wand springt rasant vorwärts, während du scrollst",
-     "time": "day",
-     "props": [
-      "clock"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Es ist drei Uhr nachts im dunklen Raum.",
-     "image": "Dark bedroom illuminated only by a harsh phone light on a tired face",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "drei",
-      "Uhr"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "03:00 UHR"
-     },
-     "see": "Es ist dunkel draußen, die Uhr zeigt drei Uhr nachts im Schlafzimmer",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "clock",
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die wichtige Aufgabe wartet noch immer unberührt.",
-     "image": "A closed laptop sitting under a huge dust layer on the desk",
-     "who": [],
-     "place": "bedroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Aufgabe",
-      "wartet"
-     ],
-     "overlay": null,
-     "see": "Der Laptop auf dem Schreibtisch ist noch immer zugeklappt und unberührt",
-     "time": "night",
-     "props": [
-      "computer"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, du hast Angst vor harter Arbeit? Falsch.",
-     "image": "Person standing up abruptly from the chair with a determined look",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "keine",
-      "Angst"
-     ],
-     "overlay": null,
-     "see": "Du schüttelst den Kopf und denkst über deine vermeintliche Angst nach",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du hast Angst vor dem ersten falschen Schritt, oder?",
-     "image": "Person looking down at an empty white sheet of paper",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "ersten",
-      "Schritt"
-     ],
-     "overlay": null,
-     "see": "Du schaust verwirrt und fragst dich, ob das wirklich der Grund ist",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein Gehirn will Sicherheit und null Risiko.",
-     "image": "Brain glowing inside a cartoon head icon on a digital poster",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Sicherheit",
-      "null"
-     ],
-     "overlay": null,
-     "see": "Ein pinkes Gehirn erscheint symbolisch im Raum und will Sicherheit",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Also erfindest du tausend Ausreden für später.",
-     "image": "Person counting reasons on fingers while shaking the head",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "tausend",
-      "Ausreden"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "AUSREDEN",
-      "text": "Mache ich morgen."
-     },
-     "see": "Du schreibst dir einen Zettel voller Ausreden für später",
-     "time": "night",
-     "props": [
-      "post-it"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nicht morgen. Nicht nächste Woche. Jetzt.",
-     "image": "Person slamming both hands flat down on the wooden desk",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "Nicht",
-      "Jetzt"
-     ],
-     "overlay": null,
-     "see": "Du ballst die Faust und entschließt dich, jetzt sofort zu starten",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Fang einfach an, egal wie schlecht es wird.",
-     "image": "Fingers typing wildly on the computer keyboard with sparks flying",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "shake",
-     "sfx": "none",
-     "highlight": [
-      "einfach",
-      "an"
-     ],
-     "overlay": null,
-     "see": "Du setzt dich entschlossen an den Laptop und tippst drauf los",
-     "time": "night",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der erste Entwurf darf komplett Müll sein.",
-     "image": "A messy page full of crossed-out words and scribbles",
-     "who": [],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "erste",
-      "Entwurf"
-     ],
-     "overlay": null,
-     "see": "Auf dem Bildschirm erscheint ein chaotischer Text voller Fehler",
-     "time": "night",
-     "props": [
-      "computer"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Hauptsache, das Rad fängt an zu rollen.",
-     "image": "A small gear starting to turn slowly and picking up massive speed",
-     "who": [],
-     "place": "bedroom",
-     "camera": "pan_right",
-     "sfx": "ding",
-     "highlight": [
-      "Hauptsache",
-      "rollen"
-     ],
-     "overlay": null,
-     "see": "Ein Zahnrad auf dem Bildschirm beginnt sich endlich zu drehen",
-     "time": "night",
-     "props": [
-      "computer"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zwei Minuten Fokus schlagen Stunden langes Warten.",
-     "image": "A stopwatch ticking fast in the corner of the bright room",
-     "who": [],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "Zwei",
-      "Minuten"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "2 MINUTEN"
-     },
-     "see": "Eine Stoppuhr läuft ab und zeigt zwei fokussierte Minuten",
-     "time": "night",
-     "props": [
-      "stoppuhr"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Schalte das Handy stumm und leg es weg.",
-     "image": "Hand tossing a smartphone far away into a dark drawer",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "stumm",
-      "weg"
-     ],
-     "overlay": null,
-     "see": "Du schaltest das Handy stumm und legst es weit weg in die Schublade",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du bist stärker als deine billigen Ablenkungen.",
-     "image": "Person flexing arms with a confident smile facing the camera",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "stärker",
-      "Ablenkungen"
-     ],
-     "overlay": null,
-     "see": "Du lächelst stolz und konzentrierst dich voll auf deine Arbeit",
-     "time": "night",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Du bist nicht faul. Du bist abgelenkt.",
-  "created": 1797528627.9554803
- },
  "2026-12-18 13:00": {
   "category": "fakten",
   "topic": "Versteckte Überlebensmechanismen und geheime Details in bekannten Videospielwelten",
@@ -2713,5 +2051,789 @@
   ],
   "title": "Socken-Gewerkschaft übernimmt mein Zimmer",
   "created": 1797614633.6010528
+ },
+ "2026-12-19 13:00": {
+  "category": "vergleich",
+  "topic": "Smart-Repair-Werkstatt gegen Autowaschanlage: Wer verdient wirklich mehr?",
+  "trend": null,
+  "script": {
+   "title": "Smart-Repair gegen Autowaschanlage: Wer verdient mehr?",
+   "description": "Zwei Alltags-Gewerke im direkten Vergleich\nWer holt am Monatsende mehr Gewinn aus der Kasse\nZu wem würdest du mit deinem Auto gehen",
+   "hashtags": [
+    "#shorts",
+    "#vergleich",
+    "#business",
+    "#geld",
+    "#autos",
+    "#fyp",
+    "#viral",
+    "#deutschland"
+   ],
+   "tags": [
+    "smart repair",
+    "autowaschanlage",
+    "wer verdient mehr",
+    "vergleich",
+    "gewinn",
+    "autos",
+    "werkstatt",
+    "geld verdienen"
+   ],
+   "thumbnail": {
+    "place": "garage",
+    "time": "day",
+    "actor": "leo",
+    "action": "talk",
+    "emotion": "happy",
+    "props": [
+     "car",
+     "money"
+    ],
+    "weather": "",
+    "image": "Close-up of a polished car door next to a glowing cash register, high contrast, vibrant colors",
+    "text": "WER GEWINNT"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "leo": {
+     "shirt": "blau",
+     "hat": "cap",
+     "hair": "",
+     "hair_color": "braun",
+     "gender": "m",
+     "skin": "hell"
+    },
+    "mia": {
+     "shirt": "rot",
+     "hat": "",
+     "hair": "ponytail",
+     "hair_color": "blond",
+     "gender": "w",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Smart-Repair oder Waschanlage: Wer verdient wirklich mehr?",
+     "image": "Leo standing next to a scratched car door in a bright garage",
+     "who": [
+      "leo"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Smart-Repair-Werkstatt",
+      "Autowaschanlage"
+     ],
+     "overlay": {
+      "type": "versus",
+      "left": "REPAIR",
+      "right": "WASCH",
+      "kicker": "DUELL"
+     },
+     "see": "Smart-Repair oder Waschanlage: Wer verdient wirklich mehr?",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "crowd": "walk",
+     "graphic": {
+      "type": "versus",
+      "left": "SMART-REPAIR",
+      "right": "WASCHANLAGE",
+      "kicker": "VERGLEICH"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Leo poliert eine Beule und nimmt dafür hundert Euro pro Auftrag.",
+     "image": "Leo holding a polishing machine near a car fender",
+     "who": [
+      "leo"
+     ],
+     "place": "garage",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "hundert Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "100 €",
+      "value": 100,
+      "unit": "SMART-REPAIR"
+     },
+     "see": "Leo poliert eine Beule in der Werkstatt und nimmt dafür hundert Euro pro Auftrag.",
+     "time": "day",
+     "props": [
+      "car",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A modern car workshop with tools on the wall and bright lights",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Rechnen wir ein Beispiel mit angenommenen Zahlen für den Tag.",
+     "image": "Leo counting money at a workbench in the garage",
+     "who": [
+      "leo"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "angenommenen Zahlen"
+     ],
+     "overlay": null,
+     "see": "Rechnen wir ein Beispiel mit angenommenen Zahlen für den Tag.",
+     "time": "day",
+     "props": [
+      "computer",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "talk",
+       "emotion": "calm",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fünf Autos täglich machen fünfhundert Euro Umsatz am Tag.",
+     "image": "Five cars parked outside the garage in a neat row",
+     "who": [],
+     "place": "garage",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "fünfhundert Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "Tagesumsatz",
+      "value": 500,
+      "unit": "EURO"
+     },
+     "see": "Fünf Autos täglich machen fünfhundert Euro Umsatz am Tag.",
+     "time": "day",
+     "props": [
+      "car",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A modern car workshop with tools on the wall and bright lights",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach Material, Miete und Steuer bleiben im Monat rund viertausend Euro Gewinn.",
+     "image": "Leo looking at a tax document with a worried expression",
+     "who": [
+      "leo"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "viertausend Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "GEWINN PRO MONAT"
+     },
+     "see": "Nach Material, Miete und Steuer bleiben im Monat rund viertausend Euro Gewinn.",
+     "time": "day",
+     "props": [
+      "steuererklärung",
+      "money"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "chart",
+      "kicker": "GEWINN",
+      "value": "4.000 €",
+      "label": "MONAT"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mia betreibt eine Autowaschanlage und hat eine Schwäche für laute Techno-Musik.",
+     "image": "Mia dancing next to a spinning washing brush in a foam-filled hall",
+     "who": [
+      "mia"
+     ],
+     "place": "gasstation",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Techno-Musik"
+     ],
+     "overlay": null,
+     "see": "Mia betreibt eine Autowaschanlage und hört laute Musik.",
+     "time": "day",
+     "props": [
+      "car",
+      "kopfhörer"
+     ],
+     "actors": [
+      {
+       "id": "mia",
+       "action": "dance",
+       "emotion": "happy",
+       "emote": "music",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Hier kostet die Premium-Wäsche zwanzig Euro pro Kunde.",
+     "image": "Mia pointing at a price list board on the wall",
+     "who": [
+      "mia"
+     ],
+     "place": "gasstation",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "zwanzig Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "WASCHE",
+      "value": 20,
+      "unit": "EURO"
+     },
+     "see": "Hier kostet die Premium-Wäsche zwanzig Euro pro Kunde.",
+     "time": "day",
+     "props": [
+      "car",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "mia",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dafür rollen hier jeden Tag fünfzig Autos durch die Bürsten.",
+     "image": "Cars driving through an automatic car wash tunnel",
+     "who": [],
+     "place": "gasstation",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "fünfzig Autos"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "KUNDEN",
+      "value": 50,
+      "unit": "PRO TAG"
+     },
+     "see": "Dafür rollen hier jeden Tag fünfzig Autos durch die Bürsten.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das sind tausend Euro Tagesumsatz für Mia.",
+     "image": "Mia smiling in front of a cash register full of bills",
+     "who": [
+      "mia"
+     ],
+     "place": "gasstation",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "tausend Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "UMSATZ",
+      "value": 1000,
+      "unit": "EURO"
+     },
+     "see": "Das sind tausend Euro Tagesumsatz für Mia.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "mia",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach Strom, Wasser und Chemie bleiben am Ende rund sechstausend Euro Gewinn.",
+     "image": "Mia holding a water hose and looking proud",
+     "who": [
+      "mia"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "sechstausend Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "GEWINN HOCH"
+     },
+     "see": "Nach Strom, Wasser und Chemie bleiben am Ende rund sechstausend Euro Gewinn.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "chart",
+      "kicker": "GEWINN",
+      "value": "6.000 €",
+      "label": "MONAT"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Vergleichen wir den monatlichen Gewinn direkt miteinander.",
+     "image": "Leo and Mia standing side by side with serious faces",
+     "who": [
+      "leo",
+      "mia"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Vergleichen wir"
+     ],
+     "overlay": {
+      "type": "compare",
+      "left": "REPAIR",
+      "right": "WASCH",
+      "value": "4000 €",
+      "sub": "6000 €"
+     },
+     "see": "Vergleichen wir den monatlichen Gewinn direkt miteinander.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "point",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "compare",
+      "left": "SMART-REPAIR",
+      "right": "WASCHANLAGE",
+      "value": "4.000 €",
+      "sub": "6.000 €"
+     },
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Leo schraubt zehn Stunden am Tag und spürt jeden Muskel.",
+     "image": "Leo holding his aching back inside the workshop",
+     "who": [
+      "leo"
+     ],
+     "place": "garage",
+     "camera": "shake",
+     "sfx": "none",
+     "highlight": [
+      "zehn Stunden"
+     ],
+     "overlay": {
+      "type": "timer",
+      "value": "10:00:00",
+      "kicker": "ARBEITSZEIT"
+     },
+     "see": "Leo schraubt zehn Stunden am Tag und spürt jeden Muskel.",
+     "time": "day",
+     "props": [
+      "car",
+      "muskel"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "shiver",
+       "emotion": "tired",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A modern car workshop with tools on the wall and bright lights",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mia drückt nur auf den Startknopf, während die Anlage läuft.",
+     "image": "Mia pressing a big red button on a control panel",
+     "who": [
+      "mia"
+     ],
+     "place": "gasstation",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Startknopf"
+     ],
+     "overlay": null,
+     "see": "Mia drückt nur auf den Startknopf, während die Anlage läuft.",
+     "time": "day",
+     "props": [
+      "car",
+      "schalter"
+     ],
+     "actors": [
+      {
+       "id": "mia",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber die Waschstraße verschlingt gigantische Kosten für die Wasseraufbereitung.",
+     "image": "Large pipes and water tanks behind the car wash",
+     "who": [],
+     "place": "gasstation",
+     "camera": "pan_left",
+     "sfx": "boom",
+     "highlight": [
+      "gigantische Kosten"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "HOHE FIXKOSTEN"
+     },
+     "see": "Aber die Waschstraße verschlingt gigantische Kosten für die Wasseraufbereitung.",
+     "time": "day",
+     "props": [
+      "faucet",
+      "money"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein kaputter Hochdruckreiniger kostet sofort vierstellige Summen.",
+     "image": "Broken water pump spraying water everywhere in a mess",
+     "who": [],
+     "place": "gasstation",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "vierstellige Summen"
+     ],
+     "overlay": null,
+     "see": "Ein kaputter Hochdruckreiniger kostet sofort vierstellige Summen.",
+     "time": "day",
+     "weather": "rain",
+     "props": [
+      "faucet",
+      "money"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Leo arbeitet mit ruhiger Hand und fast ohne Technik-Ausfälle.",
+     "image": "Leo carefully painting a small scratch on a bumper",
+     "who": [
+      "leo"
+     ],
+     "place": "garage",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "ruhiger Hand"
+     ],
+     "overlay": null,
+     "see": "Leo arbeitet mit ruhiger Hand und fast ohne Technik-Ausfälle.",
+     "time": "day",
+     "props": [
+      "toolbox",
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A modern car workshop with tools on the wall and bright lights",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Stundenlohn spricht am Ende eine ganz klare Sprache.",
+     "image": "Leo and Mia looking at a large digital clock on the wall",
+     "who": [
+      "leo",
+      "mia"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Stundenlohn"
+     ],
+     "overlay": null,
+     "see": "Der Stundenlohn spricht am Ende eine ganz klare Sprache.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "talk",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "compare",
+      "left": "LEO",
+      "right": "MIA",
+      "value": "25 €/h",
+      "sub": "30 €/h"
+     },
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wer am Ende die Nase vorn hat entscheidet der Aufwand.",
+     "image": "Leo holding a polish pad and smiling confidently",
+     "who": [
+      "leo"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Aufwand"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEWINNER",
+      "color": "green"
+     },
+     "see": "Wer am Ende die Nase vorn hat entscheidet der Aufwand.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "question",
+      "text": "AUFWAND?"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Smart-Repair-Werkstatt gegen Autowaschanlage, wer ist erfolgreicher.",
+     "image": "Leo and Mia waving goodbye next to a shiny car",
+     "who": [
+      "leo",
+      "mia"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Smart-Repair-Werkstatt",
+      "Autowaschanlage"
+     ],
+     "overlay": null,
+     "see": "Smart-Repair-Werkstatt gegen Autowaschanlage, wer ist erfolgreicher.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": false
+      },
+      {
+       "id": "mia",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "beule",
+   "polstiermaschine",
+   "hochdruckreiniger"
+  ],
+  "title": "Smart-Repair gegen Autowaschanlage: Wer verdient mehr?",
+  "created": 1797625741.0884583
  }
 }

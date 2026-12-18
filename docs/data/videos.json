@@ -14808,5 +14808,54 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7720694684363885863?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 359,
+  "category": "comedy",
+  "topic": "Ich habe versucht, mein Zimmer wie in Simulationen automatisch aufzuräumen – und meine Socken haben eine eigene Gewerkschaft gegründet",
+  "status": "published",
+  "created": 1797624721.6911852,
+  "title": "Socken-Gewerkschaft übernimmt mein Zimmer",
+  "description": "Ich wollte nur ein sauberes Zimmer durch KI-Automatisierung\nWie meine Socken mir plötzlich ein Kündigungsschreiben auf den Schreibtisch legten.\nAufruhr im Schrank oder Ordnung im Raum?",
+  "hashtags": [
+   "#shorts",
+   "#comedy",
+   "#satire",
+   "#storytime",
+   "#ki",
+   "#gaming",
+   "#lustig",
+   "#tiktokdeutschland"
+  ],
+  "tags": [
+   "socken gewerkschaft",
+   "simulation geschichte",
+   "zimmer aufräumen ki",
+   "alltag eskaliert",
+   "ki agenten comedy",
+   "lustige story"
+  ],
+  "thumb_text": "SOCKEN STREIKEN JETZT",
+  "missing": null,
+  "cover_ms": 89727,
+  "yt_duration": 62.0,
+  "duration": 89.6,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b25964b01e7dedc6071c64b",
+  "yt_status": "public",
+  "yt_id": "-pqsCSMfEIg",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b25964b01e7dedc6071c64b",
+  "error": null,
+  "yt_thumb_at": 1797625756.1995788,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]
