@@ -1,5 +1,5 @@
 {
- "updated": 1797573396.2355282,
+ "updated": 1797596282.3705091,
  "enough": true,
  "counted": 99,
  "total": 101,
@@ -12,16 +12,16 @@
    "avg_views": 1493,
    "avg_likes": 77.9,
    "like_rate": 5.22,
-   "avg_score": 2689
+   "avg_score": 2690
   },
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 12,
-   "avg_views": 1902,
-   "avg_likes": 45.2,
-   "like_rate": 2.38,
-   "avg_score": 2600
+   "avg_views": 1912,
+   "avg_likes": 45.8,
+   "like_rate": 2.4,
+   "avg_score": 2619
   },
   {
    "slug": "fakten",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 9,
-   "avg_views": 1543,
-   "avg_likes": 31.1,
-   "like_rate": 2.02,
-   "avg_score": 2016
+   "avg_views": 1555,
+   "avg_likes": 31.2,
+   "like_rate": 2.01,
+   "avg_score": 2030
   },
   {
    "slug": "storys",
@@ -115,11 +115,12 @@
   }
  ],
  "weights": {
-  "fakten": 1.17,
+  "fakten": 1.16,
   "grusel": 0.88,
+  "mysterien": 1.13,
   "tiere": 0.84,
   "whatif": 1.02,
-  "comedy": 1.19,
+  "comedy": 1.2,
   "vergleich": 0.93,
   "motivation": 1.23,
   "nachricht": 0.6
@@ -127,14 +128,16 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1493 Aufrufe, 5.22 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1002 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2210 zu 1569 Punkte).",
-  "Wörter in starken Titeln: dinge, gänsehaut, deinem, körper."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2214 zu 1569 Punkte).",
+  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
+  "vier",
+  "jeder",
   "dinge",
   "gänsehaut",
-  "deinem",
-  "körper"
+  "körper",
+  "deinem"
  ],
  "words_bad": [
   "unbekannte",
@@ -144,7 +147,7 @@
   "remix",
   "schickt",
   "jeden",
-  "gaming"
+  "nachricht"
  ],
  "top": [
   {
