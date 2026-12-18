@@ -14713,5 +14713,50 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7720368233991130407?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 357,
+  "category": "fakten",
+  "topic": "Versteckte Überlebensmechanismen und geheime Details in bekannten Videospielwelten",
+  "status": "rendered",
+  "created": 1797596478.2680535,
+  "title": "Diese geheimen Videospiel-Tricks retten dein Leben",
+  "description": "Entdecke geniale Details in Open-World-Spielen.\nErfahre, welche Mechaniken Programmierer verstecken.\nWelches Spiel überrascht dich? Schreib es rein.",
+  "hashtags": [
+   "#shorts",
+   "#gaming",
+   "#fakt",
+   "#viral",
+   "#videospiele",
+   "#easteregg",
+   "#wissen",
+   "#fyp"
+  ],
+  "tags": [
+   "videospiele",
+   "gaming fakten",
+   "easter eggs",
+   "open world",
+   "gaming geheimnisse",
+   "survival",
+   "zocker",
+   "programmierung"
+  ],
+  "thumb_text": "GEHEIME WELTEN",
+  "missing": [
+   "wache"
+  ],
+  "cover_ms": 87719,
+  "yt_duration": 65.1,
+  "duration": 87.6,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch wache. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]

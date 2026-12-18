@@ -1,0 +1,465 @@
+{
+ "title": "Diese geheimen Videospiel-Tricks retten dein Leben",
+ "scenes": [
+  {
+   "text": "Versteckte Überlebensregeln in bekannten Videospielwelten.",
+   "see": "Du stehst in einer dunklen Videospielwelt und hältst eine Fackel.",
+   "place": "cave",
+   "time": "night",
+   "props": [
+    {
+     "type": "torch"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "game",
+    "sub": "world",
+    "label": "0",
+    "kicker": "GEHEIMNIS"
+   }
+  },
+  {
+   "text": "Nimm zum Beispiel Minecraft, wenn du tief im dunklen Untergrund plötzlich den Überblick verlierst.",
+   "see": "Du irrst tief im dunklen Untergrund von Minecraft umher.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Die Entwickler haben dort eine versteckte Regel für die Platzierung von Fackeln eingebaut.",
+   "see": "Fackeln brennen an der Felswand in einem Minecraft-Stollen.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "think",
+     "emotion": "calm",
+     "emote": "",
+     "pos": "left",
+     "speaks": false
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "REGEL"
+   }
+  },
+  {
+   "text": "Setzt du sie immer nur rechts, wie findest du dann den Ausgang?",
+   "see": "Du betrachtest eine Fackel an der Wand und suchst den Weg.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "AUSGANG"
+   }
+  },
+  {
+   "text": "Das ist kein Zufall, sondern eine geniale Hilfe, damit du dich in dem riesigen Labyrinth orientieren kannst.",
+   "see": "Eine grüne Wege-Grafik zeigt das Labyrinth von oben.",
+   "place": "cave",
+   "time": "night",
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "game",
+    "sub": "world",
+    "label": "0"
+   }
+  },
+  {
+   "text": "Auch in Grand Theft Auto V wartet eine unheimliche Mechanik direkt auf den Autobahnen.",
+   "see": "Autos fahren auf einer belebten GTA-Autobahn bei Nacht.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "shocked",
+     "emotion": "surprised",
+     "emote": "",
+     "pos": "right",
+     "speaks": false
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Fährst du dort lange dasselbe Auto, tauchen plötzlich gehäuft genau diese Modelle im Verkehr auf.",
+   "see": "Du fährst mit demselben Auto über die Stadtautobahn.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Der Arbeitsspeicher hat Grenzen, also lädt das Spiel der Einfachheit halber dieselben Modelle nach.",
+   "see": "Ein technisches Diagramm zeigt ladende Automodelle im Speicher.",
+   "place": "serverroom",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "chart",
+    "kicker": "",
+    "label": "",
+    "dark": false
+   }
+  },
+  {
+   "text": "Selbst die scheinbar dummen NPCs in modernen Open-World-Spielen besitzen ein geheimes Gedächtnis.",
+   "see": "Ein scheinbar dumpfer NPC steht in einem offenen Dorf.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right",
+     "to": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Greifst du einen Dorfbewohner an und lädst den Spielstand nach zehn Stunden neu...",
+   "see": "Du greifst im Spiel einen Dorfbewohner an.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "ZEITSPRUNG"
+   }
+  },
+  {
+   "text": "...rennen die Figuren sofort weg, weil eine versteckte Angst-Variable im Speicher bleibt.",
+   "see": "Dorfbewohner rennen panisch vor dir weg.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "point",
+     "pos": "right",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Das Spiel speichert deine Taten dauerhaft in den Spieldaten ab und vergisst deine Angriffe nie.",
+   "see": "Ein Smartphone zeigt eine Spieldatei mit deinen Taten.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "emotion": "",
+     "to": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "phone",
+    "kicker": "DATEN",
+    "value": "GESUCHT",
+    "label": "AKTE",
+    "text": "MERKEN",
+    "dark": false,
+    "mode": "alert"
+   }
+  },
+  {
+   "text": "In Skyrim reagieren die Wachen auf deine Taten und kommentieren sogar das aktuelle Wetter.",
+   "see": "Wachen patrouillieren in einer kalten Skyrim-Landschaft.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "shocked",
+     "emotion": "surprised",
+     "emote": "",
+     "pos": "right",
+     "speaks": false
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Ihre Angriffsgeschwindigkeit sinkt um exakt fünfzehn Prozent bei Frost.",
+   "see": "Eine Wache kämpft langsam im eisigen Frost.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "shocked",
+     "emotion": "surprised",
+     "emote": "",
+     "pos": "right",
+     "speaks": false
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "EFFEKT"
+   }
+  },
+  {
+   "text": "Physik-Engines berechnen diese Effekte in Echtzeit, statt nur starr Animationen abzuspielen.",
+   "see": "Eine physikalische Simulation berechnet Effekte in Echtzeit.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "point",
+     "pos": "right",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "PHYSIK"
+   }
+  },
+  {
+   "text": "Und in The Legend of Zelda zucken Metallwaffen bei Gewitter sofort wie Blitzableiter.",
+   "see": "Metallwaffen zucken bei Gewitter in einer Zelda-Welt.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "shocked",
+     "emotion": "surprised",
+     "emote": "",
+     "pos": "right",
+     "speaks": false
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "BLITZGEFAHR"
+   }
+  },
+  {
+   "text": "Wer das nicht weiß, wird vom ersten Pixel-Blitz direkt gegrillt.",
+   "see": "Ein Blitz schlägt in eine Metallwaffe ein.",
+   "place": "mountain",
+   "time": "day",
+   "weather": "storm",
+   "props": [
+    {
+     "type": "lightning"
+    },
+    {
+     "type": "explosion"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "game",
+    "sub": "world",
+    "label": "0"
+   }
+  },
+  {
+   "text": "Die Programmierer haben diese Details absichtlich versteckt, um dich zu belohnen.",
+   "see": "Du stehst staunend in einer geheimnisvollen Spielewelt.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "BONUS"
+   }
+  },
+  {
+   "text": "Deshalb lohnt es sich immer, in jeder virtuellen Welt einfach mal nach oben zu schauen.",
+   "see": "Du schaust nach oben in den virtuellen Himmel.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer",
+     "pos": 300
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}
