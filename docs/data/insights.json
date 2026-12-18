@@ -1,5 +1,5 @@
 {
- "updated": 1797629452.4133227,
+ "updated": 1797631221.7552087,
  "enough": true,
  "counted": 101,
  "total": 103,
@@ -72,10 +72,10 @@
    "slug": "storys",
    "name": "🔥 Spannende Storys",
    "n": 3,
-   "avg_views": 1358,
+   "avg_views": 1357,
    "avg_likes": 39.7,
    "like_rate": 2.92,
-   "avg_score": 1953
+   "avg_score": 1952
   },
   {
    "slug": "grusel",
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1531 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1002 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2225 zu 1670 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2225 zu 1669 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -139,8 +139,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
@@ -162,11 +162,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3681,
+   "views": 3680,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5206
+   "score": 5205
   },
   {
    "id": 168,
