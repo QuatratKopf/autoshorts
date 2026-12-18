@@ -1,5 +1,5 @@
 {
- "updated": 1797603824.0340264,
+ "updated": 1797605628.5256243,
  "enough": true,
  "counted": 100,
  "total": 101,
@@ -21,7 +21,7 @@
    "avg_views": 1912,
    "avg_likes": 45.8,
    "like_rate": 2.4,
-   "avg_score": 2618
+   "avg_score": 2619
   },
   {
    "slug": "fakten",
@@ -84,7 +84,7 @@
    "avg_views": 1341,
    "avg_likes": 36.8,
    "like_rate": 2.75,
-   "avg_score": 1913
+   "avg_score": 1914
   },
   {
    "slug": "tiere",
@@ -100,9 +100,9 @@
    "name": "🎵 Musik-Kugel",
    "n": 6,
    "avg_views": 1235,
-   "avg_likes": 10.8,
-   "like_rate": 0.88,
-   "avg_score": 1428
+   "avg_likes": 11.5,
+   "like_rate": 0.93,
+   "avg_score": 1442
   },
   {
    "slug": "nachricht",
@@ -128,26 +128,26 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1494 Aufrufe, 5.21 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1002 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2213 zu 1659 Punkte).",
-  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, körper, deinem."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2214 zu 1660 Punkte).",
+  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, deinem, körper."
  ],
  "words_good": [
   "vier",
   "jeder",
   "dinge",
   "gänsehaut",
-  "körper",
-  "deinem"
+  "deinem",
+  "körper"
  ],
  "words_bad": [
   "unbekannte",
-  "remix",
   "nummer",
   "countdown",
   "spiegel",
+  "remix",
   "schickt",
-  "erkennst",
-  "bekanntes"
+  "jeden",
+  "nachricht"
  ],
  "top": [
   {
@@ -164,11 +164,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3679,
+   "views": 3680,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5204
+   "score": 5205
   },
   {
    "id": 168,
