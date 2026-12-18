@@ -1,5 +1,5 @@
 {
- "updated": 1797620218.0050888,
+ "updated": 1797622002.917949,
  "enough": true,
  "counted": 101,
  "total": 102,
@@ -54,10 +54,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 21,
-   "avg_views": 1597,
+   "avg_views": 1598,
    "avg_likes": 40.3,
    "like_rate": 2.52,
-   "avg_score": 2213
+   "avg_score": 2214
   },
   {
    "slug": "vergleich",
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1531 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1002 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2225 zu 1665 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2225 zu 1669 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -139,8 +139,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
