@@ -1,5 +1,5 @@
 {
- "updated": 1797616529.7503028,
+ "updated": 1797618402.5329075,
  "enough": true,
  "counted": 101,
  "total": 102,
@@ -9,10 +9,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 11,
-   "avg_views": 1530,
+   "avg_views": 1531,
    "avg_likes": 78.3,
-   "like_rate": 5.12,
-   "avg_score": 2740
+   "like_rate": 5.11,
+   "avg_score": 2741
   },
   {
    "slug": "comedy",
@@ -57,16 +57,16 @@
    "avg_views": 1597,
    "avg_likes": 40.3,
    "like_rate": 2.52,
-   "avg_score": 2212
+   "avg_score": 2213
   },
   {
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 9,
-   "avg_views": 1555,
+   "avg_views": 1556,
    "avg_likes": 31.2,
    "like_rate": 2.01,
-   "avg_score": 2030
+   "avg_score": 2031
   },
   {
    "slug": "storys",
@@ -126,9 +126,9 @@
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1530 Aufrufe, 5.12 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1531 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1002 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2225 zu 1664 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2225 zu 1665 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -139,8 +139,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
@@ -152,21 +152,21 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2761,
+   "views": 2765,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6911
+   "score": 6915
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3680,
+   "views": 3679,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5205
+   "score": 5204
   },
   {
    "id": 168,
