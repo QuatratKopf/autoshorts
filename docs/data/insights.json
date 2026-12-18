@@ -1,5 +1,5 @@
 {
- "updated": 1797554838.995698,
+ "updated": 1797556640.4427037,
  "enough": true,
  "counted": 99,
  "total": 101,
@@ -12,7 +12,7 @@
    "avg_views": 1492,
    "avg_likes": 77.9,
    "like_rate": 5.22,
-   "avg_score": 2689
+   "avg_score": 2688
   },
   {
    "slug": "comedy",
@@ -30,7 +30,7 @@
    "avg_views": 1778,
    "avg_likes": 48.7,
    "like_rate": 2.74,
-   "avg_score": 2539
+   "avg_score": 2538
   },
   {
    "slug": "liebe",
@@ -90,7 +90,7 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 10,
-   "avg_views": 1312,
+   "avg_views": 1313,
    "avg_likes": 32.6,
    "like_rate": 2.48,
    "avg_score": 1826
@@ -138,8 +138,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
@@ -161,11 +161,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3679,
+   "views": 3677,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5204
+   "score": 5202
   },
   {
    "id": 168,
@@ -203,11 +203,11 @@
    "id": 350,
    "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
    "category": "tiere",
-   "views": 283,
+   "views": 284,
    "likes": 10,
    "comments": 0,
    "shares": 0,
-   "score": 433
+   "score": 434
   },
   {
    "id": 196,
