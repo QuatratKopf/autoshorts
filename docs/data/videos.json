@@ -14758,5 +14758,54 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch wache. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 358,
+  "category": "tiere",
+  "topic": "Wie viele Knochen hat eigentlich der Hals einer Giraffe?",
+  "status": "published",
+  "created": 1797613787.5928285,
+  "title": "Wie viele Halswirbel hat eine Giraffe wirklich?",
+  "description": "Giraffenhälse sind extrem lang, aber ihre Knochenzahl überrascht!\nErfahre, wie viele Knochen sich im riesigen Hals einer Giraffe verbergen.\nHättest du die richtige Anzahl gewusst?",
+  "hashtags": [
+   "#shorts",
+   "#tierfakten",
+   "#wissen",
+   "#biologie",
+   "#tiere",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "giraffe knochen",
+   "giraffe hals",
+   "tierfakten",
+   "biologie fakten",
+   "wie viele knochen giraffe",
+   "tierwelt",
+   "wissenschaft kurz erklärt"
+  ],
+  "thumb_text": "KNOCHEN-RÄTSEL DER GIRAFFE",
+  "missing": null,
+  "cover_ms": 82619,
+  "yt_duration": 58.1,
+  "duration": 82.5,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b256adfa6e01293a3c6e373",
+  "yt_status": "public",
+  "yt_id": "-TL9p9t4M7U",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b256adfa6e01293a3c6e373",
+  "error": null,
+  "yt_thumb_at": 1797614653.1354237,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

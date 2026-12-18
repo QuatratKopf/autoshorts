@@ -1,18 +1,18 @@
 {
- "updated": 1797612824.2718832,
+ "updated": 1797614656.0405667,
  "enough": true,
  "counted": 101,
- "total": 101,
+ "total": 102,
  "needed": 6,
  "categories": [
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 11,
-   "avg_views": 1527,
+   "avg_views": 1529,
    "avg_likes": 78.4,
-   "like_rate": 5.13,
-   "avg_score": 2739
+   "like_rate": 5.12,
+   "avg_score": 2741
   },
   {
    "slug": "comedy",
@@ -21,7 +21,7 @@
    "avg_views": 1912,
    "avg_likes": 45.8,
    "like_rate": 2.4,
-   "avg_score": 2619
+   "avg_score": 2618
   },
   {
    "slug": "fakten",
@@ -54,10 +54,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 21,
-   "avg_views": 1597,
+   "avg_views": 1598,
    "avg_likes": 40.3,
    "like_rate": 2.52,
-   "avg_score": 2212
+   "avg_score": 2213
   },
   {
    "slug": "vergleich",
@@ -120,15 +120,15 @@
   "mysterien": 1.12,
   "tiere": 0.83,
   "whatif": 1.01,
-  "comedy": 1.2,
+  "comedy": 1.19,
   "vergleich": 0.93,
   "motivation": 1.25,
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1527 Aufrufe, 5.13 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1529 Aufrufe, 5.12 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1002 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2225 zu 1664 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2225 zu 1667 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -139,8 +139,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",

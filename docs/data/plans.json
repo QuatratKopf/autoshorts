@@ -1,531 +1,4 @@
 {
- "2026-12-17 18:00": {
-  "category": "whatif",
-  "topic": "Was wäre, wenn der kürzeste Tag des Jahres plötzlich niemals enden würde?",
-  "trend": {
-   "title": "21. dezember",
-   "source": "Google Trends",
-   "news": [
-    {
-     "title": "Wintersonnenwende: Kürzester Tag des Jahres – so schnell gewinnen wir danach Tageslicht zurück",
-     "url": "https://www.fr.de/hessen/wintersonnenwende-kuerzester-tag-des-jahres-und-sonnenlauf-zr-94639699.html",
-     "source": "Frankfurter Rundschau"
-    },
-    {
-     "title": "Abends endlich wieder länger hell: Deutschland-Karte zeigt regionale Unterschiede",
-     "url": "https://www.chip.de/news/forschung-wissen/abends-endlich-wieder-laenger-hell-deutschland-karte-zeigt-regionale-unterschiede_a0c17d49-9856-4de8-9f00-cef1fecc08ba.html",
-     "source": "CHIP"
-    },
-    {
-     "title": "Wintersonnenwende: Kürzester Tag bringt kaum 8 Stunden Licht – ab wann es in NRW wieder zulegt",
-     "url": "https://www.wa.de/nordrhein-westfalen/wintersonnenwende-2026-in-nrw-kuerzester-tag-des-jahres-zr-94641670.html",
-     "source": "WA.de"
-    }
-   ],
-   "summary": ""
-  },
-  "script": {
-   "title": "Was passiert, wenn der kürzeste Tag niemals endet",
-   "description": "Was wäre, wenn der kürzeste Tag des Jahres plötzlich für immer bleibt?\nDu erlebst die extremen Folgen für die Erde hautnah\nHättest du Angst vor der ewigen Dunkelheit?",
-   "hashtags": [
-    "#shorts",
-    "#whatif",
-    "#wissenschaft",
-    "#wintersonnenwende",
-    "#physics",
-    "#earth",
-    "#foryou",
-    "#viral"
-   ],
-   "tags": [
-    "kürzester tag",
-    "wintersonnenwende",
-    "erdachse",
-    "was wäre wenn",
-    "physik",
-    "astronomie",
-    "sonnenlicht",
-    "polarkreis"
-   ],
-   "thumbnail": {
-    "image": "Close-up of earth globe frozen on one side with dark shadows, dramatic lighting, empty space in upper third",
-    "text": "EWIGE NACHT?"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "short",
-     "hair_color": "braun",
-     "gender": "m",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Wenn der kürzeste Tag des Jahres plötzlich niemals endet.",
-     "image": "A dark room with a window showing a frozen winter landscape under a very low sun",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "kürzester Tag"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "21. DEZEMBER"
-     },
-     "time": "day",
-     "weather": "dark",
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "speaks": true
-      }
-     ],
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A modern cozy living room with a window showing a dark winter night outside",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und dieser Zustand würde sich ab Sekunde eins weltweit festsetzen.",
-     "image": "A dark street in a German city at twilight with streetlights on",
-     "who": [],
-     "place": "street",
-     "backdrop": {
-      "sky": "sunset",
-      "ground": "snow",
-      "elements": [
-       "city",
-       "street"
-      ]
-     },
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Sekunde eins"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach nur vierundzwanzig Stunden ohne echte Sonne sinken die Temperaturen drastisch ab.",
-     "image": "A thermometer showing freezing temperatures outside a frosty window",
-     "who": [],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "vierundzwanzig Stunden"
-     ],
-     "overlay": {
-      "type": "thermo",
-      "value": -15
-     },
-     "who_desc": "",
-     "place_desc": "A modern cozy living room with a window showing a dark winter night outside",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Weil die Neigung der Erdachse einfriert, bekommt Mitteleuropa kaum noch acht Stunden Restwärme.",
-     "image": "A glowing earth globe tilted at an extreme angle in space",
-     "who": [],
-     "place": "space",
-     "backdrop": {
-      "sky": "night",
-      "ground": "ice",
-      "elements": []
-     },
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Erdachse"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ACHT STUNDEN"
-     },
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach dreißig Tagen frieren die ersten großen Flüsse und Seen komplett zu.",
-     "image": "A frozen river stretching to the horizon under a cold gray sky",
-     "who": [],
-     "place": "river",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "ice",
-      "elements": [
-       "river",
-       "trees"
-      ]
-     },
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "dreißig Tagen"
-     ],
-     "overlay": {
-      "type": "days",
-      "text": "SEE FRIERT EIN",
-      "value": "30",
-      "sub": "30",
-      "label": "TAG"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Pflanzen stellen die Photosynthese ein, weil das spärliche Dämmerlicht nicht mehr ausreicht.",
-     "image": "A withered green plant in a pot near a dark window",
-     "who": [],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "deadtrees"
-      ]
-     },
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Photosynthese"
-     ],
-     "overlay": null,
-     "weather": "dark",
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, die Natur passt sich an? Falsch, nach einem halben Jahr kollabieren die Ernten.",
-     "image": "A barren farm field covered in frost and dead crops",
-     "who": [],
-     "place": "farm",
-     "backdrop": {
-      "sky": "haze",
-      "ground": "soil",
-      "elements": [
-       "farm",
-       "fields",
-       "deadtrees"
-      ]
-     },
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "halben Jahr"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "PLEITE",
-      "color": "red"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Supermärkte melden leere Regale, da der Nachschub aus den wärmeren Regionen stockt.",
-     "image": "An empty supermarket aisle with bare metal shelves",
-     "who": [],
-     "place": "supermarket_empty",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "leere Regale"
-     ],
-     "overlay": {
-      "type": "checklist",
-      "title": "VORRÄTE",
-      "items": [
-       [
-        "Getreide",
-        false
-       ],
-       [
-        "Gemüse",
-        false
-       ]
-      ]
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Gleichzeitig leidet der menschliche Körper extrem unter dem permanenten Vitamin D Mangel.",
-     "image": "A person sitting indoors looking tired and rubbing their forehead",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "close",
-     "sfx": "none",
-     "highlight": [
-      "Vitamin D Mangel"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "shiver",
-       "emotion": "sad",
-       "speaks": true
-      }
-     ],
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "A modern cozy living room with a window showing a dark winter night outside",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach einem Jahr sinkt die Temperatur um zwanzig Grad, was macht das mit den Ozeanen?",
-     "image": "A snowy landscape with thick ice sheets covering houses",
-     "who": [],
-     "place": "snow",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "snow",
-      "elements": [
-       "village",
-       "glacier"
-      ]
-     },
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "zwanzig Grad"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "-20 GRAD"
-     },
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Meere beginnen an den Küsten zu vereisen und blockieren jeglichen Schiffsverkehr.",
-     "image": "A cargo ship trapped in thick coastal sea ice",
-     "who": [],
-     "place": "harbor",
-     "backdrop": {
-      "sky": "night",
-      "ground": "ice",
-      "elements": [
-       "harbor",
-       "sea"
-      ]
-     },
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "vereisen"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Energienetze brechen zusammen, weil Millionen Menschen gleichzeitig mit Strom heizen müssen.",
-     "image": "A large power substation with snow and frozen transformers",
-     "who": [],
-     "place": "substation",
-     "backdrop": {
-      "sky": "night",
-      "ground": "snow",
-      "elements": [
-       "powerplant",
-       "powerlines"
-      ]
-     },
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Energienetze"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "BLACKOUT",
-      "color": "red"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach zwei Jahren wandern ganze Völker in Richtung Äquator aus.",
-     "image": "A long line of people walking southward through a snowy mountain pass",
-     "who": [],
-     "place": "mountain",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "snow",
-      "elements": [
-       "mountains",
-       "road"
-      ]
-     },
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Äquator"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ZWEI JAHRE"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dort gibt es zumindest noch ein minimales Zeitfenster mit schwachem Dämmerlicht.",
-     "image": "A weak orange glow on the horizon of a dry southern landscape",
-     "who": [],
-     "place": "desert",
-     "backdrop": {
-      "sky": "sunset",
-      "ground": "dry",
-      "elements": [
-       "dunes"
-      ]
-     },
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Dämmerlicht"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach fünf Jahren gleicht die Erde einem tiefgefrorenen Eisball im All.",
-     "image": "The planet Earth covered in white ice viewed from deep space",
-     "who": [],
-     "place": "space",
-     "backdrop": {
-      "sky": "night",
-      "ground": "ice",
-      "elements": []
-     },
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Eisball"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "FÜNF JAHRE"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Keine Ernte, kein Sommer und keine Rettung mehr in Sicht.",
-     "image": "An abandoned frozen city buried under massive snowdrifts",
-     "who": [],
-     "place": "snow",
-     "backdrop": {
-      "sky": "night",
-      "ground": "snow",
-      "elements": [
-       "city",
-       "ruins"
-      ]
-     },
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "keine Rettung"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein ewiger Dezember klingt erst gemütlich, bis die Heizung ausbleibt",
-     "image": "A person shivering under a thick blanket in a cold room with frost on the walls",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "close",
-     "sfx": "none",
-     "highlight": [
-      "Heizung ausbleibt"
-     ],
-     "overlay": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "A modern cozy living room with a window showing a dark winter night outside",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "thermometer"
-  ],
-  "title": "Was passiert, wenn der kürzeste Tag niemals endet",
-  "created": 1797510824.7458475
- },
  "2026-12-17 21:00": {
   "category": "motivation",
   "topic": "Du bist nicht gestresst – du drückst dich nur vor der einen wichtigen Aufgabe.",
@@ -2529,5 +2002,716 @@
   ],
   "title": "Wie viele Halswirbel hat eine Giraffe wirklich?",
   "created": 1797597437.8214011
+ },
+ "2026-12-18 21:00": {
+  "category": "comedy",
+  "topic": "Ich habe versucht, mein Zimmer wie in Simulationen automatisch aufzuräumen – und meine Socken haben eine eigene Gewerkschaft gegründet",
+  "trend": null,
+  "script": {
+   "title": "Socken-Gewerkschaft übernimmt mein Zimmer",
+   "description": "Ich wollte nur ein sauberes Zimmer durch KI-Automatisierung\nWie meine Socken mir plötzlich ein Kündigungsschreiben auf den Schreibtisch legten.\nAufruhr im Schrank oder Ordnung im Raum?",
+   "hashtags": [
+    "#shorts",
+    "#comedy",
+    "#satire",
+    "#storytime",
+    "#ki",
+    "#gaming",
+    "#lustig",
+    "#tiktokdeutschland"
+   ],
+   "tags": [
+    "socken gewerkschaft",
+    "simulation geschichte",
+    "zimmer aufräumen ki",
+    "alltag eskaliert",
+    "ki agenten comedy",
+    "lustige story"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a shocked young gamer in his bedroom staring at a sock holding a micro protest sign",
+    "text": "SOCKEN STREIKEN JETZT"
+   },
+   "wishes": [
+    "socke"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "lila",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "gender": "w",
+     "skin": "hell"
+    },
+    "socke": {
+     "kind": "robot"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein Gamer betrachtet stolz sein Zimmer, während ein Saugroboter kreist.",
+     "text": "Mein automatisches Aufräumsystem lief völlig aus der Kontrolle.",
+     "image": "Young female gamer standing proudly in bedroom, pointing at a small robot vacuum on the floor",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Drei Schritte"
+     ],
+     "hud": "TAG 1 · 14:00 UHR",
+     "status": "STATUS: START",
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "left",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "calm",
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "who_desc": "",
+     "place_desc": "bedroom"
+    },
+    {
+     "see": "Eine digitale Anzeige zeigt den Start des Systems.",
+     "text": "Was meine Socken daraufhin forderten, hätte ich niemals für möglich gehalten.",
+     "image": "Graphic showing initial setup percentage counting up fast",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Punkt drei"
+     ],
+     "overlay": null,
+     "actors": [],
+     "mood": "tense",
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "AUTOMATISIERUNG",
+      "value": "100%",
+      "label": "BEREIT"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Figur verteilt Mini-Sensoren an allen Geräten im Raum.",
+     "text": "Ich installierte überall intelligente Mini-Sensoren für automatische Sortierung.",
+     "image": "Gamer placing small sensors on furniture in bright bedroom",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "pan_right",
+     "sfx": "pop",
+     "highlight": [
+      "Mini-Sensoren"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "mood": "calm",
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "shelf"
+     ],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Saugroboter dreht sich hilflos im Kreis.",
+     "text": "Der Saugroboter sollte ab jetzt alle rumliegenden Textilien einsammeln.",
+     "image": "Robot vacuum swirling near a pile of laundry on bedroom floor",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Saugroboter"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "AUFTRAG: TEXTILIEN"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "mood": "calm",
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "trash"
+     ],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Roboter stoppt abrupt vor einer bunten Socke.",
+     "text": "Aber am zweiten Tag verweigerte er plötzlich den Dienst vor dem Wäschekorb.",
+     "image": "Vacuum robot frozen in front of laundry basket with red light flashing",
+     "who": [],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "verweigerte"
+     ],
+     "hud": "TAG 2 · 09:15 UHR",
+     "status": "STATUS: STREIK",
+     "overlay": {
+      "type": "stamp",
+      "text": "STREIK",
+      "color": "red"
+     },
+     "actors": [],
+     "mood": "tense",
+     "shot": "event",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "box"
+     ],
+     "who_desc": "",
+     "place_desc": "bedroom"
+    },
+    {
+     "see": "Die Figur blickt extrem schockiert auf den Saugroboter.",
+     "text": "Er meinte nur in schrillem Piepsen: Das ist eine unzumutbare Belastung.",
+     "image": "Gamer looking shocked at the speaking vacuum robot",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "shake",
+     "sfx": "none",
+     "highlight": [
+      "unzumutbare Belastung"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "panic",
+     "shot": "close",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine bunte Socke steht auf zwei kleine Beinen im Bett.",
+     "text": "Also übernahmen meine Wollsocken die Führung und gründeten eine Gewerkschaft.",
+     "image": "A single cartoon sock standing on the bed holding a tiny protest paper",
+     "who": [
+      "socke"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Gewerkschaft"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "GEWERKSCHAFT GRÜNDUNG"
+     },
+     "actors": [
+      {
+       "id": "socke",
+       "action": "talk",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "tense",
+     "shot": "insert",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "socke"
+     ],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Zähler-Grafik zeigt die Mitgliederanzahl der Socken.",
+     "text": "Innerhalb von zwei Stunden traten vierundzwanzig Socken der Bewegung bei.",
+     "image": "Graphic counter going from 0 to 24 quickly",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "vierundzwanzig"
+     ],
+     "overlay": null,
+     "actors": [],
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "MITGLIEDER",
+      "value": "24",
+      "label": "SOCKEN-"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Figur verhandelt am Schreibtisch mit der Anführersocke.",
+     "text": "Du denkst, sie wollten mehr Waschgang. Falsch, sie forderten dreißig Grad Ruhetemperatur.",
+     "image": "Gamer sitting at desk bargaining with a small angry sock figure",
+     "who": [
+      "du",
+      "socke"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Ruhetemperatur"
+     ],
+     "overlay": {
+      "type": "thermo",
+      "value": 30
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "socke",
+       "action": "talk",
+       "emotion": "angry",
+       "emote": "anger",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "mood": "tense",
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table",
+      "socke"
+     ],
+     "who_desc": "; ",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Notizzettel mit Forderungen wird eingeblendet.",
+     "text": "Zusätzlich verlangten sie genau vier Tage Pause nach jedem Einsatz in den Schuhen.",
+     "image": "Note overlay with union demands written on paper",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "vier Tage Pause"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "FORDERUNG",
+      "text": "4 Tage Pause nach Nutzung"
+     },
+     "actors": [],
+     "mood": "calm",
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Kalender-Bildschirm zeigt verbleibende freie Tage.",
+     "text": "Sonst drohten sie mit sofortigem Lochfraß an den Zehenspitzen.",
+     "image": "Calendar graphic showing marked protest days",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Lochfraß"
+     ],
+     "overlay": null,
+     "actors": [],
+     "mood": "tense",
+     "shot": "graphic",
+     "graphic": {
+      "type": "calendar",
+      "kicker": "DROHUNG",
+      "value": "4",
+      "label": "TAGESTREIK"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Figur hebt hilflos die Hände hoch.",
+     "text": "Das war für meine Tagesplanung ehrlich gesagt extrem suboptimal.",
+     "image": "Gamer shrugging helplessly in the center of dirty room",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "suboptimal"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "LAGE: SCHLECHT"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "sad",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "sad",
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Kaffeemaschine blinkt wütend auf der Anrichte.",
+     "text": "Als nächstes schloss sich meine Kaffeemaschine solidarisch dem Streik an.",
+     "image": "Coffee machine blinking red with small angry protest sign in kitchen/bedroom area",
+     "who": [],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "Kaffeemaschine"
+     ],
+     "status": "STREIK: WEITER",
+     "overlay": {
+      "type": "stamp",
+      "text": "SOLIDARISCH",
+      "color": "orange"
+     },
+     "actors": [],
+     "mood": "panic",
+     "shot": "insert",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "kaffeemaschine"
+     ],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": ""
+    },
+    {
+     "see": "Ein Chatverlauf auf dem Handy zeigt Forderungen an.",
+     "text": "Sie verschickte Push-Nachrichten über achtzig Milligramm Koffein-Begrenzung pro Tag.",
+     "image": "Chat screen graphic with coffee limits",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "achtzig Milligramm"
+     ],
+     "overlay": null,
+     "actors": [],
+     "mood": "tense",
+     "shot": "graphic",
+     "graphic": {
+      "type": "phone",
+      "mode": "chat",
+      "kicker": "Kaffeemaschine",
+      "text": "Maximal 80 mg Koffein erlaubt!",
+      "sub": "Bitte was??"
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Hand versucht vergeblich nach einer Socke zu greifen.",
+     "text": "Ich versuchte barfuß zu verhandeln, aber die Socken blockierten die Zimmertür.",
+     "image": "Gamer reaching for door blocked by tiny sock figures",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "shake",
+     "sfx": "none",
+     "highlight": [
+      "blockierten"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "BLOCKADE"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "mood": "panic",
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "door"
+     ],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Figur sitzt verzweifelt im Chaos am Boden.",
+     "text": "Mein Zimmer glich nun einer komplett durchgedrehten Wirtschaftssimulation.",
+     "image": "Gamer sitting on floor overwhelmed by smart devices and socks",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Wirtschaftssimulation"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "sad",
+       "emotion": "sad",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "sad",
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Handy mit einer offiziellen Kündigungs-Mail.",
+     "text": "Schließlich legte mir mein eigener Staubsauger das offizielle Kündigungsschreiben hin.",
+     "image": "Phone graphic with formal resignation letter from smart vacuum",
+     "who": [],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Kündigungsschreiben"
+     ],
+     "overlay": null,
+     "actors": [],
+     "mood": "tense",
+     "shot": "graphic",
+     "graphic": {
+      "type": "phone",
+      "mode": "lock",
+      "value": "18:00",
+      "kicker": "SAUGROBOTER",
+      "text": "Hiermit kündige ich fristlos."
+     },
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur liest die kleine Notiz schockiert laut vor.",
+     "text": "Der Saugroboter meinte nur knapp: Ich gründe jetzt mein eigenes Start-up.",
+     "image": "Gamer reading small note while vacuum robot drives away through doorway",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Start-up"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEKÜNDIGT",
+      "color": "purple"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "right",
+       "speaks": true
+      }
+     ],
+     "mood": "calm",
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "door"
+     ],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur blickt zum Anfangsszenario zurück auf den Schreibtisch.",
+     "text": "Und genau deshalb trennten mich nur drei Schritte von einer perfekt simulierten Zimmer-Ordnung.",
+     "image": "Gamer looking back at desk where automation setup started",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "Drei Schritte"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "mood": "calm",
+     "shot": "wide",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "TAG 1 · 14:00 UHR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "wäschekorb"
+  ],
+  "title": "Socken-Gewerkschaft übernimmt mein Zimmer",
+  "created": 1797614633.6010528
  }
 }
