@@ -1,5 +1,5 @@
 {
- "updated": 1797688795.4382622,
+ "updated": 1797690582.796869,
  "enough": true,
  "counted": 102,
  "total": 103,
@@ -90,10 +90,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 11,
-   "avg_views": 1322,
-   "avg_likes": 34.5,
+   "avg_views": 1326,
+   "avg_likes": 34.6,
    "like_rate": 2.61,
-   "avg_score": 1862
+   "avg_score": 1868
   },
   {
    "slug": "musik",
@@ -128,16 +128,16 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1532 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1003 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2226 zu 1670 Punkte).",
-  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, deinem, körper."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2227 zu 1670 Punkte).",
+  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
   "vier",
   "jeder",
   "dinge",
   "gänsehaut",
-  "deinem",
-  "körper"
+  "körper",
+  "deinem"
  ],
  "words_bad": [
   "unbekannte",
