@@ -1,5 +1,5 @@
 {
- "updated": 1797697783.5007079,
+ "updated": 1797699586.2412434,
  "enough": true,
  "counted": 103,
  "total": 103,
@@ -36,10 +36,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1835,
+   "avg_views": 1836,
    "avg_likes": 43.2,
    "like_rate": 2.36,
-   "avg_score": 2501
+   "avg_score": 2502
   },
   {
    "slug": "mysterien",
@@ -90,10 +90,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 11,
-   "avg_views": 1331,
+   "avg_views": 1332,
    "avg_likes": 34.7,
    "like_rate": 2.61,
-   "avg_score": 1874
+   "avg_score": 1875
   },
   {
    "slug": "musik",
@@ -128,21 +128,21 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1533 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1003 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2215 zu 1671 Punkte).",
-  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, körper, deinem."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2216 zu 1671 Punkte).",
+  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, deinem, körper."
  ],
  "words_good": [
   "vier",
   "jeder",
   "dinge",
   "gänsehaut",
-  "körper",
-  "deinem"
+  "deinem",
+  "körper"
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
