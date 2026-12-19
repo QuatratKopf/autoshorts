@@ -1,669 +1,4 @@
 {
- "2026-12-18 13:00": {
-  "category": "fakten",
-  "topic": "Versteckte Überlebensmechanismen und geheime Details in bekannten Videospielwelten",
-  "trend": null,
-  "script": {
-   "title": "Diese geheimen Videospiel-Tricks retten dein Leben",
-   "description": "Entdecke geniale Details in Open-World-Spielen.\nErfahre, welche Mechaniken Programmierer verstecken.\nWelches Spiel überrascht dich? Schreib es rein.",
-   "hashtags": [
-    "#shorts",
-    "#gaming",
-    "#fakt",
-    "#viral",
-    "#videospiele",
-    "#easteregg",
-    "#wissen",
-    "#fyp"
-   ],
-   "tags": [
-    "videospiele",
-    "gaming fakten",
-    "easter eggs",
-    "open world",
-    "gaming geheimnisse",
-    "survival",
-    "zocker",
-    "programmierung"
-   ],
-   "thumbnail": {
-    "place": "cave",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "torch"
-    ],
-    "weather": "",
-    "image": "Close-up of a gamer looking shocked at a computer screen showing a secret door opening in a dark cave, neon glow, highly detailed, dynamic angle",
-    "text": "GEHEIME WELTEN"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "headphones",
-     "hair": "short",
-     "hair_color": "braun",
-     "skin": "hell",
-     "gender": "m"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Versteckte Überlebensregeln in bekannten Videospielwelten.",
-     "image": "Gamer sitting in front of a glowing monitor showing a virtual landscape, wide shot, atmospheric lighting",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "beschützen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "GEHEIMNIS"
-     },
-     "see": "Du stehst in einer dunklen Videospielwelt und hältst eine Fackel.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "hold",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nimm zum Beispiel Minecraft, wenn du tief im dunklen Untergrund plötzlich den Überblick verlierst.",
-     "image": "Character holding a torch in a dark stone cave, flickering light, eerie atmosphere",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "camera": "pan_left",
-     "sfx": "tick",
-     "highlight": [
-      "Minecraft"
-     ],
-     "overlay": null,
-     "see": "Du irrst tief im dunklen Untergrund von Minecraft umher.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Entwickler haben dort eine versteckte Regel für die Platzierung von Fackeln eingebaut.",
-     "image": "Close up of placing a torch on a mossy cobblestone wall, glowing particles",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Fackeln"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "REGEL"
-     },
-     "see": "Fackeln brennen an der Felswand in einem Minecraft-Stollen.",
-     "time": "night",
-     "props": [
-      "torch"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Setzt du sie immer nur rechts, wie findest du dann den Ausgang?",
-     "image": "Character walking through a winding tunnel following torches on the right side, dynamic tracking shot",
-     "who": [
-      "du"
-     ],
-     "place": "cave",
-     "camera": "pan_right",
-     "sfx": "ding",
-     "highlight": [
-      "rechts"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "AUSGANG"
-     },
-     "see": "Du betrachtest eine Fackel an der Wand und suchst den Weg.",
-     "time": "night",
-     "props": [
-      "torch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das ist kein Zufall, sondern eine geniale Hilfe, damit du dich in dem riesigen Labyrinth orientieren kannst.",
-     "image": "Top down graphic view of a maze like tunnel system with glowing markers on one wall",
-     "who": [],
-     "place": "cave",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Logik"
-     ],
-     "overlay": {
-      "type": "radar",
-      "kicker": "LOGIK",
-      "text": "HILFE"
-     },
-     "see": "Eine grüne Wege-Grafik zeigt das Labyrinth von oben.",
-     "time": "night",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Auch in Grand Theft Auto V wartet eine unheimliche Mechanik direkt auf den Autobahnen.",
-     "image": "A fast sports car driving down a glowing city highway at night, motion blur",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Grand Theft Auto V"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NACHT"
-     },
-     "see": "Autos fahren auf einer belebten GTA-Autobahn bei Nacht.",
-     "time": "night",
-     "props": [
-      "car"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Fährst du dort lange dasselbe Auto, tauchen plötzlich gehäuft genau diese Modelle im Verkehr auf.",
-     "image": "Multiple identical red sports cars lined up in traffic, realistic reflections",
-     "who": [],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dieselbigen Wagen"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "GLEICHE MODELLE",
-      "value": 10,
-      "unit": "FAHRZEUGE"
-     },
-     "see": "Du fährst mit demselben Auto über die Stadtautobahn.",
-     "time": "night",
-     "props": [
-      "car"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Arbeitsspeicher hat Grenzen, also lädt das Spiel der Einfachheit halber dieselben Modelle nach.",
-     "image": "Abstract digital grid breaking apart into green code snippets, cyberspace background",
-     "who": [],
-     "place": "serverroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Arbeitsspeicher"
-     ],
-     "overlay": {
-      "type": "chart",
-      "kicker": "RAM",
-      "value": "100",
-      "label": "LIMIT"
-     },
-     "see": "Ein technisches Diagramm zeigt ladende Automodelle im Speicher.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Selbst die scheinbar dummen NPCs in modernen Open-World-Spielen besitzen ein geheimes Gedächtnis.",
-     "image": "Virtual town street with several pixelated non player characters walking and turning heads",
-     "who": [],
-     "place": "village",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Gedächtnis"
-     ],
-     "overlay": {
-      "type": "game",
-      "sub": "world"
-     },
-     "see": "Ein scheinbar dumpfer NPC steht in einem offenen Dorf.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Greifst du einen Dorfbewohner an und lädst den Spielstand nach zehn Stunden neu...",
-     "image": "Character standing in front of a wooden village house holding a sword, dramatic shadows",
-     "who": [
-      "du"
-     ],
-     "place": "village",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "zehn Stunden"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ZEITSPRUNG"
-     },
-     "see": "Du greifst im Spiel einen Dorfbewohner an.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "...rennen die Figuren sofort weg, weil eine versteckte Angst-Variable im Speicher bleibt.",
-     "image": "Villagers running away in sheer panic, hands in the air, dusty road background",
-     "who": [],
-     "place": "village",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "Angst"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "FLUCHT",
-      "color": "red"
-     },
-     "see": "Dorfbewohner rennen panisch vor dir weg.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das Spiel speichert deine Taten dauerhaft in den Spieldaten ab und vergisst deine Angriffe nie.",
-     "image": "Close up of a computer monitor displaying warning flags over a virtual city map",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Verbrechen"
-     ],
-     "overlay": {
-      "type": "phone",
-      "mode": "alert",
-      "kicker": "DATEN",
-      "text": "MERKEN",
-      "value": "GESUCHT",
-      "label": "AKTE"
-     },
-     "see": "Ein Smartphone zeigt eine Spieldatei mit deinen Taten.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "In Skyrim reagieren die Wachen auf deine Taten und kommentieren sogar das aktuelle Wetter.",
-     "image": "A medieval guard in heavy steel armor shivering in a heavy snowstorm, cold blue lighting",
-     "who": [],
-     "place": "snow",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Skyrim"
-     ],
-     "overlay": {
-      "type": "thermo",
-      "value": -12
-     },
-     "see": "Wachen patrouillieren in einer kalten Skyrim-Landschaft.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ihre Angriffsgeschwindigkeit sinkt um exakt fünfzehn Prozent bei Frost.",
-     "image": "Close up of a sword frozen in ice crystals, frosty texture, dramatic cinematic angle",
-     "who": [],
-     "place": "snow",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "fünfzehn Prozent"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "EFFEKT"
-     },
-     "see": "Eine Wache kämpft langsam im eisigen Frost.",
-     "time": "day",
-     "weather": "cold",
-     "props": [
-      "sword"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Physik-Engines berechnen diese Effekte in Echtzeit, statt nur starr Animationen abzuspielen.",
-     "image": "Complex physics wireframe grid bending under a heavy falling stone block",
-     "who": [],
-     "place": "lab",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Echtzeit"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "PHYSIK"
-     },
-     "see": "Eine physikalische Simulation berechnet Effekte in Echtzeit.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und in The Legend of Zelda zucken Metallwaffen bei Gewitter sofort wie Blitzableiter.",
-     "image": "A metal sword on the ground outdoors during a violent thunderstorm with massive lightning strikes",
-     "who": [],
-     "place": "mountain",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Gewitter"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "BLITZGEFAHR"
-     },
-     "see": "Metallwaffen zucken bei Gewitter in einer Zelda-Welt.",
-     "time": "day",
-     "weather": "storm",
-     "props": [
-      "lightning"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wer das nicht weiß, wird vom ersten Pixel-Blitz direkt gegrillt.",
-     "image": "Character getting struck by a bright flash of lightning, comic style shock effect",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "camera": "still",
-     "sfx": "zap",
-     "highlight": [
-      "gegrillt"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "TREFFER",
-      "color": "orange"
-     },
-     "see": "Ein Blitz schlägt in eine Metallwaffe ein.",
-     "time": "day",
-     "weather": "storm",
-     "props": [
-      "lightning",
-      "explosion"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Programmierer haben diese Details absichtlich versteckt, um dich zu belohnen.",
-     "image": "A glowing secret treasure chest opening in a dark ancient temple ruin, golden light rays",
-     "who": [],
-     "place": "forest",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "belohnen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "BONUS"
-     },
-     "see": "Du stehst staunend in einer geheimnisvollen Spielewelt.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb lohnt es sich immer, in jeder virtuellen Welt einfach mal nach oben zu schauen.",
-     "image": "Gamer looking up from the keyboard with a wide smile, warm room illumination, beautiful end shot",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "nach oben zu schauen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ENDE"
-     },
-     "see": "Du schaust nach oben in den virtuellen Himmel.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "fackel",
-   "wache"
-  ],
-  "title": "Diese geheimen Videospiel-Tricks retten dein Leben",
-  "created": 1797538468.174161
- },
  "2026-12-18 18:00": {
   "category": "tiere",
   "topic": "Wie viele Knochen hat eigentlich der Hals einer Giraffe?",
@@ -2835,5 +2170,757 @@
   ],
   "title": "Smart-Repair gegen Autowaschanlage: Wer verdient mehr?",
   "created": 1797625741.0884583
+ },
+ "2026-12-19 18:00": {
+  "category": "mysterien",
+  "topic": "Das ungelöste Rätsel der Katzen: Warum sie plötzlich leere Wände anstarren und was die Wissenschaft wirklich darüber weiß",
+  "trend": null,
+  "script": {
+   "title": "Warum starren Katzen leere Wände an?",
+   "description": "Hier siehst du das wissenschaftliche Geheimnis hinter dem Katzen-Blick.\nGlaubst du an Geister oder an unsichtbare Insekten?",
+   "hashtags": [
+    "#shorts",
+    "#katzen",
+    "#tierfakten",
+    "#wissen",
+    "#mystery",
+    "#catsoftiktok",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "katzen",
+    "tierfakten",
+    "mysterium",
+    "wände anstarren",
+    "katzenverhalten",
+    "biologie",
+    "sinne",
+    "tiere",
+    "haustiere"
+   ],
+   "thumbnail": {
+    "place": "livingroom",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [],
+    "weather": "",
+    "image": "Close-up of a cat staring wide-eyed at an empty wall with a confused expression, dramatic lighting, bright background",
+    "text": "WAS SEHEN SIE?"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "mia": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "bob",
+     "gender": "w",
+     "hair_color": "braun",
+     "skin": "hell"
+    },
+    "katze": {
+     "kind": "cat"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Warum starren Katzen stundenlang regungslos gegen leere Wände?",
+     "image": "Cat sitting on the floor and staring intently at a blank white wall, girl watching confused",
+     "who": [
+      "katze",
+      "mia"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "leere Wand"
+     ],
+     "overlay": null,
+     "see": "Eine Person sitzt auf dem Sofa und beobachtet erstaunt ihre Katze, die starr an die leere Wand blickt.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "katze",
+       "action": "freeze",
+       "emotion": "",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dahinter steckt kein Geist, sondern eine echte biologische Superkraft.",
+     "image": "Close-up of cat ears twitching in different directions",
+     "who": [
+      "katze"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Superkraft"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "SUPERKRAFT"
+     },
+     "see": "Eine gruselige Geistererscheinung wird durch ein leuchtendes DNA-Symbol ersetzt, das für Biologie steht.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Erstens hören Katzen Frequenzen, die für uns absolut stumm bleiben.",
+     "image": "Cat turning head sharply towards a corner as if hearing something",
+     "who": [
+      "katze"
+     ],
+     "place": "lab",
+     "camera": "pan_left",
+     "sfx": "tick",
+     "highlight": [
+      "Frequenzen"
+     ],
+     "overlay": null,
+     "see": "Die Katze spitzt die Ohren im Labor, während Schallwellen durch die Luft zeichnen.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "freeze",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie hören Mäuse in der Wand krabbeln, wo wir nur Stille wahrnehmen.",
+     "image": "Cutaway of a mouse inside the wall behind the plaster",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Mäuse"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "IM HOHLRAUM"
+     },
+     "see": "Nahaufnahme einer Mauer, hinter der sich eine kleine Maus bewegt, während die Katze davor horcht.",
+     "time": "day",
+     "props": [
+      "mauer"
+     ],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "freeze",
+       "emotion": "worried",
+       "emote": "!",
+       "pos": "left",
+       "speaks": false
+      }
+     ],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zweitens ist ihr Sichtfeld viel breiter als das des Menschen.",
+     "image": "Cat opening its eyes wide with dilated pupils looking sideways",
+     "who": [
+      "katze"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Sichtfeld"
+     ],
+     "overlay": null,
+     "see": "Die Person sieht ein enges Blickfeld, während daneben ein riesiger Panorama-Blickbereich angezeigt wird.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "blink",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie nehmen kleinste Bewegungen von Staubkörnern oder Insekten wahr.",
+     "image": "Close-up of a tiny dust particle floating in a sunbeam near the wall",
+     "who": [],
+     "place": "livingroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Insekten"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "STAUBKÖRNER"
+     },
+     "see": "Ein Insekt wird groß als Nahaufnahme eingeblendet, wie es durch den Raum fliegt.",
+     "time": "day",
+     "props": [
+      "insekt"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber das ist noch längst nicht die ganze Wahrheit über den Blick.",
+     "image": "Mia scratching her head while looking at the cat",
+     "who": [
+      "mia",
+      "katze"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Wahrheit"
+     ],
+     "overlay": null,
+     "see": "Die Person kratzt sich am Kopf und schaut die Katze fragend an.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "mia",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "katze",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Drittens nutzen Raubtiere dieses Verhalten, um Energie zu sparen.",
+     "image": "Cat lying down completely relaxed while keeping eyes fixed on one spot",
+     "who": [
+      "katze"
+     ],
+     "place": "desert",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Energie"
+     ],
+     "overlay": null,
+     "see": "Ein Raubtier schleicht durch die Wüste und verharrt still, um Energie zu sparen.",
+     "backdrop": {
+      "sky": "sunset",
+      "ground": "sand",
+      "elements": [
+       "dunes"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "cower",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Statt ziellos durch die Wohnung zu rennen, lauern sie einfach im Kopf.",
+     "image": "Cat shaking its head slightly and blinking slowly",
+     "who": [
+      "katze"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "lauern"
+     ],
+     "overlay": null,
+     "see": "Die Person läuft wild durch die Wohnung, während die Katze völlig entspannt auf dem Teppich liegt.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "left",
+       "to": "right",
+       "speaks": false
+      },
+      {
+       "id": "katze",
+       "action": "sleep",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie spielen gedanklich bereits das perfekte Jagdmanöver durch.",
+     "image": "Graphic overlay showing hunting trajectories on a room map",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Jagdmanöver"
+     ],
+     "overlay": {
+      "type": "graphic",
+      "kicker": "GEHIRN",
+      "text": "JAGD-MODUS"
+     },
+     "see": "Eine gedankliche Beutejagd wird als Taktiktafel-Grafik im Kopf der Katze dargestellt.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "think",
+       "emotion": "",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, deine Katze sieht Geister in der Ecke.",
+     "image": "Mia looking scared and pointing at the empty corner with a flashlight",
+     "who": [
+      "mia"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Geister"
+     ],
+     "overlay": null,
+     "see": "Die Person weicht erschrocken zurück, weil sie glaubt, ein Geist steht in der Ecke.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Falsch, sie analysiert gerade die Schwingungen im Putz.",
+     "image": "Close-up of cat paw gently touching the drywall",
+     "who": [
+      "katze"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Schwingungen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "PHYSIK",
+      "color": "green"
+     },
+     "see": "Schwingungswellen im Wandputz werden in einer vergrößerten Ansicht sichtbar.",
+     "time": "day",
+     "props": [
+      "mauer"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dazu kommt ihr sensationelles Jacobson-Organ am Gaumen.",
+     "image": "Cat opening its mouth slightly with a funny concentrated face",
+     "who": [
+      "katze"
+     ],
+     "place": "lab",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Jacobson-Organ"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "RIECHEN & SCHMECKEN"
+     },
+     "see": "Ein medizinisches Schaubild zeigt den Gaumen der Katze und das Jacobson-Organ.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "blink",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Damit schmecken sie quasi die Gerüche in der Raumluft.",
+     "image": "Air currents swirling around the room towards the cat's nose",
+     "who": [
+      "katze"
+     ],
+     "place": "livingroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Gerüche"
+     ],
+     "overlay": null,
+     "see": "Die Katze zieht die Oberlippe leicht hoch und flehmt, um Geruchspartikel in der Luft zu analysieren.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "pupils",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jede winzige Veränderung im Raum wird sofort abgespeichert.",
+     "image": "Cat blinking slowly and looking satisfied",
+     "who": [
+      "katze"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Veränderung"
+     ],
+     "overlay": null,
+     "see": "Ein virtueller Datenspeicher leuchtet auf, während Umweltpunkte im Zimmer erfasst werden.",
+     "time": "day",
+     "props": [
+      "markers"
+     ],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "look_around",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Während du also nur eine fade Tapete siehst, läuft bei ihnen ein Live-Kino.",
+     "image": "Mia looking at the plain wall with a bored face",
+     "who": [
+      "mia"
+     ],
+     "place": "livingroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Live-Kino"
+     ],
+     "overlay": null,
+     "see": "Die Person starrt gelangweilt auf eine schlichte Tapete, während vor der Katze bunte Bilder wie im Kino ablaufen.",
+     "time": "day",
+     "props": [
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "katze",
+       "action": "dance",
+       "emotion": "happy",
+       "emote": "music",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie warten nur darauf, dass sich das Bild im Putz bewegt.",
+     "image": "Cat pouncing forward playfully towards the wall",
+     "who": [
+      "katze"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "pop",
+     "highlight": [
+      "bewegt"
+     ],
+     "overlay": null,
+     "see": "Die Katze kauert sprungbereit auf dem Boden und fixiert aufmerksam einen Punkt an der Wand.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "cower",
+       "emotion": "",
+       "emote": "!",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deine Katze schaut nicht ins Nichts, sie sieht einfach mehr als du.",
+     "image": "Cat sitting proudly looking straight into the camera lens",
+     "who": [
+      "katze"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "sieht mehr"
+     ],
+     "overlay": null,
+     "see": "Die Person schaut durch eine Lupe auf die Wand und sieht nichts, während die Katze daneben zufrieden lächelt.",
+     "time": "day",
+     "props": [
+      "lupe"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "katze",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb starrt deine Katze stundenlang völlig regungslos gegen eine scheinbar leere Wand.",
+     "image": "Cat starting to stare at the wall again while Mia watches shaking her head",
+     "who": [
+      "katze",
+      "mia"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "leere Wand"
+     ],
+     "overlay": null,
+     "see": "Die Katze sitzt völlig unbeeindruckt und regungslos im Wohnzimmer und starrt die Wand an.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "freeze",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "tapete"
+  ],
+  "title": "Warum starren Katzen leere Wände an?",
+  "created": 1797683315.8627052
  }
 }

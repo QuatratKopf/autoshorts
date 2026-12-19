@@ -14709,8 +14709,8 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2441f1a548066929ec0a5e",
   "error": null,
-  "yt_thumb_at": 1797611026.217589,
-  "yt_thumb_tries": 2,
+  "yt_thumb_at": 1797683330.0036702,
+  "yt_thumb_tries": 3,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7720368233991130407?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
@@ -14858,5 +14858,51 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7720742439446744353?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 360,
+  "category": "vergleich",
+  "topic": "Smart-Repair-Werkstatt gegen Autowaschanlage: Wer verdient wirklich mehr?",
+  "status": "rendered",
+  "created": 1797682135.822138,
+  "title": "Smart-Repair gegen Autowaschanlage: Wer verdient mehr?",
+  "description": "Zwei Alltags-Gewerke im direkten Vergleich\nWer holt am Monatsende mehr Gewinn aus der Kasse\nZu wem würdest du mit deinem Auto gehen",
+  "hashtags": [
+   "#shorts",
+   "#vergleich",
+   "#business",
+   "#geld",
+   "#autos",
+   "#fyp",
+   "#viral",
+   "#deutschland"
+  ],
+  "tags": [
+   "smart repair",
+   "autowaschanlage",
+   "wer verdient mehr",
+   "vergleich",
+   "gewinn",
+   "autos",
+   "werkstatt",
+   "geld verdienen"
+  ],
+  "thumb_text": "WER GEWINNT",
+  "missing": [
+   "beule",
+   "polstiermaschine"
+  ],
+  "cover_ms": 69497,
+  "yt_duration": 59.0,
+  "duration": 69.4,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch beule, polstiermaschine. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]
