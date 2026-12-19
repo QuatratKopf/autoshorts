@@ -1,0 +1,639 @@
+{
+ "title": "Warum starren Katzen leere Wände an?",
+ "scenes": [
+  {
+   "text": "Warum starren Katzen stundenlang regungslos gegen leere Wände?",
+   "see": "Eine Person sitzt auf dem Sofa und beobachtet erstaunt ihre Katze, die starr an die leere Wand blickt.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "_thema",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "scared",
+     "pos": 760,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Dahinter steckt kein Geist, sondern eine echte biologische Superkraft.",
+   "see": "Eine gruselige Geistererscheinung wird durch ein leuchtendes DNA-Symbol ersetzt, das für Biologie steht.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "look_around",
+     "emotion": "scared",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "SUPERKRAFT"
+   }
+  },
+  {
+   "text": "Erstens hören Katzen Frequenzen, die für uns absolut stumm bleiben.",
+   "see": "Die Katze spitzt die Ohren im Labor, während Schallwellen durch die Luft zeichnen.",
+   "place": "lab",
+   "time": "night",
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "id": "_thema",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "scared",
+     "pos": 760,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Sie hören Mäuse in der Wand krabbeln, wo wir nur Stille wahrnehmen.",
+   "see": "Nahaufnahme einer Mauer, hinter der sich eine kleine Maus bewegt, während die Katze davor horcht.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "lib_maus"
+    }
+   ],
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "freeze",
+     "emotion": "worried",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "shot": "insert"
+  },
+  {
+   "text": "Zweitens ist ihr Sichtfeld viel breiter als das des Menschen.",
+   "see": "Die Person sieht ein enges Blickfeld, während daneben ein riesiger Panorama-Blickbereich angezeigt wird.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "blink",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "id": "_thema",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "scared",
+     "pos": 760,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Sie nehmen kleinste Bewegungen von Staubkörnern oder Insekten wahr.",
+   "see": "Ein Insekt wird groß als Nahaufnahme eingeblendet, wie es durch den Raum fliegt.",
+   "place": "park",
+   "time": "night",
+   "props": [
+    {
+     "type": "insekt"
+    }
+   ],
+   "actors": [
+    {
+     "id": "_biene",
+     "kind": "bee",
+     "action": "walk",
+     "pos": "offright",
+     "speaks": false,
+     "emotion": "scared",
+     "to": "right"
+    }
+   ],
+   "shot": "insert",
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "STAUBKÖRNER"
+   }
+  },
+  {
+   "text": "Aber das ist noch längst nicht die ganze Wahrheit über den Blick.",
+   "see": "Die Person kratzt sich am Kopf und schaut die Katze fragend an.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "mia",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Drittens nutzen Raubtiere dieses Verhalten, um Energie zu sparen.",
+   "see": "Ein Raubtier schleicht durch die Wüste und verharrt still, um Energie zu sparen.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "sunset",
+    "ground": "sand",
+    "elements": [
+     "dunes"
+    ]
+   },
+   "time": "night",
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "cower",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "id": "_thema",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "worried",
+     "pos": 760,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Statt ziellos durch die Wohnung zu rennen, lauern sie einfach im Kopf.",
+   "see": "Die Person läuft wild durch die Wohnung, während die Katze völlig entspannt auf dem Teppich liegt.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "run",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "right"
+    },
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "sleep",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Sie spielen gedanklich bereits das perfekte Jagdmanöver durch.",
+   "see": "Eine gedankliche Beutejagd wird als Taktiktafel-Grafik im Kopf der Katze dargestellt.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "think",
+     "emotion": "scared",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "id": "_thema",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "scared",
+     "pos": 760,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "graphic",
+    "kicker": "GEHIRN",
+    "text": "JAGD-MODUS"
+   }
+  },
+  {
+   "text": "Du denkst, deine Katze sieht Geister in der Ecke.",
+   "see": "Die Person weicht erschrocken zurück, weil sie glaubt, ein Geist steht in der Ecke.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "_thema",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "scared",
+     "pos": 760,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Falsch, sie analysiert gerade die Schwingungen im Putz.",
+   "see": "Schwingungswellen im Wandputz werden in einer vergrößerten Ansicht sichtbar.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "scared",
+     "pos": 300,
+     "speaks": true
+    },
+    {
+     "id": "_thema",
+     "kind": "cat",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "scared",
+     "pos": 760,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Dazu kommt ihr sensationelles Jacobson-Organ am Gaumen.",
+   "see": "Ein medizinisches Schaubild zeigt den Gaumen der Katze und das Jacobson-Organ.",
+   "place": "lab",
+   "time": "night",
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "blink",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "id": "_thema",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "scared",
+     "pos": 760,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "RIECHEN & SCHMECKEN"
+   }
+  },
+  {
+   "text": "Damit schmecken sie quasi die Gerüche in der Raumluft.",
+   "see": "Die Katze zieht die Oberlippe leicht hoch und flehmt, um Geruchspartikel in der Luft zu analysieren.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "pupils",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Jede winzige Veränderung im Raum wird sofort abgespeichert.",
+   "see": "Ein virtueller Datenspeicher leuchtet auf, während Umweltpunkte im Zimmer erfasst werden.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "markers"
+    }
+   ],
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "look_around",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "id": "_thema",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "scared",
+     "pos": 760,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Während du also nur eine fade Tapete siehst, läuft bei ihnen ein Live-Kino.",
+   "see": "Die Person starrt gelangweilt auf eine schlichte Tapete, während vor der Katze bunte Bilder wie im Kino ablaufen.",
+   "place": "cinema",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "look_around",
+     "emotion": "scared",
+     "emote": "music",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Sie warten nur darauf, dass sich das Bild im Putz bewegt.",
+   "see": "Die Katze kauert sprungbereit auf dem Boden und fixiert aufmerksam einen Punkt an der Wand.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "cower",
+     "emotion": "",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "id": "_thema",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "worried",
+     "pos": 760,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Deine Katze schaut nicht ins Nichts, sie sieht einfach mehr als du.",
+   "see": "Die Person schaut durch eine Lupe auf die Wand und sieht nichts, während die Katze daneben zufrieden lächelt.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "lupe"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "scared",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier",
+     "pos": 760,
+     "speaks": false
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Deshalb starrt deine Katze stundenlang völlig regungslos gegen eine scheinbar leere Wand.",
+   "see": "Die Katze sitzt völlig unbeeindruckt und regungslos im Wohnzimmer und starrt die Wand an.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": false,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "id": "_thema",
+     "kind": "cat",
+     "hero": true,
+     "speaks": false,
+     "action": "idle",
+     "emotion": "scared",
+     "pos": 760,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": ""
+    }
+   ],
+   "mood": "scary"
+  }
+ ]
+}

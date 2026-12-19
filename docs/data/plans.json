@@ -1,681 +1,4 @@
 {
- "2026-12-18 18:00": {
-  "category": "tiere",
-  "topic": "Wie viele Knochen hat eigentlich der Hals einer Giraffe?",
-  "trend": null,
-  "script": {
-   "title": "Wie viele Halswirbel hat eine Giraffe wirklich?",
-   "description": "Giraffenhälse sind extrem lang, aber ihre Knochenzahl überrascht!\nErfahre, wie viele Knochen sich im riesigen Hals einer Giraffe verbergen.\nHättest du die richtige Anzahl gewusst?",
-   "hashtags": [
-    "#shorts",
-    "#tierfakten",
-    "#wissen",
-    "#biologie",
-    "#tiere",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "giraffe knochen",
-    "giraffe hals",
-    "tierfakten",
-    "biologie fakten",
-    "wie viele knochen giraffe",
-    "tierwelt",
-    "wissenschaft kurz erklärt"
-   ],
-   "thumbnail": {
-    "place": "savannah",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "knochen"
-    ],
-    "weather": "",
-    "image": "Close-up cartoon illustration of a giraffe extending its absurdly long neck high into the sky, next to a human looking up in utter disbelief. High contrast, clear lighting, bold colors.",
-    "text": "KNOCHEN-RÄTSEL DER GIRAFFE"
-   },
-   "wishes": [
-    "halswirbel"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hair": "curly",
-     "hair_color": "braun",
-     "skin": "weiß",
-     "gender": "m"
-    },
-    "giraffe": {
-     "kind": "cow"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Eine Giraffe steht in der Savanne mit ihrem extrem langen Hals.",
-     "text": "Giraffenhälse sind über zwei Meter lang und wiegen zweihundertfünfzig Kilo.",
-     "image": "A giraffe stretching its neck high towards treetops under the bright sun.",
-     "who": [
-      "giraffe"
-     ],
-     "place": "savannah",
-     "camera": "pan_up",
-     "sfx": "whoosh",
-     "highlight": [
-      "zwei Meter"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "2 METER LANG"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "giraffe",
-       "action": "idle",
-       "emotion": "calm",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst im Klassenzimmer und wunderst dich.",
-     "text": "Die exakte Anzahl ihrer Halswirbel wird deine Vorstellungskraft völlig auf die Probe stellen.",
-     "image": "Character looking up at a giant giraffe neck with a curious expression.",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "wie viele Knochen"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Schlange schlängelt sich durch das Gras.",
-     "text": "Du denkst jetzt bestimmt an hunderte kleine Wirbel wie bei Schlangen.",
-     "image": "Character thinking deeply with a thought bubble above their head.",
-     "who": [
-      "du"
-     ],
-     "place": "savannah",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "hunderte kleine Wirbel"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "SCHLANGEN-VERGLEICH"
-     },
-     "time": "day",
-     "props": [
-      "snake"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schüttelst den Kopf über die überraschende Tatsache.",
-     "text": "Falsch gedacht, denn die Eigenschaft dieser Riesen wird dich komplett überraschen.",
-     "image": "Character shaking head in refusal, looking confident.",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Falsch gedacht"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "FALSCH",
-      "color": "red"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zeigt sieben Wirbel einer Giraffe.",
-     "text": "Eine Giraffe hat exakt sieben Halswirbel in ihrem riesigen Körperbau.",
-     "image": "A huge skeletal diagram of a giraffe showing seven enormous vertebrae.",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "sieben Halswirbel"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "HALSWIRBEL",
-      "value": 7
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du stehst neben einem Menschen und vergleichst den Hals.",
-     "text": "Das ist exakt dieselbe Anzahl wie bei dir und jedem Menschen.",
-     "image": "Character pointing at their own neck with shocked face.",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dieselbe Anzahl"
-     ],
-     "overlay": {
-      "type": "versus",
-      "left": "GIRAFFE",
-      "right": "MENSCH",
-      "kicker": "VERGLEICH"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine kleine Maus sitzt im Gras auf dem Feld.",
-     "text": "Sogar die winzige Maus im Feld besitzt genau sieben kleine Halswirbel.",
-     "image": "Character looking down at a tiny mouse sitting on a table.",
-     "who": [
-      "du"
-     ],
-     "place": "fields",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "winzige Maus"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [
-      "maus"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du betrachtest einen riesigen Knochen im Labor.",
-     "text": "Der Unterschied liegt rein in der gewaltigen Größe der einzelnen Knochen.",
-     "image": "A massive bone placed next to a tiny human bone for comparison.",
-     "who": [],
-     "place": "lab",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "gewaltigen Größe"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "GRÖSSENUNTERSCHIED"
-     },
-     "time": "day",
-     "props": [
-      "knochen"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "calm",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein einzelner Giraffenknochen liegt auf dem Tisch.",
-     "text": "Ein einziger Wirbel einer Giraffe ist fast dreißig Zentimeter lang.",
-     "image": "Character holding a measuring tape along a giant bone.",
-     "who": [
-      "du"
-     ],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dreißig Zentimeter"
-     ],
-     "overlay": {
-      "type": "distance",
-      "value": "30 cm",
-      "left": "START",
-      "right": "ENDE"
-     },
-     "time": "day",
-     "props": [
-      "knochen"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein großes Giraffenherz pumpt Blut.",
-     "text": "Damit das Blut bis zum Kopf steigt, wiegt das Herz elf Kilo.",
-     "image": "Graphic illustration of a huge beating heart with blood pumping upwards.",
-     "who": [],
-     "place": "lab",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "elf Kilo"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "HERZGEWICHT",
-      "value": 11,
-      "unit": "KG"
-     },
-     "time": "day",
-     "props": [
-      "herz"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Barometer zeigt den extrem hohen Blutdruck an.",
-     "text": "Der Blutdruck ist doppelt so hoch wie bei einem normalen Menschen.",
-     "image": "Pressure gauge reaching maximum level with flashing red lines.",
-     "who": [],
-     "place": "lab",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "doppelt so hoch"
-     ],
-     "overlay": {
-      "type": "bar",
-      "label": "BLUTDRUCK",
-      "value": 90
-     },
-     "time": "day",
-     "props": [
-      "barometer"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Giraffe spreizt die Beine zum Trinken in der Savanne.",
-     "text": "Beim Trinken müssen Giraffen ihre Vorderbeine extrem weit nach außen spreizen.",
-     "image": "Giraffe awkwardly spreading front legs near a water puddle to drink.",
-     "who": [
-      "giraffe"
-     ],
-     "place": "savannah",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Vorderbeine spreizen"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "giraffe",
-       "action": "idle",
-       "emotion": "calm",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Giraffe senkt den Kopf ruckartig nach unten.",
-     "text": "In dieser Position sind sie verwundbar, aber wie überlebt ihr Gehirn den steilen Sturzflug?",
-     "image": "Giraffe in vulnerable position while a predator hides in high grass.",
-     "who": [
-      "giraffe"
-     ],
-     "place": "savannah",
-     "camera": "zoom_in",
-     "sfx": "tense",
-     "highlight": [
-      "besonders verwundbar"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEFAHR",
-      "color": "orange"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Spezielle Ventile in den Adern der Giraffe verhindern den Blutstau.",
-     "text": "Spezielle Ventile in den Adern verhindern, dass ihr Gehirn beim Bücken explodiert.",
-     "image": "Anatomical cross section showing vein valves closing rapidly.",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Spezielle Ventile"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "SCHUTZ-VENTILE"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Giraffe hebt den Kopf wieder nach oben in den Himmel.",
-     "text": "Sobald sie den Kopf hebt, fließt das Blut normal weiter.",
-     "image": "Giraffe lifting its head swiftly up to the sky.",
-     "who": [
-      "giraffe"
-     ],
-     "place": "savannah",
-     "camera": "pan_up",
-     "sfx": "whoosh",
-     "highlight": [
-      "Kopf hebt"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "giraffe",
-       "action": "idle",
-       "emotion": "happy",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du denkst im Klassenzimmer über die Evolution nach.",
-     "text": "Aber warum haben Säugetiere fast immer genau sieben Halswirbel bekommen?",
-     "image": "Character scratching head with a confused facial expression.",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "genau sieben"
-     ],
-     "overlay": {
-      "type": "question",
-      "text": "WARUM SIEBEN?"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "calm",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Gen-Grafik zeigt Mutationen an den Wirbeln.",
-     "text": "Genetische Mutationen bei den Wirbeln führen fast immer zu schweren Krankheiten.",
-     "image": "Abstract graphic of DNA mutating with warning indicators.",
-     "who": [],
-     "place": "lab",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Genetische Mutationen"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "GENETIK",
-      "text": "Mutationen sind oft tödlich"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Faultier hängt gemütlich an einem Ast im Wald.",
-     "text": "Nur Faultiere und Seekühe bilden seltene Ausnahmen im gesamten Tierreich.",
-     "image": "Illustration of a sloth moving slowly on a branch.",
-     "who": [],
-     "place": "forest",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "seltene Ausnahmen"
-     ],
-     "overlay": {
-      "type": "checklist",
-      "title": "AUSNAHMEN",
-      "items": [
-       [
-        "Faultier",
-        true
-       ],
-       [
-        "Seekuh",
-        true
-       ],
-       [
-        "Giraffe",
-        false
-       ]
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Giraffe streckt sich anmutig zu den Baumkronen in der Savanne.",
-     "text": "Die Giraffe bleibt perfekt an ihre extrem hohe Umgebung angepasst.",
-     "image": "Giraffe chewing leaves smoothly while looking straight ahead.",
-     "who": [
-      "giraffe"
-     ],
-     "place": "savannah",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "perfekt angepasst"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "PERFEKT ANGEPASST"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "happy",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "halswirbel",
-   "faultier"
-  ],
-  "title": "Wie viele Halswirbel hat eine Giraffe wirklich?",
-  "created": 1797597437.8214011
- },
  "2026-12-18 21:00": {
   "category": "comedy",
   "topic": "Ich habe versucht, mein Zimmer wie in Simulationen automatisch aufzuräumen – und meine Socken haben eine eigene Gewerkschaft gegründet",
@@ -2922,5 +2245,763 @@
   ],
   "title": "Warum starren Katzen leere Wände an?",
   "created": 1797683315.8627052
+ },
+ "2026-12-19 21:00": {
+  "category": "grusel",
+  "topic": "Vier unheimliche Dinge, die dein Gehirn erfindet, wenn du nachts alleine durch die Wohnung gehst",
+  "trend": null,
+  "script": {
+   "title": "Vier unheimliche Dinge, die dein Gehirn nachts erfindet",
+   "description": "Dein Gehirn erfindet nachts die krassesten Dinge, wenn du allein bist\nHier siehst du, welche vier Horrorszenarien dein Kopf in der Dunkelheit startet\nGehst du nachts im Dunkeln durch die Wohnung oder machst du lieber Licht an?",
+   "hashtags": [
+    "#shorts",
+    "#grusel",
+    "#psycho",
+    "#gehirn",
+    "#nacht",
+    "#creepypasta",
+    "#foryou",
+    "#viral"
+   ],
+   "tags": [
+    "gehirn nachts",
+    "allein zu hause",
+    "schatten im flur",
+    "angst im dunkeln",
+    "psychologie",
+    "gruselige geschichten",
+    "schlafparalyse",
+    "unheimlich",
+    "wahrnehmung",
+    "kopfkino"
+   ],
+   "thumbnail": {
+    "place": "hallway",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "dielenbrett"
+    ],
+    "weather": "dark",
+    "image": "Close-up of a terrified person in a dark bedroom, eyes wide open, dramatic shadows, glowing phone light illuminating the face, empty space in upper third",
+    "text": "NACHTS IM DUNKELN"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hair": "short",
+     "hair_color": "schwarz",
+     "gender": "m",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Du gehst nachts im Dunkeln durch die Wohnung und plötzlich bildet dein Kopf Monster.",
+     "image": "A person walking down a dark hallway at night looking scared",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Monster"
+     ],
+     "overlay": null,
+     "see": "Du gehst nachts im Dunkeln durch die Wohnung und bildest dir Monster ein.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "schrank"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "left",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Gehirn liebt es in der Finsternis Panik zu schieben.",
+     "image": "Brain glowing inside a dark head silhouette",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Panik"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "KOPFKINO"
+     },
+     "see": "Dein Gehirn liebt es in der Finsternis Panik zu schieben.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "sofa"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Hier sind vier unheimliche Dinge die dein Verstand im Dunkeln erfindet.",
+     "image": "Four glowing warning signs in a dark room",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_left",
+     "sfx": "ding",
+     "highlight": [
+      "vier unheimliche Dinge"
+     ],
+     "overlay": null,
+     "see": "Hier sind vier unheimliche Dinge die dein Verstand im Dunkeln erfindet.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer eins ist die klassische Schatten-Illusion an der Wand.",
+     "image": "A coat rack casting a creepy shadow that looks like a person",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Schatten-Illusion"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "SCHATTEN"
+     },
+     "see": "Nummer eins ist die klassische Schatten-Illusion an der Wand.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "mauer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein harmloser Stuhl mit Kleidung wird plötzlich zu einer lauernden Gestalt.",
+     "image": "A chair piled with clothes shaped like a scary figure in the dark",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "lauernden Gestalt"
+     ],
+     "overlay": null,
+     "see": "Ein harmloser Stuhl mit Kleidung wird plötzlich zu einer lauernden Gestalt.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "hose",
+      "jacke"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Sehsinn liefert im Halbdunkel kaum Daten also fantasiert das Gehirn Details.",
+     "image": "Close up of wide eyes staring into the dark",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "fantasiert"
+     ],
+     "overlay": null,
+     "see": "Dein Sehsinn liefert im Halbdunkel kaum Daten also fantasiert das Gehirn Details.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer zwei sind eingebildete Geräusche direkt hinter deinem Rücken.",
+     "image": "A person looking back nervously over their shoulder in an empty corridor",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "eingebildete Geräusche"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "GERÄUSCHE"
+     },
+     "see": "Nummer zwei sind eingebildete Geräusche direkt hinter deinem Rücken.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "dielenbrett"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das Knarzen vom Parkett klingt plötzlich wie leise Schritte.",
+     "image": "Wooden floorboards in the dark with a shadow crossing them",
+     "who": [],
+     "place": "hallway",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "leise Schritte"
+     ],
+     "overlay": null,
+     "see": "Das Knarzen vom Parkett klingt plötzlich wie leise Schritte.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "dielenbrett"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "insert",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Gehirn schaltet sofort auf Alarm und schüttet Adrenalin aus.",
+     "image": "Medical diagram of adrenaline rush in the body",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Adrenalin"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ALARM"
+     },
+     "see": "Dein Gehirn schaltet sofort auf Alarm und schüttet Adrenalin aus.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "adrenaline"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer drei ist die Angst vor dem Spiegel im Flur.",
+     "image": "A dark hallway mirror reflecting a distorted silhouette",
+     "who": [
+      "du"
+     ],
+     "place": "bathroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Angst vor dem Spiegel"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "SPIEGEL"
+     },
+     "see": "Nummer drei ist die Angst vor dem Spiegel im Flur.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "glasscheibe"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach einer Minute starren fängt dein Spiegelbild an sich zu verändern.",
+     "image": "A person staring into a dark mirror with a strange reflection",
+     "who": [
+      "du"
+     ],
+     "place": "bathroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "verändern"
+     ],
+     "overlay": null,
+     "see": "Nach einer Minute starren fängt dein Spiegelbild an sich zu verändern.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "glasscheibe",
+      "stoppuhr"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das liegt daran dass der visuelle Kortex nach kurzer Zeit Gesichter verzerrt.",
+     "image": "Brain scan glowing with blue light",
+     "who": [],
+     "place": "bathroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Gesichter verzerrt"
+     ],
+     "overlay": null,
+     "see": "Das liegt daran dass der visuelle Kortex nach kurzer Zeit Gesichter verzerrt.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "glasscheibe"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer vier ist das Gefühl permanent beobachtet zu werden.",
+     "image": "A dark empty room with a sense of an unseen presence",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "beobachtet"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "GEFÜHL"
+     },
+     "see": "Nummer vier ist das Gefühl permanent beobachtet zu werden.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Eine unsichtbare Präsenz scheint dir im Nacken zu atmen.",
+     "image": "A cold draft blowing through a dark room",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "unsichtbare Präsenz"
+     ],
+     "overlay": null,
+     "see": "Eine unsichtbare Präsenz scheint dir im Nacken zu atmen.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Urinstinkt warnt dich vor Raubtieren, die im Dunkeln lauern.",
+     "image": "Caveman silhouette looking out into the dark wilderness",
+     "who": [],
+     "place": "forest",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Urinstinkt"
+     ],
+     "overlay": null,
+     "see": "Dein Urinstinkt warnt dich vor Raubtieren, die im Dunkeln lauern.",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Früher war das überlebenswichtig für unsere Vorfahren in der Steppe.",
+     "image": "Ancient camp fire burning in the dark night",
+     "who": [],
+     "place": "savannah",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "überlebenswichtig"
+     ],
+     "overlay": null,
+     "see": "Früher war das überlebenswichtig für unsere Vorfahren in der Steppe.",
+     "backdrop": {
+      "sky": "night",
+      "ground": "dry",
+      "elements": [
+       "hills"
+      ]
+     },
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Heute sorgt derselbe Instinkt für Panik im modern möblierten Schlafzimmer.",
+     "image": "Modern bedroom at night with scary shadows on the wall",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Panik"
+     ],
+     "overlay": null,
+     "see": "Heute sorgt derselbe Instinkt für Panik im modern möblierten Schlafzimmer.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "sofa"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es ist also alles nur Biologie und reine Einbildung.",
+     "image": "Brain graphic glowing with data streams",
+     "who": [],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Biologie"
+     ],
+     "overlay": null,
+     "see": "Es ist also alles nur Biologie und reine Einbildung.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Oder war da gerade wirklich eine Bewegung in deinem Flur.",
+     "image": "A shadow moving quickly around the corner in a dark hallway",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "wirklich eine Bewegung"
+     ],
+     "overlay": null,
+     "see": "Oder war da gerade wirklich eine Bewegung in deinem Flur.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Vier unheimliche Dinge, die dein Gehirn nachts erfindet",
+  "created": 1797701402.9898381
  }
 }
