@@ -1,7 +1,7 @@
 {
- "updated": 1797695985.2570322,
+ "updated": 1797697783.5007079,
  "enough": true,
- "counted": 102,
+ "counted": 103,
  "total": 103,
  "needed": 6,
  "categories": [
@@ -9,19 +9,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 11,
-   "avg_views": 1532,
+   "avg_views": 1533,
    "avg_likes": 78.4,
    "like_rate": 5.11,
    "avg_score": 2744
-  },
-  {
-   "slug": "comedy",
-   "name": "🤪 Comedy",
-   "n": 12,
-   "avg_views": 1913,
-   "avg_likes": 45.8,
-   "like_rate": 2.4,
-   "avg_score": 2619
   },
   {
    "slug": "fakten",
@@ -40,6 +31,15 @@
    "avg_likes": 65.0,
    "like_rate": 4.21,
    "avg_score": 2519
+  },
+  {
+   "slug": "comedy",
+   "name": "🤪 Comedy",
+   "n": 13,
+   "avg_views": 1835,
+   "avg_likes": 43.2,
+   "like_rate": 2.36,
+   "avg_score": 2501
   },
   {
    "slug": "mysterien",
@@ -90,10 +90,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 11,
-   "avg_views": 1330,
+   "avg_views": 1331,
    "avg_likes": 34.7,
    "like_rate": 2.61,
-   "avg_score": 1873
+   "avg_score": 1874
   },
   {
    "slug": "musik",
@@ -116,19 +116,19 @@
  ],
  "weights": {
   "fakten": 1.16,
-  "grusel": 0.87,
+  "grusel": 0.88,
   "mysterien": 1.12,
-  "tiere": 0.85,
+  "tiere": 0.86,
   "whatif": 1.01,
-  "comedy": 1.19,
+  "comedy": 1.15,
   "vergleich": 0.93,
-  "motivation": 1.25,
+  "motivation": 1.26,
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1532 Aufrufe, 5.11 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1533 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1003 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2227 zu 1671 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2215 zu 1671 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
