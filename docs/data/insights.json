@@ -1,5 +1,5 @@
 {
- "updated": 1797665684.0250657,
+ "updated": 1797667561.9274278,
  "enough": true,
  "counted": 101,
  "total": 103,
@@ -10,9 +10,9 @@
    "name": "🔥 Motivation",
    "n": 11,
    "avg_views": 1532,
-   "avg_likes": 78.3,
+   "avg_likes": 78.4,
    "like_rate": 5.11,
-   "avg_score": 2743
+   "avg_score": 2744
   },
   {
    "slug": "comedy",
@@ -139,8 +139,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
