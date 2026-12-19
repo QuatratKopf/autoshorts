@@ -14950,5 +14950,58 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch tapete. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 362,
+  "category": "grusel",
+  "topic": "Vier unheimliche Dinge, die dein Gehirn erfindet, wenn du nachts alleine durch die Wohnung gehst",
+  "status": "published",
+  "created": 1797710636.6787155,
+  "title": "Vier unheimliche Dinge, die dein Gehirn nachts erfindet",
+  "description": "Dein Gehirn erfindet nachts die krassesten Dinge, wenn du allein bist\nHier siehst du, welche vier Horrorszenarien dein Kopf in der Dunkelheit startet\nGehst du nachts im Dunkeln durch die Wohnung oder machst du lieber Licht an?",
+  "hashtags": [
+   "#shorts",
+   "#grusel",
+   "#psycho",
+   "#gehirn",
+   "#nacht",
+   "#creepypasta",
+   "#foryou",
+   "#viral"
+  ],
+  "tags": [
+   "gehirn nachts",
+   "allein zu hause",
+   "schatten im flur",
+   "angst im dunkeln",
+   "psychologie",
+   "gruselige geschichten",
+   "schlafparalyse",
+   "unheimlich",
+   "wahrnehmung",
+   "kopfkino"
+  ],
+  "thumb_text": "NACHTS IM DUNKELN",
+  "missing": null,
+  "cover_ms": 70679,
+  "yt_duration": 57.5,
+  "duration": 70.6,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b26e4fa06f69a09b00b9515",
+  "yt_status": "public",
+  "yt_id": "ggHvCRkoyGw",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b26e4fa06f69a09b00b9515",
+  "error": null,
+  "yt_thumb_at": 1797711256.2634463,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

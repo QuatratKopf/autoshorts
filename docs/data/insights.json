@@ -1,8 +1,8 @@
 {
- "updated": 1797708784.769866,
+ "updated": 1797711259.320964,
  "enough": true,
  "counted": 103,
- "total": 103,
+ "total": 104,
  "needed": 6,
  "categories": [
   {
@@ -36,10 +36,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1837,
+   "avg_views": 1836,
    "avg_likes": 43.2,
    "like_rate": 2.35,
-   "avg_score": 2503
+   "avg_score": 2502
   },
   {
    "slug": "mysterien",
@@ -90,10 +90,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 11,
-   "avg_views": 1337,
+   "avg_views": 1336,
    "avg_likes": 34.7,
    "like_rate": 2.6,
-   "avg_score": 1880
+   "avg_score": 1879
   },
   {
    "slug": "musik",
@@ -128,21 +128,21 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1533 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1003 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2217 zu 1672 Punkte).",
-  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, deinem, körper."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2216 zu 1672 Punkte).",
+  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
   "vier",
   "jeder",
   "dinge",
   "gänsehaut",
-  "deinem",
-  "körper"
+  "körper",
+  "deinem"
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
@@ -154,11 +154,11 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2765,
+   "views": 2766,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6915
+   "score": 6916
   },
   {
    "id": 314,

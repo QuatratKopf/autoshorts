@@ -1,715 +1,4 @@
 {
- "2026-12-18 21:00": {
-  "category": "comedy",
-  "topic": "Ich habe versucht, mein Zimmer wie in Simulationen automatisch aufzuräumen – und meine Socken haben eine eigene Gewerkschaft gegründet",
-  "trend": null,
-  "script": {
-   "title": "Socken-Gewerkschaft übernimmt mein Zimmer",
-   "description": "Ich wollte nur ein sauberes Zimmer durch KI-Automatisierung\nWie meine Socken mir plötzlich ein Kündigungsschreiben auf den Schreibtisch legten.\nAufruhr im Schrank oder Ordnung im Raum?",
-   "hashtags": [
-    "#shorts",
-    "#comedy",
-    "#satire",
-    "#storytime",
-    "#ki",
-    "#gaming",
-    "#lustig",
-    "#tiktokdeutschland"
-   ],
-   "tags": [
-    "socken gewerkschaft",
-    "simulation geschichte",
-    "zimmer aufräumen ki",
-    "alltag eskaliert",
-    "ki agenten comedy",
-    "lustige story"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a shocked young gamer in his bedroom staring at a sock holding a micro protest sign",
-    "text": "SOCKEN STREIKEN JETZT"
-   },
-   "wishes": [
-    "socke"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "lila",
-     "hair": "curly",
-     "hair_color": "dunkelbraun",
-     "gender": "w",
-     "skin": "hell"
-    },
-    "socke": {
-     "kind": "robot"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Ein Gamer betrachtet stolz sein Zimmer, während ein Saugroboter kreist.",
-     "text": "Mein automatisches Aufräumsystem lief völlig aus der Kontrolle.",
-     "image": "Young female gamer standing proudly in bedroom, pointing at a small robot vacuum on the floor",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Drei Schritte"
-     ],
-     "hud": "TAG 1 · 14:00 UHR",
-     "status": "STATUS: START",
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "left",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "who_desc": "",
-     "place_desc": "bedroom"
-    },
-    {
-     "see": "Eine digitale Anzeige zeigt den Start des Systems.",
-     "text": "Was meine Socken daraufhin forderten, hätte ich niemals für möglich gehalten.",
-     "image": "Graphic showing initial setup percentage counting up fast",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Punkt drei"
-     ],
-     "overlay": null,
-     "actors": [],
-     "mood": "tense",
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "AUTOMATISIERUNG",
-      "value": "100%",
-      "label": "BEREIT"
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Figur verteilt Mini-Sensoren an allen Geräten im Raum.",
-     "text": "Ich installierte überall intelligente Mini-Sensoren für automatische Sortierung.",
-     "image": "Gamer placing small sensors on furniture in bright bedroom",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "pan_right",
-     "sfx": "pop",
-     "highlight": [
-      "Mini-Sensoren"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "shelf"
-     ],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Saugroboter dreht sich hilflos im Kreis.",
-     "text": "Der Saugroboter sollte ab jetzt alle rumliegenden Textilien einsammeln.",
-     "image": "Robot vacuum swirling near a pile of laundry on bedroom floor",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Saugroboter"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "AUFTRAG: TEXTILIEN"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "trash"
-     ],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Roboter stoppt abrupt vor einer bunten Socke.",
-     "text": "Aber am zweiten Tag verweigerte er plötzlich den Dienst vor dem Wäschekorb.",
-     "image": "Vacuum robot frozen in front of laundry basket with red light flashing",
-     "who": [],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "verweigerte"
-     ],
-     "hud": "TAG 2 · 09:15 UHR",
-     "status": "STATUS: STREIK",
-     "overlay": {
-      "type": "stamp",
-      "text": "STREIK",
-      "color": "red"
-     },
-     "actors": [],
-     "mood": "tense",
-     "shot": "event",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "box"
-     ],
-     "who_desc": "",
-     "place_desc": "bedroom"
-    },
-    {
-     "see": "Die Figur blickt extrem schockiert auf den Saugroboter.",
-     "text": "Er meinte nur in schrillem Piepsen: Das ist eine unzumutbare Belastung.",
-     "image": "Gamer looking shocked at the speaking vacuum robot",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "shake",
-     "sfx": "none",
-     "highlight": [
-      "unzumutbare Belastung"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "panic",
-     "shot": "close",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine bunte Socke steht auf zwei kleine Beinen im Bett.",
-     "text": "Also übernahmen meine Wollsocken die Führung und gründeten eine Gewerkschaft.",
-     "image": "A single cartoon sock standing on the bed holding a tiny protest paper",
-     "who": [
-      "socke"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Gewerkschaft"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "GEWERKSCHAFT GRÜNDUNG"
-     },
-     "actors": [
-      {
-       "id": "socke",
-       "action": "talk",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "tense",
-     "shot": "insert",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "socke"
-     ],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Zähler-Grafik zeigt die Mitgliederanzahl der Socken.",
-     "text": "Innerhalb von zwei Stunden traten vierundzwanzig Socken der Bewegung bei.",
-     "image": "Graphic counter going from 0 to 24 quickly",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "vierundzwanzig"
-     ],
-     "overlay": null,
-     "actors": [],
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "MITGLIEDER",
-      "value": "24",
-      "label": "SOCKEN-"
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Figur verhandelt am Schreibtisch mit der Anführersocke.",
-     "text": "Du denkst, sie wollten mehr Waschgang. Falsch, sie forderten dreißig Grad Ruhetemperatur.",
-     "image": "Gamer sitting at desk bargaining with a small angry sock figure",
-     "who": [
-      "du",
-      "socke"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Ruhetemperatur"
-     ],
-     "overlay": {
-      "type": "thermo",
-      "value": 30
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "socke",
-       "action": "talk",
-       "emotion": "angry",
-       "emote": "anger",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "mood": "tense",
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table",
-      "socke"
-     ],
-     "who_desc": "; ",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Notizzettel mit Forderungen wird eingeblendet.",
-     "text": "Zusätzlich verlangten sie genau vier Tage Pause nach jedem Einsatz in den Schuhen.",
-     "image": "Note overlay with union demands written on paper",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "vier Tage Pause"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "FORDERUNG",
-      "text": "4 Tage Pause nach Nutzung"
-     },
-     "actors": [],
-     "mood": "calm",
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Kalender-Bildschirm zeigt verbleibende freie Tage.",
-     "text": "Sonst drohten sie mit sofortigem Lochfraß an den Zehenspitzen.",
-     "image": "Calendar graphic showing marked protest days",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Lochfraß"
-     ],
-     "overlay": null,
-     "actors": [],
-     "mood": "tense",
-     "shot": "graphic",
-     "graphic": {
-      "type": "calendar",
-      "kicker": "DROHUNG",
-      "value": "4",
-      "label": "TAGESTREIK"
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Figur hebt hilflos die Hände hoch.",
-     "text": "Das war für meine Tagesplanung ehrlich gesagt extrem suboptimal.",
-     "image": "Gamer shrugging helplessly in the center of dirty room",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "suboptimal"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "LAGE: SCHLECHT"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "sad",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "sad",
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Kaffeemaschine blinkt wütend auf der Anrichte.",
-     "text": "Als nächstes schloss sich meine Kaffeemaschine solidarisch dem Streik an.",
-     "image": "Coffee machine blinking red with small angry protest sign in kitchen/bedroom area",
-     "who": [],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "Kaffeemaschine"
-     ],
-     "status": "STREIK: WEITER",
-     "overlay": {
-      "type": "stamp",
-      "text": "SOLIDARISCH",
-      "color": "orange"
-     },
-     "actors": [],
-     "mood": "panic",
-     "shot": "insert",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "kaffeemaschine"
-     ],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": ""
-    },
-    {
-     "see": "Ein Chatverlauf auf dem Handy zeigt Forderungen an.",
-     "text": "Sie verschickte Push-Nachrichten über achtzig Milligramm Koffein-Begrenzung pro Tag.",
-     "image": "Chat screen graphic with coffee limits",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "achtzig Milligramm"
-     ],
-     "overlay": null,
-     "actors": [],
-     "mood": "tense",
-     "shot": "graphic",
-     "graphic": {
-      "type": "phone",
-      "mode": "chat",
-      "kicker": "Kaffeemaschine",
-      "text": "Maximal 80 mg Koffein erlaubt!",
-      "sub": "Bitte was??"
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Hand versucht vergeblich nach einer Socke zu greifen.",
-     "text": "Ich versuchte barfuß zu verhandeln, aber die Socken blockierten die Zimmertür.",
-     "image": "Gamer reaching for door blocked by tiny sock figures",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "shake",
-     "sfx": "none",
-     "highlight": [
-      "blockierten"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "BLOCKADE"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "mood": "panic",
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "door"
-     ],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Figur sitzt verzweifelt im Chaos am Boden.",
-     "text": "Mein Zimmer glich nun einer komplett durchgedrehten Wirtschaftssimulation.",
-     "image": "Gamer sitting on floor overwhelmed by smart devices and socks",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Wirtschaftssimulation"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "sad",
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Handy mit einer offiziellen Kündigungs-Mail.",
-     "text": "Schließlich legte mir mein eigener Staubsauger das offizielle Kündigungsschreiben hin.",
-     "image": "Phone graphic with formal resignation letter from smart vacuum",
-     "who": [],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Kündigungsschreiben"
-     ],
-     "overlay": null,
-     "actors": [],
-     "mood": "tense",
-     "shot": "graphic",
-     "graphic": {
-      "type": "phone",
-      "mode": "lock",
-      "value": "18:00",
-      "kicker": "SAUGROBOTER",
-      "text": "Hiermit kündige ich fristlos."
-     },
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur liest die kleine Notiz schockiert laut vor.",
-     "text": "Der Saugroboter meinte nur knapp: Ich gründe jetzt mein eigenes Start-up.",
-     "image": "Gamer reading small note while vacuum robot drives away through doorway",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Start-up"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEKÜNDIGT",
-      "color": "purple"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "right",
-       "speaks": true
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "door"
-     ],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur blickt zum Anfangsszenario zurück auf den Schreibtisch.",
-     "text": "Und genau deshalb trennten mich nur drei Schritte von einer perfekt simulierten Zimmer-Ordnung.",
-     "image": "Gamer looking back at desk where automation setup started",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "Drei Schritte"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "TAG 1 · 14:00 UHR",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "wäschekorb"
-  ],
-  "title": "Socken-Gewerkschaft übernimmt mein Zimmer",
-  "created": 1797614633.6010528
- },
  "2026-12-19 13:00": {
   "category": "vergleich",
   "topic": "Smart-Repair-Werkstatt gegen Autowaschanlage: Wer verdient wirklich mehr?",
@@ -3003,5 +2292,703 @@
   "needs": [],
   "title": "Vier unheimliche Dinge, die dein Gehirn nachts erfindet",
   "created": 1797701402.9898381
+ },
+ "2026-12-20 13:00": {
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Stecker in der Wohnung zu ziehen – bis am letzten Tag dein Staubsroboter von alleine losfährt und eine mysteriöse Botschaft in den Teppich zeichnet.",
+  "trend": null,
+  "script": {
+   "title": "Unbekannte Nummer schickt Countdown und Saugroboter zeichnet Botschaft",
+   "description": "Drei Uhr zwölf und plötzlich vibriert das Handy mit einer unbekannten Nachricht.\nEin mysteriöser Countdown befiehlt dir, alle Stecker im Haus zu ziehen, bis am Ende etwas Unmögliches passiert.\nWürdest du den Befehlen folgen oder das Handy ausschalten?",
+   "hashtags": [
+    "#shorts",
+    "#fyp",
+    "#viral",
+    "#mystery",
+    "#countdown",
+    "#creepystory",
+    "#geheimnis"
+   ],
+   "tags": [
+    "unbekannte nummer",
+    "countdown",
+    "saugroboter",
+    "mystery geschichte",
+    "gruselig",
+    "handy nachricht",
+    "freitag",
+    "schlafzimmer"
+   ],
+   "thumbnail": {
+    "place": "livingroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "robovac"
+    ],
+    "weather": "",
+    "image": "Close-up of a terrified person looking at a glowing phone screen in a dark bedroom, glowing red countdown numbers, tense atmosphere, dramatic lighting, empty space in the upper third",
+    "text": "DIE LETZTE NACHRICHT"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "kurz",
+     "hair_color": "braun",
+     "skin": "hell",
+     "gender": "w"
+    },
+    "saugroboter": {
+     "kind": "robovac"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Eine unbekannte Nummer schickt dir einen tödlichen Countdown.",
+     "image": "Close-up of a glowing smartphone on a nightstand in a dark room showing a notification.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Unbekannte Nummer"
+     ],
+     "hud": "3:12 UHR",
+     "status": "TAGE: 7",
+     "overlay": {
+      "type": "phone",
+      "mode": "lock",
+      "value": "03:12",
+      "kicker": "UNBEKANNT",
+      "text": "Neue Nachricht erhalten"
+     },
+     "see": "Ein Handy liegt auf dem Tisch und zeigt eine unheimliche Nachricht.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "phone",
+      "mode": "lock",
+      "value": "00:00",
+      "kicker": "UNBEKANNT",
+      "text": "Eine unbekannte Nummer schickt dir einen tödlichen Countdown."
+     },
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "In sieben Tagen beginnt es. Vertrau niemandem. Öffne niemals die Tür.",
+     "image": "A glowing smartphone screen displaying ominous warning text in a dark room.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Öffne niemals die Tür"
+     ],
+     "hud": "3:12 UHR",
+     "status": "TAGE: 7",
+     "overlay": {
+      "type": "message",
+      "kicker": "UNBEKANNT",
+      "lines": [
+       "In sieben Tagen",
+       "beginnt es.",
+       "Vertrau niemandem.",
+       "!Öffne niemals die Tür."
+      ]
+     },
+     "see": "Auf dem Display erscheint eine Warnung im Dunkeln.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "message",
+      "kicker": "UNBEKANNT",
+      "lines": [
+       "In sieben Tagen",
+       "beginnt es.",
+       "Vertrau niemandem.",
+       "!Öffne niemals die Tür."
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Du hältst es für einen dummen Scherz und löschst die Nachricht sofort.",
+     "image": "A person sitting up in bed, swiping on a smartphone to delete a message, looking annoyed.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "pop",
+     "highlight": [
+      "dummen Scherz"
+     ],
+     "hud": "3:12 UHR",
+     "status": "TAGE: 7",
+     "overlay": null,
+     "see": "Du sitzt auf dem Sofa und löscht genervt die Nachricht.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "angry",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Doch dann kommt der Beweis. Auf dem Display steht exakt dein aktueller Standort.",
+     "image": "An open refrigerator glowing in the dark kitchen, revealing a half pizza and an umbrella inside.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_left",
+     "sfx": "ding",
+     "highlight": [
+      "halbe Pizza",
+      "kaputter Regenschirm"
+     ],
+     "hud": "TAG 1",
+     "status": "TAGE: 7",
+     "overlay": {
+      "type": "card",
+      "text": "DER BEWEIS"
+     },
+     "see": "Das Handy vibriert und zeigt exakt deinen aktuellen Standort an.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Sie wissen alles über dich. Am nächsten Tag zeigt das Handy sieben Tage übrig.",
+     "image": "A dark chapter screen showing large glowing number seven with warning text below.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "sieben Tage übrig"
+     ],
+     "hud": "TAG 1",
+     "status": "TAGE: 7",
+     "overlay": {
+      "type": "chapter",
+      "value": "7",
+      "text": "TAGE ÜBRIG"
+     },
+     "see": "Eine digitale Anzeige auf schwarzem Grund zeigt noch sieben Tage.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "chapter",
+      "value": "7",
+      "text": "TAGE ÜBRIG"
+     },
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Zieht alle Stecker in der Wohnung lautet der erste Befehl.",
+     "image": "A person pulling a power plug out of the wall socket in a tense state.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Alle Stecker"
+     ],
+     "hud": "TAG 3",
+     "status": "TAGE: 5",
+     "overlay": {
+      "type": "note",
+      "title": "BEFEHL",
+      "text": "ZIEH ALLE STECKER"
+     },
+     "see": "Ein digitaler Zettel auf dem Bildschirm zeigt den ersten Befehl.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "phone",
+      "mode": "chat",
+      "kicker": "BEFEHL",
+      "text": "Zieht alle Stecker in der Wohnung",
+      "sub": "Verstanden."
+     },
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Du gehst von Raum zu Raum und ziehst jeden einzelnen Stecker heraus.",
+     "image": "A person unplugging a lamp cord from the wall outlet in the bedroom.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "jeden einzelnen Stecker"
+     ],
+     "hud": "TAG 3",
+     "status": "TAGE: 5",
+     "overlay": null,
+     "see": "Du gehst durch die Wohnung und ziehst hastig die Stecker aus den Dosen.",
+     "time": "night",
+     "props": [
+      "stecker",
+      "steckdose"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Kein Fernseher, kein Licht, kein WLAN mehr im ganzen Haus.",
+     "image": "A dark and quiet living room with unplugged appliances and dark screens.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "kein WLAN"
+     ],
+     "hud": "TAG 3",
+     "status": "TAGE: 5",
+     "overlay": {
+      "type": "tag",
+      "text": "ALLES TOT"
+     },
+     "see": "Im ganzen Haus gehen alle Lichter und Geräte aus.",
+     "time": "night",
+     "props": [
+      "tv",
+      "lamp"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Am nächsten Tag springt der Zähler auf drei Tage übrig.",
+     "image": "A glowing smartphone screen displaying a countdown timer with three days remaining.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "drei Tage übrig"
+     ],
+     "hud": "TAG 5",
+     "status": "TAGE: 3",
+     "overlay": {
+      "type": "chapter",
+      "value": "3",
+      "text": "TAGE ÜBRIG"
+     },
+     "see": "Der Zähler springt auf drei Tage.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "chapter",
+      "value": "3",
+      "text": "TAGE ÜBRIG"
+     },
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Niemandem etwas sagen. Besonders nicht dem Nachbarn von nebenan.",
+     "image": "A person peering anxiously through closed window blinds at the street outside.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Niemandem etwas sagen"
+     ],
+     "hud": "TAG 5",
+     "status": "TAGE: 3",
+     "overlay": null,
+     "see": "Du stehst am Fenster und schaust misstrauisch nach draußen.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Doch draußen auf der Straße werden die Nachbarn plötzlich extrem misstrauisch.",
+     "image": "People standing outside on the street whispering and pointing at the apartment windows.",
+     "who": [],
+     "place": "street",
+     "camera": "wide",
+     "sfx": "none",
+     "highlight": [
+      "extrem misstrauisch"
+     ],
+     "hud": "TAG 6",
+     "status": "TAGE: 2",
+     "overlay": {
+      "type": "tag",
+      "text": "DIE NACHBARN"
+     },
+     "see": "Draußen auf der Straße stehen Nachbarn und starren misstrauisch herüber.",
+     "backdrop": {
+      "sky": "day",
+      "ground": "road",
+      "elements": [
+       "street"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "crowd": "worried",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Im Fernsehen läuft eine seltsame Eilmeldung über Stromausfälle in ganz Deutschland.",
+     "image": "A television screen showing a breaking news broadcast with red warning graphics.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "event",
+     "sfx": "boom",
+     "highlight": [
+      "Eilmeldung"
+     ],
+     "hud": "TAG 6",
+     "status": "TAGE: 2",
+     "overlay": {
+      "type": "news",
+      "kicker": "EILMELDUNG",
+      "text": "STROMAUSFALL",
+      "sub": "GANZ DEUTSCHLAND"
+     },
+     "see": "Im Fernsehen läuft eine Eilmeldung über massive Stromausfälle.",
+     "time": "day",
+     "props": [
+      "tv"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "news",
+      "kicker": "EILMELDUNG",
+      "text": "STROMAUSFÄLLE IN GANZ DEUTSCHLAND",
+      "sub": "Ursache völlig unklar"
+     },
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Schließlich schlägt der letzte Tag auf dem Display ein.",
+     "image": "A smartphone showing the countdown reaching zero with a flashing warning light.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "letzte Tag"
+     ],
+     "hud": "TAG 7",
+     "status": "TAGE: 1",
+     "overlay": {
+      "type": "chapter",
+      "value": "1",
+      "text": "TAG ÜBRIG"
+     },
+     "see": "Der letzte Tag bricht an auf dem Display.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "panic",
+     "graphic": {
+      "type": "chapter",
+      "value": "1",
+      "text": "TAG ÜBRIG"
+     },
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Der Bildschirm zeigt nur noch eine einzige Zahl.",
+     "image": "Close-up of a dark smartphone screen showing a single blinking zero.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "einzige Zahl"
+     ],
+     "hud": "TAG 7",
+     "status": "TAGE: 0",
+     "overlay": {
+      "type": "counter",
+      "label": "RESTZEIT",
+      "value": 0,
+      "unit": "SEKUNDEN"
+     },
+     "see": "Der Bildschirm zeigt nur noch eine einzige große Null.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "panic",
+     "graphic": {
+      "type": "number",
+      "kicker": "COUNTDOWN",
+      "value": "0",
+      "label": "JETZT"
+     },
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Absolute Stille im dunklen Wohnzimmer. Kein Laut ist zu hören.",
+     "image": "A person standing completely still in the middle of a dark living room, listening closely.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Absolute Stille"
+     ],
+     "hud": "TAG 7",
+     "status": "ENDE",
+     "overlay": null,
+     "see": "Absolute Stille herrscht im komplett dunklen Wohnzimmer.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Plötzlich fängt dein Staubsroboter in der Ecke von alleine an zu fahren.",
+     "image": "A robotic vacuum cleaner suddenly starting up with glowing lights on its top.",
+     "who": [
+      "saugroboter"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "Staubsroboter"
+     ],
+     "hud": "TAG 7",
+     "status": "ENDE",
+     "overlay": null,
+     "see": "Plötzlich setzt sich der Saugroboter in der Ecke von alleine in Bewegung.",
+     "time": "night",
+     "props": [
+      "robovac"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Er surrt leise und zieht präzise Bahnen über den dicken Teppich.",
+     "image": "A robotic vacuum cleaner driving in straight lines across a large living room rug.",
+     "who": [
+      "saugroboter"
+     ],
+     "place": "livingroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "präzise Bahnen"
+     ],
+     "hud": "TAG 7",
+     "status": "ENDE",
+     "overlay": null,
+     "see": "Der Roboter surrt leise und zieht präzise Bahnen über den dicken Teppich.",
+     "time": "night",
+     "props": [
+      "robovac"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Du schaust genauer hin und siehst eine mysteriöse Botschaft im Teppich.",
+     "image": "Close-up of a person looking down at a pattern formed on the carpet by the vacuum.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "mysteriöse Botschaft"
+     ],
+     "hud": "TAG 7",
+     "status": "ENDE",
+     "overlay": {
+      "type": "card",
+      "text": "SIE LÄUFT"
+     },
+     "see": "Du schaust entsetzt nach unten auf den Teppich.",
+     "time": "night",
+     "props": [
+      "robovac"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    },
+    {
+     "text": "Es sind deine eigenen Koordinaten",
+     "image": "Close-up of numbers brushed into the carpet fibers, illuminated by a flashlight.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "eigenen Koordinaten"
+     ],
+     "hud": "TAG 7",
+     "status": "ENDE",
+     "overlay": null,
+     "see": "Im Teppich zeichnen sich deutlich deine eigenen Koordinaten ab.",
+     "time": "night",
+     "props": [
+      "robovac"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "living room with a sofa, rug, and television in the dark"
+    }
+   ],
+   "hud": "3:12 UHR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Unbekannte Nummer schickt Countdown und Saugroboter zeichnet Botschaft",
+  "created": 1797711239.1390219
  }
 }

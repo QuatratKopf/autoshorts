@@ -1,0 +1,529 @@
+{
+ "title": "Vier unheimliche Dinge, die dein Gehirn nachts erfindet",
+ "scenes": [
+  {
+   "text": "Du gehst nachts im Dunkeln durch die Wohnung und plötzlich bildet dein Kopf Monster.",
+   "see": "Du gehst nachts im Dunkeln durch die Wohnung und bildest dir Monster ein.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "worried",
+     "emote": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 370
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 930,
+     "to": 930,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Dein Gehirn liebt es in der Finsternis Panik zu schieben.",
+   "see": "Dein Gehirn liebt es in der Finsternis Panik zu schieben.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "worried",
+     "emote": "?",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 370
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 930,
+     "to": 930,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": true
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "KOPFKINO"
+   }
+  },
+  {
+   "text": "Hier sind vier unheimliche Dinge die dein Verstand im Dunkeln erfindet.",
+   "see": "Hier sind vier unheimliche Dinge die dein Verstand im Dunkeln erfindet.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "worried",
+     "emote": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 370
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 930,
+     "to": 930,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer eins ist die klassische Schatten-Illusion an der Wand.",
+   "see": "Nummer eins ist die klassische Schatten-Illusion an der Wand.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "worried",
+     "emote": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true,
+     "_nophone": true
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "SCHATTEN"
+   }
+  },
+  {
+   "text": "Ein harmloser Stuhl mit Kleidung wird plötzlich zu einer lauernden Gestalt.",
+   "see": "Ein harmloser Stuhl mit Kleidung wird plötzlich zu einer lauernden Gestalt.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 475
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Dein Sehsinn liefert im Halbdunkel kaum Daten also fantasiert das Gehirn Details.",
+   "see": "Dein Sehsinn liefert im Halbdunkel kaum Daten also fantasiert das Gehirn Details.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "worried",
+     "emote": "?",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 370
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 930,
+     "to": 930,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer zwei sind eingebildete Geräusche direkt hinter deinem Rücken.",
+   "see": "Nummer zwei sind eingebildete Geräusche direkt hinter deinem Rücken.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "worried",
+     "emote": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true,
+     "_nophone": true
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "GERÄUSCHE"
+   }
+  },
+  {
+   "text": "Das Knarzen vom Parkett klingt plötzlich wie leise Schritte.",
+   "see": "Das Knarzen vom Parkett klingt plötzlich wie leise Schritte.",
+   "place": "park",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Dein Gehirn schaltet sofort auf Alarm und schüttet Adrenalin aus.",
+   "see": "Dein Gehirn schaltet sofort auf Alarm und schüttet Adrenalin aus.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "sit",
+     "emotion": "worried",
+     "emote": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 370
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 930,
+     "to": 930,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": true
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "ALARM"
+   }
+  },
+  {
+   "text": "Nummer drei ist die Angst vor dem Spiegel im Flur.",
+   "see": "Nummer drei ist die Angst vor dem Spiegel im Flur.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "worried",
+     "emote": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true,
+     "_nophone": true
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "SPIEGEL"
+   }
+  },
+  {
+   "text": "Nach einer Minute starren fängt dein Spiegelbild an sich zu verändern.",
+   "see": "Nach einer Minute starren fängt dein Spiegelbild an sich zu verändern.",
+   "place": "bathroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "pos": "center",
+     "speaks": false,
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "kind": ""
+    }
+   ],
+   "shot": "mirror",
+   "mood": "scary"
+  },
+  {
+   "text": "Das liegt daran dass der visuelle Kortex nach kurzer Zeit Gesichter verzerrt.",
+   "see": "Das liegt daran dass der visuelle Kortex nach kurzer Zeit Gesichter verzerrt.",
+   "place": "bathroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "glasscheibe"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Nummer vier ist das Gefühl permanent beobachtet zu werden.",
+   "see": "Nummer vier ist das Gefühl permanent beobachtet zu werden.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "wall_eyes",
+     "pos": 540
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "scared",
+     "emote": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true,
+     "_nophone": true
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "tag",
+    "text": "GEFÜHL"
+   }
+  },
+  {
+   "text": "Eine unsichtbare Präsenz scheint dir im Nacken zu atmen.",
+   "see": "Eine unsichtbare Präsenz scheint dir im Nacken zu atmen.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 475
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Dein Urinstinkt warnt dich vor Raubtieren, die im Dunkeln lauern.",
+   "see": "Dein Urinstinkt warnt dich vor Raubtieren, die im Dunkeln lauern.",
+   "place": "forest",
+   "backdrop": {
+    "sky": "night",
+    "ground": "soil",
+    "elements": [
+     "forest",
+     "trees"
+    ]
+   },
+   "time": "night",
+   "weather": "dark",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Früher war das überlebenswichtig für unsere Vorfahren in der Steppe.",
+   "see": "Früher war das überlebenswichtig für unsere Vorfahren in der Steppe.",
+   "place": "savannah",
+   "backdrop": {
+    "sky": "night",
+    "ground": "dry",
+    "elements": [
+     "hills"
+    ]
+   },
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Heute sorgt derselbe Instinkt für Panik im modern möblierten Schlafzimmer.",
+   "see": "Heute sorgt derselbe Instinkt für Panik im modern möblierten Schlafzimmer.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "worried",
+     "emote": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true,
+     "_nophone": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Es ist also alles nur Biologie und reine Einbildung.",
+   "see": "Es ist also alles nur Biologie und reine Einbildung.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "worried",
+     "emote": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 475
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Oder war da gerade wirklich eine Bewegung in deinem Flur.",
+   "see": "Oder war da gerade wirklich eine Bewegung in deinem Flur.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "worried",
+     "emote": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true,
+     "_nophone": true
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}
