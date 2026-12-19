@@ -1,5 +1,5 @@
 {
- "updated": 1797654769.117067,
+ "updated": 1797656564.6676707,
  "enough": true,
  "counted": 101,
  "total": 103,
@@ -12,7 +12,7 @@
    "avg_views": 1532,
    "avg_likes": 78.3,
    "like_rate": 5.11,
-   "avg_score": 2742
+   "avg_score": 2743
   },
   {
    "slug": "comedy",
@@ -139,8 +139,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
