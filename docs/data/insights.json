@@ -1,5 +1,5 @@
 {
- "updated": 1797692386.8647306,
+ "updated": 1797694179.2900772,
  "enough": true,
  "counted": 102,
  "total": 103,
@@ -9,7 +9,7 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 11,
-   "avg_views": 1532,
+   "avg_views": 1533,
    "avg_likes": 78.4,
    "like_rate": 5.11,
    "avg_score": 2744
@@ -57,7 +57,7 @@
    "avg_views": 1599,
    "avg_likes": 40.3,
    "like_rate": 2.52,
-   "avg_score": 2214
+   "avg_score": 2215
   },
   {
    "slug": "vergleich",
@@ -90,10 +90,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 11,
-   "avg_views": 1327,
-   "avg_likes": 34.6,
+   "avg_views": 1328,
+   "avg_likes": 34.7,
    "like_rate": 2.61,
-   "avg_score": 1869
+   "avg_score": 1871
   },
   {
    "slug": "musik",
@@ -126,7 +126,7 @@
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1532 Aufrufe, 5.11 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1533 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1003 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2227 zu 1670 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, körper, deinem."
@@ -141,8 +141,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
