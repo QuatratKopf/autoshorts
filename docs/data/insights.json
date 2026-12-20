@@ -1,5 +1,5 @@
 {
- "updated": 1797799733.7728028,
+ "updated": 1797801842.1700225,
  "enough": true,
  "counted": 104,
  "total": 107,
@@ -36,7 +36,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1843,
+   "avg_views": 1842,
    "avg_likes": 43.3,
    "like_rate": 2.35,
    "avg_score": 2510
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 9,
-   "avg_views": 1559,
+   "avg_views": 1560,
    "avg_likes": 31.2,
    "like_rate": 2.0,
-   "avg_score": 2034
+   "avg_score": 2035
   },
   {
    "slug": "storys",
@@ -81,10 +81,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 7,
-   "avg_views": 1328,
+   "avg_views": 1327,
    "avg_likes": 38.3,
-   "like_rate": 2.88,
-   "avg_score": 1923
+   "like_rate": 2.89,
+   "avg_score": 1922
   },
   {
    "slug": "tiere",
