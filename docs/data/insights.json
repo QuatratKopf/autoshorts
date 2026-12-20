@@ -1,7 +1,7 @@
 {
- "updated": 1797781313.8728185,
+ "updated": 1797783168.9337435,
  "enough": true,
- "counted": 103,
+ "counted": 104,
  "total": 105,
  "needed": 6,
  "categories": [
@@ -36,10 +36,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1841,
-   "avg_likes": 43.3,
+   "avg_views": 1840,
+   "avg_likes": 43.2,
    "like_rate": 2.35,
-   "avg_score": 2508
+   "avg_score": 2506
   },
   {
    "slug": "mysterien",
@@ -57,16 +57,16 @@
    "avg_views": 1600,
    "avg_likes": 40.3,
    "like_rate": 2.52,
-   "avg_score": 2215
+   "avg_score": 2216
   },
   {
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 9,
-   "avg_views": 1558,
+   "avg_views": 1559,
    "avg_likes": 31.2,
    "like_rate": 2.0,
-   "avg_score": 2033
+   "avg_score": 2034
   },
   {
    "slug": "storys",
@@ -80,20 +80,20 @@
   {
    "slug": "grusel",
    "name": "👻 Grusel",
-   "n": 6,
-   "avg_views": 1342,
-   "avg_likes": 36.8,
-   "like_rate": 2.75,
-   "avg_score": 1914
+   "n": 7,
+   "avg_views": 1326,
+   "avg_likes": 38.3,
+   "like_rate": 2.89,
+   "avg_score": 1921
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 11,
-   "avg_views": 1347,
+   "avg_views": 1344,
    "avg_likes": 34.7,
    "like_rate": 2.58,
-   "avg_score": 1890
+   "avg_score": 1887
   },
   {
    "slug": "musik",
@@ -128,19 +128,19 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1534 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1003 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2219 zu 1673 Punkte).",
-  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2216 zu 1673 Punkte).",
+  "Wörter in starken Titeln: jeder, gänsehaut, deinem, körper."
  ],
  "words_good": [
-  "vier",
   "jeder",
-  "dinge",
-  "gänsehaut"
+  "gänsehaut",
+  "deinem",
+  "körper"
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
