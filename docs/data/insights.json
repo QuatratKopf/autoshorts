@@ -1,5 +1,5 @@
 {
- "updated": 1797726111.307272,
+ "updated": 1797727905.1242418,
  "enough": true,
  "counted": 103,
  "total": 104,
@@ -36,7 +36,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1837,
+   "avg_views": 1838,
    "avg_likes": 43.2,
    "like_rate": 2.35,
    "avg_score": 2504
@@ -93,7 +93,7 @@
    "avg_views": 1339,
    "avg_likes": 34.7,
    "like_rate": 2.59,
-   "avg_score": 1881
+   "avg_score": 1882
   },
   {
    "slug": "musik",
@@ -141,8 +141,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
