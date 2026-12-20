@@ -1,5 +1,5 @@
 {
- "updated": 1797777583.6114345,
+ "updated": 1797779440.729884,
  "enough": true,
  "counted": 103,
  "total": 105,
@@ -12,7 +12,7 @@
    "avg_views": 1534,
    "avg_likes": 78.4,
    "like_rate": 5.11,
-   "avg_score": 2745
+   "avg_score": 2746
   },
   {
    "slug": "fakten",
@@ -141,8 +141,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
