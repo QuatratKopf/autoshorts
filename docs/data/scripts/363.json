@@ -1,0 +1,467 @@
+{
+ "title": "Unbekannte Nummer schickt Countdown und Saugroboter zeichnet Botschaft",
+ "scenes": [
+  {
+   "text": "Eine unbekannte Nummer schickt dir einen tödlichen Countdown.",
+   "see": "Ein Handy liegt auf dem Tisch und zeigt eine unheimliche Nachricht.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "phone",
+    "kicker": "UNBEKANNT",
+    "value": "00:00",
+    "text": "Eine unbekannte Nummer schickt dir einen tödlichen Countdown.",
+    "dark": false,
+    "mode": "lock"
+   }
+  },
+  {
+   "text": "In sieben Tagen beginnt es. Vertrau niemandem. Öffne niemals die Tür.",
+   "see": "Auf dem Display erscheint eine Warnung im Dunkeln.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    },
+    {
+     "type": "door"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "message",
+    "kicker": "UNBEKANNT",
+    "dark": false,
+    "lines": [
+     "In sieben Tagen",
+     "beginnt es.",
+     "Vertrau niemandem.",
+     "!Öffne niemals die",
+     "!Tür."
+    ]
+   },
+   "status": "TAGE: 7"
+  },
+  {
+   "text": "Du hältst es für einen dummen Scherz und löschst die Nachricht sofort.",
+   "see": "Du sitzt auf dem Sofa und löscht genervt die Nachricht.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Doch dann kommt der Beweis. Auf dem Display steht exakt dein aktueller Standort.",
+   "see": "Das Handy vibriert und zeigt exakt deinen aktuellen Standort an.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "DER BEWEIS"
+   },
+   "hud": "TAG 1"
+  },
+  {
+   "text": "Sie wissen alles über dich. Am nächsten Tag zeigt das Handy sieben Tage übrig.",
+   "see": "Eine digitale Anzeige auf schwarzem Grund zeigt noch sieben Tage.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "7",
+    "text": "TAGE ÜBRIG",
+    "dark": false
+   },
+   "hud": "TAG 1",
+   "status": "TAGE: 7"
+  },
+  {
+   "text": "Zieht alle Stecker in der Wohnung lautet der erste Befehl.",
+   "see": "Ein digitaler Zettel auf dem Bildschirm zeigt den ersten Befehl.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "point",
+     "pos": "center",
+     "emotion": "worried",
+     "hold": "lib_stecker",
+     "emote": ""
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "note",
+    "title": "BEFEHL",
+    "text": "ZIEH ALLE STECKER"
+   },
+   "hud": "TAG 3"
+  },
+  {
+   "text": "Du gehst von Raum zu Raum und ziehst jeden einzelnen Stecker heraus.",
+   "see": "Du gehst durch die Wohnung und ziehst hastig die Stecker aus den Dosen.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "lib_stecker",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "hud": "TAG 3"
+  },
+  {
+   "text": "Kein Fernseher, kein Licht, kein WLAN mehr im ganzen Haus.",
+   "see": "Im ganzen Haus gehen alle Lichter und Geräte aus.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "event",
+   "mood": "scary",
+   "hud": "TAG 3"
+  },
+  {
+   "text": "Am nächsten Tag springt der Zähler auf drei Tage übrig.",
+   "see": "Der Zähler springt auf drei Tage.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "3",
+    "text": "TAGE ÜBRIG",
+    "dark": false
+   },
+   "hud": "TAG 5",
+   "status": "TAGE: 3"
+  },
+  {
+   "text": "Niemandem etwas sagen. Besonders nicht dem Nachbarn von nebenan.",
+   "see": "Du stehst am Fenster und schaust misstrauisch nach draußen.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "hud": "TAG 5"
+  },
+  {
+   "text": "Doch draußen auf der Straße werden die Nachbarn plötzlich extrem misstrauisch.",
+   "see": "Draußen auf der Straße stehen Nachbarn und starren misstrauisch herüber.",
+   "place": "street",
+   "backdrop": {
+    "sky": "day",
+    "ground": "road",
+    "elements": [
+     "street"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_stecker"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "tag",
+    "text": "DIE NACHBARN"
+   },
+   "hud": "TAG 6"
+  },
+  {
+   "text": "Im Fernsehen läuft eine seltsame Eilmeldung über Stromausfälle in ganz Deutschland.",
+   "see": "Im Fernsehen läuft eine Eilmeldung über massive Stromausfälle.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "news",
+    "kicker": "EILMELDUNG",
+    "sub": "Ursache völlig unklar",
+    "text": "STROMAUSFÄLLE IN GANZ DEUTSCHLAND",
+    "dark": false,
+    "tv": true
+   },
+   "hud": "TAG 6"
+  },
+  {
+   "text": "Schließlich schlägt der letzte Tag auf dem Display ein.",
+   "see": "Der letzte Tag bricht an auf dem Display.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried",
+     "hold": "phone"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "1",
+    "text": "TAG ÜBRIG",
+    "dark": false
+   },
+   "hud": "TAG 1",
+   "status": "TAGE: 1"
+  },
+  {
+   "text": "Der Bildschirm zeigt nur noch eine einzige Zahl.",
+   "see": "Der Bildschirm zeigt nur noch eine einzige große Null.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "mood": "tense",
+   "hud": "TAG 7"
+  },
+  {
+   "text": "Absolute Stille im dunklen Wohnzimmer. Kein Laut ist zu hören.",
+   "see": "Absolute Stille herrscht im komplett dunklen Wohnzimmer.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "lib_stecker"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "hud": "TAG 7",
+   "status": "ENDE"
+  },
+  {
+   "text": "Plötzlich fängt dein Staubsroboter in der Ecke von alleine an zu fahren.",
+   "see": "Plötzlich setzt sich der Saugroboter in der Ecke von alleine in Bewegung.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "event",
+   "mood": "scary",
+   "hud": "TAG 7",
+   "status": "ENDE"
+  },
+  {
+   "text": "Er surrt leise und zieht präzise Bahnen über den dicken Teppich.",
+   "see": "Der Roboter surrt leise und zieht präzise Bahnen über den dicken Teppich.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "lib_stecker"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "hud": "TAG 7",
+   "status": "ENDE"
+  },
+  {
+   "text": "Du schaust genauer hin und siehst eine mysteriöse Botschaft im Teppich.",
+   "see": "Du schaust entsetzt nach unten auf den Teppich.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "SIE LÄUFT"
+   },
+   "hud": "TAG 7",
+   "status": "ENDE"
+  },
+  {
+   "text": "Es sind deine eigenen Koordinaten",
+   "see": "Im Teppich zeichnen sich deutlich deine eigenen Koordinaten ab.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "speaks": true
+    }
+   ],
+   "mood": "scary",
+   "hud": "TAG 7",
+   "status": "ENDE"
+  }
+ ]
+}

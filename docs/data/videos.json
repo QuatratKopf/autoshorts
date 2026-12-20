@@ -15004,5 +15004,52 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7721110474187722023?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 363,
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Stecker in der Wohnung zu ziehen – bis am letzten Tag dein Staubsroboter von alleine losfährt und eine mysteriöse Botschaft in den Teppich zeichnet.",
+  "status": "published",
+  "created": 1797768475.9515793,
+  "title": "Unbekannte Nummer schickt Countdown und Saugroboter zeichnet Botschaft",
+  "description": "Drei Uhr zwölf und plötzlich vibriert das Handy mit einer unbekannten Nachricht.\nEin mysteriöser Countdown befiehlt dir, alle Stecker im Haus zu ziehen, bis am Ende etwas Unmögliches passiert.\nWürdest du den Befehlen folgen oder das Handy ausschalten?",
+  "hashtags": [
+   "#shorts",
+   "#fyp",
+   "#viral",
+   "#mystery",
+   "#countdown",
+   "#creepystory",
+   "#geheimnis"
+  ],
+  "tags": [
+   "unbekannte nummer",
+   "countdown",
+   "saugroboter",
+   "mystery geschichte",
+   "gruselig",
+   "handy nachricht",
+   "freitag",
+   "schlafzimmer"
+  ],
+  "thumb_text": "DIE LETZTE NACHRICHT",
+  "missing": null,
+  "cover_ms": 82509,
+  "yt_duration": 56.3,
+  "duration": 82.4,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "noir",
+  "mp4": true,
+  "zernio_id": "6b27c707dcf0cde1537a321b",
+  "yt_status": "Zernio: published",
+  "yt_id": "HysNnmpnu2E",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b27c707dcf0cde1537a321b",
+  "error": null
  }
 ]
