@@ -1,5 +1,5 @@
 {
- "updated": 1797731527.6967688,
+ "updated": 1797733302.3740366,
  "enough": true,
  "counted": 103,
  "total": 104,
@@ -129,20 +129,20 @@
   "Stärkste Kategorie: 🔥 Motivation (Ø 1533 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1003 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2217 zu 1672 Punkte).",
-  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, deinem, körper."
+  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
   "vier",
   "jeder",
   "dinge",
   "gänsehaut",
-  "deinem",
-  "körper"
+  "körper",
+  "deinem"
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
@@ -164,11 +164,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3683,
+   "views": 3684,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5208
+   "score": 5209
   },
   {
    "id": 168,
