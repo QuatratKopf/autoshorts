@@ -1,0 +1,445 @@
+{
+ "title": "Minus sechzig Grad in Oimjakon",
+ "scenes": [
+  {
+   "text": "Fünf krasse Fakten über Oimjakon, den kältesten dauerhaft bewohnten Ort der Erde.",
+   "place": "village",
+   "time": "day",
+   "weather": "cold",
+   "props": [
+    {
+     "type": "house"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shiver",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Hier sinken die Temperaturen im Winter locker auf minus sechzig Grad.",
+   "see": "Thermometer zeigt minus sechzig Grad in der Kälte.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "props": [
+    {
+     "type": "ice"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "thermo",
+    "value": -60.0
+   }
+  },
+  {
+   "text": "Nummer eins: Das Thermometer versagt, weil normales Quecksilber bei minus neununddreißig Grad gefriert.",
+   "see": "Ein Thermometer mit Quecksilber gefriert und bricht.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "props": [
+    {
+     "type": "ice"
+    },
+    {
+     "type": "lib_thermometer"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "GERÄT KAPUTT"
+   }
+  },
+  {
+   "text": "Deshalb nutzen die Einwohner Alkohol-Thermometer.",
+   "see": "Du hältst ein spezielles Alkohol-Thermometer in der Hand.",
+   "place": "village",
+   "time": "day",
+   "weather": "cold",
+   "props": [
+    {
+     "type": "lib_thermometer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Nummer zwei: Autos laufen den ganzen Winter durch, weil sie sonst nie wieder anspringen.",
+   "see": "Ein Auto steht im tiefen Schnee und läuft den ganzen Winter.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "number",
+    "value": "2",
+    "label": "AUTOS",
+    "dark": false
+   }
+  },
+  {
+   "text": "Wer den Motor abstellt, braucht einen Flammenwerfer, um den Block überhaupt wieder warm zu kriegen.",
+   "see": "Ein Flammenwerfer taut den Motor eines Autos auf.",
+   "place": "garage",
+   "time": "day",
+   "weather": "cold",
+   "props": [
+    {
+     "type": "car"
+    },
+    {
+     "type": "schweißbrenner"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer drei: Leitungswasser ist unmöglich, denn Rohre würden sofort platzen.",
+   "see": "Ein Wasserrohr platzt im Eis.",
+   "place": "bathroom",
+   "time": "day",
+   "weather": "cold",
+   "props": [
+    {
+     "type": "faucet"
+    },
+    {
+     "type": "lib_wasserrohr"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Also hacken die Menschen Eisblöcke aus dem Fluss als Trinkwasser.",
+   "see": "Menschen hacken Eisblöcke aus dem gefrorenen Fluss.",
+   "place": "river",
+   "backdrop": {
+    "sky": "day",
+    "ground": "ice",
+    "elements": [
+     "river",
+     "mountains"
+    ]
+   },
+   "time": "day",
+   "weather": "cold",
+   "props": [
+    {
+     "type": "ice"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "work",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "WASSER AUS EIS"
+   }
+  },
+  {
+   "text": "Nummer vier: Der Boden ist steinhart gefroren, was Beerdigungen zu einer wochenlangen Plage macht.",
+   "see": "Der Boden ist steinhart gefroren im Schnee.",
+   "place": "graveyard",
+   "time": "day",
+   "weather": "cold",
+   "props": [
+    {
+     "type": "rock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shiver",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "sad"
+  },
+  {
+   "text": "Grabräumer müssen erst ein großes Feuer anzünden, um die Erde überhaupt ein Stück aufzuweichen.",
+   "see": "Ein großes Feuer brennt auf dem gefrorenen Boden.",
+   "place": "graveyard",
+   "time": "day",
+   "weather": "cold",
+   "shot": "event",
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "FEUER AM GRAB"
+   }
+  },
+  {
+   "text": "Nummer fünf: Tinten in Kugelschreibern frieren sofort ein.",
+   "see": "Ein Tintenkugelschreiber liegt im Frost und ist eingefroren.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "stift"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm"
+  },
+  {
+   "text": "Deshalb schreiben die Kinder in der Schule mit Bleistift.",
+   "see": "Kinder in der Schule schreiben konzentriert mit einem Bleistift.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "kreidetafel"
+    },
+    {
+     "type": "lib_stift"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "write",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Trotz dieser extremen Bedingungen leben hier rund fünfhundert harte Menschen.",
+   "see": "Harte Menschen stehen trotz der Kälte draußen im Schnee.",
+   "place": "village",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "crowd": "watch",
+   "overlay": {
+    "type": "counter",
+    "label": "BEWOHNER",
+    "value": 500,
+    "unit": "MENSCHEN"
+   }
+  },
+  {
+   "text": "Smartphones schalten sich nach zwei Minuten draußen einfach von selbst ab.",
+   "see": "Ein Smartphone schaltet sich in der Kälte ab.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "worried",
+     "pos": "center",
+     "speaks": true
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 2,
+    "unit": "MINUTEN"
+   }
+  },
+  {
+   "text": "Draußen atmet man Eiswolken ein, die sofort an den Wimpern festfrieren.",
+   "see": "Du atmest Eiswolken aus und die Wimpern frieren fest.",
+   "place": "village",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shiver",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Im Sommer steigen die Werte dagegen auf angenehme dreißig Grad.",
+   "see": "Die Sonne scheint im Sommer auf das grüne Gras.",
+   "place": "fields",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "",
+     "pos": "center",
+     "emote": "?"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "thermo",
+    "value": 30
+   }
+  },
+  {
+   "text": "Dann plagen dich dort Milliarden nervige Mücken in den kurzen Wochen.",
+   "see": "Milliarden Mücken schwärmen im kurzen Sommer.",
+   "place": "forest",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "kind": "mosquito",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier",
+     "pos": 760,
+     "hero": true,
+     "speaks": false
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "MÜCKEN PLAGE"
+   }
+  },
+  {
+   "text": "Egal ob Frost oder Hitze, die Natur in Oimjakon bleibt gnadenlos.",
+   "see": "Die wilde Natur in Oimjakon zeigt sich von ihrer harten Seite.",
+   "place": "mountain",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shiver",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}

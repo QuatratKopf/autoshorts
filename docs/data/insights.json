@@ -1,8 +1,8 @@
 {
- "updated": 1797794865.3207138,
+ "updated": 1797797815.6331422,
  "enough": true,
  "counted": 104,
- "total": 106,
+ "total": 107,
  "needed": 6,
  "categories": [
   {
@@ -92,7 +92,7 @@
    "n": 11,
    "avg_views": 1349,
    "avg_likes": 34.7,
-   "like_rate": 2.58,
+   "like_rate": 2.57,
    "avg_score": 1891
   },
   {
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1534 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1003 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2217 zu 1673 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2217 zu 1674 Punkte).",
   "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -139,8 +139,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",

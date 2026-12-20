@@ -15107,5 +15107,56 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7721437803225173281?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 365,
+  "category": "fakten",
+  "topic": "-60 °C in Oimjakon: 5 krasse Fakten über das kälteste dauerhaft bewohnte Dorf der Welt",
+  "status": "published",
+  "created": 1797797042.0440218,
+  "title": "Minus sechzig Grad in Oimjakon",
+  "description": "Wie überlebt man im kältesten Dorf der Erde?\nFünf verrückte Fakten über Oimjakon\nWohnst du lieber hier oder am Strand?",
+  "hashtags": [
+   "#shorts",
+   "#oimjakon",
+   "#fakten",
+   "#kältestesdorf",
+   "#russland",
+   "#rekord",
+   "#winter",
+   "#fyp"
+  ],
+  "tags": [
+   "oimjakon",
+   "kältestes dorf",
+   "Minusgrade",
+   "sibirien",
+   "Rekordkälte",
+   "überleben",
+   "extrem",
+   "weltrekord"
+  ],
+  "thumb_text": "MINUS SECHZIG GRAD",
+  "missing": null,
+  "cover_ms": 78789,
+  "yt_duration": 58.2,
+  "duration": 78.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b28373779e7ed5557645308",
+  "yt_status": "public",
+  "yt_id": "trWpRPSCN1k",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b28373779e7ed5557645308",
+  "error": null,
+  "yt_thumb_at": 1797797813.0399244,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]
