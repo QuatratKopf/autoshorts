@@ -1,5 +1,5 @@
 {
- "updated": 1797791268.6894095,
+ "updated": 1797793079.6716807,
  "enough": true,
  "counted": 104,
  "total": 106,
@@ -36,7 +36,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1842,
+   "avg_views": 1841,
    "avg_likes": 43.3,
    "like_rate": 2.35,
    "avg_score": 2509
@@ -81,19 +81,19 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 7,
-   "avg_views": 1326,
+   "avg_views": 1327,
    "avg_likes": 38.3,
-   "like_rate": 2.89,
-   "avg_score": 1922
+   "like_rate": 2.88,
+   "avg_score": 1923
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 11,
-   "avg_views": 1348,
+   "avg_views": 1347,
    "avg_likes": 34.7,
    "like_rate": 2.58,
-   "avg_score": 1891
+   "avg_score": 1890
   },
   {
    "slug": "musik",
@@ -118,7 +118,7 @@
   "fakten": 1.16,
   "grusel": 0.88,
   "mysterien": 1.12,
-  "tiere": 0.87,
+  "tiere": 0.86,
   "whatif": 1.01,
   "comedy": 1.15,
   "vergleich": 0.93,
