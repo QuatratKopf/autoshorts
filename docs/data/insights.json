@@ -1,5 +1,5 @@
 {
- "updated": 1797797815.6331422,
+ "updated": 1797799733.7728028,
  "enough": true,
  "counted": 104,
  "total": 107,
@@ -36,7 +36,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1842,
+   "avg_views": 1843,
    "avg_likes": 43.3,
    "like_rate": 2.35,
    "avg_score": 2510
@@ -81,10 +81,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 7,
-   "avg_views": 1327,
+   "avg_views": 1328,
    "avg_likes": 38.3,
-   "like_rate": 2.89,
-   "avg_score": 1922
+   "like_rate": 2.88,
+   "avg_score": 1923
   },
   {
    "slug": "tiere",
@@ -139,8 +139,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "spiegel",
   "remix",
   "schickt",
@@ -152,11 +152,11 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2766,
+   "views": 2771,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6916
+   "score": 6921
   },
   {
    "id": 314,
