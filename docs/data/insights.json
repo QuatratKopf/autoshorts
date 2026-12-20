@@ -1,5 +1,5 @@
 {
- "updated": 1797724243.918067,
+ "updated": 1797726111.307272,
  "enough": true,
  "counted": 103,
  "total": 104,
@@ -18,7 +18,7 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 14,
-   "avg_views": 1778,
+   "avg_views": 1779,
    "avg_likes": 48.7,
    "like_rate": 2.74,
    "avg_score": 2539
@@ -39,7 +39,7 @@
    "avg_views": 1837,
    "avg_likes": 43.2,
    "like_rate": 2.35,
-   "avg_score": 2503
+   "avg_score": 2504
   },
   {
    "slug": "mysterien",
@@ -65,7 +65,7 @@
    "n": 9,
    "avg_views": 1557,
    "avg_likes": 31.2,
-   "like_rate": 2.01,
+   "like_rate": 2.0,
    "avg_score": 2032
   },
   {
