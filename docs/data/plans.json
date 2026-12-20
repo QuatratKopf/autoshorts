@@ -1,756 +1,4 @@
 {
- "2026-12-19 18:00": {
-  "category": "mysterien",
-  "topic": "Das ungelöste Rätsel der Katzen: Warum sie plötzlich leere Wände anstarren und was die Wissenschaft wirklich darüber weiß",
-  "trend": null,
-  "script": {
-   "title": "Warum starren Katzen leere Wände an?",
-   "description": "Hier siehst du das wissenschaftliche Geheimnis hinter dem Katzen-Blick.\nGlaubst du an Geister oder an unsichtbare Insekten?",
-   "hashtags": [
-    "#shorts",
-    "#katzen",
-    "#tierfakten",
-    "#wissen",
-    "#mystery",
-    "#catsoftiktok",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "katzen",
-    "tierfakten",
-    "mysterium",
-    "wände anstarren",
-    "katzenverhalten",
-    "biologie",
-    "sinne",
-    "tiere",
-    "haustiere"
-   ],
-   "thumbnail": {
-    "place": "livingroom",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [],
-    "weather": "",
-    "image": "Close-up of a cat staring wide-eyed at an empty wall with a confused expression, dramatic lighting, bright background",
-    "text": "WAS SEHEN SIE?"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "mia": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "bob",
-     "gender": "w",
-     "hair_color": "braun",
-     "skin": "hell"
-    },
-    "katze": {
-     "kind": "cat"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Warum starren Katzen stundenlang regungslos gegen leere Wände?",
-     "image": "Cat sitting on the floor and staring intently at a blank white wall, girl watching confused",
-     "who": [
-      "katze",
-      "mia"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "leere Wand"
-     ],
-     "overlay": null,
-     "see": "Eine Person sitzt auf dem Sofa und beobachtet erstaunt ihre Katze, die starr an die leere Wand blickt.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "katze",
-       "action": "freeze",
-       "emotion": "",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dahinter steckt kein Geist, sondern eine echte biologische Superkraft.",
-     "image": "Close-up of cat ears twitching in different directions",
-     "who": [
-      "katze"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Superkraft"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "SUPERKRAFT"
-     },
-     "see": "Eine gruselige Geistererscheinung wird durch ein leuchtendes DNA-Symbol ersetzt, das für Biologie steht.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Erstens hören Katzen Frequenzen, die für uns absolut stumm bleiben.",
-     "image": "Cat turning head sharply towards a corner as if hearing something",
-     "who": [
-      "katze"
-     ],
-     "place": "lab",
-     "camera": "pan_left",
-     "sfx": "tick",
-     "highlight": [
-      "Frequenzen"
-     ],
-     "overlay": null,
-     "see": "Die Katze spitzt die Ohren im Labor, während Schallwellen durch die Luft zeichnen.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "freeze",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie hören Mäuse in der Wand krabbeln, wo wir nur Stille wahrnehmen.",
-     "image": "Cutaway of a mouse inside the wall behind the plaster",
-     "who": [],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Mäuse"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "IM HOHLRAUM"
-     },
-     "see": "Nahaufnahme einer Mauer, hinter der sich eine kleine Maus bewegt, während die Katze davor horcht.",
-     "time": "day",
-     "props": [
-      "mauer"
-     ],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "freeze",
-       "emotion": "worried",
-       "emote": "!",
-       "pos": "left",
-       "speaks": false
-      }
-     ],
-     "shot": "insert",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zweitens ist ihr Sichtfeld viel breiter als das des Menschen.",
-     "image": "Cat opening its eyes wide with dilated pupils looking sideways",
-     "who": [
-      "katze"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Sichtfeld"
-     ],
-     "overlay": null,
-     "see": "Die Person sieht ein enges Blickfeld, während daneben ein riesiger Panorama-Blickbereich angezeigt wird.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "blink",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie nehmen kleinste Bewegungen von Staubkörnern oder Insekten wahr.",
-     "image": "Close-up of a tiny dust particle floating in a sunbeam near the wall",
-     "who": [],
-     "place": "livingroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Insekten"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "STAUBKÖRNER"
-     },
-     "see": "Ein Insekt wird groß als Nahaufnahme eingeblendet, wie es durch den Raum fliegt.",
-     "time": "day",
-     "props": [
-      "insekt"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber das ist noch längst nicht die ganze Wahrheit über den Blick.",
-     "image": "Mia scratching her head while looking at the cat",
-     "who": [
-      "mia",
-      "katze"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Wahrheit"
-     ],
-     "overlay": null,
-     "see": "Die Person kratzt sich am Kopf und schaut die Katze fragend an.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "mia",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "katze",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Drittens nutzen Raubtiere dieses Verhalten, um Energie zu sparen.",
-     "image": "Cat lying down completely relaxed while keeping eyes fixed on one spot",
-     "who": [
-      "katze"
-     ],
-     "place": "desert",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Energie"
-     ],
-     "overlay": null,
-     "see": "Ein Raubtier schleicht durch die Wüste und verharrt still, um Energie zu sparen.",
-     "backdrop": {
-      "sky": "sunset",
-      "ground": "sand",
-      "elements": [
-       "dunes"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "cower",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Statt ziellos durch die Wohnung zu rennen, lauern sie einfach im Kopf.",
-     "image": "Cat shaking its head slightly and blinking slowly",
-     "who": [
-      "katze"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "lauern"
-     ],
-     "overlay": null,
-     "see": "Die Person läuft wild durch die Wohnung, während die Katze völlig entspannt auf dem Teppich liegt.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "left",
-       "to": "right",
-       "speaks": false
-      },
-      {
-       "id": "katze",
-       "action": "sleep",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie spielen gedanklich bereits das perfekte Jagdmanöver durch.",
-     "image": "Graphic overlay showing hunting trajectories on a room map",
-     "who": [],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Jagdmanöver"
-     ],
-     "overlay": {
-      "type": "graphic",
-      "kicker": "GEHIRN",
-      "text": "JAGD-MODUS"
-     },
-     "see": "Eine gedankliche Beutejagd wird als Taktiktafel-Grafik im Kopf der Katze dargestellt.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "think",
-       "emotion": "",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, deine Katze sieht Geister in der Ecke.",
-     "image": "Mia looking scared and pointing at the empty corner with a flashlight",
-     "who": [
-      "mia"
-     ],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Geister"
-     ],
-     "overlay": null,
-     "see": "Die Person weicht erschrocken zurück, weil sie glaubt, ein Geist steht in der Ecke.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Falsch, sie analysiert gerade die Schwingungen im Putz.",
-     "image": "Close-up of cat paw gently touching the drywall",
-     "who": [
-      "katze"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Schwingungen"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "PHYSIK",
-      "color": "green"
-     },
-     "see": "Schwingungswellen im Wandputz werden in einer vergrößerten Ansicht sichtbar.",
-     "time": "day",
-     "props": [
-      "mauer"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dazu kommt ihr sensationelles Jacobson-Organ am Gaumen.",
-     "image": "Cat opening its mouth slightly with a funny concentrated face",
-     "who": [
-      "katze"
-     ],
-     "place": "lab",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Jacobson-Organ"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "RIECHEN & SCHMECKEN"
-     },
-     "see": "Ein medizinisches Schaubild zeigt den Gaumen der Katze und das Jacobson-Organ.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "blink",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Damit schmecken sie quasi die Gerüche in der Raumluft.",
-     "image": "Air currents swirling around the room towards the cat's nose",
-     "who": [
-      "katze"
-     ],
-     "place": "livingroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Gerüche"
-     ],
-     "overlay": null,
-     "see": "Die Katze zieht die Oberlippe leicht hoch und flehmt, um Geruchspartikel in der Luft zu analysieren.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "pupils",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jede winzige Veränderung im Raum wird sofort abgespeichert.",
-     "image": "Cat blinking slowly and looking satisfied",
-     "who": [
-      "katze"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Veränderung"
-     ],
-     "overlay": null,
-     "see": "Ein virtueller Datenspeicher leuchtet auf, während Umweltpunkte im Zimmer erfasst werden.",
-     "time": "day",
-     "props": [
-      "markers"
-     ],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "look_around",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Während du also nur eine fade Tapete siehst, läuft bei ihnen ein Live-Kino.",
-     "image": "Mia looking at the plain wall with a bored face",
-     "who": [
-      "mia"
-     ],
-     "place": "livingroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Live-Kino"
-     ],
-     "overlay": null,
-     "see": "Die Person starrt gelangweilt auf eine schlichte Tapete, während vor der Katze bunte Bilder wie im Kino ablaufen.",
-     "time": "day",
-     "props": [
-      "tv"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "katze",
-       "action": "dance",
-       "emotion": "happy",
-       "emote": "music",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie warten nur darauf, dass sich das Bild im Putz bewegt.",
-     "image": "Cat pouncing forward playfully towards the wall",
-     "who": [
-      "katze"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_out",
-     "sfx": "pop",
-     "highlight": [
-      "bewegt"
-     ],
-     "overlay": null,
-     "see": "Die Katze kauert sprungbereit auf dem Boden und fixiert aufmerksam einen Punkt an der Wand.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "cower",
-       "emotion": "",
-       "emote": "!",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deine Katze schaut nicht ins Nichts, sie sieht einfach mehr als du.",
-     "image": "Cat sitting proudly looking straight into the camera lens",
-     "who": [
-      "katze"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "sieht mehr"
-     ],
-     "overlay": null,
-     "see": "Die Person schaut durch eine Lupe auf die Wand und sieht nichts, während die Katze daneben zufrieden lächelt.",
-     "time": "day",
-     "props": [
-      "lupe"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "katze",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb starrt deine Katze stundenlang völlig regungslos gegen eine scheinbar leere Wand.",
-     "image": "Cat starting to stare at the wall again while Mia watches shaking her head",
-     "who": [
-      "katze",
-      "mia"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "leere Wand"
-     ],
-     "overlay": null,
-     "see": "Die Katze sitzt völlig unbeeindruckt und regungslos im Wohnzimmer und starrt die Wand an.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "katze",
-       "action": "freeze",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "English description of a cozy living room with a sofa, a window, and a plain white wall.",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "tapete"
-  ],
-  "title": "Warum starren Katzen leere Wände an?",
-  "created": 1797683315.8627052
- },
  "2026-12-19 21:00": {
   "category": "grusel",
   "topic": "Vier unheimliche Dinge, die dein Gehirn erfindet, wenn du nachts alleine durch die Wohnung gehst",
@@ -2974,5 +2222,656 @@
   "needs": [],
   "title": "Du bist nicht faul, du hast nur Angst vor Erfolg",
   "created": 1797769143.0053697
+ },
+ "2026-12-20 21:00": {
+  "category": "fakten",
+  "topic": "-60 °C in Oimjakon: 5 krasse Fakten über das kälteste dauerhaft bewohnte Dorf der Welt",
+  "trend": null,
+  "script": {
+   "title": "Minus sechzig Grad in Oimjakon",
+   "description": "Wie überlebt man im kältesten Dorf der Erde?\nFünf verrückte Fakten über Oimjakon\nWohnst du lieber hier oder am Strand?",
+   "hashtags": [
+    "#shorts",
+    "#oimjakon",
+    "#fakten",
+    "#kältestesdorf",
+    "#russland",
+    "#rekord",
+    "#winter",
+    "#fyp"
+   ],
+   "tags": [
+    "oimjakon",
+    "kältestes dorf",
+    "Minusgrade",
+    "sibirien",
+    "Rekordkälte",
+    "überleben",
+    "extrem",
+    "weltrekord"
+   ],
+   "thumbnail": {
+    "place": "village",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "house"
+    ],
+    "weather": "cold",
+    "image": "Close-up of a person shivering in heavy winter gear with frozen eyebrows, extreme cold atmosphere, blue lighting, bold simple composition, empty space in the upper third for text",
+    "text": "MINUS SECHZIG GRAD"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "beanie",
+     "hair": "",
+     "glasses": false,
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Fünf krasse Fakten über Oimjakon, den kältesten dauerhaft bewohnten Ort der Erde.",
+     "image": "A wide snow landscape in Siberia with a small wooden village and smoking chimneys under a cold blue sky",
+     "who": [
+      "du"
+     ],
+     "place": "village",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Oimjakon",
+      "kältesten"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "-60 °C"
+     },
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "house"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Hier sinken die Temperaturen im Winter locker auf minus sechzig Grad.",
+     "image": "A person standing outside wrapped in thick winter clothes shivering in heavy snow",
+     "who": [
+      "du"
+     ],
+     "place": "snow",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "minus sechzig Grad"
+     ],
+     "overlay": {
+      "type": "thermo",
+      "value": -60
+     },
+     "see": "Thermometer zeigt minus sechzig Grad in der Kälte.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "ice"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer eins: Das Thermometer versagt, weil normales Quecksilber bei minus neununddreißig Grad gefriert.",
+     "image": "Close-up of a cracked old glass thermometer hanging on a frozen wooden wall",
+     "who": [],
+     "place": "snow",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Quecksilber",
+      "gefriert"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "GERÄT KAPUTT"
+     },
+     "see": "Ein Thermometer mit Quecksilber gefriert und bricht.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "ice"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb nutzen die Einwohner Alkohol-Thermometer.",
+     "image": "A person pointing at a special red liquid thermometer mounted outside a cabin wall",
+     "who": [
+      "du"
+     ],
+     "place": "village",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Alkohol-Thermometer"
+     ],
+     "overlay": null,
+     "see": "Du hältst ein spezielles Alkohol-Thermometer in der Hand.",
+     "time": "day",
+     "weather": "cold",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer zwei: Autos laufen den ganzen Winter durch, weil sie sonst nie wieder anspringen.",
+     "image": "An old car parked in deep snow with thick exhaust smoke pumping continuously from the tailpipe",
+     "who": [],
+     "place": "street",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Autos laufen",
+      "ganzen Winter"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "MOTOR LÄUFT"
+     },
+     "see": "Ein Auto steht im tiefen Schnee und läuft den ganzen Winter.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "car"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wer den Motor abstellt, braucht einen Flammenwerfer, um den Block überhaupt wieder warm zu kriegen.",
+     "image": "A mechanic holding a small gas torch near the frozen engine compartment of a car",
+     "who": [],
+     "place": "garage",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Flammenwerfer"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "VERBOTEN",
+      "color": "red"
+     },
+     "see": "Ein Flammenwerfer taut den Motor eines Autos auf.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "car",
+      "schweißbrenner"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer drei: Leitungswasser ist unmöglich, denn Rohre würden sofort platzen.",
+     "image": "A frozen outdoor water pipe cracked wide open with thick ice spilling out",
+     "who": [],
+     "place": "basement",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Rohre platzen"
+     ],
+     "overlay": null,
+     "see": "Ein Wasserrohr platzt im Eis.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "faucet"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Also hacken die Menschen Eisblöcke aus dem Fluss als Trinkwasser.",
+     "image": "A person using a heavy ax to cut a massive block of clear river ice",
+     "who": [
+      "du"
+     ],
+     "place": "river",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Eisblöcke"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "WASSER AUS EIS"
+     },
+     "see": "Menschen hacken Eisblöcke aus dem gefrorenen Fluss.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "ice"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "work",
+       "emotion": "serious",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "backdrop": {
+      "sky": "day",
+      "ground": "ice",
+      "elements": [
+       "river",
+       "mountains"
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer vier: Der Boden ist steinhart gefroren, was Beerdigungen zu einer wochenlangen Plage macht.",
+     "image": "A person standing next to a snow-covered rocky ground with a heavy iron pickaxe",
+     "who": [
+      "du"
+     ],
+     "place": "graveyard",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "steinhart gefroren"
+     ],
+     "overlay": null,
+     "see": "Der Boden ist steinhart gefroren im Schnee.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "rock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Grabräumer müssen erst ein großes Feuer anzünden, um die Erde überhaupt ein Stück aufzuweichen.",
+     "image": "A large wood fire burning on top of frozen ground to melt the upper layer of soil",
+     "who": [],
+     "place": "graveyard",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Feuer anzünden"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "FEUER AM GRAB"
+     },
+     "see": "Ein großes Feuer brennt auf dem gefrorenen Boden.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "fire"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer fünf: Tinten in Kugelschreibern frieren sofort ein.",
+     "image": "Close-up of a ballpoint pen failing to write on a piece of paper covered in frost",
+     "who": [],
+     "place": "classroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Tinte friert"
+     ],
+     "overlay": null,
+     "see": "Ein Tintenkugelschreiber liegt im Frost und ist eingefroren.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "stift"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb schreiben die Kinder in der Schule mit Bleistift.",
+     "image": "A child sitting at a wooden school desk writing carefully with a simple wooden pencil",
+     "who": [],
+     "place": "classroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Bleistift"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "SCHULE"
+     },
+     "see": "Kinder in der Schule schreiben konzentriert mit einem Bleistift.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "kreidetafel"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "write",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Trotz dieser extremen Bedingungen leben hier rund fünfhundert harte Menschen.",
+     "image": "A group of bundled-up villagers walking together through a snowy street smiling",
+     "who": [],
+     "place": "village",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "fünfhundert Menschen"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "BEWOHNER",
+      "value": 500,
+      "unit": " MENSCHEN"
+     },
+     "see": "Harte Menschen stehen trotz der Kälte draußen im Schnee.",
+     "time": "day",
+     "weather": "cold",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Smartphones schalten sich nach zwei Minuten draußen einfach von selbst ab.",
+     "image": "A person holding a dark smartphone screen that shows a low battery warning icon",
+     "who": [
+      "du"
+     ],
+     "place": "snow",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Smartphones schalten ab"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "AKKU LEER",
+      "color": "orange"
+     },
+     "see": "Ein Smartphone schaltet sich in der Kälte ab.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "display"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Draußen atmet man Eiswolken ein, die sofort an den Wimpern festfrieren.",
+     "image": "Close-up of a face with thick white frost and ice crystals clinging to the eyelashes",
+     "who": [
+      "du"
+     ],
+     "place": "village",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Wimpern festfrieren"
+     ],
+     "overlay": null,
+     "see": "Du atmest Eiswolken aus und die Wimpern frieren fest.",
+     "time": "day",
+     "weather": "cold",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Im Sommer steigen die Werte dagegen auf angenehme dreißig Grad.",
+     "image": "A sunny green meadow with bright sunlight and a person wearing a t-shirt",
+     "who": [
+      "du"
+     ],
+     "place": "fields",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "dreißig Grad"
+     ],
+     "overlay": {
+      "type": "thermo",
+      "value": 30
+     },
+     "see": "Die Sonne scheint im Sommer auf das grüne Gras.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dann plagen dich dort Milliarden nervige Mücken in den kurzen Wochen.",
+     "image": "A person swatting frantically at a massive cloud of buzzing mosquitoes around their head",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "shake",
+     "sfx": "pop",
+     "highlight": [
+      "Milliarden Mücken"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "MÜCKEN PLAGE"
+     },
+     "see": "Milliarden Mücken schwärmen im kurzen Sommer.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Egal ob Frost oder Hitze, die Natur in Oimjakon bleibt gnadenlos.",
+     "image": "A wide aerial view of the endless Siberian wilderness stretching across the frozen horizon",
+     "who": [],
+     "place": "mountain",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "gnadenlos"
+     ],
+     "overlay": null,
+     "see": "Die wilde Natur in Oimjakon zeigt sich von ihrer harten Seite.",
+     "time": "day",
+     "weather": "cold",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "serious",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "eisblock"
+  ],
+  "title": "Minus sechzig Grad in Oimjakon",
+  "created": 1797787427.7304645
  }
 }

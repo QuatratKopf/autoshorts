@@ -15055,5 +15055,56 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7721358955624271137?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 364,
+  "category": "motivation",
+  "topic": "Du bist nicht faul, du hast nur Angst vor dem Erfolg",
+  "status": "published",
+  "created": 1797786780.4487517,
+  "title": "Du bist nicht faul, du hast nur Angst vor Erfolg",
+  "description": "Das wahre Problem ist meistens nicht die Faulheit, sondern eine versteckte Angst.\nBist du heute produktiv oder scrollst du nur? Schreib es in die Kommentare!",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#erfolg",
+   "#mindset",
+   "#fyp",
+   "#viral",
+   "#fokus",
+   "#produktivität"
+  ],
+  "tags": [
+   "motivation deutsch",
+   "nicht faul",
+   "angst vor erfolg",
+   "fokus bekommen",
+   "prokrastination überwinden",
+   "mindset tipps",
+   "produktiv werden",
+   "gen z motivation"
+  ],
+  "thumb_text": "DU BIST NICHT FAUL!",
+  "missing": null,
+  "cover_ms": 71060,
+  "yt_duration": 53.8,
+  "duration": 71.0,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b280eb215d17a8f630b8237",
+  "yt_status": "public",
+  "yt_id": "psoXd2993U0",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b280eb215d17a8f630b8237",
+  "error": null,
+  "yt_thumb_at": 1797787447.2270744,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]
