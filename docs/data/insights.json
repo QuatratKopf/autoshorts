@@ -1,5 +1,5 @@
 {
- "updated": 1797804231.891982,
+ "updated": 1797806021.2277615,
  "enough": true,
  "counted": 104,
  "total": 107,
@@ -36,7 +36,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1842,
+   "avg_views": 1843,
    "avg_likes": 43.3,
    "like_rate": 2.35,
    "avg_score": 2510
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 9,
-   "avg_views": 1559,
+   "avg_views": 1560,
    "avg_likes": 31.2,
    "like_rate": 2.0,
-   "avg_score": 2034
+   "avg_score": 2035
   },
   {
    "slug": "storys",
@@ -81,10 +81,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 7,
-   "avg_views": 1327,
+   "avg_views": 1328,
    "avg_likes": 38.3,
-   "like_rate": 2.89,
-   "avg_score": 1922
+   "like_rate": 2.88,
+   "avg_score": 1924
   },
   {
    "slug": "tiere",
@@ -93,7 +93,7 @@
    "avg_views": 1349,
    "avg_likes": 34.7,
    "like_rate": 2.57,
-   "avg_score": 1891
+   "avg_score": 1892
   },
   {
    "slug": "musik",
@@ -162,11 +162,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3685,
+   "views": 3686,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5210
+   "score": 5211
   },
   {
    "id": 168,
