@@ -1,5 +1,5 @@
 {
- "updated": 1797733302.3740366,
+ "updated": 1797735106.1324303,
  "enough": true,
  "counted": 103,
  "total": 104,
@@ -81,7 +81,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 6,
-   "avg_views": 1341,
+   "avg_views": 1342,
    "avg_likes": 36.8,
    "like_rate": 2.75,
    "avg_score": 1914
@@ -141,8 +141,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
