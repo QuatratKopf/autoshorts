@@ -1,5 +1,5 @@
 {
- "updated": 1797749530.2144003,
+ "updated": 1797751304.7576716,
  "enough": true,
  "counted": 103,
  "total": 104,
@@ -9,7 +9,7 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 11,
-   "avg_views": 1533,
+   "avg_views": 1534,
    "avg_likes": 78.4,
    "like_rate": 5.11,
    "avg_score": 2745
@@ -126,18 +126,18 @@
   "nachricht": 0.6
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1533 Aufrufe, 5.11 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1534 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1003 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2217 zu 1672 Punkte).",
-  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, deinem, körper."
+  "Wörter in starken Titeln: vier, jeder, dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
   "vier",
   "jeder",
   "dinge",
   "gänsehaut",
-  "deinem",
-  "körper"
+  "körper",
+  "deinem"
  ],
  "words_bad": [
   "unbekannte",
