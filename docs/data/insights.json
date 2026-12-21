@@ -1,5 +1,5 @@
 {
- "updated": 1797884419.1776323,
+ "updated": 1797886314.4146247,
  "enough": true,
  "counted": 107,
  "total": 108,
@@ -81,7 +81,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 7,
-   "avg_views": 1329,
+   "avg_views": 1330,
    "avg_likes": 38.4,
    "like_rate": 2.89,
    "avg_score": 1927
@@ -93,7 +93,7 @@
    "avg_views": 1350,
    "avg_likes": 34.8,
    "like_rate": 2.58,
-   "avg_score": 1895
+   "avg_score": 1894
   },
   {
    "slug": "musik",
@@ -111,7 +111,7 @@
    "avg_views": 1026,
    "avg_likes": 20.1,
    "like_rate": 1.96,
-   "avg_score": 1333
+   "avg_score": 1332
   }
  ],
  "weights": {
