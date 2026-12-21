@@ -1,5 +1,5 @@
 {
- "updated": 1797860995.807928,
+ "updated": 1797862782.255282,
  "enough": true,
  "counted": 106,
  "total": 108,
@@ -57,16 +57,16 @@
    "avg_views": 1601,
    "avg_likes": 40.3,
    "like_rate": 2.52,
-   "avg_score": 2216
+   "avg_score": 2217
   },
   {
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 9,
-   "avg_views": 1560,
+   "avg_views": 1561,
    "avg_likes": 31.2,
    "like_rate": 2.0,
-   "avg_score": 2035
+   "avg_score": 2036
   },
   {
    "slug": "storys",
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1552 Aufrufe, 5.02 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1021 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2217 zu 1674 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2217 zu 1677 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -141,8 +141,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "schickt",
   "spiegel",
   "remix",
