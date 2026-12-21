@@ -1,5 +1,5 @@
 {
- "updated": 1797893525.7684255,
+ "updated": 1797895370.4037712,
  "enough": true,
  "counted": 107,
  "total": 108,
@@ -27,16 +27,16 @@
    "slug": "liebe",
    "name": "💕 Liebe",
    "n": 1,
-   "avg_views": 1544,
+   "avg_views": 1545,
    "avg_likes": 65.0,
    "like_rate": 4.21,
-   "avg_score": 2519
+   "avg_score": 2520
   },
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1843,
+   "avg_views": 1844,
    "avg_likes": 43.3,
    "like_rate": 2.35,
    "avg_score": 2511
@@ -84,13 +84,13 @@
    "avg_views": 1330,
    "avg_likes": 38.4,
    "like_rate": 2.89,
-   "avg_score": 1927
+   "avg_score": 1928
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 11,
-   "avg_views": 1350,
+   "avg_views": 1351,
    "avg_likes": 34.8,
    "like_rate": 2.58,
    "avg_score": 1895
@@ -164,21 +164,21 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3689,
+   "views": 3690,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5214
+   "score": 5215
   },
   {
    "id": 168,
    "title": "Warum du ausgerechnet auf Beerdigungen lachen musst",
    "category": "comedy",
-   "views": 3965,
+   "views": 3967,
    "likes": 55,
    "comments": 1,
    "shares": 0,
-   "score": 4820
+   "score": 4822
   },
   {
    "id": 339,
