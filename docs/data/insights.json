@@ -1,5 +1,5 @@
 {
- "updated": 1797813290.4419475,
+ "updated": 1797815089.77777,
  "enough": true,
  "counted": 104,
  "total": 107,
@@ -82,9 +82,9 @@
    "name": "👻 Grusel",
    "n": 7,
    "avg_views": 1328,
-   "avg_likes": 38.3,
-   "like_rate": 2.88,
-   "avg_score": 1924
+   "avg_likes": 38.4,
+   "like_rate": 2.89,
+   "avg_score": 1926
   },
   {
    "slug": "tiere",
@@ -139,8 +139,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "spiegel",
   "remix",
   "schickt",
@@ -192,11 +192,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2657,
+   "views": 2658,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3557
+   "score": 3558
   }
  ],
  "flop": [
