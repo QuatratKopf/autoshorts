@@ -1,5 +1,5 @@
 {
- "updated": 1797882655.5720081,
+ "updated": 1797884419.1776323,
  "enough": true,
  "counted": 107,
  "total": 108,
@@ -93,7 +93,7 @@
    "avg_views": 1350,
    "avg_likes": 34.8,
    "like_rate": 2.58,
-   "avg_score": 1894
+   "avg_score": 1895
   },
   {
    "slug": "musik",
@@ -108,14 +108,14 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 7,
-   "avg_views": 1023,
+   "avg_views": 1026,
    "avg_likes": 20.1,
-   "like_rate": 1.97,
-   "avg_score": 1329
+   "like_rate": 1.96,
+   "avg_score": 1333
   }
  ],
  "weights": {
-  "fakten": 1.16,
+  "fakten": 1.15,
   "grusel": 0.88,
   "mysterien": 1.12,
   "tiere": 0.87,
@@ -127,7 +127,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1553 Aufrufe, 5.02 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1023 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1026 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2219 zu 1677 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut."
  ],
@@ -141,8 +141,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "schickt",
   "spiegel",
   "remix",

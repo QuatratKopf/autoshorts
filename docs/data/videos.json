@@ -15260,5 +15260,50 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch poker. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 368,
+  "category": "tiere",
+  "topic": "Die genialsten Überlebenskniffe im Tierreich bei extremer Gefahr: Warum der Zitteraal mit Hochspannung angreift und wie er sich selbst schützt",
+  "status": "rendered",
+  "created": 1797883563.385198,
+  "title": "Warum der Zitteraal mit Hochspannung angreift",
+  "description": "Wie schockt der Zitteraal seine Beute ohne sich selbst zu grillen?\nEr schießt Ströme von achthundert Volt direkt durch das Wasser.\nWürdest du das überleben oder sofort umkippen?",
+  "hashtags": [
+   "#shorts",
+   "#tierfakten",
+   "#wissen",
+   "#biologie",
+   "#fyp",
+   "#viral",
+   "#tiere"
+  ],
+  "tags": [
+   "Zitteraal",
+   "tierfakten",
+   "hochspannung",
+   "tierwelt",
+   "fische",
+   "überleben",
+   "natur",
+   "wissenschaft",
+   "strom"
+  ],
+  "thumb_text": "ACHTHUNDERT VOLT IM WASSER",
+  "missing": [
+   "zitteraal"
+  ],
+  "cover_ms": 69759,
+  "yt_duration": 61.9,
+  "duration": 69.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch zitteraal. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]

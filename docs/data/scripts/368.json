@@ -1,0 +1,418 @@
+{
+ "title": "Warum der Zitteraal mit Hochspannung angreift",
+ "scenes": [
+  {
+   "text": "Warum der Zitteraal mit achthundert Volt angreift.",
+   "see": "Ein Zitteraal entlädt im trüben Wasser einen hellen Blitz mit achthundert Volt.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "fish",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "800 VOLT"
+   }
+  },
+  {
+   "text": "Das reicht locker, um ein großes Pferd komplett umzuhauen.",
+   "see": "Ein großes Pferd steht am Flussufer und zuckt beim Stromschlag zurück.",
+   "place": "river",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "river",
+     "trees"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "rock"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Doch wie schafft es der Fisch, sich selbst nicht zu braten?",
+   "see": "Der Zitteraal schwimmt im Wasser und wirkt verwirrt.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "fish",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "question",
+    "text": "WARUM?",
+    "dark": false
+   }
+  },
+  {
+   "text": "Sein ganzer Körper funktioniert wie eine lebende Batterie.",
+   "see": "Der Körper des Zitteraals leuchtet innerlich wie eine Batterie auf.",
+   "place": "underwater",
+   "time": "day",
+   "props": [
+    {
+     "type": "akku"
+    }
+   ],
+   "actors": [
+    {
+     "id": "aal",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "kind": "fish",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Fast achtzig Prozent seiner Masse bestehen aus Elektrozyten.",
+   "see": "Millionen winzige Zellen im Gewebe des Fisches leuchten auf.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "action": "talk",
+     "speaks": true,
+     "kind": "fish",
+     "hold": "",
+     "emote": ""
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "number",
+    "value": "80 %",
+    "dark": false
+   }
+  },
+  {
+   "text": "Das sind Millionen winziger Zellen, die wie Batterien geschaltet sind.",
+   "see": "Zellen reihen sich wie kleine Batterien aneinander.",
+   "place": "underwater",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_akku"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm"
+  },
+  {
+   "text": "Bei Gefahr feuern sie blitzartig und gleichzeitig ab.",
+   "see": "Der Zitteraal feuert gleichzeitig Blitze nach allen Seiten ab.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "fish",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "overlay": {
+    "type": "stamp",
+    "text": "GEFAHR",
+    "color": "orange"
+   }
+  },
+  {
+   "text": "Aber warum fließt der Strom dann nicht einfach durch ihn zurück?",
+   "see": "Der Zitteraal schwimmt nachdenklich durch das dunkle Wasser.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "fish",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Hier kommt sein genialster Trick ins Spiel.",
+   "see": "Ein heller Lichtpunkt markiert den Kopf des Zitteraals.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "fish",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Seine lebenswichtigen Organe liegen ganz vorne im Kopf.",
+   "see": "Das Herz und Gehirn vorne im Kopf des Fisches werden groß gezeigt.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "action": "look_around",
+     "emotion": "",
+     "pos": "center",
+     "emote": "",
+     "kind": "fish",
+     "hold": ""
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Herz und Gehirn sind durch eine dicke Fettschicht isoliert.",
+   "see": "Eine dicke Fettschicht schützt die lebenswichtigen Organe.",
+   "place": "underwater",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_herz"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "SCHUTZSCHICHT"
+   }
+  },
+  {
+   "text": "Zusätzlich feuert der Strom meist nach außen ins Wasser.",
+   "see": "Der Strom schießt vom Aal nach außen in das umgebende Wasser.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "shocked",
+     "emote": "",
+     "kind": "fish",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Wasser leitet Elektrizität nämlich viel besser als Fischgewebe.",
+   "see": "Wasser leitet Elektrizität deutlich besser als das Gewebe des Fisches.",
+   "place": "river",
+   "backdrop": {
+    "sky": "night",
+    "ground": "water",
+    "elements": [
+     "river"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "ship",
+     "pos": 560
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Der Strom sucht sich immer den Weg des geringsten Widerstands.",
+   "see": "Elektrische Funken bahnen sich den Weg des geringsten Widerstands im Wasser.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "action": "look_around",
+     "pos": "center",
+     "emotion": "worried"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Trifft er auf Beute, springt die Ladung sofort über.",
+   "see": "Ein kleiner Fisch als Beute trifft auf die elektrische Ladung.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "action": "look_around",
+     "pos": "center",
+     "emotion": "worried"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Die Beute ist sofort gelähmt und kann nicht mehr fliehen.",
+   "see": "Die Beute sinkt gelähmt zu Boden und kann nicht mehr fliehen.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "action": "idle",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried",
+     "kind": "fish",
+     "hold": "",
+     "emote": ""
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Selbst Haie greifen den Zitteraal deshalb fast niemals an.",
+   "see": "Ein großer Hai schwimmt vorbei, macht aber einen großen Bogen um den Zitteraal.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "fish",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Ein Biss würde für jeden Angreifer extrem schmerzhaft enden.",
+   "see": "Ein Hai zuckt nach einem versuchten Biss schmerzhaft zusammen.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "action": "look_around",
+     "pos": "center",
+     "emotion": "worried"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "So baut sich der Zitteraal seine eigene Hochspannungszone.",
+   "see": "Der Zitteraal schwimmt selbstbewusst in seiner eigenen elektrischen Zone.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "fish",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Der Zitteraal schießt achthundert Volt durch das trübe Wasser.",
+   "see": "Der Zitteraal feuert einen gewaltigen Stromstoß durch das trübe Wasser.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "aal",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "fish",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  }
+ ]
+}
