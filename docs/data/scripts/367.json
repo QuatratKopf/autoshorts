@@ -1,0 +1,575 @@
+{
+ "title": "Kaugummi unterm Tisch und illegales Casino",
+ "scenes": [
+  {
+   "text": "Ich wollte nur einen Kaugummi unter den Tisch kleben.",
+   "see": "Ich klebe einen Kaugummi unter den Schultisch im Klassenzimmer.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "lib_kaugummi"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Aber der Kaugummi hatte plötzlich einen eigenen Willen und grinste mich an.",
+   "see": "Der Kaugummi bekommt ein Gesicht und grinst mich an.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "kaugummi",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Er flüsterte mir einen genialen Plan ein, doch wie wurde daraus ein Casino?",
+   "see": "Der Kaugummi flüstert mir einen Plan ein.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "note",
+    "title": "PLAN #1",
+    "text": "Reich werden"
+   }
+  },
+  {
+   "text": "Zehn Minuten später stand hier ein kompletter Pokertisch mitten im Klassenzimmer.",
+   "see": "Ein kompletter Pokertisch steht mitten im Klassenzimmer.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "watch",
+   "overlay": {
+    "type": "counter",
+    "label": "TISCHE",
+    "value": 1,
+    "unit": ""
+   }
+  },
+  {
+   "text": "Mein Banknachbar setzte sofort sein letztes Pausenbrot als Einsatz auf Rot.",
+   "see": "Mein Banknachbar setzt sein Pausenbrot auf Rot.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "brot"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "watch"
+  },
+  {
+   "text": "Das war natürlich völlig suboptimal für die nächste Mathestunde.",
+   "see": "Das Klassenzimmer wirkt völlig ungeeignet für die Mathestunde.",
+   "place": "mathroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "kreidetafel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Achtundvierzig Schüler drängten sich plötzlich um meinen kleinen Tisch.",
+   "see": "Achtundvierzig Schüler drängten sich um den kleinen Tisch.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "counter",
+    "label": "SPIELER",
+    "value": 48,
+    "unit": ""
+   }
+  },
+  {
+   "text": "Der Kaugummi kassierte im Sekundentakt das Startgeld von allen ein.",
+   "see": "Der Kaugummi kassiert das Startgeld von allen ein.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "kaugummi",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "happy",
+   "crowd": "cheer"
+  },
+  {
+   "text": "Überall flogen Chips und bunte Bonbons durch die angespannte Luft.",
+   "see": "Chips und bunte Bonbons fliegen durch die Luft.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_mikrochip"
+    },
+    {
+     "type": "candyspill",
+     "pos": 540
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "crowd": "worried"
+  },
+  {
+   "text": "Plötzlich ging die Tür auf und der Mathelehrer betrat den Raum.",
+   "see": "Die Klassentür geht auf und der Mathelehrer betritt den Raum.",
+   "place": "mathroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "lehrer",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried"
+  },
+  {
+   "text": "Du denkst, ich dachte an eine Anzeige wegen illegalen Glücksspiels. Falsch.",
+   "see": "Ich erwarte eine Anzeige, aber es kommt anders.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense",
+   "overlay": {
+    "type": "stamp",
+    "text": "VERBOTEN",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Falsch gedacht, denn der Lehrer legte sofort zwanzig Euro auf den Tisch.",
+   "see": "Der Lehrer legt sofort zwanzig Euro auf den Tisch.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "lehrer",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "crowd": "watch",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 20,
+    "unit": "EURO"
+   }
+  },
+  {
+   "text": "Er wollte unbedingt gegen den Kaugummi im Black Jack antreten.",
+   "see": "Er will unbedingt gegen den Kaugummi im Black Jack antreten.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "lib_kaugummi"
+    }
+   ],
+   "actors": [
+    {
+     "id": "lehrer",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    },
+    {
+     "id": "kaugummi",
+     "speaks": false,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Das Geschäft lief besser als jede Bank, aber wer knackte den Jackpot?",
+   "see": "Das Geschäft läuft fantastisch.",
+   "place": "classroom",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "happy",
+   "graphic": {
+    "type": "chart",
+    "kicker": "",
+    "label": "",
+    "dark": false
+   }
+  },
+  {
+   "text": "Wir hatten dreihundert Euro Gewinn an nur einem einzigen Schultag.",
+   "see": "Wir haben dreihundert Euro Gewinn an einem Schultag.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "crowd": "cheer",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 300,
+    "unit": "EURO"
+   }
+  },
+  {
+   "text": "Der Kaugummi rauchte lässig eine kleine Kreide als Zigarrenersatz.",
+   "see": "Der Kaugummi raucht lässig ein Stück Kreide als Zigarre.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "stift"
+    }
+   ],
+   "actors": [
+    {
+     "id": "kaugummi",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Doch dann schaltete sich der Schulleiter über die Lautsprecheranlage ein.",
+   "see": "Der Schulleiter schaltet sich über die Lautsprecheranlage ein.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "radio"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "crowd": "watch",
+   "graphic": {
+    "type": "radio",
+    "kicker": "DURCHSAGE",
+    "text": "DIREKTION",
+    "dark": false
+   }
+  },
+  {
+   "text": "Er fragte bloß nach dem aktuellen Wechselkurs für seine Pensionskasse.",
+   "see": "Er fragt bloß nach dem aktuellen Wechselkurs für seine Pensionskasse.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "radio"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Deshalb klebe ich heute nie wieder Kaugummis unter irgendwelche Möbel.",
+   "see": "Deshalb klebe ich heute nie wieder Kaugummis unter Möbel.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "lib_schrank"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}

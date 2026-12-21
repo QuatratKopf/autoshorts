@@ -1,772 +1,4 @@
 {
- "2026-12-20 18:00": {
-  "category": "motivation",
-  "topic": "Du bist nicht faul, du hast nur Angst vor dem Erfolg",
-  "trend": null,
-  "script": {
-   "title": "Du bist nicht faul, du hast nur Angst vor Erfolg",
-   "description": "Das wahre Problem ist meistens nicht die Faulheit, sondern eine versteckte Angst.\nBist du heute produktiv oder scrollst du nur? Schreib es in die Kommentare!",
-   "hashtags": [
-    "#shorts",
-    "#motivation",
-    "#erfolg",
-    "#mindset",
-    "#fyp",
-    "#viral",
-    "#fokus",
-    "#produktivität"
-   ],
-   "tags": [
-    "motivation deutsch",
-    "nicht faul",
-    "angst vor erfolg",
-    "fokus bekommen",
-    "prokrastination überwinden",
-    "mindset tipps",
-    "produktiv werden",
-    "gen z motivation"
-   ],
-   "thumbnail": {
-    "place": "bedroom",
-    "time": "night",
-    "actor": "du",
-    "action": "cower",
-    "emotion": "worried",
-    "props": [
-     "phone"
-    ],
-    "weather": "",
-    "image": "Close-up of a young person looking at their glowing glowing smartphone screen in a dark room late at night, wide eyes, exaggerated tired expression, strong contrast, text space at top",
-    "text": "DU BIST NICHT FAUL!"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "lila",
-     "hat": "",
-     "hair": "curly",
-     "gender": "w",
-     "hair_color": "dunkelbraun",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Ein Mann liegt wach im Bett und starrt besorgt an die Decke",
-     "text": "Du bist nicht faul, du hast Angst vor dem Erfolg.",
-     "image": "Young girl lying in bed in a dark room holding a glowing smartphone, eyes wide open.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "nicht faul"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DAS PROBLEM"
-     },
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann liegt im dunklen Schlafzimmer und scrollt auf dem leuchtenden Handy",
-     "text": "Jede Nacht scrollst du bis um drei Uhr durch sinnlose Videos.",
-     "image": "Graphic of a smartphone lockscreen showing midnight time with alerts.",
-     "who": [],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "scrollst"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "graphic": {
-      "type": "phone",
-      "mode": "lock",
-      "value": "03:00",
-      "kicker": "UHRZEIT",
-      "text": "Noch ein Video..."
-     },
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "phone",
-      "display"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "hold": "phone",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Am Morgen steht der Mann faul im Zimmer und winkt ab",
-     "text": "Am nächsten Tag suchst du sofort wieder nach faulen Ausreden.",
-     "image": "Girl sitting at desk slumped over books looking tired and stressed.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Ausreden"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "KEINE ZEIT?"
-     },
-     "time": "day",
-     "props": [
-      "clock"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, dein Gehirn schützt dich vor Arbeit. Falsch, es meidet die Verantwortung.",
-     "image": "Pink cartoon brain character looking panicked and holding a red stop sign.",
-     "who": [],
-     "place": "office",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Gehirn"
-     ],
-     "overlay": null,
-     "see": "Ein menschliches Gehirn als Figur hält schützend die Hände vor eine Akte",
-     "time": "day",
-     "props": [
-      "aktenstapel",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann erstarrt verängstigt vor einer sich öffnenden Tür",
-     "text": "Aber die echte Ursache ist deine heimliche Angst vor Veränderung.",
-     "image": "Girl standing nervously in a dark hallway full of closed wooden doors.",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Angst"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "ANGST",
-      "color": "red"
-     },
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann steht an einem riesigen Schreibtisch und blickt überfordert auf Berge von Arbeit",
-     "text": "Erfolg bringt nämlich Verantwortung und völlig neue Erwartungen mit sich.",
-     "image": "Line chart rapidly going upwards representing success and pressure.",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Erfolg"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "graphic": {
-      "type": "chart",
-      "kicker": "ERWARTUNGEN",
-      "value": "100%",
-      "label": "DRUCK"
-     },
-     "time": "day",
-     "props": [
-      "aktenstapel",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann sitzt nachdenklich am Tisch und schaut sich um",
-     "text": "Dir fehlt gar kein Talent, aber wie findest du endlich deinen Fokus?",
-     "image": "Girl freezing at the base of a gigantic mountain looking up frightened.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "Fokus"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "FALSCH!"
-     },
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein riesiger Berg steht im Hintergrund",
-     "text": "Du musst nicht sofort den gesamten riesigen Berg überspringen.",
-     "image": "Girl looking determined, tying her running shoes at the base of the mountain.",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "camera": "pan_up",
-     "sfx": "none",
-     "highlight": [
-      "Berg"
-     ],
-     "overlay": null,
-     "backdrop": {
-      "sky": "day",
-      "ground": "rock",
-      "elements": [
-       "mountains"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann greift nach einem kleinen Gegenstand auf dem Tisch",
-     "text": "Wie erreichst du heute dieses eine winzige Ziel?",
-     "image": "A bright yellow note showing a checklist with one simple task checked.",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "ein Ziel"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "REGEL #1",
-      "text": "Nur 5 Minuten anfangen!"
-     },
-     "time": "day",
-     "props": [
-      "post-it",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Handy-Display zeigt ausgeschaltete Mitteilungen",
-     "text": "Schalte deine Benachrichtigungen aus und starte für fünf Minuten.",
-     "image": "Girl switching off her smartphone screen and pushing it away on the table.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "fünf Minuten"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "timer",
-      "value": "05:00",
-      "kicker": "START JETZT"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann macht einen mutigen Schritt nach vorne",
-     "text": "Der erste kleine Schritt bricht den riesigen Widerstand sofort.",
-     "image": "Progress bar filling up with green light from zero to twenty percent.",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Schritt"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "graphic": {
-      "type": "compare",
-      "left": "START",
-      "right": "ANGST",
-      "value": "100%",
-      "sub": "0%"
-     },
-     "time": "day",
-     "props": [
-      "hindernis"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann tippt eifrig auf einer Tastatur am Schreibtisch",
-     "text": "Sobald du anfängst, verschwindet die Ausrede. Doch wann startest du wirklich?",
-     "image": "Girl typing focused on a computer keyboard with a happy facial expression.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "anfängst"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [
-      "computer",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Kalender zeigt das heutige Datum fett markiert",
-     "text": "Nicht morgen. Nicht nächste Woche. Genau in diesem Moment.",
-     "image": "Girl running energetically up a steep street towards the sun.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "pan_left",
-     "sfx": "whoosh",
-     "highlight": [
-      "Jetzt"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "JETZT",
-      "color": "green"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "graphic": {
-      "type": "calendar",
-      "kicker": "DER MOMENT IS T",
-      "value": "JETZT",
-      "label": "HEUTE"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Kalenderblätter fliegen kontinuierlich vorbei",
-     "text": "Beständigkeit schlägt Talent an jedem einzelnen Tag im Jahr.",
-     "image": "Calendar graphic where day after day gets checked off quickly.",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Beständigkeit"
-     ],
-     "overlay": null,
-     "shot": "graphic",
-     "graphic": {
-      "type": "days",
-      "text": "JEDEN TAG",
-      "value": "365",
-      "sub": "365",
-      "label": "BESTÄNDIGKEIT"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann steht vor zwei Wegen und trifft eine Wahl",
-     "text": "Du bist zu viel mehr fähig, aber wie triffst du heute deine Wahl?",
-     "image": "Girl cheering with raised arms on top of a sunny mountain peak.",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "fähig"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "DU KANNST DAS!"
-     },
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann stößt ein Symbol der Angst entschlossen weg",
-     "text": "Lass die Angst nicht deine Entscheidungen für dich treffen.",
-     "image": "Girl confidently reaching out to open a glowing door in a bright hallway.",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Entscheidungen"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann geht lächelnd und selbstbewusst einen Pfad entlang",
-     "text": "Mach den ersten Schritt und vertrau auf deinen Weg.",
-     "image": "Badge graphic with a glowing star symbol for motivation.",
-     "who": [],
-     "place": "park",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "ersten Schritt"
-     ],
-     "overlay": null,
-     "shot": "wide",
-     "graphic": {
-      "type": "badge",
-      "kicker": "DEIN ZIEL",
-      "text": "FANG AN!"
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "trees",
-       "flowers"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Smartphone zeigt eine gespeicherte Notiz an",
-     "text": "Speicher dir das unbedingt für deine ganz harten Tage.",
-     "image": "Girl looking directly into the camera with a serious and strong expression.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Speicher dir das"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "MERKEN",
-      "text": "Speichern für harte Tage!"
-     },
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "badge",
-      "kicker": "SPEICHERN",
-      "text": "FÜR HARTE TAGE"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Mann blickt stolz und lächelnd direkt in die Kamera",
-     "text": "Denn du bist wirklich niemals einfach nur faul.",
-     "image": "Girl smiling confidently at the viewer and nodding.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "niemals faul"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "heart",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Du bist nicht faul, du hast nur Angst vor Erfolg",
-  "created": 1797769143.0053697
- },
  "2026-12-20 21:00": {
   "category": "fakten",
   "topic": "-60 °C in Oimjakon: 5 krasse Fakten über das kälteste dauerhaft bewohnte Dorf der Welt",
@@ -2855,5 +2087,673 @@
   ],
   "title": "Kaugummi unterm Tisch und illegales Casino",
   "created": 1797855279.7744765
+ },
+ "2026-12-21 21:00": {
+  "category": "tiere",
+  "topic": "Die genialsten Überlebenskniffe im Tierreich bei extremer Gefahr: Warum der Zitteraal mit Hochspannung angreift und wie er sich selbst schützt",
+  "trend": null,
+  "script": {
+   "title": "Warum der Zitteraal mit Hochspannung angreift",
+   "description": "Wie schockt der Zitteraal seine Beute ohne sich selbst zu grillen?\nEr schießt Ströme von achthundert Volt direkt durch das Wasser.\nWürdest du das überleben oder sofort umkippen?",
+   "hashtags": [
+    "#shorts",
+    "#tierfakten",
+    "#wissen",
+    "#biologie",
+    "#fyp",
+    "#viral",
+    "#tiere"
+   ],
+   "tags": [
+    "Zitteraal",
+    "tierfakten",
+    "hochspannung",
+    "tierwelt",
+    "fische",
+    "überleben",
+    "natur",
+    "wissenschaft",
+    "strom"
+   ],
+   "thumbnail": {
+    "place": "underwater",
+    "time": "night",
+    "actor": "aal",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "lightning"
+    ],
+    "weather": "",
+    "image": "An electric eel underwater glowing with electric sparks, wide open mouth, close-up, dramatic lighting, high contrast, empty space in upper third for text",
+    "text": "ACHTHUNDERT VOLT IM WASSER"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "w",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Warum der Zitteraal mit achthundert Volt angreift.",
+     "image": "An electric eel swimming in dark murky water with bright electric arcs around its body.",
+     "who": [],
+     "place": "underwater",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "achthundert Volt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "800 VOLT"
+     },
+     "see": "Ein Zitteraal entlädt im trüben Wasser einen hellen Blitz mit achthundert Volt.",
+     "time": "night",
+     "props": [
+      "lightning"
+     ],
+     "actors": [
+      {
+       "id": "aal",
+       "action": "talk",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das reicht locker, um ein großes Pferd komplett umzuhauen.",
+     "image": "An electric eel releasing a massive bolt of electricity in the dark river.",
+     "who": [],
+     "place": "river",
+     "camera": "pan_left",
+     "sfx": "boom",
+     "highlight": [
+      "großes Pferd"
+     ],
+     "overlay": null,
+     "see": "Ein großes Pferd steht am Flussufer und zuckt beim Stromschlag zurück.",
+     "time": "day",
+     "props": [
+      "rock"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "river",
+       "trees"
+      ]
+     },
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Doch wie schafft es der Fisch, sich selbst nicht zu braten?",
+     "image": "An electric eel looking around calmly while small sparks dance near its head.",
+     "who": [],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "selbst nicht zu braten"
+     ],
+     "overlay": {
+      "type": "question",
+      "text": "WARUM?"
+     },
+     "see": "Der Zitteraal schwimmt im Wasser und wirkt verwirrt.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "aal",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sein ganzer Körper funktioniert wie eine lebende Batterie.",
+     "image": "An electric eel showing glowing sections along its long snake-like body.",
+     "who": [],
+     "place": "underwater",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "lebende Batterie"
+     ],
+     "overlay": null,
+     "see": "Der Körper des Zitteraals leuchtet innerlich wie eine Batterie auf.",
+     "time": "night",
+     "props": [
+      "akku"
+     ],
+     "actors": [
+      {
+       "id": "aal",
+       "action": "talk",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fast achtzig Prozent seiner Masse bestehen aus Elektrozyten.",
+     "image": "A close-up diagram style view of the eel's muscular body showing stacked cells.",
+     "who": [],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "achtzig Prozent"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "80 % MASSE"
+     },
+     "see": "Millionen winzige Zellen im Gewebe des Fisches leuchten auf.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das sind Millionen winziger Zellen, die wie Batterien geschaltet sind.",
+     "image": "Thousands of tiny glowing cells stacked together inside the eel's body.",
+     "who": [],
+     "place": "underwater",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Millionen winziger Zellen"
+     ],
+     "overlay": null,
+     "see": "Zellen reihen sich wie kleine Batterien aneinander.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Bei Gefahr feuern sie blitzartig und gleichzeitig ab.",
+     "image": "An electric eel flashing brightly as a massive wave of energy surges forward.",
+     "who": [],
+     "place": "underwater",
+     "camera": "shake",
+     "sfx": "zap",
+     "highlight": [
+      "gleichzeitig ab"
+     ],
+     "overlay": null,
+     "see": "Der Zitteraal feuert gleichzeitig Blitze nach allen Seiten ab.",
+     "time": "night",
+     "props": [
+      "lightning"
+     ],
+     "actors": [
+      {
+       "id": "aal",
+       "action": "jump",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber warum fließt der Strom dann nicht einfach durch ihn zurück?",
+     "image": "An electric eel swimming forward while electric currents curve around its skin.",
+     "who": [],
+     "place": "underwater",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "nicht einfach durch ihn"
+     ],
+     "overlay": null,
+     "see": "Der Zitteraal schwimmt nachdenklich durch das dunkle Wasser.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "aal",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Hier kommt sein genialster Trick ins Spiel.",
+     "image": "An electric eel twisting its body with a protective layer of thick slime visible.",
+     "who": [],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "genialster Trick"
+     ],
+     "overlay": null,
+     "see": "Ein heller Lichtpunkt markiert den Kopf des Zitteraals.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "aal",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Seine lebenswichtigen Organe liegen ganz vorne im Kopf.",
+     "image": "An electric eel pointing its head forward away from the main electric organ in the tail.",
+     "who": [],
+     "place": "underwater",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "ganz vorne im Kopf"
+     ],
+     "overlay": null,
+     "see": "Das Herz und Gehirn vorne im Kopf des Fisches werden groß gezeigt.",
+     "time": "night",
+     "props": [
+      "herz"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Herz und Gehirn sind durch eine dicke Fettschicht isoliert.",
+     "image": "A glowing highlight around the eel's head showing a protective layer.",
+     "who": [],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "durch eine dicke Fettschicht"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "SCHUTZSCHICHT"
+     },
+     "see": "Eine dicke Fettschicht schützt die lebenswichtigen Organe.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zusätzlich feuert der Strom meist nach außen ins Wasser.",
+     "image": "Electric sparks shooting outward from the middle of the eel's body into the river.",
+     "who": [],
+     "place": "underwater",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "nach außen ins Wasser"
+     ],
+     "overlay": null,
+     "see": "Der Strom schießt vom Aal nach außen in das umgebende Wasser.",
+     "time": "night",
+     "props": [
+      "lightning"
+     ],
+     "actors": [
+      {
+       "id": "aal",
+       "action": "jump",
+       "emotion": "shocked",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wasser leitet Elektrizität nämlich viel besser als Fischgewebe.",
+     "image": "Electric current spreading through the surrounding water instead of the body.",
+     "who": [],
+     "place": "river",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "besser als Fischgewebe"
+     ],
+     "overlay": null,
+     "see": "Wasser leitet Elektrizität deutlich besser als das Gewebe des Fisches.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "wide",
+     "mood": "calm",
+     "backdrop": {
+      "sky": "night",
+      "ground": "water",
+      "elements": [
+       "river"
+      ]
+     },
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Strom sucht sich immer den Weg des geringsten Widerstands.",
+     "image": "Electric arcs bending away from the eel and towards a small fish nearby.",
+     "who": [],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "geringsten Widerstands"
+     ],
+     "overlay": null,
+     "see": "Elektrische Funken bahnen sich den Weg des geringsten Widerstands im Wasser.",
+     "time": "night",
+     "props": [
+      "lightning"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Trifft er auf Beute, springt die Ladung sofort über.",
+     "image": "A small fish getting caught in a bright flash of electricity from the eel.",
+     "who": [],
+     "place": "underwater",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "springt die Ladung sofort über"
+     ],
+     "overlay": null,
+     "see": "Ein kleiner Fisch als Beute trifft auf die elektrische Ladung.",
+     "time": "night",
+     "props": [
+      "lightning"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Beute ist sofort gelähmt und kann nicht mehr fliehen.",
+     "image": "The small fish floating motionlessly in the water as the eel swims closer.",
+     "who": [],
+     "place": "underwater",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "sofort gelähmt"
+     ],
+     "overlay": null,
+     "see": "Die Beute sinkt gelähmt zu Boden und kann nicht mehr fliehen.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Selbst Haie greifen den Zitteraal deshalb fast niemals an.",
+     "image": "A shark swimming past an electric eel and turning away quickly.",
+     "who": [],
+     "place": "underwater",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "fast niemals an"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "TABU",
+      "color": "red"
+     },
+     "see": "Ein großer Hai schwimmt vorbei, macht aber einen großen Bogen um den Zitteraal.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "aal",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein Biss würde für jeden Angreifer extrem schmerzhaft enden.",
+     "image": "An electric eel glowing brightly while a predator backs off in fear.",
+     "who": [],
+     "place": "underwater",
+     "camera": "shake",
+     "sfx": "zap",
+     "highlight": [
+      "extrem schmerzhaft"
+     ],
+     "overlay": null,
+     "see": "Ein Hai zuckt nach einem versuchten Biss schmerzhaft zusammen.",
+     "time": "night",
+     "props": [
+      "lightning"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "So baut sich der Zitteraal seine eigene Hochspannungszone.",
+     "image": "An electric eel swimming peacefully surrounded by a faint field of electric energy.",
+     "who": [],
+     "place": "underwater",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "eigene Hochspannungszone"
+     ],
+     "overlay": null,
+     "see": "Der Zitteraal schwimmt selbstbewusst in seiner eigenen elektrischen Zone.",
+     "time": "night",
+     "props": [
+      "lightning"
+     ],
+     "actors": [
+      {
+       "id": "aal",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Zitteraal schießt achthundert Volt durch das trübe Wasser.",
+     "image": "An electric eel swimming away into the dark depths of the river.",
+     "who": [],
+     "place": "underwater",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "achthundert Volt"
+     ],
+     "overlay": null,
+     "see": "Der Zitteraal feuert einen gewaltigen Stromstoß durch das trübe Wasser.",
+     "time": "night",
+     "props": [
+      "lightning"
+     ],
+     "actors": [
+      {
+       "id": "aal",
+       "action": "jump",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "zitteraal"
+  ],
+  "title": "Warum der Zitteraal mit Hochspannung angreift",
+  "created": 1797873409.8451197
  }
 }

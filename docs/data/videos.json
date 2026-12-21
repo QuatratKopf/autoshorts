@@ -15210,5 +15210,55 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7721728993837288743?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 367,
+  "category": "comedy",
+  "topic": "Kleine Missgeschicke im Alltag, die völlig aus dem Ruder laufen: Ich wollte nur einen Kaugummi unter den Tisch kleben und besitze jetzt ein illegales Casino im Klassenraum",
+  "status": "rendered",
+  "created": 1797872766.6172178,
+  "title": "Kaugummi unterm Tisch und illegales Casino",
+  "description": "Was machst du, wenn ein harmloser Streich komplett aus dem Ruder läuft?\nEin kleiner Kaugummi wird zum Startschuss für das verrückteste Geschäft der Schule.\nWem würdest du als Erstes dein neues Casino zeigen?",
+  "hashtags": [
+   "#shorts",
+   "#comedy",
+   "#schule",
+   "#gaming",
+   "#storytime",
+   "#foryou",
+   "#viral",
+   "#humor"
+  ],
+  "tags": [
+   "kaugummi",
+   "casino",
+   "schule",
+   "eskalation",
+   "comedy",
+   "storytime",
+   "alltag",
+   "streich",
+   "gaming",
+   "schüler",
+   "lehrer",
+   "gewinn",
+   "geheim"
+  ],
+  "thumb_text": "ILLEGALE CASINO-ESKALATION",
+  "missing": [
+   "poker"
+  ],
+  "cover_ms": 76469,
+  "yt_duration": 68.6,
+  "duration": 76.4,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch poker. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]
