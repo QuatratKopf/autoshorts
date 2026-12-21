@@ -1,0 +1,378 @@
+{
+ "title": "Was wiegt eine Schlange in Erdkugel-Größe?",
+ "scenes": [
+  {
+   "text": "Eine Schlange in Erdkugel-Größe sprengt jede Vorstellung.",
+   "see": "Eine riesige Schlange in Erdkugel-Größe im Weltall.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "scale"
+    }
+   ],
+   "shot": "event",
+   "mood": "calm",
+   "crowd": "walk",
+   "overlay": {
+    "type": "card",
+    "text": "ERDKUGEL"
+   }
+  },
+  {
+   "text": "Am Ende erfährst du das exakte Gewicht mit echter Physik.",
+   "see": "Du stehst im Labor und schaust auf eine Waage.",
+   "place": "lab",
+   "time": "day",
+   "props": [
+    {
+     "type": "scale"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm"
+  },
+  {
+   "text": "Rechnen wir das Schritt für Schritt mit echter Physik und Biologie durch.",
+   "see": "Du stehst vor einer Tafel und rechnest.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "kreidetafel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Die Erde hat einen Durchmesser von rund zwölftausendachthundert Kilometern im Schnitt.",
+   "see": "Die Erde im Weltall mit einer Messlinie.",
+   "place": "space",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "DURCHMESSER",
+    "value": 12800,
+    "unit": "KM"
+   }
+  },
+  {
+   "text": "Wenn eine Schlange diesen Planeten komplett ausfüllt, steigt das Volumen rasant an.",
+   "see": "Eine gigantische Schlange füllt den Planeten aus.",
+   "place": "space",
+   "time": "day",
+   "props": [
+    {
+     "type": "earth"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Eine echte Schlange besteht zu großen Teilen aus Wasser und organischem Gewebe.",
+   "see": "Ein Wassertropfen und organisches Gewebe im Labor.",
+   "place": "lab",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "",
+     "pos": "center",
+     "speaks": true
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Ihre Dichte liegt damit sehr nah bei der Dichte von flüssigem Wasser.",
+   "see": "Flüssiges Wasser in einem großen Glas.",
+   "place": "lab",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "",
+     "pos": "center",
+     "speaks": true
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Das Erdvolumen beträgt unfassbare eine Billion Kubikkilometer.",
+   "see": "Die Erde als riesige Kugel im Weltraum.",
+   "place": "street",
+   "time": "day",
+   "mood": "calm",
+   "crowd": "walk",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 1,
+    "unit": "BIO."
+   }
+  },
+  {
+   "text": "Multiplizieren wir das mit der Wasserdichte, erhalten wir die erste gigantische Zahl.",
+   "see": "Du tippst eine gigantische Rechnung in den Rechner.",
+   "place": "lab",
+   "time": "day",
+   "props": [
+    {
+     "type": "rechner"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Die Schlange würde exakt eine Billiarde Tonnen auf die Waage bringen.",
+   "see": "Eine gigantische Waage im Weltall.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "scale"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "point",
+     "emotion": "worried",
+     "pos": "left",
+     "speaks": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Das ist etwa ein Sechstel der gesamten Masse unserer echten Erde.",
+   "see": "Die echte Erde neben einem Bruchteil im All.",
+   "place": "space",
+   "time": "day",
+   "props": [
+    {
+     "type": "earth"
+    }
+   ],
+   "shot": "event",
+   "mood": "calm"
+  },
+  {
+   "text": "Bei dieser enormen Masse würde die Schwerkraft sofort einsetzen.",
+   "see": "Die Schwerkraft zieht an der riesigen Masse.",
+   "place": "street",
+   "time": "day",
+   "weather": "storm",
+   "props": [
+    {
+     "type": "scale",
+     "pos": 800
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "pos": "left",
+     "speaks": false
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Das Tier würde unter dem eigenen Gewicht sofort zu einer Kugel kollabieren.",
+   "see": "Der schlangenförmige Planet kollabiert zu einer Kugel.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "scale"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "stamp",
+    "text": "KOLLAPS",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Kein Muskel der Welt könnte dieses gigantische Knochengerüst jemals bewegen.",
+   "see": "Ein riesiges Skelett bricht unter enormer Last zusammen.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "knochen"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "worried",
+     "pos": "left",
+     "emote": "?"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Im inneren Kern würde der Druck so extrem steigen, dass Wasser zu exotischem Eis wird.",
+   "see": "Schnitt durch das Innere mit extremem Druck und Eis.",
+   "place": "street",
+   "backdrop": {
+    "ground": "snow",
+    "elements": [
+     "glacier",
+     "mountains"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "eisblock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "worried",
+     "pos": "left",
+     "emote": "?"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "EXOTISCHES EIS"
+   }
+  },
+  {
+   "text": "Selbst die stärkste Giftschlange wäre plötzlich nur noch ein lebloser Asteroid.",
+   "see": "Ein lebloser Asteroid treibt durch das All.",
+   "place": "space",
+   "time": "night",
+   "props": [
+    {
+     "type": "rock"
+    },
+    {
+     "type": "meteor"
+    }
+   ],
+   "shot": "event",
+   "mood": "sad"
+  },
+  {
+   "text": "Sie würde auf ewig einsam ihre Bahnen um unsere echte Sonne ziehen.",
+   "see": "Der Asteroid zieht einsam seine Bahnen um die Sonne.",
+   "place": "space",
+   "time": "day",
+   "props": [
+    {
+     "type": "sun"
+    }
+   ],
+   "shot": "event",
+   "mood": "sad"
+  },
+  {
+   "text": "Ein wahrhaft schuppiges Schicksal für den größten Reptilien-Brocken aller Zeiten.",
+   "see": "Der riesige Reptilien-Brocken treibt im Weltall.",
+   "place": "street",
+   "time": "day",
+   "shot": "event",
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Oder wie viele Mäuse bräuchte sie eigentlich für ein einziges Frühstück?",
+   "see": "Du stehst im Labor und kratzt dich verwirrt am Kopf.",
+   "place": "lab",
+   "time": "day",
+   "props": [
+    {
+     "type": "maus"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "happy",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}

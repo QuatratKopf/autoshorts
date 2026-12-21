@@ -15159,5 +15159,55 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7721482332800126247?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 366,
+  "category": "whatif",
+  "topic": "Was wäre, wenn du eine Schlange in Erdkugel-Größe wiegen würdest?",
+  "status": "published",
+  "created": 1797854697.9837708,
+  "title": "Was wiegt eine Schlange in Erdkugel-Größe?",
+  "description": "Was passiert, wenn eine Schlange so groß wie die Erde ist?\nBerechne das unfassbare Gewicht nach echten physikalischen Gesetzen.\nSchlange oder doch lieber der blaue Planet?",
+  "hashtags": [
+   "#shorts",
+   "#whatif",
+   "#wissenschaft",
+   "#tierfakten",
+   "#erde",
+   "#physik",
+   "#foryou"
+  ],
+  "tags": [
+   "schlange",
+   "erdkugel",
+   "gewicht",
+   "physik",
+   "biologie",
+   "was wäre wenn",
+   "gigantisch",
+   "masse"
+  ],
+  "thumb_text": "SCHLANGE SO GROSS WIE DIE ERDE",
+  "missing": null,
+  "cover_ms": 77299,
+  "yt_duration": 62.4,
+  "duration": 77.2,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b29178899bec0e39b7049b3",
+  "yt_status": "public",
+  "yt_id": "X8XA_ljv__4",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b29178899bec0e39b7049b3",
+  "error": null,
+  "yt_thumb_at": 1797855301.7157907,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]
