@@ -1,7 +1,7 @@
 {
- "updated": 1797868250.259095,
+ "updated": 1797870061.7688248,
  "enough": true,
- "counted": 106,
+ "counted": 107,
  "total": 108,
  "needed": 6,
  "categories": [
@@ -17,11 +17,11 @@
   {
    "slug": "fakten",
    "name": "💡 Fakten",
-   "n": 14,
-   "avg_views": 1779,
-   "avg_likes": 48.7,
-   "like_rate": 2.74,
-   "avg_score": 2540
+   "n": 15,
+   "avg_views": 1777,
+   "avg_likes": 48.1,
+   "like_rate": 2.71,
+   "avg_score": 2527
   },
   {
    "slug": "liebe",
@@ -108,14 +108,14 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 7,
-   "avg_views": 1021,
+   "avg_views": 1023,
    "avg_likes": 20.1,
    "like_rate": 1.97,
-   "avg_score": 1327
+   "avg_score": 1329
   }
  ],
  "weights": {
-  "fakten": 1.16,
+  "fakten": 1.15,
   "grusel": 0.88,
   "mysterien": 1.12,
   "tiere": 0.87,
@@ -127,8 +127,8 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1553 Aufrufe, 5.02 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1021 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2217 zu 1677 Punkte).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1023 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2219 zu 1677 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut."
  ],
  "words_good": [
