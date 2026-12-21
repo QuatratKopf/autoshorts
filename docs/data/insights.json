@@ -1,5 +1,5 @@
 {
- "updated": 1797862782.255282,
+ "updated": 1797864591.854079,
  "enough": true,
  "counted": 106,
  "total": 108,
@@ -9,7 +9,7 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 12,
-   "avg_views": 1552,
+   "avg_views": 1553,
    "avg_likes": 77.9,
    "like_rate": 5.02,
    "avg_score": 2765
@@ -111,7 +111,7 @@
    "avg_views": 1021,
    "avg_likes": 20.1,
    "like_rate": 1.97,
-   "avg_score": 1327
+   "avg_score": 1328
   }
  ],
  "weights": {
@@ -126,7 +126,7 @@
   "nachricht": 0.61
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1552 Aufrufe, 5.02 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1553 Aufrufe, 5.02 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1021 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2217 zu 1677 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut."
@@ -141,8 +141,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "schickt",
   "spiegel",
   "remix",
@@ -184,11 +184,11 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1860,
+   "views": 1861,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3765
+   "score": 3766
   },
   {
    "id": 46,
