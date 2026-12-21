@@ -1,5 +1,5 @@
 {
- "updated": 1797859193.1258645,
+ "updated": 1797860995.807928,
  "enough": true,
  "counted": 106,
  "total": 108,
@@ -91,9 +91,9 @@
    "name": "🐾 Tierwelt",
    "n": 11,
    "avg_views": 1350,
-   "avg_likes": 34.7,
-   "like_rate": 2.57,
-   "avg_score": 1893
+   "avg_likes": 34.8,
+   "like_rate": 2.58,
+   "avg_score": 1894
   },
   {
    "slug": "musik",
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 7,
-   "avg_views": 1019,
+   "avg_views": 1021,
    "avg_likes": 20.1,
-   "like_rate": 1.98,
-   "avg_score": 1325
+   "like_rate": 1.97,
+   "avg_score": 1327
   }
  ],
  "weights": {
@@ -127,7 +127,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1552 Aufrufe, 5.02 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1019 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1021 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2217 zu 1674 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut."
  ],
