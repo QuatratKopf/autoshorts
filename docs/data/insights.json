@@ -1,5 +1,5 @@
 {
- "updated": 1797906177.0571864,
+ "updated": 1797907967.6135175,
  "enough": true,
  "counted": 107,
  "total": 108,
@@ -9,7 +9,7 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 12,
-   "avg_views": 1553,
+   "avg_views": 1554,
    "avg_likes": 77.9,
    "like_rate": 5.02,
    "avg_score": 2766
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 7,
-   "avg_views": 1028,
+   "avg_views": 1027,
    "avg_likes": 20.1,
    "like_rate": 1.96,
-   "avg_score": 1334
+   "avg_score": 1333
   }
  ],
  "weights": {
@@ -126,8 +126,8 @@
   "nachricht": 0.61
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1553 Aufrufe, 5.02 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1028 Aufrufe) – kommt seltener dran.",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1554 Aufrufe, 5.02 % Likes).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1027 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2220 zu 1678 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut."
  ],
@@ -141,8 +141,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "schickt",
   "spiegel",
   "remix",
@@ -194,11 +194,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2658,
+   "views": 2659,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3558
+   "score": 3559
   }
  ],
  "flop": [
