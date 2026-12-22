@@ -1,5 +1,5 @@
 {
- "updated": 1797953097.5172422,
+ "updated": 1797954820.6083417,
  "enough": true,
  "counted": 108,
  "total": 108,
@@ -57,7 +57,7 @@
    "avg_views": 1577,
    "avg_likes": 39.0,
    "like_rate": 2.48,
-   "avg_score": 2175
+   "avg_score": 2176
   },
   {
    "slug": "vergleich",
@@ -91,9 +91,9 @@
    "name": "🐾 Tierwelt",
    "n": 11,
    "avg_views": 1351,
-   "avg_likes": 34.9,
+   "avg_likes": 34.8,
    "like_rate": 2.58,
-   "avg_score": 1897
+   "avg_score": 1895
   },
   {
    "slug": "musik",
