@@ -15155,8 +15155,8 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b28373779e7ed5557645308",
   "error": null,
-  "yt_thumb_at": 1797870058.252974,
-  "yt_thumb_tries": 2,
+  "yt_thumb_at": 1797942194.6815884,
+  "yt_thumb_tries": 3,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7721482332800126247?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
@@ -15305,5 +15305,49 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch zitteraal. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 369,
+  "category": "mysterien",
+  "topic": "Das ungelöste Rätsel von JonBenét Ramsey: Was in jener Weihnachtsnacht wirklich geschah",
+  "status": "rendered",
+  "created": 1797941386.557634,
+  "trend": {
+   "title": "Killing of JonBenét Ramsey",
+   "source": "Wikipedia"
+  },
+  "title": "Das ungelöste Rätsel von JonBenét Ramsey",
+  "description": "Was geschah in jener Weihnachtsnacht?\nDie sechsjährige JonBenét Ramsey wurde tot im Keller gefunden.\nWer hat diesen Mord begangen?",
+  "hashtags": [
+   "#shorts",
+   "#truecrime",
+   "#mystery",
+   "#jonbenetramsey",
+   "#unsolved",
+   "#foryou"
+  ],
+  "tags": [
+   "JonBenét Ramsey",
+   "mysterium",
+   "true crime deutsch",
+   "ungelöster fall",
+   "boulder colorado"
+  ],
+  "thumb_text": "WAS GESCHAH IN DER NACHT?",
+  "missing": [
+   "dna-spur"
+  ],
+  "cover_ms": 82827,
+  "yt_duration": 65.8,
+  "duration": 82.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch dna-spur. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]

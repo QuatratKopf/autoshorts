@@ -1,615 +1,4 @@
 {
- "2026-12-21 13:00": {
-  "category": "whatif",
-  "topic": "Was wäre, wenn du eine Schlange in Erdkugel-Größe wiegen würdest?",
-  "trend": null,
-  "script": {
-   "title": "Was wiegt eine Schlange in Erdkugel-Größe?",
-   "description": "Was passiert, wenn eine Schlange so groß wie die Erde ist?\nBerechne das unfassbare Gewicht nach echten physikalischen Gesetzen.\nSchlange oder doch lieber der blaue Planet?",
-   "hashtags": [
-    "#shorts",
-    "#whatif",
-    "#wissenschaft",
-    "#tierfakten",
-    "#erde",
-    "#physik",
-    "#foryou"
-   ],
-   "tags": [
-    "schlange",
-    "erdkugel",
-    "gewicht",
-    "physik",
-    "biologie",
-    "was wäre wenn",
-    "gigantisch",
-    "masse"
-   ],
-   "thumbnail": {
-    "place": "space",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "earth",
-     "snake"
-    ],
-    "weather": "",
-    "image": "Giant snake coiled around planet Earth, close-up, dramatic lighting, empty space in upper third",
-    "text": "SCHLANGE SO GROSS WIE DIE ERDE"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "short",
-     "hair_color": "braun",
-     "gender": "m",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Eine Schlange in Erdkugel-Größe sprengt jede Vorstellung.",
-     "image": "Giant snake coiled around planet Earth in space",
-     "who": [
-      "du"
-     ],
-     "place": "space",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Python",
-      "Erdkugel-Größe"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ERDKUGEL"
-     },
-     "see": "Eine riesige Schlange in Erdkugel-Größe im Weltall.",
-     "time": "day",
-     "props": [
-      "earth",
-      "snake"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "deep space with stars and planet earth",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am Ende erfährst du das exakte Gewicht mit echter Physik.",
-     "image": "Giant scale floating in space next to planet Earth",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "gewaltiges Reptil",
-      "Waage"
-     ],
-     "overlay": null,
-     "see": "Du stehst im Labor und schaust auf eine Waage.",
-     "time": "day",
-     "props": [
-      "scale"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Rechnen wir das Schritt für Schritt mit echter Physik und Biologie durch.",
-     "image": "Scientist character calculating formulas floating in space",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Physik",
-      "Biologie"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "BERECHNUNG"
-     },
-     "see": "Du stehst vor einer Tafel und rechnest.",
-     "time": "day",
-     "props": [
-      "kreidetafel"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Erde hat einen Durchmesser von rund zwölftausendachthundert Kilometern im Schnitt.",
-     "image": "Planet Earth showing its diameter line",
-     "who": [],
-     "place": "space",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "zwölftausendachthundert",
-      "Kilometern"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "DURCHMESSER",
-      "value": 12800,
-      "unit": "KM"
-     },
-     "see": "Die Erde im Weltall mit einer Messlinie.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "deep space with stars and planet earth",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wenn eine Schlange diesen Planeten komplett ausfüllt, steigt das Volumen rasant an.",
-     "image": "Massive snake body filling the interior of a transparent Earth model",
-     "who": [],
-     "place": "space",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Volumen",
-      "rasant an"
-     ],
-     "overlay": null,
-     "see": "Eine gigantische Schlange füllt den Planeten aus.",
-     "time": "day",
-     "props": [
-      "earth"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "deep space with stars and planet earth",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Eine echte Schlange besteht zu großen Teilen aus Wasser und organischem Gewebe.",
-     "image": "Cell structure and water molecules floating around a snake silhouette",
-     "who": [],
-     "place": "lab",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Wasser",
-      "Gewebe"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "70 PROZENT WASSER"
-     },
-     "see": "Ein Wassertropfen und organisches Gewebe im Labor.",
-     "time": "day",
-     "props": [
-      "mikroskop"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ihre Dichte liegt damit sehr nah bei der Dichte von flüssigem Wasser.",
-     "image": "Water droplet merging with a snake skin texture",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Dichte",
-      "flüssigem Wasser"
-     ],
-     "overlay": null,
-     "see": "Flüssiges Wasser in einem großen Glas.",
-     "time": "day",
-     "props": [
-      "glass"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das Erdvolumen beträgt unfassbare eine Billion Kubikkilometer.",
-     "image": "Earth glowing in deep space with grid lines",
-     "who": [],
-     "place": "space",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "eine Billion",
-      "Kubikkilometer"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "VOLUMEN",
-      "value": 1.0,
-      "unit": "BILLION KM³"
-     },
-     "see": "Die Erde als riesige Kugel im Weltraum.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "deep space with stars and planet earth",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Multiplizieren wir das mit der Wasserdichte, erhalten wir die erste gigantische Zahl.",
-     "image": "Calculator glowing in space showing massive numbers",
-     "who": [],
-     "place": "lab",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "gigantische Zahl"
-     ],
-     "overlay": null,
-     "see": "Du tippst eine gigantische Rechnung in den Rechner.",
-     "time": "day",
-     "props": [
-      "rechner"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Schlange würde exakt eine Billiarde Tonnen auf die Waage bringen.",
-     "image": "Giant cosmic scale tilting heavily under extreme weight",
-     "who": [],
-     "place": "space",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "eine Billiarde Tonnen"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "GEWICHT",
-      "value": 1.0,
-      "unit": "BILLIARDE TONNEN"
-     },
-     "see": "Eine gigantische Waage im Weltall.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "deep space with stars and planet earth",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das ist etwa ein Sechstel der gesamten Masse unserer echten Erde.",
-     "image": "Pie chart in space comparing Earth mass and snake mass",
-     "who": [],
-     "place": "space",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "ein Sechstel",
-      "Masse"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "1 / 6 ERDMASSE"
-     },
-     "see": "Die echte Erde neben einem Bruchteil im All.",
-     "time": "day",
-     "props": [
-      "earth"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "deep space with stars and planet earth",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bei dieser enormen Masse würde die Schwerkraft sofort einsetzen.",
-     "image": "Snake body bending under its own massive gravitational pull",
-     "who": [],
-     "place": "space",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Schwerkraft",
-      "einsetzen"
-     ],
-     "overlay": null,
-     "see": "Die Schwerkraft zieht an der riesigen Masse.",
-     "time": "day",
-     "weather": "storm",
-     "props": [
-      "earth"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "deep space with stars and planet earth",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das Tier würde unter dem eigenen Gewicht sofort zu einer Kugel kollabieren.",
-     "image": "Giant snake crushing itself into a perfect sphere shape",
-     "who": [],
-     "place": "space",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "kollabieren",
-      "Kugel"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "KOLLAPS",
-      "color": "red"
-     },
-     "see": "Der schlangenförmige Planet kollabiert zu einer Kugel.",
-     "time": "day",
-     "props": [
-      "earth"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "deep space with stars and planet earth",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Kein Muskel der Welt könnte dieses gigantische Knochengerüst jemals bewegen.",
-     "image": "Massive immobile snake skeletal structure floating dead in space",
-     "who": [],
-     "place": "space",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Kein Muskel",
-      "bewegen"
-     ],
-     "overlay": null,
-     "see": "Ein riesiges Skelett bricht unter enormer Last zusammen.",
-     "time": "day",
-     "props": [
-      "knochen"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "deep space with stars and planet earth",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Im inneren Kern würde der Druck so extrem steigen, dass Wasser zu exotischem Eis wird.",
-     "image": "Deep core of the giant snake glowing with high pressure ice crystals",
-     "who": [],
-     "place": "space",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Druck",
-      "Eis zehn"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "EXOTISCHES EIS"
-     },
-     "see": "Schnitt durch das Innere mit extremem Druck und Eis.",
-     "time": "day",
-     "props": [
-      "eisblock"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "deep space with stars and planet earth",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Selbst die stärkste Giftschlange wäre plötzlich nur noch ein lebloser Asteroid.",
-     "image": "Dead giant snake drifting slowly away like a dark space rock",
-     "who": [],
-     "place": "space",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "lebloser Asteroid"
-     ],
-     "overlay": null,
-     "see": "Ein lebloser Asteroid treibt durch das All.",
-     "time": "night",
-     "props": [
-      "rock"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "deep space with stars and planet earth",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie würde auf ewig einsam ihre Bahnen um unsere echte Sonne ziehen.",
-     "image": "Snake asteroid orbiting the bright sun in the distance",
-     "who": [],
-     "place": "space",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Sonne",
-      "Bahnen"
-     ],
-     "overlay": null,
-     "see": "Der Asteroid zieht einsam seine Bahnen um die Sonne.",
-     "time": "day",
-     "props": [
-      "sun"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "deep space with stars and planet earth",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein wahrhaft schuppiges Schicksal für den größten Reptilien-Brocken aller Zeiten.",
-     "image": "Close up of giant snake scales reflecting distant starlight",
-     "who": [],
-     "place": "space",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "schuppiges Schicksal",
-      "Brocken"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "REKORD",
-      "color": "purple"
-     },
-     "see": "Der riesige Reptilien-Brocken treibt im Weltall.",
-     "time": "day",
-     "props": [
-      "earth"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "deep space with stars and planet earth",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Oder wie viele Mäuse bräuchte sie eigentlich für ein einziges Frühstück?",
-     "image": "Du floating in space looking confused at the giant snake",
-     "who": [
-      "du"
-     ],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Mäuse",
-      "Frühstück"
-     ],
-     "overlay": null,
-     "see": "Du stehst im Labor und kratzt dich verwirrt am Kopf.",
-     "time": "day",
-     "props": [
-      "maus"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Was wiegt eine Schlange in Erdkugel-Größe?",
-  "created": 1797797792.11909
- },
  "2026-12-21 18:00": {
   "category": "comedy",
   "topic": "Kleine Missgeschicke im Alltag, die völlig aus dem Ruder laufen: Ich wollte nur einen Kaugummi unter den Tisch kleben und besitze jetzt ein illegales Casino im Klassenraum",
@@ -2654,5 +2043,801 @@
   ],
   "title": "Das ungelöste Rätsel von JonBenét Ramsey",
   "created": 1797884395.4037828
+ },
+ "2026-12-22 18:00": {
+  "category": "vergleich",
+  "topic": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient wirklich mehr?",
+  "trend": null,
+  "script": {
+   "title": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient mehr?",
+   "description": "Sneaker-Reseller oder Shisha-Bar-Besitzer?\nWir rechnen nach, wer am Monatsende wirklich reicher ist.\nZu wem würdest du gehen? Schreib es in die Kommentare.",
+   "hashtags": [
+    "#shorts",
+    "#fyp",
+    "#viral",
+    "#business",
+    "#geld",
+    "#vergleich",
+    "#deutschland"
+   ],
+   "tags": [
+    "sneaker reseller",
+    "shisha bar",
+    "wer verdient mehr",
+    "geld verdienen",
+    "business vergleich",
+    "einnahmen"
+   ],
+   "thumbnail": {
+    "place": "street",
+    "time": "day",
+    "actor": "leo",
+    "action": "talk",
+    "emotion": "happy",
+    "props": [
+     "schuh"
+    ],
+    "weather": "",
+    "image": "Close-up of a sneaker reseller holding a rare shoe next to a glowing shisha, dramatic lighting, shocked expression, empty space in upper third",
+    "text": "WER GEWINNT?"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "leo": {
+     "shirt": "rot",
+     "hat": "cap",
+     "hair": "short",
+     "hair_color": "schwarz",
+     "gender": "m",
+     "skin": "hell"
+    },
+    "sam": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "m",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient wirklich mehr?",
+     "image": "Leo holding a fresh sneaker box and Sam holding a shisha hose, standing side by side on a shopping street",
+     "who": [
+      "leo",
+      "sam"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Sneaker-Reseller",
+      "Shisha-Bar-Besitzer"
+     ],
+     "overlay": {
+      "type": "versus",
+      "left": "RESELLER",
+      "right": "SHISHA",
+      "kicker": "DUELL"
+     },
+     "see": "Leo und Sam stehen auf der Strasse im Duell gegeneinander.",
+     "time": "day",
+     "props": [
+      "schuh",
+      "shisha"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "A busy German shopping street with modern storefronts and bright daylight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am Ende hat nur einer von beiden echtes Geld auf dem Konto.",
+     "image": "Leo holding a rare shoe up to inspect it carefully in a bright room",
+     "who": [
+      "leo"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Runde eins",
+      "seltene Treter"
+     ],
+     "overlay": null,
+     "see": "Leo zaubert echtes Geld hervor.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "to": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Pro Paar nimmt er dreihundert Euro, rein angenommen als Beispiel.",
+     "image": "Leo pointing at a price tag attached to a brand new shoe box",
+     "who": [
+      "leo"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "dreihundert Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "300 EURO"
+     },
+     "see": "Ein einzelner Sneaker liegt als Beispiel auf dem Tisch.",
+     "time": "day",
+     "props": [
+      "schuh"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach Abzug von Steuern bleiben hundert Euro, aber wer zahlt den Versand?",
+     "image": "Leo counting a pile of cash on a table with a serious expression",
+     "who": [
+      "leo"
+     ],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "hundert Euro"
+     ],
+     "overlay": {
+      "type": "number",
+      "kicker": "GEWINN",
+      "value": "100 €",
+      "label": "PRO PAAR"
+     },
+     "see": "Leo rechnet am Tisch mit Geld und Kartons.",
+     "time": "day",
+     "props": [
+      "box",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "to": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Runde zwei, der Shisha-Bar-Besitzer Sam mit seiner Marotte.",
+     "image": "Sam wiping down a glass shisha bowl while wearing a gold watch",
+     "who": [
+      "sam"
+     ],
+     "place": "restaurant",
+     "camera": "pan_left",
+     "sfx": "ding",
+     "highlight": [
+      "Runde zwei",
+      "Marotte"
+     ],
+     "overlay": {
+      "type": "round",
+      "kicker": "RUNDE 2",
+      "text": "SHISHA"
+     },
+     "see": "Sam steht in seiner Shisha-Bar bereit.",
+     "time": "day",
+     "props": [
+      "shisha"
+     ],
+     "actors": [
+      {
+       "id": "sam",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "to": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jeder Kopf kostet zwanzig Euro, Tabak und Kohle kosten fünf.",
+     "image": "Sam packing tobacco into a clay bowl on a wooden counter",
+     "who": [
+      "sam"
+     ],
+     "place": "restaurant",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zwanzig Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "20 € PRO KOPF"
+     },
+     "see": "Shisha-Zubehör liegt auf dem Tresen.",
+     "time": "day",
+     "props": [
+      "shisha"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fünfzehn Euro bleiben hängen pro verkaufter Shisha im Monat.",
+     "image": "Sam showing a handful of cash bills with a confident grin",
+     "who": [
+      "sam"
+     ],
+     "place": "restaurant",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Fünfzehn Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "GEWINN PRO KOPF",
+      "value": 15,
+      "unit": "EURO"
+     },
+     "see": "Sam freut sich über den Gewinn an der Kasse.",
+     "time": "day",
+     "props": [
+      "kasse",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "sam",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "to": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zwischenstand nach den Fixkosten. Wer führt im direkten Vergleich?",
+     "image": "A split screen graphic showing two blank bars waiting to be filled",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Zwischenstand"
+     ],
+     "overlay": {
+      "type": "compare",
+      "left": "LEO",
+      "right": "SAM",
+      "value": "50 %",
+      "sub": "50 %"
+     },
+     "see": "Eine grosse Waage vergleicht beide Geschäfte.",
+     "time": "day",
+     "props": [
+      "scale"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Leo verkauft zehn seltene Schuhe pro Woche an seine Kunden.",
+     "image": "Leo handing over a shoe box to a happy customer on the street",
+     "who": [
+      "leo"
+     ],
+     "place": "supermarket",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "zehn seltene Schuhe"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "10 SCHUHE / WOCHE"
+     },
+     "see": "Leo verkauft Schuhe an Kunden im Laden.",
+     "time": "day",
+     "props": [
+      "schuh",
+      "box"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "to": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das macht vierzig Paar im Monat und viertausend Euro Gewinn.",
+     "image": "Leo standing proudly next to his stack of sneaker boxes and new car",
+     "who": [
+      "leo"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "viertausend Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "MONATSGEWINN",
+      "value": 4000,
+      "unit": "EURO"
+     },
+     "see": "Geldstapel wachsen bei Leo auf dem Tisch.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "to": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sam verkauft jeden Tag achtzig Köpfe in seiner vollen Lounge.",
+     "image": "Sam walking past many tables filled with guests smoking shishas",
+     "who": [
+      "sam"
+     ],
+     "place": "restaurant",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "achtzig Köpfe"
+     ],
+     "see": "Sam bedient viele Gäste in seiner vollen Lounge.",
+     "time": "day",
+     "props": [
+      "shisha"
+     ],
+     "actors": [
+      {
+       "id": "sam",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "to": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "cheer",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das sind zweitausendvierhundert Köpfe im Monat mit tollem Umsatz.",
+     "image": "Sam pointing at a cash register filled with lots of paper money",
+     "who": [
+      "sam"
+     ],
+     "place": "restaurant",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "zweitausendvierhundert"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "KÖPFE PRO MONAT",
+      "value": 2400,
+      "unit": "STÜCK"
+     },
+     "see": "Viele Shishas stehen auf den Tischen bereit.",
+     "time": "day",
+     "props": [
+      "shisha"
+     ],
+     "actors": [
+      {
+       "id": "sam",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Daraus werden sechsunddreißigtausend Euro Umsatz im Monat errechnet.",
+     "image": "Sam holding his gold watch and smiling under neon lights",
+     "who": [
+      "sam"
+     ],
+     "place": "germany",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "sechsunddreißigtausend"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "UMSATZ",
+      "value": 36000,
+      "unit": "EURO"
+     },
+     "see": "Umsatzzahlen steigen grafisch nach oben.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber jetzt kommt der Haken bei beiden Geschäftsmodellen.",
+     "image": "Leo and Sam both looking surprised with question marks above their heads",
+     "who": [
+      "leo",
+      "sam"
+     ],
+     "place": "street",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "der Haken"
+     ],
+     "overlay": {
+      "type": "question",
+      "text": "DER HAKEN?"
+     },
+     "see": "Beide stehen nachdenklich nebeneinander.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "left",
+       "to": "",
+       "speaks": true
+      },
+      {
+       "id": "sam",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "right",
+       "to": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "; ",
+     "place_desc": "A busy German shopping street with modern storefronts and bright daylight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Leo findet einfach keine neuen Sneaker mehr auf dem Markt.",
+     "image": "Leo searching through an empty cardboard box with a sad face",
+     "who": [
+      "leo"
+     ],
+     "place": "supermarket_empty",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "keine neuen Sneaker"
+     ],
+     "see": "Leo sucht verzweifelt nach neuen Sneakern in leeren Regalen.",
+     "time": "day",
+     "props": [
+      "shelf"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "look_around",
+       "emotion": "sad",
+       "emote": "?",
+       "pos": "center",
+       "to": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und Sams Miete und Strom verschlingen fast den ganzen Gewinn.",
+     "image": "Sam looking at a huge stack of bills with a stressed expression",
+     "who": [
+      "sam"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Miete und Strom"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "HOHE FIXKOSTEN"
+     },
+     "see": "Rechnungen stapeln sich bei Sam auf dem Tisch.",
+     "time": "day",
+     "props": [
+      "aktenstapel",
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "sam",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "to": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am Ende bleibt beiden fast exakt derselbe Betrag im Portemonnaie.",
+     "image": "Leo and Sam holding up identical wallets with small amounts of cash",
+     "who": [
+      "leo",
+      "sam"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "derselbe Betrag"
+     ],
+     "see": "Beide schauen in ihre fast leeren Portemonnaies.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "idle",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "left",
+       "to": "",
+       "speaks": true
+      },
+      {
+       "id": "sam",
+       "action": "idle",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "right",
+       "to": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "overlay": null,
+     "who_desc": "; ",
+     "place_desc": "A busy German shopping street with modern storefronts and bright daylight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wer gewinnt dieses harte Duell auf dem deutschen Markt?",
+     "image": "A big podium appearing between Leo and Sam with glowing lights",
+     "who": [],
+     "place": "germany",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "harte Duell"
+     ],
+     "overlay": {
+      "type": "score",
+      "left": "LEO",
+      "right": "SAM",
+      "value": "1:1",
+      "kicker": "FINALE"
+     },
+     "see": "Ein großes Duell-Zeichen schwebt über den beiden.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Unentschieden, denn Stress haben am Ende am Ende wirklich beide.",
+     "image": "Leo and Sam shaking hands while wiping sweat from their foreheads",
+     "who": [
+      "leo",
+      "sam"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Unentschieden"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GLEICHSTAND",
+      "color": "green"
+     },
+     "see": "Leo und Sam schütteln sich erschöpft die Hände.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "leo",
+       "action": "shake",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "",
+       "speaks": true
+      },
+      {
+       "id": "sam",
+       "action": "shake",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "to": "",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "A busy German shopping street with modern storefronts and bright daylight",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient mehr?",
+  "created": 1797942174.1312873
  }
 }
