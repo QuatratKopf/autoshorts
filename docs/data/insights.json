@@ -1,5 +1,5 @@
 {
- "updated": 1797904369.3391905,
+ "updated": 1797906177.0571864,
  "enough": true,
  "counted": 107,
  "total": 108,
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 7,
-   "avg_views": 1027,
+   "avg_views": 1028,
    "avg_likes": 20.1,
    "like_rate": 1.96,
-   "avg_score": 1333
+   "avg_score": 1334
   }
  ],
  "weights": {
@@ -127,7 +127,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1553 Aufrufe, 5.02 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1027 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1028 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2220 zu 1678 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut."
  ],
