@@ -1,831 +1,4 @@
 {
- "2026-12-21 18:00": {
-  "category": "comedy",
-  "topic": "Kleine Missgeschicke im Alltag, die völlig aus dem Ruder laufen: Ich wollte nur einen Kaugummi unter den Tisch kleben und besitze jetzt ein illegales Casino im Klassenraum",
-  "trend": null,
-  "script": {
-   "title": "Kaugummi unterm Tisch und illegales Casino",
-   "description": "Was machst du, wenn ein harmloser Streich komplett aus dem Ruder läuft?\nEin kleiner Kaugummi wird zum Startschuss für das verrückteste Geschäft der Schule.\nWem würdest du als Erstes dein neues Casino zeigen?",
-   "hashtags": [
-    "#shorts",
-    "#comedy",
-    "#schule",
-    "#gaming",
-    "#storytime",
-    "#foryou",
-    "#viral",
-    "#humor"
-   ],
-   "tags": [
-    "kaugummi",
-    "casino",
-    "schule",
-    "eskalation",
-    "comedy",
-    "storytime",
-    "alltag",
-    "streich",
-    "gaming",
-    "schüler",
-    "lehrer",
-    "gewinn",
-    "geheim"
-   ],
-   "thumbnail": {
-    "place": "classroom",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "table",
-     "money"
-    ],
-    "weather": "",
-    "image": "Close-up of a cartoon student with an exaggerated shocked expression next to a glowing illegal roulette table in a dark classroom, bold composition, empty space in the upper third",
-    "text": "ILLEGALE CASINO-ESKALATION"
-   },
-   "wishes": [
-    "poker",
-    "kreide",
-    "lautsprecher",
-    "geld"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "rot",
-     "hair": "curly",
-     "hair_color": "schwarz",
-     "gender": "w"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Ich wollte nur einen Kaugummi unter den Tisch kleben.",
-     "image": "Student sticking a chewing gum under a wooden desk in a classroom, looking around sneakily",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Kaugummi",
-      "unter den Holztisch"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DER ANFANG"
-     },
-     "see": "Ich klebe einen Kaugummi unter den Schultisch im Klassenzimmer.",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber der Kaugummi hatte plötzlich einen eigenen Willen und grinste mich an.",
-     "image": "Close-up of a chewing gum under the desk with a funny drawn face and big eyes grinning at the student",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "eigenen Willen",
-      "grinste"
-     ],
-     "overlay": null,
-     "see": "Der Kaugummi bekommt ein Gesicht und grinst mich an.",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "kaugummi",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Er flüsterte mir einen genialen Plan ein, doch wie wurde daraus ein Casino?",
-     "image": "Student listening closely with shocked expression to the bottom of the school desk",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "genialen Plan",
-      "Geschäft"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "PLAN #1",
-      "text": "Reich werden"
-     },
-     "see": "Der Kaugummi flüstert mir einen Plan ein.",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zehn Minuten später stand hier ein kompletter Pokertisch mitten im Klassenzimmer.",
-     "image": "A full poker table magically appearing right in the middle of the crowded classroom",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_out",
-     "sfx": "boom",
-     "highlight": [
-      "Pokertisch",
-      "Klassenzimmer"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "TISCHE",
-      "value": 1,
-      "unit": "STÜCK"
-     },
-     "see": "Ein kompletter Pokertisch steht mitten im Klassenzimmer.",
-     "time": "day",
-     "props": [
-      "table",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mein Banknachbar setzte sofort sein letztes Pausenbrot als Einsatz auf Rot.",
-     "image": "Classmate throwing a half-eaten sandwich onto the poker table as a high stakes bet",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Pausenbrot",
-      "Rot"
-     ],
-     "overlay": null,
-     "see": "Mein Banknachbar setzt sein Pausenbrot auf Rot.",
-     "time": "day",
-     "props": [
-      "table",
-      "brot"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das war natürlich völlig suboptimal für die nächste Mathestunde.",
-     "image": "Student looking nervously at the classroom door while holding playing cards",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "suboptimal",
-      "Mathestunde"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "RISIKO",
-      "color": "orange"
-     },
-     "see": "Das Klassenzimmer wirkt völlig ungeeignet für die Mathestunde.",
-     "time": "day",
-     "props": [
-      "table",
-      "kreidetafel"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Achtundvierzig Schüler drängten sich plötzlich um meinen kleinen Tisch.",
-     "image": "A massive crowd of cartoon students pushing and shoving around the small desk",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Achtundvierzig Schüler",
-      "drängten"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "SPIELER",
-      "value": 48,
-      "unit": "GÄSTE"
-     },
-     "see": "Achtundvierzig Schüler drängten sich um den kleinen Tisch.",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Kaugummi kassierte im Sekundentakt das Startgeld von allen ein.",
-     "image": "The chewing gum under the desk stretching out a small arm to grab dollar bills from students",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Kassierte",
-      "Startgeld"
-     ],
-     "overlay": null,
-     "see": "Der Kaugummi kassiert das Startgeld von allen ein.",
-     "time": "day",
-     "props": [
-      "table",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "kaugummi",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Überall flogen Chips und bunte Bonbons durch die angespannte Luft.",
-     "image": "Poker chips and colorful candies flying everywhere through the air in the classroom",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Chips",
-      "Bonbons"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "VOLles HAUS"
-     },
-     "see": "Chips und bunte Bonbons fliegen durch die Luft.",
-     "time": "day",
-     "props": [
-      "candyspill"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Plötzlich ging die Tür auf und der Mathelehrer betrat den Raum.",
-     "image": "Strict teacher opening the classroom door with a stern look on his face",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Tür auf",
-      "Mathelehrer"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEFAHR",
-      "color": "red"
-     },
-     "see": "Die Klassentür geht auf und der Mathelehrer betritt den Raum.",
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "lehrer",
-       "action": "walk",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "offleft",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, ich dachte an eine Anzeige wegen illegalen Glücksspiels. Falsch.",
-     "image": "Student sweating profusely with a worried face looking at the teacher",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "Anzeige",
-      "Glücksspiels"
-     ],
-     "overlay": null,
-     "see": "Ich erwarte eine Anzeige, aber es kommt anders.",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Falsch gedacht, denn der Lehrer legte sofort zwanzig Euro auf den Tisch.",
-     "image": "Teacher throwing a huge stack of cash onto the poker table with a big grin",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "zehntausend Euro",
-      "Tisch"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "BANK",
-      "value": 10000,
-      "unit": "EURO"
-     },
-     "see": "Der Lehrer legt sofort zwanzig Euro auf den Tisch.",
-     "time": "day",
-     "props": [
-      "table",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "lehrer",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Er wollte unbedingt gegen den Kaugummi im Black Jack antreten.",
-     "image": "Teacher sitting down at the desk playing cards against the tiny chewing gum",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Kaugummi",
-      "Black Jack"
-     ],
-     "overlay": null,
-     "see": "Er will unbedingt gegen den Kaugummi im Black Jack antreten.",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "lehrer",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      },
-      {
-       "id": "kaugummi",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das Geschäft lief besser als jede Bank, aber wer knackte den Jackpot?",
-     "image": "Stacks of money growing higher and higher next to the school chalkboard",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Geschäft",
-      "Bank in Frankfurt"
-     ],
-     "overlay": {
-      "type": "chart",
-      "kicker": "UMSATZ",
-      "value": "100%",
-      "label": "GEWINN"
-     },
-     "see": "Das Geschäft läuft fantastisch.",
-     "time": "day",
-     "props": [
-      "table",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "dance",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wir hatten dreihundert Euro Gewinn an nur einem einzigen Schultag.",
-     "image": "Student counting endless piles of cash on the wooden school desk",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "dreitausend Euro",
-      "Schultag"
-     ],
-     "overlay": null,
-     "see": "Wir haben dreihundert Euro Gewinn an einem Schultag.",
-     "time": "day",
-     "props": [
-      "table",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Kaugummi rauchte lässig eine kleine Kreide als Zigarrenersatz.",
-     "image": "Close-up of the chewing gum holding a piece of chalk like a cigar and puffing smoke",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Kreide",
-      "Zigarrenersatz"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DER BOSS"
-     },
-     "see": "Der Kaugummi raucht lässig ein Stück Kreide als Zigarre.",
-     "time": "day",
-     "props": [
-      "table",
-      "stift"
-     ],
-     "actors": [
-      {
-       "id": "kaugummi",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch dann schaltete sich der Schulleiter über die Lautsprecheranlage ein.",
-     "image": "School loudspeaker on the wall with soundwaves coming out of it",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Schulleiter",
-      "Lautsprecheranlage"
-     ],
-     "overlay": {
-      "type": "radio",
-      "kicker": "DURCHSAGE",
-      "text": "DIREKTION"
-     },
-     "see": "Der Schulleiter schaltet sich über die Lautsprecheranlage ein.",
-     "time": "day",
-     "props": [
-      "radio"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Er fragte bloß nach dem aktuellen Wechselkurs für seine Pensionskasse.",
-     "image": "Student looking completely baffled at the ceiling speaker",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Wechselkurs",
-      "Pensionskasse"
-     ],
-     "overlay": null,
-     "see": "Er fragt bloß nach dem aktuellen Wechselkurs für seine Pensionskasse.",
-     "time": "day",
-     "props": [
-      "radio"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb klebe ich heute nie wieder Kaugummis unter irgendwelche Möbel.",
-     "image": "Student holding a fresh chewing gum in hand, looking at a clean desk with a smirk",
-     "who": [
-      "du"
-     ],
-     "place": "classroom",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "nie wieder",
-      "Kaugummis"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "ENDE",
-      "color": "green"
-     },
-     "see": "Deshalb klebe ich heute nie wieder Kaugummis unter Möbel.",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A typical bright German classroom with green chalkboard, wooden desks and chairs",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "poker",
-   "kaugummi"
-  ],
-  "title": "Kaugummi unterm Tisch und illegales Casino",
-  "created": 1797855279.7744765
- },
  "2026-12-21 21:00": {
   "category": "tiere",
   "topic": "Die genialsten Überlebenskniffe im Tierreich bei extremer Gefahr: Warum der Zitteraal mit Hochspannung angreift und wie er sich selbst schützt",
@@ -2839,5 +2012,679 @@
   "needs": [],
   "title": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient mehr?",
   "created": 1797942174.1312873
+ },
+ "2026-12-22 21:00": {
+  "category": "fakten",
+  "topic": "Das härteste Rennen der Welt: Warum Läufer beim Barkley Marathons Halluzinationen bekommen und kaum jemand das Ziel erreicht",
+  "trend": null,
+  "script": {
+   "title": "Das härteste Rennen der Welt: Warum Läufer halluzinieren",
+   "description": "Warum bei den Barkley Marathons fast alle Läufer aufgeben.\nEin brutales Rennen ohne Markierungen, das den Verstand raubt.\nWürdest du nach sechzig Stunden Schlaf noch weiterlaufen?",
+   "hashtags": [
+    "#shorts",
+    "#barkleymarathon",
+    "#laufen",
+    "#extremsport",
+    "#rekord",
+    "#psyche",
+    "#viral"
+   ],
+   "tags": [
+    "barkley marathons",
+    "härtestes Rennen der Welt",
+    "ultramarathon",
+    "halluzinationen",
+    "laufen",
+    "extremsport"
+   ],
+   "thumbnail": {
+    "place": "forest",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "tree"
+    ],
+    "weather": "dark",
+    "image": "Exhausted runner crawling up a steep muddy hill at night, dramatic flashlight beam, close-up, exhausted expression, dark forest background",
+    "text": "NUR ZIEHEN ES DURCH"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "rot",
+     "hat": "cap",
+     "hair": "",
+     "hair_color": "braun",
+     "skin": "hell",
+     "gender": "m"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Nur vierzig Läufer starten beim härtesten Rennen der Welt.",
+     "image": "Exhausted runner standing in a dark foggy forest at night, looking at a steep mountain",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "härtesten Rennen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUR 40 LÄUFER"
+     },
+     "see": "Vierzig Läufer stehen am Start im dunklen Wald beim Barkley Marathons.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "stand",
+       "emotion": "tense",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es gibt keine Markierungen, keine Karte und keinen Zeitplan für die Strecke.",
+     "image": "Runner holding a torn paper map in a gloomy forest, looking confused",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "keine Markierungen"
+     ],
+     "overlay": null,
+     "see": "Eine leere, unmarkierte Waldstrecke bei Nacht.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "tree",
+      "rock"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wer mitmacht, muss innerhalb von sechzig Stunden hundertsechzig Kilometer bewältigen.",
+     "image": "Runner looking up at a massive steep hill covered in sharp briars",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "zoom_out",
+     "sfx": "tick",
+     "highlight": [
+      "sechzig Stunden"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "KILOMETER",
+      "value": 160
+     },
+     "see": "Eine Läuferin kämpft sich im Wald vorwärts.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "tired",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dazu kommen dreizehntausend Höhenmeter, was dem Aufstieg zum Mount Everest entspricht.",
+     "image": "Runner climbing on all fours up a dangerously steep rocky cliff",
+     "who": [
+      "du"
+     ],
+     "place": "mountain",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Mount Everest"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "EVEREST HÖHE"
+     },
+     "see": "Ein steiler Berg im Nebel wird erklommen.",
+     "time": "night",
+     "weather": "cold",
+     "props": [
+      "rock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "tired",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "backdrop": {
+      "sky": "night",
+      "ground": "rock",
+      "elements": [
+       "mountains"
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber das echte Problem ist nicht die Steigung, sondern der völlige Schlafmangel.",
+     "image": "Runner rubbing tired eyes, blinking rapidly in the dark forest",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Schlafmangel"
+     ],
+     "overlay": null,
+     "see": "Eine müde Läuferin hält sich den Kopf vor Erschöpfung.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "sad",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach zwei Tagen ohne Schlaf fängt das Gehirn an, schwere Halluzinationen zu erzeugen.",
+     "image": "Runner staring blankly into the dark trees with glowing strange lights around",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "zwei Tage"
+     ],
+     "overlay": {
+      "type": "days",
+      "text": "KEIN SCHLAF",
+      "value": 2,
+      "sub": "3",
+      "label": "TAGE"
+     },
+     "see": "Das Gehirn zeigt schwere Halluzinationen im Wald.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Läufer hören Stimmen aus den Büschen oder sehen Geister, die ihnen den Weg zeigen.",
+     "image": "Runner pointing fearfully at a dark shadow shaped like a person behind a tree",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "hören Stimmen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "WARNUNG",
+      "color": "red"
+     },
+     "see": "Schattenhafte Gestalten tauchen zwischen den Büschen auf.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Manche unterhalten sich stundenlang mit Steinen oder glauben, Bäume würden sie verfolgen.",
+     "image": "Runner talking anxiously to a large mossy rock on the ground",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "mit Steinen"
+     ],
+     "overlay": null,
+     "see": "Eine Läuferin redet mit Steinen im dunklen Wald.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "rock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein Teilnehmer rannte nackt durch den Schlamm, weil er dachte, er fliegt durch den Weltraum.",
+     "image": "Muddy runner sliding down a steep hill with arms spread wide like wings",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "nackt durch den Schlamm"
+     ],
+     "overlay": null,
+     "see": "Ein Teilnehmer rennt durch den Schlamm.",
+     "time": "night",
+     "weather": "rain",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "backdrop": {
+      "sky": "night",
+      "ground": "mud",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Warum bricht der Körper so ein, dass die Muskeln kein Glykogen mehr haben?",
+     "image": "Runner collapsing onto the wet ground, clutching burning legs",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Muskeln"
+     ],
+     "overlay": null,
+     "see": "Eine erschöpfte Läuferin bricht erschöpft im Matsch zusammen.",
+     "time": "night",
+     "weather": "rain",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Trotzdem kämpfen sich die wenigen Überlebenden weiter durch die dunkle Nacht.",
+     "image": "Runner staggering forward with a small flashlight cutting through thick fog",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "durch die Nacht"
+     ],
+     "overlay": null,
+     "see": "Überlebende Läufer kämpfen sich weiter durch die Nacht.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "tired",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jedes Jahr scheitern fast alle, weil das Zeitlimit gnadenlos abläuft.",
+     "image": "Clock ticking overlay showing zero while a runner looks at it in despair",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "zoom_out",
+     "sfx": "tick",
+     "highlight": [
+      "fast alle"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "99 PROZENT SCHEITERN"
+     },
+     "see": "Die Uhr läuft ab im finsteren Wald.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "clock"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "In manchen Jahren erreicht nicht ein einziger Mensch das rettende Ziel.",
+     "image": "Empty wooden yellow gate in the middle of a gloomy forest, no one in sight",
+     "who": [],
+     "place": "forest",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "nicht ein einziger"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "KEIN SIEGER",
+      "color": "purple"
+     },
+     "see": "Niemand erreicht das Ziel, der Wald bleibt leer.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "tree"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Welchen absurden und fast wertlosen Preis bekommt der Sieger am Ende wirklich?",
+     "image": "Runner looking down in disbelief at a small cheap plastic license plate",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "wertlos"
+     ],
+     "overlay": null,
+     "see": "Eine Frage stellt sich nach dem absurden Preis.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es gibt keine Medaille und kein Preisgeld für die unfassbare Quälerei.",
+     "image": "Runner holding an old dirty car license plate with a confused smile",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "kein Preisgeld"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "0 EURO"
+     },
+     "see": "Es gibt keine Medaillen oder Preisgelder.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wer es schafft, bekommt nur ein einfaches Autokennzeichen aus einem alten Regal.",
+     "image": "Close-up of a dirty old license plate attached to a wooden yellow gate",
+     "who": [],
+     "place": "cabin",
+     "camera": "insert",
+     "sfx": "ding",
+     "highlight": [
+      "Autokennzeichen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "DER PREIS"
+     },
+     "see": "Ein altes Autokennzeichen hängt an einem Regal.",
+     "time": "night",
+     "props": [
+      "shelf"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "weather": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Genau deshalb starten jedes Jahr wieder Dutzende Verrückte in diesen finsteren Wald.",
+     "image": "Large group of tired runners standing at the starting gate in the dark forest",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Dutzende Verrückte"
+     ],
+     "overlay": null,
+     "see": "Dutzende Verrückte starten erneut in den finsteren Wald.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "startnummer",
+   "schlamm"
+  ],
+  "title": "Das härteste Rennen der Welt: Warum Läufer halluzinieren",
+  "created": 1797960844.6663206
  }
 }
