@@ -1,0 +1,501 @@
+{
+ "title": "Gebrauchtwagenhändler vs. Kfz-Mechatroniker: Wer verdient mehr?",
+ "scenes": [
+  {
+   "text": "Gebrauchtwagenhändler gegen Kfz-Mechatroniker: Wer verdient wirklich mehr?",
+   "see": "Ein Gebrauchtwagenhändler im Anzug und ein Mechatroniker in Blaumann stehen sich gegenüber.",
+   "place": "werkstatt",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "music",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Und die Antwort am Ende wird dich komplett überraschen.",
+   "see": "Ein Schild zeigt die schockierende Summe des Gewinns pro Auto.",
+   "place": "werkstatt",
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "think",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Hassan kauft alte Schlitten günstig ein und verkauft sie wieder weiter.",
+   "see": "Hassan steht stolz auf seinem Autoplatz neben einem Gebrauchtwagen.",
+   "place": "garage",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "AUTOHÄNDLER HASSAN"
+   }
+  },
+  {
+   "text": "Angenommen er macht zweitausend Euro Gewinn pro verkauftem Wagen.",
+   "see": "Eine große Zahl zeigt den Durchschnittsgewinn pro Fahrzeug.",
+   "place": "garage",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "action": "point",
+     "pos": 330,
+     "emotion": ""
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "GEWINN PRO AUTO",
+    "value": 2000,
+    "unit": "EURO"
+   }
+  },
+  {
+   "text": "Aber Standmiete, Steuern und Reparaturrisiko fressen schnell die Hälfte auf.",
+   "see": "Hassan muss Miete, Steuer und Gewährleistung bezahlen.",
+   "place": "garage",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "checklist",
+    "title": "SPEISEKARTE",
+    "items": [
+     [
+      "Standmiete",
+      true
+     ],
+     [
+      "Steuern",
+      true
+     ],
+     [
+      "Reparaturrisiko",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Alex dagegen arbeitet fest angestellt in einer großen Autowerkstatt.",
+   "see": "Alex arbeitet in seiner Werkstatt unter einer Hebebühne.",
+   "place": "werkstatt",
+   "props": [
+    {
+     "type": "carlift"
+    },
+    {
+     "type": "wrench"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "wrench",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "MECHATRONIKER ALEX"
+   }
+  },
+  {
+   "text": "Sein Markenzeichen: Beim Ölwechsel trinken alle erst mal Kaffee.",
+   "see": "Alex trinkt gemütlich Kaffee, während ein Motor raucht.",
+   "place": "werkstatt",
+   "props": [
+    {
+     "type": "oilcan"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "cup",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm"
+  },
+  {
+   "text": "Vergleichen wir beide Monatsgehälter in einer groben Übersicht.",
+   "see": "Balkendiagramm vergleicht die Bruttoeinnahmen beider Berufe.",
+   "place": "werkstatt",
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "action": "idle",
+     "pos": "center",
+     "emotion": "",
+     "emote": ""
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Alex bekommt etwa dreitausendzweihundert Euro Brutto jeden Monat sicher.",
+   "see": "Alex freut sich über sein festes Monatsgehalt auf dem Konto.",
+   "place": "werkstatt",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "music",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "counter",
+    "label": "MONATSGEHALT ALEX",
+    "value": 3200,
+    "unit": "EURO BRUTTO"
+   }
+  },
+  {
+   "text": "Hassan verkauft grob gerechnet zwei Autos und macht viertausend Gewinn.",
+   "see": "Hassan verkauft fünf Autos im Monat auf dem Autoplatz.",
+   "place": "garage",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "dance",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 2,
+    "unit": "AUTOS"
+   }
+  },
+  {
+   "text": "Als Beweis trägt Hassan stolz eine fette Protz-Uhr.",
+   "see": "Hassan trägt eine goldene Protz-Uhr am Arm.",
+   "place": "garage",
+   "props": [
+    {
+     "type": "armbanduhr"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "armbanduhr",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Du denkst Hassan ist klar reicher? Falsch gedacht!",
+   "see": "Ein Warnschild ploppt auf – der Haken kommt.",
+   "place": "garage",
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "DER HAKEN!"
+   }
+  },
+  {
+   "text": "Hier kommt jetzt der riesige Haken an der ganzen Sache.",
+   "see": "Ein Uhren-Timer tickt extrem schnell.",
+   "place": "garage",
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "action": "idle",
+     "pos": "center",
+     "emotion": "worried",
+     "emote": ""
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Hassan klotzt nämlich sechzig Stunden pro Woche auf dem Platz.",
+   "see": "Hassan arbeitet gestresst auch nachts bei Dunkelheit.",
+   "place": "garage",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "sad",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad",
+   "overlay": {
+    "type": "counter",
+    "label": "WOCHENSTUNDEN",
+    "value": 60,
+    "unit": "STUNDEN"
+   }
+  },
+  {
+   "text": "Alex macht nach exakt dreißigacht Stunden entspannt Feierabend.",
+   "see": "Alex macht pünktlich Feierabend und entspannt.",
+   "place": "werkstatt",
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Beim echten Stundenlohn zieht Alex deshalb überraschend locker vorbei.",
+   "see": "Vergleich des echten Stundenlohns beider Berufe.",
+   "place": "werkstatt",
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "action": "idle",
+     "pos": "center",
+     "emotion": "",
+     "emote": ""
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Alex hat zwar weniger Kohle aber deutlich mehr Freizeit.",
+   "see": "Ein Urteilsstempel knallt auf das Bild.",
+   "place": "werkstatt",
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Hassans schicke Gold-Uhr läuft nämlich auch nicht ohne Arbeit.",
+   "see": "Hassan blickt traurig auf seine Uhr, die plötzlich stehen geblieben ist.",
+   "place": "office",
+   "props": [
+    {
+     "type": "armbanduhr"
+    },
+    {
+     "type": "clock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "mechatroniker",
+     "speaks": true,
+     "action": "sad",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "armbanduhr",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Gebrauchtwagenhändler Hassan gegen Kfz-Mechatroniker Alex: Wer ist am Ende erfolgreicher?",
+   "see": "Beide Figuren stehen am Anfang und fordern zum Vergleich auf.",
+   "place": "werkstatt",
+   "actors": [
+    {
+     "id": "haendler",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "mechatroniker",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "choice",
+    "a": "Händler Hassan",
+    "b": "Mechatroniker Alex"
+   }
+  }
+ ]
+}
