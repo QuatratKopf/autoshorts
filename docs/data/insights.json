@@ -1,5 +1,5 @@
 {
- "updated": 1797951295.9589188,
+ "updated": 1797953097.5172422,
  "enough": true,
  "counted": 108,
  "total": 108,
@@ -56,8 +56,8 @@
    "n": 22,
    "avg_views": 1577,
    "avg_likes": 39.0,
-   "like_rate": 2.47,
-   "avg_score": 2174
+   "like_rate": 2.48,
+   "avg_score": 2175
   },
   {
    "slug": "vergleich",
@@ -91,9 +91,9 @@
    "name": "🐾 Tierwelt",
    "n": 11,
    "avg_views": 1351,
-   "avg_likes": 34.8,
+   "avg_likes": 34.9,
    "like_rate": 2.58,
-   "avg_score": 1895
+   "avg_score": 1897
   },
   {
    "slug": "musik",
@@ -143,8 +143,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "schickt",
   "spiegel",
   "remix",
