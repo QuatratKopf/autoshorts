@@ -1,5 +1,5 @@
 {
- "updated": 1797954820.6083417,
+ "updated": 1797956758.1195743,
  "enough": true,
  "counted": 108,
  "total": 108,
@@ -20,7 +20,7 @@
    "n": 15,
    "avg_views": 1779,
    "avg_likes": 48.1,
-   "like_rate": 2.71,
+   "like_rate": 2.7,
    "avg_score": 2529
   },
   {
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 7,
-   "avg_views": 1028,
+   "avg_views": 1029,
    "avg_likes": 20.1,
    "like_rate": 1.96,
-   "avg_score": 1335
+   "avg_score": 1336
   }
  ],
  "weights": {
@@ -127,7 +127,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1556 Aufrufe, 5.01 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1028 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1029 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2211 zu 1678 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, deinem, körper."
  ],
