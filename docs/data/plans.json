@@ -1,672 +1,4 @@
 {
- "2026-12-21 21:00": {
-  "category": "tiere",
-  "topic": "Die genialsten Überlebenskniffe im Tierreich bei extremer Gefahr: Warum der Zitteraal mit Hochspannung angreift und wie er sich selbst schützt",
-  "trend": null,
-  "script": {
-   "title": "Warum der Zitteraal mit Hochspannung angreift",
-   "description": "Wie schockt der Zitteraal seine Beute ohne sich selbst zu grillen?\nEr schießt Ströme von achthundert Volt direkt durch das Wasser.\nWürdest du das überleben oder sofort umkippen?",
-   "hashtags": [
-    "#shorts",
-    "#tierfakten",
-    "#wissen",
-    "#biologie",
-    "#fyp",
-    "#viral",
-    "#tiere"
-   ],
-   "tags": [
-    "Zitteraal",
-    "tierfakten",
-    "hochspannung",
-    "tierwelt",
-    "fische",
-    "überleben",
-    "natur",
-    "wissenschaft",
-    "strom"
-   ],
-   "thumbnail": {
-    "place": "underwater",
-    "time": "night",
-    "actor": "aal",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "lightning"
-    ],
-    "weather": "",
-    "image": "An electric eel underwater glowing with electric sparks, wide open mouth, close-up, dramatic lighting, high contrast, empty space in upper third for text",
-    "text": "ACHTHUNDERT VOLT IM WASSER"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "braun",
-     "gender": "w",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Warum der Zitteraal mit achthundert Volt angreift.",
-     "image": "An electric eel swimming in dark murky water with bright electric arcs around its body.",
-     "who": [],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "achthundert Volt"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "800 VOLT"
-     },
-     "see": "Ein Zitteraal entlädt im trüben Wasser einen hellen Blitz mit achthundert Volt.",
-     "time": "night",
-     "props": [
-      "lightning"
-     ],
-     "actors": [
-      {
-       "id": "aal",
-       "action": "talk",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das reicht locker, um ein großes Pferd komplett umzuhauen.",
-     "image": "An electric eel releasing a massive bolt of electricity in the dark river.",
-     "who": [],
-     "place": "river",
-     "camera": "pan_left",
-     "sfx": "boom",
-     "highlight": [
-      "großes Pferd"
-     ],
-     "overlay": null,
-     "see": "Ein großes Pferd steht am Flussufer und zuckt beim Stromschlag zurück.",
-     "time": "day",
-     "props": [
-      "rock"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "river",
-       "trees"
-      ]
-     },
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch wie schafft es der Fisch, sich selbst nicht zu braten?",
-     "image": "An electric eel looking around calmly while small sparks dance near its head.",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "selbst nicht zu braten"
-     ],
-     "overlay": {
-      "type": "question",
-      "text": "WARUM?"
-     },
-     "see": "Der Zitteraal schwimmt im Wasser und wirkt verwirrt.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "aal",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sein ganzer Körper funktioniert wie eine lebende Batterie.",
-     "image": "An electric eel showing glowing sections along its long snake-like body.",
-     "who": [],
-     "place": "underwater",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "lebende Batterie"
-     ],
-     "overlay": null,
-     "see": "Der Körper des Zitteraals leuchtet innerlich wie eine Batterie auf.",
-     "time": "night",
-     "props": [
-      "akku"
-     ],
-     "actors": [
-      {
-       "id": "aal",
-       "action": "talk",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Fast achtzig Prozent seiner Masse bestehen aus Elektrozyten.",
-     "image": "A close-up diagram style view of the eel's muscular body showing stacked cells.",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "achtzig Prozent"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "80 % MASSE"
-     },
-     "see": "Millionen winzige Zellen im Gewebe des Fisches leuchten auf.",
-     "time": "night",
-     "props": [],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das sind Millionen winziger Zellen, die wie Batterien geschaltet sind.",
-     "image": "Thousands of tiny glowing cells stacked together inside the eel's body.",
-     "who": [],
-     "place": "underwater",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Millionen winziger Zellen"
-     ],
-     "overlay": null,
-     "see": "Zellen reihen sich wie kleine Batterien aneinander.",
-     "time": "night",
-     "props": [],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bei Gefahr feuern sie blitzartig und gleichzeitig ab.",
-     "image": "An electric eel flashing brightly as a massive wave of energy surges forward.",
-     "who": [],
-     "place": "underwater",
-     "camera": "shake",
-     "sfx": "zap",
-     "highlight": [
-      "gleichzeitig ab"
-     ],
-     "overlay": null,
-     "see": "Der Zitteraal feuert gleichzeitig Blitze nach allen Seiten ab.",
-     "time": "night",
-     "props": [
-      "lightning"
-     ],
-     "actors": [
-      {
-       "id": "aal",
-       "action": "jump",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber warum fließt der Strom dann nicht einfach durch ihn zurück?",
-     "image": "An electric eel swimming forward while electric currents curve around its skin.",
-     "who": [],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "nicht einfach durch ihn"
-     ],
-     "overlay": null,
-     "see": "Der Zitteraal schwimmt nachdenklich durch das dunkle Wasser.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "aal",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Hier kommt sein genialster Trick ins Spiel.",
-     "image": "An electric eel twisting its body with a protective layer of thick slime visible.",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "genialster Trick"
-     ],
-     "overlay": null,
-     "see": "Ein heller Lichtpunkt markiert den Kopf des Zitteraals.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "aal",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Seine lebenswichtigen Organe liegen ganz vorne im Kopf.",
-     "image": "An electric eel pointing its head forward away from the main electric organ in the tail.",
-     "who": [],
-     "place": "underwater",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "ganz vorne im Kopf"
-     ],
-     "overlay": null,
-     "see": "Das Herz und Gehirn vorne im Kopf des Fisches werden groß gezeigt.",
-     "time": "night",
-     "props": [
-      "herz"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Herz und Gehirn sind durch eine dicke Fettschicht isoliert.",
-     "image": "A glowing highlight around the eel's head showing a protective layer.",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "durch eine dicke Fettschicht"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "SCHUTZSCHICHT"
-     },
-     "see": "Eine dicke Fettschicht schützt die lebenswichtigen Organe.",
-     "time": "night",
-     "props": [],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zusätzlich feuert der Strom meist nach außen ins Wasser.",
-     "image": "Electric sparks shooting outward from the middle of the eel's body into the river.",
-     "who": [],
-     "place": "underwater",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "nach außen ins Wasser"
-     ],
-     "overlay": null,
-     "see": "Der Strom schießt vom Aal nach außen in das umgebende Wasser.",
-     "time": "night",
-     "props": [
-      "lightning"
-     ],
-     "actors": [
-      {
-       "id": "aal",
-       "action": "jump",
-       "emotion": "shocked",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wasser leitet Elektrizität nämlich viel besser als Fischgewebe.",
-     "image": "Electric current spreading through the surrounding water instead of the body.",
-     "who": [],
-     "place": "river",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "besser als Fischgewebe"
-     ],
-     "overlay": null,
-     "see": "Wasser leitet Elektrizität deutlich besser als das Gewebe des Fisches.",
-     "time": "night",
-     "props": [],
-     "actors": [],
-     "shot": "wide",
-     "mood": "calm",
-     "backdrop": {
-      "sky": "night",
-      "ground": "water",
-      "elements": [
-       "river"
-      ]
-     },
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Strom sucht sich immer den Weg des geringsten Widerstands.",
-     "image": "Electric arcs bending away from the eel and towards a small fish nearby.",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "geringsten Widerstands"
-     ],
-     "overlay": null,
-     "see": "Elektrische Funken bahnen sich den Weg des geringsten Widerstands im Wasser.",
-     "time": "night",
-     "props": [
-      "lightning"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Trifft er auf Beute, springt die Ladung sofort über.",
-     "image": "A small fish getting caught in a bright flash of electricity from the eel.",
-     "who": [],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "springt die Ladung sofort über"
-     ],
-     "overlay": null,
-     "see": "Ein kleiner Fisch als Beute trifft auf die elektrische Ladung.",
-     "time": "night",
-     "props": [
-      "lightning"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Beute ist sofort gelähmt und kann nicht mehr fliehen.",
-     "image": "The small fish floating motionlessly in the water as the eel swims closer.",
-     "who": [],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "sofort gelähmt"
-     ],
-     "overlay": null,
-     "see": "Die Beute sinkt gelähmt zu Boden und kann nicht mehr fliehen.",
-     "time": "night",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Selbst Haie greifen den Zitteraal deshalb fast niemals an.",
-     "image": "A shark swimming past an electric eel and turning away quickly.",
-     "who": [],
-     "place": "underwater",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "fast niemals an"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "TABU",
-      "color": "red"
-     },
-     "see": "Ein großer Hai schwimmt vorbei, macht aber einen großen Bogen um den Zitteraal.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "aal",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein Biss würde für jeden Angreifer extrem schmerzhaft enden.",
-     "image": "An electric eel glowing brightly while a predator backs off in fear.",
-     "who": [],
-     "place": "underwater",
-     "camera": "shake",
-     "sfx": "zap",
-     "highlight": [
-      "extrem schmerzhaft"
-     ],
-     "overlay": null,
-     "see": "Ein Hai zuckt nach einem versuchten Biss schmerzhaft zusammen.",
-     "time": "night",
-     "props": [
-      "lightning"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "So baut sich der Zitteraal seine eigene Hochspannungszone.",
-     "image": "An electric eel swimming peacefully surrounded by a faint field of electric energy.",
-     "who": [],
-     "place": "underwater",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "eigene Hochspannungszone"
-     ],
-     "overlay": null,
-     "see": "Der Zitteraal schwimmt selbstbewusst in seiner eigenen elektrischen Zone.",
-     "time": "night",
-     "props": [
-      "lightning"
-     ],
-     "actors": [
-      {
-       "id": "aal",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Zitteraal schießt achthundert Volt durch das trübe Wasser.",
-     "image": "An electric eel swimming away into the dark depths of the river.",
-     "who": [],
-     "place": "underwater",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "achthundert Volt"
-     ],
-     "overlay": null,
-     "see": "Der Zitteraal feuert einen gewaltigen Stromstoß durch das trübe Wasser.",
-     "time": "night",
-     "props": [
-      "lightning"
-     ],
-     "actors": [
-      {
-       "id": "aal",
-       "action": "jump",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "Dark murky river bottom with tangled roots and floating mud particles",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "zitteraal"
-  ],
-  "title": "Warum der Zitteraal mit Hochspannung angreift",
-  "created": 1797873409.8451197
- },
  "2026-12-22 13:00": {
   "category": "mysterien",
   "topic": "Das ungelöste Rätsel von JonBenét Ramsey: Was in jener Weihnachtsnacht wirklich geschah",
@@ -2686,5 +2018,707 @@
   ],
   "title": "Das härteste Rennen der Welt: Warum Läufer halluzinieren",
   "created": 1797960844.6663206
+ },
+ "2026-12-23 13:00": {
+  "category": "grusel",
+  "topic": "Vier unheimliche Dinge, die dein Gehirn erfindet, wenn du nachts im Dunkeln aufwachst",
+  "trend": null,
+  "script": {
+   "title": "Vier Dinge, die dein Gehirn nachts erfindet",
+   "description": "Wenn du im Dunkeln aufwachst, spielt dein Verstand verrückt.\nVier unheimliche Dinge, die dein Gehirn nachts plötzlich erfindet.\nHast du nachts schon mal Schatten gesehen?",
+   "hashtags": [
+    "#shorts",
+    "#grusel",
+    "#gehirn",
+    "#angst",
+    "#fyp",
+    "#viral",
+    "#creepy",
+    "#nacht"
+   ],
+   "tags": [
+    "gehirn nachts",
+    "im dunkeln aufwachen",
+    "schlafparalyse",
+    "schatten an der wand",
+    "gruselige fakten",
+    "psychologie",
+    "angst im dunkeln",
+    "albträume",
+    "wahrnehmung",
+    "schlaf"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "scared",
+    "props": [
+     "schrank"
+    ],
+    "weather": "",
+    "image": "Close up of a person waking up in a dark bedroom with wide scared eyes, a shadow figure looming on the wall, dramatic lighting, empty space in upper third",
+    "text": "NACHTS IM DUNKELN"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "curly",
+     "gender": "w",
+     "hair_color": "schwarz",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Vier unheimliche Dinge, die dein Gehirn nachts plötzlich erfindet.",
+     "image": "Du sitting up in bed in a dark bedroom looking around with a worried expression",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "nachts",
+      "dunkeln"
+     ],
+     "hud": "3:14 UHR",
+     "overlay": {
+      "type": "tag",
+      "text": "SCHRECKEN NACHTS"
+     },
+     "see": "Duwachst nachts im Schlafzimmer auf und blickst in die Dunkelheit.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "status": ""
+    },
+    {
+     "text": "Und das letzte verwandelt vertraute Möbel in lauernde Gestalten.",
+     "image": "Brain glowing inside a dark room above the bed",
+     "who": [],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Alarm"
+     ],
+     "overlay": null,
+     "see": "Im dunklen Schlafzimmer zeichnen sich Möbel als unheimliche Gestalten ab.",
+     "time": "night",
+     "props": [
+      "schrank"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer eins sind plötzlich lebendig werdende Möbel an der Wand.",
+     "image": "Du looking at a coat rack that looks like a looming figure in the dark",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Möbel"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUMMER EINS"
+     },
+     "see": "An der Wand wirken Möbelstücke plötzlich lebendig.",
+     "time": "night",
+     "props": [
+      "schrank"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein Kleiderstapel wird zur Gestalt, doch was lauert erst unter dem Bett?",
+     "image": "Close up of clothes on a chair casting a scary shadow",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Gestalt"
+     ],
+     "overlay": null,
+     "see": "Ein Kleiderstapel auf dem Stuhl sieht aus wie eine Person.",
+     "time": "night",
+     "props": [
+      "pile"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "scared",
+       "pos": "right",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Weil der Sehsinn fehlt, ergänzt die Fantasie jede Kante neu.",
+     "image": "Du staring wide-eyed at the dark corner of the room",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Fantasie"
+     ],
+     "overlay": null,
+     "see": "Im Halbdunkel starrst du auf den Boden.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer zwei ist das Gefühl von Schritten auf dem Flur.",
+     "image": "Du listening closely towards the open bedroom door",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Schritten"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUMMER ZWEI"
+     },
+     "see": "Du hörst vermeintliche Schritte auf dem Flur.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "listen",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Gehör verstärkt jedes leise Knacken im alten Holz.",
+     "image": "Wooden floorboards in the dark hallway reflecting moonlight",
+     "who": [],
+     "place": "hallway",
+     "camera": "pan_right",
+     "sfx": "tick",
+     "highlight": [
+      "Knacken"
+     ],
+     "overlay": null,
+     "see": "Alte Dielenbretter knarren leise im Dunkeln.",
+     "time": "night",
+     "props": [
+      "dielenbrett"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das Haus arbeitet bei Kälte, aber du denkst an Einbrecher.",
+     "image": "Du pulling the blanket over chin, looking terrified",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Einbrecher"
+     ],
+     "overlay": null,
+     "see": "Das Haus kühlt ab und knackt leise.",
+     "time": "night",
+     "weather": "cold",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer drei ist die plötzliche Atemnot wie bei einer Lähmung.",
+     "image": "Du trying to move hands in bed but looking frozen",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Atemnot"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUMMER DREI"
+     },
+     "see": "Du liegst im Bett und kannst dich plötzlich nicht mehr bewegen.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Körper schläft noch tief, während der Kopf hellwach ist.",
+     "image": "Close up of Du eyes wide open in total darkness",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "hellwach"
+     ],
+     "overlay": null,
+     "see": "Der Körper schläft, aber der Geist ist hellwach.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das nennt sich Schlafparalyse und fühlt sich absolut real an.",
+     "image": "Shadowy figure silhouette standing at the foot of the bed",
+     "who": [],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Schlafparalyse"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "ECHT",
+      "color": "red"
+     },
+     "see": "Eine klassische Schlafparalyse setzt ein.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer vier ist das ständige Gefühl von Blicken im Nacken.",
+     "image": "Du turning head around quickly towards the dark window",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Blicken"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUMMER VIER"
+     },
+     "see": "Du spürst plötzliche Blicke in deinem Nacken.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Überlebensinstinkt schlägt an obwohl absolut niemand da ist.",
+     "image": "Empty dark corner of the room with moonlight shining through",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Überlebensinstinkt"
+     ],
+     "overlay": null,
+     "see": "Der Überlebensinstinkt schlägt Alarm, obwohl niemand da ist.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aus Angst vor Gefahren erfindet der Verstand die Bedrohung selbst.",
+     "image": "Du hiding under the blanket with only eyes visible",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Bedrohung"
+     ],
+     "overlay": null,
+     "see": "Aus Angst erfindet der Verstand die Bedrohung selbst.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das schützt dich seit Jahrtausenden vor echten Feinden im Busch.",
+     "image": "Ancient cave painting style silhouette of a predator in the dark",
+     "who": [],
+     "place": "forest",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Feinden"
+     ],
+     "overlay": null,
+     "see": "Das schützt seit Jahrtausenden vor echten Gefahren.",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nur dass dein Schlafzimmer heute meistens komplett sicher ist.",
+     "image": "Peaceful cozy bedroom lit softly by the moon",
+     "who": [],
+     "place": "bedroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "sicher"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NUR EIN TRICK"
+     },
+     "see": "Heute ist dein Schlafzimmer jedoch absolut sicher.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Gehirn will dich nur beschützen und treibt dich in den Wahnsinn.",
+     "image": "Du letting out a relieved sigh sitting up again",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Wahnsinn"
+     ],
+     "overlay": null,
+     "see": "Dein Gehirn will dich nur beschützen.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du musst also keine Angst haben, wenn es das nächste Mal knackt.",
+     "image": "Du smiling slightly while looking at the digital clock",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Angst"
+     ],
+     "overlay": null,
+     "see": "Du musst keine Angst haben, wenn es das nächste Mal knackt.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Außer natürlich jemand steht wirklich gerade neben deinem Bett.",
+     "image": "A pair of glowing eyes suddenly appearing right beside the bed in the dark",
+     "who": [],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "deinem Bett"
+     ],
+     "overlay": null,
+     "see": "Außer natürlich, jemand steht wirklich gerade neben deinem Bett.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "kleiderstapel",
+   "holz",
+   "busch"
+  ],
+  "title": "Vier Dinge, die dein Gehirn nachts erfindet",
+  "created": 1797970529.0588722
  }
 }

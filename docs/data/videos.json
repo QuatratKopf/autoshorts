@@ -15398,5 +15398,47 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7722180811499277607?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 371,
+  "category": "fakten",
+  "topic": "Das härteste Rennen der Welt: Warum Läufer beim Barkley Marathons Halluzinationen bekommen und kaum jemand das Ziel erreicht",
+  "status": "rendered",
+  "created": 1797969787.776028,
+  "title": "Das härteste Rennen der Welt: Warum Läufer halluzinieren",
+  "description": "Warum bei den Barkley Marathons fast alle Läufer aufgeben.\nEin brutales Rennen ohne Markierungen, das den Verstand raubt.\nWürdest du nach sechzig Stunden Schlaf noch weiterlaufen?",
+  "hashtags": [
+   "#shorts",
+   "#barkleymarathon",
+   "#laufen",
+   "#extremsport",
+   "#rekord",
+   "#psyche",
+   "#viral"
+  ],
+  "tags": [
+   "barkley marathons",
+   "härtestes Rennen der Welt",
+   "ultramarathon",
+   "halluzinationen",
+   "laufen",
+   "extremsport"
+  ],
+  "thumb_text": "NUR ZIEHEN ES DURCH",
+  "missing": [
+   "schlamm"
+  ],
+  "cover_ms": 74769,
+  "yt_duration": 65.3,
+  "duration": 74.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch schlamm. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]
