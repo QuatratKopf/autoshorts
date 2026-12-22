@@ -1,5 +1,5 @@
 {
- "updated": 1797898972.515699,
+ "updated": 1797900778.030869,
  "enough": true,
  "counted": 107,
  "total": 108,
@@ -12,7 +12,7 @@
    "avg_views": 1553,
    "avg_likes": 77.9,
    "like_rate": 5.02,
-   "avg_score": 2765
+   "avg_score": 2766
   },
   {
    "slug": "fakten",
@@ -27,10 +27,10 @@
    "slug": "liebe",
    "name": "💕 Liebe",
    "n": 1,
-   "avg_views": 1544,
+   "avg_views": 1545,
    "avg_likes": 65.0,
    "like_rate": 4.21,
-   "avg_score": 2519
+   "avg_score": 2520
   },
   {
    "slug": "comedy",
@@ -84,13 +84,13 @@
    "avg_views": 1330,
    "avg_likes": 38.4,
    "like_rate": 2.89,
-   "avg_score": 1927
+   "avg_score": 1928
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 11,
-   "avg_views": 1350,
+   "avg_views": 1351,
    "avg_likes": 34.8,
    "like_rate": 2.58,
    "avg_score": 1895
@@ -108,10 +108,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 7,
-   "avg_views": 1026,
+   "avg_views": 1027,
    "avg_likes": 20.1,
    "like_rate": 1.96,
-   "avg_score": 1333
+   "avg_score": 1334
   }
  ],
  "weights": {
@@ -127,7 +127,7 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1553 Aufrufe, 5.02 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1026 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1027 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2220 zu 1678 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut."
  ],
