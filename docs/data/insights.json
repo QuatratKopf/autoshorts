@@ -1,5 +1,5 @@
 {
- "updated": 1797972472.8077524,
+ "updated": 1797974279.028021,
  "enough": true,
  "counted": 108,
  "total": 109,
@@ -54,7 +54,7 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 22,
-   "avg_views": 1579,
+   "avg_views": 1580,
    "avg_likes": 39.1,
    "like_rate": 2.48,
    "avg_score": 2179
@@ -108,7 +108,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 7,
-   "avg_views": 1030,
+   "avg_views": 1029,
    "avg_likes": 20.1,
    "like_rate": 1.96,
    "avg_score": 1336
@@ -127,9 +127,9 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1556 Aufrufe, 5.01 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1030 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2212 zu 1678 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, körper, deinem."
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1029 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2213 zu 1678 Punkte).",
+  "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, deinem, körper."
  ],
  "words_good": [
   "vier",
@@ -138,8 +138,8 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "körper",
-  "deinem"
+  "deinem",
+  "körper"
  ],
  "words_bad": [
   "unbekannte",
