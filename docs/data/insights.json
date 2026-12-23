@@ -1,5 +1,5 @@
 {
- "updated": 1798061364.3937407,
+ "updated": 1798063202.068741,
  "enough": true,
  "counted": 109,
  "total": 109,
@@ -20,7 +20,7 @@
    "n": 15,
    "avg_views": 1782,
    "avg_likes": 48.2,
-   "like_rate": 2.7,
+   "like_rate": 2.71,
    "avg_score": 2533
   },
   {
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 10,
-   "avg_views": 1576,
+   "avg_views": 1577,
    "avg_likes": 30.1,
    "like_rate": 1.91,
-   "avg_score": 2033
+   "avg_score": 2034
   },
   {
    "slug": "storys",
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1556 Aufrufe, 5.01 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1031 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2213 zu 1678 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2213 zu 1679 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
@@ -143,8 +143,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "schickt",
   "spiegel",
   "remix",
@@ -166,11 +166,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3694,
+   "views": 3693,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5219
+   "score": 5218
   },
   {
    "id": 168,
