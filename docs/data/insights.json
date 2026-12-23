@@ -1,5 +1,5 @@
 {
- "updated": 1798025153.7429848,
+ "updated": 1798026957.243486,
  "enough": true,
  "counted": 108,
  "total": 109,
@@ -12,7 +12,7 @@
    "avg_views": 1556,
    "avg_likes": 78.0,
    "like_rate": 5.01,
-   "avg_score": 2769
+   "avg_score": 2770
   },
   {
    "slug": "fakten",
@@ -36,7 +36,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1844,
+   "avg_views": 1845,
    "avg_likes": 43.3,
    "like_rate": 2.35,
    "avg_score": 2512
@@ -54,7 +54,7 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 22,
-   "avg_views": 1581,
+   "avg_views": 1582,
    "avg_likes": 39.3,
    "like_rate": 2.48,
    "avg_score": 2183
@@ -92,8 +92,8 @@
    "n": 11,
    "avg_views": 1352,
    "avg_likes": 34.8,
-   "like_rate": 2.58,
-   "avg_score": 1896
+   "like_rate": 2.57,
+   "avg_score": 1897
   },
   {
    "slug": "musik",
@@ -108,7 +108,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 7,
-   "avg_views": 1030,
+   "avg_views": 1031,
    "avg_likes": 20.3,
    "like_rate": 1.97,
    "avg_score": 1339
@@ -127,9 +127,9 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1556 Aufrufe, 5.01 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1030 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1031 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2214 zu 1678 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, körper, deinem."
+  "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, deinem, körper."
  ],
  "words_good": [
   "vier",
@@ -138,13 +138,13 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "körper",
-  "deinem"
+  "deinem",
+  "körper"
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "schickt",
   "spiegel",
   "remix",
