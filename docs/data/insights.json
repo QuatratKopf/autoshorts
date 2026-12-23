@@ -1,5 +1,5 @@
 {
- "updated": 1798036016.0605035,
+ "updated": 1798037816.8008735,
  "enough": true,
  "counted": 109,
  "total": 109,
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 10,
-   "avg_views": 1568,
+   "avg_views": 1569,
    "avg_likes": 30.0,
    "like_rate": 1.91,
-   "avg_score": 2024
+   "avg_score": 2025
   },
   {
    "slug": "storys",
@@ -81,10 +81,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 7,
-   "avg_views": 1330,
+   "avg_views": 1331,
    "avg_likes": 38.4,
    "like_rate": 2.89,
-   "avg_score": 1928
+   "avg_score": 1929
   },
   {
    "slug": "tiere",
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1556 Aufrufe, 5.01 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1031 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2211 zu 1678 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2212 zu 1678 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
