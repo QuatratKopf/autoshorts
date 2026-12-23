@@ -1,5 +1,5 @@
 {
- "updated": 1798039612.711512,
+ "updated": 1798041467.4345133,
  "enough": true,
  "counted": 109,
  "total": 109,
@@ -12,7 +12,7 @@
    "avg_views": 1556,
    "avg_likes": 78.0,
    "like_rate": 5.01,
-   "avg_score": 2770
+   "avg_score": 2769
   },
   {
    "slug": "fakten",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 10,
-   "avg_views": 1569,
-   "avg_likes": 30.0,
-   "like_rate": 1.91,
-   "avg_score": 2025
+   "avg_views": 1571,
+   "avg_likes": 30.1,
+   "like_rate": 1.92,
+   "avg_score": 2028
   },
   {
    "slug": "storys",
@@ -81,10 +81,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 7,
-   "avg_views": 1331,
+   "avg_views": 1330,
    "avg_likes": 38.4,
    "like_rate": 2.89,
-   "avg_score": 1929
+   "avg_score": 1928
   },
   {
    "slug": "tiere",
@@ -108,7 +108,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 7,
-   "avg_views": 1031,
+   "avg_views": 1030,
    "avg_likes": 20.3,
    "like_rate": 1.97,
    "avg_score": 1339
@@ -127,9 +127,9 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1556 Aufrufe, 5.01 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1031 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1030 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2212 zu 1678 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, körper, deinem."
+  "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, deinem, körper."
  ],
  "words_good": [
   "vier",
@@ -138,8 +138,8 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "körper",
-  "deinem"
+  "deinem",
+  "körper"
  ],
  "words_bad": [
   "unbekannte",
