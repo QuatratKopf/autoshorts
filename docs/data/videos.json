@@ -15526,5 +15526,49 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch schützengraben. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 374,
+  "category": "comedy",
+  "topic": "Die peinlichsten Ausrutscher in der Öffentlichkeit – Warum wir in Panik manchmal die seltsamsten Geräusche machen",
+  "status": "rendered",
+  "created": 1798056788.5377579,
+  "title": "Warum wir bei Schreck seltsame Geräusche machen",
+  "description": "Warum machst du im Schrecken peinliche Töne?\nErfahre, wieso dein Gehirn dich im Moment im Stich lässt.\nWelches Geräusch macht es bei plötzlicher Panik?",
+  "hashtags": [
+   "#shorts",
+   "#comedy",
+   "#alltag",
+   "#peinlich",
+   "#gehirn",
+   "#tiktokdeutschland",
+   "#lustig"
+  ],
+  "tags": [
+   "peinliche momente",
+   "schreckgeräusche",
+   "paniktöne",
+   "gehirnaussetzer",
+   "comedy deutsch",
+   "warum machen wir töne bei schreck"
+  ],
+  "thumb_text": "PEINLICHES GERÄUSCH",
+  "missing": [
+   "bibliothek",
+   "amphibie",
+   "schatten"
+  ],
+  "cover_ms": 66437,
+  "yt_duration": 59.7,
+  "duration": 66.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch bibliothek, amphibie, schatten. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]

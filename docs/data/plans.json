@@ -1,678 +1,4 @@
 {
- "2026-12-22 21:00": {
-  "category": "fakten",
-  "topic": "Das härteste Rennen der Welt: Warum Läufer beim Barkley Marathons Halluzinationen bekommen und kaum jemand das Ziel erreicht",
-  "trend": null,
-  "script": {
-   "title": "Das härteste Rennen der Welt: Warum Läufer halluzinieren",
-   "description": "Warum bei den Barkley Marathons fast alle Läufer aufgeben.\nEin brutales Rennen ohne Markierungen, das den Verstand raubt.\nWürdest du nach sechzig Stunden Schlaf noch weiterlaufen?",
-   "hashtags": [
-    "#shorts",
-    "#barkleymarathon",
-    "#laufen",
-    "#extremsport",
-    "#rekord",
-    "#psyche",
-    "#viral"
-   ],
-   "tags": [
-    "barkley marathons",
-    "härtestes Rennen der Welt",
-    "ultramarathon",
-    "halluzinationen",
-    "laufen",
-    "extremsport"
-   ],
-   "thumbnail": {
-    "place": "forest",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "tree"
-    ],
-    "weather": "dark",
-    "image": "Exhausted runner crawling up a steep muddy hill at night, dramatic flashlight beam, close-up, exhausted expression, dark forest background",
-    "text": "NUR ZIEHEN ES DURCH"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "rot",
-     "hat": "cap",
-     "hair": "",
-     "hair_color": "braun",
-     "skin": "hell",
-     "gender": "m"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Nur vierzig Läufer starten beim härtesten Rennen der Welt.",
-     "image": "Exhausted runner standing in a dark foggy forest at night, looking at a steep mountain",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "härtesten Rennen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NUR 40 LÄUFER"
-     },
-     "see": "Vierzig Läufer stehen am Start im dunklen Wald beim Barkley Marathons.",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "stand",
-       "emotion": "tense",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Es gibt keine Markierungen, keine Karte und keinen Zeitplan für die Strecke.",
-     "image": "Runner holding a torn paper map in a gloomy forest, looking confused",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "keine Markierungen"
-     ],
-     "overlay": null,
-     "see": "Eine leere, unmarkierte Waldstrecke bei Nacht.",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "tree",
-      "rock"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wer mitmacht, muss innerhalb von sechzig Stunden hundertsechzig Kilometer bewältigen.",
-     "image": "Runner looking up at a massive steep hill covered in sharp briars",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "zoom_out",
-     "sfx": "tick",
-     "highlight": [
-      "sechzig Stunden"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "KILOMETER",
-      "value": 160
-     },
-     "see": "Eine Läuferin kämpft sich im Wald vorwärts.",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "tired",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dazu kommen dreizehntausend Höhenmeter, was dem Aufstieg zum Mount Everest entspricht.",
-     "image": "Runner climbing on all fours up a dangerously steep rocky cliff",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Mount Everest"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "EVEREST HÖHE"
-     },
-     "see": "Ein steiler Berg im Nebel wird erklommen.",
-     "time": "night",
-     "weather": "cold",
-     "props": [
-      "rock"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "tired",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "backdrop": {
-      "sky": "night",
-      "ground": "rock",
-      "elements": [
-       "mountains"
-      ]
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber das echte Problem ist nicht die Steigung, sondern der völlige Schlafmangel.",
-     "image": "Runner rubbing tired eyes, blinking rapidly in the dark forest",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Schlafmangel"
-     ],
-     "overlay": null,
-     "see": "Eine müde Läuferin hält sich den Kopf vor Erschöpfung.",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "sad",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach zwei Tagen ohne Schlaf fängt das Gehirn an, schwere Halluzinationen zu erzeugen.",
-     "image": "Runner staring blankly into the dark trees with glowing strange lights around",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "zwei Tage"
-     ],
-     "overlay": {
-      "type": "days",
-      "text": "KEIN SCHLAF",
-      "value": 2,
-      "sub": "3",
-      "label": "TAGE"
-     },
-     "see": "Das Gehirn zeigt schwere Halluzinationen im Wald.",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Läufer hören Stimmen aus den Büschen oder sehen Geister, die ihnen den Weg zeigen.",
-     "image": "Runner pointing fearfully at a dark shadow shaped like a person behind a tree",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "hören Stimmen"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "WARNUNG",
-      "color": "red"
-     },
-     "see": "Schattenhafte Gestalten tauchen zwischen den Büschen auf.",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Manche unterhalten sich stundenlang mit Steinen oder glauben, Bäume würden sie verfolgen.",
-     "image": "Runner talking anxiously to a large mossy rock on the ground",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "mit Steinen"
-     ],
-     "overlay": null,
-     "see": "Eine Läuferin redet mit Steinen im dunklen Wald.",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "rock"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein Teilnehmer rannte nackt durch den Schlamm, weil er dachte, er fliegt durch den Weltraum.",
-     "image": "Muddy runner sliding down a steep hill with arms spread wide like wings",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "nackt durch den Schlamm"
-     ],
-     "overlay": null,
-     "see": "Ein Teilnehmer rennt durch den Schlamm.",
-     "time": "night",
-     "weather": "rain",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "backdrop": {
-      "sky": "night",
-      "ground": "mud",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Warum bricht der Körper so ein, dass die Muskeln kein Glykogen mehr haben?",
-     "image": "Runner collapsing onto the wet ground, clutching burning legs",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Muskeln"
-     ],
-     "overlay": null,
-     "see": "Eine erschöpfte Läuferin bricht erschöpft im Matsch zusammen.",
-     "time": "night",
-     "weather": "rain",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "fall",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Trotzdem kämpfen sich die wenigen Überlebenden weiter durch die dunkle Nacht.",
-     "image": "Runner staggering forward with a small flashlight cutting through thick fog",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "durch die Nacht"
-     ],
-     "overlay": null,
-     "see": "Überlebende Läufer kämpfen sich weiter durch die Nacht.",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "tired",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jedes Jahr scheitern fast alle, weil das Zeitlimit gnadenlos abläuft.",
-     "image": "Clock ticking overlay showing zero while a runner looks at it in despair",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "zoom_out",
-     "sfx": "tick",
-     "highlight": [
-      "fast alle"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "99 PROZENT SCHEITERN"
-     },
-     "see": "Die Uhr läuft ab im finsteren Wald.",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "clock"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "In manchen Jahren erreicht nicht ein einziger Mensch das rettende Ziel.",
-     "image": "Empty wooden yellow gate in the middle of a gloomy forest, no one in sight",
-     "who": [],
-     "place": "forest",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "nicht ein einziger"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "KEIN SIEGER",
-      "color": "purple"
-     },
-     "see": "Niemand erreicht das Ziel, der Wald bleibt leer.",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "tree"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Welchen absurden und fast wertlosen Preis bekommt der Sieger am Ende wirklich?",
-     "image": "Runner looking down in disbelief at a small cheap plastic license plate",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "wertlos"
-     ],
-     "overlay": null,
-     "see": "Eine Frage stellt sich nach dem absurden Preis.",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Es gibt keine Medaille und kein Preisgeld für die unfassbare Quälerei.",
-     "image": "Runner holding an old dirty car license plate with a confused smile",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "kein Preisgeld"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "0 EURO"
-     },
-     "see": "Es gibt keine Medaillen oder Preisgelder.",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wer es schafft, bekommt nur ein einfaches Autokennzeichen aus einem alten Regal.",
-     "image": "Close-up of a dirty old license plate attached to a wooden yellow gate",
-     "who": [],
-     "place": "cabin",
-     "camera": "insert",
-     "sfx": "ding",
-     "highlight": [
-      "Autokennzeichen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DER PREIS"
-     },
-     "see": "Ein altes Autokennzeichen hängt an einem Regal.",
-     "time": "night",
-     "props": [
-      "shelf"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "weather": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Genau deshalb starten jedes Jahr wieder Dutzende Verrückte in diesen finsteren Wald.",
-     "image": "Large group of tired runners standing at the starting gate in the dark forest",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Dutzende Verrückte"
-     ],
-     "overlay": null,
-     "see": "Dutzende Verrückte starten erneut in den finsteren Wald.",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "startnummer",
-   "schlamm"
-  ],
-  "title": "Das härteste Rennen der Welt: Warum Läufer halluzinieren",
-  "created": 1797960844.6663206
- },
  "2026-12-23 13:00": {
   "category": "grusel",
   "topic": "Vier unheimliche Dinge, die dein Gehirn erfindet, wenn du nachts im Dunkeln aufwachst",
@@ -2846,5 +2172,709 @@
   ],
   "title": "Warum wir bei Schreck seltsame Geräusche machen",
   "created": 1798046721.6141708
+ },
+ "2026-12-24 13:00": {
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, deinen WLAN-Router nachts um 3:12 Uhr vom Strom zu trennen – bis am letzten Tag deine offline-Geräte anfangen, Nachrichten von deinem zukünftigen Ich zu empfangen.",
+  "trend": null,
+  "script": {
+   "title": "Unbekannte Nummer schickt Countdown und Router-Befehl",
+   "description": "Drei Uhr zwölf und eine unbekannte Nummer schickt dir seltsame Befehle.\nDein WLAN-Router muss vom Strom, bis offline-Geräte plötzlich Nachrichten aus der Zukunft empfangen.\nHast du dein WLAN heute Nacht angelassen?",
+   "hashtags": [
+    "#shorts",
+    "#mystery",
+    "#countdown",
+    "#creepy",
+    "#schleife",
+    "#viral",
+    "#fyp",
+    "#deutsch"
+   ],
+   "tags": [
+    "unbekannte nummer",
+    "countdown",
+    "router",
+    "zukunft",
+    "geheimnis",
+    "handy",
+    "nachricht",
+    "schlafzimmer"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "phone"
+    ],
+    "weather": "",
+    "image": "Close-up of a terrified person in a dark bedroom holding a glowing smartphone showing a timer, eerie green light",
+    "text": "3:12 UHR"
+   },
+   "wishes": [
+    "router",
+    "wecker"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hat": "",
+     "hair": "kurz",
+     "hair_color": "schwarz",
+     "skin": "hell",
+     "gender": "m"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Eine unbekannte Nummer schickt dir einen täglichen Countdown.",
+     "image": "Close-up of a smartphone on a nightstand vibrating in the dark bedroom.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Drei Uhr zwölf",
+      "Handy"
+     ],
+     "hud": "3:12 UHR",
+     "overlay": null,
+     "see": "Eine unbekannte Nummer schickt dir einen täglichen Countdown auf dem Handy.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Auf dem Display erscheint eine düstere Nachricht mit einer roten Warnung am Ende.",
+     "image": "Close-up of the phone screen showing an incoming message in the dark room.",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Nachricht",
+      "Warnung"
+     ],
+     "overlay": {
+      "type": "message",
+      "kicker": "UNBEKANNT",
+      "lines": [
+       "Trenn den Router",
+       "jederlei Strom",
+       "bevor es zu spät ist.",
+       "!Öffne niemals die Tür."
+      ]
+     },
+     "see": "Auf dem Display erscheint eine düstere Nachricht mit einer roten Warnung am Ende.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du lachst kurz auf, hältst es für einen schlechten Scherz und löschst die SMS sofort.",
+     "image": "A person sitting up in bed, looking at the phone with a skeptical smile.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Scherz",
+      "löschst"
+     ],
+     "overlay": null,
+     "see": "Du lachst kurz auf, hältst es für einen schlechten Scherz und löschst die SMS sofort.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "laugh",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, das ist ein dummer Bot. Falsch, denn der Absender kennt jedes Detail deines Lebens.",
+     "image": "A phone displaying a new text message on the screen with a notification badge.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Beweis",
+      "Absender"
+     ],
+     "overlay": null,
+     "see": "Du denkst, das ist ein dummer Bot. Falsch, denn der Absender kennt jedes Detail.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
+     "image": "Open fridge revealing a single half pizza and an old broken umbrella inside.",
+     "who": [],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Kühlschrank",
+      "Pizza"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "ES STIMMT"
+     },
+     "props": [
+      "fridge",
+      "pizza"
+     ],
+     "see": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
+     "time": "day",
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du gehst in die Küche, öffnest die Tür und es stimmt Wort für Wort.",
+     "image": "A shocked person staring into the brightly lit fridge at night.",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Küche",
+      "stimmt"
+     ],
+     "overlay": null,
+     "props": [
+      "fridge"
+     ],
+     "see": "Du gehst in die Küche, öffnest die Tür und es stimmt Wort für Wort.",
+     "time": "day",
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am nächsten Morgen leuchtet eine unheimliche Kapitelkarte auf deinem Bildschirm auf.",
+     "image": "Dark screen with glowing bold numbers counting down the remaining time.",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Kapitelkarte",
+      "Bildschirm"
+     ],
+     "overlay": {
+      "type": "chapter",
+      "value": "7",
+      "text": "TAGE ÜBRIG"
+     },
+     "see": "Am nächsten Morgen leuchtet eine unheimliche Kapitelkarte auf deinem Bildschirm auf.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jeden Tag folgt eine neue, völlig verrückte Anweisung, aber was passiert, wenn du sie ignorierst?",
+     "image": "A person writing down mysterious instructions on a notepad at a desk.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Anweisung",
+      "befolgen"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "REGEL #1",
+      "text": "Kaufe dreihundert Dosen"
+     },
+     "props": [
+      "phone"
+     ],
+     "see": "Jeden Tag folgt eine neue Anweisung, aber was passiert, wenn du sie ignorierst?",
+     "time": "day",
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du kaufst Berge von Konserven und versteckst sie im dunklen Keller.",
+     "image": "Stacks of food cans piled up high in a dark basement corner.",
+     "who": [],
+     "place": "basement",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Konserven",
+      "Keller"
+     ],
+     "overlay": null,
+     "props": [
+      "cans",
+      "shelf"
+     ],
+     "see": "Du kaufst Berge von Konserven und versteckst sie im dunklen Keller.",
+     "time": "night",
+     "weather": "dark",
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Zeit läuft ab und die Tage schmelzen dahin wie Eis in der Sonne.",
+     "image": "A calendar flipping pages quickly with numbers dropping down.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "tick",
+     "highlight": [
+      "Zeit",
+      "Tage"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "5 TAGE"
+     },
+     "see": "Die Zeit läuft ab und die Tage schmelzen dahin.",
+     "time": "day",
+     "props": [
+      "clock"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Nachbar wird misstrauisch und beobachtet dein Fenster jede Nacht.",
+     "image": "A curious neighbor peeking through a window blind from outside.",
+     "who": [],
+     "place": "street",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Nachbar",
+      "misstrauisch"
+     ],
+     "overlay": null,
+     "see": "Dein Nachbar wird misstrauisch und beobachtet dein Fenster jede Nacht.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "worried",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Im Fernsehen läuft plötzlich eine seltsame Eilmeldung über Stromausfälle.",
+     "image": "A television screen showing a breaking news broadcast in a dark room.",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Fernsehn",
+      "Eilmeldung"
+     ],
+     "overlay": {
+      "type": "news",
+      "kicker": "NACHRICHTEN",
+      "text": "STROMAUSFALL IM LAND",
+      "sub": "Netzwerke offline"
+     },
+     "props": [
+      "tv"
+     ],
+     "see": "Im Fernsehen läuft plötzlich eine seltsame Eilmeldung über Stromausfälle.",
+     "time": "night",
+     "actors": [],
+     "shot": "graphic",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nur noch drei Tage bleiben, bis der Countdown endgültig abläuft.",
+     "image": "Digital clock glowing in the dark showing the number three.",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "drei Tage",
+      "Countdown"
+     ],
+     "overlay": {
+      "type": "chapter",
+      "value": "3",
+      "text": "TAGE ÜBRIG"
+     },
+     "see": "Nur noch drei Tage bleiben, bis der Countdown endgültig abläuft.",
+     "time": "night",
+     "props": [
+      "clock"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du trennst den Router jede Nacht pünktlich um drei Uhr zwölf vom Netz.",
+     "image": "A hand pulling a power plug out of the wall socket near a blinking router.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Router",
+      "Netz"
+     ],
+     "overlay": null,
+     "props": [
+      "router"
+     ],
+     "see": "Du trennst den Router jede Nacht pünktlich um drei Uhr zwölf vom Netz.",
+     "time": "night",
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am letzten Tag passiert das Unfassbare und alle offline-Geräte erwachen zum Leben.",
+     "image": "Multiple old disconnected devices and lamps turning on by themselves simultaneously.",
+     "who": [],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "letzten Tag",
+      "Geräte"
+     ],
+     "overlay": {
+      "type": "chapter",
+      "value": "1",
+      "text": "TAG ÜBRIG"
+     },
+     "see": "Am letzten Tag passiert das Unfassbare und alle offline-Geräte erwachen zum Leben.",
+     "time": "night",
+     "props": [
+      "wecker"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein alter Wecker tippt eine Nachricht im Display ein, obwohl er kein Internet hat.",
+     "image": "An old digital clock displaying flashing warning text on its small screen.",
+     "who": [],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Wecker",
+      "Nachricht"
+     ],
+     "overlay": null,
+     "props": [
+      "wecker"
+     ],
+     "see": "Dein alter Wecker tippt eine Nachricht im Display ein, obwohl er kein Internet hat.",
+     "time": "night",
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Buchstaben formen einen Satz, der dir sofort das Blut in den Adern gefrieren lässt.",
+     "image": "Close-up of the clock screen showing glowing letters in the dark.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Buchstaben",
+      "Blut"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ICH BIN DU"
+     },
+     "see": "Die Buchstaben formen einen Satz, der dir sofort das Blut in den Adern gefrieren lässt.",
+     "time": "night",
+     "props": [
+      "wecker"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es sind Nachrichten von deinem zukünftigen Ich aus einer zerstörten Welt.",
+     "image": "A person staring at the glowing device with wide eyes in absolute shock.",
+     "who": [
+      "du"
+     ],
+     "place": "ruins",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "zukünftigen Ich",
+      "Welt"
+     ],
+     "overlay": null,
+     "see": "Es sind Nachrichten von deinem zukünftigen Ich aus einer zerstörten Welt.",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "rock",
+      "elements": [
+       "ruins"
+      ]
+     },
+     "time": "night",
+     "weather": "storm",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Drei Uhr zwölf. Dein Handy vibriert im dunklen Raum mit einer unbekannten Nummer.",
+     "image": "Close-up of the smartphone on the nightstand starting to vibrate again.",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Drei Uhr zwölf",
+      "Handy"
+     ],
+     "hud": "3:12 UHR",
+     "overlay": null,
+     "see": "Drei Uhr zwölf. Dein Handy vibriert im dunklen Raum mit einer unbekannten Nummer.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    }
+   ],
+   "hud": "3:12 UHR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Unbekannte Nummer schickt Countdown und Router-Befehl",
+  "created": 1798057611.0411327
  }
 }
