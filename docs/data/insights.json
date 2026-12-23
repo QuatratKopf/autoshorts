@@ -1,5 +1,5 @@
 {
- "updated": 1797988798.9219596,
+ "updated": 1797990600.5627172,
  "enough": true,
  "counted": 108,
  "total": 109,
@@ -18,10 +18,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 15,
-   "avg_views": 1780,
+   "avg_views": 1781,
    "avg_likes": 48.2,
    "like_rate": 2.71,
-   "avg_score": 2531
+   "avg_score": 2532
   },
   {
    "slug": "liebe",
@@ -143,8 +143,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "schickt",
   "spiegel",
   "remix",
@@ -156,21 +156,21 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2773,
+   "views": 2774,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6923
+   "score": 6924
   },
   {
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3690,
+   "views": 3691,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5215
+   "score": 5216
   },
   {
    "id": 168,
