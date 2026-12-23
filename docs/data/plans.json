@@ -1,554 +1,4 @@
 {
- "2026-12-22 13:00": {
-  "category": "mysterien",
-  "topic": "Das ungelöste Rätsel von JonBenét Ramsey: Was in jener Weihnachtsnacht wirklich geschah",
-  "trend": {
-   "title": "Killing of JonBenét Ramsey",
-   "source": "Wikipedia",
-   "news": [],
-   "summary": "1996 unsolved murder in Boulder, Colorado, US – Late on the night of December 25 or during the early morning hours of December 26, 1996, six‑year‑old JonBenét Patricia Ramsey was murdered in her family's home at 755 15th Street in Boulder, Colorado. She was reported missing early on December 26, and her body was found about seven hours later in the basement of the house. Her skull had an 8.5 in (220 mm) fracture on the right side of her head, and a garrote was tied around her neck. The autopsy determined that the cause of death was asphyxia by strangulation associated with craniocerebral trauma, and the case was ruled a homicide."
-  },
-  "script": {
-   "title": "Das ungelöste Rätsel von JonBenét Ramsey",
-   "description": "Was geschah in jener Weihnachtsnacht?\nDie sechsjährige JonBenét Ramsey wurde tot im Keller gefunden.\nWer hat diesen Mord begangen?",
-   "hashtags": [
-    "#shorts",
-    "#truecrime",
-    "#mystery",
-    "#jonbenetramsey",
-    "#unsolved",
-    "#foryou"
-   ],
-   "tags": [
-    "JonBenét Ramsey",
-    "mysterium",
-    "true crime deutsch",
-    "ungelöster fall",
-    "boulder colorado"
-   ],
-   "thumbnail": {
-    "place": "basement",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "schädel"
-    ],
-    "weather": "",
-    "image": "Close-up of a wrapped Christmas gift in a dark room with a mysterious shadow, high contrast, cinematic lighting",
-    "text": "WAS GESCHAH IN DER NACHT?"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "detektiv": {
-     "shirt": "grau",
-     "hat": "cap",
-     "hair": "",
-     "glasses": false,
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Sechsjähriges Mädchen an Weihnachten tot im Keller gefunden.",
-     "image": "A wrapped present on a cold basement floor",
-     "who": [],
-     "place": "basement",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "Weihnachten",
-      "tot im Keller"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "25. DEZEMBER 1996"
-     },
-     "see": "Sechsjähriges Mädchen an Weihnachten tot im Keller gefunden",
-     "time": "night",
-     "props": [
-      "schädel"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "Dark and eerie basement with concrete walls and stairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dieser Fall schockierte ganz Amerika und bleibt bis heute absolut rätselhaft.",
-     "image": "A detective looking down with a serious expression",
-     "who": [
-      "detektiv"
-     ],
-     "place": "worldmap",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "schockierte ganz Amerika",
-      "rätselhaft"
-     ],
-     "overlay": null,
-     "see": "Dieser Fall schockierte ganz Amerika und bleibt rätselhaft",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "detektiv",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am Morgen des sechsundzwanzigsten Dezembers lag eine handschriftliche Lösegeldforderung im Haus.",
-     "image": "A handwritten letter on a wooden kitchen table",
-     "who": [],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Lösegeldforderung",
-      "im Haus"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "118.000 DOLLAR"
-     },
-     "see": "Eine handschriftliche Lösegeldforderung lag im Haus",
-     "time": "day",
-     "props": [
-      "briefumschlag",
-      "table"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst an ein zufälliges Verbrechen, doch die Summe entsprach exakt dem Jahresbonus des Vaters.",
-     "image": "A close up of numbers written on paper",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Jahresbonus",
-      "des Vaters"
-     ],
-     "overlay": null,
-     "see": "Die Summe entsprach exakt dem Jahresbonus des Vaters",
-     "time": "day",
-     "props": [
-      "money",
-      "table"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Stunden später entdeckte der Vater das Kind, aber wer hatte sie dort unten eingesperrt?",
-     "image": "A father opening a heavy wooden basement door",
-     "who": [
-      "detektiv"
-     ],
-     "place": "basement",
-     "camera": "pan_left",
-     "sfx": "whoosh",
-     "highlight": [
-      "vermisste Kind",
-      "im verborgenen Kellerraum"
-     ],
-     "overlay": null,
-     "see": "Stunden später entdeckte der Vater das Kind im Keller",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "detektiv",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "Dark and eerie basement with concrete walls and stairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "JonBenét wies schwere Kopfverletzungen und Spuren von Strangulation auf.",
-     "image": "A dark hallway with a flickering light bulb",
-     "who": [],
-     "place": "basement",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Kopfverletzungen",
-      "Strangulation"
-     ],
-     "overlay": null,
-     "see": "JonBenét wies schwere Kopfverletzungen auf",
-     "time": "night",
-     "props": [],
-     "actors": [],
-     "shot": "insert",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "Dark and eerie basement with concrete walls and stairs",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Autopsie ergab, dass die Schale ihres Schädels stark gebrochen war.",
-     "image": "An x-ray showing a cracked skull outline",
-     "who": [],
-     "place": "lab",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Schädel",
-      "stark gebrochen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "22 ZENTIMETER"
-     },
-     "see": "Die Autopsie ergab einen starken Schädelfruch",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Polizisten machten sofort fatale Fehler bei der Sicherung des Tatorts.",
-     "image": "Police tape crisscrossing across a dark room",
-     "who": [
-      "detektiv"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "fatale Fehler",
-      "Tatort"
-     ],
-     "overlay": null,
-     "see": "Polizisten machten sofort fatale Fehler am Tatort",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "detektiv",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Freunde der Familie durften sich frei im Haus bewegen und Spuren verwischen.",
-     "image": "Several people walking around inside a living room",
-     "who": [],
-     "place": "livingroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Spuren verwischen"
-     ],
-     "overlay": null,
-     "see": "Freunde der Familie bewegten sich frei im Haus",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sogar die Leiche wurde von einem Familienmitglied aus dem Raum getragen.",
-     "image": "A person carrying a covered burden up basement stairs",
-     "who": [],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Leiche",
-      "getragen"
-     ],
-     "overlay": null,
-     "see": "Sogar die Leiche wurde aus dem Raum getragen",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dadurch gingen wichtige biologische Spuren für immer verloren.",
-     "image": "Microscopic view of dust particles floating in air",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "biologische Spuren",
-      "verloren"
-     ],
-     "overlay": null,
-     "see": "Wichtige biologische Spuren gingen für immer verloren",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Schnell gerieten die Eltern selbst unter massiven Verdacht der Ermittler.",
-     "image": "A portrait frame standing on a dusty shelf",
-     "who": [],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Eltern",
-      "unter Verdacht"
-     ],
-     "overlay": null,
-     "see": "Schnell gerieten die Eltern unter massiven Verdacht",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Experten stritten jahrelang über die Echtheit des merkwürdigen Lösegeldbriefs.",
-     "image": "A magnifying glass held over handwritten pages",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Lösegeldbriefs"
-     ],
-     "overlay": null,
-     "see": "Experten stritten über die Echtheit des Lösegeldbriefs",
-     "time": "day",
-     "props": [
-      "briefumschlag"
-     ],
-     "actors": [],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "worried",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Brief war zweieinhalb Seiten lang und stammte direkt aus dem Haus.",
-     "image": "Sheets of paper scattered across a dark desk",
-     "who": [],
-     "place": "office",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "aus dem Haus"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "2,5 SEITEN"
-     },
-     "see": "Der Brief war zweieinhalb Seiten lang",
-     "time": "day",
-     "props": [
-      "briefumschlag"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jahre später wurden die Eltern durch neue DNA-Analysen offiziell entlastet.",
-     "image": "A scientific test tube glowing under blue light",
-     "who": [],
-     "place": "lab",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "DNA-Analysen",
-      "entlastet"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "FREIGESPROCHEN",
-      "color": "green"
-     },
-     "see": "Jahre später wurden die Eltern durch DNA entlastet",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch bis heute wurde kein einziger Verdächtiger wegen des Verbrechens verurteilt.",
-     "image": "An open doorway leading into pitch black darkness",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "kein Verdächtiger",
-      "verurteilt"
-     ],
-     "overlay": null,
-     "see": "Kein Verdächtiger wurde bis heute verurteilt",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Unzählige Theorien beschäftigen True Crime Fans auf der ganzen Welt.",
-     "image": "A corkboard covered with red strings and newspaper clippings",
-     "who": [
-      "detektiv"
-     ],
-     "place": "worldmap",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Unzählige Theorien",
-      "True Crime Fans"
-     ],
-     "overlay": null,
-     "see": "Unzählige Theorien beschäftigen True Crime Fans weltweit",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "detektiv",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "War es ein Einbrecher aus der Nachbarschaft oder eine Vertuschung?",
-     "image": "A shadow moving behind a frosted glass window",
-     "who": [],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Einbrecher",
-      "Vertuschung"
-     ],
-     "overlay": null,
-     "see": "War es ein Einbrecher oder eine Vertuschung",
-     "time": "night",
-     "props": [],
-     "actors": [],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "dna-spur"
-  ],
-  "title": "Das ungelöste Rätsel von JonBenét Ramsey",
-  "created": 1797884395.4037828
- },
  "2026-12-22 18:00": {
   "category": "vergleich",
   "topic": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient wirklich mehr?",
@@ -2720,5 +2170,717 @@
   ],
   "title": "Vier Dinge, die dein Gehirn nachts erfindet",
   "created": 1797970529.0588722
+ },
+ "2026-12-23 18:00": {
+  "category": "whatif",
+  "topic": "Was wäre, wenn zwei Gewehrkugeln frontal in der Luft kollidieren?",
+  "trend": null,
+  "script": {
+   "title": "Wenn zwei Gewehrkugeln in der Luft kollidieren",
+   "description": "Was passiert bei einem Frontalzusammenstoß von zwei Projektilen?\nErfahre die wahre Physik hinter diesem ultra-seltenen Phänomen.\nHast du so etwas schon mal gesehen?",
+   "hashtags": [
+    "#shorts",
+    "#physics",
+    "#science",
+    "#wissen",
+    "#gewehr",
+    "#fyp",
+    "#viral",
+    "#foryou"
+   ],
+   "tags": [
+    "gewehrkugeln",
+    "physik",
+    "kollision",
+    "projektil",
+    "experiment",
+    "wissen"
+   ],
+   "thumbnail": {
+    "place": "fields",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "pistole"
+    ],
+    "weather": "",
+    "image": "Close-up of two bullets colliding in mid-air with sparks and explosion, high contrast, dark background",
+    "text": "KUGEL GEGEN KUGEL"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "rot",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "m",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Zwei Gewehrkugeln rasen mit Mach zwei frontal aufeinander zu.",
+     "image": "Two bullets flying towards each other in mid-air, high speed motion blur",
+     "who": [
+      "du"
+     ],
+     "place": "fields",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Mach zwei",
+      "frontal"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "card",
+      "text": "MACH 2"
+     },
+     "see": "Zwei Gewehrkugeln rasen mit Mach zwei frontal aufeinander zu auf dem Feld.",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "fields"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "pistole"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Was in der nächsten Sekunde passiert, ist Physik in ihrer extremsten Form.",
+     "image": "High-speed camera view of a bullet speeding through a sterile lab",
+     "who": [],
+     "place": "lab",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "achthundert Meter"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Was in der nächsten Sekunde passiert, ist Physik in ihrer extremsten Form im Labor.",
+     "time": "day",
+     "props": [
+      "messgerät"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Nach nur einer Millisekunde treffen sich die Projektile im freien Feld.",
+     "image": "Two bullets about to impact dead center, sparks beginning to fly",
+     "who": [],
+     "place": "fields",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Millisekunde",
+      "treffen"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "pulse",
+      "value": "1",
+      "label": "MILLISEKUNDE"
+     },
+     "see": "Nach nur einer Millisekunde treffen sich die Projektile im freien Feld.",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "fields"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "pistole"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Du denkst an einen simplen Abpraller? Falsch, die Wucht ist absolut brutal.",
+     "image": "Explosive impact of two metal objects crashing together, shockwave",
+     "who": [],
+     "place": "fields",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Wucht",
+      "brutal"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Du denkst an einen simplen Abpraller? Falsch, die Wucht ist absolut brutal.",
+     "time": "day",
+     "props": [
+      "pistole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "tense",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "fields"
+      ]
+     },
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Blei und Kupfer verhalten sich in diesem Moment plötzlich wie flüssiges Wasser.",
+     "image": "Molten metal splashing like water upon impact, extreme close-up",
+     "who": [],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "flüssiges Wasser"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "card",
+      "text": "FLÜSSIGES BLEI"
+     },
+     "see": "Blei und Kupfer verhalten sich in diesem Moment plötzlich wie flüssiges Wasser.",
+     "time": "day",
+     "props": [
+      "glasscheibe"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Beide Kugeln verformen sich dabei extrem stark durch den heftigen Aufprall.",
+     "image": "Cloud of glowing metal fragments and sparks expanding outward",
+     "who": [],
+     "place": "fields",
+     "camera": "shake",
+     "sfx": "none",
+     "highlight": [
+      "zerbersten",
+      "Metalldampf"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Beide Kugeln verformen sich dabei extrem stark durch den heftigen Aufprall.",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "fields"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "pistole"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Die kinetische Energie verwandelt sich blitzartig in pure thermische Energie.",
+     "image": "Thermal imaging view of the extreme heat spike at the collision point",
+     "who": [],
+     "place": "lab",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "thermische Energie"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "thermo",
+      "value": 1200
+     },
+     "see": "Die kinetische Energie verwandelt sich blitzartig in pure thermische Energie.",
+     "time": "day",
+     "props": [
+      "schweißbrenner"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Dabei entsteht eine kleine aber extrem helle Mini-Explosion aus Funken.",
+     "image": "Bright flash of white sparks bursting in a dark testing room",
+     "who": [],
+     "place": "fields",
+     "camera": "pan_right",
+     "sfx": "pop",
+     "highlight": [
+      "Mini-Explosion",
+      "Funken"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Dabei entsteht eine kleine aber extrem helle Mini-Explosion aus Funken.",
+     "backdrop": {
+      "sky": "night",
+      "ground": "grass",
+      "elements": [
+       "fields"
+      ]
+     },
+     "time": "night",
+     "props": [
+      "explosion"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Die Schockwelle breitet sich sofort mit doppeltem Überschall in der Luft aus.",
+     "image": "Circular shockwave ripple visible in the air over the shooting range",
+     "who": [],
+     "place": "fields",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Schockwelle",
+      "Überschall"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Die Schockwelle breitet sich sofort mit doppeltem Überschall in der Luft aus.",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "fields"
+      ]
+     },
+     "time": "day",
+     "weather": "storm",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Am Ende fällt von dem zersplitterten Metall meist nur noch feiner Staub herab.",
+     "image": "Small glowing molten pit on a metal plate target",
+     "who": [],
+     "place": "fields",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Krater",
+      "geschmolzenem Metall"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Am Ende fällt von dem zersplitterten Metall meist nur noch feiner Staub herab.",
+     "backdrop": {
+      "sky": "day",
+      "ground": "soil",
+      "elements": [
+       "fields"
+      ]
+     },
+     "time": "day",
+     "weather": "ash",
+     "props": [
+      "trash"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Manchmal verkeilen sich die beiden Projektile auch zu einem einzigen bizarren Kunstwerk.",
+     "image": "Two deformed bullets fused tightly together into a strange metallic sculpture",
+     "who": [],
+     "place": "lab",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "verkeilen",
+      "Kunstwerk"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "card",
+      "text": "PERFEKT VERFROREN"
+     },
+     "see": "Manchmal verkeilen sich die beiden Projektile auch zu einem einzigen bizarren Kunstwerk.",
+     "time": "day",
+     "props": [
+      "knochen"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Dieses Phänomen nennt sich in der Ballistik schlicht ein perfekter Jackpot.",
+     "image": "Close-up of the fused bullet mass rotating slowly on a stand",
+     "who": [],
+     "place": "lab",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Jackpot"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Dieses Phänomen nennt sich in der Ballistik schlicht ein perfekter Jackpot.",
+     "time": "day",
+     "props": [
+      "pokal"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Die Wahrscheinlichkeit dafür ist extrem gering und passiert fast nie.",
+     "image": "A large number counter spinning fast with red numbers",
+     "who": [],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "eins zu einer Million"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "counter",
+      "label": "CHANCE",
+      "value": 1,
+      "unit": "ZU 1.000.000"
+     },
+     "see": "Die Wahrscheinlichkeit dafür ist extrem gering und passiert fast nie.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Selbst auf Schießständen passiert das nie, oder etwa doch im Krieg?",
+     "image": "Empty outdoor shooting range under a cloudy sky",
+     "who": [],
+     "place": "graveyard",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Wunder",
+      "fast nie"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Selbst auf Schießständen passiert das nie, oder etwa doch im Krieg?",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "soil",
+      "elements": [
+       "ruins"
+      ]
+     },
+     "time": "day",
+     "weather": "storm",
+     "props": [
+      "pistole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Doch im Ersten Weltkrieg wurde exakt das tatsächlich mehrfach dokumentiert.",
+     "image": "Old historical sepia-toned images of trenches and soldiers",
+     "who": [],
+     "place": "oldtown",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Ersten Weltkrieg",
+      "dokumentiert"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "tag",
+      "text": "HISTORISCH"
+     },
+     "see": "Doch im Ersten Weltkrieg wurde exakt das tatsächlich mehrfach dokumentiert.",
+     "time": "day",
+     "props": [
+      "gesetzbuch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Soldaten schossen damals zufällig gleichzeitig auf denselben Punkt im Schützengraben.",
+     "image": "Soldiers firing rifles out of a muddy trench in historical setting",
+     "who": [],
+     "place": "cave",
+     "camera": "shake",
+     "sfx": "none",
+     "highlight": [
+      "Schützengraben"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Soldaten schossen damals zufällig gleichzeitig auf denselben Punkt im Schützengraben.",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "rock",
+      "elements": [
+       "ruins"
+      ]
+     },
+     "time": "day",
+     "weather": "storm",
+     "props": [
+      "pistole"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "crowd": "panic",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Die verschmolzenen Kugeln hängen heute noch als Museumsstück in England.",
+     "image": "Glass display case in a museum showing fused bullets on a velvet pillow",
+     "who": [],
+     "place": "roymuseum",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Museumsstück",
+      "England"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Die verschmolzenen Kugeln hängen heute noch als Museumsstück in England.",
+     "time": "day",
+     "props": [
+      "pokal"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Ein physikalisches Wunder aus purem Zufall und absoluter Präzision.",
+     "image": "Close-up of the unique bullet sculpture gleaming under museum lights",
+     "who": [],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Zufall",
+      "Präzision"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Ein physikalisches Wunder aus purem Zufall und absoluter Präzision.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Ein echtes Wunder der Physik, das selbst Experten staunen lässt.",
+     "image": "Person looking thoughtfully at the camera with raised eyebrows",
+     "who": [
+      "du"
+     ],
+     "place": "lab",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Schicksal",
+      "Zufall"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Ein echtes Wunder der Physik, das selbst Experten staunen lässt.",
+     "time": "day",
+     "props": [
+      "lupe"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "schützengraben"
+  ],
+  "title": "Wenn zwei Gewehrkugeln in der Luft kollidieren",
+  "created": 1798028659.4133997
  }
 }

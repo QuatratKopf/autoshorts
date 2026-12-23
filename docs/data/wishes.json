@@ -1237,8 +1237,8 @@
   "last": "Trinken Fische wirklich Ozeanwasser? Der salzigste Trick im Meer"
  },
  "schatten": {
-  "n": 1,
-  "last": "Warum wir lachen, wenn jemand stolpert (Mein Schatten-Drama)"
+  "n": 2,
+  "last": "Horrorfilm nachts geschaut: Was dein Handy im Dunkeln macht"
  },
  "strohhalm": {
   "n": 1,
@@ -1443,5 +1443,9 @@
  "busch": {
   "n": 1,
   "last": "Vier Dinge, die dein Gehirn nachts erfindet"
+ },
+ "schützengraben": {
+  "n": 1,
+  "last": "Wenn zwei Gewehrkugeln in der Luft kollidieren"
  }
 }

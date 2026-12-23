@@ -15440,5 +15440,48 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch schlamm. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 372,
+  "category": "grusel",
+  "topic": "Was passiert, wenn du nachts nach einem Horrorfilm auf dein Handy schaust",
+  "status": "rendered",
+  "created": 1798027871.7425382,
+  "title": "Horrorfilm nachts geschaut: Was dein Handy im Dunkeln macht",
+  "description": "Schaust du nachts im Dunkeln noch kurz auf dein Handy?\nWarum dein Gehirn nach einem Horrorfilm plötzlich Schatten an der Wand sieht.\nMachst du das Licht beim Schlafen komplett aus oder lässt du es an?",
+  "hashtags": [
+   "#shorts",
+   "#grusel",
+   "#creepy",
+   "#horrorfilm",
+   "#viral",
+   "#deutschland",
+   "#fakten"
+  ],
+  "tags": [
+   "horrorfilm nachts",
+   "handy im dunkeln",
+   "gruselgeschichte",
+   "gehirn spielt streiche",
+   "schockmoment",
+   "unheimlich",
+   "schlafzimmer grusel"
+  ],
+  "thumb_text": "SCHAU NICHT HIN",
+  "missing": [
+   "schatten"
+  ],
+  "cover_ms": 82589,
+  "yt_duration": 75.1,
+  "duration": 82.5,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch schatten. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]
