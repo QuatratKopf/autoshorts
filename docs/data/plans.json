@@ -1,800 +1,4 @@
 {
- "2026-12-22 18:00": {
-  "category": "vergleich",
-  "topic": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient wirklich mehr?",
-  "trend": null,
-  "script": {
-   "title": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient mehr?",
-   "description": "Sneaker-Reseller oder Shisha-Bar-Besitzer?\nWir rechnen nach, wer am Monatsende wirklich reicher ist.\nZu wem würdest du gehen? Schreib es in die Kommentare.",
-   "hashtags": [
-    "#shorts",
-    "#fyp",
-    "#viral",
-    "#business",
-    "#geld",
-    "#vergleich",
-    "#deutschland"
-   ],
-   "tags": [
-    "sneaker reseller",
-    "shisha bar",
-    "wer verdient mehr",
-    "geld verdienen",
-    "business vergleich",
-    "einnahmen"
-   ],
-   "thumbnail": {
-    "place": "street",
-    "time": "day",
-    "actor": "leo",
-    "action": "talk",
-    "emotion": "happy",
-    "props": [
-     "schuh"
-    ],
-    "weather": "",
-    "image": "Close-up of a sneaker reseller holding a rare shoe next to a glowing shisha, dramatic lighting, shocked expression, empty space in upper third",
-    "text": "WER GEWINNT?"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "leo": {
-     "shirt": "rot",
-     "hat": "cap",
-     "hair": "short",
-     "hair_color": "schwarz",
-     "gender": "m",
-     "skin": "hell"
-    },
-    "sam": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "braun",
-     "gender": "m",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient wirklich mehr?",
-     "image": "Leo holding a fresh sneaker box and Sam holding a shisha hose, standing side by side on a shopping street",
-     "who": [
-      "leo",
-      "sam"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Sneaker-Reseller",
-      "Shisha-Bar-Besitzer"
-     ],
-     "overlay": {
-      "type": "versus",
-      "left": "RESELLER",
-      "right": "SHISHA",
-      "kicker": "DUELL"
-     },
-     "see": "Leo und Sam stehen auf der Strasse im Duell gegeneinander.",
-     "time": "day",
-     "props": [
-      "schuh",
-      "shisha"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "A busy German shopping street with modern storefronts and bright daylight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am Ende hat nur einer von beiden echtes Geld auf dem Konto.",
-     "image": "Leo holding a rare shoe up to inspect it carefully in a bright room",
-     "who": [
-      "leo"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Runde eins",
-      "seltene Treter"
-     ],
-     "overlay": null,
-     "see": "Leo zaubert echtes Geld hervor.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "to": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Pro Paar nimmt er dreihundert Euro, rein angenommen als Beispiel.",
-     "image": "Leo pointing at a price tag attached to a brand new shoe box",
-     "who": [
-      "leo"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dreihundert Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "300 EURO"
-     },
-     "see": "Ein einzelner Sneaker liegt als Beispiel auf dem Tisch.",
-     "time": "day",
-     "props": [
-      "schuh"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach Abzug von Steuern bleiben hundert Euro, aber wer zahlt den Versand?",
-     "image": "Leo counting a pile of cash on a table with a serious expression",
-     "who": [
-      "leo"
-     ],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "hundert Euro"
-     ],
-     "overlay": {
-      "type": "number",
-      "kicker": "GEWINN",
-      "value": "100 €",
-      "label": "PRO PAAR"
-     },
-     "see": "Leo rechnet am Tisch mit Geld und Kartons.",
-     "time": "day",
-     "props": [
-      "box",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "to": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Runde zwei, der Shisha-Bar-Besitzer Sam mit seiner Marotte.",
-     "image": "Sam wiping down a glass shisha bowl while wearing a gold watch",
-     "who": [
-      "sam"
-     ],
-     "place": "restaurant",
-     "camera": "pan_left",
-     "sfx": "ding",
-     "highlight": [
-      "Runde zwei",
-      "Marotte"
-     ],
-     "overlay": {
-      "type": "round",
-      "kicker": "RUNDE 2",
-      "text": "SHISHA"
-     },
-     "see": "Sam steht in seiner Shisha-Bar bereit.",
-     "time": "day",
-     "props": [
-      "shisha"
-     ],
-     "actors": [
-      {
-       "id": "sam",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "to": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jeder Kopf kostet zwanzig Euro, Tabak und Kohle kosten fünf.",
-     "image": "Sam packing tobacco into a clay bowl on a wooden counter",
-     "who": [
-      "sam"
-     ],
-     "place": "restaurant",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zwanzig Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "20 € PRO KOPF"
-     },
-     "see": "Shisha-Zubehör liegt auf dem Tresen.",
-     "time": "day",
-     "props": [
-      "shisha"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Fünfzehn Euro bleiben hängen pro verkaufter Shisha im Monat.",
-     "image": "Sam showing a handful of cash bills with a confident grin",
-     "who": [
-      "sam"
-     ],
-     "place": "restaurant",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Fünfzehn Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "GEWINN PRO KOPF",
-      "value": 15,
-      "unit": "EURO"
-     },
-     "see": "Sam freut sich über den Gewinn an der Kasse.",
-     "time": "day",
-     "props": [
-      "kasse",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "sam",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "to": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zwischenstand nach den Fixkosten. Wer führt im direkten Vergleich?",
-     "image": "A split screen graphic showing two blank bars waiting to be filled",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Zwischenstand"
-     ],
-     "overlay": {
-      "type": "compare",
-      "left": "LEO",
-      "right": "SAM",
-      "value": "50 %",
-      "sub": "50 %"
-     },
-     "see": "Eine grosse Waage vergleicht beide Geschäfte.",
-     "time": "day",
-     "props": [
-      "scale"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Leo verkauft zehn seltene Schuhe pro Woche an seine Kunden.",
-     "image": "Leo handing over a shoe box to a happy customer on the street",
-     "who": [
-      "leo"
-     ],
-     "place": "supermarket",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "zehn seltene Schuhe"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "10 SCHUHE / WOCHE"
-     },
-     "see": "Leo verkauft Schuhe an Kunden im Laden.",
-     "time": "day",
-     "props": [
-      "schuh",
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "to": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das macht vierzig Paar im Monat und viertausend Euro Gewinn.",
-     "image": "Leo standing proudly next to his stack of sneaker boxes and new car",
-     "who": [
-      "leo"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "viertausend Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "MONATSGEWINN",
-      "value": 4000,
-      "unit": "EURO"
-     },
-     "see": "Geldstapel wachsen bei Leo auf dem Tisch.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "to": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sam verkauft jeden Tag achtzig Köpfe in seiner vollen Lounge.",
-     "image": "Sam walking past many tables filled with guests smoking shishas",
-     "who": [
-      "sam"
-     ],
-     "place": "restaurant",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "achtzig Köpfe"
-     ],
-     "see": "Sam bedient viele Gäste in seiner vollen Lounge.",
-     "time": "day",
-     "props": [
-      "shisha"
-     ],
-     "actors": [
-      {
-       "id": "sam",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "to": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das sind zweitausendvierhundert Köpfe im Monat mit tollem Umsatz.",
-     "image": "Sam pointing at a cash register filled with lots of paper money",
-     "who": [
-      "sam"
-     ],
-     "place": "restaurant",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "zweitausendvierhundert"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "KÖPFE PRO MONAT",
-      "value": 2400,
-      "unit": "STÜCK"
-     },
-     "see": "Viele Shishas stehen auf den Tischen bereit.",
-     "time": "day",
-     "props": [
-      "shisha"
-     ],
-     "actors": [
-      {
-       "id": "sam",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Daraus werden sechsunddreißigtausend Euro Umsatz im Monat errechnet.",
-     "image": "Sam holding his gold watch and smiling under neon lights",
-     "who": [
-      "sam"
-     ],
-     "place": "germany",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "sechsunddreißigtausend"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "UMSATZ",
-      "value": 36000,
-      "unit": "EURO"
-     },
-     "see": "Umsatzzahlen steigen grafisch nach oben.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber jetzt kommt der Haken bei beiden Geschäftsmodellen.",
-     "image": "Leo and Sam both looking surprised with question marks above their heads",
-     "who": [
-      "leo",
-      "sam"
-     ],
-     "place": "street",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "der Haken"
-     ],
-     "overlay": {
-      "type": "question",
-      "text": "DER HAKEN?"
-     },
-     "see": "Beide stehen nachdenklich nebeneinander.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "left",
-       "to": "",
-       "speaks": true
-      },
-      {
-       "id": "sam",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "right",
-       "to": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "; ",
-     "place_desc": "A busy German shopping street with modern storefronts and bright daylight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Leo findet einfach keine neuen Sneaker mehr auf dem Markt.",
-     "image": "Leo searching through an empty cardboard box with a sad face",
-     "who": [
-      "leo"
-     ],
-     "place": "supermarket_empty",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "keine neuen Sneaker"
-     ],
-     "see": "Leo sucht verzweifelt nach neuen Sneakern in leeren Regalen.",
-     "time": "day",
-     "props": [
-      "shelf"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "look_around",
-       "emotion": "sad",
-       "emote": "?",
-       "pos": "center",
-       "to": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "overlay": null,
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und Sams Miete und Strom verschlingen fast den ganzen Gewinn.",
-     "image": "Sam looking at a huge stack of bills with a stressed expression",
-     "who": [
-      "sam"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Miete und Strom"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "HOHE FIXKOSTEN"
-     },
-     "see": "Rechnungen stapeln sich bei Sam auf dem Tisch.",
-     "time": "day",
-     "props": [
-      "aktenstapel",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "sam",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "to": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am Ende bleibt beiden fast exakt derselbe Betrag im Portemonnaie.",
-     "image": "Leo and Sam holding up identical wallets with small amounts of cash",
-     "who": [
-      "leo",
-      "sam"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "derselbe Betrag"
-     ],
-     "see": "Beide schauen in ihre fast leeren Portemonnaies.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "idle",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "left",
-       "to": "",
-       "speaks": true
-      },
-      {
-       "id": "sam",
-       "action": "idle",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "right",
-       "to": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "overlay": null,
-     "who_desc": "; ",
-     "place_desc": "A busy German shopping street with modern storefronts and bright daylight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wer gewinnt dieses harte Duell auf dem deutschen Markt?",
-     "image": "A big podium appearing between Leo and Sam with glowing lights",
-     "who": [],
-     "place": "germany",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "harte Duell"
-     ],
-     "overlay": {
-      "type": "score",
-      "left": "LEO",
-      "right": "SAM",
-      "value": "1:1",
-      "kicker": "FINALE"
-     },
-     "see": "Ein großes Duell-Zeichen schwebt über den beiden.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Unentschieden, denn Stress haben am Ende am Ende wirklich beide.",
-     "image": "Leo and Sam shaking hands while wiping sweat from their foreheads",
-     "who": [
-      "leo",
-      "sam"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Unentschieden"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GLEICHSTAND",
-      "color": "green"
-     },
-     "see": "Leo und Sam schütteln sich erschöpft die Hände.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "shake",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "",
-       "speaks": true
-      },
-      {
-       "id": "sam",
-       "action": "shake",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "to": "",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "A busy German shopping street with modern storefronts and bright daylight",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Sneaker-Reseller gegen Shisha-Bar-Besitzer: Wer verdient mehr?",
-  "created": 1797942174.1312873
- },
  "2026-12-22 21:00": {
   "category": "fakten",
   "topic": "Das härteste Rennen der Welt: Warum Läufer beim Barkley Marathons Halluzinationen bekommen und kaum jemand das Ziel erreicht",
@@ -2882,5 +2086,765 @@
   ],
   "title": "Wenn zwei Gewehrkugeln in der Luft kollidieren",
   "created": 1798028659.4133997
+ },
+ "2026-12-23 21:00": {
+  "category": "comedy",
+  "topic": "Die peinlichsten Ausrutscher in der Öffentlichkeit – Warum wir in Panik manchmal die seltsamsten Geräusche machen",
+  "trend": null,
+  "script": {
+   "title": "Warum wir bei Schreck seltsame Geräusche machen",
+   "description": "Warum machst du im Schrecken peinliche Töne?\nErfahre, wieso dein Gehirn dich im Moment im Stich lässt.\nWelches Geräusch macht es bei plötzlicher Panik?",
+   "hashtags": [
+    "#shorts",
+    "#comedy",
+    "#alltag",
+    "#peinlich",
+    "#gehirn",
+    "#tiktokdeutschland",
+    "#lustig"
+   ],
+   "tags": [
+    "peinliche momente",
+    "schreckgeräusche",
+    "paniktöne",
+    "gehirnaussetzer",
+    "comedy deutsch",
+    "warum machen wir töne bei schreck"
+   ],
+   "thumbnail": {
+    "image": "Close-up cartoon scene of a shocked character in a library dropping a stack of books, wide mouth open emitting a funny squeak sound, exaggerated eyes, bright lighting, dramatic angle",
+    "text": "PEINLICHES GERÄUSCH"
+   },
+   "wishes": [
+    "quietscheente"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "lila",
+     "hat": "",
+     "hair": "ponytail",
+     "hair_color": "blond",
+     "gender": "w",
+     "skin": "weiß"
+    },
+    "gehirn": {
+     "kind": "brain"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Die Hauptfigur steht in der Bibliothek und erschrickt extrem vor einem Stapel Büchern.",
+     "text": "Drei peinliche Körper-Ausrutscher, die dir in Panik garantiert passieren.",
+     "image": "The main character stands in a library, jumping back in absolute shock as books slide.",
+     "who": [
+      "du"
+     ],
+     "place": "bibliothek",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "peinliche",
+      "Panik"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "PANIK-REFLEX"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "aktenstapel"
+     ],
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "quiet library with tall bookshelves, study desks, and quiet sign",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn drückt als Figur panisch bunte Knöpfe.",
+     "text": "Und das letzte Geräusch wird deine Würde endgültig zerstören.",
+     "image": "The pink brain character frantically presses buttons on a glowing control panel.",
+     "who": [
+      "gehirn"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Würde",
+      "zerstören"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NUMMER 1"
+     },
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "shake",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a desk, bookshelf, and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur lässt in der Bibliothek laut kreischend ein Buch fallen.",
+     "text": "Du bist in einer stillen Bibliothek und jemand lässt ein Buch fallen.",
+     "image": "The main character drops a heavy book on the floor with wide eyes.",
+     "who": [
+      "du"
+     ],
+     "place": "bibliothek",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "stille",
+      "Bibliothek"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "watch",
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "quiet library with tall bookshelves, study desks, and quiet sign",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Nahaufnahme-Schema zeigt das Herz und versprühendes Adrenalin.",
+     "text": "Statt cool zu bleiben, presst dein Kehlkopf in null Komma zwei Sekunden Luft raus.",
+     "image": "An explanatory graphic shows the human vocal cord contracting rapidly under stress.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "null Komma zwei",
+      "Luft"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "REAKTIONSZEIT",
+      "value": 0.2,
+      "unit": "SEKUNDEN",
+      "sub": "VOLLPANIK"
+     },
+     "actors": [],
+     "props": [
+      "adrenaline"
+     ],
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "mood": "tense",
+     "shot": "insert",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a desk, bookshelf, and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur stößt ein absurd hohes Quietschen aus wie ein Spielzeug.",
+     "text": "Du rufst nicht Hilfe, sondern quiekst wie eine kaputte Quietscheente.",
+     "image": "The main character squeaks with mouth open, holding a rubber duck for comparison.",
+     "who": [
+      "du"
+     ],
+     "place": "bibliothek",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "quiekst",
+      "Quietscheente"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "quietscheente"
+      }
+     ],
+     "props": [
+      "quietscheente"
+     ],
+     "time": "day",
+     "weather": "",
+     "crowd": "watch",
+     "mood": "panic",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "quiet library with tall bookshelves, study desks, and quiet sign",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn steht stolz da und nickt zufrieden.",
+     "text": "Dein Gehirn denkt wohl, das schreckt Säbelzahntiger ab.",
+     "image": "The brain character flexes small arms proudly with a self-confident smile.",
+     "who": [
+      "gehirn"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Gehirn",
+      "schreckt"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "EVOLUTION"
+     },
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a desk, bookshelf, and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur stolpert auf dem Gehweg über ihre eigenen Füße.",
+     "text": "Nummer zwei ist der plötzliche Haltungsschaden.",
+     "image": "The main character trips over nothing on a sidewalk, flailing wildly.",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "backdrop": {
+      "sky": "day",
+      "ground": "road",
+      "elements": [
+       "street"
+      ]
+     },
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "Haltungsschaden"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "FEHLER #2",
+      "text": "MOTORIK AUSFALL"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "walk",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur versucht den Sturz in einen absurden Tanz umzuwandeln.",
+     "text": "Du stolperst über ebene Erde und versuchst es als Tanz zu tarnen.",
+     "image": "The main character makes an awkward breakdance pose on the sidewalk to cover up a trip.",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "backdrop": {
+      "sky": "day",
+      "ground": "road",
+      "elements": [
+       "street"
+      ]
+     },
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Tanz",
+      "tarnen"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "dance",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "watch",
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Grafik vergleicht das Aussehen von Eleganz mit der Realität.",
+     "text": "Du denkst, das sah elegant aus.",
+     "image": "Grafik comparing expected smooth dance versus reality of awkward stumbling.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "elegant"
+     ],
+     "overlay": {
+      "type": "versus",
+      "left": "PLAN",
+      "right": "REALITÄT",
+      "kicker": "EINDRUCK"
+     },
+     "actors": [],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "compare",
+      "left": "ELEGANT",
+      "right": "STURZ",
+      "value": "5%",
+      "sub": "95%"
+     },
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a desk, bookshelf, and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Passanten im Hintergrund starren entsetzt die Hauptfigur an.",
+     "text": "FALSCH – für Beobachter sah es aus wie ein Kampf mit Unsichtbaren.",
+     "image": "Passersby stare in shock while the main character looks embarrassed.",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "backdrop": {
+      "sky": "day",
+      "ground": "road",
+      "elements": [
+       "street"
+      ]
+     },
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "FALSCH",
+      "Kampf"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FAIL",
+      "color": "red"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "sad",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "panic",
+     "mood": "panic",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik zeigt das Gehirn und die Ausschüttung von Adrenalin.",
+     "text": "Verantwortlich ist die Amygdala im Kopf, die bei Schreck sofort den Verstand abschaltet.",
+     "image": "Graphic showing brain anatomy highlighting the amygdala glowing bright red.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Amygdala",
+      "abschaltet"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "AMYGDALA ALARM"
+     },
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "graphic": {
+      "type": "pulse",
+      "value": "100",
+      "label": "NOTFALL-MODUS"
+     },
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a desk, bookshelf, and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn zieht stecker an einer Schalttafel heraus.",
+     "text": "Sie kappt den Denkmuskel und schaltet stur auf Steinzeit.",
+     "image": "The brain character pulls cables from a machine, sparks flying.",
+     "who": [
+      "gehirn"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Steinzeit"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a desk, bookshelf, and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur bekommt eine unerwartete Sprachnachricht auf dem Handy.",
+     "text": "Nur: Warum passiert das ausgerechnet beim Schwarm?",
+     "image": "Main character looks nervously at glowing smartphone screen.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Schwarm"
+     ],
+     "overlay": {
+      "type": "phone",
+      "title": "SCHWARM",
+      "items": [
+       "Hey! Bist du da?",
+       "Lass mal treffen!"
+      ]
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a desk, bookshelf, and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur friert völlig ein, als jemand hallo sagt.",
+     "text": "Dort kommt Punkt drei ins Spiel: Das falsche Lachen.",
+     "image": "Main character freezes completely with a frozen forced smile.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "falsche",
+      "Lachen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NUMMER 3"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "happy",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a desk, bookshelf, and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur reißt den Mund auf und lacht extrem übertrieben.",
+     "text": "Jemand sagt Hallo und du lachst wie ein Oberschurke aus dem Comic.",
+     "image": "Main character head tilted back, laughing maniacally with wide eyes.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Oberschurke"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "laugh",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a desk, bookshelf, and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Gänsehaut-Schautafel zeigt hochstehende Haare.",
+     "text": "Dein Körper will Stress abbauen, wirkt aber wie ein Fall für die Anstalt.",
+     "image": "Graphic of skin diagram showing hair standing up from goosebumps.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Stress",
+      "abbauen"
+     ],
+     "overlay": {
+      "type": "thermo",
+      "value": 38
+     },
+     "actors": [],
+     "props": [
+      "goosebumps"
+     ],
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "mood": "calm",
+     "shot": "insert",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a desk, bookshelf, and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn hält ein Notizbuch und grinst verschmitzt.",
+     "text": "Das Gehirn meinte nur: Keine Ursache, gern geschehen.",
+     "image": "The brain character gives a thumbs up with a smug wink.",
+     "who": [
+      "gehirn"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "gern",
+      "geschehen"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "GEHIRN",
+      "text": "MISSION ERFÜLLT"
+     },
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a desk, bookshelf, and warm lighting",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur schämt sich extrem und versteckt ihr Gesicht.",
+     "text": "Am Ende bleibt dir nur die Flucht vor dem eigenen Schatten.",
+     "image": "Main character facepalming in deep embarrassment, hiding face.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Flucht"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "sad",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "time": "day",
+     "weather": "",
+     "crowd": "",
+     "mood": "sad",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "cozy bedroom with a desk, bookshelf, and warm lighting",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "quietscheente",
+   "bibliothek",
+   "ente",
+   "amphibie",
+   "schatten"
+  ],
+  "title": "Warum wir bei Schreck seltsame Geräusche machen",
+  "created": 1798046721.6141708
  }
 }

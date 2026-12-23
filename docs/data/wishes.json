@@ -1237,8 +1237,8 @@
   "last": "Trinken Fische wirklich Ozeanwasser? Der salzigste Trick im Meer"
  },
  "schatten": {
-  "n": 2,
-  "last": "Horrorfilm nachts geschaut: Was dein Handy im Dunkeln macht"
+  "n": 3,
+  "last": "Warum wir bei Schreck seltsame Geräusche machen"
  },
  "strohhalm": {
   "n": 1,
@@ -1447,5 +1447,21 @@
  "schützengraben": {
   "n": 1,
   "last": "Wenn zwei Gewehrkugeln in der Luft kollidieren"
+ },
+ "quietscheente": {
+  "n": 1,
+  "last": "Warum wir bei Schreck seltsame Geräusche machen"
+ },
+ "bibliothek": {
+  "n": 1,
+  "last": "Warum wir bei Schreck seltsame Geräusche machen"
+ },
+ "ente": {
+  "n": 1,
+  "last": "Warum wir bei Schreck seltsame Geräusche machen"
+ },
+ "amphibie": {
+  "n": 1,
+  "last": "Warum wir bei Schreck seltsame Geräusche machen"
  }
 }

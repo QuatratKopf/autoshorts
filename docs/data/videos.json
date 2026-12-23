@@ -15483,5 +15483,48 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch schatten. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 373,
+  "category": "whatif",
+  "topic": "Was wäre, wenn zwei Gewehrkugeln frontal in der Luft kollidieren?",
+  "status": "rendered",
+  "created": 1798046005.0569816,
+  "title": "Wenn zwei Gewehrkugeln in der Luft kollidieren",
+  "description": "Was passiert bei einem Frontalzusammenstoß von zwei Projektilen?\nErfahre die wahre Physik hinter diesem ultra-seltenen Phänomen.\nHast du so etwas schon mal gesehen?",
+  "hashtags": [
+   "#shorts",
+   "#physics",
+   "#science",
+   "#wissen",
+   "#gewehr",
+   "#fyp",
+   "#viral",
+   "#foryou"
+  ],
+  "tags": [
+   "gewehrkugeln",
+   "physik",
+   "kollision",
+   "projektil",
+   "experiment",
+   "wissen"
+  ],
+  "thumb_text": "KUGEL GEGEN KUGEL",
+  "missing": [
+   "schützengraben"
+  ],
+  "cover_ms": 78659,
+  "yt_duration": 59.9,
+  "duration": 78.6,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch schützengraben. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]
