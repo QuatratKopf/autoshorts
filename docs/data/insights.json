@@ -1,5 +1,5 @@
 {
- "updated": 1798034220.8395295,
+ "updated": 1798036016.0605035,
  "enough": true,
  "counted": 109,
  "total": 109,
@@ -12,7 +12,7 @@
    "avg_views": 1556,
    "avg_likes": 78.0,
    "like_rate": 5.01,
-   "avg_score": 2769
+   "avg_score": 2770
   },
   {
    "slug": "fakten",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 10,
-   "avg_views": 1558,
-   "avg_likes": 29.9,
-   "like_rate": 1.92,
-   "avg_score": 2012
+   "avg_views": 1568,
+   "avg_likes": 30.0,
+   "like_rate": 1.91,
+   "avg_score": 2024
   },
   {
    "slug": "storys",
@@ -108,7 +108,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 7,
-   "avg_views": 1030,
+   "avg_views": 1031,
    "avg_likes": 20.3,
    "like_rate": 1.97,
    "avg_score": 1339
@@ -121,14 +121,14 @@
   "tiere": 0.87,
   "whatif": 1.0,
   "comedy": 1.15,
-  "vergleich": 0.92,
+  "vergleich": 0.93,
   "motivation": 1.27,
   "nachricht": 0.61
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1556 Aufrufe, 5.01 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1030 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2210 zu 1678 Punkte).",
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1031 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2211 zu 1678 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
@@ -143,8 +143,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "schickt",
   "spiegel",
   "remix",
