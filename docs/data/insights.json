@@ -1,7 +1,7 @@
 {
- "updated": 1798030611.846055,
+ "updated": 1798032426.011611,
  "enough": true,
- "counted": 108,
+ "counted": 109,
  "total": 109,
  "needed": 6,
  "categories": [
@@ -12,7 +12,7 @@
    "avg_views": 1556,
    "avg_likes": 78.0,
    "like_rate": 5.01,
-   "avg_score": 2770
+   "avg_score": 2769
   },
   {
    "slug": "fakten",
@@ -36,7 +36,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1845,
+   "avg_views": 1844,
    "avg_likes": 43.3,
    "like_rate": 2.35,
    "avg_score": 2512
@@ -62,11 +62,11 @@
   {
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
-   "n": 9,
-   "avg_views": 1562,
-   "avg_likes": 31.2,
-   "like_rate": 2.0,
-   "avg_score": 2037
+   "n": 10,
+   "avg_views": 1558,
+   "avg_likes": 29.9,
+   "like_rate": 1.92,
+   "avg_score": 2012
   },
   {
    "slug": "storys",
@@ -81,10 +81,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 7,
-   "avg_views": 1331,
+   "avg_views": 1330,
    "avg_likes": 38.4,
    "like_rate": 2.89,
-   "avg_score": 1929
+   "avg_score": 1928
   },
   {
    "slug": "tiere",
@@ -92,8 +92,8 @@
    "n": 11,
    "avg_views": 1352,
    "avg_likes": 34.8,
-   "like_rate": 2.57,
-   "avg_score": 1897
+   "like_rate": 2.58,
+   "avg_score": 1896
   },
   {
    "slug": "musik",
@@ -108,7 +108,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 7,
-   "avg_views": 1031,
+   "avg_views": 1030,
    "avg_likes": 20.3,
    "like_rate": 1.97,
    "avg_score": 1339
@@ -117,19 +117,19 @@
  "weights": {
   "fakten": 1.16,
   "grusel": 0.88,
-  "mysterien": 1.12,
+  "mysterien": 1.13,
   "tiere": 0.87,
   "whatif": 1.0,
   "comedy": 1.15,
-  "vergleich": 0.93,
+  "vergleich": 0.92,
   "motivation": 1.27,
   "nachricht": 0.61
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1556 Aufrufe, 5.01 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1031 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2214 zu 1678 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, deinem, körper."
+  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1030 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2210 zu 1678 Punkte).",
+  "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
   "vier",
@@ -138,8 +138,8 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "deinem",
-  "körper"
+  "körper",
+  "deinem"
  ],
  "words_bad": [
   "unbekannte",
