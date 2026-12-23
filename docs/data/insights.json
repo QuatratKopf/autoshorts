@@ -1,5 +1,5 @@
 {
- "updated": 1798048681.6025965,
+ "updated": 1798050486.978563,
  "enough": true,
  "counted": 109,
  "total": 109,
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 10,
-   "avg_views": 1575,
-   "avg_likes": 30.1,
+   "avg_views": 1568,
+   "avg_likes": 30.0,
    "like_rate": 1.91,
-   "avg_score": 2032
+   "avg_score": 2024
   },
   {
    "slug": "storys",
@@ -143,8 +143,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "schickt",
   "spiegel",
   "remix",
