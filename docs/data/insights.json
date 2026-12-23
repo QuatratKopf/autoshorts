@@ -1,5 +1,5 @@
 {
- "updated": 1798032426.011611,
+ "updated": 1798034220.8395295,
  "enough": true,
  "counted": 109,
  "total": 109,
@@ -18,10 +18,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 15,
-   "avg_views": 1781,
+   "avg_views": 1782,
    "avg_likes": 48.2,
    "like_rate": 2.71,
-   "avg_score": 2532
+   "avg_score": 2533
   },
   {
    "slug": "liebe",
@@ -36,7 +36,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1844,
+   "avg_views": 1845,
    "avg_likes": 43.3,
    "like_rate": 2.35,
    "avg_score": 2512
@@ -57,7 +57,7 @@
    "avg_views": 1582,
    "avg_likes": 39.3,
    "like_rate": 2.48,
-   "avg_score": 2183
+   "avg_score": 2184
   },
   {
    "slug": "vergleich",
@@ -92,8 +92,8 @@
    "n": 11,
    "avg_views": 1352,
    "avg_likes": 34.8,
-   "like_rate": 2.58,
-   "avg_score": 1896
+   "like_rate": 2.57,
+   "avg_score": 1897
   },
   {
    "slug": "musik",
@@ -143,8 +143,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "schickt",
   "spiegel",
   "remix",
@@ -176,11 +176,11 @@
    "id": 168,
    "title": "Warum du ausgerechnet auf Beerdigungen lachen musst",
    "category": "comedy",
-   "views": 3967,
+   "views": 3968,
    "likes": 55,
    "comments": 1,
    "shares": 0,
-   "score": 4822
+   "score": 4823
   },
   {
    "id": 339,
