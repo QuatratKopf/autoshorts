@@ -1,5 +1,5 @@
 {
- "updated": 1798152904.924104,
+ "updated": 1798154696.3350856,
  "enough": true,
  "counted": 109,
  "total": 111,
@@ -18,10 +18,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 15,
-   "avg_views": 1783,
+   "avg_views": 1784,
    "avg_likes": 48.2,
    "like_rate": 2.7,
-   "avg_score": 2534
+   "avg_score": 2535
   },
   {
    "slug": "liebe",
@@ -57,7 +57,7 @@
    "avg_views": 1583,
    "avg_likes": 39.3,
    "like_rate": 2.48,
-   "avg_score": 2185
+   "avg_score": 2186
   },
   {
    "slug": "vergleich",
@@ -196,11 +196,11 @@
    "id": 46,
    "title": "Südrussische Tarantel in Deutschland: Was passiert jetzt?",
    "category": "whatif",
-   "views": 2660,
+   "views": 2664,
    "likes": 58,
    "comments": 1,
    "shares": 0,
-   "score": 3560
+   "score": 3564
   }
  ],
  "flop": [
