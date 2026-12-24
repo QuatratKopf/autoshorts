@@ -15570,5 +15570,56 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch bibliothek, amphibie, schatten. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 375,
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, deinen WLAN-Router nachts um 3:12 Uhr vom Strom zu trennen – bis am letzten Tag deine offline-Geräte anfangen, Nachrichten von deinem zukünftigen Ich zu empfangen.",
+  "status": "published",
+  "created": 1798113873.0545514,
+  "title": "Unbekannte Nummer schickt Countdown und Router-Befehl",
+  "description": "Drei Uhr zwölf und eine unbekannte Nummer schickt dir seltsame Befehle.\nDein WLAN-Router muss vom Strom, bis offline-Geräte plötzlich Nachrichten aus der Zukunft empfangen.\nHast du dein WLAN heute Nacht angelassen?",
+  "hashtags": [
+   "#shorts",
+   "#mystery",
+   "#countdown",
+   "#creepy",
+   "#schleife",
+   "#viral",
+   "#fyp",
+   "#deutsch"
+  ],
+  "tags": [
+   "unbekannte nummer",
+   "countdown",
+   "router",
+   "zukunft",
+   "geheimnis",
+   "handy",
+   "nachricht",
+   "schlafzimmer"
+  ],
+  "thumb_text": "3:12 UHR",
+  "missing": null,
+  "cover_ms": 87130,
+  "yt_duration": 58.9,
+  "duration": 87.0,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "noir",
+  "mp4": true,
+  "zernio_id": "6b2d0c54d4c6d68824727a4a",
+  "yt_status": "public",
+  "yt_id": "LsT0MZJTqog",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b2d0c54d4c6d68824727a4a",
+  "error": null,
+  "yt_thumb_at": 1798114680.0046499,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

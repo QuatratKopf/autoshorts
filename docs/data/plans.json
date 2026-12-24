@@ -1,706 +1,4 @@
 {
- "2026-12-23 13:00": {
-  "category": "grusel",
-  "topic": "Vier unheimliche Dinge, die dein Gehirn erfindet, wenn du nachts im Dunkeln aufwachst",
-  "trend": null,
-  "script": {
-   "title": "Vier Dinge, die dein Gehirn nachts erfindet",
-   "description": "Wenn du im Dunkeln aufwachst, spielt dein Verstand verrückt.\nVier unheimliche Dinge, die dein Gehirn nachts plötzlich erfindet.\nHast du nachts schon mal Schatten gesehen?",
-   "hashtags": [
-    "#shorts",
-    "#grusel",
-    "#gehirn",
-    "#angst",
-    "#fyp",
-    "#viral",
-    "#creepy",
-    "#nacht"
-   ],
-   "tags": [
-    "gehirn nachts",
-    "im dunkeln aufwachen",
-    "schlafparalyse",
-    "schatten an der wand",
-    "gruselige fakten",
-    "psychologie",
-    "angst im dunkeln",
-    "albträume",
-    "wahrnehmung",
-    "schlaf"
-   ],
-   "thumbnail": {
-    "place": "bedroom",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "scared",
-    "props": [
-     "schrank"
-    ],
-    "weather": "",
-    "image": "Close up of a person waking up in a dark bedroom with wide scared eyes, a shadow figure looming on the wall, dramatic lighting, empty space in upper third",
-    "text": "NACHTS IM DUNKELN"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "curly",
-     "gender": "w",
-     "hair_color": "schwarz",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Vier unheimliche Dinge, die dein Gehirn nachts plötzlich erfindet.",
-     "image": "Du sitting up in bed in a dark bedroom looking around with a worried expression",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "nachts",
-      "dunkeln"
-     ],
-     "hud": "3:14 UHR",
-     "overlay": {
-      "type": "tag",
-      "text": "SCHRECKEN NACHTS"
-     },
-     "see": "Duwachst nachts im Schlafzimmer auf und blickst in die Dunkelheit.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "status": ""
-    },
-    {
-     "text": "Und das letzte verwandelt vertraute Möbel in lauernde Gestalten.",
-     "image": "Brain glowing inside a dark room above the bed",
-     "who": [],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Alarm"
-     ],
-     "overlay": null,
-     "see": "Im dunklen Schlafzimmer zeichnen sich Möbel als unheimliche Gestalten ab.",
-     "time": "night",
-     "props": [
-      "schrank"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer eins sind plötzlich lebendig werdende Möbel an der Wand.",
-     "image": "Du looking at a coat rack that looks like a looming figure in the dark",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Möbel"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NUMMER EINS"
-     },
-     "see": "An der Wand wirken Möbelstücke plötzlich lebendig.",
-     "time": "night",
-     "props": [
-      "schrank"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein Kleiderstapel wird zur Gestalt, doch was lauert erst unter dem Bett?",
-     "image": "Close up of clothes on a chair casting a scary shadow",
-     "who": [],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Gestalt"
-     ],
-     "overlay": null,
-     "see": "Ein Kleiderstapel auf dem Stuhl sieht aus wie eine Person.",
-     "time": "night",
-     "props": [
-      "pile"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "scared",
-       "pos": "right",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Weil der Sehsinn fehlt, ergänzt die Fantasie jede Kante neu.",
-     "image": "Du staring wide-eyed at the dark corner of the room",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Fantasie"
-     ],
-     "overlay": null,
-     "see": "Im Halbdunkel starrst du auf den Boden.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer zwei ist das Gefühl von Schritten auf dem Flur.",
-     "image": "Du listening closely towards the open bedroom door",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Schritten"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NUMMER ZWEI"
-     },
-     "see": "Du hörst vermeintliche Schritte auf dem Flur.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "listen",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein Gehör verstärkt jedes leise Knacken im alten Holz.",
-     "image": "Wooden floorboards in the dark hallway reflecting moonlight",
-     "who": [],
-     "place": "hallway",
-     "camera": "pan_right",
-     "sfx": "tick",
-     "highlight": [
-      "Knacken"
-     ],
-     "overlay": null,
-     "see": "Alte Dielenbretter knarren leise im Dunkeln.",
-     "time": "night",
-     "props": [
-      "dielenbrett"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das Haus arbeitet bei Kälte, aber du denkst an Einbrecher.",
-     "image": "Du pulling the blanket over chin, looking terrified",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Einbrecher"
-     ],
-     "overlay": null,
-     "see": "Das Haus kühlt ab und knackt leise.",
-     "time": "night",
-     "weather": "cold",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shiver",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer drei ist die plötzliche Atemnot wie bei einer Lähmung.",
-     "image": "Du trying to move hands in bed but looking frozen",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Atemnot"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NUMMER DREI"
-     },
-     "see": "Du liegst im Bett und kannst dich plötzlich nicht mehr bewegen.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Körper schläft noch tief, während der Kopf hellwach ist.",
-     "image": "Close up of Du eyes wide open in total darkness",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "hellwach"
-     ],
-     "overlay": null,
-     "see": "Der Körper schläft, aber der Geist ist hellwach.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "pant",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das nennt sich Schlafparalyse und fühlt sich absolut real an.",
-     "image": "Shadowy figure silhouette standing at the foot of the bed",
-     "who": [],
-     "place": "bedroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Schlafparalyse"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "ECHT",
-      "color": "red"
-     },
-     "see": "Eine klassische Schlafparalyse setzt ein.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer vier ist das ständige Gefühl von Blicken im Nacken.",
-     "image": "Du turning head around quickly towards the dark window",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Blicken"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NUMMER VIER"
-     },
-     "see": "Du spürst plötzliche Blicke in deinem Nacken.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein Überlebensinstinkt schlägt an obwohl absolut niemand da ist.",
-     "image": "Empty dark corner of the room with moonlight shining through",
-     "who": [],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Überlebensinstinkt"
-     ],
-     "overlay": null,
-     "see": "Der Überlebensinstinkt schlägt Alarm, obwohl niemand da ist.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aus Angst vor Gefahren erfindet der Verstand die Bedrohung selbst.",
-     "image": "Du hiding under the blanket with only eyes visible",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Bedrohung"
-     ],
-     "overlay": null,
-     "see": "Aus Angst erfindet der Verstand die Bedrohung selbst.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das schützt dich seit Jahrtausenden vor echten Feinden im Busch.",
-     "image": "Ancient cave painting style silhouette of a predator in the dark",
-     "who": [],
-     "place": "forest",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Feinden"
-     ],
-     "overlay": null,
-     "see": "Das schützt seit Jahrtausenden vor echten Gefahren.",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "night",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nur dass dein Schlafzimmer heute meistens komplett sicher ist.",
-     "image": "Peaceful cozy bedroom lit softly by the moon",
-     "who": [],
-     "place": "bedroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "sicher"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NUR EIN TRICK"
-     },
-     "see": "Heute ist dein Schlafzimmer jedoch absolut sicher.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein Gehirn will dich nur beschützen und treibt dich in den Wahnsinn.",
-     "image": "Du letting out a relieved sigh sitting up again",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Wahnsinn"
-     ],
-     "overlay": null,
-     "see": "Dein Gehirn will dich nur beschützen.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du musst also keine Angst haben, wenn es das nächste Mal knackt.",
-     "image": "Du smiling slightly while looking at the digital clock",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Angst"
-     ],
-     "overlay": null,
-     "see": "Du musst keine Angst haben, wenn es das nächste Mal knackt.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Außer natürlich jemand steht wirklich gerade neben deinem Bett.",
-     "image": "A pair of glowing eyes suddenly appearing right beside the bed in the dark",
-     "who": [],
-     "place": "bedroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "deinem Bett"
-     ],
-     "overlay": null,
-     "see": "Außer natürlich, jemand steht wirklich gerade neben deinem Bett.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "dark bedroom with a bed, wardrobe and a window with moonlight",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "kleiderstapel",
-   "holz",
-   "busch"
-  ],
-  "title": "Vier Dinge, die dein Gehirn nachts erfindet",
-  "created": 1797970529.0588722
- },
  "2026-12-23 18:00": {
   "category": "whatif",
   "topic": "Was wäre, wenn zwei Gewehrkugeln frontal in der Luft kollidieren?",
@@ -2876,5 +2174,764 @@
   "needs": [],
   "title": "Unbekannte Nummer schickt Countdown und Router-Befehl",
   "created": 1798057611.0411327
+ },
+ "2026-12-24 18:00": {
+  "category": "mysterien",
+  "topic": "Warum du nachts das Gefühl hast, dass dich jemand beobachtet",
+  "trend": null,
+  "script": {
+   "title": "Warum du nachts das Gefühl hast beobachtet zu werden",
+   "description": "Kennst du dieses unheimliche Gefühl im Dunkeln?\nWarum dein Gehirn nachts plötzlich Phantom-Gefahren erfindet.\nKommst du im Dunkeln schnell ins Bett?",
+   "hashtags": [
+    "#shorts",
+    "#mysterium",
+    "#psychologie",
+    "#gruselig",
+    "#gehirn",
+    "#fakten",
+    "#viral"
+   ],
+   "tags": [
+    "beobachtet fühlen",
+    "schlafzimmer angst",
+    "dunkelheit angst",
+    "paranormal erklärung",
+    "psychologie fakten",
+    "gehirn fehler",
+    "gruselige fakten",
+    "schlafen gehen"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a teenager looking terrified in a dark bedroom at night, wide eyes, pulling the blanket up to their nose, shadowed figure outline visible near the wardrobe, strong dramatic purple-blue contrast, blank room in top third",
+    "text": "NICHT ALLEIN?",
+    "place": "bedroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "scared",
+    "props": [
+     "clock"
+    ],
+    "weather": ""
+   },
+   "wishes": [
+    "schatten"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grau",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "gender": "w",
+     "skin": "weiß"
+    },
+    "gehirn": {
+     "kind": "brain"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Eine Jugendliche liegt im dunklen Schlafzimmer und blickt erschrocken zur Seite",
+     "text": "Dein Gehirn spielt dir nachts ein gefährliches Täuschungsmanöver vor.",
+     "image": "Teenager lying in a dark bedroom at night looking sideways with wide scared eyes, blanket pulled up",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "time": "night",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "eisigen Blick"
+     ],
+     "hud": "03:14 UHR",
+     "backdrop": null,
+     "weather": "",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "shot": "wide",
+     "overlay": {
+      "type": "tag",
+      "text": "03:14 UHR"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "see": "Ein dunkler Stuhl im Zimmer wirkt wie eine bedrohliche Gestalt",
+     "text": "Der Kleiderstuhl in der Ecke sieht plötzlich aus wie eine schattige Gestalt.",
+     "image": "A chair with clothes stacked on it in a dark room casting a creepy humanoid shadow on the wall",
+     "who": [],
+     "place": "bedroom",
+     "time": "night",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "schattige Gestalt"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [
+      "schatten"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "event",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das menschliche Gehirn als Comicfigur schlägt auf Alarmknöpfe",
+     "text": "Dahinter steckt ein urzeitliches Schutzprogramm, das Gefahren vermutet, doch wie funktioniert das genau?",
+     "image": "A cute brain character in a control room smashing a glowing red alarm button in panic",
+     "who": [
+      "gehirn"
+     ],
+     "place": "controlroom",
+     "time": "day",
+     "camera": "shake",
+     "sfx": "ding",
+     "highlight": [
+      "Überlebensprogramm"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "overlay": {
+      "type": "card",
+      "text": "ALARM-SYSTEM"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Frühmensch steht im dunklen Urwald und horcht auf ein Rascheln",
+     "text": "Vor tausenden Jahren war Dunkelheit extrem gefährlich für unsere Vorfahren.",
+     "image": "Ancient human silhouette standing in a dense dark forest at night looking alert",
+     "who": [],
+     "place": "forest",
+     "time": "night",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Dunkelheit"
+     ],
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "shot": "event",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Zwei Reaktionswege stehen sich gegenüber: Fehlalarm oder Gefahr",
+     "text": "Wer einen Busch für einen Raubvogel hielt überlebte durch die schnelle Flucht.",
+     "image": "Comparison graphic of running away from a false alarm versus staying still",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "time": "night",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "überlebte"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "scared",
+       "pos": "offleft",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "overlay": {
+      "type": "versus",
+      "left": "FEHLALARM",
+      "right": "ECHTE GEFAHR",
+      "kicker": "EVOLUTION"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Säbelzahn-Tiger lugt aus dem Gebüsch hervor",
+     "text": "Wer aber ein Raubtier übersah wurde auf Stelle gefressen.",
+     "image": "Dangerous wild sabertooth predator lurking behind trees in dark forest eyes glowing",
+     "who": [],
+     "place": "forest",
+     "time": "night",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "gefressen"
+     ],
+     "backdrop": {
+      "sky": "night",
+      "ground": "grass",
+      "elements": [
+       "trees"
+      ]
+     },
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "shot": "event",
+     "overlay": {
+      "type": "stamp",
+      "text": "TÖDLICH",
+      "color": "red"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Schautafel zur Gänsehaut und Herzfrequenz",
+     "text": "Dein Gehirn geht also lieber hundertmal zu oft vom schlimmsten Fall aus.",
+     "image": "Infographic board showing goosebumps and adrenaline rushing",
+     "who": [],
+     "place": "bedroom",
+     "time": "night",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "schlimmsten Fall"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [
+      "goosebumps"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "insert",
+     "overlay": {
+      "type": "counter",
+      "label": "FEHLALARME",
+      "value": 100,
+      "unit": "PRO NACHT"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Nahaufnahme der geweiteten Pupillen in der Dunkelheit",
+     "text": "Sobald Licht fehlt schaltet deine Wahrnehmung sofort in den Notfallmodus.",
+     "image": "Close-up of human eyes with dilated pupils reflecting faint dark purple light",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "time": "night",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Notfallmodus"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pupils",
+       "emotion": "shocked",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "close",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik über die Verteilung von Sinneseindrücken im dunklen Raum",
+     "text": "Fehlen klare Signale vervollständigt deine Fantasie die Lücken mit Gefahren.",
+     "image": "Abstract graphic of puzzle pieces forming a scary eye out of shadows",
+     "who": [],
+     "place": "bedroom",
+     "time": "night",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Fantasie"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "question",
+      "text": "GEFAHR?"
+     },
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur starrt gebannt auf ein leicht wehendes Vorhangende",
+     "text": "Sogar ein leises Knacken im Boden wird plötzlich als Schritt gedeutet.",
+     "image": "Character sitting up in bed straining to hear a sound in the dark corner",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "time": "night",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Schritt"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du denkst, der sechste Sinn existiert. Falsch-Mitteilung.",
+     "text": "Du denkst vielleicht an einen mystischen sechsten Sinn, der dich warnt.",
+     "image": "Character surrounded by floating glowing question marks in dark room",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "time": "night",
+     "camera": "pan_up",
+     "sfx": "pop",
+     "highlight": [
+      "sechsten Sinn"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Wissenschaftliches Diagramm zum menschlichen Blickfeld",
+     "text": "Wissenschaftlich gesehen existiert ein solches Spürorgan allerdings überhaupt nicht.",
+     "image": "Scientific diagram showing human eye range of vision with red cross over extrasensory icon",
+     "who": [],
+     "place": "lab",
+     "time": "day",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "wissenschaftlich"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "badge",
+      "kicker": "FAKTEN-CHECK",
+      "text": "KEIN 6. SINN"
+     },
+     "overlay": {
+      "type": "stamp",
+      "text": "WIDERLEGT",
+      "color": "purple"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Spiegelbild im Badezimmer verblasst leicht am Rand",
+     "text": "Du blickst oft nur dann zurück, wenn du ohnehin schon unruhig bist.",
+     "image": "Person looking into bathroom mirror in dim light looking anxious",
+     "who": [
+      "du"
+     ],
+     "place": "bathroom",
+     "time": "night",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "unruhig"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Herzschlag-Grafik beschleunigt rasend schnell",
+     "text": "Dazu schüttet der Körper bei Angst sofort Adrenalin aus.",
+     "image": "Heartbeat line pulsing fast in bright red on black display",
+     "who": [],
+     "place": "bedroom",
+     "time": "night",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Adrenalin"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [
+      "adrenaline"
+     ],
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "graphic",
+     "graphic": {
+      "type": "pulse",
+      "value": "120 BPM",
+      "label": "HERZFREQUENZ"
+     },
+     "overlay": {
+      "type": "card",
+      "text": "ADRENALIN-SCHUB"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Hauptfigur zieht die Decke panisch bis über die Nase",
+     "text": "Deine Muskeln spannen sich an und dein Puls schießt steil nach oben.",
+     "image": "Teenager trembling under blanket with heart symbol pounding on chest",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "time": "night",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Puls"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "shot": "wide",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Hauptfigur schaltet das Nachttischlicht an und atmet erleichtert aus",
+     "text": "Knipst du das Licht an verschwindet das Monster auf der Stelle.",
+     "image": "Character turning on bedside lamp, bright yellow light fills room, showing only clothes on chair",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "time": "night",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "verschwindet"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "happy",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "overlay": {
+      "type": "tag",
+      "text": "ENTWARNUNG"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Nahaufnahme eines schlafenden Gesichts im Bett",
+     "text": "Dein Gehirn hat sich also schlichtweg getäuscht um dich zu beschützen.",
+     "image": "Character peacefully asleep in bed daylight breaking through window",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "time": "day",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "getäuscht"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Gehirn-Figur tippt stolz auf ein Notizbrett",
+     "text": "Das Gehirn meinte nur Vorsicht ist besser als Nachsicht.",
+     "image": "Brain character pointing proudly at a safety checklist board",
+     "who": [
+      "gehirn"
+     ],
+     "place": "controlroom",
+     "time": "day",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Vorsicht"
+     ],
+     "backdrop": null,
+     "weather": "",
+     "props": [],
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "talk",
+       "emotion": "happy",
+       "pos": "center",
+       "speaks": true,
+       "say": "SICHER!"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": {
+      "type": "note",
+      "title": "GEHIRN-REGEL",
+      "text": "Lieber einmal zu viel Angst"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Zimmer wird schlagartig wieder dunkel und die Uhr tickt auf 03:14 UHR",
+     "text": "Trotzdem liegst du nachts im Bett und spürst ganz plötzlich diesen eisigen Blick im Nacken.",
+     "image": "Character again lying in bed in darkness looking frightened as shadow looms",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "time": "night",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "eisigen Blick"
+     ],
+     "hud": "03:14 UHR",
+     "backdrop": null,
+     "weather": "",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "shot": "wide",
+     "overlay": null,
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    }
+   ],
+   "hud": "03:14 UHR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "schatten",
+   "busch"
+  ],
+  "title": "Warum du nachts das Gefühl hast beobachtet zu werden",
+  "created": 1798114654.1736505
  }
 }

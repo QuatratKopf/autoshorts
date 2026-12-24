@@ -1,0 +1,507 @@
+{
+ "title": "Unbekannte Nummer schickt Countdown und Router-Befehl",
+ "scenes": [
+  {
+   "text": "Eine unbekannte Nummer schickt dir einen täglichen Countdown.",
+   "see": "Eine unbekannte Nummer schickt dir einen täglichen Countdown auf dem Handy.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "fridge"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Auf dem Display erscheint eine düstere Nachricht mit einer roten Warnung am Ende.",
+   "see": "Auf dem Display erscheint eine düstere Nachricht mit einer roten Warnung am Ende.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared",
+     "hold": "phone"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "message",
+    "kicker": "UNBEKANNT",
+    "dark": false,
+    "lines": [
+     "Trenn den Router",
+     "jederlei Strom",
+     "bevor es zu spät ist.",
+     "!Öffne niemals die",
+     "!Tür."
+    ]
+   }
+  },
+  {
+   "text": "Du lachst kurz auf, hältst es für einen schlechten Scherz und löschst die SMS sofort.",
+   "see": "Du lachst kurz auf, hältst es für einen schlechten Scherz und löschst die SMS sofort.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "laugh",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du denkst, das ist ein dummer Bot. Falsch, denn der Absender kennt jedes Detail deines Lebens.",
+   "see": "Du denkst, das ist ein dummer Bot. Falsch, denn der Absender kennt jedes Detail.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
+   "see": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "fridge_open_schirm",
+     "pos": "right"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 330,
+     "to": ""
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "ES STIMMT"
+   }
+  },
+  {
+   "text": "Du gehst in die Küche, öffnest die Tür und es stimmt Wort für Wort.",
+   "see": "Du gehst in die Küche, öffnest die Tür und es stimmt Wort für Wort.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "fridge_open_schirm",
+     "pos": "right"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": "left",
+     "to": ""
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Am nächsten Morgen leuchtet eine unheimliche Kapitelkarte auf deinem Bildschirm auf.",
+   "see": "Am nächsten Morgen leuchtet eine unheimliche Kapitelkarte auf deinem Bildschirm auf.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offright",
+     "emotion": "scared",
+     "to": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "chapter",
+    "value": "7",
+    "text": "TAGE ÜBRIG",
+    "dark": false
+   }
+  },
+  {
+   "text": "Jeden Tag folgt eine neue, völlig verrückte Anweisung, aber was passiert, wenn du sie ignorierst?",
+   "see": "Jeden Tag folgt eine neue Anweisung, aber was passiert, wenn du sie ignorierst?",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du kaufst Berge von Konserven und versteckst sie im dunklen Keller.",
+   "see": "Du kaufst Berge von Konserven und versteckst sie im dunklen Keller.",
+   "place": "basement",
+   "time": "night",
+   "props": [
+    {
+     "type": "cans"
+    },
+    {
+     "type": "shelf"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Die Zeit läuft ab und die Tage schmelzen dahin wie Eis in der Sonne.",
+   "see": "Die Zeit läuft ab und die Tage schmelzen dahin.",
+   "place": "livingroom",
+   "backdrop": {
+    "ground": "snow",
+    "elements": [
+     "glacier",
+     "mountains"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "clock"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Dein Nachbar wird misstrauisch und beobachtet dein Fenster jede Nacht.",
+   "see": "Dein Nachbar wird misstrauisch und beobachtet dein Fenster jede Nacht.",
+   "place": "street",
+   "time": "night",
+   "props": [
+    {
+     "type": "lib_router"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried"
+  },
+  {
+   "text": "Im Fernsehen läuft plötzlich eine seltsame Eilmeldung über Stromausfälle.",
+   "see": "Im Fernsehen läuft plötzlich eine seltsame Eilmeldung über Stromausfälle.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "news",
+    "kicker": "NACHRICHTEN",
+    "sub": "Netzwerke offline",
+    "text": "STROMAUSFALL IM LAND",
+    "dark": false,
+    "tv": true
+   }
+  },
+  {
+   "text": "Nur noch drei Tage bleiben, bis der Countdown endgültig abläuft.",
+   "see": "Nur noch drei Tage bleiben, bis der Countdown endgültig abläuft.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "clock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "3",
+    "text": "TAGE ÜBRIG",
+    "dark": false
+   }
+  },
+  {
+   "text": "Du trennst den Router jede Nacht pünktlich um drei Uhr zwölf vom Netz.",
+   "see": "Du trennst den Router jede Nacht pünktlich um drei Uhr zwölf vom Netz.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "router"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Am letzten Tag passiert das Unfassbare und alle offline-Geräte erwachen zum Leben.",
+   "see": "Am letzten Tag passiert das Unfassbare und alle offline-Geräte erwachen zum Leben.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "wecker"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "chapter",
+    "value": "1",
+    "text": "TAG ÜBRIG",
+    "dark": false
+   }
+  },
+  {
+   "text": "Dein alter Wecker tippt eine Nachricht im Display ein, obwohl er kein Internet hat.",
+   "see": "Dein alter Wecker tippt eine Nachricht im Display ein, obwohl er kein Internet hat.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "wecker"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Die Buchstaben formen einen Satz, der dir sofort das Blut in den Adern gefrieren lässt.",
+   "see": "Die Buchstaben formen einen Satz, der dir sofort das Blut in den Adern gefrieren lässt.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "wecker"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "think",
+     "pos": 750,
+     "emotion": "scared"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "ICH BIN DU"
+   }
+  },
+  {
+   "text": "Es sind Nachrichten von deinem zukünftigen Ich aus einer zerstörten Welt.",
+   "see": "Es sind Nachrichten von deinem zukünftigen Ich aus einer zerstörten Welt.",
+   "place": "ruins",
+   "backdrop": {
+    "sky": "storm",
+    "ground": "rock",
+    "elements": [
+     "ruins"
+    ]
+   },
+   "time": "night",
+   "weather": "storm",
+   "shot": "event",
+   "mood": "scary"
+  },
+  {
+   "text": "Drei Uhr zwölf. Dein Handy vibriert im dunklen Raum mit einer unbekannten Nummer.",
+   "see": "Drei Uhr zwölf. Dein Handy vibriert im dunklen Raum mit einer unbekannten Nummer.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "clock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "hud": "3:12 UHR"
+  }
+ ]
+}
