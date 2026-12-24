@@ -1,5 +1,5 @@
 {
- "updated": 1798118343.2990677,
+ "updated": 1798120141.090196,
  "enough": true,
  "counted": 109,
  "total": 110,
@@ -36,7 +36,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1845,
+   "avg_views": 1846,
    "avg_likes": 43.3,
    "like_rate": 2.35,
    "avg_score": 2513
@@ -63,7 +63,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 10,
-   "avg_views": 1582,
+   "avg_views": 1583,
    "avg_likes": 30.1,
    "like_rate": 1.9,
    "avg_score": 2040
@@ -166,21 +166,21 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3695,
+   "views": 3701,
    "likes": 97,
    "comments": 1,
    "shares": 1,
-   "score": 5220
+   "score": 5226
   },
   {
    "id": 168,
    "title": "Warum du ausgerechnet auf Beerdigungen lachen musst",
    "category": "comedy",
-   "views": 3968,
+   "views": 3969,
    "likes": 55,
    "comments": 1,
    "shares": 0,
-   "score": 4823
+   "score": 4824
   },
   {
    "id": 339,
