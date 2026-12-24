@@ -15666,5 +15666,51 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch schatten. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 377,
+  "category": "motivation",
+  "topic": "Du bist nicht müde, du fliehst nur vor deiner eigenen Stille",
+  "status": "published",
+  "created": 1798142915.238906,
+  "title": "Du bist nicht faul, du fliehst vor der Stille",
+  "description": "Warum dir dein Smartphone die Ruhe raubt und wie du in winzigen Schritten den Fokus zurückholst.\nStimmst du zu oder scrollst du noch?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#fokus",
+   "#ausreden",
+   "#mindset",
+   "#doitnow",
+   "#viral"
+  ],
+  "tags": [
+   "motivation deutsch",
+   "du bist nicht faul",
+   "prokrastination überwinden",
+   "fokus finden",
+   "ausreden stoppen",
+   "selbstdisziplin",
+   "handy vertreiben"
+  ],
+  "thumb_text": "SCHLUSS MIT MÜDE",
+  "missing": null,
+  "cover_ms": 73429,
+  "yt_duration": 50.9,
+  "duration": 73.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b2d7d5e48321d1cc4b86242",
+  "yt_status": "Zernio: published",
+  "yt_id": "MUsyWKb9tbk",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b2d7d5e48321d1cc4b86242",
+  "error": null
  }
 ]

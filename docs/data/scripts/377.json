@@ -1,0 +1,425 @@
+{
+ "title": "Du bist nicht faul, du fliehst vor der Stille",
+ "scenes": [
+  {
+   "text": "Du bist gar nicht müde, du fliehst vor deiner eigenen Stille.",
+   "see": "Die Hauptfigur liegt im dunklen Schlafzimmer und starrt aufs leuchtende Handy.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Und das genaue Verhalten um drei Uhr nachts entlarvt deine Flucht sofort.",
+   "see": "Das Handy liegt neben ihr im Bett, während der Wecker drei Uhr nachts anzeigt.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Aber suchst du nachts wirklich Wissen oder betäubst du nur dein Gehirn?",
+   "see": "Ein rosafarbener Gehirn-Charakter hält überrascht die Hände vor die Augen.",
+   "place": "zimmer",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "think",
+     "speaks": true,
+     "emote": "none",
+     "pos": 250
+    },
+    {
+     "id": "gehirn",
+     "kind": "brain",
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "pos": 790,
+     "_ksz": 0.8,
+     "speaks": false,
+     "hero": false
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Sobald es ruhig wird, melden sich die alten Aufgaben. Wie stoppst du das?",
+   "see": "Die Hauptfigur steht verängstigt vor einer riesigen geschlossenen Tür im Flur.",
+   "place": "hallway",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ]
+  },
+  {
+   "text": "Du hast Angst vor dem ersten Schritt, also machst du gar nichts.",
+   "see": "Die Figur sitzt am Schreibtisch vor einem hohen Berg verstaubter Bücher.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du sagst dir selbst, dass du erst morgen richtig starten kannst.",
+   "see": "Sie schiebt das Schulbuch energisch zur Seite und greift zögerlich nach dem Handy.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "pos": "left",
+     "emotion": "worried",
+     "emote": "none"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Aber Montag ist auch nur eine Ausrede im Kalender.",
+   "see": "Sie schaut erschrocken auf einen Wandkalender, wo rote Symbole das Wort Montag verdeutlichen.",
+   "place": "zimmer",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Der riesige Berg vor dir ist in Wahrheit nur ein winziger Stein.",
+   "see": "Ein riesiger Felsen versperrt den Gehweg im Park, die Figur steht davor.",
+   "place": "mountain",
+   "time": "day",
+   "props": [
+    {
+     "type": "rock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du denkst, dir fehlt Disziplin. Falsch, dir fehlt bloß ein klarer Plan.",
+   "see": "Du denkst, dir fehlt Motivation – finte: es ist schlicht fehlende Klarheit.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "pos": "left",
+     "emotion": "worried",
+     "emote": "none"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Warte also nicht auf das perfekte Gefühl, es kommt nämlich sowieso nie.",
+   "see": "Die Hauptfigur bindet sich energisch auf einem Weg im Park die Turnschuhe zu.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Setz dich jetzt an den Tisch und schalte das Handy sofort aus.",
+   "see": "Auf dem Schreibtisch schaltet die Hand energisch den Bildschirm des Smartphones aus.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "pos": "left",
+     "emotion": "",
+     "emote": "none"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Arbeite genau fünf Minuten an deiner schwersten Aufgabe des Tages.",
+   "see": "Ein Timer zeigt genau fünf Minuten an, die Sekunden zählen schnell herunter.",
+   "place": "zimmer",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "",
+     "emote": "none"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Nach fünf Minuten löst sich die Blockade. Welches Werkzeug hilft dir danach?",
+   "see": "Die Figur schreibt motiviert mit einem Stift auf ein weißes Blatt Papier.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Stille ist nicht dein Feind, sondern dein größtes Werkzeug.",
+   "see": "Die Figur steht auf dem Gipfel eines Berges und blickt in die Weite.",
+   "place": "mountain",
+   "time": "day",
+   "props": [
+    {
+     "type": "toolbox"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Nicht morgen. Nicht nächste Woche. Genau in diesem Moment.",
+   "see": "Die Figur rennt voller Energie einen Pfad im Park entlang.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "pos": "center",
+     "emotion": "happy",
+     "emote": "none"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Mach den ersten Schritt, bevor du wieder Zeit verlierst.",
+   "see": "Sie steht stolz vor der weit geöffneten Tür im hellen Flur.",
+   "place": "hallway",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Du bist nur eine Entscheidung von deinem echten Potenzial entfernt.",
+   "see": "Die Hauptfigur reißt im Zimmer beide Arme jubelnd nach oben.",
+   "place": "zimmer",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Speicher dir das für die harten Tage im Leben ab.",
+   "see": "Ein gelbes Post-it klebt am Monitor, auf dem ein Ausrufezeichen gezeichnet ist.",
+   "place": "zimmer",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 750
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Denn schlussendlich gilt für deinen Kopf genau die gleiche Wahrheit.",
+   "see": "Die Hauptfigur sitzt wieder nachts ruhig im Bett, schaltet das Handy aus und blickt entspannt in die Dunkelheit.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}
