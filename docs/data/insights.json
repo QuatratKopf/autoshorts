@@ -1,5 +1,5 @@
 {
- "updated": 1798090371.6775055,
+ "updated": 1798092177.043337,
  "enough": true,
  "counted": 109,
  "total": 109,
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 10,
-   "avg_views": 1580,
+   "avg_views": 1581,
    "avg_likes": 30.1,
-   "like_rate": 1.91,
-   "avg_score": 2037
+   "like_rate": 1.9,
+   "avg_score": 2039
   },
   {
    "slug": "storys",
@@ -156,11 +156,11 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2774,
+   "views": 2776,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6924
+   "score": 6926
   },
   {
    "id": 314,
