@@ -1,5 +1,5 @@
 {
- "updated": 1798101180.3514013,
+ "updated": 1798102976.6794326,
  "enough": true,
  "counted": 109,
  "total": 109,
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 10,
-   "avg_views": 1580,
+   "avg_views": 1581,
    "avg_likes": 30.1,
-   "like_rate": 1.91,
-   "avg_score": 2037
+   "like_rate": 1.9,
+   "avg_score": 2039
   },
   {
    "slug": "storys",
@@ -129,7 +129,7 @@
   "Stärkste Kategorie: 🔥 Motivation (Ø 1556 Aufrufe, 5.01 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1031 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2213 zu 1679 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, deinem, körper."
+  "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
   "vier",
@@ -138,13 +138,13 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "deinem",
-  "körper"
+  "körper",
+  "deinem"
  ],
  "words_bad": [
   "unbekannte",
-  "nummer",
   "countdown",
+  "nummer",
   "schickt",
   "spiegel",
   "remix",
