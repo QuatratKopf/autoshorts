@@ -1,716 +1,4 @@
 {
- "2026-12-23 18:00": {
-  "category": "whatif",
-  "topic": "Was wäre, wenn zwei Gewehrkugeln frontal in der Luft kollidieren?",
-  "trend": null,
-  "script": {
-   "title": "Wenn zwei Gewehrkugeln in der Luft kollidieren",
-   "description": "Was passiert bei einem Frontalzusammenstoß von zwei Projektilen?\nErfahre die wahre Physik hinter diesem ultra-seltenen Phänomen.\nHast du so etwas schon mal gesehen?",
-   "hashtags": [
-    "#shorts",
-    "#physics",
-    "#science",
-    "#wissen",
-    "#gewehr",
-    "#fyp",
-    "#viral",
-    "#foryou"
-   ],
-   "tags": [
-    "gewehrkugeln",
-    "physik",
-    "kollision",
-    "projektil",
-    "experiment",
-    "wissen"
-   ],
-   "thumbnail": {
-    "place": "fields",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "pistole"
-    ],
-    "weather": "",
-    "image": "Close-up of two bullets colliding in mid-air with sparks and explosion, high contrast, dark background",
-    "text": "KUGEL GEGEN KUGEL"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "rot",
-     "hair": "curly",
-     "hair_color": "braun",
-     "gender": "m",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Zwei Gewehrkugeln rasen mit Mach zwei frontal aufeinander zu.",
-     "image": "Two bullets flying towards each other in mid-air, high speed motion blur",
-     "who": [
-      "du"
-     ],
-     "place": "fields",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Mach zwei",
-      "frontal"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "card",
-      "text": "MACH 2"
-     },
-     "see": "Zwei Gewehrkugeln rasen mit Mach zwei frontal aufeinander zu auf dem Feld.",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "fields"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "pistole"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Was in der nächsten Sekunde passiert, ist Physik in ihrer extremsten Form.",
-     "image": "High-speed camera view of a bullet speeding through a sterile lab",
-     "who": [],
-     "place": "lab",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "achthundert Meter"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Was in der nächsten Sekunde passiert, ist Physik in ihrer extremsten Form im Labor.",
-     "time": "day",
-     "props": [
-      "messgerät"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Nach nur einer Millisekunde treffen sich die Projektile im freien Feld.",
-     "image": "Two bullets about to impact dead center, sparks beginning to fly",
-     "who": [],
-     "place": "fields",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Millisekunde",
-      "treffen"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "pulse",
-      "value": "1",
-      "label": "MILLISEKUNDE"
-     },
-     "see": "Nach nur einer Millisekunde treffen sich die Projektile im freien Feld.",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "fields"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "pistole"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Du denkst an einen simplen Abpraller? Falsch, die Wucht ist absolut brutal.",
-     "image": "Explosive impact of two metal objects crashing together, shockwave",
-     "who": [],
-     "place": "fields",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Wucht",
-      "brutal"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Du denkst an einen simplen Abpraller? Falsch, die Wucht ist absolut brutal.",
-     "time": "day",
-     "props": [
-      "pistole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "event",
-     "mood": "tense",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "fields"
-      ]
-     },
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Blei und Kupfer verhalten sich in diesem Moment plötzlich wie flüssiges Wasser.",
-     "image": "Molten metal splashing like water upon impact, extreme close-up",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "flüssiges Wasser"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "card",
-      "text": "FLÜSSIGES BLEI"
-     },
-     "see": "Blei und Kupfer verhalten sich in diesem Moment plötzlich wie flüssiges Wasser.",
-     "time": "day",
-     "props": [
-      "glasscheibe"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Beide Kugeln verformen sich dabei extrem stark durch den heftigen Aufprall.",
-     "image": "Cloud of glowing metal fragments and sparks expanding outward",
-     "who": [],
-     "place": "fields",
-     "camera": "shake",
-     "sfx": "none",
-     "highlight": [
-      "zerbersten",
-      "Metalldampf"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Beide Kugeln verformen sich dabei extrem stark durch den heftigen Aufprall.",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "fields"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "pistole"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Die kinetische Energie verwandelt sich blitzartig in pure thermische Energie.",
-     "image": "Thermal imaging view of the extreme heat spike at the collision point",
-     "who": [],
-     "place": "lab",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "thermische Energie"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "thermo",
-      "value": 1200
-     },
-     "see": "Die kinetische Energie verwandelt sich blitzartig in pure thermische Energie.",
-     "time": "day",
-     "props": [
-      "schweißbrenner"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Dabei entsteht eine kleine aber extrem helle Mini-Explosion aus Funken.",
-     "image": "Bright flash of white sparks bursting in a dark testing room",
-     "who": [],
-     "place": "fields",
-     "camera": "pan_right",
-     "sfx": "pop",
-     "highlight": [
-      "Mini-Explosion",
-      "Funken"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Dabei entsteht eine kleine aber extrem helle Mini-Explosion aus Funken.",
-     "backdrop": {
-      "sky": "night",
-      "ground": "grass",
-      "elements": [
-       "fields"
-      ]
-     },
-     "time": "night",
-     "props": [
-      "explosion"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Die Schockwelle breitet sich sofort mit doppeltem Überschall in der Luft aus.",
-     "image": "Circular shockwave ripple visible in the air over the shooting range",
-     "who": [],
-     "place": "fields",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Schockwelle",
-      "Überschall"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Die Schockwelle breitet sich sofort mit doppeltem Überschall in der Luft aus.",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "fields"
-      ]
-     },
-     "time": "day",
-     "weather": "storm",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Am Ende fällt von dem zersplitterten Metall meist nur noch feiner Staub herab.",
-     "image": "Small glowing molten pit on a metal plate target",
-     "who": [],
-     "place": "fields",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Krater",
-      "geschmolzenem Metall"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Am Ende fällt von dem zersplitterten Metall meist nur noch feiner Staub herab.",
-     "backdrop": {
-      "sky": "day",
-      "ground": "soil",
-      "elements": [
-       "fields"
-      ]
-     },
-     "time": "day",
-     "weather": "ash",
-     "props": [
-      "trash"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Manchmal verkeilen sich die beiden Projektile auch zu einem einzigen bizarren Kunstwerk.",
-     "image": "Two deformed bullets fused tightly together into a strange metallic sculpture",
-     "who": [],
-     "place": "lab",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "verkeilen",
-      "Kunstwerk"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "card",
-      "text": "PERFEKT VERFROREN"
-     },
-     "see": "Manchmal verkeilen sich die beiden Projektile auch zu einem einzigen bizarren Kunstwerk.",
-     "time": "day",
-     "props": [
-      "knochen"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Dieses Phänomen nennt sich in der Ballistik schlicht ein perfekter Jackpot.",
-     "image": "Close-up of the fused bullet mass rotating slowly on a stand",
-     "who": [],
-     "place": "lab",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Jackpot"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Dieses Phänomen nennt sich in der Ballistik schlicht ein perfekter Jackpot.",
-     "time": "day",
-     "props": [
-      "pokal"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Die Wahrscheinlichkeit dafür ist extrem gering und passiert fast nie.",
-     "image": "A large number counter spinning fast with red numbers",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "eins zu einer Million"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "counter",
-      "label": "CHANCE",
-      "value": 1,
-      "unit": "ZU 1.000.000"
-     },
-     "see": "Die Wahrscheinlichkeit dafür ist extrem gering und passiert fast nie.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Selbst auf Schießständen passiert das nie, oder etwa doch im Krieg?",
-     "image": "Empty outdoor shooting range under a cloudy sky",
-     "who": [],
-     "place": "graveyard",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Wunder",
-      "fast nie"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Selbst auf Schießständen passiert das nie, oder etwa doch im Krieg?",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "soil",
-      "elements": [
-       "ruins"
-      ]
-     },
-     "time": "day",
-     "weather": "storm",
-     "props": [
-      "pistole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Doch im Ersten Weltkrieg wurde exakt das tatsächlich mehrfach dokumentiert.",
-     "image": "Old historical sepia-toned images of trenches and soldiers",
-     "who": [],
-     "place": "oldtown",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Ersten Weltkrieg",
-      "dokumentiert"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "tag",
-      "text": "HISTORISCH"
-     },
-     "see": "Doch im Ersten Weltkrieg wurde exakt das tatsächlich mehrfach dokumentiert.",
-     "time": "day",
-     "props": [
-      "gesetzbuch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Soldaten schossen damals zufällig gleichzeitig auf denselben Punkt im Schützengraben.",
-     "image": "Soldiers firing rifles out of a muddy trench in historical setting",
-     "who": [],
-     "place": "cave",
-     "camera": "shake",
-     "sfx": "none",
-     "highlight": [
-      "Schützengraben"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Soldaten schossen damals zufällig gleichzeitig auf denselben Punkt im Schützengraben.",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "rock",
-      "elements": [
-       "ruins"
-      ]
-     },
-     "time": "day",
-     "weather": "storm",
-     "props": [
-      "pistole"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Die verschmolzenen Kugeln hängen heute noch als Museumsstück in England.",
-     "image": "Glass display case in a museum showing fused bullets on a velvet pillow",
-     "who": [],
-     "place": "roymuseum",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Museumsstück",
-      "England"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Die verschmolzenen Kugeln hängen heute noch als Museumsstück in England.",
-     "time": "day",
-     "props": [
-      "pokal"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Ein physikalisches Wunder aus purem Zufall und absoluter Präzision.",
-     "image": "Close-up of the unique bullet sculpture gleaming under museum lights",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Zufall",
-      "Präzision"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Ein physikalisches Wunder aus purem Zufall und absoluter Präzision.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Ein echtes Wunder der Physik, das selbst Experten staunen lässt.",
-     "image": "Person looking thoughtfully at the camera with raised eyebrows",
-     "who": [
-      "du"
-     ],
-     "place": "lab",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Schicksal",
-      "Zufall"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Ein echtes Wunder der Physik, das selbst Experten staunen lässt.",
-     "time": "day",
-     "props": [
-      "lupe"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "schützengraben"
-  ],
-  "title": "Wenn zwei Gewehrkugeln in der Luft kollidieren",
-  "created": 1798028659.4133997
- },
  "2026-12-23 21:00": {
   "category": "comedy",
   "topic": "Die peinlichsten Ausrutscher in der Öffentlichkeit – Warum wir in Panik manchmal die seltsamsten Geräusche machen",
@@ -2933,5 +2221,799 @@
   ],
   "title": "Warum du nachts das Gefühl hast beobachtet zu werden",
   "created": 1798114654.1736505
+ },
+ "2026-12-24 21:00": {
+  "category": "motivation",
+  "topic": "Du bist nicht müde, du fliehst nur vor deiner eigenen Stille",
+  "trend": null,
+  "script": {
+   "title": "Du bist nicht faul, du fliehst vor der Stille",
+   "description": "Warum dir dein Smartphone die Ruhe raubt und wie du in winzigen Schritten den Fokus zurückholst.\nStimmst du zu oder scrollst du noch?",
+   "hashtags": [
+    "#shorts",
+    "#motivation",
+    "#fokus",
+    "#ausreden",
+    "#mindset",
+    "#doitnow",
+    "#viral"
+   ],
+   "tags": [
+    "motivation deutsch",
+    "du bist nicht faul",
+    "prokrastination überwinden",
+    "fokus finden",
+    "ausreden stoppen",
+    "selbstdisziplin",
+    "handy vertreiben"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a teenager lying in bed at midnight, glowing phone screen reflecting on their tired face, wide eyes with dark circles under them, dramatic neon contrast, empty dark room, text space above",
+    "text": "SCHLUSS MIT MÜDE"
+   },
+   "wishes": [
+    "turnschuhe"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "lila",
+     "hat": "",
+     "hair": "curly",
+     "gender": "w",
+     "hair_color": "dunkelbraun",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Die Hauptfigur liegt im dunklen Schlafzimmer und starrt aufs leuchtende Handy.",
+     "text": "Du bist gar nicht müde, du fliehst vor deiner eigenen Stille.",
+     "image": "Teenager lying in dark bedroom staring at glowing smartphone screen with intense focus",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "tv"
+     ],
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "stille"
+     ],
+     "overlay": null,
+     "backdrop": null,
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Handy liegt neben ihr im Bett, während der Wecker drei Uhr nachts anzeigt.",
+     "text": "Und das genaue Verhalten um drei Uhr nachts entlarvt deine Flucht sofort.",
+     "image": "Teenager in bed, bright phone display glowing in dark room showing notification icons",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "clock"
+     ],
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "scrollst"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "03:00 UHR NACHTS"
+     },
+     "backdrop": null,
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber suchst du nachts wirklich Wissen oder betäubst du nur dein Gehirn?",
+     "see": "Ein rosafarbener Gehirn-Charakter hält überrascht die Hände vor die Augen.",
+     "image": "A friendly brain character covering its eyes with tiny hands while looking overwhelmed",
+     "who": [],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "betäubst"
+     ],
+     "overlay": null,
+     "backdrop": null,
+     "crowd": "",
+     "mood": "calm",
+     "shot": "insert",
+     "graphic": null,
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur steht verängstigt vor einer riesigen geschlossenen Tür im Flur.",
+     "text": "Sobald es ruhig wird, melden sich die alten Aufgaben. Wie stoppst du das?",
+     "image": "Young woman standing in hall looking scared at a huge closed heavy door",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "door"
+     ],
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "aufgaben"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "OFFEN",
+      "text": "12 unerledigte Dinge"
+     },
+     "backdrop": null,
+     "crowd": "",
+     "mood": "scary",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Figur sitzt am Schreibtisch vor einem hohen Berg verstaubter Bücher.",
+     "text": "Du hast Angst vor dem ersten Schritt, also machst du gar nichts.",
+     "image": "Teenager sitting at desk staring hopelessly at a towering pile of heavy books",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table"
+     ],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "ersten Schritt"
+     ],
+     "overlay": null,
+     "backdrop": null,
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Sie schiebt das Schulbuch energisch zur Seite und greift zögerlich nach dem Handy.",
+     "text": "Du sagst dir selbst, dass du erst morgen richtig starten kannst.",
+     "image": "Young woman pushing book away on desk with a doubtful reluctant face",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table"
+     ],
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "morgen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "AUSREDE",
+      "color": "red"
+     },
+     "backdrop": null,
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Sie schaut erschrocken auf einen Wandkalender, wo rote Symbole das Wort Montag verdeutlichen.",
+     "text": "Aber Montag ist auch nur eine Ausrede im Kalender.",
+     "image": "Teenager looking shocked at calendar hanging on bedroom wall",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "clock"
+     ],
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Montag"
+     ],
+     "overlay": null,
+     "backdrop": null,
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein riesiger Felsen versperrt den Gehweg im Park, die Figur steht davor.",
+     "text": "Der riesige Berg vor dir ist in Wahrheit nur ein winziger Stein.",
+     "image": "Young woman in park looking up at a massive dark boulder blocking the path",
+     "who": [
+      "du"
+     ],
+     "place": "park",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "rock"
+     ],
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "stein"
+     ],
+     "overlay": null,
+     "backdrop": null,
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du denkst, dir fehlt Motivation – finte: es ist schlicht fehlende Klarheit.",
+     "text": "Du denkst, dir fehlt Disziplin. Falsch, dir fehlt bloß ein klarer Plan.",
+     "image": "Young woman in office looking confused with hands on head",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table"
+     ],
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Falsch"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "FINTE: NUR PLANLOS"
+     },
+     "backdrop": null,
+     "crowd": "",
+     "mood": "panic",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur bindet sich energisch auf einem Weg im Park die Turnschuhe zu.",
+     "text": "Warte also nicht auf das perfekte Gefühl, es kommt nämlich sowieso nie.",
+     "image": "Young woman in park tying sports shoes on asphalt path with determined face",
+     "who": [
+      "du"
+     ],
+     "place": "park",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "turnschuhe"
+     ],
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "sowieso nie"
+     ],
+     "overlay": null,
+     "backdrop": null,
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Auf dem Schreibtisch schaltet die Hand energisch den Bildschirm des Smartphones aus.",
+     "text": "Setz dich jetzt an den Tisch und schalte das Handy sofort aus.",
+     "image": "Close-up hand turning off smartphone screen on dark wooden desk",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table"
+     ],
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "sofort aus"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "JETZT",
+      "color": "green"
+     },
+     "backdrop": null,
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Timer zeigt genau fünf Minuten an, die Sekunden zählen schnell herunter.",
+     "text": "Arbeite genau fünf Minuten an deiner schwersten Aufgabe des Tages.",
+     "image": "A digital timer showing 05:00 on dark smooth background",
+     "who": [],
+     "place": "zimmer",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "fünf Minuten"
+     ],
+     "overlay": null,
+     "backdrop": null,
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "timer",
+      "kicker": "START JETZT",
+      "value": "05:00"
+     },
+     "who_desc": "",
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Figur schreibt motiviert mit einem Stift auf ein weißes Blatt Papier.",
+     "text": "Nach fünf Minuten löst sich die Blockade. Welches Werkzeug hilft dir danach?",
+     "image": "Teenager sitting at desk writing with pen on paper with happy determined look",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table"
+     ],
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Blockade"
+     ],
+     "overlay": {
+      "type": "bar",
+      "label": "FOKUS",
+      "value": 90
+     },
+     "backdrop": null,
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Figur steht auf dem Gipfel eines Berges und blickt in die Weite.",
+     "text": "Stille ist nicht dein Feind, sondern dein größtes Werkzeug.",
+     "image": "Young woman standing on top of high mountain looking into wide sunny landscape",
+     "who": [
+      "du"
+     ],
+     "place": "mountain",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "Werkzeug"
+     ],
+     "overlay": null,
+     "backdrop": null,
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Figur rennt voller Energie einen Pfad im Park entlang.",
+     "text": "Nicht morgen. Nicht nächste Woche. Genau in diesem Moment.",
+     "image": "Teenager running dynamic sprint along park pathway with wide confident smile",
+     "who": [
+      "du"
+     ],
+     "place": "park",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Moment"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "JETZT STARTEN"
+     },
+     "backdrop": null,
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Sie steht stolz vor der weit geöffneten Tür im hellen Flur.",
+     "text": "Mach den ersten Schritt, bevor du wieder Zeit verlierst.",
+     "image": "Teenager standing proudly in bright hallway in front of wide open door",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "door"
+     ],
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "ersten Schritt"
+     ],
+     "overlay": null,
+     "backdrop": null,
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur reißt im Zimmer beide Arme jubelnd nach oben.",
+     "text": "Du bist nur eine Entscheidung von deinem echten Potenzial entfernt.",
+     "image": "Young woman jumping with hands high celebrating in cheerful bedroom",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Entscheidung"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "MERKSATZ",
+      "text": "Triff die Wahl heute"
+     },
+     "backdrop": null,
+     "crowd": "",
+     "mood": "happy",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein gelbes Post-it klebt am Monitor, auf dem ein Ausrufezeichen gezeichnet ist.",
+     "text": "Speicher dir das für die harten Tage im Leben ab.",
+     "image": "Close-up of bright yellow sticky note on computer monitor with warning symbol",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "time": "day",
+     "weather": "",
+     "props": [
+      "table"
+     ],
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Speicher"
+     ],
+     "overlay": null,
+     "backdrop": null,
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hauptfigur sitzt wieder nachts ruhig im Bett, schaltet das Handy aus und blickt entspannt in die Dunkelheit.",
+     "text": "Denn schlussendlich gilt für deinen Kopf genau die gleiche Wahrheit.",
+     "image": "Teenager sitting calmly in dark bed putting phone away onto side table",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "clock"
+     ],
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "Wahrheit"
+     ],
+     "overlay": null,
+     "backdrop": null,
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "graphic": null,
+     "who_desc": "",
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "speaks": true,
+       "pos": "center"
+      }
+     ],
+     "place_desc": "bedroom",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Du bist nicht faul, du fliehst vor der Stille",
+  "created": 1798132837.4986181
  }
 }
