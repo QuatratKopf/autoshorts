@@ -1,18 +1,18 @@
 {
- "updated": 1798214244.7800815,
+ "updated": 1798216142.3145957,
  "enough": true,
- "counted": 110,
+ "counted": 111,
  "total": 112,
  "needed": 6,
  "categories": [
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
-   "n": 12,
-   "avg_views": 1557,
-   "avg_likes": 78.0,
-   "like_rate": 5.01,
-   "avg_score": 2770
+   "n": 13,
+   "avg_views": 1568,
+   "avg_likes": 80.6,
+   "like_rate": 5.14,
+   "avg_score": 2817
   },
   {
    "slug": "fakten",
@@ -63,7 +63,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 10,
-   "avg_views": 1587,
+   "avg_views": 1586,
    "avg_likes": 30.1,
    "like_rate": 1.9,
    "avg_score": 2044
@@ -99,10 +99,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 8,
-   "avg_views": 1099,
+   "avg_views": 1096,
    "avg_likes": 27.4,
-   "like_rate": 2.49,
-   "avg_score": 1514
+   "like_rate": 2.5,
+   "avg_score": 1510
   },
   {
    "slug": "musik",
@@ -115,26 +115,27 @@
   }
  ],
  "weights": {
-  "fakten": 1.16,
+  "fakten": 1.15,
   "grusel": 0.88,
   "mysterien": 1.12,
-  "tiere": 0.87,
-  "whatif": 1.0,
-  "comedy": 1.15,
+  "tiere": 0.86,
+  "whatif": 0.99,
+  "comedy": 1.14,
   "vergleich": 0.93,
-  "motivation": 1.26,
+  "motivation": 1.28,
   "nachricht": 0.69
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1557 Aufrufe, 5.01 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1568 Aufrufe, 5.14 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1235 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2219 zu 1676 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2230 zu 1676 Punkte).",
+  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut."
  ],
  "words_good": [
   "vier",
   "hast",
   "angst",
+  "faul",
   "jeder",
   "dinge",
   "gänsehaut"
@@ -144,10 +145,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "klassikers",
   "eines",
-  "jede",
-  "scheibe"
+  "klassikers",
+  "scheibe",
+  "jede"
  ],
  "top": [
   {
