@@ -1,5 +1,5 @@
 {
- "updated": 1798188962.7470777,
+ "updated": 1798190758.493133,
  "enough": true,
  "counted": 110,
  "total": 111,
@@ -102,7 +102,7 @@
    "avg_views": 1081,
    "avg_likes": 27.2,
    "like_rate": 2.52,
-   "avg_score": 1493
+   "avg_score": 1494
   },
   {
    "slug": "musik",
@@ -111,7 +111,7 @@
    "avg_views": 1235,
    "avg_likes": 11.5,
    "like_rate": 0.93,
-   "avg_score": 1443
+   "avg_score": 1442
   }
  ],
  "weights": {
@@ -145,8 +145,8 @@
   "jeden",
   "nachricht",
   "jede",
-  "scheibe",
   "eines",
+  "scheibe",
   "klassikers"
  ],
  "top": [
@@ -154,11 +154,11 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2776,
+   "views": 2777,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6926
+   "score": 6927
   },
   {
    "id": 314,
