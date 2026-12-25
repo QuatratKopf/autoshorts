@@ -14507,9 +14507,9 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b22c72932a4cd2adfab68e9",
   "error": null,
-  "yt_thumb_at": 1798106579.7332182,
-  "yt_thumb_tries": 10,
-  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
+  "yt_thumb_at": 1798179902.001289,
+  "yt_thumb_tries": 11,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The request cannot be completed because you have exceeded your \\u003ca href=\\\"/youtube/data/getting-starte",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7719951779789671713?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -15394,9 +15394,9 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2ab28045d16a95d82143e9",
   "error": null,
-  "yt_thumb_at": 1798106581.341754,
-  "yt_thumb_tries": 3,
-  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
+  "yt_thumb_at": 1798179904.1929708,
+  "yt_thumb_tries": 4,
+  "yt_thumb": "Zernio HTTP 400: YouTube API quota exhausted for today. Publishing resumes after midnight Pacific Time.",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7722180811499277607?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
