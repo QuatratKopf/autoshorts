@@ -1,798 +1,4 @@
 {
- "2026-12-24 21:00": {
-  "category": "motivation",
-  "topic": "Du bist nicht müde, du fliehst nur vor deiner eigenen Stille",
-  "trend": null,
-  "script": {
-   "title": "Du bist nicht faul, du fliehst vor der Stille",
-   "description": "Warum dir dein Smartphone die Ruhe raubt und wie du in winzigen Schritten den Fokus zurückholst.\nStimmst du zu oder scrollst du noch?",
-   "hashtags": [
-    "#shorts",
-    "#motivation",
-    "#fokus",
-    "#ausreden",
-    "#mindset",
-    "#doitnow",
-    "#viral"
-   ],
-   "tags": [
-    "motivation deutsch",
-    "du bist nicht faul",
-    "prokrastination überwinden",
-    "fokus finden",
-    "ausreden stoppen",
-    "selbstdisziplin",
-    "handy vertreiben"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a teenager lying in bed at midnight, glowing phone screen reflecting on their tired face, wide eyes with dark circles under them, dramatic neon contrast, empty dark room, text space above",
-    "text": "SCHLUSS MIT MÜDE"
-   },
-   "wishes": [
-    "turnschuhe"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "lila",
-     "hat": "",
-     "hair": "curly",
-     "gender": "w",
-     "hair_color": "dunkelbraun",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Die Hauptfigur liegt im dunklen Schlafzimmer und starrt aufs leuchtende Handy.",
-     "text": "Du bist gar nicht müde, du fliehst vor deiner eigenen Stille.",
-     "image": "Teenager lying in dark bedroom staring at glowing smartphone screen with intense focus",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "tv"
-     ],
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "stille"
-     ],
-     "overlay": null,
-     "backdrop": null,
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Handy liegt neben ihr im Bett, während der Wecker drei Uhr nachts anzeigt.",
-     "text": "Und das genaue Verhalten um drei Uhr nachts entlarvt deine Flucht sofort.",
-     "image": "Teenager in bed, bright phone display glowing in dark room showing notification icons",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "clock"
-     ],
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "scrollst"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "03:00 UHR NACHTS"
-     },
-     "backdrop": null,
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber suchst du nachts wirklich Wissen oder betäubst du nur dein Gehirn?",
-     "see": "Ein rosafarbener Gehirn-Charakter hält überrascht die Hände vor die Augen.",
-     "image": "A friendly brain character covering its eyes with tiny hands while looking overwhelmed",
-     "who": [],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "betäubst"
-     ],
-     "overlay": null,
-     "backdrop": null,
-     "crowd": "",
-     "mood": "calm",
-     "shot": "insert",
-     "graphic": null,
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur steht verängstigt vor einer riesigen geschlossenen Tür im Flur.",
-     "text": "Sobald es ruhig wird, melden sich die alten Aufgaben. Wie stoppst du das?",
-     "image": "Young woman standing in hall looking scared at a huge closed heavy door",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "door"
-     ],
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "aufgaben"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "OFFEN",
-      "text": "12 unerledigte Dinge"
-     },
-     "backdrop": null,
-     "crowd": "",
-     "mood": "scary",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Figur sitzt am Schreibtisch vor einem hohen Berg verstaubter Bücher.",
-     "text": "Du hast Angst vor dem ersten Schritt, also machst du gar nichts.",
-     "image": "Teenager sitting at desk staring hopelessly at a towering pile of heavy books",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "ersten Schritt"
-     ],
-     "overlay": null,
-     "backdrop": null,
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Sie schiebt das Schulbuch energisch zur Seite und greift zögerlich nach dem Handy.",
-     "text": "Du sagst dir selbst, dass du erst morgen richtig starten kannst.",
-     "image": "Young woman pushing book away on desk with a doubtful reluctant face",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table"
-     ],
-     "camera": "pan_right",
-     "sfx": "whoosh",
-     "highlight": [
-      "morgen"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "AUSREDE",
-      "color": "red"
-     },
-     "backdrop": null,
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Sie schaut erschrocken auf einen Wandkalender, wo rote Symbole das Wort Montag verdeutlichen.",
-     "text": "Aber Montag ist auch nur eine Ausrede im Kalender.",
-     "image": "Teenager looking shocked at calendar hanging on bedroom wall",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "clock"
-     ],
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Montag"
-     ],
-     "overlay": null,
-     "backdrop": null,
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein riesiger Felsen versperrt den Gehweg im Park, die Figur steht davor.",
-     "text": "Der riesige Berg vor dir ist in Wahrheit nur ein winziger Stein.",
-     "image": "Young woman in park looking up at a massive dark boulder blocking the path",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "rock"
-     ],
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "stein"
-     ],
-     "overlay": null,
-     "backdrop": null,
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du denkst, dir fehlt Motivation – finte: es ist schlicht fehlende Klarheit.",
-     "text": "Du denkst, dir fehlt Disziplin. Falsch, dir fehlt bloß ein klarer Plan.",
-     "image": "Young woman in office looking confused with hands on head",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table"
-     ],
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Falsch"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "FINTE: NUR PLANLOS"
-     },
-     "backdrop": null,
-     "crowd": "",
-     "mood": "panic",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur bindet sich energisch auf einem Weg im Park die Turnschuhe zu.",
-     "text": "Warte also nicht auf das perfekte Gefühl, es kommt nämlich sowieso nie.",
-     "image": "Young woman in park tying sports shoes on asphalt path with determined face",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "turnschuhe"
-     ],
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "sowieso nie"
-     ],
-     "overlay": null,
-     "backdrop": null,
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Auf dem Schreibtisch schaltet die Hand energisch den Bildschirm des Smartphones aus.",
-     "text": "Setz dich jetzt an den Tisch und schalte das Handy sofort aus.",
-     "image": "Close-up hand turning off smartphone screen on dark wooden desk",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table"
-     ],
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "sofort aus"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "JETZT",
-      "color": "green"
-     },
-     "backdrop": null,
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Timer zeigt genau fünf Minuten an, die Sekunden zählen schnell herunter.",
-     "text": "Arbeite genau fünf Minuten an deiner schwersten Aufgabe des Tages.",
-     "image": "A digital timer showing 05:00 on dark smooth background",
-     "who": [],
-     "place": "zimmer",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "fünf Minuten"
-     ],
-     "overlay": null,
-     "backdrop": null,
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "timer",
-      "kicker": "START JETZT",
-      "value": "05:00"
-     },
-     "who_desc": "",
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Figur schreibt motiviert mit einem Stift auf ein weißes Blatt Papier.",
-     "text": "Nach fünf Minuten löst sich die Blockade. Welches Werkzeug hilft dir danach?",
-     "image": "Teenager sitting at desk writing with pen on paper with happy determined look",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table"
-     ],
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Blockade"
-     ],
-     "overlay": {
-      "type": "bar",
-      "label": "FOKUS",
-      "value": 90
-     },
-     "backdrop": null,
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Figur steht auf dem Gipfel eines Berges und blickt in die Weite.",
-     "text": "Stille ist nicht dein Feind, sondern dein größtes Werkzeug.",
-     "image": "Young woman standing on top of high mountain looking into wide sunny landscape",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "Werkzeug"
-     ],
-     "overlay": null,
-     "backdrop": null,
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Figur rennt voller Energie einen Pfad im Park entlang.",
-     "text": "Nicht morgen. Nicht nächste Woche. Genau in diesem Moment.",
-     "image": "Teenager running dynamic sprint along park pathway with wide confident smile",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Moment"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "JETZT STARTEN"
-     },
-     "backdrop": null,
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Sie steht stolz vor der weit geöffneten Tür im hellen Flur.",
-     "text": "Mach den ersten Schritt, bevor du wieder Zeit verlierst.",
-     "image": "Teenager standing proudly in bright hallway in front of wide open door",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "door"
-     ],
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "ersten Schritt"
-     ],
-     "overlay": null,
-     "backdrop": null,
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur reißt im Zimmer beide Arme jubelnd nach oben.",
-     "text": "Du bist nur eine Entscheidung von deinem echten Potenzial entfernt.",
-     "image": "Young woman jumping with hands high celebrating in cheerful bedroom",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Entscheidung"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "MERKSATZ",
-      "text": "Triff die Wahl heute"
-     },
-     "backdrop": null,
-     "crowd": "",
-     "mood": "happy",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein gelbes Post-it klebt am Monitor, auf dem ein Ausrufezeichen gezeichnet ist.",
-     "text": "Speicher dir das für die harten Tage im Leben ab.",
-     "image": "Close-up of bright yellow sticky note on computer monitor with warning symbol",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "time": "day",
-     "weather": "",
-     "props": [
-      "table"
-     ],
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Speicher"
-     ],
-     "overlay": null,
-     "backdrop": null,
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hauptfigur sitzt wieder nachts ruhig im Bett, schaltet das Handy aus und blickt entspannt in die Dunkelheit.",
-     "text": "Denn schlussendlich gilt für deinen Kopf genau die gleiche Wahrheit.",
-     "image": "Teenager sitting calmly in dark bed putting phone away onto side table",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "clock"
-     ],
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "Wahrheit"
-     ],
-     "overlay": null,
-     "backdrop": null,
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "graphic": null,
-     "who_desc": "",
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "speaks": true,
-       "pos": "center"
-      }
-     ],
-     "place_desc": "bedroom",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Du bist nicht faul, du fliehst vor der Stille",
-  "created": 1798132837.4986181
- },
  "2026-12-25 13:00": {
   "category": "tiere",
   "topic": "Das Axolotl: Das Tier, das sein eigenes Gehirn und Herz nachwachsen lassen kann – und warum Forscher darin den Schlüssel zur ewigen Heilung beim Menschen suchen",
@@ -3012,5 +2218,704 @@
   ],
   "title": "Gym-Influencer gegen Kampfsport-Trainer: Wer verdient mehr?",
   "created": 1798219745.8294454
+ },
+ "2026-12-26 13:00": {
+  "category": "whatif",
+  "topic": "Was wäre, wenn der Mond plötzlich doppelt so nah an der Erde stehen würde?",
+  "trend": null,
+  "script": {
+   "title": "Was wäre, wenn der Mond plötzlich doppelt so nah wäre?",
+   "description": "Du erfährst die physikalischen Folgen Schritt für Schritt.\nWürdest du das überleben?",
+   "hashtags": [
+    "#shorts",
+    "#whatif",
+    "#mond",
+    "#astronomie",
+    "#physik",
+    "#wissen",
+    "#foryou",
+    "#viral"
+   ],
+   "tags": [
+    "was wäre wenn",
+    "mond",
+    "erde",
+    "astronomie",
+    "physik",
+    "flut",
+    "gezeiten",
+    "weltall"
+   ],
+   "thumbnail": {
+    "place": "beach",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "moon",
+     "wave"
+    ],
+    "weather": "storm",
+    "image": "Giant moon looming huge and close over a panicked city street, dramatic red sky, close-up, highly detailed",
+    "text": "MOND DOPPELT SO NAH"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "short",
+     "glasses": false,
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Wenn der Mond doppelt so nah wäre, verdoppelt sich seine Kraft nicht.",
+     "image": "Huge moon in the night sky over a beach, stunning view",
+     "who": [],
+     "place": "beach",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "doppelt so nah"
+     ],
+     "overlay": null,
+     "see": "Ein riesiger Mond leuchtet am Nachthimmel über dem Meer.",
+     "backdrop": {
+      "sky": "night",
+      "ground": "sand",
+      "elements": [
+       "sea"
+      ]
+     },
+     "time": "night",
+     "props": [
+      "moon"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Sandy beach with ocean waves under a dramatic night sky",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie vervierfacht sich sofort und löst weltweit katastrophale Fluten aus.",
+     "image": "Night sky with an enormous moon dominating the entire view",
+     "who": [],
+     "place": "beach",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "vervierfacht"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "VIERFACHE KRAFT"
+     },
+     "see": "Riesige Flutwellen rollen am Strand an, das Wasser steigt bedrohlich.",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "water",
+      "elements": [
+       "sea"
+      ]
+     },
+     "time": "night",
+     "weather": "storm",
+     "props": [
+      "wave",
+      "flood"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "Sandy beach with ocean waves under a dramatic night sky",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Innerhalb von Sekunden beginnen die Ozeane weltweit massiv anzusteigen.",
+     "image": "Massive ocean waves rising rapidly towards the coast",
+     "who": [],
+     "place": "worldmap",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "Ozeane"
+     ],
+     "overlay": null,
+     "see": "Eine Weltkugel zeigt massiv ansteigende blaue Meerespegel überall.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Gewaltige Flutwellen rollen über alle Küstenstädte hinweg.",
+     "image": "Giant wave crashing over coastal buildings",
+     "who": [],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "boom",
+     "highlight": [
+      "Flutwellen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "KÜSTEN GEFÄHRDET"
+     },
+     "see": "Gewaltige Flutwellen stürzen auf eine Küstenstadt ein.",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "water",
+      "elements": [
+       "street"
+      ]
+     },
+     "time": "day",
+     "weather": "storm",
+     "props": [
+      "flood",
+      "wave"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "crowd": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Hunderte Millionen Menschen müssen fliehen, aber wohin, wenn das Wasser weiter steigt?",
+     "image": "People running away from rising water in a coastal city",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "verlassen"
+     ],
+     "overlay": null,
+     "see": "Menschen rennen in Panik vor den flutenden Wassermassen eine Straße hoch.",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "water",
+      "elements": [
+       "street"
+      ]
+     },
+     "time": "day",
+     "weather": "rain",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "left",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "crowd": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach wenigen Tagen passt sich die feste Erdkruste der neuen Schwerkraft an.",
+     "image": "Tectonic plates shifting with dramatic cracks in the ground",
+     "who": [],
+     "place": "office",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Erdkruste"
+     ],
+     "overlay": null,
+     "see": "Eine Schaubild-Grafik des Erdmantels zeigt die Verschiebungen im Planeten.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "earth",
+      "sub": "mantle",
+      "text": "GEZEITENKRÄFTE DEFORMIEREN DIE KRUSTE"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Weltweite Erdbeben und Vulkanausbrüche erschüttern den Planeten.",
+     "image": "Volcano erupting violently with dark ash clouds",
+     "who": [],
+     "place": "mountain",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Erdbeben"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "GLOBALES BEBEN"
+     },
+     "see": "Ein Vulkan bricht aus und Risse bilden sich am Boden während ein Erdbeben wütet.",
+     "backdrop": {
+      "sky": "red",
+      "ground": "lava",
+      "elements": [
+       "mountains",
+       "cracks"
+      ]
+     },
+     "time": "day",
+     "weather": "quake",
+     "props": [
+      "volcano",
+      "smoke",
+      "crack"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Erdrotation verlangsamt sich spürbar durch die enorme Reibung im Wasser.",
+     "image": "Globe spinning slowly in space with moon looming large",
+     "who": [],
+     "place": "space",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "verlangsamt"
+     ],
+     "overlay": null,
+     "see": "Das bremsende Wasser bremst die rotierende Weltkugel im Weltall ab.",
+     "time": "night",
+     "props": [
+      "earth",
+      "moon"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein Tag dauert länger als vierundzwanzig Stunden, was macht das mit unserem biologischen Rhythmus?",
+     "image": "Clock spinning wildly on a wall showing changing time",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "länger"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "LÄNGERE TAGE"
+     },
+     "see": "Die Hauptfigur liegt nachts wach im Bett und starrt verzweifelt auf die Wanduhr.",
+     "time": "night",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach einem Jahr hat sich das Klima auf der Erde komplett verändert.",
+     "image": "Barren landscape under a colossal moon taking up half the sky",
+     "who": [],
+     "place": "office",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Klima"
+     ],
+     "overlay": null,
+     "see": "Grafik zeigt das veränderte Weltklima nach einem Jahr.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "days",
+      "text": "KLIMAWANDEL",
+      "value": "365",
+      "sub": "365",
+      "label": "1 JAHR SPÄTER"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ständige Stürme fegen über die Kontinente, weil die Gezeiten die Atmosphäre durchrütteln.",
+     "image": "Strong winds bending trees violently in a stormy landscape",
+     "who": [],
+     "place": "fields",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "Stürme"
+     ],
+     "overlay": null,
+     "see": "Ein gewaltiger Tornado fegt über eine verwüstete Landschaft.",
+     "backdrop": {
+      "sky": "storm",
+      "ground": "dry",
+      "elements": [
+       "deadtrees"
+      ]
+     },
+     "time": "day",
+     "weather": "storm",
+     "props": [
+      "tornado",
+      "stormcloud"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Gezeitenkräfte deformieren die Erde sogar in eine leicht ovale Form.",
+     "image": "Deformed planet Earth glowing in space next to the moon",
+     "who": [],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "ovale Form"
+     ],
+     "overlay": null,
+     "see": "Eine Grafik zeigt die Erde, wie sie zu einer leichten Ovale deformiert wird.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "earth",
+      "sub": "tunnel",
+      "text": "OVALE VERFOR MUNG"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nachts leuchtet der Mond so hell, dass es fast Tag wird.",
+     "image": "Extremely bright moonlight illuminating a dark landscape like daylight",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "so hell"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "EWIGE HELLIGKEIT"
+     },
+     "see": "Der riesige Mond leuchtet extrem hell über der Stadt bei Nacht.",
+     "backdrop": {
+      "sky": "night",
+      "ground": "road",
+      "elements": [
+       "city"
+      ]
+     },
+     "time": "night",
+     "props": [
+      "moon",
+      "streetlamp"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "blink",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nackte Gezeiteninseln entstehen dort, wo früher tiefe Meere waren.",
+     "image": "Dry ocean floor exposed with marine life stranded",
+     "who": [],
+     "place": "beach",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Gezeiteninseln"
+     ],
+     "overlay": null,
+     "see": "Trockengefallener Meeresboden voller Felsen liegt ohne Wasser da.",
+     "backdrop": {
+      "sky": "day",
+      "ground": "dry",
+      "elements": [
+       "rocks"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "rock"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Sandy beach with ocean waves under a dramatic night sky",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Gezeitenreibung bremst den Mond auf seiner Bahn immer weiter ab.",
+     "image": "Moon slowly drifting closer in an orbital diagram view",
+     "who": [],
+     "place": "space",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "bremst"
+     ],
+     "overlay": null,
+     "see": "Der Mond zieht im Weltall seine Bahn um die rotierende Erde.",
+     "time": "night",
+     "props": [
+      "earth",
+      "moon"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Langsam zieht er sich über Jahrtausende wieder auf seine sichere Bahn zurück.",
+     "image": "Moon slowly moving back into a distant stable orbit",
+     "who": [],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "sichere Bahn"
+     ],
+     "overlay": null,
+     "see": "Grafik zeigt die Entfernung des Mondes, wie er langsam zurückweicht.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "distance",
+      "value": "384.400 km",
+      "left": "ERDE",
+      "right": "MOND"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Glücklicherweise bleibt uns dieser kosmische Albtraum für immer erspart.",
+     "image": "Normal peaceful night sky with a small standard moon",
+     "who": [
+      "du"
+     ],
+     "place": "park",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "erspart"
+     ],
+     "overlay": null,
+     "see": "Die Hauptfigur atmet erleichtert auf einer grünen Wiese auf.",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "trees"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Denn der echte Mond entfernt sich jedes Jahr winzige Zentimeter von uns.",
+     "image": "Diagram showing the moon slowly moving away from Earth into space",
+     "who": [],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "entfernt sich"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "3,8 CM PRO JAHR"
+     },
+     "see": "Grafik zeigt das jährliche Entfernen des Mondes um wenige Zentimeter.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "number",
+      "kicker": "ENTFERNUNG PRO JAHR",
+      "value": "3,8 cm",
+      "label": "WANDERT DER MOND WEG"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Was wohl passieren würde, wenn er stattdessen komplett verschwinden würde?",
+     "image": "Empty night sky without a moon at all, stars twinkling",
+     "who": [
+      "du"
+     ],
+     "place": "park",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "verschwinden"
+     ],
+     "overlay": null,
+     "see": "Die Hauptfigur schaut fragenstellend in die Kamera.",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "trees"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "moon"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Was wäre, wenn der Mond plötzlich doppelt so nah wäre?",
+  "created": 1798229569.2724009
  }
 }

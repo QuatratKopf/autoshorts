@@ -15818,5 +15818,56 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723293891599797543?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 380,
+  "category": "vergleich",
+  "topic": "Gym-Influencer gegen Kampfsport-Trainer: Wer verdient wirklich mehr?",
+  "status": "published",
+  "created": 1798228950.392389,
+  "title": "Gym-Influencer gegen Kampfsport-Trainer: Wer verdient mehr?",
+  "description": "Wer sahnt wirklich mehr ab: Gym-Influencer oder Kampfsport-Trainer?\nEin direkter Vergleich der Monatsgewinne mit überraschendem Ergebnis.\nZu wem würdest du lieber gehen? Schreib's in die Kommentare!",
+  "hashtags": [
+   "#shorts",
+   "#viral",
+   "#fyp",
+   "#fitness",
+   "#vergleich",
+   "#finanzen",
+   "#sport",
+   "#geld"
+  ],
+  "tags": [
+   "gym influencer verdienst",
+   "kampfsport trainer gehalt",
+   "wer verdient mehr",
+   "fitness influencer geld",
+   "kampfsport studio einträglichkeit",
+   "finanzvergleich fitness",
+   "kampfsport trainer verdienst",
+   "influencer einkommen"
+  ],
+  "thumb_text": "WER VERDIENT MEHR?",
+  "missing": null,
+  "cover_ms": 88799,
+  "yt_duration": 77.7,
+  "duration": 88.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b2ecde9f5c761c682d1c686",
+  "yt_status": "public",
+  "yt_id": "gxriSteVhd8",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b2ecde9f5c761c682d1c686",
+  "error": null,
+  "yt_thumb_at": 1798229586.789929,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

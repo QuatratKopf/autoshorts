@@ -1,0 +1,667 @@
+{
+ "title": "Gym-Influencer gegen Kampfsport-Trainer: Wer verdient mehr?",
+ "scenes": [
+  {
+   "text": "Ein Gym-Influencer und ein Kampfsport-Trainer vergleichen ihr echtes Einkommen.",
+   "see": "Der Gym-Influencer Leo und der Kampfsport-Trainer Ben stehen sich im Studio gegenüber.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "box"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "ben",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "worried",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "trainer",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Die Zahlen des Trainers überraschen jeden, der nur auf die Follower schaut.",
+   "see": "Vergleichs-Grafik zeigt die Follower-Zahlen und das echte Einkommen.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ben",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "versus",
+    "kicker": "EINSETZEN",
+    "left": "INFLUENCER",
+    "right": "TRAINER",
+    "dark": false
+   }
+  },
+  {
+   "text": "Leo nimmt rund fünfzig Euro pro verkauftem Trainingsplan im Online-Shop.",
+   "see": "Leo hält sein Handy in der Hand und zeigt seinen Online-Shop für Trainingspläne.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "trainer",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "50 € PRO PLAN"
+   }
+  },
+  {
+   "text": "Angenommen, er verkauft dreihundert Pläne im Monat, macht das fünfzehntausend Euro Umsatz.",
+   "see": "Zähler zeigt den Umsatz von 15.000 Euro an.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "happy",
+   "crowd": "cheer",
+   "graphic": {
+    "type": "number",
+    "kicker": "UMSATZ / MONAT",
+    "value": "15.000 €",
+    "label": "ONLINE-SHOP",
+    "dark": false
+   }
+  },
+  {
+   "text": "Nach Steuern, Werbung und Designer bleiben ihm grob geschätzt noch sechstausend Euro Gewinn.",
+   "see": "Ein Haufen Rechnungen fressen den Gewinn auf, 6.000 Euro Gewinn bleiben übrig.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "box"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "counter",
+    "label": "NETTO-GEWINN",
+    "value": 6000,
+    "unit": "EURO"
+   }
+  },
+  {
+   "text": "Kampfsport-Trainer Ben verlangt achtzig Euro Monatsbeitrag pro Mitglied in seiner Kampfsportschule.",
+   "see": "Ben steht in seiner Kampfsportschule und begrüßt Mitglieder.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "ben",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "trainer",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "card",
+    "text": "80 € / MONAT"
+   }
+  },
+  {
+   "text": "Bei zweihundert festen Schülern spült das monatlich sechzehntausend Euro brutto in seine Kasse.",
+   "see": "Umsatzanzeige der Kampfsportschule mit 16.000 Euro Brutto.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_kasse"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "happy",
+   "crowd": "cheer",
+   "graphic": {
+    "type": "number",
+    "kicker": "MONATSKASSE",
+    "value": "16.000 €",
+    "label": "BRUTTO-EINNAHMEN",
+    "dark": false
+   }
+  },
+  {
+   "text": "Aber Hallenmiete, Versicherung und Trainer-Gehälter sind extrem teuer und fressen fast alles auf.",
+   "see": "Ben steht besorgt vor Rechnungen für Hallenmiete und Trainergehälter.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "box"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "ben",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "worried",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "trainer",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "checklist",
+    "title": "SPEISEKARTE",
+    "items": [
+     [
+      "Hallenmiete",
+      true
+     ],
+     [
+      "Versicherung",
+      true
+     ],
+     [
+      "Trainer-",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Am Ende bleiben ihm etwa fünftausend Euro echter Gewinn im Monat übrig.",
+   "see": "Grafik zeigt Bens echten Gewinn von 5.000 Euro.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "number",
+    "kicker": "ECHTER GEWINN",
+    "value": "5.000 €",
+    "label": "NETTO BEN",
+    "dark": false
+   }
+  },
+  {
+   "text": "Im direkten Monatsgewinn führt der Influencer also knapp mit eintausend Euro Vorsprung.",
+   "see": "Vergleichs-Balken der beiden Gewinne im Monatsvergleich.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "ben",
+     "action": "idle",
+     "pos": "center",
+     "emotion": "",
+     "emote": ""
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 1000,
+    "unit": "EURO"
+   }
+  },
+  {
+   "text": "Du denkst, Leo feiert seinen Erfolg. Falsch – er kauft sofort eine teure Uhr als Statussymbol.",
+   "see": "Leo kauft sich stolz eine teure Armbanduhr.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "armbanduhr"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "speaks": true,
+     "action": "happy",
+     "emotion": "happy",
+     "emote": "heart",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "influencer",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "happy",
+   "crowd": "walk"
+  },
+  {
+   "text": "Doch jetzt kommt der riesige Haken bei diesem vermeintlich leichten Job.",
+   "see": "Warnzeichen-Symbol für den Haken an Leos Job.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "leo",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "influencer",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Leo arbeitet siebzig Stunden pro Woche für Content, Beantworten von Nachrichten und Schneiden.",
+   "see": "Leo sitzt nachts völlig erschöpft am Laptop und schneidet Videos.",
+   "place": "office",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    },
+    {
+     "type": "clock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "influencer",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 70,
+    "unit": "STUNDEN"
+   }
+  },
+  {
+   "text": "Sein echter Stundenlohn liegt umgerechnet bei nur knapp einundzwanzig Euro netto.",
+   "see": "Grafik zeigt Leos Stundenlohn von 21 Euro.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "sad",
+   "crowd": "worried",
+   "graphic": {
+    "type": "number",
+    "kicker": "STUNDENLOHN LEO",
+    "value": "21",
+    "label": "NETTO",
+    "dark": false
+   }
+  },
+  {
+   "text": "Trainer Ben steht dagegen nur zwanzig Stunden pro Woche selbst auf der Matte.",
+   "see": "Ben gibt entspannt Training in der Kampfsportschule.",
+   "place": "classroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "ben",
+     "speaks": true,
+     "action": "dance",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "trainer",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 20,
+    "unit": "STUNDEN"
+   }
+  },
+  {
+   "text": "Sein Stundenlohn beträgt starke zweiundsechzig Euro für die reine Arbeitszeit im Studio.",
+   "see": "Grafik zeigt Bens Stundenlohn von 62 Euro.",
+   "place": "classroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "ben",
+     "action": "think",
+     "pos": 750,
+     "emotion": "happy",
+     "stay": true
+    }
+   ],
+   "shot": "graphic",
+   "mood": "happy",
+   "graphic": {
+    "type": "number",
+    "kicker": "STUNDENLOHN BEN",
+    "value": "62",
+    "label": "REINE ARBEITSZEIT",
+    "dark": false
+   }
+  },
+  {
+   "text": "Der Influencer macht zwar mehr Gesamtsumme, schuftet sich dafür aber völlig kaputt.",
+   "see": "Leo bricht entkräftet auf dem Fußboden zusammen.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "leo",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "sad",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "influencer",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Ben hat die deutlich bessere Lebensqualität und einen viel stabileren Kundenstamm aufgebaut.",
+   "see": "Ben entspannt in der Sonne und genießt sein freies Leben.",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "tree"
+    }
+   ],
+   "actors": [
+    {
+     "id": "ben",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "trainer",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Am Ende entscheidet immer dein persönlicher Einsatz darüber, wer mehr verdient.",
+   "see": "Leo und Ben schauen den Zuschauer an.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "leo",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "ben",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}
