@@ -1,15 +1,15 @@
 {
- "updated": 1798218000.4236085,
+ "updated": 1798219766.1612031,
  "enough": true,
  "counted": 111,
- "total": 112,
+ "total": 113,
  "needed": 6,
  "categories": [
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 13,
-   "avg_views": 1569,
+   "avg_views": 1568,
    "avg_likes": 80.6,
    "like_rate": 5.14,
    "avg_score": 2818
@@ -99,7 +99,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 8,
-   "avg_views": 1099,
+   "avg_views": 1100,
    "avg_likes": 27.4,
    "like_rate": 2.49,
    "avg_score": 1514
@@ -126,7 +126,7 @@
   "nachricht": 0.69
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1569 Aufrufe, 5.14 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1568 Aufrufe, 5.14 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1235 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2231 zu 1676 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut."
@@ -145,10 +145,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
-  "klassikers",
   "jede",
-  "eines"
+  "eines",
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {

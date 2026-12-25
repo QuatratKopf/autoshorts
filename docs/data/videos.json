@@ -15206,8 +15206,8 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b29178899bec0e39b7049b3",
   "error": null,
-  "yt_thumb_at": 1798147509.8532789,
-  "yt_thumb_tries": 5,
+  "yt_thumb_at": 1798219762.5289612,
+  "yt_thumb_tries": 6,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7721728993837288743?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
@@ -15769,5 +15769,53 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723215443606965543?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 379,
+  "category": "fakten",
+  "topic": "5 versteckte Mechaniken in Open-World-Spielen, die fast niemand bemerkt",
+  "status": "published",
+  "created": 1798218909.7526686,
+  "title": "5 versteckte Mechaniken in Open-World-Spielen",
+  "description": "Kennst du diese geheimen Spiel-Details?\nFünf versteckte Mechaniken in großen Welten, die fast niemand bemerkt.\nWelches Spiel hat deiner Meinung nach die beste offene Welt?",
+  "hashtags": [
+   "#shorts",
+   "#gaming",
+   "#foryou",
+   "#gamingdeutsch",
+   "#easteregg",
+   "#viral",
+   "#openworld"
+  ],
+  "tags": [
+   "gaming fakten",
+   "open world spiele",
+   "easter eggs",
+   "geheime mechaniken",
+   "videospiele",
+   "gaming deutsch"
+  ],
+  "thumb_text": "GEHEIME SPIEL-TRICKS",
+  "missing": null,
+  "cover_ms": 79820,
+  "yt_duration": 51.8,
+  "duration": 79.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b2ea6ddfaf3d22cc8ff94fd",
+  "yt_status": "public",
+  "yt_id": "7wUVyvTJ_Vk",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b2ea6ddfaf3d22cc8ff94fd",
+  "error": null,
+  "yt_thumb_at": 1798219764.300216,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

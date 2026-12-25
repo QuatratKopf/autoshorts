@@ -1,0 +1,533 @@
+{
+ "title": "5 versteckte Mechaniken in Open-World-Spielen",
+ "scenes": [
+  {
+   "text": "Fünf versteckte Mechaniken in Open-World-Spielen, die kaum jemand kennt.",
+   "see": "Spieler hält einen Controller und blickt gespannt auf ein virtuelles Stadtpanorama.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "tv"
+    },
+    {
+     "type": "konsole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "TOP 5"
+   }
+  },
+  {
+   "text": "Und die letzte verändert komplett, wie du ab jetzt jede Stadt erkundest.",
+   "see": "Blick in eine belebte virtuelle Stadt mit Straßen und Hochhäusern.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    },
+    {
+     "type": "streetlamp"
+    }
+   ],
+   "actors": [
+    {
+     "id": "passant",
+     "speaks": false,
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "right"
+    }
+   ],
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Nummer eins: NPCs merken sich wirklich, wie oft du sie dreist angerempelt hast.",
+   "see": "Die Hauptfigur rempelt auf der Straße versehentlich einen Passanten an.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "center"
+    },
+    {
+     "id": "npc1",
+     "speaks": false,
+     "action": "shake",
+     "emotion": "angry",
+     "emote": "anger",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du denkst, das ist Zufall? Falsch, nach zehn Remplern fangen sie an zu fluchen.",
+   "see": "Der rempelnde NPC wird richtig wütend und gestikuliert verärgert.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "npc1",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "angry",
+     "emote": "anger",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense",
+   "overlay": {
+    "type": "counter",
+    "label": "REMPLER",
+    "value": 10,
+    "unit": "MAL"
+   }
+  },
+  {
+   "text": "Zweitens: Wenn es im Spiel heftig regnet, wechseln NPCs schneller ihr Tempo.",
+   "see": "Plötzlich setzt heftiger Regen in der Spielstadt ein.",
+   "place": "street",
+   "time": "day",
+   "weather": "rain",
+   "props": [
+    {
+     "type": "streetlamp"
+    }
+   ],
+   "actors": [
+    {
+     "id": "passant",
+     "speaks": false,
+     "action": "run",
+     "emotion": "worried",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "right"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried"
+  },
+  {
+   "text": "Sie suchen sofort Schutz unter dem nächsten Vorsprung, statt nass zu werden.",
+   "see": "Ein NPC rennt schutzsuchend unter das Vordach eines Hauses.",
+   "place": "street",
+   "time": "day",
+   "weather": "rain",
+   "props": [
+    {
+     "type": "house"
+    }
+   ],
+   "actors": [
+    {
+     "id": "npc2",
+     "speaks": true,
+     "action": "run",
+     "emotion": "worried",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "right"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Drittens: Deine Spielfigur hinterlässt im tiefen Schnee absolut realistische Spuren.",
+   "see": "Die Hauptfigur stapft durch tiefen Schnee und hinterlässt deutliche Spuren.",
+   "place": "snow",
+   "time": "day",
+   "weather": "cold",
+   "props": [
+    {
+     "type": "fußspur"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "SCHNEE-PHYSIK"
+   }
+  },
+  {
+   "text": "Die sich nach zwanzig Minuten durch leichten Schneefall wieder komplett füllen.",
+   "see": "Leichter Schneefall setzt ein und deckt die Spuren im Schnee langsam wieder zu.",
+   "place": "snow",
+   "time": "day",
+   "weather": "snow",
+   "props": [
+    {
+     "type": "fußspur"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "number",
+    "value": "20",
+    "label": "MINUTEN",
+    "dark": false
+   }
+  },
+  {
+   "text": "Viertens: Vögel in der Spielwelt reagieren direkt auf laute Explosionen.",
+   "see": "Eine gewaltige Explosion erschüttert den Waldrand.",
+   "place": "forest",
+   "time": "day",
+   "props": [
+    {
+     "type": "explosion"
+    },
+    {
+     "type": "tree"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Sie fliegen sofort in Panik davon und kommen erst nach zwei Minuten zurück.",
+   "see": "Vögel schrecken auf und fliegen in Panik vom Baum weg.",
+   "place": "forest",
+   "time": "day",
+   "actors": [
+    {
+     "id": "vogel",
+     "speaks": false,
+     "action": "look_around",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "panic"
+  },
+  {
+   "text": "Fünftens: Jede Waffe klingt in einem engen Tunnel komplett anders als draußen.",
+   "see": "Die Spielfigur steht in einem engen Tunnel und zieht eine Waffe.",
+   "place": "basement",
+   "time": "night",
+   "props": [
+    {
+     "type": "pistole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "AKUSTIK"
+   }
+  },
+  {
+   "text": "Weil Entwickler echte Raumhall-Algorithmen direkt in die Spiel-Engine eingebaut haben.",
+   "see": "Blick auf Server und Bildschirme der Game-Engine-Entwickler.",
+   "place": "serverroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Das sorgt für eine Immersion, die sich verdammt nah an der Realität anfühlt.",
+   "see": "Die Hauptfigur setzt Kopfhörer auf und taucht vollkommen ins Spiel ein.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "dance",
+     "emotion": "happy",
+     "emote": "music",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Denn erst diese winzigen Details machen eine virtuelle Welt wirklich lebendig.",
+   "see": "Nahaufnahme einer detailreichen Blume, die am Wegesrand im Wind weht.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "DETAILGRAD"
+   }
+  },
+  {
+   "text": "Kaum jemand achtet darauf, obwohl enorm viel Rechenleistung dahintersteckt.",
+   "see": "Ein riesiges Rechenzentrum verarbeitet Datenmengen für die Physik-Engine.",
+   "place": "serverroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "techniker",
+     "speaks": false,
+     "action": "think",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Deshalb lohnt es sich absolut, beim nächsten Zocken genauer hinzusehen.",
+   "see": "Die Hauptfigur nimmt eine Lupe und untersucht ganz genau die Wände im Spiel.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "lupe"
+    },
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Man übersieht im Eifer des Gefechts einfach viel zu viele clevere Mechaniken.",
+   "see": "Spielfigur rennt in wilder Hektik durch ein Trümmerfeld, ohne auf Details zu achten.",
+   "place": "ruins",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "offright"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Programmierer stecken oft jahrelange Arbeit in genau diese kleinen Überraschungen.",
+   "see": "Ein Programmierer sitzt spät abends vor mehreren Monitoren im Büro.",
+   "place": "office",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    },
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Fünf versteckte Mechaniken in Open-World-Spielen, die absolut niemand bemerkt.",
+   "see": "Die Hauptfigur blickt überrascht direkt in die Kamera und deutet nach oben.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  }
+ ]
+}
