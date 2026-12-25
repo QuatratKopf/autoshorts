@@ -1,5 +1,5 @@
 {
- "updated": 1798225329.2167602,
+ "updated": 1798227112.6262627,
  "enough": true,
  "counted": 111,
  "total": 113,
@@ -39,7 +39,7 @@
    "avg_views": 1846,
    "avg_likes": 43.2,
    "like_rate": 2.34,
-   "avg_score": 2512
+   "avg_score": 2513
   },
   {
    "slug": "mysterien",
@@ -102,7 +102,7 @@
    "avg_views": 1100,
    "avg_likes": 27.4,
    "like_rate": 2.49,
-   "avg_score": 1514
+   "avg_score": 1515
   },
   {
    "slug": "musik",
@@ -146,9 +146,9 @@
   "jeden",
   "nachricht",
   "eines",
-  "jede",
   "scheibe",
-  "klassikers"
+  "klassikers",
+  "jede"
  ],
  "top": [
   {
