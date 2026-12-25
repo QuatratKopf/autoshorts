@@ -1,5 +1,5 @@
 {
- "updated": 1798197962.6692064,
+ "updated": 1798199761.9346697,
  "enough": true,
  "counted": 110,
  "total": 111,
@@ -66,7 +66,7 @@
    "avg_views": 1586,
    "avg_likes": 30.1,
    "like_rate": 1.9,
-   "avg_score": 2043
+   "avg_score": 2044
   },
   {
    "slug": "storys",
@@ -99,10 +99,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 8,
-   "avg_views": 1088,
+   "avg_views": 1086,
    "avg_likes": 27.4,
-   "like_rate": 2.51,
-   "avg_score": 1503
+   "like_rate": 2.52,
+   "avg_score": 1501
   },
   {
    "slug": "musik",
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1557 Aufrufe, 5.01 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1235 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2219 zu 1677 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2218 zu 1677 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -144,10 +144,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "jede",
-  "klassikers",
   "scheibe",
-  "eines"
+  "eines",
+  "klassikers",
+  "jede"
  ],
  "top": [
   {
