@@ -1,7 +1,7 @@
 {
- "updated": 1798185357.4113889,
+ "updated": 1798187170.2216482,
  "enough": true,
- "counted": 109,
+ "counted": 110,
  "total": 111,
  "needed": 6,
  "categories": [
@@ -96,22 +96,22 @@
    "avg_score": 1898
   },
   {
+   "slug": "nachricht",
+   "name": "📱 Unbekannte Nachricht",
+   "n": 8,
+   "avg_views": 1081,
+   "avg_likes": 27.2,
+   "like_rate": 2.52,
+   "avg_score": 1494
+  },
+  {
    "slug": "musik",
    "name": "🎵 Musik-Kugel",
    "n": 6,
    "avg_views": 1235,
    "avg_likes": 11.5,
    "like_rate": 0.93,
-   "avg_score": 1442
-  },
-  {
-   "slug": "nachricht",
-   "name": "📱 Unbekannte Nachricht",
-   "n": 7,
-   "avg_views": 1031,
-   "avg_likes": 20.3,
-   "like_rate": 1.97,
-   "avg_score": 1340
+   "avg_score": 1443
   }
  ],
  "weights": {
@@ -121,15 +121,15 @@
   "tiere": 0.87,
   "whatif": 1.0,
   "comedy": 1.15,
-  "vergleich": 0.94,
+  "vergleich": 0.93,
   "motivation": 1.27,
-  "nachricht": 0.61
+  "nachricht": 0.68
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1557 Aufrufe, 5.01 % Likes).",
-  "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1031 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2214 zu 1677 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, deinem, körper."
+  "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1235 Aufrufe) – kommt seltener dran.",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2218 zu 1677 Punkte).",
+  "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut."
  ],
  "words_good": [
   "vier",
@@ -137,19 +137,17 @@
   "angst",
   "jeder",
   "dinge",
-  "gänsehaut",
-  "deinem",
-  "körper"
+  "gänsehaut"
  ],
  "words_bad": [
-  "unbekannte",
-  "nummer",
-  "countdown",
-  "schickt",
   "spiegel",
   "remix",
   "jeden",
-  "nachricht"
+  "nachricht",
+  "jede",
+  "klassikers",
+  "eines",
+  "scheibe"
  ],
  "top": [
   {
