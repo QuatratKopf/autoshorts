@@ -1,0 +1,414 @@
+{
+ "title": "Das Axolotl: Das Tier, das sich selbst heilt",
+ "scenes": [
+  {
+   "text": "Das Axolotl regeneriert sogar sein eigenes Gehirn.",
+   "see": "Ein Axolotl unter Wasser regeneriert sein Gehirn.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "axolotl",
+     "action": "idle",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "",
+     "hero": true,
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Keine Narben bleiben zurück, alles funktioniert danach wieder exakt wie vorher.",
+   "see": "Das Gewebe schließt sich ohne Narben.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "axolotl",
+     "action": "look_around",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "",
+     "hero": true,
+     "pos": 400
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Menschen bekommen nach einer Verletzung nur Narbengewebe, aber das Axolotl lacht darüber.",
+   "see": "Ein Mensch schaut traurig auf eine Narbe.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "axolotl",
+     "action": "idle",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "emotion": "sad",
+     "hero": true,
+     "pos": 680
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Verliert es ein Bein, sprießt in wenigen Wochen ein kompletter Ersatz nach.",
+   "see": "Ein Axolotl bekommt ein neues Bein.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "axolotl",
+     "action": "idle",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "",
+     "hero": true,
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Selbst Teile seines Herzens kann das kleine amphibische Wesen komplett erneuern.",
+   "see": "Ein leuchtendes Herz wächst im Wasser nach.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "axolotl",
+     "action": "look_around",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "",
+     "hero": true,
+     "pos": 400
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Forscher weltweit rätseln, wie diese unglaubliche biologische Meisterleistung überhaupt möglich ist.",
+   "see": "Forscher im Labor rätseln über das Geheimnis.",
+   "place": "worldmap",
+   "time": "day",
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "FORSCHUNG"
+   }
+  },
+  {
+   "text": "Die Zellen im Körper des Tieres vergessen einfach ihre feste Rolle.",
+   "see": "Zellen schwimmen im Körper frei herum.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "action": "walk",
+     "pos": 680,
+     "to": "center",
+     "emotion": "",
+     "kind": "axolotl",
+     "hold": "",
+     "hero": true,
+     "emote": "",
+     "facing": "left"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "ZELLEN RESET"
+   }
+  },
+  {
+   "text": "Sie wandern zur Wunde zurück und verwandeln sich in genau das Gewebe, das fehlt.",
+   "see": "Zellen wandern zur Wunde und bauen das Gewebe neu auf.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "action": "walk",
+     "pos": "center",
+     "to": "center",
+     "emotion": "",
+     "kind": "axolotl",
+     "hold": "",
+     "hero": true,
+     "emote": "",
+     "facing": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du denkst, Narben schützen uns – Falsch, beim Menschen schaltet der Körper nur auf Notfall-Reparatur.",
+   "see": "Ein Mensch denkt nach und schüttelt den Kopf.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "axolotl",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "MENSCH"
+   }
+  },
+  {
+   "text": "Das schützt uns vor Infektionen, hinterlässt aber eben dauerhafte Narben auf der Haut.",
+   "see": "Die Haut zeigt eine Notfall-Reparatur als Narbe.",
+   "place": "hospital",
+   "time": "day",
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Das Axolotl hingegen stoppt diesen Schutzmechanismus, aber wie nutzen Forscher diesen Trick für uns?",
+   "see": "Ein Axolotl schwimmt ruhig im klaren Wasser.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "_meer",
+     "kind": "axolotl",
+     "action": "idle",
+     "speaks": false,
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "right",
+     "emotion": "",
+     "hero": true,
+     "pos": 400
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "NEUAUFBAU"
+   }
+  },
+  {
+   "text": "Mediziner studieren genau diesen Trick, um eines Tages menschliche Organe heilen zu können.",
+   "see": "Mediziner betrachten Daten am Bildschirm im Labor.",
+   "place": "lab",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "axolotl",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Stell dir vor, kaputte Herzen oder Nerven könnten sich eines Tages einfach selbst regenerieren.",
+   "see": "Ein leuchtendes Herz schlägt im Labor.",
+   "place": "lab",
+   "time": "day",
+   "props": [
+    {
+     "type": "herz"
+    }
+   ],
+   "actors": [
+    {
+     "id": "axolotl",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "event",
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "ZUKUNFT"
+   }
+  },
+  {
+   "text": "Noch ist das Zukunftsmusik, aber die genetische Bauanleitung schwimmt bereits im Labor.",
+   "see": "Genetische Pläne leuchten auf Bildschirmen.",
+   "place": "lab",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "axolotl",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "event",
+   "mood": "calm"
+  },
+  {
+   "text": "Dieses kleine Wesen aus Mexiko besitzt damit den vielleicht wertvollsten Code der Welt.",
+   "see": "Ein Axolotl ruht in einer hellen Unterwasserhöhle.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "axolotl",
+     "action": "walk",
+     "pos": 680,
+     "to": "center",
+     "emotion": "",
+     "kind": "axolotl",
+     "hold": "",
+     "hero": true,
+     "emote": "",
+     "facing": "left"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "MEXIKO"
+   }
+  },
+  {
+   "text": "Während wir ältere Zellen mühsam pflegen, drückt das Tier einfach auf Neustart.",
+   "see": "Zellen teilen sich rasant im hellen Licht.",
+   "place": "lab",
+   "time": "day",
+   "props": [
+    {
+     "type": "mikroskop"
+    }
+   ],
+   "actors": [
+    {
+     "id": "axolotl",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "event",
+   "mood": "calm"
+  },
+  {
+   "text": "Die Natur hat das Geheimnis der ewigen Erneuerung längst perfekt gelöst.",
+   "see": "Die Natur zeigt grüne Wälder und reines Wasser.",
+   "place": "lake",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "forest",
+     "lake"
+    ]
+   },
+   "time": "day",
+   "mood": "calm"
+  },
+  {
+   "text": "Wir müssen nur noch lernen, wie die kleine Amphibie diesen Schalter bedient.",
+   "see": "Ein Mensch staunt mit ausgebreiteten Armen.",
+   "place": "lab",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_schalter"
+    }
+   ],
+   "actors": [
+    {
+     "id": "axolotl",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Dieses kleine Wassertier verliert sein halbes Gehirn und wächst es einfach wieder nach.",
+   "see": "Ein Axolotl wächst im Wasser zu neuer Größe heran.",
+   "place": "underwater",
+   "time": "day",
+   "actors": [
+    {
+     "id": "axolotl",
+     "action": "walk",
+     "pos": "center",
+     "to": "center",
+     "emotion": "",
+     "kind": "axolotl",
+     "hold": "",
+     "hero": true,
+     "emote": "",
+     "facing": "right"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}

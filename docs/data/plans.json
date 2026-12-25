@@ -1,708 +1,4 @@
 {
- "2026-12-24 13:00": {
-  "category": "nachricht",
-  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, deinen WLAN-Router nachts um 3:12 Uhr vom Strom zu trennen – bis am letzten Tag deine offline-Geräte anfangen, Nachrichten von deinem zukünftigen Ich zu empfangen.",
-  "trend": null,
-  "script": {
-   "title": "Unbekannte Nummer schickt Countdown und Router-Befehl",
-   "description": "Drei Uhr zwölf und eine unbekannte Nummer schickt dir seltsame Befehle.\nDein WLAN-Router muss vom Strom, bis offline-Geräte plötzlich Nachrichten aus der Zukunft empfangen.\nHast du dein WLAN heute Nacht angelassen?",
-   "hashtags": [
-    "#shorts",
-    "#mystery",
-    "#countdown",
-    "#creepy",
-    "#schleife",
-    "#viral",
-    "#fyp",
-    "#deutsch"
-   ],
-   "tags": [
-    "unbekannte nummer",
-    "countdown",
-    "router",
-    "zukunft",
-    "geheimnis",
-    "handy",
-    "nachricht",
-    "schlafzimmer"
-   ],
-   "thumbnail": {
-    "place": "bedroom",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "phone"
-    ],
-    "weather": "",
-    "image": "Close-up of a terrified person in a dark bedroom holding a glowing smartphone showing a timer, eerie green light",
-    "text": "3:12 UHR"
-   },
-   "wishes": [
-    "router",
-    "wecker"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "schwarz",
-     "hat": "",
-     "hair": "kurz",
-     "hair_color": "schwarz",
-     "skin": "hell",
-     "gender": "m"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Eine unbekannte Nummer schickt dir einen täglichen Countdown.",
-     "image": "Close-up of a smartphone on a nightstand vibrating in the dark bedroom.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "Drei Uhr zwölf",
-      "Handy"
-     ],
-     "hud": "3:12 UHR",
-     "overlay": null,
-     "see": "Eine unbekannte Nummer schickt dir einen täglichen Countdown auf dem Handy.",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Auf dem Display erscheint eine düstere Nachricht mit einer roten Warnung am Ende.",
-     "image": "Close-up of the phone screen showing an incoming message in the dark room.",
-     "who": [],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Nachricht",
-      "Warnung"
-     ],
-     "overlay": {
-      "type": "message",
-      "kicker": "UNBEKANNT",
-      "lines": [
-       "Trenn den Router",
-       "jederlei Strom",
-       "bevor es zu spät ist.",
-       "!Öffne niemals die Tür."
-      ]
-     },
-     "see": "Auf dem Display erscheint eine düstere Nachricht mit einer roten Warnung am Ende.",
-     "time": "night",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du lachst kurz auf, hältst es für einen schlechten Scherz und löschst die SMS sofort.",
-     "image": "A person sitting up in bed, looking at the phone with a skeptical smile.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Scherz",
-      "löschst"
-     ],
-     "overlay": null,
-     "see": "Du lachst kurz auf, hältst es für einen schlechten Scherz und löschst die SMS sofort.",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "laugh",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, das ist ein dummer Bot. Falsch, denn der Absender kennt jedes Detail deines Lebens.",
-     "image": "A phone displaying a new text message on the screen with a notification badge.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Beweis",
-      "Absender"
-     ],
-     "overlay": null,
-     "see": "Du denkst, das ist ein dummer Bot. Falsch, denn der Absender kennt jedes Detail.",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
-     "image": "Open fridge revealing a single half pizza and an old broken umbrella inside.",
-     "who": [],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Kühlschrank",
-      "Pizza"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ES STIMMT"
-     },
-     "props": [
-      "fridge",
-      "pizza"
-     ],
-     "see": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du gehst in die Küche, öffnest die Tür und es stimmt Wort für Wort.",
-     "image": "A shocked person staring into the brightly lit fridge at night.",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Küche",
-      "stimmt"
-     ],
-     "overlay": null,
-     "props": [
-      "fridge"
-     ],
-     "see": "Du gehst in die Küche, öffnest die Tür und es stimmt Wort für Wort.",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am nächsten Morgen leuchtet eine unheimliche Kapitelkarte auf deinem Bildschirm auf.",
-     "image": "Dark screen with glowing bold numbers counting down the remaining time.",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Kapitelkarte",
-      "Bildschirm"
-     ],
-     "overlay": {
-      "type": "chapter",
-      "value": "7",
-      "text": "TAGE ÜBRIG"
-     },
-     "see": "Am nächsten Morgen leuchtet eine unheimliche Kapitelkarte auf deinem Bildschirm auf.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jeden Tag folgt eine neue, völlig verrückte Anweisung, aber was passiert, wenn du sie ignorierst?",
-     "image": "A person writing down mysterious instructions on a notepad at a desk.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Anweisung",
-      "befolgen"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "REGEL #1",
-      "text": "Kaufe dreihundert Dosen"
-     },
-     "props": [
-      "phone"
-     ],
-     "see": "Jeden Tag folgt eine neue Anweisung, aber was passiert, wenn du sie ignorierst?",
-     "time": "day",
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du kaufst Berge von Konserven und versteckst sie im dunklen Keller.",
-     "image": "Stacks of food cans piled up high in a dark basement corner.",
-     "who": [],
-     "place": "basement",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Konserven",
-      "Keller"
-     ],
-     "overlay": null,
-     "props": [
-      "cans",
-      "shelf"
-     ],
-     "see": "Du kaufst Berge von Konserven und versteckst sie im dunklen Keller.",
-     "time": "night",
-     "weather": "dark",
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Zeit läuft ab und die Tage schmelzen dahin wie Eis in der Sonne.",
-     "image": "A calendar flipping pages quickly with numbers dropping down.",
-     "who": [],
-     "place": "livingroom",
-     "camera": "zoom_out",
-     "sfx": "tick",
-     "highlight": [
-      "Zeit",
-      "Tage"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "5 TAGE"
-     },
-     "see": "Die Zeit läuft ab und die Tage schmelzen dahin.",
-     "time": "day",
-     "props": [
-      "clock"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein Nachbar wird misstrauisch und beobachtet dein Fenster jede Nacht.",
-     "image": "A curious neighbor peeking through a window blind from outside.",
-     "who": [],
-     "place": "street",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Nachbar",
-      "misstrauisch"
-     ],
-     "overlay": null,
-     "see": "Dein Nachbar wird misstrauisch und beobachtet dein Fenster jede Nacht.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "worried",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Im Fernsehen läuft plötzlich eine seltsame Eilmeldung über Stromausfälle.",
-     "image": "A television screen showing a breaking news broadcast in a dark room.",
-     "who": [],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Fernsehn",
-      "Eilmeldung"
-     ],
-     "overlay": {
-      "type": "news",
-      "kicker": "NACHRICHTEN",
-      "text": "STROMAUSFALL IM LAND",
-      "sub": "Netzwerke offline"
-     },
-     "props": [
-      "tv"
-     ],
-     "see": "Im Fernsehen läuft plötzlich eine seltsame Eilmeldung über Stromausfälle.",
-     "time": "night",
-     "actors": [],
-     "shot": "graphic",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nur noch drei Tage bleiben, bis der Countdown endgültig abläuft.",
-     "image": "Digital clock glowing in the dark showing the number three.",
-     "who": [],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "drei Tage",
-      "Countdown"
-     ],
-     "overlay": {
-      "type": "chapter",
-      "value": "3",
-      "text": "TAGE ÜBRIG"
-     },
-     "see": "Nur noch drei Tage bleiben, bis der Countdown endgültig abläuft.",
-     "time": "night",
-     "props": [
-      "clock"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du trennst den Router jede Nacht pünktlich um drei Uhr zwölf vom Netz.",
-     "image": "A hand pulling a power plug out of the wall socket near a blinking router.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Router",
-      "Netz"
-     ],
-     "overlay": null,
-     "props": [
-      "router"
-     ],
-     "see": "Du trennst den Router jede Nacht pünktlich um drei Uhr zwölf vom Netz.",
-     "time": "night",
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am letzten Tag passiert das Unfassbare und alle offline-Geräte erwachen zum Leben.",
-     "image": "Multiple old disconnected devices and lamps turning on by themselves simultaneously.",
-     "who": [],
-     "place": "bedroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "letzten Tag",
-      "Geräte"
-     ],
-     "overlay": {
-      "type": "chapter",
-      "value": "1",
-      "text": "TAG ÜBRIG"
-     },
-     "see": "Am letzten Tag passiert das Unfassbare und alle offline-Geräte erwachen zum Leben.",
-     "time": "night",
-     "props": [
-      "wecker"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein alter Wecker tippt eine Nachricht im Display ein, obwohl er kein Internet hat.",
-     "image": "An old digital clock displaying flashing warning text on its small screen.",
-     "who": [],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Wecker",
-      "Nachricht"
-     ],
-     "overlay": null,
-     "props": [
-      "wecker"
-     ],
-     "see": "Dein alter Wecker tippt eine Nachricht im Display ein, obwohl er kein Internet hat.",
-     "time": "night",
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Buchstaben formen einen Satz, der dir sofort das Blut in den Adern gefrieren lässt.",
-     "image": "Close-up of the clock screen showing glowing letters in the dark.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Buchstaben",
-      "Blut"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ICH BIN DU"
-     },
-     "see": "Die Buchstaben formen einen Satz, der dir sofort das Blut in den Adern gefrieren lässt.",
-     "time": "night",
-     "props": [
-      "wecker"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Es sind Nachrichten von deinem zukünftigen Ich aus einer zerstörten Welt.",
-     "image": "A person staring at the glowing device with wide eyes in absolute shock.",
-     "who": [
-      "du"
-     ],
-     "place": "ruins",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "zukünftigen Ich",
-      "Welt"
-     ],
-     "overlay": null,
-     "see": "Es sind Nachrichten von deinem zukünftigen Ich aus einer zerstörten Welt.",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "rock",
-      "elements": [
-       "ruins"
-      ]
-     },
-     "time": "night",
-     "weather": "storm",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Drei Uhr zwölf. Dein Handy vibriert im dunklen Raum mit einer unbekannten Nummer.",
-     "image": "Close-up of the smartphone on the nightstand starting to vibrate again.",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "Drei Uhr zwölf",
-      "Handy"
-     ],
-     "hud": "3:12 UHR",
-     "overlay": null,
-     "see": "Drei Uhr zwölf. Dein Handy vibriert im dunklen Raum mit einer unbekannten Nummer.",
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    }
-   ],
-   "hud": "3:12 UHR",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Unbekannte Nummer schickt Countdown und Router-Befehl",
-  "created": 1798057611.0411327
- },
  "2026-12-24 18:00": {
   "category": "mysterien",
   "topic": "Warum du nachts das Gefühl hast, dass dich jemand beobachtet",
@@ -2871,5 +2167,759 @@
   ],
   "title": "Das Axolotl: Das Tier, das sich selbst heilt",
   "created": 1798143453.4974656
+ },
+ "2026-12-25 18:00": {
+  "category": "fakten",
+  "topic": "5 versteckte Mechaniken in Open-World-Spielen, die fast niemand bemerkt",
+  "trend": null,
+  "script": {
+   "title": "5 versteckte Mechaniken in Open-World-Spielen",
+   "description": "Kennst du diese geheimen Spiel-Details?\nFünf versteckte Mechaniken in großen Welten, die fast niemand bemerkt.\nWelches Spiel hat deiner Meinung nach die beste offene Welt?",
+   "hashtags": [
+    "#shorts",
+    "#gaming",
+    "#foryou",
+    "#gamingdeutsch",
+    "#easteregg",
+    "#viral",
+    "#openworld"
+   ],
+   "tags": [
+    "gaming fakten",
+    "open world spiele",
+    "easter eggs",
+    "geheime mechaniken",
+    "videospiele",
+    "gaming deutsch"
+   ],
+   "thumbnail": {
+    "place": "street",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "konsole"
+    ],
+    "weather": "",
+    "image": "Close-up of a confused gamer looking at a floating video game map, glowing minimap, vibrant colors, expressive shock, empty space in upper third",
+    "text": "GEHEIME SPIEL-TRICKS"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "cap",
+     "hair": "kurz",
+     "hair_color": "braun",
+     "gender": "m",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Fünf versteckte Mechaniken in Open-World-Spielen, die kaum jemand kennt.",
+     "image": "Gamer sitting in front of a glowing monitor showing a fantasy map, pointing at the screen in surprise.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Mechaniken",
+      "niemand bemerkt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "TOP 5"
+     },
+     "see": "Spieler hält einen Controller und blickt gespannt auf ein virtuelles Stadtpanorama.",
+     "time": "day",
+     "props": [
+      "tv",
+      "konsole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und die letzte verändert komplett, wie du ab jetzt jede Stadt erkundest.",
+     "image": "Gamer holding a controller, eyes wide open, staring intently at the monitor.",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "letzte",
+      "erkundest"
+     ],
+     "overlay": null,
+     "see": "Blick in eine belebte virtuelle Stadt mit Straßen und Hochhäusern.",
+     "time": "day",
+     "props": [
+      "car",
+      "streetlamp"
+     ],
+     "actors": [
+      {
+       "id": "passant",
+       "action": "walk",
+       "emotion": "",
+       "emote": "",
+       "pos": "left",
+       "to": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer eins: NPCs merken sich wirklich, wie oft du sie dreist angerempelt hast.",
+     "image": "Pixel game world where a character bumps into a civilian who turns around angrily.",
+     "who": [],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "ding",
+     "highlight": [
+      "Nummer eins",
+      "merken sich"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NPC GEDÄCHTNIS"
+     },
+     "see": "Die Hauptfigur rempelt auf der Straße versehentlich einen Passanten an.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "",
+       "emote": "",
+       "pos": "left",
+       "to": "center",
+       "speaks": true
+      },
+      {
+       "id": "npc1",
+       "action": "shake",
+       "emotion": "angry",
+       "emote": "anger",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, das ist Zufall? Falsch, nach zehn Remplern fangen sie an zu fluchen.",
+     "image": "Virtual civilian shaking a fist with a speech bubble over their head.",
+     "who": [],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "zehn Remplern",
+      "beschimpfen"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "REMPLER",
+      "value": 10,
+      "unit": "MAL"
+     },
+     "see": "Der rempelnde NPC wird richtig wütend und gestikuliert verärgert.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "npc1",
+       "action": "shocked",
+       "emotion": "angry",
+       "emote": "anger",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zweitens: Wenn es im Spiel heftig regnet, wechseln NPCs schneller ihr Tempo.",
+     "image": "Digital street in heavy rain with pixel characters opening umbrellas and running.",
+     "who": [],
+     "place": "street",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Zweitens",
+      "heftig regnet"
+     ],
+     "overlay": null,
+     "see": "Plötzlich setzt heftiger Regen in der Spielstadt ein.",
+     "time": "day",
+     "weather": "rain",
+     "props": [
+      "streetlamp"
+     ],
+     "actors": [
+      {
+       "id": "passant",
+       "action": "run",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "left",
+       "to": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "worried",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie suchen sofort Schutz unter dem nächsten Vorsprung, statt nass zu werden.",
+     "image": "A pixel character rushing under a concrete roof to avoid the rain.",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Schutz",
+      "Vorsprung"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "KI VERHALTEN"
+     },
+     "see": "Ein NPC rennt schutzsuchend unter das Vordach eines Hauses.",
+     "time": "day",
+     "weather": "rain",
+     "props": [
+      "house"
+     ],
+     "actors": [
+      {
+       "id": "npc2",
+       "action": "run",
+       "emotion": "worried",
+       "emote": "sweat",
+       "pos": "left",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Drittens: Deine Spielfigur hinterlässt im tiefen Schnee absolut realistische Spuren.",
+     "image": "Close-up of boots sinking deep into soft white snow, leaving clear footprints behind.",
+     "who": [],
+     "place": "snow",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Drittens",
+      "realistische Spuren"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "SCHNEE-PHYSIK"
+     },
+     "see": "Die Hauptfigur stapft durch tiefen Schnee und hinterlässt deutliche Spuren.",
+     "time": "day",
+     "weather": "cold",
+     "props": [
+      "fußspur"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "",
+       "emote": "",
+       "pos": "left",
+       "to": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die sich nach zwanzig Minuten durch leichten Schneefall wieder komplett füllen.",
+     "image": "Snowflakes falling fast over old footsteps until they are almost invisible.",
+     "who": [],
+     "place": "snow",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zwanzig Minuten",
+      "fühlen"
+     ],
+     "overlay": null,
+     "see": "Leichter Schneefall setzt ein und deckt die Spuren im Schnee langsam wieder zu.",
+     "time": "day",
+     "weather": "snow",
+     "props": [
+      "fußspur"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Viertens: Vögel in der Spielwelt reagieren direkt auf laute Explosionen.",
+     "image": "A massive virtual explosion causing a flock of digital birds to scatter in terror.",
+     "who": [],
+     "place": "forest",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Viertens",
+      "Explosionen"
+     ],
+     "overlay": null,
+     "see": "Eine gewaltige Explosion erschüttert den Waldrand.",
+     "time": "day",
+     "props": [
+      "explosion",
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "left",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie fliegen sofort in Panik davon und kommen erst nach zwei Minuten zurück.",
+     "image": "Empty sky with a few tiny dots flying back down slowly.",
+     "who": [],
+     "place": "forest",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Panik",
+      "zurück"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "TIERWELT"
+     },
+     "see": "Vögel schrecken auf und fliegen in Panik vom Baum weg.",
+     "time": "day",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "vogel",
+       "action": "jump",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "insert",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fünftens: Jede Waffe klingt in einem engen Tunnel komplett anders als draußen.",
+     "image": "Virtual character firing a weapon inside a dark, narrow concrete tunnel with echoes.",
+     "who": [],
+     "place": "basement",
+     "camera": "pan_left",
+     "sfx": "boom",
+     "highlight": [
+      "Fünftens",
+      "engen Tunnel"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "AKUSTIK"
+     },
+     "see": "Die Spielfigur steht in einem engen Tunnel und zieht eine Waffe.",
+     "time": "night",
+     "props": [
+      "pistole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Weil Entwickler echte Raumhall-Algorithmen direkt in die Spiel-Engine eingebaut haben.",
+     "image": "Close-up of a game sound settings panel with sound waves bouncing off walls.",
+     "who": [],
+     "place": "serverroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Raumhall",
+      "eingebaut"
+     ],
+     "overlay": null,
+     "see": "Blick auf Server und Bildschirme der Game-Engine-Entwickler.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das sorgt für eine Immersion, die sich verdammt nah an der Realität anfühlt.",
+     "image": "Gamer looking amazed at the glowing monitor, shaking head in disbelief.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Immersion",
+      "Realität"
+     ],
+     "overlay": null,
+     "see": "Die Hauptfigur setzt Kopfhörer auf und taucht vollkommen ins Spiel ein.",
+     "time": "night",
+     "props": [
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "dance",
+       "emotion": "happy",
+       "emote": "music",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Denn erst diese winzigen Details machen eine virtuelle Welt wirklich lebendig.",
+     "image": "Wide shot of a bustling, vibrant pixel city full of life and movement.",
+     "who": [],
+     "place": "park",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "winzigen Details",
+      "lebendig"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "DETAILGRAD"
+     },
+     "see": "Nahaufnahme einer detailreichen Blume, die am Wegesrand im Wind weht.",
+     "time": "day",
+     "props": [
+      "sprout"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "left",
+       "speaks": false
+      }
+     ],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Kaum jemand achtet darauf, obwohl enorm viel Rechenleistung dahintersteckt.",
+     "image": "Server racks blinking with bright blue and green lights in a dark room.",
+     "who": [],
+     "place": "serverroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "kaum jemand",
+      "Rechenleistung"
+     ],
+     "overlay": null,
+     "see": "Ein riesiges Rechenzentrum verarbeitet Datenmengen für die Physik-Engine.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "techniker",
+       "action": "think",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb lohnt es sich absolut, beim nächsten Zocken genauer hinzusehen.",
+     "image": "Gamer leaning in close to the monitor, holding the controller with a focused grin.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "lohnt es sich",
+      "genauer hinzusehen"
+     ],
+     "overlay": null,
+     "see": "Die Hauptfigur nimmt eine Lupe und untersucht ganz genau die Wände im Spiel.",
+     "time": "day",
+     "props": [
+      "lupe",
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Man übersieht im Eifer des Gefechts einfach viel zu viele clevere Mechaniken.",
+     "image": "Fast scrolling game action on screen with explosions and flying items.",
+     "who": [],
+     "place": "ruins",
+     "camera": "shake",
+     "sfx": "none",
+     "highlight": [
+      "übersieht",
+      "clevere Mechaniken"
+     ],
+     "overlay": null,
+     "see": "Spielfigur rennt in wilder Hektik durch ein Trümmerfeld, ohne auf Details zu achten.",
+     "time": "day",
+     "props": [
+      "trash"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "left",
+       "to": "offright",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Programmierer stecken oft jahrelange Arbeit in genau diese kleinen Überraschungen.",
+     "image": "Pixel developer character typing code rapidly on multiple glowing monitors.",
+     "who": [],
+     "place": "office",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "jahrelange Arbeit",
+      "Überraschungen"
+     ],
+     "overlay": null,
+     "see": "Ein Programmierer sitzt spät abends vor mehreren Monitoren im Büro.",
+     "time": "night",
+     "props": [
+      "computer",
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fünf versteckte Mechaniken in Open-World-Spielen, die absolut niemand bemerkt.",
+     "image": "Gamer sitting back in the chair, smiling as the game title screen fades in.",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "pop",
+     "highlight": [
+      "Fünf versteckte Mechaniken",
+      "niemand bemerkt"
+     ],
+     "overlay": null,
+     "see": "Die Hauptfigur blickt überrascht direkt in die Kamera und deutet nach oben.",
+     "time": "day",
+     "props": [
+      "konsole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "5 versteckte Mechaniken in Open-World-Spielen",
+  "created": 1798201438.011965
  }
 }

@@ -15716,5 +15716,57 @@
   "yt_thumb_at": 1798143846.123716,
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
+ },
+ {
+  "id": 378,
+  "category": "tiere",
+  "topic": "Das Axolotl: Das Tier, das sein eigenes Gehirn und Herz nachwachsen lassen kann – und warum Forscher darin den Schlüssel zur ewigen Heilung beim Menschen suchen",
+  "status": "published",
+  "created": 1798200671.7606597,
+  "title": "Das Axolotl: Das Tier, das sich selbst heilt",
+  "description": "Wie macht das Axolotl das?\nDieses kleine Tier kann sein eigenes Gehirn nachwachsen lassen.\nWärst du lieber ein Axolotl oder ein Superheld?",
+  "hashtags": [
+   "#shorts",
+   "#axolotl",
+   "#tiere",
+   "#wissenschaft",
+   "#biologie",
+   "#fakten",
+   "#tierwelt",
+   "#fyp"
+  ],
+  "tags": [
+   "axolotl",
+   "tierfakten",
+   "biologie",
+   "gehirn",
+   "regeneration",
+   "forscher",
+   "wunder",
+   "tiere",
+   "wissenschaft"
+  ],
+  "thumb_text": "ES HEILT SICH SELBST",
+  "missing": null,
+  "cover_ms": 92199,
+  "yt_duration": 58.3,
+  "duration": 92.1,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b2e5f71f334db275ff0f7ba",
+  "yt_status": "public",
+  "yt_id": "BBrS7Q3nxRE",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b2e5f71f334db275ff0f7ba",
+  "error": null,
+  "yt_thumb_at": 1798201456.34716,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]
