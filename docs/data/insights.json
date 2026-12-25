@@ -1,5 +1,5 @@
 {
- "updated": 1798156499.7025144,
+ "updated": 1798158303.406917,
  "enough": true,
  "counted": 109,
  "total": 111,
@@ -57,7 +57,7 @@
    "avg_views": 1583,
    "avg_likes": 39.3,
    "like_rate": 2.48,
-   "avg_score": 2186
+   "avg_score": 2185
   },
   {
    "slug": "vergleich",
@@ -66,7 +66,7 @@
    "avg_views": 1585,
    "avg_likes": 30.1,
    "like_rate": 1.9,
-   "avg_score": 2042
+   "avg_score": 2043
   },
   {
    "slug": "storys",
@@ -81,16 +81,16 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 7,
-   "avg_views": 1331,
+   "avg_views": 1332,
    "avg_likes": 38.4,
    "like_rate": 2.89,
-   "avg_score": 1929
+   "avg_score": 1930
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 11,
-   "avg_views": 1353,
+   "avg_views": 1354,
    "avg_likes": 34.8,
    "like_rate": 2.57,
    "avg_score": 1898
@@ -121,14 +121,14 @@
   "tiere": 0.87,
   "whatif": 1.0,
   "comedy": 1.15,
-  "vergleich": 0.93,
+  "vergleich": 0.94,
   "motivation": 1.27,
   "nachricht": 0.61
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1557 Aufrufe, 5.01 % Likes).",
   "Schwächste Kategorie: 📱 Unbekannte Nachricht (Ø 1031 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2214 zu 1680 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2214 zu 1677 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut, deinem, körper."
  ],
  "words_good": [
@@ -143,8 +143,8 @@
  ],
  "words_bad": [
   "unbekannte",
-  "countdown",
   "nummer",
+  "countdown",
   "schickt",
   "spiegel",
   "remix",
