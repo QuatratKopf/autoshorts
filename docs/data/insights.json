@@ -1,5 +1,5 @@
 {
- "updated": 1798231620.3289797,
+ "updated": 1798233418.9472263,
  "enough": true,
  "counted": 111,
  "total": 114,
@@ -102,7 +102,7 @@
    "avg_views": 1100,
    "avg_likes": 27.4,
    "like_rate": 2.49,
-   "avg_score": 1514
+   "avg_score": 1515
   },
   {
    "slug": "musik",
@@ -146,9 +146,9 @@
   "jeden",
   "nachricht",
   "jede",
-  "klassikers",
   "eines",
-  "scheibe"
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
