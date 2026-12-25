@@ -1,5 +1,5 @@
 {
- "updated": 1798229589.9683673,
+ "updated": 1798231620.3289797,
  "enough": true,
  "counted": 111,
  "total": 114,
@@ -36,7 +36,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 13,
-   "avg_views": 1846,
+   "avg_views": 1847,
    "avg_likes": 43.2,
    "like_rate": 2.34,
    "avg_score": 2513
@@ -102,7 +102,7 @@
    "avg_views": 1100,
    "avg_likes": 27.4,
    "like_rate": 2.49,
-   "avg_score": 1515
+   "avg_score": 1514
   },
   {
    "slug": "musik",
@@ -146,9 +146,9 @@
   "jeden",
   "nachricht",
   "jede",
-  "scheibe",
   "klassikers",
-  "eines"
+  "eines",
+  "scheibe"
  ],
  "top": [
   {
