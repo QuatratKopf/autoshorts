@@ -1,5 +1,5 @@
 {
- "updated": 1798206957.4195907,
+ "updated": 1798208752.9680853,
  "enough": true,
  "counted": 110,
  "total": 112,
@@ -37,9 +37,9 @@
    "name": "🤪 Comedy",
    "n": 13,
    "avg_views": 1846,
-   "avg_likes": 43.3,
-   "like_rate": 2.35,
-   "avg_score": 2513
+   "avg_likes": 43.2,
+   "like_rate": 2.34,
+   "avg_score": 2512
   },
   {
    "slug": "mysterien",
@@ -55,7 +55,7 @@
    "name": "🤯 What If",
    "n": 22,
    "avg_views": 1584,
-   "avg_likes": 39.3,
+   "avg_likes": 39.2,
    "like_rate": 2.48,
    "avg_score": 2185
   },
@@ -122,13 +122,13 @@
   "whatif": 1.0,
   "comedy": 1.15,
   "vergleich": 0.93,
-  "motivation": 1.26,
+  "motivation": 1.27,
   "nachricht": 0.69
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1557 Aufrufe, 5.01 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1235 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2219 zu 1678 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2219 zu 1676 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, jeder, dinge, gänsehaut."
  ],
  "words_good": [
@@ -144,10 +144,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "klassikers",
   "scheibe",
+  "eines",
   "jede",
-  "eines"
+  "klassikers"
  ],
  "top": [
   {
@@ -175,10 +175,10 @@
    "title": "Warum du ausgerechnet auf Beerdigungen lachen musst",
    "category": "comedy",
    "views": 3969,
-   "likes": 55,
+   "likes": 54,
    "comments": 1,
    "shares": 0,
-   "score": 4824
+   "score": 4809
   },
   {
    "id": 339,
