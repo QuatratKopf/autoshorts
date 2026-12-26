@@ -1,5 +1,5 @@
 {
- "updated": 1798302420.288835,
+ "updated": 1798304223.8815212,
  "enough": true,
  "counted": 114,
  "total": 115,
@@ -66,7 +66,7 @@
    "avg_views": 1545,
    "avg_likes": 28.3,
    "like_rate": 1.83,
-   "avg_score": 1974
+   "avg_score": 1975
   },
   {
    "slug": "storys",
@@ -93,7 +93,7 @@
    "avg_views": 1342,
    "avg_likes": 35.3,
    "like_rate": 2.63,
-   "avg_score": 1896
+   "avg_score": 1895
   },
   {
    "slug": "nachricht",
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
+  "klassikers",
   "eines",
-  "jede",
   "scheibe",
-  "klassikers"
+  "jede"
  ],
  "top": [
   {
