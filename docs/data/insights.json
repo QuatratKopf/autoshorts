@@ -1,5 +1,5 @@
 {
- "updated": 1798307830.0950887,
+ "updated": 1798309616.709699,
  "enough": true,
  "counted": 114,
  "total": 116,
@@ -90,10 +90,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 12,
-   "avg_views": 1342,
+   "avg_views": 1343,
    "avg_likes": 35.3,
    "like_rate": 2.63,
-   "avg_score": 1895
+   "avg_score": 1896
   },
   {
    "slug": "nachricht",
@@ -129,7 +129,7 @@
   "Stärkste Kategorie: 🔥 Motivation (Ø 1573 Aufrufe, 5.13 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1235 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2218 zu 1678 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, deinem."
+  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, körper."
  ],
  "words_good": [
   "vier",
@@ -139,17 +139,17 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "deinem"
+  "körper"
  ],
  "words_bad": [
   "spiegel",
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
+  "jede",
   "eines",
-  "klassikers",
-  "jede"
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
@@ -208,11 +208,11 @@
    "id": 350,
    "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
    "category": "tiere",
-   "views": 284,
+   "views": 285,
    "likes": 10,
    "comments": 0,
    "shares": 0,
-   "score": 434
+   "score": 435
   },
   {
    "id": 196,
