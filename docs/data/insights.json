@@ -1,5 +1,5 @@
 {
- "updated": 1798269607.491581,
+ "updated": 1798271400.7248576,
  "enough": true,
  "counted": 111,
  "total": 114,
@@ -12,7 +12,7 @@
    "avg_views": 1570,
    "avg_likes": 80.7,
    "like_rate": 5.14,
-   "avg_score": 2820
+   "avg_score": 2821
   },
   {
    "slug": "fakten",
@@ -99,7 +99,7 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 8,
-   "avg_views": 1100,
+   "avg_views": 1101,
    "avg_likes": 27.5,
    "like_rate": 2.5,
    "avg_score": 1517
@@ -145,8 +145,8 @@
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
   "eines",
+  "scheibe",
   "klassikers",
   "jede"
  ],
