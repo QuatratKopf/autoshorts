@@ -1,5 +1,5 @@
 {
- "updated": 1798305965.5898979,
+ "updated": 1798307830.0950887,
  "enough": true,
  "counted": 114,
  "total": 116,
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 16,
-   "avg_views": 1769,
+   "avg_views": 1770,
    "avg_likes": 47.0,
    "like_rate": 2.66,
-   "avg_score": 2502
+   "avg_score": 2503
   },
   {
    "slug": "mysterien",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 11,
-   "avg_views": 1545,
+   "avg_views": 1546,
    "avg_likes": 28.3,
    "like_rate": 1.83,
-   "avg_score": 1974
+   "avg_score": 1975
   },
   {
    "slug": "storys",
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "eines",
-  "jede",
   "scheibe",
-  "klassikers"
+  "eines",
+  "klassikers",
+  "jede"
  ],
  "top": [
   {
