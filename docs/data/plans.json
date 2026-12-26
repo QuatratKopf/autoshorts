@@ -1,758 +1,4 @@
 {
- "2026-12-25 18:00": {
-  "category": "fakten",
-  "topic": "5 versteckte Mechaniken in Open-World-Spielen, die fast niemand bemerkt",
-  "trend": null,
-  "script": {
-   "title": "5 versteckte Mechaniken in Open-World-Spielen",
-   "description": "Kennst du diese geheimen Spiel-Details?\nFünf versteckte Mechaniken in großen Welten, die fast niemand bemerkt.\nWelches Spiel hat deiner Meinung nach die beste offene Welt?",
-   "hashtags": [
-    "#shorts",
-    "#gaming",
-    "#foryou",
-    "#gamingdeutsch",
-    "#easteregg",
-    "#viral",
-    "#openworld"
-   ],
-   "tags": [
-    "gaming fakten",
-    "open world spiele",
-    "easter eggs",
-    "geheime mechaniken",
-    "videospiele",
-    "gaming deutsch"
-   ],
-   "thumbnail": {
-    "place": "street",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "konsole"
-    ],
-    "weather": "",
-    "image": "Close-up of a confused gamer looking at a floating video game map, glowing minimap, vibrant colors, expressive shock, empty space in upper third",
-    "text": "GEHEIME SPIEL-TRICKS"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "cap",
-     "hair": "kurz",
-     "hair_color": "braun",
-     "gender": "m",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Fünf versteckte Mechaniken in Open-World-Spielen, die kaum jemand kennt.",
-     "image": "Gamer sitting in front of a glowing monitor showing a fantasy map, pointing at the screen in surprise.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Mechaniken",
-      "niemand bemerkt"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "TOP 5"
-     },
-     "see": "Spieler hält einen Controller und blickt gespannt auf ein virtuelles Stadtpanorama.",
-     "time": "day",
-     "props": [
-      "tv",
-      "konsole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und die letzte verändert komplett, wie du ab jetzt jede Stadt erkundest.",
-     "image": "Gamer holding a controller, eyes wide open, staring intently at the monitor.",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "letzte",
-      "erkundest"
-     ],
-     "overlay": null,
-     "see": "Blick in eine belebte virtuelle Stadt mit Straßen und Hochhäusern.",
-     "time": "day",
-     "props": [
-      "car",
-      "streetlamp"
-     ],
-     "actors": [
-      {
-       "id": "passant",
-       "action": "walk",
-       "emotion": "",
-       "emote": "",
-       "pos": "left",
-       "to": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer eins: NPCs merken sich wirklich, wie oft du sie dreist angerempelt hast.",
-     "image": "Pixel game world where a character bumps into a civilian who turns around angrily.",
-     "who": [],
-     "place": "street",
-     "camera": "pan_left",
-     "sfx": "ding",
-     "highlight": [
-      "Nummer eins",
-      "merken sich"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NPC GEDÄCHTNIS"
-     },
-     "see": "Die Hauptfigur rempelt auf der Straße versehentlich einen Passanten an.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "",
-       "emote": "",
-       "pos": "left",
-       "to": "center",
-       "speaks": true
-      },
-      {
-       "id": "npc1",
-       "action": "shake",
-       "emotion": "angry",
-       "emote": "anger",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, das ist Zufall? Falsch, nach zehn Remplern fangen sie an zu fluchen.",
-     "image": "Virtual civilian shaking a fist with a speech bubble over their head.",
-     "who": [],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "zehn Remplern",
-      "beschimpfen"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "REMPLER",
-      "value": 10,
-      "unit": "MAL"
-     },
-     "see": "Der rempelnde NPC wird richtig wütend und gestikuliert verärgert.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "npc1",
-       "action": "shocked",
-       "emotion": "angry",
-       "emote": "anger",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zweitens: Wenn es im Spiel heftig regnet, wechseln NPCs schneller ihr Tempo.",
-     "image": "Digital street in heavy rain with pixel characters opening umbrellas and running.",
-     "who": [],
-     "place": "street",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Zweitens",
-      "heftig regnet"
-     ],
-     "overlay": null,
-     "see": "Plötzlich setzt heftiger Regen in der Spielstadt ein.",
-     "time": "day",
-     "weather": "rain",
-     "props": [
-      "streetlamp"
-     ],
-     "actors": [
-      {
-       "id": "passant",
-       "action": "run",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "left",
-       "to": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "worried",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie suchen sofort Schutz unter dem nächsten Vorsprung, statt nass zu werden.",
-     "image": "A pixel character rushing under a concrete roof to avoid the rain.",
-     "who": [],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Schutz",
-      "Vorsprung"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "KI VERHALTEN"
-     },
-     "see": "Ein NPC rennt schutzsuchend unter das Vordach eines Hauses.",
-     "time": "day",
-     "weather": "rain",
-     "props": [
-      "house"
-     ],
-     "actors": [
-      {
-       "id": "npc2",
-       "action": "run",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "left",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Drittens: Deine Spielfigur hinterlässt im tiefen Schnee absolut realistische Spuren.",
-     "image": "Close-up of boots sinking deep into soft white snow, leaving clear footprints behind.",
-     "who": [],
-     "place": "snow",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Drittens",
-      "realistische Spuren"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "SCHNEE-PHYSIK"
-     },
-     "see": "Die Hauptfigur stapft durch tiefen Schnee und hinterlässt deutliche Spuren.",
-     "time": "day",
-     "weather": "cold",
-     "props": [
-      "fußspur"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "",
-       "emote": "",
-       "pos": "left",
-       "to": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die sich nach zwanzig Minuten durch leichten Schneefall wieder komplett füllen.",
-     "image": "Snowflakes falling fast over old footsteps until they are almost invisible.",
-     "who": [],
-     "place": "snow",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zwanzig Minuten",
-      "fühlen"
-     ],
-     "overlay": null,
-     "see": "Leichter Schneefall setzt ein und deckt die Spuren im Schnee langsam wieder zu.",
-     "time": "day",
-     "weather": "snow",
-     "props": [
-      "fußspur"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Viertens: Vögel in der Spielwelt reagieren direkt auf laute Explosionen.",
-     "image": "A massive virtual explosion causing a flock of digital birds to scatter in terror.",
-     "who": [],
-     "place": "forest",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Viertens",
-      "Explosionen"
-     ],
-     "overlay": null,
-     "see": "Eine gewaltige Explosion erschüttert den Waldrand.",
-     "time": "day",
-     "props": [
-      "explosion",
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "left",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie fliegen sofort in Panik davon und kommen erst nach zwei Minuten zurück.",
-     "image": "Empty sky with a few tiny dots flying back down slowly.",
-     "who": [],
-     "place": "forest",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Panik",
-      "zurück"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "TIERWELT"
-     },
-     "see": "Vögel schrecken auf und fliegen in Panik vom Baum weg.",
-     "time": "day",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "vogel",
-       "action": "jump",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "insert",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Fünftens: Jede Waffe klingt in einem engen Tunnel komplett anders als draußen.",
-     "image": "Virtual character firing a weapon inside a dark, narrow concrete tunnel with echoes.",
-     "who": [],
-     "place": "basement",
-     "camera": "pan_left",
-     "sfx": "boom",
-     "highlight": [
-      "Fünftens",
-      "engen Tunnel"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "AKUSTIK"
-     },
-     "see": "Die Spielfigur steht in einem engen Tunnel und zieht eine Waffe.",
-     "time": "night",
-     "props": [
-      "pistole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Weil Entwickler echte Raumhall-Algorithmen direkt in die Spiel-Engine eingebaut haben.",
-     "image": "Close-up of a game sound settings panel with sound waves bouncing off walls.",
-     "who": [],
-     "place": "serverroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Raumhall",
-      "eingebaut"
-     ],
-     "overlay": null,
-     "see": "Blick auf Server und Bildschirme der Game-Engine-Entwickler.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das sorgt für eine Immersion, die sich verdammt nah an der Realität anfühlt.",
-     "image": "Gamer looking amazed at the glowing monitor, shaking head in disbelief.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Immersion",
-      "Realität"
-     ],
-     "overlay": null,
-     "see": "Die Hauptfigur setzt Kopfhörer auf und taucht vollkommen ins Spiel ein.",
-     "time": "night",
-     "props": [
-      "tv"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "dance",
-       "emotion": "happy",
-       "emote": "music",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Denn erst diese winzigen Details machen eine virtuelle Welt wirklich lebendig.",
-     "image": "Wide shot of a bustling, vibrant pixel city full of life and movement.",
-     "who": [],
-     "place": "park",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "winzigen Details",
-      "lebendig"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DETAILGRAD"
-     },
-     "see": "Nahaufnahme einer detailreichen Blume, die am Wegesrand im Wind weht.",
-     "time": "day",
-     "props": [
-      "sprout"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "left",
-       "speaks": false
-      }
-     ],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Kaum jemand achtet darauf, obwohl enorm viel Rechenleistung dahintersteckt.",
-     "image": "Server racks blinking with bright blue and green lights in a dark room.",
-     "who": [],
-     "place": "serverroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "kaum jemand",
-      "Rechenleistung"
-     ],
-     "overlay": null,
-     "see": "Ein riesiges Rechenzentrum verarbeitet Datenmengen für die Physik-Engine.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "techniker",
-       "action": "think",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb lohnt es sich absolut, beim nächsten Zocken genauer hinzusehen.",
-     "image": "Gamer leaning in close to the monitor, holding the controller with a focused grin.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "lohnt es sich",
-      "genauer hinzusehen"
-     ],
-     "overlay": null,
-     "see": "Die Hauptfigur nimmt eine Lupe und untersucht ganz genau die Wände im Spiel.",
-     "time": "day",
-     "props": [
-      "lupe",
-      "tv"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Man übersieht im Eifer des Gefechts einfach viel zu viele clevere Mechaniken.",
-     "image": "Fast scrolling game action on screen with explosions and flying items.",
-     "who": [],
-     "place": "ruins",
-     "camera": "shake",
-     "sfx": "none",
-     "highlight": [
-      "übersieht",
-      "clevere Mechaniken"
-     ],
-     "overlay": null,
-     "see": "Spielfigur rennt in wilder Hektik durch ein Trümmerfeld, ohne auf Details zu achten.",
-     "time": "day",
-     "props": [
-      "trash"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "left",
-       "to": "offright",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Programmierer stecken oft jahrelange Arbeit in genau diese kleinen Überraschungen.",
-     "image": "Pixel developer character typing code rapidly on multiple glowing monitors.",
-     "who": [],
-     "place": "office",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "jahrelange Arbeit",
-      "Überraschungen"
-     ],
-     "overlay": null,
-     "see": "Ein Programmierer sitzt spät abends vor mehreren Monitoren im Büro.",
-     "time": "night",
-     "props": [
-      "computer",
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Fünf versteckte Mechaniken in Open-World-Spielen, die absolut niemand bemerkt.",
-     "image": "Gamer sitting back in the chair, smiling as the game title screen fades in.",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_out",
-     "sfx": "pop",
-     "highlight": [
-      "Fünf versteckte Mechaniken",
-      "niemand bemerkt"
-     ],
-     "overlay": null,
-     "see": "Die Hauptfigur blickt überrascht direkt in die Kamera und deutet nach oben.",
-     "time": "day",
-     "props": [
-      "konsole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "5 versteckte Mechaniken in Open-World-Spielen",
-  "created": 1798201438.011965
- },
  "2026-12-25 21:00": {
   "category": "vergleich",
   "topic": "Gym-Influencer gegen Kampfsport-Trainer: Wer verdient wirklich mehr?",
@@ -3006,5 +2252,732 @@
   ],
   "title": "Der Null-Spieler: Die düsterste Legende virtueller Voice-Chats",
   "created": 1798287876.0362773
+ },
+ "2026-12-26 21:00": {
+  "category": "comedy",
+  "topic": "Vier peinliche Pannen, die jedem im Fitnessstudio passieren – und warum mein eigenes Laufband mich am Ende öffentlich gedemütigt hat",
+  "trend": null,
+  "script": {
+   "title": "Vier peinliche Fitnessstudio-Pannen und mein Laufband",
+   "description": "Was passiert wirklich, wenn man im Fitnessstudio komplett versagt?\nErlebe vier Pannen und die Rache der Maschinen.\nWirst du jemals wieder freiwillig Sport machen?",
+   "hashtags": [
+    "#shorts",
+    "#fitness",
+    "#fail",
+    "#gym",
+    "#comedy",
+    "#relatable",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "fitnessstudio",
+    "peinliche pannen",
+    "laufband",
+    "Sport Fail",
+    "Gym Comedy",
+    "alltag",
+    "eskalation"
+   ],
+   "thumbnail": {
+    "place": "station",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "hantel"
+    ],
+    "weather": "",
+    "image": "Close up of a shocked person on a speeding treadmill, gym background, funny expression",
+    "text": "LAUFBAND RÄCHT SICH"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "w"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Vier peinliche Fitnessstudio-Pannen, die absolut jeder schon erlebt hat.",
+     "image": "Du stehst im Fitnessstudio und schaust verwirrt auf eine Hantel",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "blamiert"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "tag",
+      "text": "GYM PANIK"
+     },
+     "see": "Vier peinliche Fitnessstudio-Pannen im Fitnessstudio",
+     "time": "day",
+     "props": [
+      "hantel"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Nummer eins ist der Klassiker mit dem verklemmten Gewichtsblock.",
+     "image": "Du ziehst an einer schweren Hantel und bewegst dich keinen Zentimeter",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Gewichtsblock"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Ein verklemmter Gewichtsblock im Fitnessstudio",
+     "time": "day",
+     "props": [
+      "hantel"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Du ziehst mit absolut jeder Kraft und reißt fast den ganzen Turm um.",
+     "image": "Du ziehst panisch an der Maschine, während die Gewichte klappern",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Turm um"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "card",
+      "text": "FAST TOT"
+     },
+     "see": "Du ziehst mit ganzer Kraft am Turm",
+     "time": "day",
+     "props": [
+      "hantel"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Alle schauen dich an als hättest du gerade ein Verbrechen begangen.",
+     "image": "Leute im Fitnessstudio drehen sich um und starren dich streng an",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Verbrechen"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Alle schauen dich im Fitnessstudio an",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Nummer zwei erwischt dich beim Trinken aus der viel zu großen Wasserflasche.",
+     "image": "Du trinkst aus einer riesigen Sportflasche und verschüttest alles",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Wasserflasche"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "tag",
+      "text": "ÜBERSCHWEMMUNG"
+     },
+     "see": "Du trinkst aus einer viel zu großen Wasserflasche",
+     "time": "day",
+     "props": [
+      "flasche"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "drink",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Ein ganzer Liter landet direkt auf deinem eigenen nagelneuen Hoodie.",
+     "image": "Wasser läuft über deinen Pullover und du guckst traurig",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "ganzer Liter"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Ein ganzer Liter landet direkt auf dem nagelneuen Hoodie",
+     "time": "day",
+     "props": [
+      "flasche",
+      "jacke"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "sad",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Nummer drei passiert auf dem Fahrradtrainer im hellen Scheinwerferlicht.",
+     "image": "Du sitzt auf einem Ergometer und fällst fast seitlich herunter",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "shake",
+     "sfx": "pop",
+     "highlight": [
+      "Fahrradtrainer"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Auf dem Fahrradtrainer im hellen Scheinwerferlicht",
+     "time": "night",
+     "props": [
+      "bike"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Dein linker Fuß verheddert sich so unglücklich in den Pedalen.",
+     "image": "Dein Schuh steckt im Pedal fest und du kämpfst dagegen",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Pedalen"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "card",
+      "text": "FUSS WEG"
+     },
+     "see": "Dein linker Fuß verheddert sich in den Pedalen",
+     "time": "night",
+     "props": [
+      "bike",
+      "schuh"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Du machst eine halbe Rolle rückwärts und landest im Geräteständer.",
+     "image": "Du liegst verdreht zwischen verschiedenen Hanteln auf dem Boden",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Rolle rückwärts"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Du machst eine halbe Rolle rückwärts und landest im Geräteständer",
+     "time": "night",
+     "props": [
+      "shelf"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Nummer vier ist die absolute Krönung auf dem alten Laufband.",
+     "image": "Du stehst vor einem riesigen elektrischen Laufband und schluckst",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Laufband"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "tag",
+      "text": "FINAL BOSS"
+     },
+     "see": "Nummer vier ist die absolute Krönung auf dem alten Laufband",
+     "time": "day",
+     "props": [
+      "konsole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Ich drücke auf Start und das Ding beschleunigt sofort auf Maximum.",
+     "image": "Das Laufband dreht sich rasend schnell und du rennst um dein Leben",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Maximum"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "counter",
+      "label": "KM/H",
+      "value": 25
+     },
+     "see": "Ich drücke auf Start und das Laufband beschleunigt sofort",
+     "time": "day",
+     "props": [
+      "konsole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Es piept laut und wirft mich im Eiltempo einfach ab.",
+     "image": "Du fliegst im hohen Bogen durch die Luft und schaust entsetzt",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "wirft mich ab"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Es piept laut und wirft mich im Eiltempo einfach ab",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Ich fliege durch den Raum, doch wo lande ich wohl?",
+     "image": "Du landest mitten in einer offenen Popcornmaschine voller Mais",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Popcornmaschine"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Ich fliege durch den Raum, doch wo lande ich wohl",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "float",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Überall fliegen weiße Körner und ich sehe aus wie ein Schneemann.",
+     "image": "Du stehst voller Popcorn auf und schüttelst dich ungläubig ab",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Schneemann"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Überall fliegen weiße Körner und ich sehe aus wie ein Schneemann",
+     "time": "day",
+     "props": [
+      "popcorn"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Das Laufband fängt plötzlich an zu grinsen und blinkt rot auf.",
+     "image": "Das Display des Laufbands zeigt ein böses rotes Smiley Gesicht",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "grinsen"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "card",
+      "text": "FEHLER 404"
+     },
+     "see": "Das Laufband fängt plötzlich an zu grinsen und blinkt rot auf",
+     "time": "day",
+     "props": [
+      "monitor"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Aus den Lautsprechern dröhnt eine Roboterstimme mit einer harten Warnung.",
+     "image": "Du hältst dir die Ohren zu und blickst zu den Lautsprechern an der Wand",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Roboterstimme"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Aus den Lautsprechern dröhnt eine Roboterstimme",
+     "time": "day",
+     "props": [
+      "mikrofon"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Das Gerät meinte nur das war erst das sehr milde Aufwärmtraining.",
+     "image": "Du schaust völlig fertig und mit offenem Mund auf das Laufband",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Aufwärmtraining"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Das Gerät meinte nur das war erst das milde Aufwärmtraining",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Jetzt stehe ich hier und muss freiwillig noch eine Runde rennen.",
+     "image": "Du stellst dich wieder auf das rasende Band und seufzt tief",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Runde rennen"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Jetzt stehe ich hier und muss freiwillig noch eine Runde rennen",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Im Fitnessstudio blamiert sich einfach jeder ab und zu gewaltig.",
+     "image": "Du rennst auf dem Laufband und stolperst schon wieder fast",
+     "who": [
+      "du"
+     ],
+     "place": "station",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "blamiert"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Im Fitnessstudio blamiert sich einfach jeder ab und zu gewaltig",
+     "time": "day",
+     "props": [
+      "hantel"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "laugh",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "laufband",
+   "geräteständer"
+  ],
+  "title": "Vier peinliche Fitnessstudio-Pannen und mein Laufband",
+  "created": 1798305942.1850722
  }
 }

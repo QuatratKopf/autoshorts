@@ -15918,7 +15918,58 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798304222.6244118,
+  "yt_thumb_at": 1798305961.7124448,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 382,
+  "category": "grusel",
+  "topic": "Unheimliche Begegnungen in virtuellen Welten – Der mythologische 'Null-Spieler', der plötzlich in privaten Voice-Chats auftaucht",
+  "status": "published",
+  "created": 1798305138.459956,
+  "title": "Der Null-Spieler: Die düsterste Legende virtueller Voice-Chats",
+  "description": "Bist du nachts noch in privaten Voice-Chats unterwegs?\nErlebe die gruselige Legende vom mysteriösen Null-Spieler.\nWürdest du im Discord bleiben oder sofort ausloggen?",
+  "hashtags": [
+   "#shorts",
+   "#gaming",
+   "#creepypasta",
+   "#discord",
+   "#grusel",
+   "#virtuellewelten",
+   "#urbanlegend",
+   "#zocken"
+  ],
+  "tags": [
+   "null spieler",
+   "discord grusel",
+   "voice chat legende",
+   "gaming creeps",
+   "unheimliche begegnung",
+   "pc spiele mythen",
+   "anomalie",
+   "gruselgeschichte deutsch"
+  ],
+  "thumb_text": "ER IST IM TALK",
+  "missing": null,
+  "cover_ms": 88719,
+  "yt_duration": 74.5,
+  "duration": 88.6,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b2ff8314a039499c08beb7d",
+  "yt_status": "public",
+  "yt_id": "xccddO5LZvw",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b2ff8314a039499c08beb7d",
+  "error": null,
+  "yt_thumb_at": 1798305962.0856636,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

@@ -1,0 +1,490 @@
+{
+ "title": "Der Null-Spieler: Die düsterste Legende virtueller Voice-Chats",
+ "scenes": [
+  {
+   "text": "Diese düstere Legende über den Null-Spieler hält Zocker nachts wach.",
+   "see": "Ein Gamer sitzt nachts am leuchtenden PC-Bildschirm mit Headset.",
+   "place": "zimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "left",
+     "say": "",
+     "pos": 800
+    }
+   ],
+   "mood": "scary",
+   "status": "VOICE: AKTIV"
+  },
+  {
+   "text": "Und plötzlich taucht er ohne Einladung in absolut geschützten Voice-Chats auf.",
+   "see": "Das Handy zeigt eine Benachrichtigung über einen beitretenden User.",
+   "place": "zimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "phone",
+    "kicker": "DISCORD",
+    "value": "02:14",
+    "text": "Benutzer 'User_0' ist dem Kanal beigetreten.",
+    "dark": false,
+    "mode": "lock"
+   }
+  },
+  {
+   "text": "Stell dir vor: Es ist zwei Uhr nachts und du zockst mit einem Freund.",
+   "see": "Du zockst entspannt nachts im dunklen Zimmer mit Kumpel im Stream.",
+   "place": "zimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    },
+    {
+     "type": "konsole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "left",
+     "say": "",
+     "pos": 800
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Euer privater Kanal ist mit einem Passwort geschützt und absolut niemand sonst hat Zugang.",
+   "see": "Grafik eines Discord-Kanals mit Schloss-Symbol.",
+   "place": "zimmer",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "badge",
+    "kicker": "VOICE-CHANNEL",
+    "text": "PRIVAT & GESPERRT",
+    "dark": false
+   }
+  },
+  {
+   "text": "Plopp! Der Beitritts-Sound ertönt kurz und ein dritter User erscheint in eurer Liste.",
+   "see": "Plötzlich ertönt der Beitritts-Sound, der Gamer schaut irritiert auf den Bildschirm.",
+   "place": "zimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Kein Avatar, kein Name, nur ein pechschwarzes Feld und ein Stummschalt-Symbol.",
+   "see": "Nahaufnahme vom Bildschirm: Kein Profilbild, nur schwarzer Kreis und Name Null.",
+   "place": "zimmer",
+   "backdrop": {
+    "elements": [
+     "farm",
+     "fields"
+    ]
+   },
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "scared",
+     "pos": "center",
+     "speaks": true
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "KEINE USER-ID"
+   }
+  },
+  {
+   "text": "Du fragst deinen Kumpel, aber auch er hat diesen komischen Gast nicht eingeladen.",
+   "see": "Der Kumpel zuckt verwirrt die Achseln am Mikrowelle/Headset.",
+   "place": "zimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "kumpel",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Er sagt kein einziges Wort und die Audioanzeige schlägt minutenlang überhaupt nicht aus.",
+   "see": "Grafik einer Audio-Welle, die ganz flach bleibt.",
+   "place": "zimmer",
+   "time": "night",
+   "actors": [
+    {
+     "id": "kumpel",
+     "action": "look_around",
+     "pos": "center",
+     "emotion": "scared",
+     "emote": ""
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Also klickst du auf Kicken – aber warum reagiert der Server plötzlich nicht mehr auf dich?",
+   "see": "Der Gamer drückt genervt auf die Maus, um den User zu kicken.",
+   "place": "serverroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary",
+   "status": "KICK: FEHLER"
+  },
+  {
+   "text": "Erwartest du einen gewöhnlichen Bot-Fehler? Falsch, denn plötzlich beginnt es leise zu knistern.",
+   "see": "Das Headset leuchtet grün auf, ein Rauschen ertönt.",
+   "place": "zimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Es klingt wie Atemzüge, die mit kurzer Verzögerung exakt deine eigenen Atemzüge doppeln.",
+   "see": "Grafik eines Audiologs mit ausschlagenden Frequenzen.",
+   "place": "zimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Du hältst die Luft an und das Geräusch stoppt – doch was taucht im Textkanal auf?",
+   "see": "Der Gamer nimmt schockiert das Headset ab und lauscht im Raum.",
+   "place": "zimmer",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Aber wie kann ein fremder Account deine Mikrofonsignale ohne Freigabe im Netzwerk abfangen?",
+   "see": "Die Serverracks blinken in einer unheimlichen Halle.",
+   "place": "serverroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Plötzlich ploppt eine Chatnachricht im Textkanal auf, geschrieben in gebrochenem Code.",
+   "see": "Sperrbildschirm mit unheimlichen Textzeilen tippt sich ein.",
+   "place": "zimmer",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "message",
+    "kicker": "USER_0",
+    "dark": false,
+    "lines": [
+     "SYSTEM_NULL",
+     "ICH HÖRE DICH",
+     "!DURCH DEINE BOXEN"
+    ]
+   }
+  },
+  {
+   "text": "Dort steht wörtlich: Ich sitze nicht in deiner Party, sondern hinter deinem Monitor.",
+   "see": "Der Gamer starrt mit weit aufgerissenen Augen auf den Bildschirm.",
+   "place": "zimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    },
+    {
+     "type": "lib_monitor"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Panisch ziehst du sofort den Stromstecker deines Computers aus der Wandsteckdose.",
+   "see": "Der Raum wird dunkel, ein Sch Schatten zeichnet sich an der Wand ab.",
+   "place": "zimmer",
+   "time": "night",
+   "weather": "dark",
+   "props": [
+    {
+     "type": "lib_steckdose"
+    },
+    {
+     "type": "lib_stecker"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Der Bildschirm wird schwarz. Doch aus den abgeschalteten Boxen ertönt ein leises Flüstern.",
+   "see": "Der Monitor geht aus, aber ein Flüstern kommt aus den PC-Lautsprechern.",
+   "place": "zimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Die dunkle Stimme murmelte nur ganz ruhig: Mach das Licht bloß nicht aus.",
+   "see": "Eine Sprechblase taucht über dem ausgeschalteten Lautsprecher auf.",
+   "place": "zimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ]
+  },
+  {
+   "text": "Und genau deshalb lässt dich diese gruselige Legende über den Null-Spieler nachts nicht schlafen.",
+   "see": "Der Gamer sitzt erstarrt im Zimmer, blickt zitternd nach vorne.",
+   "place": "zimmer",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  }
+ ]
+}
