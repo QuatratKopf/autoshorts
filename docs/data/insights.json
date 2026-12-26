@@ -1,5 +1,5 @@
 {
- "updated": 1798282266.688082,
+ "updated": 1798284065.4866285,
  "enough": true,
  "counted": 112,
  "total": 114,
@@ -12,7 +12,7 @@
    "avg_views": 1572,
    "avg_likes": 80.7,
    "like_rate": 5.13,
-   "avg_score": 2822
+   "avg_score": 2823
   },
   {
    "slug": "fakten",
@@ -90,19 +90,19 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 12,
-   "avg_views": 1337,
+   "avg_views": 1335,
    "avg_likes": 35.3,
-   "like_rate": 2.64,
-   "avg_score": 1890
+   "like_rate": 2.65,
+   "avg_score": 1888
   },
   {
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 8,
-   "avg_views": 1102,
-   "avg_likes": 27.5,
+   "avg_views": 1104,
+   "avg_likes": 27.6,
    "like_rate": 2.5,
-   "avg_score": 1518
+   "avg_score": 1522
   },
   {
    "slug": "musik",
@@ -145,8 +145,8 @@
   "remix",
   "jeden",
   "nachricht",
-  "jede",
   "eines",
+  "jede",
   "scheibe",
   "klassikers"
  ],
