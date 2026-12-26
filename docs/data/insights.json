@@ -1,5 +1,5 @@
 {
- "updated": 1798244279.4945571,
+ "updated": 1798246079.2494433,
  "enough": true,
  "counted": 111,
  "total": 114,
@@ -12,7 +12,7 @@
    "avg_views": 1569,
    "avg_likes": 80.6,
    "like_rate": 5.14,
-   "avg_score": 2819
+   "avg_score": 2818
   },
   {
    "slug": "fakten",
@@ -63,7 +63,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 10,
-   "avg_views": 1588,
+   "avg_views": 1587,
    "avg_likes": 30.1,
    "like_rate": 1.9,
    "avg_score": 2045
@@ -100,9 +100,9 @@
    "name": "📱 Unbekannte Nachricht",
    "n": 8,
    "avg_views": 1100,
-   "avg_likes": 27.4,
-   "like_rate": 2.49,
-   "avg_score": 1515
+   "avg_likes": 27.5,
+   "like_rate": 2.5,
+   "avg_score": 1517
   },
   {
    "slug": "musik",
@@ -145,10 +145,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "eines",
-  "scheibe",
   "jede",
-  "klassikers"
+  "klassikers",
+  "scheibe",
+  "eines"
  ],
  "top": [
   {
