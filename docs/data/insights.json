@@ -1,5 +1,5 @@
 {
- "updated": 1798258796.1472828,
+ "updated": 1798260601.302962,
  "enough": true,
  "counted": 111,
  "total": 114,
@@ -10,9 +10,9 @@
    "name": "🔥 Motivation",
    "n": 13,
    "avg_views": 1570,
-   "avg_likes": 80.6,
-   "like_rate": 5.13,
-   "avg_score": 2819
+   "avg_likes": 80.7,
+   "like_rate": 5.14,
+   "avg_score": 2820
   },
   {
    "slug": "fakten",
@@ -126,7 +126,7 @@
   "nachricht": 0.69
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1570 Aufrufe, 5.13 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1570 Aufrufe, 5.14 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1235 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2231 zu 1676 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut."
@@ -145,10 +145,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "eines",
-  "scheibe",
   "klassikers",
-  "jede"
+  "jede",
+  "eines",
+  "scheibe"
  ],
  "top": [
   {
