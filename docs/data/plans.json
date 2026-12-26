@@ -1,854 +1,4 @@
 {
- "2026-12-25 21:00": {
-  "category": "vergleich",
-  "topic": "Gym-Influencer gegen Kampfsport-Trainer: Wer verdient wirklich mehr?",
-  "trend": null,
-  "script": {
-   "title": "Gym-Influencer gegen Kampfsport-Trainer: Wer verdient mehr?",
-   "description": "Wer sahnt wirklich mehr ab: Gym-Influencer oder Kampfsport-Trainer?\nEin direkter Vergleich der Monatsgewinne mit überraschendem Ergebnis.\nZu wem würdest du lieber gehen? Schreib's in die Kommentare!",
-   "hashtags": [
-    "#shorts",
-    "#viral",
-    "#fyp",
-    "#fitness",
-    "#vergleich",
-    "#finanzen",
-    "#sport",
-    "#geld"
-   ],
-   "tags": [
-    "gym influencer verdienst",
-    "kampfsport trainer gehalt",
-    "wer verdient mehr",
-    "fitness influencer geld",
-    "kampfsport studio einträglichkeit",
-    "finanzvergleich fitness",
-    "kampfsport trainer verdienst",
-    "influencer einkommen"
-   ],
-   "thumbnail": {
-    "place": "office",
-    "time": "day",
-    "actor": "leo",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "money"
-    ],
-    "weather": "",
-    "image": "Close-up of a muscular gym influencer looking shocked at a bank statement while a martial arts trainer laughs in the background, bold contrast, studio lighting",
-    "text": "WER VERDIENT MEHR?"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "influencer": {
-     "shirt": "pink",
-     "hat": "cap",
-     "hair": "",
-     "glasses": false,
-     "skin": "hell",
-     "gender": "m",
-     "hair_color": "blond"
-    },
-    "trainer": {
-     "shirt": "schwarz",
-     "hat": "",
-     "hair": "bob",
-     "glasses": false,
-     "skin": "mittel",
-     "gender": "m",
-     "hair_color": "dunkelbraun"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Der Gym-Influencer Leo und der Kampfsport-Trainer Ben stehen sich im Studio gegenüber.",
-     "text": "Ein Gym-Influencer und ein Kampfsport-Trainer vergleichen ihr echtes Einkommen.",
-     "image": "Leo and Ben standing side by side in a gym looking competitive",
-     "who": [
-      "influencer",
-      "trainer"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "mehr"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "ben",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Vergleichs-Grafik zeigt die Follower-Zahlen und das echte Einkommen.",
-     "text": "Die Zahlen des Trainers überraschen jeden, der nur auf die Follower schaut.",
-     "image": "Leo flexing his bicep while money floats around him",
-     "who": [
-      "influencer"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Profit"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "ben",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "versus",
-      "left": "INFLUENCER",
-      "right": "TRAINER",
-      "kicker": "EINSETZEN"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Leo hält sein Handy in der Hand und zeigt seinen Online-Shop für Trainingspläne.",
-     "text": "Leo nimmt rund fünfzig Euro pro verkauftem Trainingsplan im Online-Shop.",
-     "image": "Leo posing with a smartphone showing a sales app",
-     "who": [
-      "influencer"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "fünfzig Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "50 € PRO PLAN"
-     },
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true,
-       "hold": "phone"
-      },
-      {
-       "id": "trainer",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Zähler zeigt den Umsatz von 15.000 Euro an.",
-     "text": "Angenommen, er verkauft dreihundert Pläne im Monat, macht das fünfzehntausend Euro Umsatz.",
-     "image": "Leo working on a laptop surrounded by digital sales numbers",
-     "who": [
-      "influencer"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "fünfzehntausend"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "UMSATZ / MONAT",
-      "value": 15000,
-      "unit": "EURO"
-     },
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "happy",
-     "graphic": {
-      "type": "number",
-      "kicker": "UMSATZ / MONAT",
-      "value": "15.000 €",
-      "label": "ONLINE-SHOP"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Haufen Rechnungen fressen den Gewinn auf, 6.000 Euro Gewinn bleiben übrig.",
-     "text": "Nach Steuern, Werbung und Designer bleiben ihm grob geschätzt noch sechstausend Euro Gewinn.",
-     "image": "Leo looking thoughtful at a paper bill with high costs",
-     "who": [
-      "influencer"
-     ],
-     "place": "office",
-     "camera": "pan_right",
-     "sfx": "pop",
-     "highlight": [
-      "sechstausend"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "NETTO-GEWINN",
-      "value": 6000,
-      "unit": "EURO"
-     },
-     "time": "day",
-     "props": [
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "number",
-      "kicker": "REINER GEWINN",
-      "value": "6.000 €",
-      "label": "NACH ABZÜGEN"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ben steht in seiner Kampfsportschule und begrüßt Mitglieder.",
-     "text": "Kampfsport-Trainer Ben verlangt achtzig Euro Monatsbeitrag pro Mitglied in seiner Kampfsportschule.",
-     "image": "Ben in a black martial arts uniform demonstrating a punch in a dojo",
-     "who": [
-      "trainer"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "achtzig Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "80 € / MONAT"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "ben",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "trainer",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Umsatzanzeige der Kampfsportschule mit 16.000 Euro Brutto.",
-     "text": "Bei zweihundert festen Schülern spült das monatlich sechzehntausend Euro brutto in seine Kasse.",
-     "image": "Ben pointing to a chart showing growing member numbers",
-     "who": [
-      "trainer"
-     ],
-     "place": "classroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "sechzehntausend"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "BRUTTO-EINNAHMEN",
-      "value": 16000,
-      "unit": "EURO"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "happy",
-     "graphic": {
-      "type": "number",
-      "kicker": "MONATSKASSE",
-      "value": "16.000 €",
-      "label": "BRUTTO-EINNAHMEN"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ben steht besorgt vor Rechnungen für Hallenmiete und Trainergehälter.",
-     "text": "Aber Hallenmiete, Versicherung und Trainer-Gehälter sind extrem teuer und fressen fast alles auf.",
-     "image": "Ben stressing over a huge pile of bills on a desk in the dojo",
-     "who": [
-      "trainer"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "teuer"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [
-      "box",
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "ben",
-       "action": "shocked",
-       "emotion": "worried",
-       "emote": "sweat",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "trainer",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zeigt Bens echten Gewinn von 5.000 Euro.",
-     "text": "Am Ende bleiben ihm etwa fünftausend Euro echter Gewinn im Monat übrig.",
-     "image": "Ben holding a stack of cash with a relieved expression",
-     "who": [
-      "trainer"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "fünftausend"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "GEWINN BEN",
-      "value": 5000,
-      "unit": "EURO"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "number",
-      "kicker": "ECHTER GEWINN",
-      "value": "5.000 €",
-      "label": "NETTO BEN"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Vergleichs-Balken der beiden Gewinne im Monatsvergleich.",
-     "text": "Im direkten Monatsgewinn führt der Influencer also knapp mit eintausend Euro Vorsprung.",
-     "image": "A visual comparison screen showing Leo's bar higher than Ben's bar",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "eintausend"
-     ],
-     "overlay": {
-      "type": "compare",
-      "left": "LEO",
-      "right": "BEN",
-      "value": "6000 €",
-      "sub": "6000 € VS 5000 €"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "compare",
-      "left": "LEO (6.000€)",
-      "right": "BEN (5.000€)",
-      "value": "6000",
-      "sub": "5000"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Leo kauft sich stolz eine teure Armbanduhr.",
-     "text": "Du denkst, Leo feiert seinen Erfolg. Falsch – er kauft sofort eine teure Uhr als Statussymbol.",
-     "image": "Leo showing off a shiny gold wristwatch to a camera",
-     "who": [
-      "influencer"
-     ],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Statussymbol"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "LUXUSUHR"
-     },
-     "time": "day",
-     "props": [
-      "armbanduhr"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "happy",
-       "emotion": "happy",
-       "emote": "heart",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "influencer",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Warnzeichen-Symbol für den Haken an Leos Job.",
-     "text": "Doch jetzt kommt der riesige Haken bei diesem vermeintlich leichten Job.",
-     "image": "Leo filming himself exhausted with a ring light in front of him",
-     "who": [
-      "influencer"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Haken"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "influencer",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Leo sitzt nachts völlig erschöpft am Laptop und schneidet Videos.",
-     "text": "Leo arbeitet siebzig Stunden pro Woche für Content, Beantworten von Nachrichten und Schneiden.",
-     "image": "Leo rubbing his tired eyes at a computer late at night",
-     "who": [
-      "influencer"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "siebzig Stunden"
-     ],
-     "overlay": {
-      "type": "timer",
-      "value": "70:00:00",
-      "kicker": "ARBEITSZEIT / WOCHE"
-     },
-     "time": "night",
-     "props": [
-      "computer",
-      "clock"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "sleep",
-       "emotion": "sad",
-       "emote": "sweat",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "influencer",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zeigt Leos Stundenlohn von 21 Euro.",
-     "text": "Sein echter Stundenlohn liegt umgerechnet bei nur knapp einundzwanzig Euro netto.",
-     "image": "Leo looking sad at a low hourly rate displayed in glowing numbers",
-     "who": [
-      "influencer"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "einundzwanzig"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "21 € / STUNDE"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "sad",
-     "graphic": {
-      "type": "number",
-      "kicker": "STUNDENLOHN LEO",
-      "value": "21 € / Std",
-      "label": "NETTO"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ben gibt entspannt Training in der Kampfsportschule.",
-     "text": "Trainer Ben steht dagegen nur zwanzig Stunden pro Woche selbst auf der Matte.",
-     "image": "Ben smiling relaxed with arms crossed in his empty dojo",
-     "who": [
-      "trainer"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zwanzig Stunden"
-     ],
-     "overlay": {
-      "type": "timer",
-      "value": "20:00:00",
-      "kicker": "ARBEITSZEIT / WOCHE"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "ben",
-       "action": "dance",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "trainer",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zeigt Bens Stundenlohn von 62 Euro.",
-     "text": "Sein Stundenlohn beträgt starke zweiundsechzig Euro für die reine Arbeitszeit im Studio.",
-     "image": "Ben holding a timer with a proud smirk",
-     "who": [
-      "trainer"
-     ],
-     "place": "classroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "zweiundsechzig"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "62 € / STUNDE"
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "happy",
-     "graphic": {
-      "type": "number",
-      "kicker": "STUNDENLOHN BEN",
-      "value": "62 € / Std",
-      "label": "REINE ARBEITSZEIT"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Leo bricht entkräftet auf dem Fußboden zusammen.",
-     "text": "Der Influencer macht zwar mehr Gesamtsumme, schuftet sich dafür aber völlig kaputt.",
-     "image": "Leo collapsed on a gym mat looking completely burnt out",
-     "who": [
-      "influencer"
-     ],
-     "place": "office",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "kaputt"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "fall",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "influencer",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ben entspannt in der Sonne und genießt sein freies Leben.",
-     "text": "Ben hat die deutlich bessere Lebensqualität und einen viel stabileren Kundenstamm aufgebaut.",
-     "image": "Ben high-fiving a student happily in the dojo",
-     "who": [
-      "trainer"
-     ],
-     "place": "park",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Lebensqualität"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEWINNER",
-      "color": "green"
-     },
-     "time": "day",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "ben",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "trainer",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Leo und Ben schauen den Zuschauer an.",
-     "text": "Am Ende entscheidet immer dein persönlicher Einsatz darüber, wer mehr verdient.",
-     "image": "Leo and Ben posing together facing the camera",
-     "who": [
-      "influencer",
-      "trainer"
-     ],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Einsatz"
-     ],
-     "overlay": null,
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "leo",
-       "action": "idle",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "left",
-       "speaks": false
-      },
-      {
-       "id": "ben",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "boxsack"
-  ],
-  "title": "Gym-Influencer gegen Kampfsport-Trainer: Wer verdient mehr?",
-  "created": 1798219745.8294454
- },
  "2026-12-26 13:00": {
   "category": "whatif",
   "topic": "Was wäre, wenn der Mond plötzlich doppelt so nah an der Erde stehen würde?",
@@ -2979,5 +2129,682 @@
   ],
   "title": "Vier peinliche Fitnessstudio-Pannen und mein Laufband",
   "created": 1798305942.1850722
+ },
+ "2026-12-27 13:00": {
+  "category": "motivation",
+  "topic": "Du bist nicht gestresst – du überdenkst einfach alles.",
+  "trend": null,
+  "script": {
+   "title": "Du bist nicht gestresst – du überdenkst einfach alles",
+   "description": "Du bist nicht faul oder gestresst – du denkst einfach nur nach.\nErfahre, wie dein Gehirn dich jeden Tag austrickst und wie du aus der Endlosschleife kommst.\nLohnt sich das Nachdenken oder machst du dich nur selbst verrückt?",
+   "hashtags": [
+    "#shorts",
+    "#fyp",
+    "#viral",
+    "#gedanken",
+    "#mindset",
+    "#psychologie",
+    "#überdenken",
+    "#fokus"
+   ],
+   "tags": [
+    "überdenken",
+    "gedankenkarussell",
+    "stress",
+    "mental health",
+    "produktivität",
+    "fokus",
+    "gehirn",
+    "motivation",
+    "selbstreflexion"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "scared",
+    "props": [
+     "clock"
+    ],
+    "weather": "",
+    "image": "Close-up of a young person in bed at night, staring wide-eyed at a glowing smartphone, messy room, dark moody lighting with blue phone light, empty space in upper third",
+    "text": "ÜBERDENKST DU NOCH"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "long",
+     "glasses": false,
+     "skin": "hell",
+     "gender": "w",
+     "hair_color": "braun"
+    },
+    "gehirn": {
+     "kind": "brain"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Du bist nicht gestresst, du überdenkst alles.",
+     "image": "Close-up of du sitting on the edge of the bed in a dark bedroom, holding head in hands, looking overwhelmed",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "gestresst",
+      "überdenkst"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Du sitzt im Schlafzimmer und schaust gestresst auf die Uhr.",
+     "time": "night",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Dark cozy bedroom with a bed, nightstand, and a lamp casting warm light"
+    },
+    {
+     "text": "Und die letzte Angewohnheit zerstört garantiert deinen ganzen Tag.",
+     "image": "du walking anxiously in a small room, pacing back and forth with a worried facial expression",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "riesigen",
+      "Drama"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Ein Kalenderblatt wird im Zimmer eingeblendet und fällt zu Boden.",
+     "time": "day",
+     "props": [
+      "kalender"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
+    },
+    {
+     "text": "Du planst den Tag bis ins kleinste Detail durch.",
+     "image": "du sitting at a desk, writing rapidly on a notepad with intense focus",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "kleinste",
+      "Detail"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "note",
+      "title": "PLAN",
+      "text": "alles durchdenken"
+     },
+     "see": "Du stehst im Büro und planst mit Notizen an der Wand.",
+     "time": "day",
+     "props": [
+      "post-it"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
+    },
+    {
+     "text": "Und dann passiert etwas Unerwartetes und alles bricht zusammen.",
+     "image": "du dropping a pen in shock, eyes wide open, papers flying off the desk",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Unerwartetes",
+      "bricht"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Ein Stapel Akten bricht im Büro zusammen.",
+     "time": "day",
+     "props": [
+      "aktenstapel"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
+    },
+    {
+     "text": "Aber warum baut dein Gehirn eigentlich ständig Probleme auf, die gar nicht existieren?",
+     "image": "Brain character standing next to du, pointing proudly at a floating cloud of question marks",
+     "who": [
+      "gehirn",
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "pop",
+     "highlight": [
+      "Probleme",
+      "erfinden"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "card",
+      "text": "ALARM IM KOPF"
+     },
+     "see": "Eine Karte schwebt im Raum und zeigt ein großes Fragezeichen.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
+    },
+    {
+     "text": "Du liegst nachts im Bett und analysierst ein Gespräch von vor drei Jahren.",
+     "image": "du lying flat in bed at night with open eyes staring at the ceiling, thinking hard",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "nachts",
+      "analysierst"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "tag",
+      "text": "3 UHR NACHTS"
+     },
+     "see": "Du liegst nachts im Bett und starrt an die Decke.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "sad",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "Dark cozy bedroom with a bed, nightstand, and a lamp casting warm light"
+    },
+    {
+     "text": "Warum habe ich damals bloß diesen Satz gesagt?",
+     "image": "du grabbing hair in frustration while lying in bed, looking totally stressed out",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "damals",
+      "Satz"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Du greifst dir im Dunkeln an den Kopf und denkst nach.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Dark cozy bedroom with a bed, nightstand, and a lamp casting warm light"
+    },
+    {
+     "text": "Niemand außer dir erinnert sich daran.",
+     "image": "Brain character shaking its head sideways, telling du that nobody cares",
+     "who": [
+      "gehirn"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Niemand",
+      "erinnert"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Ein leerer Raum zeigt, dass niemand zusieht.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Doch dein Kopf malt sofort das Schreckensszenario an die Wand.",
+     "image": "du looking terrified as a giant red warning sign appears in the air",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "worst-case",
+      "Wand"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "stamp",
+      "text": "PANIK",
+      "color": "red"
+     },
+     "see": "Ein dunkles Schreckensszenario malt sich an die Wand.",
+     "time": "day",
+     "weather": "storm",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Das kostet dich jeden Tag wertvolle Energie.",
+     "image": "du slumping over the desk, looking completely exhausted and drained of power",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "kostet",
+      "Energie"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "bar",
+      "label": "ENERGIE",
+      "value": 12
+     },
+     "see": "Ein Balken sinkt auf dem Display ab, um Energie zu zeigen.",
+     "time": "day",
+     "props": [
+      "monitor"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
+    },
+    {
+     "text": "Du wartest auf den perfekten Moment, der niemals kommt.",
+     "image": "du standing at a street corner, waiting while people rush past quickly",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "perfekten",
+      "Moment"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Du stehst auf der Straße und wartet ungeduldig.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "A busy city street with tall buildings and passing cars under a cloudy sky"
+    },
+    {
+     "text": "Genug ist genug.",
+     "image": "du turning around sharply with a determined facial expression on the street",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "Genug",
+      "genug"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "stamp",
+      "text": "STOP",
+      "color": "orange"
+     },
+     "see": "Ein Stempel schlägt kräftig auf das Bild.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
+    },
+    {
+     "text": "Mach den Kopf aus und fang einfach an.",
+     "image": "du taking a deep breath and stepping forward with confidence",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Kopf",
+      "aus"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Du machst eine entschlossene Handbewegung und gehst los.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "A busy city street with tall buildings and passing cars under a cloudy sky"
+    },
+    {
+     "text": "Der erste Schritt zählt mehr als tausend Gedanken.",
+     "image": "du walking briskly down the street, looking straight ahead with a smile",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "erste",
+      "Schritt"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "card",
+      "text": "EINFACH MACHEN"
+     },
+     "see": "Eine Karte zeigt einen klaren Startpunkt.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
+    },
+    {
+     "text": "Nimm dir nur eine einzige Aufgabe vor.",
+     "image": "du sitting at the desk again, pointing at a single small notebook",
+     "who": [
+      "du"
+     ],
+     "place": "desk",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "eine",
+      "Aufgabe"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Du nimmst dir gezielt eine einzige Aufgabe vor.",
+     "time": "day",
+     "props": [
+      "box"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Nicht morgen, nicht nächste Woche, sondern genau jetzt.",
+     "image": "du typing on the laptop keyboard with high energy and total focus",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "fast",
+     "sfx": "tick",
+     "highlight": [
+      "nicht",
+      "jetzt"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "tag",
+      "text": "JETZT STARTEN"
+     },
+     "see": "Ein Kalender zeigt den heutigen Tag.",
+     "time": "day",
+     "props": [
+      "kalender"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
+    },
+    {
+     "text": "Du musst nicht perfekt sein, um zu starten.",
+     "image": "du smiling while working, looking relaxed and free of heavy stress",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "perfekt",
+      "starten"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": null,
+     "see": "Du lächelst und machst einfach den ersten Schritt.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "A busy city street with tall buildings and passing cars under a cloudy sky"
+    },
+    {
+     "text": "Handeln schlägt das Grübeln jedes einzelne Mal.",
+     "image": "du closing the notebook with a satisfying motion, looking proud and accomplished",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "boom",
+     "highlight": [
+      "Handeln",
+      "Grübeln"
+     ],
+     "hud": "",
+     "status": "",
+     "overlay": {
+      "type": "stamp",
+      "text": "GEWINNER",
+      "color": "green"
+     },
+     "see": "Ein Stempel schlägt mit voller Kraft ein.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Du bist nicht gestresst – du überdenkst einfach alles",
+  "created": 1798316480.3286064
  }
 }

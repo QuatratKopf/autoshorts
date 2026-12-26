@@ -15972,5 +15972,52 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723664838072831265?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 383,
+  "category": "comedy",
+  "topic": "Vier peinliche Pannen, die jedem im Fitnessstudio passieren – und warum mein eigenes Laufband mich am Ende öffentlich gedemütigt hat",
+  "status": "published",
+  "created": 1798315928.7228887,
+  "title": "Vier peinliche Fitnessstudio-Pannen und mein Laufband",
+  "description": "Was passiert wirklich, wenn man im Fitnessstudio komplett versagt?\nErlebe vier Pannen und die Rache der Maschinen.\nWirst du jemals wieder freiwillig Sport machen?",
+  "hashtags": [
+   "#shorts",
+   "#fitness",
+   "#fail",
+   "#gym",
+   "#comedy",
+   "#relatable",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "fitnessstudio",
+   "peinliche pannen",
+   "laufband",
+   "Sport Fail",
+   "Gym Comedy",
+   "alltag",
+   "eskalation"
+  ],
+  "thumb_text": "LAUFBAND RÄCHT SICH",
+  "missing": null,
+  "cover_ms": 67690,
+  "yt_duration": 54.4,
+  "duration": 67.6,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b30213c0f0c55659f04870e",
+  "yt_status": "Zernio: published",
+  "yt_id": "Tyr1jQlW7B0",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b30213c0f0c55659f04870e",
+  "error": null
  }
 ]

@@ -1,0 +1,480 @@
+{
+ "title": "Vier peinliche Fitnessstudio-Pannen und mein Laufband",
+ "scenes": [
+  {
+   "text": "Vier peinliche Fitnessstudio-Pannen, die absolut jeder schon erlebt hat.",
+   "see": "Vier peinliche Fitnessstudio-Pannen im Fitnessstudio",
+   "place": "station",
+   "time": "day",
+   "props": [
+    {
+     "type": "hantel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Nummer eins ist der Klassiker mit dem verklemmten Gewichtsblock.",
+   "see": "Ein verklemmter Gewichtsblock im Fitnessstudio",
+   "place": "station",
+   "time": "day",
+   "props": [
+    {
+     "type": "hantel"
+    },
+    {
+     "type": "scale"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "angry",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du ziehst mit absolut jeder Kraft und reißt fast den ganzen Turm um.",
+   "see": "Du ziehst mit ganzer Kraft am Turm",
+   "place": "station",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "FAST TOT"
+   }
+  },
+  {
+   "text": "Alle schauen dich an als hättest du gerade ein Verbrechen begangen.",
+   "see": "Alle schauen dich im Fitnessstudio an",
+   "place": "station",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "watch"
+  },
+  {
+   "text": "Nummer zwei erwischt dich beim Trinken aus der viel zu großen Wasserflasche.",
+   "see": "Du trinkst aus einer viel zu großen Wasserflasche",
+   "place": "station",
+   "time": "day",
+   "props": [
+    {
+     "type": "glass"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "drink",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "flasche",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Ein ganzer Liter landet direkt auf deinem eigenen nagelneuen Hoodie.",
+   "see": "Ein ganzer Liter landet direkt auf dem nagelneuen Hoodie",
+   "place": "station",
+   "time": "day",
+   "props": [
+    {
+     "type": "flasche"
+    },
+    {
+     "type": "jacke"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "sad",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "sad"
+  },
+  {
+   "text": "Nummer drei passiert auf dem Fahrradtrainer im hellen Scheinwerferlicht.",
+   "see": "Auf dem Fahrradtrainer im hellen Scheinwerferlicht",
+   "place": "station",
+   "time": "night",
+   "props": [
+    {
+     "type": "bike"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Dein linker Fuß verheddert sich so unglücklich in den Pedalen.",
+   "see": "Dein linker Fuß verheddert sich in den Pedalen",
+   "place": "station",
+   "time": "night",
+   "props": [
+    {
+     "type": "bike"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "cheer",
+   "overlay": {
+    "type": "card",
+    "text": "FUSS WEG"
+   }
+  },
+  {
+   "text": "Du machst eine halbe Rolle rückwärts und landest im Geräteständer.",
+   "see": "Du machst eine halbe Rolle rückwärts und landest im Geräteständer",
+   "place": "station",
+   "time": "night",
+   "props": [
+    {
+     "type": "shelf"
+    },
+    {
+     "type": "lib_geraetestaender"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "fall",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer vier ist die absolute Krönung auf dem alten Laufband.",
+   "see": "Nummer vier ist die absolute Krönung auf dem alten Laufband",
+   "place": "station",
+   "time": "day",
+   "props": [
+    {
+     "type": "konsole"
+    },
+    {
+     "type": "lib_laufband"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Ich drücke auf Start und das Ding beschleunigt sofort auf Maximum.",
+   "see": "Ich drücke auf Start und das Laufband beschleunigt sofort",
+   "place": "station",
+   "time": "day",
+   "props": [
+    {
+     "type": "konsole"
+    },
+    {
+     "type": "speedometer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Es piept laut und wirft mich im Eiltempo einfach ab.",
+   "see": "Es piept laut und wirft mich im Eiltempo einfach ab",
+   "place": "station",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "fall",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Ich fliege durch den Raum, doch wo lande ich wohl?",
+   "see": "Ich fliege durch den Raum, doch wo lande ich wohl",
+   "place": "station",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_laufband"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Überall fliegen weiße Körner und ich sehe aus wie ein Schneemann.",
+   "see": "Überall fliegen weiße Körner und ich sehe aus wie ein Schneemann",
+   "place": "snow",
+   "time": "day",
+   "props": [
+    {
+     "type": "popcorn"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "think",
+     "pos": "center",
+     "hold": "popcorn",
+     "emotion": ""
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Das Laufband fängt plötzlich an zu grinsen und blinkt rot auf.",
+   "see": "Das Laufband fängt plötzlich an zu grinsen und blinkt rot auf",
+   "place": "station",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_laufband"
+    }
+   ],
+   "shot": "insert",
+   "mood": "tense"
+  },
+  {
+   "text": "Aus den Lautsprechern dröhnt eine Roboterstimme mit einer harten Warnung.",
+   "see": "Aus den Lautsprechern dröhnt eine Roboterstimme",
+   "place": "station",
+   "time": "day",
+   "props": [
+    {
+     "type": "mikrofon"
+    },
+    {
+     "type": "lib_bassbox"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried"
+  },
+  {
+   "text": "Das Gerät meinte nur das war erst das sehr milde Aufwärmtraining.",
+   "see": "Das Gerät meinte nur das war erst das milde Aufwärmtraining",
+   "place": "station",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_laufband"
+    }
+   ],
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Jetzt stehe ich hier und muss freiwillig noch eine Runde rennen.",
+   "see": "Jetzt stehe ich hier und muss freiwillig noch eine Runde rennen",
+   "place": "station",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Im Fitnessstudio blamiert sich einfach jeder ab und zu gewaltig.",
+   "see": "Im Fitnessstudio blamiert sich einfach jeder ab und zu gewaltig",
+   "place": "station",
+   "time": "day",
+   "props": [
+    {
+     "type": "hantel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "laugh",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "crowd": "cheer"
+  }
+ ]
+}
