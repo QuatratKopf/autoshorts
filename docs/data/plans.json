@@ -1,620 +1,4 @@
 {
- "2026-12-25 13:00": {
-  "category": "tiere",
-  "topic": "Das Axolotl: Das Tier, das sein eigenes Gehirn und Herz nachwachsen lassen kann – und warum Forscher darin den Schlüssel zur ewigen Heilung beim Menschen suchen",
-  "trend": null,
-  "script": {
-   "title": "Das Axolotl: Das Tier, das sich selbst heilt",
-   "description": "Wie macht das Axolotl das?\nDieses kleine Tier kann sein eigenes Gehirn nachwachsen lassen.\nWärst du lieber ein Axolotl oder ein Superheld?",
-   "hashtags": [
-    "#shorts",
-    "#axolotl",
-    "#tiere",
-    "#wissenschaft",
-    "#biologie",
-    "#fakten",
-    "#tierwelt",
-    "#fyp"
-   ],
-   "tags": [
-    "axolotl",
-    "tierfakten",
-    "biologie",
-    "gehirn",
-    "regeneration",
-    "forscher",
-    "wunder",
-    "tiere",
-    "wissenschaft"
-   ],
-   "thumbnail": {
-    "place": "underwater",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "herz"
-    ],
-    "weather": "",
-    "image": "Close-up of a cute pink axolotl underwater with glowing gills, wide eyes, curious expression, simple style, empty space in the upper third for text",
-    "text": "ES HEILT SICH SELBST"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "axolotl": {
-     "kind": "axolotl"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Das Axolotl regeneriert sogar sein eigenes Gehirn.",
-     "image": "Cute pink axolotl swimming underwater in a bright laboratory tank",
-     "who": [
-      "axolotl"
-     ],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "halbes Gehirn"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "100 PROZENT NEU"
-     },
-     "see": "Ein Axolotl unter Wasser regeneriert sein Gehirn.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Keine Narben bleiben zurück, alles funktioniert danach wieder exakt wie vorher.",
-     "image": "Axolotl floating calmly with glowing gills in clear water",
-     "who": [
-      "axolotl"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Keine Narben"
-     ],
-     "overlay": null,
-     "see": "Das Gewebe schließt sich ohne Narben.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Menschen bekommen nach einer Verletzung nur Narbengewebe, aber das Axolotl lacht darüber.",
-     "image": "Axolotl looking at a tiny human medical chart floating in the water",
-     "who": [
-      "axolotl"
-     ],
-     "place": "hospital",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Narbengewebe"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "VERGLEICH"
-     },
-     "see": "Ein Mensch schaut traurig auf eine Narbe.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "axolotl",
-       "action": "sad",
-       "emotion": "sad",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Verliert es ein Bein, sprießt in wenigen Wochen ein kompletter Ersatz nach.",
-     "image": "Axolotl looking at its newly growing leg underwater",
-     "who": [
-      "axolotl"
-     ],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "kompletter Ersatz"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "WOCHEN",
-      "value": 4,
-      "unit": "WOCHEN"
-     },
-     "see": "Ein Axolotl bekommt ein neues Bein.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Selbst Teile seines Herzens kann das kleine amphibische Wesen komplett erneuern.",
-     "image": "Axolotl with a glowing heart symbol floating above its chest",
-     "who": [
-      "axolotl"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Teile seines Herzens"
-     ],
-     "overlay": null,
-     "see": "Ein leuchtendes Herz wächst im Wasser nach.",
-     "time": "day",
-     "props": [
-      "herz"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Forscher weltweit rätseln, wie diese unglaubliche biologische Meisterleistung überhaupt möglich ist.",
-     "image": "Scientist in a modern laboratory looking at a tank with an axolotl through a magnifying glass",
-     "who": [
-      "axolotl"
-     ],
-     "place": "lab",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Forscher weltweit"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "FORSCHUNG"
-     },
-     "see": "Forscher im Labor rätseln über das Geheimnis.",
-     "time": "day",
-     "props": [
-      "mikroskop"
-     ],
-     "actors": [
-      {
-       "id": "axolotl",
-       "action": "think",
-       "emotion": "worried",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Zellen im Körper des Tieres vergessen einfach ihre feste Rolle.",
-     "image": "Close-up of cellular structures glowing inside the water tank",
-     "who": [
-      "axolotl"
-     ],
-     "place": "underwater",
-     "camera": "shake",
-     "sfx": "ding",
-     "highlight": [
-      "Zellen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ZELLEN RESET"
-     },
-     "see": "Zellen schwimmen im Körper frei herum.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie wandern zur Wunde zurück und verwandeln sich in genau das Gewebe, das fehlt.",
-     "image": "Axolotl touching a glowing beam of light with its tiny paw",
-     "who": [
-      "axolotl"
-     ],
-     "place": "underwater",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "genau das Gewebe"
-     ],
-     "overlay": null,
-     "see": "Zellen wandern zur Wunde und bauen das Gewebe neu auf.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, Narben schützen uns – Falsch, beim Menschen schaltet der Körper nur auf Notfall-Reparatur.",
-     "image": "Medical cross symbol flashing red on a dark background",
-     "who": [
-      "axolotl"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Notfall-Reparatur"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "MENSCH"
-     },
-     "see": "Ein Mensch denkt nach und schüttelt den Kopf.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "axolotl",
-       "action": "think",
-       "emotion": "worried",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das schützt uns vor Infektionen, hinterlässt aber eben dauerhafte Narben auf der Haut.",
-     "image": "Human skin diagram showing a scar tissue layer",
-     "who": [
-      "axolotl"
-     ],
-     "place": "hospital",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "dauerhafte Narben"
-     ],
-     "overlay": null,
-     "see": "Die Haut zeigt eine Notfall-Reparatur als Narbe.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "axolotl",
-       "action": "look_around",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das Axolotl hingegen stoppt diesen Schutzmechanismus, aber wie nutzen Forscher diesen Trick für uns?",
-     "image": "Axolotl smiling happily underwater with sparkling water bubbles",
-     "who": [
-      "axolotl"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "völlig neu auf"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NEUAUFBAU"
-     },
-     "see": "Ein Axolotl schwimmt ruhig im klaren Wasser.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mediziner studieren genau diesen Trick, um eines Tages menschliche Organe heilen zu können.",
-     "image": "Scientist writing notes on a clipboard next to an aquarium",
-     "who": [
-      "axolotl"
-     ],
-     "place": "lab",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "menschliche Organe"
-     ],
-     "overlay": null,
-     "see": "Mediziner betrachten Daten am Bildschirm im Labor.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "axolotl",
-       "action": "point",
-       "emotion": "happy",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Stell dir vor, kaputte Herzen oder Nerven könnten sich eines Tages einfach selbst regenerieren.",
-     "image": "Glowing human heart symbol floating in a futuristic clean laboratory",
-     "who": [
-      "axolotl"
-     ],
-     "place": "lab",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "selbst regenerieren"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ZUKUNFT"
-     },
-     "see": "Ein leuchtendes Herz schlägt im Labor.",
-     "time": "day",
-     "props": [
-      "herz"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Noch ist das Zukunftsmusik, aber die genetische Bauanleitung schwimmt bereits im Labor.",
-     "image": "Axolotl looking directly at the camera with big friendly eyes",
-     "who": [
-      "axolotl"
-     ],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Bauernleitung"
-     ],
-     "overlay": null,
-     "see": "Genetische Pläne leuchten auf Bildschirmen.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dieses kleine Wesen aus Mexiko besitzt damit den vielleicht wertvollsten Code der Welt.",
-     "image": "World map glowing softly behind an underwater tank",
-     "who": [
-      "axolotl"
-     ],
-     "place": "underwater",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "wertvollsten Code"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "MEXIKO"
-     },
-     "see": "Ein Axolotl ruht in einer hellen Unterwasserhöhle.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Während wir ältere Zellen mühsam pflegen, drückt das Tier einfach auf Neustart.",
-     "image": "Axolotl playfully blowing a tiny air bubble underwater",
-     "who": [
-      "axolotl"
-     ],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "auf Neustart"
-     ],
-     "overlay": null,
-     "see": "Zellen teilen sich rasant im hellen Licht.",
-     "time": "day",
-     "props": [
-      "mikroskop"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Natur hat das Geheimnis der ewigen Erneuerung längst perfekt gelöst.",
-     "image": "Green glowing DNA strand swirling gently around the water tank",
-     "who": [
-      "axolotl"
-     ],
-     "place": "lake",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "ewigen Erneuerung"
-     ],
-     "overlay": null,
-     "see": "Die Natur zeigt grüne Wälder und reines Wasser.",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "forest",
-       "lake"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wir müssen nur noch lernen, wie die kleine Amphibie diesen Schalter bedient.",
-     "image": "Scientist flipping a glowing digital switch on a lab console",
-     "who": [
-      "axolotl"
-     ],
-     "place": "lab",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "diesen Schalter"
-     ],
-     "overlay": null,
-     "see": "Ein Mensch staunt mit ausgebreiteten Armen.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "axolotl",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dieses kleine Wassertier verliert sein halbes Gehirn und wächst es einfach wieder nach.",
-     "image": "Axolotl swimming happily in a loop back to the start",
-     "who": [
-      "axolotl"
-     ],
-     "place": "underwater",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "halbes Gehirn"
-     ],
-     "overlay": null,
-     "see": "Ein Axolotl wächst im Wasser zu neuer Größe heran.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "bein"
-  ],
-  "title": "Das Axolotl: Das Tier, das sich selbst heilt",
-  "created": 1798143453.4974656
- },
  "2026-12-25 18:00": {
   "category": "fakten",
   "topic": "5 versteckte Mechaniken in Open-World-Spielen, die fast niemand bemerkt",
@@ -2917,5 +2301,710 @@
   "needs": [],
   "title": "Was wäre, wenn der Mond plötzlich doppelt so nah wäre?",
   "created": 1798229569.2724009
+ },
+ "2026-12-26 18:00": {
+  "category": "grusel",
+  "topic": "Unheimliche Begegnungen in virtuellen Welten – Der mythologische 'Null-Spieler', der plötzlich in privaten Voice-Chats auftaucht",
+  "trend": null,
+  "script": {
+   "title": "Der Null-Spieler: Die düsterste Legende virtueller Voice-Chats",
+   "description": "Bist du nachts noch in privaten Voice-Chats unterwegs?\nErlebe die gruselige Legende vom mysteriösen Null-Spieler.\nWürdest du im Discord bleiben oder sofort ausloggen?",
+   "hashtags": [
+    "#shorts",
+    "#gaming",
+    "#creepypasta",
+    "#discord",
+    "#grusel",
+    "#virtuellewelten",
+    "#urbanlegend",
+    "#zocken"
+   ],
+   "tags": [
+    "null spieler",
+    "discord grusel",
+    "voice chat legende",
+    "gaming creeps",
+    "unheimliche begegnung",
+    "pc spiele mythen",
+    "anomalie",
+    "gruselgeschichte deutsch"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a terrified gamer boy in dark bedroom with green light from computer screen, headset with glowing microphone on, a shadowy silhouette floating behind him in the background",
+    "text": "ER IST IM TALK"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grau",
+     "hat": "headphones",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "gender": "m",
+     "skin": "hell"
+    },
+    "kumpel": {
+     "shirt": "rot",
+     "hat": "",
+     "hair": "short",
+     "hair_color": "blond",
+     "gender": "m",
+     "skin": "weiß"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein Gamer sitzt nachts am leuchtenden PC-Bildschirm mit Headset.",
+     "text": "Diese düstere Legende über den Null-Spieler hält Zocker nachts wach.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "shot": "wide",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Null-Spieler"
+     ],
+     "status": "VOICE: AKTIV",
+     "overlay": {
+      "type": "tag",
+      "text": "URBAN LEGEND"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "image": "Diese düstere Legende über den Null-Spieler hält Zocker nachts wach.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": ""
+    },
+    {
+     "see": "Das Handy zeigt eine Benachrichtigung über einen beitretenden User.",
+     "text": "Und plötzlich taucht er ohne Einladung in absolut geschützten Voice-Chats auf.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "phone"
+     ],
+     "shot": "graphic",
+     "graphic": {
+      "type": "phone",
+      "mode": "lock",
+      "value": "02:14",
+      "kicker": "DISCORD",
+      "text": "Benutzer 'User_0' ist dem Kanal beigetreten."
+     },
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "ohne Einladung"
+     ],
+     "overlay": null,
+     "actors": [],
+     "image": "Und plötzlich taucht er ohne Einladung in absolut geschützten Voice-Chats auf.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du zockst entspannt nachts im dunklen Zimmer mit Kumpel im Stream.",
+     "text": "Stell dir vor: Es ist zwei Uhr nachts und du zockst mit einem Freund.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "computer",
+      "konsole"
+     ],
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zwei Uhr"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "2:00 UHR NACHTS"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "image": "Stell dir vor: Es ist zwei Uhr nachts und du zockst mit einem Freund.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik eines Discord-Kanals mit Schloss-Symbol.",
+     "text": "Euer privater Kanal ist mit einem Passwort geschützt und absolut niemand sonst hat Zugang.",
+     "who": [],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "shot": "graphic",
+     "graphic": {
+      "type": "badge",
+      "kicker": "VOICE-CHANNEL",
+      "text": "PRIVAT & GESPERRT"
+     },
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Passwort geschützt"
+     ],
+     "overlay": null,
+     "actors": [],
+     "image": "Euer privater Kanal ist mit einem Passwort geschützt und absolut niemand sonst hat Zugang.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Plötzlich ertönt der Beitritts-Sound, der Gamer schaut irritiert auf den Bildschirm.",
+     "text": "Plopp! Der Beitritts-Sound ertönt kurz und ein dritter User erscheint in eurer Liste.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "shot": "wide",
+     "camera": "shake",
+     "sfx": "pop",
+     "highlight": [
+      "dritter User"
+     ],
+     "status": "USER: 3/2",
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "image": "Plopp! Der Beitritts-Sound ertönt kurz und ein dritter User erscheint in eurer Liste.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": ""
+    },
+    {
+     "see": "Nahaufnahme vom Bildschirm: Kein Profilbild, nur schwarzer Kreis und Name Null.",
+     "text": "Kein Avatar, kein Name, nur ein pechschwarzes Feld und ein Stummschalt-Symbol.",
+     "who": [],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "display"
+     ],
+     "shot": "insert",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "pechschwarzes Feld"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "KEINE USER-ID"
+     },
+     "actors": [],
+     "image": "Kein Avatar, kein Name, nur ein pechschwarzes Feld und ein Stummschalt-Symbol.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Kumpel zuckt verwirrt die Achseln am Mikrowelle/Headset.",
+     "text": "Du fragst deinen Kumpel, aber auch er hat diesen komischen Gast nicht eingeladen.",
+     "who": [
+      "kumpel"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "nicht eingeladen"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "kumpel",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "image": "Du fragst deinen Kumpel, aber auch er hat diesen komischen Gast nicht eingeladen.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik einer Audio-Welle, die ganz flach bleibt.",
+     "text": "Er sagt kein einziges Wort und die Audioanzeige schlägt minutenlang überhaupt nicht aus.",
+     "who": [],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "shot": "graphic",
+     "graphic": {
+      "type": "pulse",
+      "value": "0 dB",
+      "label": "INAKTIV"
+     },
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "kein einziges Wort"
+     ],
+     "overlay": null,
+     "actors": [],
+     "image": "Er sagt kein einziges Wort und die Audioanzeige schlägt minutenlang überhaupt nicht aus.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer drückt genervt auf die Maus, um den User zu kicken.",
+     "text": "Also klickst du auf Kicken – aber warum reagiert der Server plötzlich nicht mehr auf dich?",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "shot": "close",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "reagiert einfach nicht"
+     ],
+     "status": "KICK: FEHLER",
+     "overlay": {
+      "type": "stamp",
+      "text": "FEHLER",
+      "color": "red"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "image": "Also klickst du auf Kicken – aber warum reagiert der Server plötzlich nicht mehr auf dich?",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": ""
+    },
+    {
+     "see": "Das Headset leuchtet grün auf, ein Rauschen ertönt.",
+     "text": "Erwartest du einen gewöhnlichen Bot-Fehler? Falsch, denn plötzlich beginnt es leise zu knistern.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "leise zu knistern"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "image": "Erwartest du einen gewöhnlichen Bot-Fehler? Falsch, denn plötzlich beginnt es leise zu knistern.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik eines Audiologs mit ausschlagenden Frequenzen.",
+     "text": "Es klingt wie Atemzüge, die mit kurzer Verzögerung exakt deine eigenen Atemzüge doppeln.",
+     "who": [],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "shot": "wide",
+     "graphic": {
+      "type": "compare",
+      "left": "DEIN ATEM",
+      "right": "SIGNAL X",
+      "value": "20 ms",
+      "sub": "SYNCHRON"
+     },
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "exakt deine Atemzüge"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "image": "Es klingt wie Atemzüge, die mit kurzer Verzögerung exakt deine eigenen Atemzüge doppeln.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer nimmt schockiert das Headset ab und lauscht im Raum.",
+     "text": "Du hältst die Luft an und das Geräusch stoppt – doch was taucht im Textkanal auf?",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "shot": "close",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "stoppt augenblicklich"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "0,0 SEKUNDEN"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "image": "Du hältst die Luft an und das Geräusch stoppt – doch was taucht im Textkanal auf?",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Serverracks blinken in einer unheimlichen Halle.",
+     "text": "Aber wie kann ein fremder Account deine Mikrofonsignale ohne Freigabe im Netzwerk abfangen?",
+     "who": [],
+     "place": "serverroom",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "shot": "graphic",
+     "camera": "pan_left",
+     "sfx": "whoosh",
+     "highlight": [
+      "Netzwerk abfangen"
+     ],
+     "overlay": null,
+     "actors": [],
+     "image": "Aber wie kann ein fremder Account deine Mikrofonsignale ohne Freigabe im Netzwerk abfangen?",
+     "who_desc": "",
+     "place_desc": "dark server room, glowing green server racks, cables on floor",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Sperrbildschirm mit unheimlichen Textzeilen tippt sich ein.",
+     "text": "Plötzlich ploppt eine Chatnachricht im Textkanal auf, geschrieben in gebrochenem Code.",
+     "who": [],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "shot": "graphic",
+     "graphic": {
+      "type": "message",
+      "kicker": "USER_0",
+      "lines": [
+       "SYSTEM_NULL",
+       "ICH HÖRE DICH",
+       "!DURCH DEINE BOXEN"
+      ]
+     },
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "gebrochenem Code"
+     ],
+     "overlay": null,
+     "actors": [],
+     "image": "Plötzlich ploppt eine Chatnachricht im Textkanal auf, geschrieben in gebrochenem Code.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer starrt mit weit aufgerissenen Augen auf den Bildschirm.",
+     "text": "Dort steht wörtlich: Ich sitze nicht in deiner Party, sondern hinter deinem Monitor.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "shot": "wide",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "hinter deinem Monitor"
+     ],
+     "status": "PANIK: 100%",
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "image": "Dort steht wörtlich: Ich sitze nicht in deiner Party, sondern hinter deinem Monitor.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": ""
+    },
+    {
+     "see": "Der Raum wird dunkel, ein Sch Schatten zeichnet sich an der Wand ab.",
+     "text": "Panisch ziehst du sofort den Stromstecker deines Computers aus der Wandsteckdose.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "shot": "wide",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Stromstecker"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "OFFLINE",
+      "color": "red"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "image": "Panisch ziehst du sofort den Stromstecker deines Computers aus der Wandsteckdose.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Monitor geht aus, aber ein Flüstern kommt aus den PC-Lautsprechern.",
+     "text": "Der Bildschirm wird schwarz. Doch aus den abgeschalteten Boxen ertönt ein leises Flüstern.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "shot": "close",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "leises Flüstern"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "image": "Der Bildschirm wird schwarz. Doch aus den abgeschalteten Boxen ertönt ein leises Flüstern.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Sprechblase taucht über dem ausgeschalteten Lautsprecher auf.",
+     "text": "Die dunkle Stimme murmelte nur ganz ruhig: Mach das Licht bloß nicht aus.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "shot": "close",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Licht nicht aus"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "image": "Die dunkle Stimme murmelte nur ganz ruhig: Mach das Licht bloß nicht aus.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer sitzt erstarrt im Zimmer, blickt zitternd nach vorne.",
+     "text": "Und genau deshalb lässt dich diese gruselige Legende über den Null-Spieler nachts nicht schlafen.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "time": "night",
+     "weather": "",
+     "props": [
+      "computer"
+     ],
+     "shot": "wide",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Null-Spieler"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "image": "Und genau deshalb lässt dich diese gruselige Legende über den Null-Spieler nachts nicht schlafen.",
+     "who_desc": "",
+     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "2:14 UHR · PRIVATE VOICE-PAR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "monitor"
+  ],
+  "title": "Der Null-Spieler: Die düsterste Legende virtueller Voice-Chats",
+  "created": 1798287876.0362773
  }
 }

@@ -15870,5 +15870,54 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723336909702909223?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 381,
+  "category": "whatif",
+  "topic": "Was wäre, wenn der Mond plötzlich doppelt so nah an der Erde stehen würde?",
+  "status": "published",
+  "created": 1798286778.8038075,
+  "title": "Was wäre, wenn der Mond plötzlich doppelt so nah wäre?",
+  "description": "Du erfährst die physikalischen Folgen Schritt für Schritt.\nWürdest du das überleben?",
+  "hashtags": [
+   "#shorts",
+   "#whatif",
+   "#mond",
+   "#astronomie",
+   "#physik",
+   "#wissen",
+   "#foryou",
+   "#viral"
+  ],
+  "tags": [
+   "was wäre wenn",
+   "mond",
+   "erde",
+   "astronomie",
+   "physik",
+   "flut",
+   "gezeiten",
+   "weltall"
+  ],
+  "thumb_text": "MOND DOPPELT SO NAH",
+  "missing": null,
+  "cover_ms": 78599,
+  "yt_duration": 55.1,
+  "duration": 78.5,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b2fb01ae0f75f8ba31d3699",
+  "yt_status": "Zernio: uploading",
+  "yt_id": "zernio:6b2fb01ae0f75f8ba31d3699",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
+  "error": null,
+  "yt_thumb_at": 1798287893.7790544
  }
 ]

@@ -1,0 +1,439 @@
+{
+ "title": "Was wäre, wenn der Mond plötzlich doppelt so nah wäre?",
+ "scenes": [
+  {
+   "text": "Wenn der Mond doppelt so nah wäre, verdoppelt sich seine Kraft nicht.",
+   "see": "Ein riesiger Mond leuchtet am Nachthimmel über dem Meer.",
+   "place": "mountain",
+   "backdrop": {
+    "sky": "red",
+    "ground": "lava",
+    "elements": [
+     "mountains",
+     "cracks"
+    ]
+   },
+   "time": "day",
+   "weather": "quake",
+   "props": [
+    {
+     "type": "volcano"
+    },
+    {
+     "type": "smoke"
+    },
+    {
+     "type": "crack"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Sie vervierfacht sich sofort und löst weltweit katastrophale Fluten aus.",
+   "see": "Riesige Flutwellen rollen am Strand an, das Wasser steigt bedrohlich.",
+   "place": "worldmap",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "VIERFACHE KRAFT"
+   }
+  },
+  {
+   "text": "Innerhalb von Sekunden beginnen die Ozeane weltweit massiv anzusteigen.",
+   "see": "Eine Weltkugel zeigt massiv ansteigende blaue Meerespegel überall.",
+   "place": "worldmap",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": 750,
+     "emotion": "worried"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Gewaltige Flutwellen rollen über alle Küstenstädte hinweg.",
+   "see": "Gewaltige Flutwellen stürzen auf eine Küstenstadt ein.",
+   "place": "street",
+   "backdrop": {
+    "sky": "storm",
+    "ground": "water",
+    "elements": [
+     "street"
+    ]
+   },
+   "time": "day",
+   "weather": "storm",
+   "props": [
+    {
+     "type": "wave"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "KÜSTEN GEFÄHRDET"
+   }
+  },
+  {
+   "text": "Hunderte Millionen Menschen müssen fliehen, aber wohin, wenn das Wasser weiter steigt?",
+   "see": "Menschen rennen in Panik vor den flutenden Wassermassen eine Straße hoch.",
+   "place": "street",
+   "backdrop": {
+    "sky": "storm",
+    "ground": "water",
+    "elements": [
+     "street"
+    ]
+   },
+   "time": "day",
+   "weather": "rain",
+   "props": [
+    {
+     "type": "ship",
+     "pos": 560
+    }
+   ],
+   "mood": "panic"
+  },
+  {
+   "text": "Nach wenigen Tagen passt sich die feste Erdkruste der neuen Schwerkraft an.",
+   "see": "Eine Schaubild-Grafik des Erdmantels zeigt die Verschiebungen im Planeten.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "tense",
+   "crowd": "worried",
+   "graphic": {
+    "type": "earth",
+    "sub": "mantle",
+    "text": "GEZEITENKRÄFTE DEFORMIEREN DIE KRUSTE",
+    "dark": false
+   }
+  },
+  {
+   "text": "Weltweite Erdbeben und Vulkanausbrüche erschüttern den Planeten.",
+   "see": "Ein Vulkan bricht aus und Risse bilden sich am Boden während ein Erdbeben wütet.",
+   "place": "mountain",
+   "backdrop": {
+    "sky": "red",
+    "ground": "lava",
+    "elements": [
+     "mountains",
+     "cracks"
+    ]
+   },
+   "time": "day",
+   "weather": "quake",
+   "props": [
+    {
+     "type": "volcano"
+    },
+    {
+     "type": "smoke"
+    },
+    {
+     "type": "crack"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "GLOBALES BEBEN"
+   }
+  },
+  {
+   "text": "Die Erdrotation verlangsamt sich spürbar durch die enorme Reibung im Wasser.",
+   "see": "Das bremsende Wasser bremst die rotierende Weltkugel im Weltall ab.",
+   "place": "space",
+   "time": "night",
+   "props": [
+    {
+     "type": "earth"
+    },
+    {
+     "type": "moon"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Ein Tag dauert länger als vierundzwanzig Stunden, was macht das mit unserem biologischen Rhythmus?",
+   "see": "Die Hauptfigur liegt nachts wach im Bett und starrt verzweifelt auf die Wanduhr.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "clock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "LÄNGERE TAGE"
+   }
+  },
+  {
+   "text": "Nach einem Jahr hat sich das Klima auf der Erde komplett verändert.",
+   "see": "Grafik zeigt das veränderte Weltklima nach einem Jahr.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "pos": "center",
+     "emotion": "",
+     "emote": ""
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Ständige Stürme fegen über die Kontinente, weil die Gezeiten die Atmosphäre durchrütteln.",
+   "see": "Ein gewaltiger Tornado fegt über eine verwüstete Landschaft.",
+   "place": "fields",
+   "backdrop": {
+    "sky": "storm",
+    "ground": "dry",
+    "elements": [
+     "deadtrees"
+    ]
+   },
+   "time": "day",
+   "weather": "storm",
+   "props": [
+    {
+     "type": "tornado"
+    },
+    {
+     "type": "stormcloud"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Die Gezeitenkräfte deformieren die Erde sogar in eine leicht ovale Form.",
+   "see": "Eine Grafik zeigt die Erde, wie sie zu einer leichten Ovale deformiert wird.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "earth",
+    "sub": "tunnel",
+    "text": "OVALE VERFOR MUNG",
+    "dark": false
+   }
+  },
+  {
+   "text": "Nachts leuchtet der Mond so hell, dass es fast Tag wird.",
+   "see": "Der riesige Mond leuchtet extrem hell über der Stadt bei Nacht.",
+   "place": "street",
+   "backdrop": {
+    "sky": "night",
+    "ground": "road",
+    "elements": [
+     "city"
+    ]
+   },
+   "time": "night",
+   "props": [
+    {
+     "type": "moon"
+    },
+    {
+     "type": "streetlamp"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "blink",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "EWIGE HELLIGKEIT"
+   }
+  },
+  {
+   "text": "Nackte Gezeiteninseln entstehen dort, wo früher tiefe Meere waren.",
+   "see": "Trockengefallener Meeresboden voller Felsen liegt ohne Wasser da.",
+   "place": "beach",
+   "backdrop": {
+    "sky": "day",
+    "ground": "dry",
+    "elements": [
+     "rocks"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "rock"
+    }
+   ],
+   "shot": "event",
+   "mood": "calm"
+  },
+  {
+   "text": "Die Gezeitenreibung bremst den Mond auf seiner Bahn immer weiter ab.",
+   "see": "Der Mond zieht im Weltall seine Bahn um die rotierende Erde.",
+   "place": "space",
+   "time": "night",
+   "props": [
+    {
+     "type": "earth"
+    },
+    {
+     "type": "moon"
+    }
+   ],
+   "shot": "event",
+   "mood": "calm"
+  },
+  {
+   "text": "Langsam zieht er sich über Jahrtausende wieder auf seine sichere Bahn zurück.",
+   "see": "Grafik zeigt die Entfernung des Mondes, wie er langsam zurückweicht.",
+   "place": "street",
+   "backdrop": {
+    "sky": "night",
+    "ground": "road",
+    "elements": [
+     "city"
+    ]
+   },
+   "time": "night",
+   "shot": "event",
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Glücklicherweise bleibt uns dieser kosmische Albtraum für immer erspart.",
+   "see": "Die Hauptfigur atmet erleichtert auf einer grünen Wiese auf.",
+   "place": "park",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "pant",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Denn der echte Mond entfernt sich jedes Jahr winzige Zentimeter von uns.",
+   "see": "Grafik zeigt das jährliche Entfernen des Mondes um wenige Zentimeter.",
+   "place": "park",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "",
+     "pos": "center",
+     "emote": "?"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Was wohl passieren würde, wenn er stattdessen komplett verschwinden würde?",
+   "see": "Die Hauptfigur schaut fragenstellend in die Kamera.",
+   "place": "park",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "moon"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}
