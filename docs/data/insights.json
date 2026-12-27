@@ -1,5 +1,5 @@
 {
- "updated": 1798381503.8616538,
+ "updated": 1798383302.9289691,
  "enough": true,
  "counted": 116,
  "total": 118,
@@ -9,10 +9,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 13,
-   "avg_views": 1575,
-   "avg_likes": 80.8,
-   "like_rate": 5.13,
-   "avg_score": 2827
+   "avg_views": 1576,
+   "avg_likes": 80.7,
+   "like_rate": 5.12,
+   "avg_score": 2826
   },
   {
    "slug": "liebe",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 11,
-   "avg_views": 1550,
+   "avg_views": 1552,
    "avg_likes": 28.3,
    "like_rate": 1.82,
-   "avg_score": 1980
+   "avg_score": 1981
   },
   {
    "slug": "storys",
@@ -81,19 +81,19 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 8,
-   "avg_views": 1326,
+   "avg_views": 1335,
    "avg_likes": 37.4,
-   "like_rate": 2.82,
-   "avg_score": 1905
+   "like_rate": 2.8,
+   "avg_score": 1915
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 12,
-   "avg_views": 1347,
+   "avg_views": 1349,
    "avg_likes": 35.3,
    "like_rate": 2.62,
-   "avg_score": 1901
+   "avg_score": 1902
   },
   {
    "slug": "nachricht",
@@ -119,17 +119,17 @@
   "grusel": 0.88,
   "mysterien": 1.13,
   "tiere": 0.87,
-  "whatif": 0.98,
+  "whatif": 0.97,
   "comedy": 1.15,
   "vergleich": 0.91,
   "motivation": 1.3,
   "nachricht": 0.7
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1575 Aufrufe, 5.13 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1576 Aufrufe, 5.12 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2204 zu 1678 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, deinem."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2205 zu 1678 Punkte).",
+  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, körper."
  ],
  "words_good": [
   "vier",
@@ -139,7 +139,7 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "deinem"
+  "körper"
  ],
  "words_bad": [
   "spiegel",
@@ -147,8 +147,8 @@
   "jeden",
   "nachricht",
   "klassikers",
-  "scheibe",
   "eines",
+  "scheibe",
   "jede"
  ],
  "top": [
