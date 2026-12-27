@@ -1,5 +1,5 @@
 {
- "updated": 1798396952.202787,
+ "updated": 1798398722.86523,
  "enough": true,
  "counted": 117,
  "total": 118,
@@ -9,10 +9,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 13,
-   "avg_views": 1576,
+   "avg_views": 1577,
    "avg_likes": 80.7,
    "like_rate": 5.12,
-   "avg_score": 2826
+   "avg_score": 2827
   },
   {
    "slug": "liebe",
@@ -36,7 +36,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 14,
-   "avg_views": 1833,
+   "avg_views": 1834,
    "avg_likes": 41.2,
    "like_rate": 2.25,
    "avg_score": 2468
@@ -66,7 +66,7 @@
    "avg_views": 1552,
    "avg_likes": 28.3,
    "like_rate": 1.82,
-   "avg_score": 1981
+   "avg_score": 1982
   },
   {
    "slug": "storys",
@@ -81,10 +81,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 8,
-   "avg_views": 1339,
+   "avg_views": 1340,
    "avg_likes": 37.4,
    "like_rate": 2.79,
-   "avg_score": 1919
+   "avg_score": 1920
   },
   {
    "slug": "tiere",
@@ -126,10 +126,10 @@
   "nachricht": 0.7
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1576 Aufrufe, 5.12 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1577 Aufrufe, 5.12 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2202 zu 1678 Punkte).",
-  "Wörter in starken Titeln: hast, angst, faul, jeder, dinge, gänsehaut, deinem, körper."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2203 zu 1678 Punkte).",
+  "Wörter in starken Titeln: hast, angst, faul, jeder, dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
   "hast",
@@ -138,18 +138,18 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "deinem",
-  "körper"
+  "körper",
+  "deinem"
  ],
  "words_bad": [
   "spiegel",
   "remix",
   "jeden",
   "nachricht",
-  "jede",
-  "scheibe",
+  "eines",
   "klassikers",
-  "eines"
+  "scheibe",
+  "jede"
  ],
  "top": [
   {
