@@ -1,5 +1,5 @@
 {
- "updated": 1798395131.4972143,
+ "updated": 1798396952.202787,
  "enough": true,
  "counted": 117,
  "total": 118,
@@ -129,7 +129,7 @@
   "Stärkste Kategorie: 🔥 Motivation (Ø 1576 Aufrufe, 5.12 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2202 zu 1678 Punkte).",
-  "Wörter in starken Titeln: hast, angst, faul, jeder, dinge, gänsehaut, körper, deinem."
+  "Wörter in starken Titeln: hast, angst, faul, jeder, dinge, gänsehaut, deinem, körper."
  ],
  "words_good": [
   "hast",
@@ -138,18 +138,18 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "körper",
-  "deinem"
+  "deinem",
+  "körper"
  ],
  "words_bad": [
   "spiegel",
   "remix",
   "jeden",
   "nachricht",
+  "jede",
   "scheibe",
   "klassikers",
-  "eines",
-  "jede"
+  "eines"
  ],
  "top": [
   {
