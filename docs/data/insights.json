@@ -1,5 +1,5 @@
 {
- "updated": 1798347604.4989626,
+ "updated": 1798349459.0969903,
  "enough": true,
  "counted": 114,
  "total": 117,
@@ -39,7 +39,7 @@
    "avg_views": 1770,
    "avg_likes": 47.0,
    "like_rate": 2.65,
-   "avg_score": 2503
+   "avg_score": 2504
   },
   {
    "slug": "mysterien",
@@ -63,9 +63,9 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 11,
-   "avg_views": 1549,
+   "avg_views": 1550,
    "avg_likes": 28.3,
-   "like_rate": 1.83,
+   "like_rate": 1.82,
    "avg_score": 1979
   },
   {
@@ -147,9 +147,9 @@
   "jeden",
   "nachricht",
   "eines",
-  "klassikers",
   "scheibe",
-  "jede"
+  "jede",
+  "klassikers"
  ],
  "top": [
   {
