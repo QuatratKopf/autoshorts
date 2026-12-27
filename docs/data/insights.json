@@ -1,5 +1,5 @@
 {
- "updated": 1798367472.9600482,
+ "updated": 1798369267.8008254,
  "enough": true,
  "counted": 115,
  "total": 117,
@@ -36,10 +36,10 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 16,
-   "avg_views": 1774,
+   "avg_views": 1771,
    "avg_likes": 47.2,
    "like_rate": 2.66,
-   "avg_score": 2510
+   "avg_score": 2507
   },
   {
    "slug": "mysterien",
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1575 Aufrufe, 5.12 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2207 zu 1678 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2206 zu 1678 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, körper."
  ],
  "words_good": [
@@ -147,9 +147,9 @@
   "jeden",
   "nachricht",
   "jede",
+  "eines",
   "klassikers",
-  "scheibe",
-  "eines"
+  "scheibe"
  ],
  "top": [
   {
