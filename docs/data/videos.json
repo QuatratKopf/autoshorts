@@ -15913,12 +15913,12 @@
   "look": "cartoon",
   "mp4": true,
   "zernio_id": "6b2fb01ae0f75f8ba31d3699",
-  "yt_status": "Zernio: uploading",
+  "yt_status": "Zernio: failed",
   "yt_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798371089.8894513,
+  "yt_thumb_at": 1798374225.6409144,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16023,5 +16023,58 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723709978057444647?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 384,
+  "category": "motivation",
+  "topic": "Du bist nicht gestresst – du überdenkst einfach alles.",
+  "status": "published",
+  "created": 1798372875.4603384,
+  "title": "Du bist nicht gestresst – du überdenkst einfach alles.",
+  "description": "Du bist nicht faul oder gestresst – du zerdenkst einfach jede Entscheidung.\nErfahre, wie dein Gehirn dich mit endlosen Gedanken blockiert und wie du sofort stoppst.\nBist du Team Überdenker oder Team Macher?",
+  "hashtags": [
+   "#shorts",
+   "#fyp",
+   "#viral",
+   "#mindset",
+   "#motivation",
+   "#psychologie",
+   "#gedanken",
+   "#fokus"
+  ],
+  "tags": [
+   "überdenken",
+   "gedankenkarussell",
+   "stress abbauen",
+   "fokus",
+   "produktivität",
+   "motivation",
+   "gen z",
+   "mental health",
+   "entscheidungen treffen",
+   "gehirn"
+  ],
+  "thumb_text": "STOPP DAS DENKEN",
+  "missing": null,
+  "cover_ms": 66433,
+  "yt_duration": 59.7,
+  "duration": 66.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b310172380b37becaae9e60",
+  "yt_status": "public",
+  "yt_id": "wQVFQOsuNpo",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b310172380b37becaae9e60",
+  "error": null,
+  "yt_thumb_at": 1798374226.1091392,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

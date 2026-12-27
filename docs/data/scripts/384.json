@@ -1,0 +1,425 @@
+{
+ "title": "Du bist nicht gestresst – du überdenkst einfach alles.",
+ "scenes": [
+  {
+   "text": "Du bist nicht gestresst – du überdenkst alles.",
+   "see": "Eine Frau sitzt nachts im Bett und starrt panisch ins Leere.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 475
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Dein Kopf läuft auf Hochtouren, aber am Ende zählt nur ein einziger Gedanke.",
+   "see": "Ein Gehirn als Figur rennt auf einem Laufband auf Hochtouren.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "gehirn",
+     "speaks": true,
+     "action": "run",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 250
+    },
+    {
+     "id": "gehirn",
+     "kind": "brain",
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "pos": 790,
+     "_ksz": 0.8,
+     "speaks": false,
+     "hero": false
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du planst jede winzige Kleinigkeit bis ins Detail durch.",
+   "see": "Die Frau sitzt am Schreibtisch und schreibt besessen Post-its voll.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    },
+    {
+     "type": "post-it"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Was, wenn das schiefgeht? Was, wenn die anderen lachen?",
+   "see": "Ein großes Fragezeichen als Grafik für Zweifel und Ängste.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": "center",
+     "emotion": "worried",
+     "emote": "none"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Du erfindest Probleme, die in der echten Welt gar nicht existieren.",
+   "see": "Die Frau erschrickt im Wohnzimmer vor einem riesigen Schattenmonster.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Doch wie stoppst du dieses tückische Gedankenkarussell in deinem Kopf endlich?",
+   "see": "Die Frau greift nach den Zügeln eines wilden Karussells im Kopf.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du denkst, du wärst produktiv, weil du intensiv nachdenkst.",
+   "see": "Die Frau tippt wie wild auf ihrer Tastatur im Büro.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "workdesk",
+     "pos": 668
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 430
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Falsch – dieses Nachdenken ist nur deine eigene Angst im teuren Anzug.",
+   "see": "Ein Zittermonster im teuren Anzug taucht im Büro auf.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "shocked",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Jede Minute im Kopf ist eine verlorene Minute in der Realität.",
+   "see": "Ein Countdown-Timer läuft ab und symbolisiert die verlorene Zeit.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": "center",
+     "emotion": "worried",
+     "emote": "none"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Deshalb stehst du morgens auf und bist erschöpft vom Nichtstun.",
+   "see": "Die Frau sitzt morgens erschöpft an der Bettkante.",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "sad",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 475
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Warum verbrennt dein Gehirn also ständig Energie für Szenarien, die nie passieren?",
+   "see": "Das Gehirn glüht vor Hitze und lässt Rauch aufsteigen.",
+   "place": "bedroom",
+   "time": "day",
+   "weather": "steam",
+   "actors": [
+    {
+     "id": "gehirn",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 250
+    },
+    {
+     "id": "gehirn",
+     "kind": "brain",
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "pos": 790,
+     "_ksz": 0.8,
+     "speaks": false,
+     "hero": false
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Schluss mit dem ewigen Abwägen von Vor- und Nachteilen.",
+   "see": "Eine Waage neigt sich hin und her mit Vor- und Nachteilen.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "scale"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Der perfekte Moment existiert nicht. Es gibt nur diesen einen.",
+   "see": "Eine Uhr in Nahaufnahme, die Sekunde für Sekunde schlägt.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "",
+     "pos": "center",
+     "speaks": true,
+     "emote": "none"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Mach den ersten Schritt, bevor der Zweifel laut wird.",
+   "see": "Die Frau entschlossen den ersten Schritt aus der Tür nach draußen.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "right"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Fehler sind egal. Stillstand ist die einzige echte Niederlage.",
+   "see": "Die Frau stolpert über eine Kiste, steht aber lachend wieder auf.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "box"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "laugh",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Atme tief durch und handele sofort ohne langes Zögern.",
+   "see": "Die Frau atmet tief ein und joggt entschlossen los.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "offright"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Dein Leben wartet draußen, während du drinnen noch Pläne schmiedest.",
+   "see": "Die Frau steht auf dem Balkon und blickt in die sonnige Stadt.",
+   "place": "balcony",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Du bist nicht gestresst, du denkst einfach zu viel nach.",
+   "see": "Die Frau lächelt entspannt im Zimmer und winkt der Kamera zu.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}

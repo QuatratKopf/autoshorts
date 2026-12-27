@@ -1,703 +1,4 @@
 {
- "2026-12-26 13:00": {
-  "category": "whatif",
-  "topic": "Was wäre, wenn der Mond plötzlich doppelt so nah an der Erde stehen würde?",
-  "trend": null,
-  "script": {
-   "title": "Was wäre, wenn der Mond plötzlich doppelt so nah wäre?",
-   "description": "Du erfährst die physikalischen Folgen Schritt für Schritt.\nWürdest du das überleben?",
-   "hashtags": [
-    "#shorts",
-    "#whatif",
-    "#mond",
-    "#astronomie",
-    "#physik",
-    "#wissen",
-    "#foryou",
-    "#viral"
-   ],
-   "tags": [
-    "was wäre wenn",
-    "mond",
-    "erde",
-    "astronomie",
-    "physik",
-    "flut",
-    "gezeiten",
-    "weltall"
-   ],
-   "thumbnail": {
-    "place": "beach",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "moon",
-     "wave"
-    ],
-    "weather": "storm",
-    "image": "Giant moon looming huge and close over a panicked city street, dramatic red sky, close-up, highly detailed",
-    "text": "MOND DOPPELT SO NAH"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "short",
-     "glasses": false,
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Wenn der Mond doppelt so nah wäre, verdoppelt sich seine Kraft nicht.",
-     "image": "Huge moon in the night sky over a beach, stunning view",
-     "who": [],
-     "place": "beach",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "doppelt so nah"
-     ],
-     "overlay": null,
-     "see": "Ein riesiger Mond leuchtet am Nachthimmel über dem Meer.",
-     "backdrop": {
-      "sky": "night",
-      "ground": "sand",
-      "elements": [
-       "sea"
-      ]
-     },
-     "time": "night",
-     "props": [
-      "moon"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Sandy beach with ocean waves under a dramatic night sky",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie vervierfacht sich sofort und löst weltweit katastrophale Fluten aus.",
-     "image": "Night sky with an enormous moon dominating the entire view",
-     "who": [],
-     "place": "beach",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "vervierfacht"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "VIERFACHE KRAFT"
-     },
-     "see": "Riesige Flutwellen rollen am Strand an, das Wasser steigt bedrohlich.",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "water",
-      "elements": [
-       "sea"
-      ]
-     },
-     "time": "night",
-     "weather": "storm",
-     "props": [
-      "wave",
-      "flood"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "Sandy beach with ocean waves under a dramatic night sky",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Innerhalb von Sekunden beginnen die Ozeane weltweit massiv anzusteigen.",
-     "image": "Massive ocean waves rising rapidly towards the coast",
-     "who": [],
-     "place": "worldmap",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "Ozeane"
-     ],
-     "overlay": null,
-     "see": "Eine Weltkugel zeigt massiv ansteigende blaue Meerespegel überall.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Gewaltige Flutwellen rollen über alle Küstenstädte hinweg.",
-     "image": "Giant wave crashing over coastal buildings",
-     "who": [],
-     "place": "street",
-     "camera": "pan_left",
-     "sfx": "boom",
-     "highlight": [
-      "Flutwellen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "KÜSTEN GEFÄHRDET"
-     },
-     "see": "Gewaltige Flutwellen stürzen auf eine Küstenstadt ein.",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "water",
-      "elements": [
-       "street"
-      ]
-     },
-     "time": "day",
-     "weather": "storm",
-     "props": [
-      "flood",
-      "wave"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Hunderte Millionen Menschen müssen fliehen, aber wohin, wenn das Wasser weiter steigt?",
-     "image": "People running away from rising water in a coastal city",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "verlassen"
-     ],
-     "overlay": null,
-     "see": "Menschen rennen in Panik vor den flutenden Wassermassen eine Straße hoch.",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "water",
-      "elements": [
-       "street"
-      ]
-     },
-     "time": "day",
-     "weather": "rain",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "left",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach wenigen Tagen passt sich die feste Erdkruste der neuen Schwerkraft an.",
-     "image": "Tectonic plates shifting with dramatic cracks in the ground",
-     "who": [],
-     "place": "office",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Erdkruste"
-     ],
-     "overlay": null,
-     "see": "Eine Schaubild-Grafik des Erdmantels zeigt die Verschiebungen im Planeten.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "graphic": {
-      "type": "earth",
-      "sub": "mantle",
-      "text": "GEZEITENKRÄFTE DEFORMIEREN DIE KRUSTE"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Weltweite Erdbeben und Vulkanausbrüche erschüttern den Planeten.",
-     "image": "Volcano erupting violently with dark ash clouds",
-     "who": [],
-     "place": "mountain",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Erdbeben"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "GLOBALES BEBEN"
-     },
-     "see": "Ein Vulkan bricht aus und Risse bilden sich am Boden während ein Erdbeben wütet.",
-     "backdrop": {
-      "sky": "red",
-      "ground": "lava",
-      "elements": [
-       "mountains",
-       "cracks"
-      ]
-     },
-     "time": "day",
-     "weather": "quake",
-     "props": [
-      "volcano",
-      "smoke",
-      "crack"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Erdrotation verlangsamt sich spürbar durch die enorme Reibung im Wasser.",
-     "image": "Globe spinning slowly in space with moon looming large",
-     "who": [],
-     "place": "space",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "verlangsamt"
-     ],
-     "overlay": null,
-     "see": "Das bremsende Wasser bremst die rotierende Weltkugel im Weltall ab.",
-     "time": "night",
-     "props": [
-      "earth",
-      "moon"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein Tag dauert länger als vierundzwanzig Stunden, was macht das mit unserem biologischen Rhythmus?",
-     "image": "Clock spinning wildly on a wall showing changing time",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "länger"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "LÄNGERE TAGE"
-     },
-     "see": "Die Hauptfigur liegt nachts wach im Bett und starrt verzweifelt auf die Wanduhr.",
-     "time": "night",
-     "props": [
-      "clock"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach einem Jahr hat sich das Klima auf der Erde komplett verändert.",
-     "image": "Barren landscape under a colossal moon taking up half the sky",
-     "who": [],
-     "place": "office",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Klima"
-     ],
-     "overlay": null,
-     "see": "Grafik zeigt das veränderte Weltklima nach einem Jahr.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "days",
-      "text": "KLIMAWANDEL",
-      "value": "365",
-      "sub": "365",
-      "label": "1 JAHR SPÄTER"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ständige Stürme fegen über die Kontinente, weil die Gezeiten die Atmosphäre durchrütteln.",
-     "image": "Strong winds bending trees violently in a stormy landscape",
-     "who": [],
-     "place": "fields",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "Stürme"
-     ],
-     "overlay": null,
-     "see": "Ein gewaltiger Tornado fegt über eine verwüstete Landschaft.",
-     "backdrop": {
-      "sky": "storm",
-      "ground": "dry",
-      "elements": [
-       "deadtrees"
-      ]
-     },
-     "time": "day",
-     "weather": "storm",
-     "props": [
-      "tornado",
-      "stormcloud"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Gezeitenkräfte deformieren die Erde sogar in eine leicht ovale Form.",
-     "image": "Deformed planet Earth glowing in space next to the moon",
-     "who": [],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "ovale Form"
-     ],
-     "overlay": null,
-     "see": "Eine Grafik zeigt die Erde, wie sie zu einer leichten Ovale deformiert wird.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "earth",
-      "sub": "tunnel",
-      "text": "OVALE VERFOR MUNG"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nachts leuchtet der Mond so hell, dass es fast Tag wird.",
-     "image": "Extremely bright moonlight illuminating a dark landscape like daylight",
-     "who": [],
-     "place": "street",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "so hell"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "EWIGE HELLIGKEIT"
-     },
-     "see": "Der riesige Mond leuchtet extrem hell über der Stadt bei Nacht.",
-     "backdrop": {
-      "sky": "night",
-      "ground": "road",
-      "elements": [
-       "city"
-      ]
-     },
-     "time": "night",
-     "props": [
-      "moon",
-      "streetlamp"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "blink",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nackte Gezeiteninseln entstehen dort, wo früher tiefe Meere waren.",
-     "image": "Dry ocean floor exposed with marine life stranded",
-     "who": [],
-     "place": "beach",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Gezeiteninseln"
-     ],
-     "overlay": null,
-     "see": "Trockengefallener Meeresboden voller Felsen liegt ohne Wasser da.",
-     "backdrop": {
-      "sky": "day",
-      "ground": "dry",
-      "elements": [
-       "rocks"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "rock"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Sandy beach with ocean waves under a dramatic night sky",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Gezeitenreibung bremst den Mond auf seiner Bahn immer weiter ab.",
-     "image": "Moon slowly drifting closer in an orbital diagram view",
-     "who": [],
-     "place": "space",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "bremst"
-     ],
-     "overlay": null,
-     "see": "Der Mond zieht im Weltall seine Bahn um die rotierende Erde.",
-     "time": "night",
-     "props": [
-      "earth",
-      "moon"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Langsam zieht er sich über Jahrtausende wieder auf seine sichere Bahn zurück.",
-     "image": "Moon slowly moving back into a distant stable orbit",
-     "who": [],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "sichere Bahn"
-     ],
-     "overlay": null,
-     "see": "Grafik zeigt die Entfernung des Mondes, wie er langsam zurückweicht.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "distance",
-      "value": "384.400 km",
-      "left": "ERDE",
-      "right": "MOND"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Glücklicherweise bleibt uns dieser kosmische Albtraum für immer erspart.",
-     "image": "Normal peaceful night sky with a small standard moon",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "erspart"
-     ],
-     "overlay": null,
-     "see": "Die Hauptfigur atmet erleichtert auf einer grünen Wiese auf.",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "trees"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "pant",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Denn der echte Mond entfernt sich jedes Jahr winzige Zentimeter von uns.",
-     "image": "Diagram showing the moon slowly moving away from Earth into space",
-     "who": [],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "entfernt sich"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "3,8 CM PRO JAHR"
-     },
-     "see": "Grafik zeigt das jährliche Entfernen des Mondes um wenige Zentimeter.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "graphic": {
-      "type": "number",
-      "kicker": "ENTFERNUNG PRO JAHR",
-      "value": "3,8 cm",
-      "label": "WANDERT DER MOND WEG"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Was wohl passieren würde, wenn er stattdessen komplett verschwinden würde?",
-     "image": "Empty night sky without a moon at all, stars twinkling",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "verschwinden"
-     ],
-     "overlay": null,
-     "see": "Die Hauptfigur schaut fragenstellend in die Kamera.",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "trees"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "moon"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Was wäre, wenn der Mond plötzlich doppelt so nah wäre?",
-  "created": 1798229569.2724009
- },
  "2026-12-26 18:00": {
   "category": "grusel",
   "topic": "Unheimliche Begegnungen in virtuellen Welten – Der mythologische 'Null-Spieler', der plötzlich in privaten Voice-Chats auftaucht",
@@ -2806,5 +2107,745 @@
   "needs": [],
   "title": "Du bist nicht gestresst – du überdenkst einfach alles",
   "created": 1798316480.3286064
+ },
+ "2026-12-27 18:00": {
+  "category": "mysterien",
+  "topic": "Das ungelöste Rätsel der Schlafparalyse: Warum du nachts wach bist, aber deinen Körper nicht bewegen kannst",
+  "trend": null,
+  "script": {
+   "title": "Schlafparalyse ungelöst: Warum bist du wach, aber gelähmt?",
+   "description": "Du bist vollkommen wach, aber dein eigener Körper reagiert nicht mehr\nHier siehst du das ungelöste Phänomen der Schlafparalyse und was in deinem Kopf passiert.\nHattest du selbst schon mal eine Schlafparalyse?",
+   "hashtags": [
+    "#shorts",
+    "#schlafparalyse",
+    "#mysterien",
+    "#wissen",
+    "#gruselig",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "Schlafparalyse",
+    "Schlafparalyse erklärt",
+    "Warum kann ich mich nachts nicht bewegen",
+    "Schlafstörung",
+    "Traumphase",
+    "Gehirnphänomen",
+    "Mysteriös",
+    "Wissenschaft"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a person lying in bed with eyes wide open in sheer terror, dark bedroom, shadowy figure in the background, high contrast, top third clear for text",
+    "text": "GEFANGEN IM SCHLAF"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grau",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "gender": "m",
+     "skin": "hell"
+    },
+    "gehirn": {
+     "kind": "brain"
+    },
+    "monster": {
+     "kind": "ghost"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Du liegst nachts im Bett, deine Augen sind weit geöffnet, aber du kannst dich absolut gar nicht bewegen.",
+     "text": "Mitten in der Nacht wach sein und keinen Muskel bewegen.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "vollkommen wach",
+      "kein Muskel"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "clock"
+     ],
+     "mood": "scary",
+     "shot": "wide",
+     "overlay": null,
+     "image": "Mitten in der Nacht wach sein und keinen Muskel bewegen.",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein bedrohlicher dunkler Schatten taucht langsam im Raum neben dem Bett auf.",
+     "text": "Und das absolut Unheimlichste daran ist das reine Halluzinations-Rätsel.",
+     "who": [
+      "monster"
+     ],
+     "place": "zimmer",
+     "camera": "pan_left",
+     "sfx": "boom",
+     "highlight": [
+      "Unheimlichste",
+      "Halluzinations-Rätsel"
+     ],
+     "actors": [
+      {
+       "id": "monster",
+       "action": "talk",
+       "emotion": "angry",
+       "pos": "left",
+       "speaks": false
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "scary",
+     "shot": "event",
+     "overlay": null,
+     "image": "Und das absolut Unheimlichste daran ist das reine Halluzinations-Rätsel.",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Infografik zeigt, wie viele Menschen dieses Phänomen mindestens einmal im Leben erleben.",
+     "text": "Viele Menschen erleben dieses seltsame Phänomen mindestens ein einziges Mal in ihrem Leben.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "dreißig Prozent"
+     ],
+     "actors": [],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "BETROFFENE MENSCHEN",
+      "value": "30 %",
+      "label": "MIND. EINMAL IM LEBEN"
+     },
+     "overlay": null,
+     "image": "Viele Menschen erleben dieses seltsame Phänomen mindestens ein einziges Mal in ihrem Leben.",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du versuchst verzweifelt im Bett zu schreien, aber es kommt kein einziger Ton heraus.",
+     "text": "Du willst laut um Hilfe schreien, aber dein Mund bleibt einfach komplett stumm.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "shake",
+     "sfx": "none",
+     "highlight": [
+      "um Hilfe schreien",
+      "komplett stumm"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "panic",
+     "shot": "close",
+     "overlay": {
+      "type": "stamp",
+      "text": "STUMM",
+      "color": "red"
+     },
+     "image": "Du willst laut um Hilfe schreien, aber dein Mund bleibt einfach komplett stumm.",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Schautafel im Labor zeigt den Schlafzyklus mit der REM-Traumphase.",
+     "text": "Wissenschaftlich passiert das genau in der sogenannten REM-Phase beim Träumen.",
+     "who": [],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Wissenschaftlich",
+      "REM-Phase"
+     ],
+     "actors": [],
+     "time": "day",
+     "weather": "",
+     "props": [
+      "monitor"
+     ],
+     "mood": "calm",
+     "shot": "event",
+     "overlay": {
+      "type": "card",
+      "text": "REM-PHASE"
+     },
+     "image": "Wissenschaftlich passiert das genau in der sogenannten REM-Phase beim Träumen.",
+     "who_desc": "",
+     "place_desc": "scientific sleep laboratory with neon screens and brain scanners",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn als Figur betätigt einen Schalter, um die Muskeln im Schlaf abzuschalten.",
+     "text": "Dein Gehirn schaltet dabei normalerweise deine komplette Körpermuskulatur ab.",
+     "who": [
+      "gehirn"
+     ],
+     "place": "lab",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Gehirn",
+      "Körpermuskulatur"
+     ],
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "point",
+       "emotion": "happy",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [
+      "schalter"
+     ],
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": null,
+     "image": "Dein Gehirn schaltet dabei normalerweise deine komplette Körpermuskulatur ab.",
+     "who_desc": "",
+     "place_desc": "scientific sleep laboratory with neon screens and brain scanners",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schläfst tief im Bett, während dein Körper schlaff ruht.",
+     "text": "Das schützt dich davor, geträumte Bewegungen auszuführen, doch was passiert bei einer Schlafparalyse?",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "schützt dich",
+      "geträumten Bewegungen"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "happy",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": {
+      "type": "note",
+      "title": "SCHUTZMECHANISMUS",
+      "text": "Muskeln bleiben inaktiv"
+     },
+     "image": "Das schützt dich davor, geträumte Bewegungen auszuführen, doch was passiert bei einer Schlafparalyse?",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein zuckender Blitz verbindet das wache Gehirn mit dem blockierten Körper.",
+     "text": "Aber bei einer Schlafparalyse wacht das Bewusstsein einfach ein paar Minuten zu früh auf.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "Bewusstsein",
+      "zu früh auf"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "blink",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "mood": "tense",
+     "shot": "wide",
+     "overlay": null,
+     "image": "Aber bei einer Schlafparalyse wacht das Bewusstsein einfach ein paar Minuten zu früh auf.",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Zeitschaltuhr tickt, während die Lähmung im Bett anhält.",
+     "text": "Der Körper bleibt gefangen, während die Gedanken bereits blitzschnell arbeiten.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Körper bleibt gefangen",
+      "Gedanken"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "worried",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "clock"
+     ],
+     "mood": "tense",
+     "shot": "wide",
+     "overlay": {
+      "type": "card",
+      "text": "PARALYSE"
+     },
+     "image": "Der Körper bleibt gefangen, während die Gedanken bereits blitzschnell arbeiten.",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik zeigt das Herzschlag-Signal, das in der Panik steil ansteigt.",
+     "text": "Herzschlag und Atmung laufen normal weiter, doch warum bricht trotzdem sofort Panik aus?",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Herzschlag",
+      "Panik"
+     ],
+     "actors": [],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "mood": "panic",
+     "shot": "graphic",
+     "graphic": {
+      "type": "pulse",
+      "value": "130",
+      "label": "HERZFREQUENZ STEIGT"
+     },
+     "overlay": null,
+     "image": "Herzschlag und Atmung laufen normal weiter, doch warum bricht trotzdem sofort Panik aus?",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du denkst, es liegt an einem Herzfehler, doch eine Finte stellt die echte Ursache klar.",
+     "text": "Du denkst vielleicht, das ist ein tödlicher Herzfehler. Falsch, die Lähmung ist harmlos.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Falsch",
+      "harmlos"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "worried",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "mood": "tense",
+     "shot": "close",
+     "overlay": {
+      "type": "stamp",
+      "text": "HARMLOS",
+      "color": "green"
+     },
+     "image": "Du denkst vielleicht, das ist ein tödlicher Herzfehler. Falsch, die Lähmung ist harmlos.",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Schatten über dem Bett wird größer und bedrohlicher.",
+     "text": "Bleibt die Frage, warum fast alle Betroffenen dieselbe gruselige Gestalt im Raum sehen.",
+     "who": [
+      "monster"
+     ],
+     "place": "zimmer",
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "dieselbe gruselige Gestalt"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "monster",
+       "action": "idle",
+       "emotion": "angry",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "scary",
+     "shot": "event",
+     "overlay": null,
+     "image": "Bleibt die Frage, warum fast alle Betroffenen dieselbe gruselige Gestalt im Raum sehen.",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Weltkarte zeigt Berichte über den Schattenmann in verschiedenen Kulturen.",
+     "text": "Forscher wissen, dass diese Halluzination weltweit vorkommt, aber wie entsteht sie überhaupt?",
+     "who": [],
+     "place": "worldmap",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "weltweit",
+      "allen Kontinenten"
+     ],
+     "actors": [],
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "map",
+      "text": "HALLUZINATIONEN WELTWEIT",
+      "value": "germany,france,uk,italy"
+     },
+     "overlay": null,
+     "image": "Forscher wissen, dass diese Halluzination weltweit vorkommt, aber wie entsteht sie überhaupt?",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn als Figur versinkt im Nebel aus Angst und Traumresten.",
+     "text": "Weil dein Gehirn in Todesangst gerät, erzeugt es automatisch ein verändertes Traumbild.",
+     "who": [
+      "gehirn"
+     ],
+     "place": "lab",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Todesangst",
+      "Traumbild"
+     ],
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "mood": "tense",
+     "shot": "wide",
+     "overlay": null,
+     "image": "Weil dein Gehirn in Todesangst gerät, erzeugt es automatisch ein verändertes Traumbild.",
+     "who_desc": "",
+     "place_desc": "scientific sleep laboratory with neon screens and brain scanners",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Gehirn projiziert die Angst direkt in die Wahrnehmung des Raumes.",
+     "text": "Es erklärt die Lähmung durch eine Bedrohung, aber welche Faktoren lösen diesen Zustand aus?",
+     "who": [
+      "gehirn"
+     ],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "äußere Bedrohung"
+     ],
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "point",
+       "emotion": "angry",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "time": "day",
+     "weather": "",
+     "props": [],
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": {
+      "type": "card",
+      "text": "FEHLINTERPRETATION"
+     },
+     "image": "Es erklärt die Lähmung durch eine Bedrohung, aber welche Faktoren lösen diesen Zustand aus?",
+     "who_desc": "",
+     "place_desc": "scientific sleep laboratory with neon screens and brain scanners",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Liste mit Auslösern wie Schlafmangel, Stress und falscher Schlafposition schwebend im Raum.",
+     "text": "Hauptauslöser sind vor allem extremer Schlafmangel, viel Stress oder flaches Schlafen auf dem Rücken.",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Schlafmangel",
+      "Stress"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "worried",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": {
+      "type": "checklist",
+      "title": "AUSLÖSER",
+      "items": [
+       [
+        "Schlafmangel",
+        true
+       ],
+       [
+        "Stress",
+        true
+       ],
+       [
+        "Rückenlage",
+        true
+       ]
+      ]
+     },
+     "image": "Hauptauslöser sind vor allem extremer Schlafmangel, viel Stress oder flaches Schlafen auf dem Rücken.",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schläfst entspannt auf der Seite und das Schreckgespenst verschwindet.",
+     "text": "Schläfst du auf der Seite, sinkt das Risiko, aber wie kommst du aus der Starre heraus?",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_out",
+     "sfx": "pop",
+     "highlight": [
+      "auf der Seite",
+      "risiko sinkt"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "happy",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [],
+     "mood": "calm",
+     "shot": "wide",
+     "overlay": null,
+     "image": "Schläfst du auf der Seite, sinkt das Risiko, aber wie kommst du aus der Starre heraus?",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du machst die Augen im Bett langsam wieder auf, während die Uhr drei Uhr nachts zeigt.",
+     "text": "Am Ende hilft nur ruhiges Atmen, bis die Kontrolle nach wenigen Sekunden vollständig zurückkehrt.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "ruhiges Atmen",
+      "Kontrolle"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "blink",
+       "emotion": "happy",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "",
+     "props": [
+      "clock"
+     ],
+     "mood": "calm",
+     "shot": "close",
+     "overlay": {
+      "type": "tag",
+      "text": "ENTWARNUNG"
+     },
+     "image": "Am Ende hilft nur ruhiges Atmen, bis die Kontrolle nach wenigen Sekunden vollständig zurückkehrt.",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schreckst im Bett hoch, Augen weit geöffnet, als würde die Schleife erneut beginnen.",
+     "text": "Deshalb schreckst du manchmal panisch auf und findest endlich wieder zu deinem normalen Schlaf.",
+     "who": [
+      "du"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "panisch auf"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "mood": "scary",
+     "shot": "wide",
+     "overlay": null,
+     "image": "Deshalb schreckst du manchmal panisch auf und findest endlich wieder zu deinem normalen Schlaf.",
+     "who_desc": "",
+     "place_desc": "dark bedroom at midnight with a bed and a window",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "03:14 UHR · SCHLAFZIMMER",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "schatten"
+  ],
+  "title": "Schlafparalyse ungelöst: Warum bist du wach, aber gelähmt?",
+  "created": 1798374199.14832
  }
 }
