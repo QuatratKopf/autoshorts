@@ -1,5 +1,5 @@
 {
- "updated": 1798335000.233225,
+ "updated": 1798336802.3287358,
  "enough": true,
  "counted": 114,
  "total": 117,
@@ -64,9 +64,9 @@
    "name": "💰 Wer verdient mehr?",
    "n": 11,
    "avg_views": 1549,
-   "avg_likes": 28.4,
+   "avg_likes": 28.3,
    "like_rate": 1.83,
-   "avg_score": 1980
+   "avg_score": 1978
   },
   {
    "slug": "storys",
@@ -93,7 +93,7 @@
    "avg_views": 1345,
    "avg_likes": 35.3,
    "like_rate": 2.63,
-   "avg_score": 1898
+   "avg_score": 1899
   },
   {
    "slug": "nachricht",
@@ -108,7 +108,7 @@
    "slug": "musik",
    "name": "🎵 Musik-Kugel",
    "n": 6,
-   "avg_views": 1235,
+   "avg_views": 1236,
    "avg_likes": 11.5,
    "like_rate": 0.93,
    "avg_score": 1443
@@ -127,9 +127,9 @@
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1575 Aufrufe, 5.12 % Likes).",
-  "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1235 Aufrufe) – kommt seltener dran.",
+  "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2219 zu 1678 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, körper."
+  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, deinem."
  ],
  "words_good": [
   "vier",
@@ -139,17 +139,17 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "körper"
+  "deinem"
  ],
  "words_bad": [
   "spiegel",
   "remix",
   "jeden",
   "nachricht",
-  "klassikers",
+  "eines",
   "scheibe",
-  "jede",
-  "eines"
+  "klassikers",
+  "jede"
  ],
  "top": [
   {
