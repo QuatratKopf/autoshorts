@@ -1,5 +1,5 @@
 {
- "updated": 1798408803.2268715,
+ "updated": 1798410622.8772728,
  "enough": true,
  "counted": 117,
  "total": 118,
@@ -12,7 +12,7 @@
    "avg_views": 1577,
    "avg_likes": 80.7,
    "like_rate": 5.12,
-   "avg_score": 2827
+   "avg_score": 2828
   },
   {
    "slug": "liebe",
@@ -129,7 +129,7 @@
   "Stärkste Kategorie: 🔥 Motivation (Ø 1577 Aufrufe, 5.12 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2203 zu 1679 Punkte).",
-  "Wörter in starken Titeln: hast, angst, faul, jeder, dinge, gänsehaut, körper, deinem."
+  "Wörter in starken Titeln: hast, angst, faul, jeder, dinge, gänsehaut, deinem, körper."
  ],
  "words_good": [
   "hast",
@@ -138,18 +138,18 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "körper",
-  "deinem"
+  "deinem",
+  "körper"
  ],
  "words_bad": [
   "spiegel",
   "remix",
   "jeden",
   "nachricht",
+  "eines",
   "klassikers",
   "jede",
-  "scheibe",
-  "eines"
+  "scheibe"
  ],
  "top": [
   {
