@@ -1,5 +1,5 @@
 {
- "updated": 1798398722.86523,
+ "updated": 1798400586.9003127,
  "enough": true,
  "counted": 117,
  "total": 118,
@@ -36,7 +36,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 14,
-   "avg_views": 1834,
+   "avg_views": 1833,
    "avg_likes": 41.2,
    "like_rate": 2.25,
    "avg_score": 2468
@@ -54,10 +54,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 23,
-   "avg_views": 1546,
+   "avg_views": 1547,
    "avg_likes": 37.7,
    "like_rate": 2.43,
-   "avg_score": 2123
+   "avg_score": 2124
   },
   {
    "slug": "vergleich",
@@ -81,7 +81,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 8,
-   "avg_views": 1340,
+   "avg_views": 1341,
    "avg_likes": 37.4,
    "like_rate": 2.79,
    "avg_score": 1920
@@ -128,8 +128,8 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1577 Aufrufe, 5.12 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2203 zu 1678 Punkte).",
-  "Wörter in starken Titeln: hast, angst, faul, jeder, dinge, gänsehaut, körper, deinem."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2203 zu 1679 Punkte).",
+  "Wörter in starken Titeln: hast, angst, faul, jeder, dinge, gänsehaut, deinem, körper."
  ],
  "words_good": [
   "hast",
@@ -138,8 +138,8 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "körper",
-  "deinem"
+  "deinem",
+  "körper"
  ],
  "words_bad": [
   "spiegel",
@@ -148,8 +148,8 @@
   "nachricht",
   "eines",
   "klassikers",
-  "scheibe",
-  "jede"
+  "jede",
+  "scheibe"
  ],
  "top": [
   {
