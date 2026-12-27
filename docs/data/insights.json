@@ -1,5 +1,5 @@
 {
- "updated": 1798340422.156731,
+ "updated": 1798342233.4618468,
  "enough": true,
  "counted": 114,
  "total": 117,
@@ -10,9 +10,9 @@
    "name": "🔥 Motivation",
    "n": 13,
    "avg_views": 1575,
-   "avg_likes": 80.7,
+   "avg_likes": 80.6,
    "like_rate": 5.12,
-   "avg_score": 2825
+   "avg_score": 2824
   },
   {
    "slug": "liebe",
@@ -39,7 +39,7 @@
    "avg_views": 1770,
    "avg_likes": 47.0,
    "like_rate": 2.65,
-   "avg_score": 2503
+   "avg_score": 2504
   },
   {
    "slug": "mysterien",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 11,
-   "avg_views": 1549,
-   "avg_likes": 28.4,
-   "like_rate": 1.83,
-   "avg_score": 1980
+   "avg_views": 1550,
+   "avg_likes": 28.3,
+   "like_rate": 1.82,
+   "avg_score": 1979
   },
   {
    "slug": "storys",
@@ -129,7 +129,7 @@
   "Stärkste Kategorie: 🔥 Motivation (Ø 1575 Aufrufe, 5.12 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2219 zu 1678 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, körper."
+  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, deinem."
  ],
  "words_good": [
   "vier",
@@ -139,17 +139,17 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "körper"
+  "deinem"
  ],
  "words_bad": [
   "spiegel",
   "remix",
   "jeden",
   "nachricht",
-  "jede",
-  "klassikers",
   "scheibe",
-  "eines"
+  "jede",
+  "eines",
+  "klassikers"
  ],
  "top": [
   {
