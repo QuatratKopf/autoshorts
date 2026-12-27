@@ -1,709 +1,4 @@
 {
- "2026-12-26 18:00": {
-  "category": "grusel",
-  "topic": "Unheimliche Begegnungen in virtuellen Welten – Der mythologische 'Null-Spieler', der plötzlich in privaten Voice-Chats auftaucht",
-  "trend": null,
-  "script": {
-   "title": "Der Null-Spieler: Die düsterste Legende virtueller Voice-Chats",
-   "description": "Bist du nachts noch in privaten Voice-Chats unterwegs?\nErlebe die gruselige Legende vom mysteriösen Null-Spieler.\nWürdest du im Discord bleiben oder sofort ausloggen?",
-   "hashtags": [
-    "#shorts",
-    "#gaming",
-    "#creepypasta",
-    "#discord",
-    "#grusel",
-    "#virtuellewelten",
-    "#urbanlegend",
-    "#zocken"
-   ],
-   "tags": [
-    "null spieler",
-    "discord grusel",
-    "voice chat legende",
-    "gaming creeps",
-    "unheimliche begegnung",
-    "pc spiele mythen",
-    "anomalie",
-    "gruselgeschichte deutsch"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a terrified gamer boy in dark bedroom with green light from computer screen, headset with glowing microphone on, a shadowy silhouette floating behind him in the background",
-    "text": "ER IST IM TALK"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "grau",
-     "hat": "headphones",
-     "hair": "curly",
-     "hair_color": "dunkelbraun",
-     "gender": "m",
-     "skin": "hell"
-    },
-    "kumpel": {
-     "shirt": "rot",
-     "hat": "",
-     "hair": "short",
-     "hair_color": "blond",
-     "gender": "m",
-     "skin": "weiß"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Ein Gamer sitzt nachts am leuchtenden PC-Bildschirm mit Headset.",
-     "text": "Diese düstere Legende über den Null-Spieler hält Zocker nachts wach.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "shot": "wide",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Null-Spieler"
-     ],
-     "status": "VOICE: AKTIV",
-     "overlay": {
-      "type": "tag",
-      "text": "URBAN LEGEND"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "image": "Diese düstere Legende über den Null-Spieler hält Zocker nachts wach.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": ""
-    },
-    {
-     "see": "Das Handy zeigt eine Benachrichtigung über einen beitretenden User.",
-     "text": "Und plötzlich taucht er ohne Einladung in absolut geschützten Voice-Chats auf.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "phone"
-     ],
-     "shot": "graphic",
-     "graphic": {
-      "type": "phone",
-      "mode": "lock",
-      "value": "02:14",
-      "kicker": "DISCORD",
-      "text": "Benutzer 'User_0' ist dem Kanal beigetreten."
-     },
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "ohne Einladung"
-     ],
-     "overlay": null,
-     "actors": [],
-     "image": "Und plötzlich taucht er ohne Einladung in absolut geschützten Voice-Chats auf.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du zockst entspannt nachts im dunklen Zimmer mit Kumpel im Stream.",
-     "text": "Stell dir vor: Es ist zwei Uhr nachts und du zockst mit einem Freund.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "computer",
-      "konsole"
-     ],
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zwei Uhr"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "2:00 UHR NACHTS"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "image": "Stell dir vor: Es ist zwei Uhr nachts und du zockst mit einem Freund.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik eines Discord-Kanals mit Schloss-Symbol.",
-     "text": "Euer privater Kanal ist mit einem Passwort geschützt und absolut niemand sonst hat Zugang.",
-     "who": [],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "shot": "graphic",
-     "graphic": {
-      "type": "badge",
-      "kicker": "VOICE-CHANNEL",
-      "text": "PRIVAT & GESPERRT"
-     },
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Passwort geschützt"
-     ],
-     "overlay": null,
-     "actors": [],
-     "image": "Euer privater Kanal ist mit einem Passwort geschützt und absolut niemand sonst hat Zugang.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Plötzlich ertönt der Beitritts-Sound, der Gamer schaut irritiert auf den Bildschirm.",
-     "text": "Plopp! Der Beitritts-Sound ertönt kurz und ein dritter User erscheint in eurer Liste.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "shot": "wide",
-     "camera": "shake",
-     "sfx": "pop",
-     "highlight": [
-      "dritter User"
-     ],
-     "status": "USER: 3/2",
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "image": "Plopp! Der Beitritts-Sound ertönt kurz und ein dritter User erscheint in eurer Liste.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": ""
-    },
-    {
-     "see": "Nahaufnahme vom Bildschirm: Kein Profilbild, nur schwarzer Kreis und Name Null.",
-     "text": "Kein Avatar, kein Name, nur ein pechschwarzes Feld und ein Stummschalt-Symbol.",
-     "who": [],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "display"
-     ],
-     "shot": "insert",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "pechschwarzes Feld"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "KEINE USER-ID"
-     },
-     "actors": [],
-     "image": "Kein Avatar, kein Name, nur ein pechschwarzes Feld und ein Stummschalt-Symbol.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Kumpel zuckt verwirrt die Achseln am Mikrowelle/Headset.",
-     "text": "Du fragst deinen Kumpel, aber auch er hat diesen komischen Gast nicht eingeladen.",
-     "who": [
-      "kumpel"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "nicht eingeladen"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "kumpel",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "image": "Du fragst deinen Kumpel, aber auch er hat diesen komischen Gast nicht eingeladen.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik einer Audio-Welle, die ganz flach bleibt.",
-     "text": "Er sagt kein einziges Wort und die Audioanzeige schlägt minutenlang überhaupt nicht aus.",
-     "who": [],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "shot": "graphic",
-     "graphic": {
-      "type": "pulse",
-      "value": "0 dB",
-      "label": "INAKTIV"
-     },
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "kein einziges Wort"
-     ],
-     "overlay": null,
-     "actors": [],
-     "image": "Er sagt kein einziges Wort und die Audioanzeige schlägt minutenlang überhaupt nicht aus.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Gamer drückt genervt auf die Maus, um den User zu kicken.",
-     "text": "Also klickst du auf Kicken – aber warum reagiert der Server plötzlich nicht mehr auf dich?",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "shot": "close",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "reagiert einfach nicht"
-     ],
-     "status": "KICK: FEHLER",
-     "overlay": {
-      "type": "stamp",
-      "text": "FEHLER",
-      "color": "red"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "image": "Also klickst du auf Kicken – aber warum reagiert der Server plötzlich nicht mehr auf dich?",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": ""
-    },
-    {
-     "see": "Das Headset leuchtet grün auf, ein Rauschen ertönt.",
-     "text": "Erwartest du einen gewöhnlichen Bot-Fehler? Falsch, denn plötzlich beginnt es leise zu knistern.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "leise zu knistern"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "image": "Erwartest du einen gewöhnlichen Bot-Fehler? Falsch, denn plötzlich beginnt es leise zu knistern.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik eines Audiologs mit ausschlagenden Frequenzen.",
-     "text": "Es klingt wie Atemzüge, die mit kurzer Verzögerung exakt deine eigenen Atemzüge doppeln.",
-     "who": [],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "shot": "wide",
-     "graphic": {
-      "type": "compare",
-      "left": "DEIN ATEM",
-      "right": "SIGNAL X",
-      "value": "20 ms",
-      "sub": "SYNCHRON"
-     },
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "exakt deine Atemzüge"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "image": "Es klingt wie Atemzüge, die mit kurzer Verzögerung exakt deine eigenen Atemzüge doppeln.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Gamer nimmt schockiert das Headset ab und lauscht im Raum.",
-     "text": "Du hältst die Luft an und das Geräusch stoppt – doch was taucht im Textkanal auf?",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "shot": "close",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "stoppt augenblicklich"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "0,0 SEKUNDEN"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "image": "Du hältst die Luft an und das Geräusch stoppt – doch was taucht im Textkanal auf?",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Serverracks blinken in einer unheimlichen Halle.",
-     "text": "Aber wie kann ein fremder Account deine Mikrofonsignale ohne Freigabe im Netzwerk abfangen?",
-     "who": [],
-     "place": "serverroom",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "shot": "graphic",
-     "camera": "pan_left",
-     "sfx": "whoosh",
-     "highlight": [
-      "Netzwerk abfangen"
-     ],
-     "overlay": null,
-     "actors": [],
-     "image": "Aber wie kann ein fremder Account deine Mikrofonsignale ohne Freigabe im Netzwerk abfangen?",
-     "who_desc": "",
-     "place_desc": "dark server room, glowing green server racks, cables on floor",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Sperrbildschirm mit unheimlichen Textzeilen tippt sich ein.",
-     "text": "Plötzlich ploppt eine Chatnachricht im Textkanal auf, geschrieben in gebrochenem Code.",
-     "who": [],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "shot": "graphic",
-     "graphic": {
-      "type": "message",
-      "kicker": "USER_0",
-      "lines": [
-       "SYSTEM_NULL",
-       "ICH HÖRE DICH",
-       "!DURCH DEINE BOXEN"
-      ]
-     },
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "gebrochenem Code"
-     ],
-     "overlay": null,
-     "actors": [],
-     "image": "Plötzlich ploppt eine Chatnachricht im Textkanal auf, geschrieben in gebrochenem Code.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Gamer starrt mit weit aufgerissenen Augen auf den Bildschirm.",
-     "text": "Dort steht wörtlich: Ich sitze nicht in deiner Party, sondern hinter deinem Monitor.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "shot": "wide",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "hinter deinem Monitor"
-     ],
-     "status": "PANIK: 100%",
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "image": "Dort steht wörtlich: Ich sitze nicht in deiner Party, sondern hinter deinem Monitor.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": ""
-    },
-    {
-     "see": "Der Raum wird dunkel, ein Sch Schatten zeichnet sich an der Wand ab.",
-     "text": "Panisch ziehst du sofort den Stromstecker deines Computers aus der Wandsteckdose.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "shot": "wide",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Stromstecker"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "OFFLINE",
-      "color": "red"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "image": "Panisch ziehst du sofort den Stromstecker deines Computers aus der Wandsteckdose.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Monitor geht aus, aber ein Flüstern kommt aus den PC-Lautsprechern.",
-     "text": "Der Bildschirm wird schwarz. Doch aus den abgeschalteten Boxen ertönt ein leises Flüstern.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "shot": "close",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "leises Flüstern"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "scared",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "image": "Der Bildschirm wird schwarz. Doch aus den abgeschalteten Boxen ertönt ein leises Flüstern.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Sprechblase taucht über dem ausgeschalteten Lautsprecher auf.",
-     "text": "Die dunkle Stimme murmelte nur ganz ruhig: Mach das Licht bloß nicht aus.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "shot": "close",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Licht nicht aus"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "image": "Die dunkle Stimme murmelte nur ganz ruhig: Mach das Licht bloß nicht aus.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Gamer sitzt erstarrt im Zimmer, blickt zitternd nach vorne.",
-     "text": "Und genau deshalb lässt dich diese gruselige Legende über den Null-Spieler nachts nicht schlafen.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "time": "night",
-     "weather": "",
-     "props": [
-      "computer"
-     ],
-     "shot": "wide",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Null-Spieler"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "image": "Und genau deshalb lässt dich diese gruselige Legende über den Null-Spieler nachts nicht schlafen.",
-     "who_desc": "",
-     "place_desc": "gaming room at night, dark blue atmosphere, glowing PC screen, desk, neon LED strip on wall",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "2:14 UHR · PRIVATE VOICE-PAR",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "monitor"
-  ],
-  "title": "Der Null-Spieler: Die düsterste Legende virtueller Voice-Chats",
-  "created": 1798287876.0362773
- },
  "2026-12-26 21:00": {
   "category": "comedy",
   "topic": "Vier peinliche Pannen, die jedem im Fitnessstudio passieren – und warum mein eigenes Laufband mich am Ende öffentlich gedemütigt hat",
@@ -2847,5 +2142,700 @@
   ],
   "title": "Schlafparalyse ungelöst: Warum bist du wach, aber gelähmt?",
   "created": 1798374199.14832
+ },
+ "2026-12-27 21:00": {
+  "category": "fakten",
+  "topic": "5 eklige Dinge, die dein Körper jeden Tag unbemerkt tut",
+  "trend": null,
+  "script": {
+   "title": "5 eklige Dinge, die dein Körper jeden Tag tut",
+   "description": "Dein Körper produziert täglich Liter an Schleim und Schweiß.\nHier siehst du fünf eklige Dinge, die völlig normal sind.\nWelches Körperprodukt findest du am ehesten eklig?",
+   "hashtags": [
+    "#shorts",
+    "#fyp",
+    "#viral",
+    "#fakten",
+    "#körper",
+    "#wissen",
+    "#eklig",
+    "#gesundheit"
+   ],
+   "tags": [
+    "körper fakten",
+    "eklige dinge",
+    "biologie",
+    "gesundheit",
+    "alltagswissen",
+    "wissenschaft",
+    "menschlicher körper",
+    "wissenswertes"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "insekt"
+    ],
+    "weather": "",
+    "image": "Close-up of a cartoon person looking disgusted with big wide eyes, neon colors, bold simple composition, empty space in the upper third for text",
+    "text": "DEIN KÖRPER TUT DAS"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "kurz",
+     "hair_color": "braun",
+     "gender": "m",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Fünf eklige Dinge, die dein Körper täglich unbemerkt tut.",
+     "image": "Character in bedroom surrounded by tiny floating dust particles representing skin flakes",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Hautschuppen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "MILLIONEN SCHUPPEN"
+     },
+     "see": "Fünf eklige Dinge, die dein Körper täglich unbemerkt tut als Titelkarte im Schlafzimmer.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie landen im Bett und füttern dort Millionen kleine Milben.",
+     "image": "Character looking down at the mattress with a shocked face expression",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Milben"
+     ],
+     "overlay": null,
+     "see": "Milben krabbeln im Bettlaken und werden gefüttert.",
+     "time": "night",
+     "props": [
+      "tardigrade"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zweitens: Du denkst, deine Nase ist sauber? Falsch – du produzierst ständig Nasenschleim.",
+     "image": "Character sleeping in bed with a small green slime bubble near the nose",
+     "who": [
+      "du"
+     ],
+     "place": "bathroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Nasenschleim"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NUMMER 2"
+     },
+     "see": "Du sitzt im Badezimmer und fasst dir an die Nase.",
+     "time": "day",
+     "props": [
+      "glass"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deine Nase schluckt am Tag etwa einen halben Liter davon herunter.",
+     "image": "Character pointing at nose with a disgusted expression",
+     "who": [
+      "du"
+     ],
+     "place": "bathroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "halben Liter"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "SCHLEIM",
+      "value": 0.5,
+      "unit": "LITER"
+     },
+     "see": "Ein halber Liter Nasenschleim als Zähler im Bad.",
+     "time": "day",
+     "props": [
+      "glass"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "swallow",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Drittens schwitzt du pro Tag einen ganzen Liter Fußwasser aus.",
+     "image": "Character holding one foot with a funny grimace",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "pop",
+     "highlight": [
+      "ganzen Liter"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "EIN LITER SCHWEISS"
+     },
+     "see": "Du ziehst die Schuhe aus und schwitzt an den Füßen.",
+     "time": "day",
+     "props": [
+      "schuh"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das reicht locker, um eine kleine Flasche komplett zu füllen.",
+     "image": "Character standing next to a large water cup on the floor",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Tasse"
+     ],
+     "overlay": null,
+     "see": "Eine volle Flasche Fußwasser steht auf dem Tisch.",
+     "time": "day",
+     "props": [
+      "bottle"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "insert",
+     "mood": "tense",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Viertens wachsen dir auf den Wimpern winzige Spinnentiere.",
+     "image": "Close-up of character eyes with tiny cartoon spiders near the eyelashes",
+     "who": [
+      "du"
+     ],
+     "place": "bathroom",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Spinnentiere"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "WINZIGE MILBEN"
+     },
+     "see": "Winzige Spinnentiere auf den Wimpern.",
+     "time": "night",
+     "props": [
+      "tardigrade"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "scary",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie putzen dort nachts deine alten Hautschuppen weg.",
+     "image": "Character blinking rapidly while looking into a handheld mirror",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Hautschuppen"
+     ],
+     "overlay": null,
+     "see": "Die Spinnentiere putzen nachts die Hautschuppen weg.",
+     "time": "night",
+     "props": [
+      "pile"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fünftens produziert dein Mund täglich etwa einen Liter Spucke.",
+     "image": "Character holding cheeks with a funny bulging expression",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "halben Eimer"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "SPUCKEDATEN",
+      "value": 1.5,
+      "unit": "LITER"
+     },
+     "see": "Ein Liter Spucke wird im Mund produziert.",
+     "time": "day",
+     "props": [
+      "glass"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das sind im Laufe eines langen Lebens mehrere große Swimmingpools.",
+     "image": "Character standing next to a large blue swimming pool filled with water",
+     "who": [
+      "du"
+     ],
+     "place": "worldmap",
+     "camera": "pan_right",
+     "sfx": "boom",
+     "highlight": [
+      "Swimmingpools"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "VIEL WASSER"
+     },
+     "see": "Mehrere große Swimmingpools als Grafik.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein ganzer Körper arbeitet rund um die Uhr als Fabrik.",
+     "image": "Character looking at hands with glowing working gears floating around",
+     "who": [
+      "du"
+     ],
+     "place": "serverroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Fabrik"
+     ],
+     "overlay": null,
+     "see": "Dein Körper arbeitet wie eine Fabrik.",
+     "time": "day",
+     "props": [
+      "rechner"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dabei entstehen Dinge, die du lieber niemals genauer wissen wolltest.",
+     "image": "Character covering face with both hands in mock horror",
+     "who": [
+      "du"
+     ],
+     "place": "lab",
+     "camera": "shake",
+     "sfx": "none",
+     "highlight": [
+      "niemals"
+     ],
+     "overlay": null,
+     "see": "Dinge entstehen, die du nicht wissen willst.",
+     "time": "day",
+     "props": [
+      "mikroskop"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "scary",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zum Glück merkst du im Alltag davon absolut gar nichts.",
+     "image": "Character smiling relaxed while leaning against the bedroom wall",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "alltag"
+     ],
+     "overlay": null,
+     "see": "Du merkst im Alltag absolut gar nichts davon.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Gehirn blendet den ekligen Alltag einfach komplett aus.",
+     "image": "Character pointing finger to the head with a smart smile",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Gehirn"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "GEHIRN TRICK"
+     },
+     "see": "Dein Gehirn blendet den ekligen Alltag aus.",
+     "time": "day",
+     "props": [
+      "kopfhörer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "So bleibst du den ganzen Tag über völlig unbesorgt.",
+     "image": "Character stretching arms up in the air with a happy face",
+     "who": [
+      "du"
+     ],
+     "place": "park",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "unbesorgt"
+     ],
+     "overlay": null,
+     "see": "Du bleibst den ganzen Tag völlig unbesorgt.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Denn wüsstest du Bescheid, könntest du wohl nie wieder schlafen.",
+     "image": "Character looking wide awake with big eyes staring into space",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "wieder schlafen"
+     ],
+     "overlay": null,
+     "see": "Wüsstest du Bescheid, könntest du nie wieder schlafen.",
+     "time": "night",
+     "props": [
+      "candle"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Körper läuft eben leise im Hintergrund wie ein Rechner.",
+     "image": "Character shrugging shoulders with a relaxed expression",
+     "who": [
+      "du"
+     ],
+     "place": "serverroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Hintergrund"
+     ],
+     "overlay": null,
+     "see": "Der Körper läuft leise im Hintergrund wie ein Rechner.",
+     "time": "day",
+     "props": [
+      "rechner"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und verliert dabei jede Minute tausende winzige Hautschuppen.",
+     "image": "Character turning around as tiny glitter particles drop to the floor",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Hautschuppen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ES GEHT WEITER"
+     },
+     "see": "Tausende winzige Hautschuppen fallen jede Minute herab.",
+     "time": "day",
+     "props": [
+      "pile"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "milbe",
+   "fuß",
+   "mund",
+   "swimmingpool"
+  ],
+  "title": "5 eklige Dinge, die dein Körper jeden Tag tut",
+  "created": 1798393150.7557604
  }
 }

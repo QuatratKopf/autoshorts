@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798390500.2400048,
+  "yt_thumb_at": 1798393177.175921,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16077,5 +16077,49 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723956503392111905?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 385,
+  "category": "mysterien",
+  "topic": "Das ungelöste Rätsel der Schlafparalyse: Warum du nachts wach bist, aber deinen Körper nicht bewegen kannst",
+  "status": "rendered",
+  "created": 1798392329.8018358,
+  "title": "Schlafparalyse ungelöst: Warum bist du wach, aber gelähmt?",
+  "description": "Du bist vollkommen wach, aber dein eigener Körper reagiert nicht mehr\nHier siehst du das ungelöste Phänomen der Schlafparalyse und was in deinem Kopf passiert.\nHattest du selbst schon mal eine Schlafparalyse?",
+  "hashtags": [
+   "#shorts",
+   "#schlafparalyse",
+   "#mysterien",
+   "#wissen",
+   "#gruselig",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "Schlafparalyse",
+   "Schlafparalyse erklärt",
+   "Warum kann ich mich nachts nicht bewegen",
+   "Schlafstörung",
+   "Traumphase",
+   "Gehirnphänomen",
+   "Mysteriös",
+   "Wissenschaft"
+  ],
+  "thumb_text": "GEFANGEN IM SCHLAF",
+  "missing": [
+   "schatten"
+  ],
+  "cover_ms": 87960,
+  "yt_duration": 52.6,
+  "duration": 87.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch schatten. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]
