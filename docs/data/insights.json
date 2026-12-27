@@ -1,5 +1,5 @@
 {
- "updated": 1798377903.5999696,
+ "updated": 1798379722.9210858,
  "enough": true,
  "counted": 116,
  "total": 118,
@@ -63,7 +63,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 11,
-   "avg_views": 1552,
+   "avg_views": 1551,
    "avg_likes": 28.3,
    "like_rate": 1.82,
    "avg_score": 1981
@@ -81,7 +81,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 8,
-   "avg_views": 1335,
+   "avg_views": 1336,
    "avg_likes": 37.4,
    "like_rate": 2.8,
    "avg_score": 1915
@@ -147,9 +147,9 @@
   "jeden",
   "nachricht",
   "scheibe",
-  "klassikers",
   "jede",
-  "eines"
+  "eines",
+  "klassikers"
  ],
  "top": [
   {
