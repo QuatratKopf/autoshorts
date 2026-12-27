@@ -1,731 +1,4 @@
 {
- "2026-12-26 21:00": {
-  "category": "comedy",
-  "topic": "Vier peinliche Pannen, die jedem im Fitnessstudio passieren – und warum mein eigenes Laufband mich am Ende öffentlich gedemütigt hat",
-  "trend": null,
-  "script": {
-   "title": "Vier peinliche Fitnessstudio-Pannen und mein Laufband",
-   "description": "Was passiert wirklich, wenn man im Fitnessstudio komplett versagt?\nErlebe vier Pannen und die Rache der Maschinen.\nWirst du jemals wieder freiwillig Sport machen?",
-   "hashtags": [
-    "#shorts",
-    "#fitness",
-    "#fail",
-    "#gym",
-    "#comedy",
-    "#relatable",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "fitnessstudio",
-    "peinliche pannen",
-    "laufband",
-    "Sport Fail",
-    "Gym Comedy",
-    "alltag",
-    "eskalation"
-   ],
-   "thumbnail": {
-    "place": "station",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "hantel"
-    ],
-    "weather": "",
-    "image": "Close up of a shocked person on a speeding treadmill, gym background, funny expression",
-    "text": "LAUFBAND RÄCHT SICH"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hair": "curly",
-     "hair_color": "braun",
-     "gender": "w"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Vier peinliche Fitnessstudio-Pannen, die absolut jeder schon erlebt hat.",
-     "image": "Du stehst im Fitnessstudio und schaust verwirrt auf eine Hantel",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "blamiert"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "tag",
-      "text": "GYM PANIK"
-     },
-     "see": "Vier peinliche Fitnessstudio-Pannen im Fitnessstudio",
-     "time": "day",
-     "props": [
-      "hantel"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Nummer eins ist der Klassiker mit dem verklemmten Gewichtsblock.",
-     "image": "Du ziehst an einer schweren Hantel und bewegst dich keinen Zentimeter",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Gewichtsblock"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Ein verklemmter Gewichtsblock im Fitnessstudio",
-     "time": "day",
-     "props": [
-      "hantel"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Du ziehst mit absolut jeder Kraft und reißt fast den ganzen Turm um.",
-     "image": "Du ziehst panisch an der Maschine, während die Gewichte klappern",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Turm um"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "card",
-      "text": "FAST TOT"
-     },
-     "see": "Du ziehst mit ganzer Kraft am Turm",
-     "time": "day",
-     "props": [
-      "hantel"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Alle schauen dich an als hättest du gerade ein Verbrechen begangen.",
-     "image": "Leute im Fitnessstudio drehen sich um und starren dich streng an",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Verbrechen"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Alle schauen dich im Fitnessstudio an",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Nummer zwei erwischt dich beim Trinken aus der viel zu großen Wasserflasche.",
-     "image": "Du trinkst aus einer riesigen Sportflasche und verschüttest alles",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Wasserflasche"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "tag",
-      "text": "ÜBERSCHWEMMUNG"
-     },
-     "see": "Du trinkst aus einer viel zu großen Wasserflasche",
-     "time": "day",
-     "props": [
-      "flasche"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "drink",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Ein ganzer Liter landet direkt auf deinem eigenen nagelneuen Hoodie.",
-     "image": "Wasser läuft über deinen Pullover und du guckst traurig",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "ganzer Liter"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Ein ganzer Liter landet direkt auf dem nagelneuen Hoodie",
-     "time": "day",
-     "props": [
-      "flasche",
-      "jacke"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "sad",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Nummer drei passiert auf dem Fahrradtrainer im hellen Scheinwerferlicht.",
-     "image": "Du sitzt auf einem Ergometer und fällst fast seitlich herunter",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "shake",
-     "sfx": "pop",
-     "highlight": [
-      "Fahrradtrainer"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Auf dem Fahrradtrainer im hellen Scheinwerferlicht",
-     "time": "night",
-     "props": [
-      "bike"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Dein linker Fuß verheddert sich so unglücklich in den Pedalen.",
-     "image": "Dein Schuh steckt im Pedal fest und du kämpfst dagegen",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Pedalen"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "card",
-      "text": "FUSS WEG"
-     },
-     "see": "Dein linker Fuß verheddert sich in den Pedalen",
-     "time": "night",
-     "props": [
-      "bike",
-      "schuh"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "fall",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Du machst eine halbe Rolle rückwärts und landest im Geräteständer.",
-     "image": "Du liegst verdreht zwischen verschiedenen Hanteln auf dem Boden",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Rolle rückwärts"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Du machst eine halbe Rolle rückwärts und landest im Geräteständer",
-     "time": "night",
-     "props": [
-      "shelf"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "fall",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Nummer vier ist die absolute Krönung auf dem alten Laufband.",
-     "image": "Du stehst vor einem riesigen elektrischen Laufband und schluckst",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Laufband"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "tag",
-      "text": "FINAL BOSS"
-     },
-     "see": "Nummer vier ist die absolute Krönung auf dem alten Laufband",
-     "time": "day",
-     "props": [
-      "konsole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Ich drücke auf Start und das Ding beschleunigt sofort auf Maximum.",
-     "image": "Das Laufband dreht sich rasend schnell und du rennst um dein Leben",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "Maximum"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "counter",
-      "label": "KM/H",
-      "value": 25
-     },
-     "see": "Ich drücke auf Start und das Laufband beschleunigt sofort",
-     "time": "day",
-     "props": [
-      "konsole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Es piept laut und wirft mich im Eiltempo einfach ab.",
-     "image": "Du fliegst im hohen Bogen durch die Luft und schaust entsetzt",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "wirft mich ab"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Es piept laut und wirft mich im Eiltempo einfach ab",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "fall",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Ich fliege durch den Raum, doch wo lande ich wohl?",
-     "image": "Du landest mitten in einer offenen Popcornmaschine voller Mais",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Popcornmaschine"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Ich fliege durch den Raum, doch wo lande ich wohl",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "float",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Überall fliegen weiße Körner und ich sehe aus wie ein Schneemann.",
-     "image": "Du stehst voller Popcorn auf und schüttelst dich ungläubig ab",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Schneemann"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Überall fliegen weiße Körner und ich sehe aus wie ein Schneemann",
-     "time": "day",
-     "props": [
-      "popcorn"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Das Laufband fängt plötzlich an zu grinsen und blinkt rot auf.",
-     "image": "Das Display des Laufbands zeigt ein böses rotes Smiley Gesicht",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "grinsen"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "card",
-      "text": "FEHLER 404"
-     },
-     "see": "Das Laufband fängt plötzlich an zu grinsen und blinkt rot auf",
-     "time": "day",
-     "props": [
-      "monitor"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Aus den Lautsprechern dröhnt eine Roboterstimme mit einer harten Warnung.",
-     "image": "Du hältst dir die Ohren zu und blickst zu den Lautsprechern an der Wand",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Roboterstimme"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Aus den Lautsprechern dröhnt eine Roboterstimme",
-     "time": "day",
-     "props": [
-      "mikrofon"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Das Gerät meinte nur das war erst das sehr milde Aufwärmtraining.",
-     "image": "Du schaust völlig fertig und mit offenem Mund auf das Laufband",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Aufwärmtraining"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Das Gerät meinte nur das war erst das milde Aufwärmtraining",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Jetzt stehe ich hier und muss freiwillig noch eine Runde rennen.",
-     "image": "Du stellst dich wieder auf das rasende Band und seufzt tief",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Runde rennen"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Jetzt stehe ich hier und muss freiwillig noch eine Runde rennen",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Im Fitnessstudio blamiert sich einfach jeder ab und zu gewaltig.",
-     "image": "Du rennst auf dem Laufband und stolperst schon wieder fast",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "blamiert"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Im Fitnessstudio blamiert sich einfach jeder ab und zu gewaltig",
-     "time": "day",
-     "props": [
-      "hantel"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "laugh",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "laufband",
-   "geräteständer"
-  ],
-  "title": "Vier peinliche Fitnessstudio-Pannen und mein Laufband",
-  "created": 1798305942.1850722
- },
  "2026-12-27 13:00": {
   "category": "motivation",
   "topic": "Du bist nicht gestresst – du überdenkst einfach alles.",
@@ -2837,5 +2110,590 @@
   ],
   "title": "5 eklige Dinge, die dein Körper jeden Tag tut",
   "created": 1798393150.7557604
+ },
+ "2026-12-28 13:00": {
+  "category": "tiere",
+  "topic": "Der Basilisk: Das Tier, das die Physik bricht und einfach über Wasser rennt",
+  "trend": null,
+  "script": {
+   "title": "Der Basilisk: Das Tier, das über Wasser rennt",
+   "description": "Wie kann dieses kleine Reptil einfach über einen See laufen?\nEin physikalisches Wunder, das die Biologie komplett austrickst.\nSchaffst du auch nur einen Schritt auf dem Wasser?",
+   "hashtags": [
+    "#shorts",
+    "#tierfakten",
+    "#biologie",
+    "#wissen",
+    "#fyp",
+    "#viral",
+    "#tiere"
+   ],
+   "tags": [
+    "basilisk",
+    "tierfakten",
+    "wasserläufer",
+    "reptilien",
+    "tierwelt",
+    "physik",
+    "wissen"
+   ],
+   "thumbnail": {
+    "place": "river",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "wave"
+    ],
+    "weather": "",
+    "image": "A close-up of a green basilisk lizard running across a river surface with water splashing rapidly under its feet, wide eyed, comic style",
+    "text": "ÜBER WASSER LAUFEN"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "basilisk": {
+     "kind": "dino"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Dieser Basilisk rennt einfach über das Wasser.",
+     "image": "A green lizard standing near a riverbank looking adventurous",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Gesetze der Physik"
+     ],
+     "overlay": null,
+     "see": "Eine Echse rennt rasant über die Wasseroberfläche eines Flusses.",
+     "time": "day",
+     "props": [
+      "wave"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und der letzte Trick macht ihn endgültig unaufhaltsam.",
+     "image": "A lizard sprinting fast over the river surface",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "highlight": [
+      "über das offene Wasser"
+     ],
+     "overlay": null,
+     "see": "Du stehst am Fluss und staunst über die Echse.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "basilisk",
+       "action": "point",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Auf der Flucht vor Feinden kennt dieser flinke Überlebenskünstler kein Zögern.",
+     "image": "A lizard running frantically as a shadow looms above",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "kein Zögern"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "VOLLGAS"
+     },
+     "see": "Die Echse flieht blitzschnell vor einem Feind am Ufer.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Bis zu vier Meter pro Sekunde schafft die sogenannte Jesus-Echse.",
+     "image": "A lizard moving at high speed across the water",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "vier Meter"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "GESCHWINDIGKEIT",
+      "value": 4,
+      "unit": "METER PRO SEKUNDE"
+     },
+     "see": "Eine digitale Anzeige zeigt die enorme Geschwindigkeit der Echse.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber wie ist so ein scheinbar unmöglicher Spaziergang überhaupt möglich?",
+     "image": "A lizard stopping and looking up with a curious expression",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "überhaupt möglich"
+     ],
+     "overlay": null,
+     "see": "Du denkst nach und kratzt dich am Kopf am Flussufer.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "basilisk",
+       "action": "think",
+       "emotion": "",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die geheime Waffe liegt in seinen unglaublich spezialisierten Füßen verborgen.",
+     "image": "Close-up of the lizard's wide hind foot with scaled fringes",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "spezialisierten Füßen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "GEHEIME WAFFE"
+     },
+     "see": "Die Echse zeigt ihre spezialisierten Füße in einer Nahaufnahme.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "An den Zehen befinden sich lange, fransige Schuppenhäute als Lamellen.",
+     "image": "Detailed view of scaled fringes expanding on a foot",
+     "who": [],
+     "place": "river",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Schuppenhäute"
+     ],
+     "overlay": null,
+     "see": "Die fransigen Schuppenhäute der Zehen entfalten sich im Detail.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Beim Auftreten schlägt er die Füße extrem schnell auf die Oberfläche.",
+     "image": "A lizard hitting the water hard with its foot, making a splash",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "shake",
+     "sfx": "pop",
+     "highlight": [
+      "extrem schnell"
+     ],
+     "overlay": null,
+     "see": "Die Echse schlägt extrem schnell mit den Füßen auf das Wasser.",
+     "time": "day",
+     "props": [
+      "wave"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dadurch entsteht unter jedem Fuß blitzschnell eine winzige Luftblase.",
+     "image": "Air bubbles trapped under the feet of the running lizard",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "winzige Luftblase"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "LUFTBLASE"
+     },
+     "see": "Unter dem Fuß der Echse entsteht eine winzige Luftblase im Wasser.",
+     "time": "day",
+     "props": [
+      "blase"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Diese Luftblase verhindert, dass er sofort in die Tiefe sinkt.",
+     "image": "A lizard supported by air pockets on the water",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "in die Tiefe sinkt"
+     ],
+     "overlay": null,
+     "see": "Die Luftblase hält die Echse an der Oberfläche.",
+     "time": "day",
+     "props": [
+      "blase"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Bevor die Blase platzt, zieht er den Fuß schon wieder nach oben.",
+     "image": "A lizard lifting its foot rapidly before water collapses",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "nach oben"
+     ],
+     "overlay": null,
+     "see": "Die Echse zieht den Fuß blitzschnell nach oben, bevor die Blase platzt.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein Mensch müsste dafür übrigens unfassbare hundert Kilometer pro Stunde rennen.",
+     "image": "A funny cartoon person running wildly and sinking into a lake",
+     "who": [],
+     "place": "street",
+     "camera": "wide",
+     "sfx": "boom",
+     "highlight": [
+      "hundert Kilometer"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "MENSCH BRÄUCHTE",
+      "value": 100,
+      "unit": "KM/H"
+     },
+     "see": "Ein Mensch müsste unglaublich schnell rennen, dargestellt durch einen Tacho.",
+     "time": "day",
+     "props": [
+      "speedometer"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Unsere Beine wären viel zu schwer für diesen genialen Trick.",
+     "image": "A sad cartoon person sitting by the water with wet shoes",
+     "who": [],
+     "place": "river",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "viel zu schwer"
+     ],
+     "overlay": null,
+     "see": "Du schaust traurig auf deine eigenen Beine am Fluss.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sad",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der kleine Basilisk schafft das dank seines federleichten Körperbaus spielend.",
+     "image": "A lightweight lizard smiling proudly on a lily pad",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "federleichten Körperbaus"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "FEDERLEICHT"
+     },
+     "see": "Die federleichte Echse läuft spielend über das Wasser.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Über zwanzig Meter weit läuft er so über den Fluss.",
+     "image": "A lizard sprinting a long distance across the water surface",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "zwanzig Meter"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "20 METER"
+     },
+     "see": "Die Echse läuft über zwanzig Meter weit über den Fluss.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Erst wenn die Geschwindigkeit nachlässt, schwimmt er wie ein normales Reptil.",
+     "image": "A lizard swimming normally in the water like a fish",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "schwimmt er"
+     ],
+     "overlay": null,
+     "see": "Die Geschwindigkeit lässt nach und die Echse schwimmt wie ein normales Reptil.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Doch an Land wartet oft schon die nächste fiese Überraschung auf ihn.",
+     "image": "A hungry bird watching the lizard from a tree branch",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "shake",
+     "sfx": "tick",
+     "highlight": [
+      "nächste fiese Überraschung"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "GEFAHR"
+     },
+     "see": "Am Ufer lauert bereits ein Feind im Gebüsch auf die Echse.",
+     "time": "day",
+     "props": [
+      "busch"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb springt dieser Meister des Sprintens direkt wieder aufs Wasser.",
+     "image": "A lizard diving back onto the water and running again",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "pan_left",
+     "sfx": "whoosh",
+     "highlight": [
+      "wieder aufs Wasser"
+     ],
+     "overlay": null,
+     "see": "Die Echse springt direkt wieder auf das Wasser, um zu entkommen.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dieser kleine Echsenmann bricht einfach die Gesetze der Physik.",
+     "image": "A green lizard running across the river surface into the distance",
+     "who": [
+      "basilisk"
+     ],
+     "place": "river",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Gesetze der Physik"
+     ],
+     "overlay": null,
+     "see": "Du schaust völlig fassungslos und begeistert auf das Wasser.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "basilisk",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "basilisk",
+   "fuß"
+  ],
+  "title": "Der Basilisk: Das Tier, das über Wasser rennt",
+  "created": 1798403289.7611415
  }
 }

@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798400583.985091,
+  "yt_thumb_at": 1798403308.6338253,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16121,5 +16121,50 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch schatten. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 386,
+  "category": "fakten",
+  "topic": "5 eklige Dinge, die dein Körper jeden Tag unbemerkt tut",
+  "status": "rendered",
+  "created": 1798402395.0806527,
+  "title": "5 eklige Dinge, die dein Körper jeden Tag tut",
+  "description": "Dein Körper macht täglich ekelhafte Dinge, ohne dass du es merkst!\nVon Schleim-Snacks bis zur Säure-Dusche im Magen.\nWelchen Fakt fandest du am ekligsten?",
+  "hashtags": [
+   "#shorts",
+   "#bodyfacts",
+   "#ekelig",
+   "#gesundheit",
+   "#fakten",
+   "#wissen",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "körper fakten",
+   "eklige fakten",
+   "menschlicher körper",
+   "biologie",
+   "wissen shorts",
+   "magen",
+   "haut",
+   "spucke"
+  ],
+  "thumb_text": "EKLIG ABER WAHR",
+  "missing": [
+   "swimmingpool"
+  ],
+  "cover_ms": 78850,
+  "yt_duration": 60.8,
+  "duration": 78.8,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch swimmingpool. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]
