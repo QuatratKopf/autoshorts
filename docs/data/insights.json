@@ -1,5 +1,5 @@
 {
- "updated": 1798338605.0752764,
+ "updated": 1798340422.156731,
  "enough": true,
  "counted": 114,
  "total": 117,
@@ -90,10 +90,10 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 12,
-   "avg_views": 1345,
+   "avg_views": 1346,
    "avg_likes": 35.3,
    "like_rate": 2.63,
-   "avg_score": 1898
+   "avg_score": 1899
   },
   {
    "slug": "nachricht",
@@ -147,9 +147,9 @@
   "jeden",
   "nachricht",
   "jede",
-  "eines",
   "klassikers",
-  "scheibe"
+  "scheibe",
+  "eines"
  ],
  "top": [
   {
