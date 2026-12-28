@@ -1,8 +1,8 @@
 {
- "updated": 1798476679.0442784,
+ "updated": 1798478904.8381445,
  "enough": true,
  "counted": 118,
- "total": 119,
+ "total": 120,
  "needed": 6,
  "categories": [
   {
@@ -12,7 +12,7 @@
    "avg_views": 1584,
    "avg_likes": 78.9,
    "like_rate": 4.98,
-   "avg_score": 2805
+   "avg_score": 2806
   },
   {
    "slug": "liebe",
@@ -30,7 +30,7 @@
    "avg_views": 1781,
    "avg_likes": 47.2,
    "like_rate": 2.65,
-   "avg_score": 2518
+   "avg_score": 2517
   },
   {
    "slug": "comedy",
@@ -66,7 +66,7 @@
    "avg_views": 1554,
    "avg_likes": 28.3,
    "like_rate": 1.82,
-   "avg_score": 1983
+   "avg_score": 1984
   },
   {
    "slug": "storys",
@@ -147,9 +147,9 @@
   "jeden",
   "nachricht",
   "jede",
-  "klassikers",
+  "scheibe",
   "eines",
-  "scheibe"
+  "klassikers"
  ],
  "top": [
   {

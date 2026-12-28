@@ -1,744 +1,4 @@
 {
- "2026-12-27 18:00": {
-  "category": "mysterien",
-  "topic": "Das ungelöste Rätsel der Schlafparalyse: Warum du nachts wach bist, aber deinen Körper nicht bewegen kannst",
-  "trend": null,
-  "script": {
-   "title": "Schlafparalyse ungelöst: Warum bist du wach, aber gelähmt?",
-   "description": "Du bist vollkommen wach, aber dein eigener Körper reagiert nicht mehr\nHier siehst du das ungelöste Phänomen der Schlafparalyse und was in deinem Kopf passiert.\nHattest du selbst schon mal eine Schlafparalyse?",
-   "hashtags": [
-    "#shorts",
-    "#schlafparalyse",
-    "#mysterien",
-    "#wissen",
-    "#gruselig",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "Schlafparalyse",
-    "Schlafparalyse erklärt",
-    "Warum kann ich mich nachts nicht bewegen",
-    "Schlafstörung",
-    "Traumphase",
-    "Gehirnphänomen",
-    "Mysteriös",
-    "Wissenschaft"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a person lying in bed with eyes wide open in sheer terror, dark bedroom, shadowy figure in the background, high contrast, top third clear for text",
-    "text": "GEFANGEN IM SCHLAF"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "grau",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "dunkelbraun",
-     "gender": "m",
-     "skin": "hell"
-    },
-    "gehirn": {
-     "kind": "brain"
-    },
-    "monster": {
-     "kind": "ghost"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Du liegst nachts im Bett, deine Augen sind weit geöffnet, aber du kannst dich absolut gar nicht bewegen.",
-     "text": "Mitten in der Nacht wach sein und keinen Muskel bewegen.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "vollkommen wach",
-      "kein Muskel"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "clock"
-     ],
-     "mood": "scary",
-     "shot": "wide",
-     "overlay": null,
-     "image": "Mitten in der Nacht wach sein und keinen Muskel bewegen.",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein bedrohlicher dunkler Schatten taucht langsam im Raum neben dem Bett auf.",
-     "text": "Und das absolut Unheimlichste daran ist das reine Halluzinations-Rätsel.",
-     "who": [
-      "monster"
-     ],
-     "place": "zimmer",
-     "camera": "pan_left",
-     "sfx": "boom",
-     "highlight": [
-      "Unheimlichste",
-      "Halluzinations-Rätsel"
-     ],
-     "actors": [
-      {
-       "id": "monster",
-       "action": "talk",
-       "emotion": "angry",
-       "pos": "left",
-       "speaks": false
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "scary",
-     "shot": "event",
-     "overlay": null,
-     "image": "Und das absolut Unheimlichste daran ist das reine Halluzinations-Rätsel.",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Infografik zeigt, wie viele Menschen dieses Phänomen mindestens einmal im Leben erleben.",
-     "text": "Viele Menschen erleben dieses seltsame Phänomen mindestens ein einziges Mal in ihrem Leben.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "dreißig Prozent"
-     ],
-     "actors": [],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "BETROFFENE MENSCHEN",
-      "value": "30 %",
-      "label": "MIND. EINMAL IM LEBEN"
-     },
-     "overlay": null,
-     "image": "Viele Menschen erleben dieses seltsame Phänomen mindestens ein einziges Mal in ihrem Leben.",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du versuchst verzweifelt im Bett zu schreien, aber es kommt kein einziger Ton heraus.",
-     "text": "Du willst laut um Hilfe schreien, aber dein Mund bleibt einfach komplett stumm.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "shake",
-     "sfx": "none",
-     "highlight": [
-      "um Hilfe schreien",
-      "komplett stumm"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "panic",
-     "shot": "close",
-     "overlay": {
-      "type": "stamp",
-      "text": "STUMM",
-      "color": "red"
-     },
-     "image": "Du willst laut um Hilfe schreien, aber dein Mund bleibt einfach komplett stumm.",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Schautafel im Labor zeigt den Schlafzyklus mit der REM-Traumphase.",
-     "text": "Wissenschaftlich passiert das genau in der sogenannten REM-Phase beim Träumen.",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Wissenschaftlich",
-      "REM-Phase"
-     ],
-     "actors": [],
-     "time": "day",
-     "weather": "",
-     "props": [
-      "monitor"
-     ],
-     "mood": "calm",
-     "shot": "event",
-     "overlay": {
-      "type": "card",
-      "text": "REM-PHASE"
-     },
-     "image": "Wissenschaftlich passiert das genau in der sogenannten REM-Phase beim Träumen.",
-     "who_desc": "",
-     "place_desc": "scientific sleep laboratory with neon screens and brain scanners",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Gehirn als Figur betätigt einen Schalter, um die Muskeln im Schlaf abzuschalten.",
-     "text": "Dein Gehirn schaltet dabei normalerweise deine komplette Körpermuskulatur ab.",
-     "who": [
-      "gehirn"
-     ],
-     "place": "lab",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Gehirn",
-      "Körpermuskulatur"
-     ],
-     "actors": [
-      {
-       "id": "gehirn",
-       "action": "point",
-       "emotion": "happy",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [
-      "schalter"
-     ],
-     "mood": "calm",
-     "shot": "wide",
-     "overlay": null,
-     "image": "Dein Gehirn schaltet dabei normalerweise deine komplette Körpermuskulatur ab.",
-     "who_desc": "",
-     "place_desc": "scientific sleep laboratory with neon screens and brain scanners",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schläfst tief im Bett, während dein Körper schlaff ruht.",
-     "text": "Das schützt dich davor, geträumte Bewegungen auszuführen, doch was passiert bei einer Schlafparalyse?",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "schützt dich",
-      "geträumten Bewegungen"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sleep",
-       "emotion": "happy",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "mood": "calm",
-     "shot": "wide",
-     "overlay": {
-      "type": "note",
-      "title": "SCHUTZMECHANISMUS",
-      "text": "Muskeln bleiben inaktiv"
-     },
-     "image": "Das schützt dich davor, geträumte Bewegungen auszuführen, doch was passiert bei einer Schlafparalyse?",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein zuckender Blitz verbindet das wache Gehirn mit dem blockierten Körper.",
-     "text": "Aber bei einer Schlafparalyse wacht das Bewusstsein einfach ein paar Minuten zu früh auf.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "Bewusstsein",
-      "zu früh auf"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "blink",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "mood": "tense",
-     "shot": "wide",
-     "overlay": null,
-     "image": "Aber bei einer Schlafparalyse wacht das Bewusstsein einfach ein paar Minuten zu früh auf.",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Zeitschaltuhr tickt, während die Lähmung im Bett anhält.",
-     "text": "Der Körper bleibt gefangen, während die Gedanken bereits blitzschnell arbeiten.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Körper bleibt gefangen",
-      "Gedanken"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "worried",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [
-      "clock"
-     ],
-     "mood": "tense",
-     "shot": "wide",
-     "overlay": {
-      "type": "card",
-      "text": "PARALYSE"
-     },
-     "image": "Der Körper bleibt gefangen, während die Gedanken bereits blitzschnell arbeiten.",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zeigt das Herzschlag-Signal, das in der Panik steil ansteigt.",
-     "text": "Herzschlag und Atmung laufen normal weiter, doch warum bricht trotzdem sofort Panik aus?",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Herzschlag",
-      "Panik"
-     ],
-     "actors": [],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "mood": "panic",
-     "shot": "graphic",
-     "graphic": {
-      "type": "pulse",
-      "value": "130",
-      "label": "HERZFREQUENZ STEIGT"
-     },
-     "overlay": null,
-     "image": "Herzschlag und Atmung laufen normal weiter, doch warum bricht trotzdem sofort Panik aus?",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du denkst, es liegt an einem Herzfehler, doch eine Finte stellt die echte Ursache klar.",
-     "text": "Du denkst vielleicht, das ist ein tödlicher Herzfehler. Falsch, die Lähmung ist harmlos.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Falsch",
-      "harmlos"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "worried",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "mood": "tense",
-     "shot": "close",
-     "overlay": {
-      "type": "stamp",
-      "text": "HARMLOS",
-      "color": "green"
-     },
-     "image": "Du denkst vielleicht, das ist ein tödlicher Herzfehler. Falsch, die Lähmung ist harmlos.",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Schatten über dem Bett wird größer und bedrohlicher.",
-     "text": "Bleibt die Frage, warum fast alle Betroffenen dieselbe gruselige Gestalt im Raum sehen.",
-     "who": [
-      "monster"
-     ],
-     "place": "zimmer",
-     "camera": "pan_right",
-     "sfx": "whoosh",
-     "highlight": [
-      "dieselbe gruselige Gestalt"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "monster",
-       "action": "idle",
-       "emotion": "angry",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "scary",
-     "shot": "event",
-     "overlay": null,
-     "image": "Bleibt die Frage, warum fast alle Betroffenen dieselbe gruselige Gestalt im Raum sehen.",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Weltkarte zeigt Berichte über den Schattenmann in verschiedenen Kulturen.",
-     "text": "Forscher wissen, dass diese Halluzination weltweit vorkommt, aber wie entsteht sie überhaupt?",
-     "who": [],
-     "place": "worldmap",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "weltweit",
-      "allen Kontinenten"
-     ],
-     "actors": [],
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "map",
-      "text": "HALLUZINATIONEN WELTWEIT",
-      "value": "germany,france,uk,italy"
-     },
-     "overlay": null,
-     "image": "Forscher wissen, dass diese Halluzination weltweit vorkommt, aber wie entsteht sie überhaupt?",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Gehirn als Figur versinkt im Nebel aus Angst und Traumresten.",
-     "text": "Weil dein Gehirn in Todesangst gerät, erzeugt es automatisch ein verändertes Traumbild.",
-     "who": [
-      "gehirn"
-     ],
-     "place": "lab",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Todesangst",
-      "Traumbild"
-     ],
-     "actors": [
-      {
-       "id": "gehirn",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "mood": "tense",
-     "shot": "wide",
-     "overlay": null,
-     "image": "Weil dein Gehirn in Todesangst gerät, erzeugt es automatisch ein verändertes Traumbild.",
-     "who_desc": "",
-     "place_desc": "scientific sleep laboratory with neon screens and brain scanners",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Gehirn projiziert die Angst direkt in die Wahrnehmung des Raumes.",
-     "text": "Es erklärt die Lähmung durch eine Bedrohung, aber welche Faktoren lösen diesen Zustand aus?",
-     "who": [
-      "gehirn"
-     ],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "äußere Bedrohung"
-     ],
-     "actors": [
-      {
-       "id": "gehirn",
-       "action": "point",
-       "emotion": "angry",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "time": "day",
-     "weather": "",
-     "props": [],
-     "mood": "calm",
-     "shot": "wide",
-     "overlay": {
-      "type": "card",
-      "text": "FEHLINTERPRETATION"
-     },
-     "image": "Es erklärt die Lähmung durch eine Bedrohung, aber welche Faktoren lösen diesen Zustand aus?",
-     "who_desc": "",
-     "place_desc": "scientific sleep laboratory with neon screens and brain scanners",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Liste mit Auslösern wie Schlafmangel, Stress und falscher Schlafposition schwebend im Raum.",
-     "text": "Hauptauslöser sind vor allem extremer Schlafmangel, viel Stress oder flaches Schlafen auf dem Rücken.",
-     "who": [],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Schlafmangel",
-      "Stress"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sleep",
-       "emotion": "worried",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "mood": "calm",
-     "shot": "wide",
-     "overlay": {
-      "type": "checklist",
-      "title": "AUSLÖSER",
-      "items": [
-       [
-        "Schlafmangel",
-        true
-       ],
-       [
-        "Stress",
-        true
-       ],
-       [
-        "Rückenlage",
-        true
-       ]
-      ]
-     },
-     "image": "Hauptauslöser sind vor allem extremer Schlafmangel, viel Stress oder flaches Schlafen auf dem Rücken.",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schläfst entspannt auf der Seite und das Schreckgespenst verschwindet.",
-     "text": "Schläfst du auf der Seite, sinkt das Risiko, aber wie kommst du aus der Starre heraus?",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_out",
-     "sfx": "pop",
-     "highlight": [
-      "auf der Seite",
-      "risiko sinkt"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sleep",
-       "emotion": "happy",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [],
-     "mood": "calm",
-     "shot": "wide",
-     "overlay": null,
-     "image": "Schläfst du auf der Seite, sinkt das Risiko, aber wie kommst du aus der Starre heraus?",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du machst die Augen im Bett langsam wieder auf, während die Uhr drei Uhr nachts zeigt.",
-     "text": "Am Ende hilft nur ruhiges Atmen, bis die Kontrolle nach wenigen Sekunden vollständig zurückkehrt.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "ruhiges Atmen",
-      "Kontrolle"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "blink",
-       "emotion": "happy",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "",
-     "props": [
-      "clock"
-     ],
-     "mood": "calm",
-     "shot": "close",
-     "overlay": {
-      "type": "tag",
-      "text": "ENTWARNUNG"
-     },
-     "image": "Am Ende hilft nur ruhiges Atmen, bis die Kontrolle nach wenigen Sekunden vollständig zurückkehrt.",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schreckst im Bett hoch, Augen weit geöffnet, als würde die Schleife erneut beginnen.",
-     "text": "Deshalb schreckst du manchmal panisch auf und findest endlich wieder zu deinem normalen Schlaf.",
-     "who": [
-      "du"
-     ],
-     "place": "zimmer",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "panisch auf"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "time": "night",
-     "weather": "dark",
-     "props": [],
-     "mood": "scary",
-     "shot": "wide",
-     "overlay": null,
-     "image": "Deshalb schreckst du manchmal panisch auf und findest endlich wieder zu deinem normalen Schlaf.",
-     "who_desc": "",
-     "place_desc": "dark bedroom at midnight with a bed and a window",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "03:14 UHR · SCHLAFZIMMER",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "schatten"
-  ],
-  "title": "Schlafparalyse ungelöst: Warum bist du wach, aber gelähmt?",
-  "created": 1798374199.14832
- },
  "2026-12-27 21:00": {
   "category": "fakten",
   "topic": "5 eklige Dinge, die dein Körper jeden Tag unbemerkt tut",
@@ -2836,5 +2096,818 @@
   "needs": [],
   "title": "Club-DJ vs. Hochzeits-DJ: Wer verdient mehr?",
   "created": 1798460372.3832352
+ },
+ "2026-12-28 21:00": {
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle deine Pflanzen aus dem Fenster zu werfen – bis am letzten Tag deine alte Zimmerpflanze plötzlich von alleine deine eigene Haustür öffnet.",
+  "trend": null,
+  "script": {
+   "title": "3 Uhr 12. Dein Handy vibriert.",
+   "description": "Drei Uhr zwölf. Dein Handy vibriert.\nEine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Pflanzen wegzuwerfen.\nWirfst du deine Pflanzen sofort aus dem Fenster?",
+   "hashtags": [
+    "#shorts",
+    "#mystery",
+    "#countdown",
+    "#creepy",
+    "#storytime",
+    "#fyp",
+    "#viral",
+    "#unbekannt"
+   ],
+   "tags": [
+    "Mystery-Geschichte",
+    "countdown",
+    "unbekannte nummer",
+    "gruselig",
+    "pflanzen",
+    "zimmerpflanze",
+    "thriller",
+    "handy nachricht"
+   ],
+   "thumbnail": {
+    "place": "livingroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "phone"
+    ],
+    "weather": "",
+    "image": "Close-up of a dark bedroom, a glowing smartphone screen showing an unknown message, terrified facial expression in bed",
+    "text": "UNBEKANNTE NUMMER"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hair": "kurz",
+     "hair_color": "braun",
+     "gender": "w",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Drei Uhr zwölf. Dein Handy vibriert mit einer Warnung.",
+     "image": "Dark bedroom, smartphone glowing on bedside table vibrating",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Drei Uhr zwölf",
+      "Unbekannte Nummer"
+     ],
+     "hud": "3:12 UHR",
+     "overlay": {
+      "type": "phone",
+      "mode": "lock",
+      "value": "03:12",
+      "kicker": "UNBEKANNT",
+      "text": "Neue Nachricht erhalten"
+     },
+     "see": "Du sitzt im dunklen Wohnzimmer, während dein Handy laut vibriert.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "status": ""
+    },
+    {
+     "text": "Du tippst auf das Display und liest die unheimliche Zeile.",
+     "image": "Close up of person tapping glowing phone screen in the dark",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Display",
+      "unheimliche Zeile"
+     ],
+     "overlay": {
+      "type": "message",
+      "kicker": "UNBEKANNT",
+      "lines": [
+       "In sieben Tagen",
+       "beginnt es.",
+       "Wirf deine Pflanzen aus dem Fenster.",
+       "!Öffne niemals die Tür."
+      ]
+     },
+     "see": "Du tippst auf das Display und liest die unheimliche Nachricht.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du hältst es für einen dummen Scherz und löschst die Nachricht sofort.",
+     "image": "Person rolling eyes and swiping away notification on phone",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Scherz",
+      "löschst"
+     ],
+     "overlay": null,
+     "see": "Du hältst es für einen dummen Scherz und löschst die Nachricht sofort.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Doch dann kommt der Beweis. Der Absender weiß alles über dich.",
+     "image": "Phone lighting up again with a new terrifying alert",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Beweis",
+      "weiß alles"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ER WEISS ALLES"
+     },
+     "see": "Auf dem Display erscheint eine neue Warnung, die beweist, dass der Absender alles weiß.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "graphic",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
+     "image": "Open fridge revealing half a pizza and a broken umbrella inside",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Kühlschrank",
+      "halbe Pizza"
+     ],
+     "overlay": null,
+     "see": "Du öffnest den Kühlschrank und siehst die halbe Pizza und den kaputten Regenschirm.",
+     "time": "night",
+     "props": [
+      "fridge",
+      "pizza"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du prüfst es nach und erstarrst. Es stimmt.",
+     "image": "Person staring wide eyed at the open fridge in shock",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "prüfst es",
+      "stimmt"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "WAHR",
+      "color": "red"
+     },
+     "see": "Du starrst auf den Kühlschrank und erstarrst vor Schreck.",
+     "time": "night",
+     "props": [
+      "fridge"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sieben Tage übrig. Der Countdown läuft unerbittlich.",
+     "image": "Digital clock glowing red on the wall",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Sieben Tage",
+      "Countdown"
+     ],
+     "overlay": {
+      "type": "chapter",
+      "value": "7",
+      "text": "TAGE ÜBRIG"
+     },
+     "see": "Der Countdown auf dem Handy läuft unerbittlich weiter.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "An Tag fünf kommt der nächste Befehl. Du sollst keinem Nachbarn vertrauen.",
+     "image": "Person looking through blinds out the window at the dark street",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Tag fünf",
+      "Nachbarn"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "TAG 5"
+     },
+     "see": "Du liest den nächsten Befehl auf dem Display: Vertraue keinem Nachbarn.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Im Fernsehen läuft eine Eilmeldung, doch warum zeigen sie dort dein Gesicht?",
+     "image": "TV screen showing a breaking news alert in a dark living room",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Fernsehen",
+      "Eilmeldung"
+     ],
+     "overlay": {
+      "type": "news",
+      "kicker": "EILMELDUNG",
+      "text": "BERICHTE ÜBER VERMISSTE",
+      "sub": "Polizei ratlos"
+     },
+     "see": "Im Fernsehen läuft eine Eilmeldung und zeigt dein Gesicht.",
+     "time": "night",
+     "props": [
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Tag drei. Die Anweisungen werden immer verrückter.",
+     "image": "Person holding a stack of strange letters and looking confused",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Tag drei",
+      "verrückter"
+     ],
+     "overlay": {
+      "type": "chapter",
+      "value": "3",
+      "text": "TAGE ÜBRIG"
+     },
+     "see": "Tag drei bricht an und die Anweisungen werden immer verrückter.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du kaufst, was man dir sagt, und verbarrikadierst die Türen.",
+     "image": "Person stacking heavy boxes and cans against the front door",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "kaufst",
+      "verbarrikadierst"
+     ],
+     "overlay": null,
+     "see": "Du verbarrikadierst eilig die Türen mit Regalen und Kisten.",
+     "time": "day",
+     "props": [
+      "shelf",
+      "box"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Nachbarn werden misstrauisch und klopfen an deine Wand.",
+     "image": "Angry neighbor pounding on the apartment wall next door",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Nachbarn",
+      "misstrauisch"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "WÄNDE WACKELN"
+     },
+     "see": "Die Nachbarn werden misstrauisch und klopfen laut an deine Wand.",
+     "time": "day",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "worried",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Tag eins. Nur noch wenige Stunden bis zum Ablauf der Frist.",
+     "image": "Phone screen showing digital countdown timer running down fast",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Tag eins",
+      "Frist"
+     ],
+     "overlay": {
+      "type": "chapter",
+      "value": "1",
+      "text": "TAG ÜBRIG"
+     },
+     "see": "Tag eins ist erreicht und nur noch wenige Stunden bleiben.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "graphic",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du hast alle Befehle befolgt. Bis auf einen einzigen.",
+     "image": "Person staring at the old potted plant on the windowsill",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Befehle befolgt",
+      "einen einzigen"
+     ],
+     "overlay": null,
+     "see": "Du hast fast alle Befehle befolgt, bis auf einen einzigen.",
+     "time": "day",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du hast vergessen, die alte Zimmerpflanze auszuwerfen, doch was erwacht jetzt in ihr?",
+     "image": "Close up of a dusty green houseplant sitting quietly in a pot",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "vergessen",
+      "Zimmerpflanze"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "LETZTE PFLANZE"
+     },
+     "see": "Du schaust auf die alte Zimmerpflanze, die du vergessen hast wegzuwerfen.",
+     "time": "day",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Plötzlich fängt die Pflanze an zu wackeln und Blätter fallen ab.",
+     "image": "Houseplant shaking violently on its own, leaves scattering around",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "fängt an zu wackeln",
+      "Blätter fallen"
+     ],
+     "overlay": null,
+     "see": "Plötzlich fängt die Zimmerpflanze an zu wackeln und Blätter fallen ab.",
+     "time": "day",
+     "props": [
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Äste biegen sich und formen plötzlich eine Hand.",
+     "image": "Plant branches twisting and forming a creepy wooden hand",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Äste biegen sich",
+      "Hand"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "WARNUNG",
+      "color": "red"
+     },
+     "see": "Die Äste der Pflanze biegen sich und formen plötzlich eine Hand.",
+     "time": "day",
+     "props": [
+      "tree",
+      "gummihand"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Pflanze dreht sich um und öffnet von alleine deine Haustür.",
+     "image": "Potted plant walking across the floor towards the front door",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "dreht sich um",
+      "Haustür"
+     ],
+     "overlay": null,
+     "see": "Die Pflanze dreht sich um und öffnet von alleine deine Haustür.",
+     "time": "day",
+     "props": [
+      "door",
+      "tree"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Draußen im Flur wartet genau das, worüber niemand sprechen durfte.",
+     "image": "Person staring in absolute terror at the open front door",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_out",
+     "sfx": "boom",
+     "highlight": [
+      "Draußen im Flur",
+      "niemand sprechen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ES IST DA"
+     },
+     "see": "Draußen im Flur wartet genau das, worüber niemand sprechen durfte.",
+     "time": "night",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "3:12 UHR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "3 Uhr 12. Dein Handy vibriert.",
+  "created": 1798478860.1580353
  }
 }

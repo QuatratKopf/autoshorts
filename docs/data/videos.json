@@ -15618,8 +15618,8 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2d0c54d4c6d68824727a4a",
   "error": null,
-  "yt_thumb_at": 1798405207.694584,
-  "yt_thumb_tries": 5,
+  "yt_thumb_at": 1798478898.583472,
+  "yt_thumb_tries": 6,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7722842558073785633?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798476677.1320808,
+  "yt_thumb_at": 1798478900.8300173,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16216,5 +16216,54 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7724327108264086823?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 388,
+  "category": "vergleich",
+  "topic": "Club-DJ gegen Hochzeits-DJ: Wer verdient wirklich mehr?",
+  "status": "published",
+  "created": 1798477580.1245015,
+  "title": "Club-DJ vs. Hochzeits-DJ: Wer verdient mehr?",
+  "description": "Wer verdient mehr: Club-DJ oder Hochzeits-DJ?\nBeide verlangen hohe Gagen für ihre Auftritte.\nFinde heraus, wer am Ende wirklich gewinnt.",
+  "hashtags": [
+   "#shorts",
+   "#money",
+   "#dj",
+   "#finanzen",
+   "#party",
+   "#hochzeit",
+   "#vergleich",
+   "#viral"
+  ],
+  "tags": [
+   "dj gehalt",
+   "club dj verdienst",
+   "hochzeits dj gage",
+   "wer verdient mehr",
+   "dj business",
+   "finanzen vergleichen"
+  ],
+  "thumb_text": "WER VERDIENT MEHR?",
+  "missing": null,
+  "cover_ms": 84247,
+  "yt_duration": 62.7,
+  "duration": 84.1,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b3299f35e35fe5ef74d5a7e",
+  "yt_status": "public",
+  "yt_id": "fUb6bUKGARg",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b3299f35e35fe5ef74d5a7e",
+  "error": null,
+  "yt_thumb_at": 1798478901.293187,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]
