@@ -1,5 +1,5 @@
 {
- "updated": 1798443073.5421534,
+ "updated": 1798444869.6599638,
  "enough": true,
  "counted": 117,
  "total": 118,
@@ -36,10 +36,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 14,
-   "avg_views": 1835,
+   "avg_views": 1837,
    "avg_likes": 41.2,
-   "like_rate": 2.25,
-   "avg_score": 2470
+   "like_rate": 2.24,
+   "avg_score": 2472
   },
   {
    "slug": "mysterien",
@@ -120,7 +120,7 @@
   "mysterien": 1.13,
   "tiere": 0.87,
   "whatif": 0.98,
-  "comedy": 1.13,
+  "comedy": 1.14,
   "vergleich": 0.91,
   "motivation": 1.3,
   "nachricht": 0.7
@@ -128,18 +128,18 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1578 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2203 zu 1679 Punkte).",
-  "Wörter in starken Titeln: hast, angst, faul, jeder, dinge, gänsehaut, körper, deinem."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2204 zu 1679 Punkte).",
+  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, körper."
  ],
  "words_good": [
+  "vier",
   "hast",
   "angst",
   "faul",
   "jeder",
   "dinge",
   "gänsehaut",
-  "körper",
-  "deinem"
+  "körper"
  ],
  "words_bad": [
   "spiegel",
@@ -148,8 +148,8 @@
   "nachricht",
   "jede",
   "eines",
-  "scheibe",
-  "klassikers"
+  "klassikers",
+  "scheibe"
  ],
  "top": [
   {
