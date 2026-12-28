@@ -1,5 +1,5 @@
 {
- "updated": 1798425020.7422335,
+ "updated": 1798426814.550293,
  "enough": true,
  "counted": 117,
  "total": 118,
@@ -63,7 +63,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 11,
-   "avg_views": 1552,
+   "avg_views": 1553,
    "avg_likes": 28.3,
    "like_rate": 1.82,
    "avg_score": 1982
@@ -129,7 +129,7 @@
   "Stärkste Kategorie: 🔥 Motivation (Ø 1578 Aufrufe, 5.11 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2203 zu 1679 Punkte).",
-  "Wörter in starken Titeln: hast, angst, faul, jeder, dinge, gänsehaut, deinem, körper."
+  "Wörter in starken Titeln: hast, angst, faul, jeder, dinge, gänsehaut, körper, deinem."
  ],
  "words_good": [
   "hast",
@@ -138,18 +138,18 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "deinem",
-  "körper"
+  "körper",
+  "deinem"
  ],
  "words_bad": [
   "spiegel",
   "remix",
   "jeden",
   "nachricht",
-  "jede",
   "eines",
-  "klassikers",
-  "scheibe"
+  "jede",
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
