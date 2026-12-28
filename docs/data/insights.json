@@ -1,5 +1,5 @@
 {
- "updated": 1798465868.4935672,
+ "updated": 1798467664.7048612,
  "enough": true,
  "counted": 118,
  "total": 119,
@@ -9,9 +9,9 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 14,
-   "avg_views": 1580,
-   "avg_likes": 78.8,
-   "like_rate": 4.99,
+   "avg_views": 1581,
+   "avg_likes": 78.7,
+   "like_rate": 4.98,
    "avg_score": 2799
   },
   {
@@ -30,16 +30,16 @@
    "avg_views": 1781,
    "avg_likes": 47.2,
    "like_rate": 2.65,
-   "avg_score": 2516
+   "avg_score": 2518
   },
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 14,
-   "avg_views": 1838,
+   "avg_views": 1843,
    "avg_likes": 41.2,
    "like_rate": 2.24,
-   "avg_score": 2472
+   "avg_score": 2478
   },
   {
    "slug": "mysterien",
@@ -115,21 +115,21 @@
   }
  ],
  "weights": {
-  "fakten": 1.15,
+  "fakten": 1.16,
   "grusel": 0.88,
   "mysterien": 1.13,
   "tiere": 0.87,
   "whatif": 0.97,
-  "comedy": 1.13,
+  "comedy": 1.14,
   "vergleich": 0.91,
   "motivation": 1.28,
   "nachricht": 0.7
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1580 Aufrufe, 4.99 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1581 Aufrufe, 4.98 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2206 zu 1679 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, körper."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2207 zu 1679 Punkte).",
+  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, deinem."
  ],
  "words_good": [
   "vier",
@@ -139,7 +139,7 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "körper"
+  "deinem"
  ],
  "words_bad": [
   "spiegel",
@@ -147,20 +147,20 @@
   "jeden",
   "nachricht",
   "scheibe",
-  "jede",
+  "eines",
   "klassikers",
-  "eines"
+  "jede"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2779,
+   "views": 2781,
    "likes": 266,
    "comments": 0,
    "shares": 4,
-   "score": 6929
+   "score": 6931
   },
   {
    "id": 314,
