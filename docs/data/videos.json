@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798457522.7513437,
+  "yt_thumb_at": 1798460392.8235233,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16166,5 +16166,54 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch swimmingpool. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 387,
+  "category": "tiere",
+  "topic": "Der Basilisk: Das Tier, das die Physik bricht und einfach über Wasser rennt",
+  "status": "published",
+  "created": 1798459335.7236917,
+  "title": "Der Basilisk: Das Tier, das über Wasser rennt",
+  "description": "Wie kann dieses kleine Reptil einfach über einen See laufen?\nEin physikalisches Wunder, das die Biologie komplett austrickst.\nSchaffst du auch nur einen Schritt auf dem Wasser?",
+  "hashtags": [
+   "#shorts",
+   "#tierfakten",
+   "#biologie",
+   "#wissen",
+   "#fyp",
+   "#viral",
+   "#tiere"
+  ],
+  "tags": [
+   "basilisk",
+   "tierfakten",
+   "wasserläufer",
+   "reptilien",
+   "tierwelt",
+   "physik",
+   "wissen"
+  ],
+  "thumb_text": "ÜBER WASSER LAUFEN",
+  "missing": null,
+  "cover_ms": 78968,
+  "yt_duration": 53.1,
+  "duration": 78.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b32528aebe476c73cd92966",
+  "yt_status": "public",
+  "yt_id": "sivTrWg5Qx8",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b32528aebe476c73cd92966",
+  "error": null,
+  "yt_thumb_at": 1798460393.1723723,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

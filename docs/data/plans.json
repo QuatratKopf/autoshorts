@@ -1,681 +1,4 @@
 {
- "2026-12-27 13:00": {
-  "category": "motivation",
-  "topic": "Du bist nicht gestresst – du überdenkst einfach alles.",
-  "trend": null,
-  "script": {
-   "title": "Du bist nicht gestresst – du überdenkst einfach alles",
-   "description": "Du bist nicht faul oder gestresst – du denkst einfach nur nach.\nErfahre, wie dein Gehirn dich jeden Tag austrickst und wie du aus der Endlosschleife kommst.\nLohnt sich das Nachdenken oder machst du dich nur selbst verrückt?",
-   "hashtags": [
-    "#shorts",
-    "#fyp",
-    "#viral",
-    "#gedanken",
-    "#mindset",
-    "#psychologie",
-    "#überdenken",
-    "#fokus"
-   ],
-   "tags": [
-    "überdenken",
-    "gedankenkarussell",
-    "stress",
-    "mental health",
-    "produktivität",
-    "fokus",
-    "gehirn",
-    "motivation",
-    "selbstreflexion"
-   ],
-   "thumbnail": {
-    "place": "bedroom",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "scared",
-    "props": [
-     "clock"
-    ],
-    "weather": "",
-    "image": "Close-up of a young person in bed at night, staring wide-eyed at a glowing smartphone, messy room, dark moody lighting with blue phone light, empty space in upper third",
-    "text": "ÜBERDENKST DU NOCH"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "long",
-     "glasses": false,
-     "skin": "hell",
-     "gender": "w",
-     "hair_color": "braun"
-    },
-    "gehirn": {
-     "kind": "brain"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Du bist nicht gestresst, du überdenkst alles.",
-     "image": "Close-up of du sitting on the edge of the bed in a dark bedroom, holding head in hands, looking overwhelmed",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "gestresst",
-      "überdenkst"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Du sitzt im Schlafzimmer und schaust gestresst auf die Uhr.",
-     "time": "night",
-     "props": [
-      "clock"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Dark cozy bedroom with a bed, nightstand, and a lamp casting warm light"
-    },
-    {
-     "text": "Und die letzte Angewohnheit zerstört garantiert deinen ganzen Tag.",
-     "image": "du walking anxiously in a small room, pacing back and forth with a worried facial expression",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "riesigen",
-      "Drama"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Ein Kalenderblatt wird im Zimmer eingeblendet und fällt zu Boden.",
-     "time": "day",
-     "props": [
-      "kalender"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
-    },
-    {
-     "text": "Du planst den Tag bis ins kleinste Detail durch.",
-     "image": "du sitting at a desk, writing rapidly on a notepad with intense focus",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "kleinste",
-      "Detail"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "note",
-      "title": "PLAN",
-      "text": "alles durchdenken"
-     },
-     "see": "Du stehst im Büro und planst mit Notizen an der Wand.",
-     "time": "day",
-     "props": [
-      "post-it"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
-    },
-    {
-     "text": "Und dann passiert etwas Unerwartetes und alles bricht zusammen.",
-     "image": "du dropping a pen in shock, eyes wide open, papers flying off the desk",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Unerwartetes",
-      "bricht"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Ein Stapel Akten bricht im Büro zusammen.",
-     "time": "day",
-     "props": [
-      "aktenstapel"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
-    },
-    {
-     "text": "Aber warum baut dein Gehirn eigentlich ständig Probleme auf, die gar nicht existieren?",
-     "image": "Brain character standing next to du, pointing proudly at a floating cloud of question marks",
-     "who": [
-      "gehirn",
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "pop",
-     "highlight": [
-      "Probleme",
-      "erfinden"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "card",
-      "text": "ALARM IM KOPF"
-     },
-     "see": "Eine Karte schwebt im Raum und zeigt ein großes Fragezeichen.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
-    },
-    {
-     "text": "Du liegst nachts im Bett und analysierst ein Gespräch von vor drei Jahren.",
-     "image": "du lying flat in bed at night with open eyes staring at the ceiling, thinking hard",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "nachts",
-      "analysierst"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "tag",
-      "text": "3 UHR NACHTS"
-     },
-     "see": "Du liegst nachts im Bett und starrt an die Decke.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sleep",
-       "emotion": "sad",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "Dark cozy bedroom with a bed, nightstand, and a lamp casting warm light"
-    },
-    {
-     "text": "Warum habe ich damals bloß diesen Satz gesagt?",
-     "image": "du grabbing hair in frustration while lying in bed, looking totally stressed out",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "damals",
-      "Satz"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Du greifst dir im Dunkeln an den Kopf und denkst nach.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Dark cozy bedroom with a bed, nightstand, and a lamp casting warm light"
-    },
-    {
-     "text": "Niemand außer dir erinnert sich daran.",
-     "image": "Brain character shaking its head sideways, telling du that nobody cares",
-     "who": [
-      "gehirn"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Niemand",
-      "erinnert"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Ein leerer Raum zeigt, dass niemand zusieht.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Doch dein Kopf malt sofort das Schreckensszenario an die Wand.",
-     "image": "du looking terrified as a giant red warning sign appears in the air",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "worst-case",
-      "Wand"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "stamp",
-      "text": "PANIK",
-      "color": "red"
-     },
-     "see": "Ein dunkles Schreckensszenario malt sich an die Wand.",
-     "time": "day",
-     "weather": "storm",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Das kostet dich jeden Tag wertvolle Energie.",
-     "image": "du slumping over the desk, looking completely exhausted and drained of power",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "kostet",
-      "Energie"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "bar",
-      "label": "ENERGIE",
-      "value": 12
-     },
-     "see": "Ein Balken sinkt auf dem Display ab, um Energie zu zeigen.",
-     "time": "day",
-     "props": [
-      "monitor"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
-    },
-    {
-     "text": "Du wartest auf den perfekten Moment, der niemals kommt.",
-     "image": "du standing at a street corner, waiting while people rush past quickly",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "perfekten",
-      "Moment"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Du stehst auf der Straße und wartet ungeduldig.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "A busy city street with tall buildings and passing cars under a cloudy sky"
-    },
-    {
-     "text": "Genug ist genug.",
-     "image": "du turning around sharply with a determined facial expression on the street",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "Genug",
-      "genug"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "stamp",
-      "text": "STOP",
-      "color": "orange"
-     },
-     "see": "Ein Stempel schlägt kräftig auf das Bild.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "angry",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
-    },
-    {
-     "text": "Mach den Kopf aus und fang einfach an.",
-     "image": "du taking a deep breath and stepping forward with confidence",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Kopf",
-      "aus"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Du machst eine entschlossene Handbewegung und gehst los.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "A busy city street with tall buildings and passing cars under a cloudy sky"
-    },
-    {
-     "text": "Der erste Schritt zählt mehr als tausend Gedanken.",
-     "image": "du walking briskly down the street, looking straight ahead with a smile",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "erste",
-      "Schritt"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "card",
-      "text": "EINFACH MACHEN"
-     },
-     "see": "Eine Karte zeigt einen klaren Startpunkt.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
-    },
-    {
-     "text": "Nimm dir nur eine einzige Aufgabe vor.",
-     "image": "du sitting at the desk again, pointing at a single small notebook",
-     "who": [
-      "du"
-     ],
-     "place": "desk",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "eine",
-      "Aufgabe"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Du nimmst dir gezielt eine einzige Aufgabe vor.",
-     "time": "day",
-     "props": [
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": ""
-    },
-    {
-     "text": "Nicht morgen, nicht nächste Woche, sondern genau jetzt.",
-     "image": "du typing on the laptop keyboard with high energy and total focus",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "fast",
-     "sfx": "tick",
-     "highlight": [
-      "nicht",
-      "jetzt"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "tag",
-      "text": "JETZT STARTEN"
-     },
-     "see": "Ein Kalender zeigt den heutigen Tag.",
-     "time": "day",
-     "props": [
-      "kalender"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
-    },
-    {
-     "text": "Du musst nicht perfekt sein, um zu starten.",
-     "image": "du smiling while working, looking relaxed and free of heavy stress",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "perfekt",
-      "starten"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": null,
-     "see": "Du lächelst und machst einfach den ersten Schritt.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "A busy city street with tall buildings and passing cars under a cloudy sky"
-    },
-    {
-     "text": "Handeln schlägt das Grübeln jedes einzelne Mal.",
-     "image": "du closing the notebook with a satisfying motion, looking proud and accomplished",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "boom",
-     "highlight": [
-      "Handeln",
-      "Grübeln"
-     ],
-     "hud": "",
-     "status": "",
-     "overlay": {
-      "type": "stamp",
-      "text": "GEWINNER",
-      "color": "green"
-     },
-     "see": "Ein Stempel schlägt mit voller Kraft ein.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "Modern clean home office with a desk, laptop, and a large window"
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Du bist nicht gestresst – du überdenkst einfach alles",
-  "created": 1798316480.3286064
- },
  "2026-12-27 18:00": {
   "category": "mysterien",
   "topic": "Das ungelöste Rätsel der Schlafparalyse: Warum du nachts wach bist, aber deinen Körper nicht bewegen kannst",
@@ -2695,5 +2018,823 @@
   ],
   "title": "Der Basilisk: Das Tier, das über Wasser rennt",
   "created": 1798403289.7611415
+ },
+ "2026-12-28 18:00": {
+  "category": "vergleich",
+  "topic": "Club-DJ gegen Hochzeits-DJ: Wer verdient wirklich mehr?",
+  "trend": null,
+  "script": {
+   "title": "Club-DJ vs. Hochzeits-DJ: Wer verdient mehr?",
+   "description": "Wer verdient mehr: Club-DJ oder Hochzeits-DJ?\nBeide verlangen hohe Gagen für ihre Auftritte.\nFinde heraus, wer am Ende wirklich gewinnt.",
+   "hashtags": [
+    "#shorts",
+    "#money",
+    "#dj",
+    "#finanzen",
+    "#party",
+    "#hochzeit",
+    "#vergleich",
+    "#viral"
+   ],
+   "tags": [
+    "dj gehalt",
+    "club dj verdienst",
+    "hochzeits dj gage",
+    "wer verdient mehr",
+    "dj business",
+    "finanzen vergleichen"
+   ],
+   "thumbnail": {
+    "place": "office",
+    "time": "day",
+    "actor": "hochzeit_dj",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "money"
+    ],
+    "weather": "",
+    "image": "Close-up of a shocked male wedding DJ in a suit holding a money-counting machine next to a cool club DJ with glowing headphones, high contrast, studio lighting",
+    "text": "WER VERDIENT MEHR?"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "club_dj": {
+     "shirt": "schwarz",
+     "hat": "headphones",
+     "hair": "curly",
+     "hair_color": "dunkelbraun",
+     "glasses": false,
+     "skin": "hell",
+     "gender": "m"
+    },
+    "hochzeit_dj": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "bun",
+     "hair_color": "blond",
+     "glasses": true,
+     "skin": "weiß",
+     "gender": "w"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Zwei DJs stehen auf der Strasse im Duell, im Hintergrund ist ein Club zu sehen.",
+     "text": "Ein Hochzeits-DJ verdient deutlich mehr als die meisten Club-DJs.",
+     "image": "Versus graphic showing Club DJ Alex on the left and Wedding DJ Lisa on the right with a bold VS symbol between them.",
+     "who": [
+      "club_dj",
+      "hochzeit_dj"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Wer zieht"
+     ],
+     "overlay": {
+      "type": "versus",
+      "left": "CLUB-DJ",
+      "right": "HOCHZEITS-DJ",
+      "kicker": "DUELL"
+     },
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "club_dj",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hochzeit_dj",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Grafik zeigt einen grossen Monatsvergleich zwischen den DJs.",
+     "text": "Die echte Monatsabrechnung enthüllt einen gigantischen Unterschied, der dich überraschen wird.",
+     "image": "Close up on a large floating question mark glowing with cash particles.",
+     "who": [],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "gewaltige Überraschung"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "MONATSGEHALT"
+     },
+     "time": "day",
+     "props": [
+      "kalender"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Alex verlangt im heißen Club rund fünfhundert Euro pro Auftritt.",
+     "image": "Club DJ Alex playing music at a DJ booth with a massive crowd dancing.",
+     "who": [
+      "club_dj"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "fünfhundert Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "500 € / NACHT"
+     },
+     "see": "Club-DJ Alex steht im dunklen Club am Mischpult.",
+     "time": "night",
+     "props": [
+      "mischpult"
+     ],
+     "actors": [
+      {
+       "id": "club_dj",
+       "action": "dance",
+       "emotion": "happy",
+       "emote": "music",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "cheer",
+     "backdrop": {
+      "sky": "night",
+      "ground": "road",
+      "elements": [
+       "city"
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Angenommen er legt achtmal im Monat auf, ergibt das viertausend Euro Brutto-Umsatz.",
+     "image": "A large animated counter showing monthly gross revenue increasing rapidly up to four thousand euros.",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "viertausend Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "UMSATZ CLUB",
+      "value": 4000,
+      "unit": "€"
+     },
+     "see": "Ein Geldbetrag wächst auf einem Zähler im Büro.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber teure Musik-Abos, Fahrtkosten und Steuern fressen über die Hälfte auf.",
+     "image": "Club DJ Alex looking worried while pointing at an empty wallet.",
+     "who": [
+      "club_dj"
+     ],
+     "place": "office",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "über die Hälfte"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "ABZÜGE: -55%"
+     },
+     "see": "Alex rechnet im Büro frustriert an Rechnungen und Musik-Abos.",
+     "time": "day",
+     "props": [
+      "rechner"
+     ],
+     "actors": [
+      {
+       "id": "club_dj",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es bleiben Alex am Ende knappe eintausendachthundert Euro netto übrig.",
+     "image": "Club DJ Alex looking disappointed holding a single small stack of money.",
+     "who": [
+      "club_dj"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "eintausendachthundert Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "1.800 € NETTO"
+     },
+     "see": "Alex zeigt auf einen kleinen Restbetrag auf dem Tisch.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "club_dj",
+       "action": "point",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Hochzeits-DJ Lisa fordert dagegen pauschal eintausendfünfhundert Euro pro Buchung.",
+     "image": "Wedding DJ Lisa standing proudly next to professional sound equipment in a decorated hall.",
+     "who": [
+      "hochzeit_dj"
+     ],
+     "place": "diningroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "eintausendfünfhundert Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "1.500 € / FEIER"
+     },
+     "see": "Hochzeits-DJ Lisa steht elegant auf einer Festtafel im Esszimmer.",
+     "time": "day",
+     "props": [
+      "mikrofon"
+     ],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hochzeit_dj",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ihr Konzept: Sie bietet zusätzlich professionelle Moderation und Lichttechnik an.",
+     "image": "Wedding DJ Lisa laughing while pointing at a vintage vinyl record.",
+     "who": [
+      "hochzeit_dj"
+     ],
+     "place": "diningroom",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "denselben Schlager"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "VOLLSERVICE"
+     },
+     "see": "Lisa bedient professionelle Lichttechnik und ein Mikrofon.",
+     "time": "day",
+     "props": [
+      "mikrofon"
+     ],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hochzeit_dj",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mit vier Feiern im Monat erzielt Lisa abends sechstausend Euro Umsatz.",
+     "image": "A counter graphic showing four thousand euros for four gig nights.",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "viertausend Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "UMSATZ HOCHZEIT",
+      "value": 4000,
+      "unit": "€"
+     },
+     "see": "Ein grosser Geldbetrag fliesst auf Lisas Konto.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Im direkten Vergleich hat Lisa damit einen deutlich höheren Bruttoumsatz.",
+     "image": "A side by side bar comparison showing equal revenue bars for both DJs.",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "gleichen Umsatz"
+     ],
+     "overlay": {
+      "type": "compare",
+      "left": "CLUB",
+      "right": "HOCHZEIT",
+      "value": "4.000 €",
+      "sub": "VERGLEICH"
+     },
+     "see": "Eine Vergleichsgrafik zeigt Lisas höheren Bruttoumsatz.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Doch Lisa besitzt eigene Lichtanlagen und spart dadurch teure Leihgebühren.",
+     "image": "Wedding DJ Lisa setting up colorful spotlight equipment with a confident smile.",
+     "who": [
+      "hochzeit_dj"
+     ],
+     "place": "diningroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "spart dadurch"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "VORTEIL",
+      "text": "Eigene Lichtanlage"
+     },
+     "see": "Lisa transportiert stolz ihre eigene Lichtanlage.",
+     "time": "day",
+     "props": [
+      "geräteständer"
+     ],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hochzeit_dj",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Bei ihr bleiben netto satte zweitausendvierhundert Euro, doch wer zahlt dafür den höheren Zeitpreis?",
+     "image": "Wedding DJ Lisa happily counting a thick bundle of bank notes.",
+     "who": [
+      "hochzeit_dj"
+     ],
+     "place": "diningroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "zweitausendvierhundert Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "2.400 € NETTO"
+     },
+     "see": "Lisa freut sich über ihren Nettogewinn im Esszimmer.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hochzeit_dj",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der finanzielle Vorsprung schmilzt jedoch durch höhere Anschaffungskosten.",
+     "image": "Wedding DJ Lisa proudly showing off a shiny new luxury wristwatch.",
+     "who": [
+      "hochzeit_dj"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Markenuhr"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "AUSGABEN"
+     },
+     "see": "Teure Anschaffungen für die Technik belasten das Budget.",
+     "time": "day",
+     "props": [
+      "rechner"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Haken schlägt jetzt aber bei der tatsächlichen Arbeitszeit zu.",
+     "image": "An animated timer graphic ticking rapidly into red warning area.",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "Der Haken"
+     ],
+     "overlay": {
+      "type": "timer",
+      "value": "60:00:00",
+      "kicker": "ARBEITSZEIT"
+     },
+     "see": "Eine Uhr läuft schnell vorwärts auf dem Bildschirm.",
+     "time": "day",
+     "props": [
+      "kalender"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Lisa braucht pro Hochzeit mit Vorgesprächen und Auf- sowie Abbau fünfzehn Stunden.",
+     "image": "Wedding DJ Lisa looking exhausted carrying a heavy speaker box.",
+     "who": [
+      "hochzeit_dj"
+     ],
+     "place": "diningroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "fünfzehn Stunden"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "15 STUNDEN / JOB"
+     },
+     "see": "Lisa baut stundenlang auf einer Hochzeit im Festsaal auf.",
+     "time": "day",
+     "props": [
+      "geräteständer"
+     ],
+     "actors": [
+      {
+       "id": "lisa",
+       "action": "walk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "hochzeit_dj",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Alex legt einfach auf und ist nach exakt vier Stunden fertig.",
+     "image": "Club DJ Alex happily waving goodbye with headphones around his neck.",
+     "who": [
+      "club_dj"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "vier Stunden"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "4 STUNDEN / JOB"
+     },
+     "see": "Alex legt im Club auf und geht nach kurzer Zeit entspannt nach Hause.",
+     "time": "night",
+     "props": [
+      "mischpult"
+     ],
+     "actors": [
+      {
+       "id": "club_dj",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "backdrop": {
+      "sky": "night",
+      "ground": "road",
+      "elements": [
+       "city"
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Umgerechnet erzielt Alex daher den deutlich höheren Stundenlohn in der Nacht.",
+     "image": "A bar chart comparing hourly wage with Alex's bar shooting up higher.",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "höheren Stundenlohn"
+     ],
+     "overlay": {
+      "type": "compare",
+      "left": "ALEX STUNDE",
+      "right": "LISA STUNDE",
+      "value": "56 €/h",
+      "sub": "40 €/h"
+     },
+     "see": "Eine Grafik vergleicht den echten Stundenlohn der beiden DJs.",
+     "time": "day",
+     "props": [
+      "rechner"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mehr Gesamtgeld gewinnt Lisa, aber Alex sichert sich mehr Freizeit.",
+     "image": "Wedding DJ Lisa holding a trophy stamped with GEWINNER text while Alex relaxes in a chair.",
+     "who": [
+      "hochzeit_dj",
+      "club_dj"
+     ],
+     "place": "park",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "gewinnt Lisa"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEWINNER",
+      "color": "green"
+     },
+     "see": "Lisa arbeitet viel, während Alex seine Freizeit im Park geniesst.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "hochzeit_dj",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "club_dj",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "trees",
+       "flowers"
+      ]
+     },
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Veranstalter meinte nur: Wer fleißig arbeitet, hat weniger Zeit.",
+     "image": "Wedding DJ Lisa shaking hands with Club DJ Alex while both smile.",
+     "who": [
+      "hochzeit_dj",
+      "club_dj"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "weniger Zeit"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "FAZIT"
+     },
+     "see": "Ein Veranstalter spricht auf der Strasse über die Arbeitszeit.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "hochzeit_dj",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "club_dj",
+       "action": "idle",
+       "emotion": "",
+       "emote": "",
+       "pos": "right"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "watch",
+     "backdrop": {
+      "sky": "day",
+      "ground": "road",
+      "elements": [
+       "street"
+      ]
+     },
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Club-DJ vs. Hochzeits-DJ: Wer verdient mehr?",
+  "created": 1798460372.3832352
  }
 }
