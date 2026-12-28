@@ -1,5 +1,5 @@
 {
- "updated": 1798489749.4880104,
+ "updated": 1798491682.7784154,
  "enough": true,
  "counted": 118,
  "total": 121,
@@ -9,10 +9,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 14,
-   "avg_views": 1586,
+   "avg_views": 1587,
    "avg_likes": 79.0,
    "like_rate": 4.98,
-   "avg_score": 2808
+   "avg_score": 2809
   },
   {
    "slug": "liebe",
@@ -27,16 +27,16 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 16,
-   "avg_views": 1781,
+   "avg_views": 1782,
    "avg_likes": 47.2,
    "like_rate": 2.65,
-   "avg_score": 2517
+   "avg_score": 2518
   },
   {
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 14,
-   "avg_views": 1843,
+   "avg_views": 1844,
    "avg_likes": 41.2,
    "like_rate": 2.24,
    "avg_score": 2478
@@ -81,7 +81,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 8,
-   "avg_views": 1344,
+   "avg_views": 1345,
    "avg_likes": 37.4,
    "like_rate": 2.78,
    "avg_score": 1924
@@ -90,7 +90,7 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 12,
-   "avg_views": 1349,
+   "avg_views": 1350,
    "avg_likes": 35.3,
    "like_rate": 2.62,
    "avg_score": 1903
@@ -126,7 +126,7 @@
   "nachricht": 0.7
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1586 Aufrufe, 4.98 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1587 Aufrufe, 4.98 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2208 zu 1679 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, faul, jeder, gestresst, dinge, gänsehaut."
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "klassikers",
-  "jede",
+  "eines",
   "scheibe",
-  "eines"
+  "klassikers",
+  "jede"
  ],
  "top": [
   {
@@ -196,11 +196,11 @@
    "id": 377,
    "title": "Du bist nicht faul, du fliehst vor der Stille",
    "category": "motivation",
-   "views": 1836,
+   "views": 1838,
    "likes": 116,
    "comments": 0,
    "shares": 0,
-   "score": 3576
+   "score": 3578
   }
  ],
  "flop": [
