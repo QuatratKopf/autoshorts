@@ -1,5 +1,5 @@
 {
- "updated": 1798484454.3859427,
+ "updated": 1798486230.0162897,
  "enough": true,
  "counted": 118,
  "total": 120,
@@ -9,10 +9,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 14,
-   "avg_views": 1586,
+   "avg_views": 1584,
    "avg_likes": 78.9,
    "like_rate": 4.98,
-   "avg_score": 2807
+   "avg_score": 2805
   },
   {
    "slug": "liebe",
@@ -63,7 +63,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 11,
-   "avg_views": 1554,
+   "avg_views": 1555,
    "avg_likes": 28.3,
    "like_rate": 1.82,
    "avg_score": 1984
@@ -126,9 +126,9 @@
   "nachricht": 0.7
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1586 Aufrufe, 4.98 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1584 Aufrufe, 4.98 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2208 zu 1679 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2207 zu 1679 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, faul, jeder, gestresst, dinge, gänsehaut."
  ],
  "words_good": [
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "jede",
-  "eines",
   "klassikers",
-  "scheibe"
+  "eines",
+  "scheibe",
+  "jede"
  ],
  "top": [
   {
