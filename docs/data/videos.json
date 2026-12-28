@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798488025.6340406,
+  "yt_thumb_at": 1798489746.3409712,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16266,5 +16266,56 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7724405664897830183?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 389,
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle deine Pflanzen aus dem Fenster zu werfen – bis am letzten Tag deine alte Zimmerpflanze plötzlich von alleine deine eigene Haustür öffnet.",
+  "status": "published",
+  "created": 1798488922.2999945,
+  "title": "3 Uhr 12. Dein Handy vibriert.",
+  "description": "Drei Uhr zwölf. Dein Handy vibriert.\nEine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Pflanzen wegzuwerfen.\nWirfst du deine Pflanzen sofort aus dem Fenster?",
+  "hashtags": [
+   "#shorts",
+   "#mystery",
+   "#countdown",
+   "#creepy",
+   "#storytime",
+   "#fyp",
+   "#viral",
+   "#unbekannt"
+  ],
+  "tags": [
+   "Mystery-Geschichte",
+   "countdown",
+   "unbekannte nummer",
+   "gruselig",
+   "pflanzen",
+   "zimmerpflanze",
+   "thriller",
+   "handy nachricht"
+  ],
+  "thumb_text": "UNBEKANNTE NUMMER",
+  "missing": null,
+  "cover_ms": 77007,
+  "yt_duration": 58.9,
+  "duration": 76.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "noir",
+  "mp4": true,
+  "zernio_id": "6b32c5dea2c24d0e9d9389af",
+  "yt_status": "public",
+  "yt_id": "sVttbgkAmkQ",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b32c5dea2c24d0e9d9389af",
+  "error": null,
+  "yt_thumb_at": 1798489746.7704365,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

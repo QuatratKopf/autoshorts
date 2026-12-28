@@ -1,0 +1,589 @@
+{
+ "title": "3 Uhr 12. Dein Handy vibriert.",
+ "scenes": [
+  {
+   "text": "Drei Uhr zwölf. Dein Handy vibriert mit einer Warnung.",
+   "see": "Du sitzt im dunklen Wohnzimmer, während dein Handy laut vibriert.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "clock"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "phone",
+    "kicker": "UNBEKANNT",
+    "value": "03:12",
+    "text": "Neue Nachricht erhalten",
+    "dark": false,
+    "mode": "lock"
+   },
+   "hud": "3:12 UHR"
+  },
+  {
+   "text": "Du tippst auf das Display und liest die unheimliche Zeile.",
+   "see": "Du tippst auf das Display und liest die unheimliche Nachricht.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    },
+    {
+     "type": "lib_monitor"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "message",
+    "kicker": "UNBEKANNT",
+    "dark": false,
+    "lines": [
+     "In sieben Tagen",
+     "beginnt es.",
+     "Wirf deine Pflanzen",
+     "aus dem Fenster.",
+     "!Öffne niemals die",
+     "!Tür."
+    ]
+   }
+  },
+  {
+   "text": "Du hältst es für einen dummen Scherz und löschst die Nachricht sofort.",
+   "see": "Du hältst es für einen dummen Scherz und löschst die Nachricht sofort.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Doch dann kommt der Beweis. Der Absender weiß alles über dich.",
+   "see": "Auf dem Display erscheint eine neue Warnung, die beweist, dass der Absender alles weiß.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "ER WEISS ALLES"
+   }
+  },
+  {
+   "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
+   "see": "Du öffnest den Kühlschrank und siehst die halbe Pizza und den kaputten Regenschirm.",
+   "place": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "fridge_open_schirm",
+     "pos": "right"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "shocked",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 330,
+     "to": ""
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du prüfst es nach und erstarrst. Es stimmt.",
+   "see": "Du starrst auf den Kühlschrank und erstarrst vor Schreck.",
+   "place": "kitchen",
+   "time": "night",
+   "props": [
+    {
+     "type": "fridge_open_schirm",
+     "pos": "right"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": "left",
+     "to": ""
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Sieben Tage übrig. Der Countdown läuft unerbittlich.",
+   "see": "Der Countdown auf dem Handy läuft unerbittlich weiter.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "7",
+    "text": "TAGE ÜBRIG",
+    "dark": false
+   }
+  },
+  {
+   "text": "An Tag fünf kommt der nächste Befehl. Du sollst keinem Nachbarn vertrauen.",
+   "see": "Du liest den nächsten Befehl auf dem Display: Vertraue keinem Nachbarn.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "TAG 5"
+   }
+  },
+  {
+   "text": "Im Fernsehen läuft eine Eilmeldung, doch warum zeigen sie dort dein Gesicht?",
+   "see": "Im Fernsehen läuft eine Eilmeldung und zeigt dein Gesicht.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "news",
+    "kicker": "EILMELDUNG",
+    "sub": "Polizei ratlos",
+    "text": "BERICHTE ÜBER VERMISSTE",
+    "dark": false,
+    "tv": true
+   }
+  },
+  {
+   "text": "Tag drei. Die Anweisungen werden immer verrückter.",
+   "see": "Tag drei bricht an und die Anweisungen werden immer verrückter.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "pant",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "3",
+    "text": "TAGE ÜBRIG",
+    "dark": false
+   }
+  },
+  {
+   "text": "Du kaufst, was man dir sagt, und verbarrikadierst die Türen.",
+   "see": "Du verbarrikadierst eilig die Türen mit Regalen und Kisten.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "shelf"
+    },
+    {
+     "type": "box"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "to": "right"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Die Nachbarn werden misstrauisch und klopfen an deine Wand.",
+   "see": "Die Nachbarn werden misstrauisch und klopfen laut an deine Wand.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Tag eins. Nur noch wenige Stunden bis zum Ablauf der Frist.",
+   "see": "Tag eins ist erreicht und nur noch wenige Stunden bleiben.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "1",
+    "text": "TAG ÜBRIG",
+    "dark": false
+   }
+  },
+  {
+   "text": "Du hast alle Befehle befolgt. Bis auf einen einzigen.",
+   "see": "Du hast fast alle Befehle befolgt, bis auf einen einzigen.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "tree"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du hast vergessen, die alte Zimmerpflanze auszuwerfen, doch was erwacht jetzt in ihr?",
+   "see": "Du schaust auf die alte Zimmerpflanze, die du vergessen hast wegzuwerfen.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "tree"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "tag",
+    "text": "LETZTE PFLANZE"
+   }
+  },
+  {
+   "text": "Plötzlich fängt die Pflanze an zu wackeln und Blätter fallen ab.",
+   "see": "Plötzlich fängt die Zimmerpflanze an zu wackeln und Blätter fallen ab.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "tree"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "scary"
+  },
+  {
+   "text": "Die Äste biegen sich und formen plötzlich eine Hand.",
+   "see": "Die Äste der Pflanze biegen sich und formen plötzlich eine Hand.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "tree"
+    },
+    {
+     "type": "gummihand"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Die Pflanze dreht sich um und öffnet von alleine deine Haustür.",
+   "see": "Die Pflanze dreht sich um und öffnet von alleine deine Haustür.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    },
+    {
+     "type": "tree"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Draußen im Flur wartet genau das, worüber niemand sprechen durfte.",
+   "see": "Draußen im Flur wartet genau das, worüber niemand sprechen durfte.",
+   "place": "hallway",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "ES IST DA"
+   }
+  }
+ ]
+}

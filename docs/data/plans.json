@@ -1,699 +1,4 @@
 {
- "2026-12-27 21:00": {
-  "category": "fakten",
-  "topic": "5 eklige Dinge, die dein Körper jeden Tag unbemerkt tut",
-  "trend": null,
-  "script": {
-   "title": "5 eklige Dinge, die dein Körper jeden Tag tut",
-   "description": "Dein Körper produziert täglich Liter an Schleim und Schweiß.\nHier siehst du fünf eklige Dinge, die völlig normal sind.\nWelches Körperprodukt findest du am ehesten eklig?",
-   "hashtags": [
-    "#shorts",
-    "#fyp",
-    "#viral",
-    "#fakten",
-    "#körper",
-    "#wissen",
-    "#eklig",
-    "#gesundheit"
-   ],
-   "tags": [
-    "körper fakten",
-    "eklige dinge",
-    "biologie",
-    "gesundheit",
-    "alltagswissen",
-    "wissenschaft",
-    "menschlicher körper",
-    "wissenswertes"
-   ],
-   "thumbnail": {
-    "place": "bedroom",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "insekt"
-    ],
-    "weather": "",
-    "image": "Close-up of a cartoon person looking disgusted with big wide eyes, neon colors, bold simple composition, empty space in the upper third for text",
-    "text": "DEIN KÖRPER TUT DAS"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "kurz",
-     "hair_color": "braun",
-     "gender": "m",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Fünf eklige Dinge, die dein Körper täglich unbemerkt tut.",
-     "image": "Character in bedroom surrounded by tiny floating dust particles representing skin flakes",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Hautschuppen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "MILLIONEN SCHUPPEN"
-     },
-     "see": "Fünf eklige Dinge, die dein Körper täglich unbemerkt tut als Titelkarte im Schlafzimmer.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie landen im Bett und füttern dort Millionen kleine Milben.",
-     "image": "Character looking down at the mattress with a shocked face expression",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Milben"
-     ],
-     "overlay": null,
-     "see": "Milben krabbeln im Bettlaken und werden gefüttert.",
-     "time": "night",
-     "props": [
-      "tardigrade"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "tense",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zweitens: Du denkst, deine Nase ist sauber? Falsch – du produzierst ständig Nasenschleim.",
-     "image": "Character sleeping in bed with a small green slime bubble near the nose",
-     "who": [
-      "du"
-     ],
-     "place": "bathroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Nasenschleim"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NUMMER 2"
-     },
-     "see": "Du sitzt im Badezimmer und fasst dir an die Nase.",
-     "time": "day",
-     "props": [
-      "glass"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deine Nase schluckt am Tag etwa einen halben Liter davon herunter.",
-     "image": "Character pointing at nose with a disgusted expression",
-     "who": [
-      "du"
-     ],
-     "place": "bathroom",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "halben Liter"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "SCHLEIM",
-      "value": 0.5,
-      "unit": "LITER"
-     },
-     "see": "Ein halber Liter Nasenschleim als Zähler im Bad.",
-     "time": "day",
-     "props": [
-      "glass"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "swallow",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Drittens schwitzt du pro Tag einen ganzen Liter Fußwasser aus.",
-     "image": "Character holding one foot with a funny grimace",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "shake",
-     "sfx": "pop",
-     "highlight": [
-      "ganzen Liter"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "EIN LITER SCHWEISS"
-     },
-     "see": "Du ziehst die Schuhe aus und schwitzt an den Füßen.",
-     "time": "day",
-     "props": [
-      "schuh"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shiver",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das reicht locker, um eine kleine Flasche komplett zu füllen.",
-     "image": "Character standing next to a large water cup on the floor",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Tasse"
-     ],
-     "overlay": null,
-     "see": "Eine volle Flasche Fußwasser steht auf dem Tisch.",
-     "time": "day",
-     "props": [
-      "bottle"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shiver",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "insert",
-     "mood": "tense",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Viertens wachsen dir auf den Wimpern winzige Spinnentiere.",
-     "image": "Close-up of character eyes with tiny cartoon spiders near the eyelashes",
-     "who": [
-      "du"
-     ],
-     "place": "bathroom",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Spinnentiere"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "WINZIGE MILBEN"
-     },
-     "see": "Winzige Spinnentiere auf den Wimpern.",
-     "time": "night",
-     "props": [
-      "tardigrade"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "scary",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie putzen dort nachts deine alten Hautschuppen weg.",
-     "image": "Character blinking rapidly while looking into a handheld mirror",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Hautschuppen"
-     ],
-     "overlay": null,
-     "see": "Die Spinnentiere putzen nachts die Hautschuppen weg.",
-     "time": "night",
-     "props": [
-      "pile"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sleep",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Fünftens produziert dein Mund täglich etwa einen Liter Spucke.",
-     "image": "Character holding cheeks with a funny bulging expression",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "halben Eimer"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "SPUCKEDATEN",
-      "value": 1.5,
-      "unit": "LITER"
-     },
-     "see": "Ein Liter Spucke wird im Mund produziert.",
-     "time": "day",
-     "props": [
-      "glass"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das sind im Laufe eines langen Lebens mehrere große Swimmingpools.",
-     "image": "Character standing next to a large blue swimming pool filled with water",
-     "who": [
-      "du"
-     ],
-     "place": "worldmap",
-     "camera": "pan_right",
-     "sfx": "boom",
-     "highlight": [
-      "Swimmingpools"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "VIEL WASSER"
-     },
-     "see": "Mehrere große Swimmingpools als Grafik.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein ganzer Körper arbeitet rund um die Uhr als Fabrik.",
-     "image": "Character looking at hands with glowing working gears floating around",
-     "who": [
-      "du"
-     ],
-     "place": "serverroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Fabrik"
-     ],
-     "overlay": null,
-     "see": "Dein Körper arbeitet wie eine Fabrik.",
-     "time": "day",
-     "props": [
-      "rechner"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dabei entstehen Dinge, die du lieber niemals genauer wissen wolltest.",
-     "image": "Character covering face with both hands in mock horror",
-     "who": [
-      "du"
-     ],
-     "place": "lab",
-     "camera": "shake",
-     "sfx": "none",
-     "highlight": [
-      "niemals"
-     ],
-     "overlay": null,
-     "see": "Dinge entstehen, die du nicht wissen willst.",
-     "time": "day",
-     "props": [
-      "mikroskop"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "event",
-     "mood": "scary",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zum Glück merkst du im Alltag davon absolut gar nichts.",
-     "image": "Character smiling relaxed while leaning against the bedroom wall",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "alltag"
-     ],
-     "overlay": null,
-     "see": "Du merkst im Alltag absolut gar nichts davon.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein Gehirn blendet den ekligen Alltag einfach komplett aus.",
-     "image": "Character pointing finger to the head with a smart smile",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Gehirn"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "GEHIRN TRICK"
-     },
-     "see": "Dein Gehirn blendet den ekligen Alltag aus.",
-     "time": "day",
-     "props": [
-      "kopfhörer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sit",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "So bleibst du den ganzen Tag über völlig unbesorgt.",
-     "image": "Character stretching arms up in the air with a happy face",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "unbesorgt"
-     ],
-     "overlay": null,
-     "see": "Du bleibst den ganzen Tag völlig unbesorgt.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Denn wüsstest du Bescheid, könntest du wohl nie wieder schlafen.",
-     "image": "Character looking wide awake with big eyes staring into space",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "wieder schlafen"
-     ],
-     "overlay": null,
-     "see": "Wüsstest du Bescheid, könntest du nie wieder schlafen.",
-     "time": "night",
-     "props": [
-      "candle"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Körper läuft eben leise im Hintergrund wie ein Rechner.",
-     "image": "Character shrugging shoulders with a relaxed expression",
-     "who": [
-      "du"
-     ],
-     "place": "serverroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Hintergrund"
-     ],
-     "overlay": null,
-     "see": "Der Körper läuft leise im Hintergrund wie ein Rechner.",
-     "time": "day",
-     "props": [
-      "rechner"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und verliert dabei jede Minute tausende winzige Hautschuppen.",
-     "image": "Character turning around as tiny glitter particles drop to the floor",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Hautschuppen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ES GEHT WEITER"
-     },
-     "see": "Tausende winzige Hautschuppen fallen jede Minute herab.",
-     "time": "day",
-     "props": [
-      "pile"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "milbe",
-   "fuß",
-   "mund",
-   "swimmingpool"
-  ],
-  "title": "5 eklige Dinge, die dein Körper jeden Tag tut",
-  "created": 1798393150.7557604
- },
  "2026-12-28 13:00": {
   "category": "tiere",
   "topic": "Der Basilisk: Das Tier, das die Physik bricht und einfach über Wasser rennt",
@@ -2909,5 +2214,680 @@
   "needs": [],
   "title": "3 Uhr 12. Dein Handy vibriert.",
   "created": 1798478860.1580353
+ },
+ "2026-12-29 13:00": {
+  "category": "comedy",
+  "topic": "Die verrücktesten Erfindungen, die absolut gar keinen Sinn ergeben und trotzdem existieren",
+  "trend": null,
+  "script": {
+   "title": "Diese fünf nutzlosen Erfindungen kosten echtes Geld",
+   "description": "Kennst du Dinge, die absolut niemand braucht?\nIch habe mir die absurdesten Produkte im Internet angesehen und bin fast durchgedreht.\nWelche davon würdest du sofort kaufen?",
+   "hashtags": [
+    "#shorts",
+    "#comedy",
+    "#lustig",
+    "#alltag",
+    "#erfindungen",
+    "#viral",
+    "#fyp",
+    "#fail"
+   ],
+   "tags": [
+    "nutzlose erfindungen",
+    "absurde produkte",
+    "internet funde",
+    "geldverschwendung",
+    "alltagskrise",
+    "lustige geschichten",
+    "online shopping",
+    "fail"
+   ],
+   "thumbnail": {
+    "place": "livingroom",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "gabel"
+    ],
+    "weather": "",
+    "image": "Close-up of a person looking shocked at a weird useless plastic gadget in hand, bright colors, funny expression, empty space in upper third",
+    "text": "WER KAUFT DAS"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grün",
+     "hat": "",
+     "hair": "short",
+     "gender": "w",
+     "hair_color": "braun",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Fünf völlig nutzlose Erfindungen, die wirklich echtes Geld kosten.",
+     "image": "English: person standing in living room holding a small weird plastic device with a confused face",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "null Sinn"
+     ],
+     "overlay": null,
+     "see": "Du steht im Wohnzimmer und zeigt auf fünf nutzlose Erfindungen.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und das Letzte davon raubt dir garantiert den letzten Nerv.",
+     "image": "English: person pointing at a box on the table with a worried look",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "deinen letzten Nerv"
+     ],
+     "overlay": null,
+     "see": "Du schaut panisch und hält sich den Kopf.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer eins ist die Gabel mit eingebautem Ventilatormotor.",
+     "image": "English: insert of a fork with a tiny fan attached to the handle",
+     "who": [],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Ventilatormotor"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUMMER 1"
+     },
+     "see": "Eine Gabel mit eingebautem Ventilatormotor liegt groß im Bild.",
+     "time": "day",
+     "props": [
+      "fork"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Damit fliegen dir die Spaghetti direkt ins Gesicht, aber warum genau das?",
+     "image": "English: person sitting at table, spaghetti flying from fork straight into face",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "ins Gesicht"
+     ],
+     "overlay": null,
+     "see": "Spaghetti fliegen Dir direkt ins Gesicht.",
+     "time": "day",
+     "props": [
+      "fork"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Erfinder dachten wohl, heiße Nudeln brauchen Turbo-Kühlung.",
+     "image": "English: person looking up with a sarcastic smile, holding the broken fork",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Turbo-Kühlung"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "LOGIK 0%"
+     },
+     "see": "Du denkt nach und kratzt sich am Kopf vor heißen Nudeln.",
+     "time": "day",
+     "props": [
+      "fork"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zweitens kommt der Regenschirm für deine einzelne Taube.",
+     "image": "English: insert of a tiny miniature umbrella attached to a plastic bird",
+     "who": [],
+     "place": "park",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Taube"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUMMER 2"
+     },
+     "see": "Ein winziger Regenschirm für eine Taube wird gezeigt.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Weil Tauben bekanntlich aus Zucker sind und schmelzen.",
+     "image": "English: person shaking head in disbelief while looking at the mini umbrella",
+     "who": [
+      "du"
+     ],
+     "place": "park",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "aus Zucker"
+     ],
+     "overlay": null,
+     "see": "Eine Taube steht im Regen mit einem Regenschirm.",
+     "time": "day",
+     "weather": "rain",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mein Kater starrt das Ding an als wäre es ein Alien.",
+     "image": "English: person pointing at the table where the mini umbrella stands",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "ein Alien"
+     ],
+     "overlay": null,
+     "see": "Ein Kater starrt misstrauisch auf den Regenschirm.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Drittens folgt die Butter in der praktischen Klebestift-Form.",
+     "image": "English: insert of a glue stick tube filled with yellow butter",
+     "who": [],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Klebestift-Form"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUMMER 3"
+     },
+     "see": "Butter in einer praktischen Klebestift-Form liegt bereit.",
+     "time": "day",
+     "props": [
+      "butter"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Genial, bis du versehentlich UHU schmierst, doch wie vermeidest du das?",
+     "image": "English: person looking terrified holding a real glue stick over a slice of bread",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "UHU aufs Brot"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEFÄHRLICH",
+      "color": "red"
+     },
+     "see": "Du schmiert versehentlich Kleber statt Butter aufs Brot.",
+     "time": "day",
+     "props": [
+      "glue"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mein Gehirn hat kurz den Dienst quittiert bei diesem Anblick.",
+     "image": "English: person holding head with both hands, looking stressed",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Dienst quittiert"
+     ],
+     "overlay": null,
+     "see": "Du fasst sich an den Kopf, das Gehirn streikt.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Viertens haben wir die Brille mit eingebautem Scheibenwischer.",
+     "image": "English: insert of eyeglasses with tiny wipers on the lenses",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Scheibenwischer"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUMMER 4"
+     },
+     "see": "Eine Brille mit eingebautem Scheibenwischer wird gezeigt.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Perfekt für den Regentag, an dem du blind werden willst.",
+     "image": "English: person wearing weird glasses, blinking rapidly",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "blind werden"
+     ],
+     "overlay": null,
+     "see": "Du läuft im Regen mit der Scheibenwischer-Brille herum.",
+     "time": "day",
+     "weather": "rain",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es rattert direkt vor deinen Augen wie ein Rasenmäher.",
+     "image": "English: person leaning back with wide open eyes and scared expression",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Rasenmäher"
+     ],
+     "overlay": null,
+     "see": "Die Brille rattert direkt vor den Augen wie ein Rasenmäher.",
+     "time": "day",
+     "props": [
+      "rasenmäher"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fünftens kommt das Kissen mit eingebautem Wecker.",
+     "image": "English: insert of a pillow with a loud flashing clock face on it",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "eingebautem Wecker"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUMMER 5"
+     },
+     "see": "Ein Kissen mit eingebautem Wecker liegt auf dem Bett.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das Ding brüllt dir direkt ins Ohr statt sanft zu wecken.",
+     "image": "English: person lying on couch, jumping up shocked with hands over ears",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "direkt ins Ohr"
+     ],
+     "overlay": null,
+     "see": "Das Kissen brüllt direkt ins Ohr und weckt unsanft.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mein Kontostand weint leise wegen dieser genialen Investition.",
+     "image": "English: person looking down at empty wallet with sad face",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Kontostand weint"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "VERLUST",
+      "value": 49.99,
+      "unit": "EUR"
+     },
+     "see": "Du weint leise vor dem sinkenden Kontostand.",
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sad",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber hey, man braucht schließlich Hobbys im Leben.",
+     "image": "English: person shrugging shoulders with a sarcastic grin",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "braucht Hobbys"
+     ],
+     "overlay": null,
+     "see": "Du zuckt mit den Schultern und lächelt tapfer.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb habe ich mir fünf Erfindungen gekauft, die absolut null Sinn ergeben.",
+     "image": "English: person pointing at all the strange gadgets spread out on the coffee table",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "null Sinn"
+     ],
+     "overlay": null,
+     "see": "Du präsentiert stolz alle fünf nutzlosen Erfindungen im Raum.",
+     "time": "day",
+     "props": [
+      "fork"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "brille"
+  ],
+  "title": "Diese fünf nutzlosen Erfindungen kosten echtes Geld",
+  "created": 1798489723.926648
  }
 }
