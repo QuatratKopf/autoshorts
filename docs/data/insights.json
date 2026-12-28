@@ -1,5 +1,5 @@
 {
- "updated": 1798497137.7979038,
+ "updated": 1798498920.4796612,
  "enough": true,
  "counted": 118,
  "total": 121,
@@ -38,8 +38,8 @@
    "n": 14,
    "avg_views": 1844,
    "avg_likes": 41.2,
-   "like_rate": 2.23,
-   "avg_score": 2479
+   "like_rate": 2.24,
+   "avg_score": 2478
   },
   {
    "slug": "mysterien",
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
   "jede",
   "eines",
-  "klassikers"
+  "klassikers",
+  "scheibe"
  ],
  "top": [
   {
@@ -176,11 +176,11 @@
    "id": 168,
    "title": "Warum du ausgerechnet auf Beerdigungen lachen musst",
    "category": "comedy",
-   "views": 3972,
+   "views": 3971,
    "likes": 54,
    "comments": 1,
    "shares": 0,
-   "score": 4812
+   "score": 4811
   },
   {
    "id": 339,
@@ -196,11 +196,11 @@
    "id": 377,
    "title": "Du bist nicht faul, du fliehst vor der Stille",
    "category": "motivation",
-   "views": 1841,
+   "views": 1838,
    "likes": 116,
    "comments": 0,
    "shares": 0,
-   "score": 3581
+   "score": 3578
   }
  ],
  "flop": [
