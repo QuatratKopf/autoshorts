@@ -1,5 +1,5 @@
 {
- "updated": 1798467664.7048612,
+ "updated": 1798469464.6723313,
  "enough": true,
  "counted": 118,
  "total": 119,
@@ -9,10 +9,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 14,
-   "avg_views": 1581,
-   "avg_likes": 78.7,
+   "avg_views": 1583,
+   "avg_likes": 78.8,
    "like_rate": 4.98,
-   "avg_score": 2799
+   "avg_score": 2802
   },
   {
    "slug": "liebe",
@@ -30,7 +30,7 @@
    "avg_views": 1781,
    "avg_likes": 47.2,
    "like_rate": 2.65,
-   "avg_score": 2518
+   "avg_score": 2517
   },
   {
    "slug": "comedy",
@@ -63,7 +63,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 11,
-   "avg_views": 1553,
+   "avg_views": 1554,
    "avg_likes": 28.3,
    "like_rate": 1.82,
    "avg_score": 1983
@@ -84,7 +84,7 @@
    "avg_views": 1344,
    "avg_likes": 37.4,
    "like_rate": 2.78,
-   "avg_score": 1923
+   "avg_score": 1924
   },
   {
    "slug": "tiere",
@@ -115,21 +115,21 @@
   }
  ],
  "weights": {
-  "fakten": 1.16,
+  "fakten": 1.15,
   "grusel": 0.88,
   "mysterien": 1.13,
   "tiere": 0.87,
   "whatif": 0.97,
   "comedy": 1.14,
   "vergleich": 0.91,
-  "motivation": 1.28,
+  "motivation": 1.29,
   "nachricht": 0.7
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1581 Aufrufe, 4.98 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1583 Aufrufe, 4.98 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2207 zu 1679 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, deinem."
+  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, dinge, gänsehaut, körper."
  ],
  "words_good": [
   "vier",
@@ -139,17 +139,17 @@
   "jeder",
   "dinge",
   "gänsehaut",
-  "deinem"
+  "körper"
  ],
  "words_bad": [
   "spiegel",
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
-  "eines",
+  "jede",
   "klassikers",
-  "jede"
+  "scheibe",
+  "eines"
  ],
  "top": [
   {
