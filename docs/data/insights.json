@@ -1,5 +1,5 @@
 {
- "updated": 1798556429.706538,
+ "updated": 1798558228.149749,
  "enough": true,
  "counted": 120,
  "total": 121,
@@ -9,10 +9,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 14,
-   "avg_views": 1588,
-   "avg_likes": 79.0,
-   "like_rate": 4.97,
-   "avg_score": 2811
+   "avg_views": 1589,
+   "avg_likes": 79.1,
+   "like_rate": 4.98,
+   "avg_score": 2812
   },
   {
    "slug": "liebe",
@@ -72,10 +72,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 12,
-   "avg_views": 1534,
+   "avg_views": 1539,
    "avg_likes": 27.1,
-   "like_rate": 1.77,
-   "avg_score": 1945
+   "like_rate": 1.76,
+   "avg_score": 1950
   },
   {
    "slug": "grusel",
@@ -84,13 +84,13 @@
    "avg_views": 1345,
    "avg_likes": 37.4,
    "like_rate": 2.78,
-   "avg_score": 1924
+   "avg_score": 1925
   },
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 13,
-   "avg_views": 1321,
+   "avg_views": 1322,
    "avg_likes": 33.3,
    "like_rate": 2.52,
    "avg_score": 1843
@@ -99,10 +99,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 8,
-   "avg_views": 1110,
+   "avg_views": 1111,
    "avg_likes": 27.6,
    "like_rate": 2.49,
-   "avg_score": 1528
+   "avg_score": 1529
   },
   {
    "slug": "musik",
@@ -126,9 +126,9 @@
   "nachricht": 0.71
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1588 Aufrufe, 4.97 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1589 Aufrufe, 4.98 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2193 zu 1679 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2194 zu 1679 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, faul, jeder, gestresst, dinge, gänsehaut."
  ],
  "words_good": [
@@ -146,21 +146,21 @@
   "remix",
   "jeden",
   "nachricht",
+  "eines",
   "scheibe",
-  "jede",
   "klassikers",
-  "eines"
+  "jede"
  ],
  "top": [
   {
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2781,
-   "likes": 266,
+   "views": 2782,
+   "likes": 267,
    "comments": 0,
    "shares": 4,
-   "score": 6931
+   "score": 6947
   },
   {
    "id": 314,
@@ -186,11 +186,11 @@
    "id": 339,
    "title": "Angst vor dem Start? Warum du wirklich wartest",
    "category": "motivation",
-   "views": 1862,
+   "views": 1863,
    "likes": 127,
    "comments": 0,
    "shares": 0,
-   "score": 3767
+   "score": 3768
   },
   {
    "id": 377,
@@ -208,11 +208,11 @@
    "id": 350,
    "title": "Das Tier mit dem Bio-Scheinwerfer in der Tiefsee",
    "category": "tiere",
-   "views": 285,
+   "views": 286,
    "likes": 10,
    "comments": 0,
    "shares": 0,
-   "score": 435
+   "score": 436
   },
   {
    "id": 196,
