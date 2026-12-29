@@ -1,0 +1,404 @@
+{
+ "title": "Du bist nicht faul. Das ist dein Problem.",
+ "scenes": [
+  {
+   "text": "Du bist gar nicht faul, du bist nur komplett abgelenkt.",
+   "see": "Du sitzt am Schreibtisch im Schlafzimmer und schaust verwirrt auf das Handy.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Und der letzte Grund sorgt dafür, dass du jeden Abend ewig wach liegst.",
+   "see": "Du liegst nachts im Bett und starrst an die Decke.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Bis drei Uhr nachts brennst du für absolut gar nichts mehr.",
+   "see": "Du liegst im dunklen Bett und hältst das leuchtende Handy in der Hand.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du denkst, du bist faul, doch der erste Schritt macht dir einfach Angst.",
+   "see": "Du stehst vor einem großen Berg aus Aufgaben und schaust ängstlich nach oben.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nicht morgen. Nicht nächste Woche. Dein Leben passiert genau jetzt.",
+   "see": "Die Wanduhr tickt laut im Raum.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "worried",
+     "pos": "center",
+     "speaks": true,
+     "emote": "none"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du hast einfach nur das große Ziel aus den Augen verloren.",
+   "see": "Du stehst im Park und schaust ratlos in den Himmel.",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Ein Kompass funktioniert nicht, wenn du den Norden gar nicht kennst.",
+   "see": "Ein Kompass liegt auf einem Holztisch.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "emotion": "",
+     "emote": "none",
+     "pos": "center",
+     "speaks": false
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Schreib dir auf, was du wirklich willst im Leben.",
+   "see": "Du sitzt am Tisch und schreibst etwas auf einen Zettel.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "post-it"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Teile dieses riesige Ziel in winzige kleine Schritte auf.",
+   "see": "Eine große Liste mit vielen Punkten wird abgehakt.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "",
+     "pos": "center",
+     "speaks": true,
+     "emote": "none"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Jeder Profi hat mal ganz unten angefangen und trotzdem durchgezogen.",
+   "see": "Du gehst entschlossen einen steilen Weg nach oben.",
+   "place": "mountain",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Vergiss die perfekte Motivation, denn Disziplin schlägt jedes Gefühl von Bequemlichkeit.",
+   "see": "Du schlägst entschlossen mit der Hand auf den Tisch.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "angry",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Dein Gehirn liebt die bequeme Sofortbelohnung ohne jede echte Anstrengung.",
+   "see": "Du liegst gemütlich auf dem Sofa und entspannst.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "left",
+     "say": "",
+     "pos": 800
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du musst diesen automatischen Kreislauf aus Endlos-Scrollen endlich selber durchbrechen.",
+   "see": "Du legst das Handy energisch zur Seite und atmest aus.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "phone"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "angry",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Nimm dir fünf Minuten und fang einfach an zu arbeiten.",
+   "see": "Eine Stoppuhr läuft los.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "",
+     "pos": "center",
+     "speaks": true,
+     "emote": "none"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Der Anfang tut weh, aber das Momentum trägt dich danach weiter.",
+   "see": "Du beginnst schnell und motiviert zu arbeiten.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Schau in den Spiegel und frag dich, wer du morgen sein willst.",
+   "see": "Du stehst im Badezimmer vor dem Spiegel und schaust dich selbst an.",
+   "place": "bathroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "emotion": "",
+     "emote": "none",
+     "pos": "center",
+     "speaks": false
+    }
+   ],
+   "shot": "mirror",
+   "mood": "calm"
+  },
+  {
+   "text": "Kein Coach der Welt rettet dich vor deiner eigenen Bequemlichkeit.",
+   "see": "Du schüttelst entschlossen den Kopf.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "angry",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du hast das Zeug dazu, aber du musst es endlich zeigen.",
+   "see": "Du ballst die Faust und blickst zuversichtlich nach vorn.",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}

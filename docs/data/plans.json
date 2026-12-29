@@ -1,822 +1,4 @@
 {
- "2026-12-28 18:00": {
-  "category": "vergleich",
-  "topic": "Club-DJ gegen Hochzeits-DJ: Wer verdient wirklich mehr?",
-  "trend": null,
-  "script": {
-   "title": "Club-DJ vs. Hochzeits-DJ: Wer verdient mehr?",
-   "description": "Wer verdient mehr: Club-DJ oder Hochzeits-DJ?\nBeide verlangen hohe Gagen für ihre Auftritte.\nFinde heraus, wer am Ende wirklich gewinnt.",
-   "hashtags": [
-    "#shorts",
-    "#money",
-    "#dj",
-    "#finanzen",
-    "#party",
-    "#hochzeit",
-    "#vergleich",
-    "#viral"
-   ],
-   "tags": [
-    "dj gehalt",
-    "club dj verdienst",
-    "hochzeits dj gage",
-    "wer verdient mehr",
-    "dj business",
-    "finanzen vergleichen"
-   ],
-   "thumbnail": {
-    "place": "office",
-    "time": "day",
-    "actor": "hochzeit_dj",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "money"
-    ],
-    "weather": "",
-    "image": "Close-up of a shocked male wedding DJ in a suit holding a money-counting machine next to a cool club DJ with glowing headphones, high contrast, studio lighting",
-    "text": "WER VERDIENT MEHR?"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "club_dj": {
-     "shirt": "schwarz",
-     "hat": "headphones",
-     "hair": "curly",
-     "hair_color": "dunkelbraun",
-     "glasses": false,
-     "skin": "hell",
-     "gender": "m"
-    },
-    "hochzeit_dj": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "bun",
-     "hair_color": "blond",
-     "glasses": true,
-     "skin": "weiß",
-     "gender": "w"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Zwei DJs stehen auf der Strasse im Duell, im Hintergrund ist ein Club zu sehen.",
-     "text": "Ein Hochzeits-DJ verdient deutlich mehr als die meisten Club-DJs.",
-     "image": "Versus graphic showing Club DJ Alex on the left and Wedding DJ Lisa on the right with a bold VS symbol between them.",
-     "who": [
-      "club_dj",
-      "hochzeit_dj"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "Wer zieht"
-     ],
-     "overlay": {
-      "type": "versus",
-      "left": "CLUB-DJ",
-      "right": "HOCHZEITS-DJ",
-      "kicker": "DUELL"
-     },
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "club_dj",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "hochzeit_dj",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Grafik zeigt einen grossen Monatsvergleich zwischen den DJs.",
-     "text": "Die echte Monatsabrechnung enthüllt einen gigantischen Unterschied, der dich überraschen wird.",
-     "image": "Close up on a large floating question mark glowing with cash particles.",
-     "who": [],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "gewaltige Überraschung"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "MONATSGEHALT"
-     },
-     "time": "day",
-     "props": [
-      "kalender"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Alex verlangt im heißen Club rund fünfhundert Euro pro Auftritt.",
-     "image": "Club DJ Alex playing music at a DJ booth with a massive crowd dancing.",
-     "who": [
-      "club_dj"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "fünfhundert Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "500 € / NACHT"
-     },
-     "see": "Club-DJ Alex steht im dunklen Club am Mischpult.",
-     "time": "night",
-     "props": [
-      "mischpult"
-     ],
-     "actors": [
-      {
-       "id": "club_dj",
-       "action": "dance",
-       "emotion": "happy",
-       "emote": "music",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "backdrop": {
-      "sky": "night",
-      "ground": "road",
-      "elements": [
-       "city"
-      ]
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Angenommen er legt achtmal im Monat auf, ergibt das viertausend Euro Brutto-Umsatz.",
-     "image": "A large animated counter showing monthly gross revenue increasing rapidly up to four thousand euros.",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "viertausend Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "UMSATZ CLUB",
-      "value": 4000,
-      "unit": "€"
-     },
-     "see": "Ein Geldbetrag wächst auf einem Zähler im Büro.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber teure Musik-Abos, Fahrtkosten und Steuern fressen über die Hälfte auf.",
-     "image": "Club DJ Alex looking worried while pointing at an empty wallet.",
-     "who": [
-      "club_dj"
-     ],
-     "place": "office",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "über die Hälfte"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ABZÜGE: -55%"
-     },
-     "see": "Alex rechnet im Büro frustriert an Rechnungen und Musik-Abos.",
-     "time": "day",
-     "props": [
-      "rechner"
-     ],
-     "actors": [
-      {
-       "id": "club_dj",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Es bleiben Alex am Ende knappe eintausendachthundert Euro netto übrig.",
-     "image": "Club DJ Alex looking disappointed holding a single small stack of money.",
-     "who": [
-      "club_dj"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "eintausendachthundert Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "1.800 € NETTO"
-     },
-     "see": "Alex zeigt auf einen kleinen Restbetrag auf dem Tisch.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "club_dj",
-       "action": "point",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Hochzeits-DJ Lisa fordert dagegen pauschal eintausendfünfhundert Euro pro Buchung.",
-     "image": "Wedding DJ Lisa standing proudly next to professional sound equipment in a decorated hall.",
-     "who": [
-      "hochzeit_dj"
-     ],
-     "place": "diningroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "eintausendfünfhundert Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "1.500 € / FEIER"
-     },
-     "see": "Hochzeits-DJ Lisa steht elegant auf einer Festtafel im Esszimmer.",
-     "time": "day",
-     "props": [
-      "mikrofon"
-     ],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "hochzeit_dj",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ihr Konzept: Sie bietet zusätzlich professionelle Moderation und Lichttechnik an.",
-     "image": "Wedding DJ Lisa laughing while pointing at a vintage vinyl record.",
-     "who": [
-      "hochzeit_dj"
-     ],
-     "place": "diningroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "denselben Schlager"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "VOLLSERVICE"
-     },
-     "see": "Lisa bedient professionelle Lichttechnik und ein Mikrofon.",
-     "time": "day",
-     "props": [
-      "mikrofon"
-     ],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "hochzeit_dj",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mit vier Feiern im Monat erzielt Lisa abends sechstausend Euro Umsatz.",
-     "image": "A counter graphic showing four thousand euros for four gig nights.",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "viertausend Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "UMSATZ HOCHZEIT",
-      "value": 4000,
-      "unit": "€"
-     },
-     "see": "Ein grosser Geldbetrag fliesst auf Lisas Konto.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Im direkten Vergleich hat Lisa damit einen deutlich höheren Bruttoumsatz.",
-     "image": "A side by side bar comparison showing equal revenue bars for both DJs.",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "gleichen Umsatz"
-     ],
-     "overlay": {
-      "type": "compare",
-      "left": "CLUB",
-      "right": "HOCHZEIT",
-      "value": "4.000 €",
-      "sub": "VERGLEICH"
-     },
-     "see": "Eine Vergleichsgrafik zeigt Lisas höheren Bruttoumsatz.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch Lisa besitzt eigene Lichtanlagen und spart dadurch teure Leihgebühren.",
-     "image": "Wedding DJ Lisa setting up colorful spotlight equipment with a confident smile.",
-     "who": [
-      "hochzeit_dj"
-     ],
-     "place": "diningroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "spart dadurch"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "VORTEIL",
-      "text": "Eigene Lichtanlage"
-     },
-     "see": "Lisa transportiert stolz ihre eigene Lichtanlage.",
-     "time": "day",
-     "props": [
-      "geräteständer"
-     ],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "hochzeit_dj",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bei ihr bleiben netto satte zweitausendvierhundert Euro, doch wer zahlt dafür den höheren Zeitpreis?",
-     "image": "Wedding DJ Lisa happily counting a thick bundle of bank notes.",
-     "who": [
-      "hochzeit_dj"
-     ],
-     "place": "diningroom",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "zweitausendvierhundert Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "2.400 € NETTO"
-     },
-     "see": "Lisa freut sich über ihren Nettogewinn im Esszimmer.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "hochzeit_dj",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der finanzielle Vorsprung schmilzt jedoch durch höhere Anschaffungskosten.",
-     "image": "Wedding DJ Lisa proudly showing off a shiny new luxury wristwatch.",
-     "who": [
-      "hochzeit_dj"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Markenuhr"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "AUSGABEN"
-     },
-     "see": "Teure Anschaffungen für die Technik belasten das Budget.",
-     "time": "day",
-     "props": [
-      "rechner"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Haken schlägt jetzt aber bei der tatsächlichen Arbeitszeit zu.",
-     "image": "An animated timer graphic ticking rapidly into red warning area.",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "Der Haken"
-     ],
-     "overlay": {
-      "type": "timer",
-      "value": "60:00:00",
-      "kicker": "ARBEITSZEIT"
-     },
-     "see": "Eine Uhr läuft schnell vorwärts auf dem Bildschirm.",
-     "time": "day",
-     "props": [
-      "kalender"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Lisa braucht pro Hochzeit mit Vorgesprächen und Auf- sowie Abbau fünfzehn Stunden.",
-     "image": "Wedding DJ Lisa looking exhausted carrying a heavy speaker box.",
-     "who": [
-      "hochzeit_dj"
-     ],
-     "place": "diningroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "fünfzehn Stunden"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "15 STUNDEN / JOB"
-     },
-     "see": "Lisa baut stundenlang auf einer Hochzeit im Festsaal auf.",
-     "time": "day",
-     "props": [
-      "geräteständer"
-     ],
-     "actors": [
-      {
-       "id": "lisa",
-       "action": "walk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "hochzeit_dj",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Alex legt einfach auf und ist nach exakt vier Stunden fertig.",
-     "image": "Club DJ Alex happily waving goodbye with headphones around his neck.",
-     "who": [
-      "club_dj"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "vier Stunden"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "4 STUNDEN / JOB"
-     },
-     "see": "Alex legt im Club auf und geht nach kurzer Zeit entspannt nach Hause.",
-     "time": "night",
-     "props": [
-      "mischpult"
-     ],
-     "actors": [
-      {
-       "id": "club_dj",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "backdrop": {
-      "sky": "night",
-      "ground": "road",
-      "elements": [
-       "city"
-      ]
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Umgerechnet erzielt Alex daher den deutlich höheren Stundenlohn in der Nacht.",
-     "image": "A bar chart comparing hourly wage with Alex's bar shooting up higher.",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "höheren Stundenlohn"
-     ],
-     "overlay": {
-      "type": "compare",
-      "left": "ALEX STUNDE",
-      "right": "LISA STUNDE",
-      "value": "56 €/h",
-      "sub": "40 €/h"
-     },
-     "see": "Eine Grafik vergleicht den echten Stundenlohn der beiden DJs.",
-     "time": "day",
-     "props": [
-      "rechner"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mehr Gesamtgeld gewinnt Lisa, aber Alex sichert sich mehr Freizeit.",
-     "image": "Wedding DJ Lisa holding a trophy stamped with GEWINNER text while Alex relaxes in a chair.",
-     "who": [
-      "hochzeit_dj",
-      "club_dj"
-     ],
-     "place": "park",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "gewinnt Lisa"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEWINNER",
-      "color": "green"
-     },
-     "see": "Lisa arbeitet viel, während Alex seine Freizeit im Park geniesst.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "hochzeit_dj",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "club_dj",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "trees",
-       "flowers"
-      ]
-     },
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Veranstalter meinte nur: Wer fleißig arbeitet, hat weniger Zeit.",
-     "image": "Wedding DJ Lisa shaking hands with Club DJ Alex while both smile.",
-     "who": [
-      "hochzeit_dj",
-      "club_dj"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "weniger Zeit"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "FAZIT"
-     },
-     "see": "Ein Veranstalter spricht auf der Strasse über die Arbeitszeit.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "hochzeit_dj",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "club_dj",
-       "action": "idle",
-       "emotion": "",
-       "emote": "",
-       "pos": "right"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "watch",
-     "backdrop": {
-      "sky": "day",
-      "ground": "road",
-      "elements": [
-       "street"
-      ]
-     },
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Club-DJ vs. Hochzeits-DJ: Wer verdient mehr?",
-  "created": 1798460372.3832352
- },
  "2026-12-28 21:00": {
   "category": "nachricht",
   "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle deine Pflanzen aus dem Fenster zu werfen – bis am letzten Tag deine alte Zimmerpflanze plötzlich von alleine deine eigene Haustür öffnet.",
@@ -3005,5 +2187,681 @@
   "needs": [],
   "title": "Du bist nicht faul. Das ist dein Problem.",
   "created": 1798547307.533319
+ },
+ "2026-12-29 21:00": {
+  "category": "whatif",
+  "topic": "Was passiert physikalisch, wenn du im fahrenden Zug exakt im richtigen Moment hochspringst?",
+  "trend": null,
+  "script": {
+   "title": "Was passiert, wenn du im fahrenden Zug hochspringst?",
+   "description": "Erfahre die überraschende physikalische Wahrheit über Trägheit und Geschwindigkeit.\nWürdest du dich trauen, im ICE nach oben zu springen?",
+   "hashtags": [
+    "#shorts",
+    "#physik",
+    "#experiment",
+    "#wissen",
+    "#zug",
+    "#foryou",
+    "#trending",
+    "#viral"
+   ],
+   "tags": [
+    "physik im zug",
+    "Trägheit",
+    "hochspringen",
+    "zug experiment",
+    "wissenschaft",
+    "was wäre wenn",
+    "ice fahrt",
+    "alltagsphysik"
+   ],
+   "thumbnail": {
+    "place": "transit",
+    "time": "day",
+    "actor": "du",
+    "action": "jump",
+    "emotion": "shocked",
+    "props": [],
+    "weather": "",
+    "image": "A cartoon passenger jumping inside a fast train carriage, motion blur outside the window, wide angle, vibrant colors",
+    "text": "IM ZUG SPRINGEN"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "w",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Du springst im ICE mit dreihundert Kilometern pro Stunde nach oben.",
+     "image": "A passenger jumping inside a moving train",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "dreihundert",
+      "hoch"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "300 KM/H"
+     },
+     "see": "Du springst im ICE-Abteil nach oben",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "shocked",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fliegst du sofort mit voller Wucht gegen die hintere Wand?",
+     "image": "A passenger looking worried inside a train",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Wucht",
+      "Wand"
+     ],
+     "overlay": null,
+     "see": "Du fliegst im Abteil nach hinten",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die logische Antwort lautet nein, aber der Grund ist faszinierend.",
+     "image": "A train interior with motion blur outside",
+     "who": [],
+     "place": "transit",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "nein",
+      "faszinierend"
+     ],
+     "overlay": null,
+     "see": "Du denkst nach im Abteil",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Im ersten Moment bewegst du dich exakt so schnell wie der Zug.",
+     "image": "A passenger standing calmly in the aisle",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "schnell",
+      "Zug"
+     ],
+     "overlay": null,
+     "see": "Du stehst im fahrenden Zug",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das nennt die Physik Trägheit, weil dein Körper seine Geschwindigkeit beibehält.",
+     "image": "Graphic illustrating inertia inside a moving vehicle",
+     "who": [],
+     "place": "transit",
+     "camera": "graphic",
+     "sfx": "ding",
+     "highlight": [
+      "Trägheit",
+      "Geschwindigkeit"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "TRÄGHEIT"
+     },
+     "see": "Ein Tacho zeigt die Geschwindigkeit",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du rast also mit der gleichen enormen Energie durch den Raum.",
+     "image": "A passenger floating slightly above the floor",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "enormen",
+      "Energie"
+     ],
+     "overlay": null,
+     "see": "Du rast im Zug durch den Raum",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sobald du abhebst, verlierst du den Kontakt zum Boden.",
+     "image": "A passenger jumping off the train floor",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "shake",
+     "sfx": "pop",
+     "highlight": [
+      "abhebst",
+      "Boden"
+     ],
+     "overlay": null,
+     "see": "Du hebst im Gang ab",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Da bremst kein Asphalt und keine Luft von außen an dir.",
+     "image": "View through the train window of fast passing fields",
+     "who": [],
+     "place": "street",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "bremst",
+      "Luft"
+     ],
+     "overlay": null,
+     "see": "Der Zug fährt durch die Landschaft",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "fields"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Luft im Abteil bewegt sich schließlich mit genau demselben Tempo.",
+     "image": "Calm air inside the train carriage",
+     "who": [],
+     "place": "transit",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Luft",
+      "Tempo"
+     ],
+     "overlay": null,
+     "see": "Die Luft im Abteil strömt mit",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "float",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du landest exakt auf demselben Platz, doch warum trifft dich kein Fahrtwind?",
+     "image": "A passenger landing safely back on the floor",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "halben Sekunde",
+      "selben Platz"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "0,5 SEKUNDEN"
+     },
+     "see": "Du landest wieder sicher auf dem Platz",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aus Sicht der Physik hast du dich keinen Zentimeter nach hinten verschoben.",
+     "image": "A passenger smiling after a successful jump",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Zentimeter",
+      "vershoben"
+     ],
+     "overlay": null,
+     "see": "Du schaust aus dem Zugfenster",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber was passiert, wenn der Zug plötzlich stark abbremst?",
+     "image": "Red emergency light blinking inside the train",
+     "who": [],
+     "place": "transit",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "plötzlich",
+      "abbremst"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEFAHR",
+      "color": "red"
+     },
+     "see": "Der Zug bremst plötzlich stark ab",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jetzt kommt der entscheidende Moment für deinen kleinen Sprung.",
+     "image": "A passenger looking startled in mid-air",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "entscheidender Moment",
+      "Sprung"
+     ],
+     "overlay": null,
+     "see": "Du machst einen Sprung im Zug",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Während du in der Luft schwebst, bremst der Stahlkoloss darunter ab.",
+     "image": "Train wheels screeching on the tracks",
+     "who": [],
+     "place": "transit",
+     "camera": "pan_left",
+     "sfx": "boom",
+     "highlight": [
+      "schwebst",
+      "bremst"
+     ],
+     "overlay": null,
+     "see": "Der Zug bremst unter dir ab",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Körper fliegt durch die Trägheit mit der alten Geschwindigkeit weiter.",
+     "image": "A passenger flying forward through the cabin",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "Trägheit",
+      "weiter"
+     ],
+     "overlay": null,
+     "see": "Du schwebst durch die Trägheit weiter",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "float",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "to": "offright",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du knallst unweigerlich gegen die vordere Sitzlehne oder den Vordermann.",
+     "image": "A passenger bumping into a seat in front",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "knallst",
+      "Sitzlehne"
+     ],
+     "overlay": null,
+     "see": "Du knallst gegen den Vordersitz",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "fall",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein winziger Sprung wird bei einer Notbremsung zur echten Gefahr.",
+     "image": "A warning sign flashing inside the train",
+     "who": [],
+     "place": "transit",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Notbremsung",
+      "Gefahr"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ECHTE GEFAHR"
+     },
+     "see": "Eine Notbremsung im Zug",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "crowd": "panic",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Solange die Fahrt gleichmäßig läuft, merkst du absolut gar nichts davon.",
+     "image": "A passenger sitting relaxed drinking coffee",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "gleichmäßig",
+      "nichts"
+     ],
+     "overlay": null,
+     "see": "Die Fahrt verläuft ganz gleichmäßig",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb trinkst du deinen Kaffee im ICE völlig entspannt weiter.",
+     "image": "A cup of coffee spilling slightly as the train rolls smoothly",
+     "who": [
+      "du"
+     ],
+     "place": "transit",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Kaffee",
+      "entspannt"
+     ],
+     "overlay": null,
+     "see": "Du trinkst entspannt deinen Kaffee im ICE",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "hold": "cup",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "sitzlehne"
+  ],
+  "title": "Was passiert, wenn du im fahrenden Zug hochspringst?",
+  "created": 1798565239.479637
  }
 }

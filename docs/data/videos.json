@@ -16363,5 +16363,53 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch brille. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 391,
+  "category": "motivation",
+  "topic": "Du bist nicht unmotiviert, du hast nur das Ziel aus den Augen verloren",
+  "status": "published",
+  "created": 1798564546.3567004,
+  "title": "Du bist nicht faul. Das ist dein Problem.",
+  "description": "Du bist nicht faul, du hast nur das Ziel verloren.\nErlebe, wie du aus der ewigen Ablenkung ausbrichst und deinen Fokus zurückholst.\nWas lenkt dich am meisten ab?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#fokus",
+   "#mindset",
+   "#ziele",
+   "#fyp",
+   "#viral",
+   "#germany"
+  ],
+  "tags": [
+   "motivation",
+   "fokus",
+   "ziele erreichen",
+   "produktivität",
+   "disziplin",
+   "mindset",
+   "keine Lust",
+   "erfolg"
+  ],
+  "thumb_text": "DU BIST NICHT FAUL",
+  "missing": null,
+  "cover_ms": 66439,
+  "yt_duration": 53.5,
+  "duration": 66.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b33ec496bac66baea5a5be4",
+  "yt_status": "Zernio: published",
+  "yt_id": "YhZWJ4FHo2c",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b33ec496bac66baea5a5be4",
+  "error": null
  }
 ]
