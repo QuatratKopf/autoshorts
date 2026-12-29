@@ -1,5 +1,5 @@
 {
- "updated": 1798578041.7643569,
+ "updated": 1798579817.8134646,
  "enough": true,
  "counted": 121,
  "total": 123,
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 12,
-   "avg_views": 1550,
+   "avg_views": 1551,
    "avg_likes": 27.1,
    "like_rate": 1.75,
-   "avg_score": 1961
+   "avg_score": 1962
   },
   {
    "slug": "storys",
@@ -102,7 +102,7 @@
    "avg_views": 1150,
    "avg_likes": 25.7,
    "like_rate": 2.23,
-   "avg_score": 1538
+   "avg_score": 1539
   },
   {
    "slug": "musik",
@@ -147,9 +147,9 @@
   "jeden",
   "nachricht",
   "eines",
-  "klassikers",
+  "scheibe",
   "jede",
-  "scheibe"
+  "klassikers"
  ],
  "top": [
   {
@@ -196,11 +196,11 @@
    "id": 377,
    "title": "Du bist nicht faul, du fliehst vor der Stille",
    "category": "motivation",
-   "views": 1842,
+   "views": 1841,
    "likes": 116,
    "comments": 0,
    "shares": 0,
-   "score": 3582
+   "score": 3581
   }
  ],
  "flop": [
