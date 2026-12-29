@@ -1,7 +1,7 @@
 {
- "updated": 1798530019.5155237,
+ "updated": 1798531813.832009,
  "enough": true,
- "counted": 118,
+ "counted": 119,
  "total": 121,
  "needed": 6,
  "categories": [
@@ -89,11 +89,11 @@
   {
    "slug": "tiere",
    "name": "🐾 Tierwelt",
-   "n": 12,
-   "avg_views": 1350,
-   "avg_likes": 35.3,
-   "like_rate": 2.62,
-   "avg_score": 1903
+   "n": 13,
+   "avg_views": 1319,
+   "avg_likes": 33.3,
+   "like_rate": 2.52,
+   "avg_score": 1840
   },
   {
    "slug": "nachricht",
@@ -115,11 +115,11 @@
   }
  ],
  "weights": {
-  "fakten": 1.15,
-  "grusel": 0.88,
+  "fakten": 1.16,
+  "grusel": 0.89,
   "mysterien": 1.13,
-  "tiere": 0.87,
-  "whatif": 0.97,
+  "tiere": 0.85,
+  "whatif": 0.98,
   "comedy": 1.14,
   "vergleich": 0.91,
   "motivation": 1.29,
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1588 Aufrufe, 4.98 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2208 zu 1679 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2199 zu 1679 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, faul, jeder, gestresst, dinge, gänsehaut."
  ],
  "words_good": [
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
-  "klassikers",
   "jede",
-  "eines"
+  "eines",
+  "klassikers",
+  "scheibe"
  ],
  "top": [
   {
