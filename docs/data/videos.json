@@ -15765,8 +15765,8 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2e5f71f334db275ff0f7ba",
   "error": null,
-  "yt_thumb_at": 1798491679.1034179,
-  "yt_thumb_tries": 5,
+  "yt_thumb_at": 1798565425.2360365,
+  "yt_thumb_tries": 6,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723215443606965543?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798563669.0629678,
+  "yt_thumb_at": 1798565428.046621,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16406,10 +16406,13 @@
   "look": "cartoon",
   "mp4": true,
   "zernio_id": "6b33ec496bac66baea5a5be4",
-  "yt_status": "Zernio: published",
+  "yt_status": "public",
   "yt_id": "YhZWJ4FHo2c",
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b33ec496bac66baea5a5be4",
-  "error": null
+  "error": null,
+  "yt_thumb_at": 1798565428.4619663,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]
