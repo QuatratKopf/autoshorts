@@ -1,5 +1,5 @@
 {
- "updated": 1798513387.694807,
+ "updated": 1798515180.412767,
  "enough": true,
  "counted": 118,
  "total": 121,
@@ -66,7 +66,7 @@
    "avg_views": 1555,
    "avg_likes": 28.3,
    "like_rate": 1.82,
-   "avg_score": 1984
+   "avg_score": 1985
   },
   {
    "slug": "storys",
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "jede",
-  "scheibe",
   "eines",
-  "klassikers"
+  "scheibe",
+  "klassikers",
+  "jede"
  ],
  "top": [
   {
