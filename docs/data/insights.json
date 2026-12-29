@@ -1,5 +1,5 @@
 {
- "updated": 1798579817.8134646,
+ "updated": 1798581635.680664,
  "enough": true,
  "counted": 121,
  "total": 123,
@@ -27,7 +27,7 @@
    "slug": "fakten",
    "name": "💡 Fakten",
    "n": 16,
-   "avg_views": 1782,
+   "avg_views": 1783,
    "avg_likes": 47.2,
    "like_rate": 2.65,
    "avg_score": 2518
@@ -39,7 +39,7 @@
    "avg_views": 1846,
    "avg_likes": 41.2,
    "like_rate": 2.23,
-   "avg_score": 2480
+   "avg_score": 2481
   },
   {
    "slug": "mysterien",
@@ -54,7 +54,7 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 23,
-   "avg_views": 1547,
+   "avg_views": 1548,
    "avg_likes": 37.7,
    "like_rate": 2.43,
    "avg_score": 2124
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1589 Aufrufe, 4.98 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2190 zu 1679 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2190 zu 1680 Punkte).",
   "Wörter in starken Titeln: vier, hast, angst, faul, jeder, gestresst, dinge, gänsehaut."
  ],
  "words_good": [
@@ -147,9 +147,9 @@
   "jeden",
   "nachricht",
   "eines",
-  "scheibe",
   "jede",
-  "klassikers"
+  "klassikers",
+  "scheibe"
  ],
  "top": [
   {
@@ -196,11 +196,11 @@
    "id": 377,
    "title": "Du bist nicht faul, du fliehst vor der Stille",
    "category": "motivation",
-   "views": 1841,
+   "views": 1843,
    "likes": 116,
    "comments": 0,
    "shares": 0,
-   "score": 3581
+   "score": 3583
   }
  ],
  "flop": [
