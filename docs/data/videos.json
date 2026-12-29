@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798574447.387149,
+  "yt_thumb_at": 1798576099.0116563,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16415,5 +16415,56 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7724777662174055713?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 392,
+  "category": "whatif",
+  "topic": "Was passiert physikalisch, wenn du im fahrenden Zug exakt im richtigen Moment hochspringst?",
+  "status": "published",
+  "created": 1798575315.5089831,
+  "title": "Was passiert, wenn du im fahrenden Zug hochspringst?",
+  "description": "Erfahre die überraschende physikalische Wahrheit über Trägheit und Geschwindigkeit.\nWürdest du dich trauen, im ICE nach oben zu springen?",
+  "hashtags": [
+   "#shorts",
+   "#physik",
+   "#experiment",
+   "#wissen",
+   "#zug",
+   "#foryou",
+   "#trending",
+   "#viral"
+  ],
+  "tags": [
+   "physik im zug",
+   "Trägheit",
+   "hochspringen",
+   "zug experiment",
+   "wissenschaft",
+   "was wäre wenn",
+   "ice fahrt",
+   "alltagsphysik"
+  ],
+  "thumb_text": "IM ZUG SPRINGEN",
+  "missing": null,
+  "cover_ms": 70839,
+  "yt_duration": 56.8,
+  "duration": 70.7,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b34170899fd720d0383c224",
+  "yt_status": "public",
+  "yt_id": "2MJBob9vEIM",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b34170899fd720d0383c224",
+  "error": null,
+  "yt_thumb_at": 1798576099.3069644,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":"
  }
 ]

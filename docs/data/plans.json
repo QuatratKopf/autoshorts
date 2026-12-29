@@ -1,817 +1,4 @@
 {
- "2026-12-28 21:00": {
-  "category": "nachricht",
-  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle deine Pflanzen aus dem Fenster zu werfen – bis am letzten Tag deine alte Zimmerpflanze plötzlich von alleine deine eigene Haustür öffnet.",
-  "trend": null,
-  "script": {
-   "title": "3 Uhr 12. Dein Handy vibriert.",
-   "description": "Drei Uhr zwölf. Dein Handy vibriert.\nEine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Pflanzen wegzuwerfen.\nWirfst du deine Pflanzen sofort aus dem Fenster?",
-   "hashtags": [
-    "#shorts",
-    "#mystery",
-    "#countdown",
-    "#creepy",
-    "#storytime",
-    "#fyp",
-    "#viral",
-    "#unbekannt"
-   ],
-   "tags": [
-    "Mystery-Geschichte",
-    "countdown",
-    "unbekannte nummer",
-    "gruselig",
-    "pflanzen",
-    "zimmerpflanze",
-    "thriller",
-    "handy nachricht"
-   ],
-   "thumbnail": {
-    "place": "livingroom",
-    "time": "night",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "phone"
-    ],
-    "weather": "",
-    "image": "Close-up of a dark bedroom, a glowing smartphone screen showing an unknown message, terrified facial expression in bed",
-    "text": "UNBEKANNTE NUMMER"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "schwarz",
-     "hair": "kurz",
-     "hair_color": "braun",
-     "gender": "w",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Drei Uhr zwölf. Dein Handy vibriert mit einer Warnung.",
-     "image": "Dark bedroom, smartphone glowing on bedside table vibrating",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Drei Uhr zwölf",
-      "Unbekannte Nummer"
-     ],
-     "hud": "3:12 UHR",
-     "overlay": {
-      "type": "phone",
-      "mode": "lock",
-      "value": "03:12",
-      "kicker": "UNBEKANNT",
-      "text": "Neue Nachricht erhalten"
-     },
-     "see": "Du sitzt im dunklen Wohnzimmer, während dein Handy laut vibriert.",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "status": ""
-    },
-    {
-     "text": "Du tippst auf das Display und liest die unheimliche Zeile.",
-     "image": "Close up of person tapping glowing phone screen in the dark",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Display",
-      "unheimliche Zeile"
-     ],
-     "overlay": {
-      "type": "message",
-      "kicker": "UNBEKANNT",
-      "lines": [
-       "In sieben Tagen",
-       "beginnt es.",
-       "Wirf deine Pflanzen aus dem Fenster.",
-       "!Öffne niemals die Tür."
-      ]
-     },
-     "see": "Du tippst auf das Display und liest die unheimliche Nachricht.",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du hältst es für einen dummen Scherz und löschst die Nachricht sofort.",
-     "image": "Person rolling eyes and swiping away notification on phone",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Scherz",
-      "löschst"
-     ],
-     "overlay": null,
-     "see": "Du hältst es für einen dummen Scherz und löschst die Nachricht sofort.",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch dann kommt der Beweis. Der Absender weiß alles über dich.",
-     "image": "Phone lighting up again with a new terrifying alert",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Beweis",
-      "weiß alles"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ER WEISS ALLES"
-     },
-     "see": "Auf dem Display erscheint eine neue Warnung, die beweist, dass der Absender alles weiß.",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "graphic",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
-     "image": "Open fridge revealing half a pizza and a broken umbrella inside",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Kühlschrank",
-      "halbe Pizza"
-     ],
-     "overlay": null,
-     "see": "Du öffnest den Kühlschrank und siehst die halbe Pizza und den kaputten Regenschirm.",
-     "time": "night",
-     "props": [
-      "fridge",
-      "pizza"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du prüfst es nach und erstarrst. Es stimmt.",
-     "image": "Person staring wide eyed at the open fridge in shock",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "prüfst es",
-      "stimmt"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "WAHR",
-      "color": "red"
-     },
-     "see": "Du starrst auf den Kühlschrank und erstarrst vor Schreck.",
-     "time": "night",
-     "props": [
-      "fridge"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sieben Tage übrig. Der Countdown läuft unerbittlich.",
-     "image": "Digital clock glowing red on the wall",
-     "who": [],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Sieben Tage",
-      "Countdown"
-     ],
-     "overlay": {
-      "type": "chapter",
-      "value": "7",
-      "text": "TAGE ÜBRIG"
-     },
-     "see": "Der Countdown auf dem Handy läuft unerbittlich weiter.",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "An Tag fünf kommt der nächste Befehl. Du sollst keinem Nachbarn vertrauen.",
-     "image": "Person looking through blinds out the window at the dark street",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Tag fünf",
-      "Nachbarn"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "TAG 5"
-     },
-     "see": "Du liest den nächsten Befehl auf dem Display: Vertraue keinem Nachbarn.",
-     "time": "night",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Im Fernsehen läuft eine Eilmeldung, doch warum zeigen sie dort dein Gesicht?",
-     "image": "TV screen showing a breaking news alert in a dark living room",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Fernsehen",
-      "Eilmeldung"
-     ],
-     "overlay": {
-      "type": "news",
-      "kicker": "EILMELDUNG",
-      "text": "BERICHTE ÜBER VERMISSTE",
-      "sub": "Polizei ratlos"
-     },
-     "see": "Im Fernsehen läuft eine Eilmeldung und zeigt dein Gesicht.",
-     "time": "night",
-     "props": [
-      "tv"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Tag drei. Die Anweisungen werden immer verrückter.",
-     "image": "Person holding a stack of strange letters and looking confused",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Tag drei",
-      "verrückter"
-     ],
-     "overlay": {
-      "type": "chapter",
-      "value": "3",
-      "text": "TAGE ÜBRIG"
-     },
-     "see": "Tag drei bricht an und die Anweisungen werden immer verrückter.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "pant",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du kaufst, was man dir sagt, und verbarrikadierst die Türen.",
-     "image": "Person stacking heavy boxes and cans against the front door",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "kaufst",
-      "verbarrikadierst"
-     ],
-     "overlay": null,
-     "see": "Du verbarrikadierst eilig die Türen mit Regalen und Kisten.",
-     "time": "day",
-     "props": [
-      "shelf",
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "to": "right",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Nachbarn werden misstrauisch und klopfen an deine Wand.",
-     "image": "Angry neighbor pounding on the apartment wall next door",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Nachbarn",
-      "misstrauisch"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "WÄNDE WACKELN"
-     },
-     "see": "Die Nachbarn werden misstrauisch und klopfen laut an deine Wand.",
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "worried",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Tag eins. Nur noch wenige Stunden bis zum Ablauf der Frist.",
-     "image": "Phone screen showing digital countdown timer running down fast",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "Tag eins",
-      "Frist"
-     ],
-     "overlay": {
-      "type": "chapter",
-      "value": "1",
-      "text": "TAG ÜBRIG"
-     },
-     "see": "Tag eins ist erreicht und nur noch wenige Stunden bleiben.",
-     "time": "day",
-     "props": [
-      "phone"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "tremble",
-       "emotion": "scared",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "phone"
-      }
-     ],
-     "shot": "graphic",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du hast alle Befehle befolgt. Bis auf einen einzigen.",
-     "image": "Person staring at the old potted plant on the windowsill",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Befehle befolgt",
-      "einen einzigen"
-     ],
-     "overlay": null,
-     "see": "Du hast fast alle Befehle befolgt, bis auf einen einzigen.",
-     "time": "day",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du hast vergessen, die alte Zimmerpflanze auszuwerfen, doch was erwacht jetzt in ihr?",
-     "image": "Close up of a dusty green houseplant sitting quietly in a pot",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "vergessen",
-      "Zimmerpflanze"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "LETZTE PFLANZE"
-     },
-     "see": "Du schaust auf die alte Zimmerpflanze, die du vergessen hast wegzuwerfen.",
-     "time": "day",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Plötzlich fängt die Pflanze an zu wackeln und Blätter fallen ab.",
-     "image": "Houseplant shaking violently on its own, leaves scattering around",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "fängt an zu wackeln",
-      "Blätter fallen"
-     ],
-     "overlay": null,
-     "see": "Plötzlich fängt die Zimmerpflanze an zu wackeln und Blätter fallen ab.",
-     "time": "day",
-     "props": [
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Äste biegen sich und formen plötzlich eine Hand.",
-     "image": "Plant branches twisting and forming a creepy wooden hand",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Äste biegen sich",
-      "Hand"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "WARNUNG",
-      "color": "red"
-     },
-     "see": "Die Äste der Pflanze biegen sich und formen plötzlich eine Hand.",
-     "time": "day",
-     "props": [
-      "tree",
-      "gummihand"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Pflanze dreht sich um und öffnet von alleine deine Haustür.",
-     "image": "Potted plant walking across the floor towards the front door",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "dreht sich um",
-      "Haustür"
-     ],
-     "overlay": null,
-     "see": "Die Pflanze dreht sich um und öffnet von alleine deine Haustür.",
-     "time": "day",
-     "props": [
-      "door",
-      "tree"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Draußen im Flur wartet genau das, worüber niemand sprechen durfte.",
-     "image": "Person staring in absolute terror at the open front door",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "zoom_out",
-     "sfx": "boom",
-     "highlight": [
-      "Draußen im Flur",
-      "niemand sprechen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ES IST DA"
-     },
-     "see": "Draußen im Flur wartet genau das, worüber niemand sprechen durfte.",
-     "time": "night",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "3:12 UHR",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "3 Uhr 12. Dein Handy vibriert.",
-  "created": 1798478860.1580353
- },
  "2026-12-29 13:00": {
   "category": "comedy",
   "topic": "Die verrücktesten Erfindungen, die absolut gar keinen Sinn ergeben und trotzdem existieren",
@@ -2863,5 +2050,823 @@
   ],
   "title": "Was passiert, wenn du im fahrenden Zug hochspringst?",
   "created": 1798565239.479637
+ },
+ "2026-12-30 13:00": {
+  "category": "grusel",
+  "topic": "Warum Geräusche im nächtlichen Wald viel lauter wirken, als sie sind",
+  "trend": null,
+  "script": {
+   "title": "Nächtlicher Wald: Warum kleine Geräusche so laut wirken",
+   "description": "Klingen Knacken und Rascheln im dunklen Wald für dich auch extrem laut?\nDein Gehirn schaltet nachts auf Höchstspannung und dreht die Lautstärke hoch.\nSchaltest du im Wald die Taschenlampe an oder rennst du lieber?",
+   "hashtags": [
+    "#shorts",
+    "#grusel",
+    "#wissenschaft",
+    "#gehirn",
+    "#wald",
+    "#fyp",
+    "#viral",
+    "#wissen"
+   ],
+   "tags": [
+    "geräusche im wald",
+    "nächtlicher wald",
+    "warum klingen geräusche laut",
+    "gruselgeschichten",
+    "gehirn angst",
+    "sinne im dunkeln",
+    "angst im wald",
+    "wald nachts"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a person looking wide-eyed and terrified in a dark mist-filled forest at night, holding a weak flashlight aimed sideways, mysterious shadows lurking behind trees, sharp contrast and scary atmosphere",
+    "text": "WARUM SO LAUT?"
+   },
+   "wishes": [
+    "ast",
+    "eule"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "grün",
+     "hat": "beanie",
+     "hair": "kurz",
+     "hair_color": "dunkelbraun",
+     "gender": "m",
+     "skin": "hell"
+    },
+    "gehirn": {
+     "kind": "brain"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Du stehst nachts ängstlich im dunklen Wald und hörst ein Knacken.",
+     "text": "Ein einziges Knacken im dunklen Wald lässt dein Herz sofort rasen.",
+     "image": "Person standing in a misty dark forest at night looking terrified as a twig snaps nearby",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "night",
+     "weather": "dark",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Knacken",
+      "rasen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "3:00 UHR NACHTS"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "flashlight"
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du starrst panisch in die Dunkelheit, weil dir die Stille Angst macht.",
+     "text": "Und das lauteste Geräusch entsteht ausgerechnet bei absoluter Stille.",
+     "image": "Person listening intently in total darkness with flashlight pointing down",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "night",
+     "weather": "dark",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "lauteste",
+      "Stille"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true,
+       "hold": "flashlight"
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik zur Empfindlichkeit der Ohren in der Nacht.",
+     "text": "In der Nacht steigert dein Gehirn nämlich die akustische Empfindlichkeit.",
+     "image": "Graphic of human brain amplifying sound wave signals in the dark",
+     "who": [],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "night",
+     "weather": "",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "verdoppelt",
+      "Empfindlichkeit"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "STEIGERT"
+     },
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "number",
+      "kicker": "GEHIRN ANPASSUNG",
+      "value": "200 %",
+      "label": "HOCHGEDREHT"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Felsen und abgefallenes Laub am Boden.",
+     "text": "Tagsüber verschlucken Umgebungslärm und Wind jedes kleine Rascheln am Boden.",
+     "image": "Daytime forest floor with fallen leaves, gentle sunlight filtering through trees",
+     "who": [],
+     "place": "forest",
+     "backdrop": {
+      "sky": "day",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "day",
+     "weather": "",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "verschlucken",
+      "Rascheln"
+     ],
+     "overlay": null,
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "event",
+     "props": [
+      "tree",
+      "rock"
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Schautafel über das Absinken der Hintergrundgeräusche nachts.",
+     "text": "Nachts sinkt der Pegel der Nebengeräusche um etwa zwanzig Dezibel.",
+     "image": "Graphic displaying a decibel drop graph from 50 dB day to 30 dB night",
+     "who": [],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "night",
+     "weather": "",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "zwanzig",
+      "Dezibel"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "-20 DEZIBEL"
+     },
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "compare",
+      "left": "TAG",
+      "right": "NACHT",
+      "value": "50 dB",
+      "sub": "30 dB"
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Das Hirn-Symbol regelt gierig an einem Regler.",
+     "text": "Ohne Sehkraft dreht deine innere Alarmanlage das Gehör auf Maximum.",
+     "image": "Brain character turning up a massive volume knob to maximum in high tension",
+     "who": [
+      "gehirn"
+     ],
+     "place": "bedroom",
+     "time": "night",
+     "weather": "",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Alarmanlage",
+      "Maximum"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "think",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schreckst im Wald zusammen.",
+     "text": "Ein fallender Tannenzapfen klingt dann plötzlich wie ein schwerer Schritt.",
+     "image": "A small pinecone hitting leaves on the ground while person jumps in fright",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "night",
+     "weather": "dark",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Tannenzapfen",
+      "Schritt"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "flashlight"
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik über Adrenalin im Blutkreislauf.",
+     "text": "Zusätzlich schüttet die Nebenniere beim Schreck sofort etwas Adrenalin aus.",
+     "image": "Anatomical chart showing adrenaline rushing through blood vessels to the heart",
+     "who": [],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "night",
+     "weather": "",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Nebenniere",
+      "Adrenalin"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "close",
+     "props": [
+      "adrenaline"
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du greifst dir erschrocken an die Brust und atmest schnell.",
+     "text": "Deine Pupillen weiten sich und die Herzfrequenz steigt spürbar an.",
+     "image": "Close-up of a person with dilated pupils holding hand over gasping chest",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "night",
+     "weather": "dark",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "Pupillen",
+      "Herzfrequenz"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "PULS STEIGT"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "pant",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Gänsehaut-Diagramm als Nahaufnahme der Haut.",
+     "text": "Auf deiner Haut bildet sich sofort eine spürbare Gänsehaut.",
+     "image": "Diagram of skin hair follicles tightening to produce goosebumps",
+     "who": [],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "night",
+     "weather": "",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Haut",
+      "Gänsehaut"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "close",
+     "props": [
+      "goosebumps"
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Rehook: Du fragst dich besorgt, woher das Geräusch kommt.",
+     "text": "Bleibt die Frage, welches Tier eigentlich diesen Lärm verursacht.",
+     "image": "Person peering nervously around a big tree trunk into shadowy woods",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "night",
+     "weather": "dark",
+     "camera": "pan_left",
+     "sfx": "whoosh",
+     "highlight": [
+      "Tier",
+      "Lärm"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true,
+       "hold": "flashlight"
+      }
+     ],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Finte: Vermutung von Bär oder Wolf.",
+     "text": "Du denkst natürlich sofort an einen großen Wolf oder Raubtiere.",
+     "image": "Shadowy outline of a huge wild beast glowing in the dark background",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "night",
+     "weather": "dark",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Wolf",
+      "Raubtiere"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true,
+       "hold": "flashlight"
+      }
+     ],
+     "crowd": "",
+     "mood": "scary",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Finte-Auflösung: Eine kleine Waldmaus im Laub.",
+     "text": "Falsch: Meistens ist es nur eine winzige Waldmaus.",
+     "image": "Close-up of a tiny brown field mouse hopping in dry leaves",
+     "who": [],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "night",
+     "weather": "",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "Falsch",
+      "Waldmaus"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "WALDMAUS",
+      "color": "green"
+     },
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "insert",
+     "props": [
+      "maus"
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine kleine Maus im Laub bewegt Blätter.",
+     "text": "Eine kleine Maus wiegt nur etwa zwanzig Gramm im Laub.",
+     "image": "Tiny mouse next to leaves, scale graphic highlighting small weight",
+     "who": [],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "night",
+     "weather": "",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zwanzig",
+      "Gramm"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "20 GRAMM"
+     },
+     "actors": [],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "insert",
+     "props": [
+      "maus"
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Maus raschelt und Blätter fliegen hoch.",
+     "text": "Aber weil sie raschelt, wirkt der Ton im Gehirn gigantisch.",
+     "image": "Leaves flying around tiny mouse while soundwaves amplify digitally",
+     "who": [],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest"
+      ]
+     },
+     "time": "night",
+     "weather": "",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "raschelt",
+      "gigantisch"
+     ],
+     "overlay": null,
+     "actors": [],
+     "crowd": "",
+     "mood": "tense",
+     "shot": "event",
+     "props": [
+      "maus"
+     ],
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schaust ungläubig auf den Boden auf die Maus.",
+     "text": "Dein Kopf schützt dich damit seit Jahrtausenden vor Gefahren.",
+     "image": "Person looking down at ground surprised with flashlight lit",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "night",
+     "weather": "dark",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "schützt",
+      "Gefahren"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "URINSTINKT",
+      "text": "Überleben sichern"
+     },
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true,
+       "hold": "flashlight"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du atmest erleichtert auf.",
+     "text": "Du bist also vollkommen sicher und kannst beruhigt weitergehen.",
+     "image": "Person wiping sweat off forehead feeling relieved in the woods",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "night",
+     "weather": "dark",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "sicher",
+      "weitergehen"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true,
+       "hold": "flashlight"
+      }
+     ],
+     "crowd": "",
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein riesiger Schatten taucht plötzlich direkt hinter dir auf.",
+     "text": "Bis der Schatten direkt hinter dir einen dicken Ast zertritt.",
+     "image": "Giant mysterious monster shadow appearing right behind the unsuspecting person snapping a huge branch",
+     "who": [
+      "du"
+     ],
+     "place": "forest",
+     "backdrop": {
+      "sky": "night",
+      "ground": "soil",
+      "elements": [
+       "forest",
+       "trees"
+      ]
+     },
+     "time": "night",
+     "weather": "dark",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Schatten",
+      "zertritt"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "flashlight"
+      }
+     ],
+     "crowd": "",
+     "mood": "panic",
+     "shot": "wide",
+     "status": "SCHATTEN: DIREKT HINTER DIR",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "ast",
+   "eule",
+   "tannenzapfen",
+   "wolf"
+  ],
+  "title": "Nächtlicher Wald: Warum kleine Geräusche so laut wirken",
+  "created": 1798576078.4588106
  }
 }

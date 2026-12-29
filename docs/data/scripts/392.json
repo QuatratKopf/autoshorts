@@ -1,0 +1,371 @@
+{
+ "title": "Was passiert, wenn du im fahrenden Zug hochspringst?",
+ "scenes": [
+  {
+   "text": "Du springst im ICE mit dreihundert Kilometern pro Stunde nach oben.",
+   "see": "Du springst im ICE-Abteil nach oben",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "card",
+    "text": "300 KM/H"
+   }
+  },
+  {
+   "text": "Fliegst du sofort mit voller Wucht gegen die hintere Wand?",
+   "see": "Du fliegst im Abteil nach hinten",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Die logische Antwort lautet nein, aber der Grund ist faszinierend.",
+   "see": "Du denkst nach im Abteil",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Im ersten Moment bewegst du dich exakt so schnell wie der Zug.",
+   "see": "Du stehst im fahrenden Zug",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": ""
+    }
+   ],
+   "mood": "calm",
+   "crowd": "watch"
+  },
+  {
+   "text": "Das nennt die Physik Trägheit, weil dein Körper seine Geschwindigkeit beibehält.",
+   "see": "Ein Tacho zeigt die Geschwindigkeit",
+   "place": "transit",
+   "time": "day",
+   "mood": "calm",
+   "crowd": "watch",
+   "overlay": {
+    "type": "tag",
+    "text": "TRÄGHEIT"
+   }
+  },
+  {
+   "text": "Du rast also mit der gleichen enormen Energie durch den Raum.",
+   "see": "Du rast im Zug durch den Raum",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Sobald du abhebst, verlierst du den Kontakt zum Boden.",
+   "see": "Du hebst im Gang ab",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Da bremst kein Asphalt und keine Luft von außen an dir.",
+   "see": "Der Zug fährt durch die Landschaft",
+   "place": "street",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "fields"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "",
+     "pos": "center",
+     "emote": "?"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Die Luft im Abteil bewegt sich schließlich mit genau demselben Tempo.",
+   "see": "Die Luft im Abteil strömt mit",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Du landest exakt auf demselben Platz, doch warum trifft dich kein Fahrtwind?",
+   "see": "Du landest wieder sicher auf dem Platz",
+   "place": "transit",
+   "time": "day",
+   "mood": "calm",
+   "crowd": "watch"
+  },
+  {
+   "text": "Aus Sicht der Physik hast du dich keinen Zentimeter nach hinten verschoben.",
+   "see": "Du schaust aus dem Zugfenster",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Aber was passiert, wenn der Zug plötzlich stark abbremst?",
+   "see": "Der Zug bremst plötzlich stark ab",
+   "place": "transit",
+   "time": "day",
+   "mood": "tense",
+   "crowd": "worried"
+  },
+  {
+   "text": "Jetzt kommt der entscheidende Moment für deinen kleinen Sprung.",
+   "see": "Du machst einen Sprung im Zug",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Während du in der Luft schwebst, bremst der Stahlkoloss darunter ab.",
+   "see": "Der Zug bremst unter dir ab",
+   "place": "transit",
+   "time": "day",
+   "props": [
+    {
+     "type": "box",
+     "pos": 930
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "float",
+     "pos": 240,
+     "emotion": "worried",
+     "emote": "!"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Dein Körper fliegt durch die Trägheit mit der alten Geschwindigkeit weiter.",
+   "see": "Du schwebst durch die Trägheit weiter",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "to": "offright"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du knallst unweigerlich gegen die vordere Sitzlehne oder den Vordermann.",
+   "see": "Du knallst gegen den Vordersitz",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Ein winziger Sprung wird bei einer Notbremsung zur echten Gefahr.",
+   "see": "Eine Notbremsung im Zug",
+   "place": "transit",
+   "time": "day",
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "card",
+    "text": "ECHTE GEFAHR"
+   }
+  },
+  {
+   "text": "Solange die Fahrt gleichmäßig läuft, merkst du absolut gar nichts davon.",
+   "see": "Die Fahrt verläuft ganz gleichmäßig",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Deshalb trinkst du deinen Kaffee im ICE völlig entspannt weiter.",
+   "see": "Du trinkst entspannt deinen Kaffee im ICE",
+   "place": "transit",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "cup",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}
