@@ -1,5 +1,5 @@
 {
- "updated": 1798551034.3954651,
+ "updated": 1798552861.4180896,
  "enough": true,
  "counted": 120,
  "total": 121,
@@ -12,7 +12,7 @@
    "avg_views": 1588,
    "avg_likes": 79.0,
    "like_rate": 4.97,
-   "avg_score": 2811
+   "avg_score": 2810
   },
   {
    "slug": "liebe",
@@ -36,10 +36,10 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 14,
-   "avg_views": 1845,
+   "avg_views": 1844,
    "avg_likes": 41.2,
    "like_rate": 2.23,
-   "avg_score": 2480
+   "avg_score": 2479
   },
   {
    "slug": "mysterien",
@@ -72,10 +72,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 12,
-   "avg_views": 1533,
+   "avg_views": 1536,
    "avg_likes": 27.1,
-   "like_rate": 1.77,
-   "avg_score": 1945
+   "like_rate": 1.76,
+   "avg_score": 1947
   },
   {
    "slug": "grusel",
@@ -93,7 +93,7 @@
    "avg_views": 1321,
    "avg_likes": 33.3,
    "like_rate": 2.52,
-   "avg_score": 1843
+   "avg_score": 1842
   },
   {
    "slug": "nachricht",
