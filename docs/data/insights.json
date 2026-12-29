@@ -1,5 +1,5 @@
 {
- "updated": 1798581635.680664,
+ "updated": 1798583425.8721063,
  "enough": true,
  "counted": 121,
  "total": 123,
@@ -54,7 +54,7 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 23,
-   "avg_views": 1548,
+   "avg_views": 1547,
    "avg_likes": 37.7,
    "like_rate": 2.43,
    "avg_score": 2124
@@ -63,7 +63,7 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 12,
-   "avg_views": 1551,
+   "avg_views": 1550,
    "avg_likes": 27.1,
    "like_rate": 1.75,
    "avg_score": 1962
@@ -102,7 +102,7 @@
    "avg_views": 1150,
    "avg_likes": 25.7,
    "like_rate": 2.23,
-   "avg_score": 1539
+   "avg_score": 1538
   },
   {
    "slug": "musik",
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "eines",
-  "jede",
   "klassikers",
-  "scheibe"
+  "scheibe",
+  "eines",
+  "jede"
  ],
  "top": [
   {
@@ -196,11 +196,11 @@
    "id": 377,
    "title": "Du bist nicht faul, du fliehst vor der Stille",
    "category": "motivation",
-   "views": 1843,
+   "views": 1844,
    "likes": 116,
    "comments": 0,
    "shares": 0,
-   "score": 3583
+   "score": 3584
   }
  ],
  "flop": [
