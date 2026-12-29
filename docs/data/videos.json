@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798544530.832299,
+  "yt_thumb_at": 1798547335.9569275,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16318,5 +16318,50 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7724453983535795495?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 390,
+  "category": "comedy",
+  "topic": "Die verrücktesten Erfindungen, die absolut gar keinen Sinn ergeben und trotzdem existieren",
+  "status": "rendered",
+  "created": 1798546549.8194718,
+  "title": "Diese fünf nutzlosen Erfindungen kosten echtes Geld",
+  "description": "Kennst du Dinge, die absolut niemand braucht?\nIch habe mir die absurdesten Produkte im Internet angesehen und bin fast durchgedreht.\nWelche davon würdest du sofort kaufen?",
+  "hashtags": [
+   "#shorts",
+   "#comedy",
+   "#lustig",
+   "#alltag",
+   "#erfindungen",
+   "#viral",
+   "#fyp",
+   "#fail"
+  ],
+  "tags": [
+   "nutzlose erfindungen",
+   "absurde produkte",
+   "internet funde",
+   "geldverschwendung",
+   "alltagskrise",
+   "lustige geschichten",
+   "online shopping",
+   "fail"
+  ],
+  "thumb_text": "WER KAUFT DAS",
+  "missing": [
+   "brille"
+  ],
+  "cover_ms": 66441,
+  "yt_duration": 53.2,
+  "duration": 66.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch brille. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]

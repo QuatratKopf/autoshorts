@@ -1,589 +1,4 @@
 {
- "2026-12-28 13:00": {
-  "category": "tiere",
-  "topic": "Der Basilisk: Das Tier, das die Physik bricht und einfach über Wasser rennt",
-  "trend": null,
-  "script": {
-   "title": "Der Basilisk: Das Tier, das über Wasser rennt",
-   "description": "Wie kann dieses kleine Reptil einfach über einen See laufen?\nEin physikalisches Wunder, das die Biologie komplett austrickst.\nSchaffst du auch nur einen Schritt auf dem Wasser?",
-   "hashtags": [
-    "#shorts",
-    "#tierfakten",
-    "#biologie",
-    "#wissen",
-    "#fyp",
-    "#viral",
-    "#tiere"
-   ],
-   "tags": [
-    "basilisk",
-    "tierfakten",
-    "wasserläufer",
-    "reptilien",
-    "tierwelt",
-    "physik",
-    "wissen"
-   ],
-   "thumbnail": {
-    "place": "river",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "wave"
-    ],
-    "weather": "",
-    "image": "A close-up of a green basilisk lizard running across a river surface with water splashing rapidly under its feet, wide eyed, comic style",
-    "text": "ÜBER WASSER LAUFEN"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "basilisk": {
-     "kind": "dino"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Dieser Basilisk rennt einfach über das Wasser.",
-     "image": "A green lizard standing near a riverbank looking adventurous",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Gesetze der Physik"
-     ],
-     "overlay": null,
-     "see": "Eine Echse rennt rasant über die Wasseroberfläche eines Flusses.",
-     "time": "day",
-     "props": [
-      "wave"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und der letzte Trick macht ihn endgültig unaufhaltsam.",
-     "image": "A lizard sprinting fast over the river surface",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "pan_right",
-     "sfx": "whoosh",
-     "highlight": [
-      "über das offene Wasser"
-     ],
-     "overlay": null,
-     "see": "Du stehst am Fluss und staunst über die Echse.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "basilisk",
-       "action": "point",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Auf der Flucht vor Feinden kennt dieser flinke Überlebenskünstler kein Zögern.",
-     "image": "A lizard running frantically as a shadow looms above",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "kein Zögern"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "VOLLGAS"
-     },
-     "see": "Die Echse flieht blitzschnell vor einem Feind am Ufer.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bis zu vier Meter pro Sekunde schafft die sogenannte Jesus-Echse.",
-     "image": "A lizard moving at high speed across the water",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "vier Meter"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "GESCHWINDIGKEIT",
-      "value": 4,
-      "unit": "METER PRO SEKUNDE"
-     },
-     "see": "Eine digitale Anzeige zeigt die enorme Geschwindigkeit der Echse.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber wie ist so ein scheinbar unmöglicher Spaziergang überhaupt möglich?",
-     "image": "A lizard stopping and looking up with a curious expression",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "überhaupt möglich"
-     ],
-     "overlay": null,
-     "see": "Du denkst nach und kratzt dich am Kopf am Flussufer.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "basilisk",
-       "action": "think",
-       "emotion": "",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die geheime Waffe liegt in seinen unglaublich spezialisierten Füßen verborgen.",
-     "image": "Close-up of the lizard's wide hind foot with scaled fringes",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "spezialisierten Füßen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "GEHEIME WAFFE"
-     },
-     "see": "Die Echse zeigt ihre spezialisierten Füße in einer Nahaufnahme.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "An den Zehen befinden sich lange, fransige Schuppenhäute als Lamellen.",
-     "image": "Detailed view of scaled fringes expanding on a foot",
-     "who": [],
-     "place": "river",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Schuppenhäute"
-     ],
-     "overlay": null,
-     "see": "Die fransigen Schuppenhäute der Zehen entfalten sich im Detail.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Beim Auftreten schlägt er die Füße extrem schnell auf die Oberfläche.",
-     "image": "A lizard hitting the water hard with its foot, making a splash",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "shake",
-     "sfx": "pop",
-     "highlight": [
-      "extrem schnell"
-     ],
-     "overlay": null,
-     "see": "Die Echse schlägt extrem schnell mit den Füßen auf das Wasser.",
-     "time": "day",
-     "props": [
-      "wave"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dadurch entsteht unter jedem Fuß blitzschnell eine winzige Luftblase.",
-     "image": "Air bubbles trapped under the feet of the running lizard",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "winzige Luftblase"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "LUFTBLASE"
-     },
-     "see": "Unter dem Fuß der Echse entsteht eine winzige Luftblase im Wasser.",
-     "time": "day",
-     "props": [
-      "blase"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Diese Luftblase verhindert, dass er sofort in die Tiefe sinkt.",
-     "image": "A lizard supported by air pockets on the water",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "in die Tiefe sinkt"
-     ],
-     "overlay": null,
-     "see": "Die Luftblase hält die Echse an der Oberfläche.",
-     "time": "day",
-     "props": [
-      "blase"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bevor die Blase platzt, zieht er den Fuß schon wieder nach oben.",
-     "image": "A lizard lifting its foot rapidly before water collapses",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "nach oben"
-     ],
-     "overlay": null,
-     "see": "Die Echse zieht den Fuß blitzschnell nach oben, bevor die Blase platzt.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein Mensch müsste dafür übrigens unfassbare hundert Kilometer pro Stunde rennen.",
-     "image": "A funny cartoon person running wildly and sinking into a lake",
-     "who": [],
-     "place": "street",
-     "camera": "wide",
-     "sfx": "boom",
-     "highlight": [
-      "hundert Kilometer"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "MENSCH BRÄUCHTE",
-      "value": 100,
-      "unit": "KM/H"
-     },
-     "see": "Ein Mensch müsste unglaublich schnell rennen, dargestellt durch einen Tacho.",
-     "time": "day",
-     "props": [
-      "speedometer"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Unsere Beine wären viel zu schwer für diesen genialen Trick.",
-     "image": "A sad cartoon person sitting by the water with wet shoes",
-     "who": [],
-     "place": "river",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "viel zu schwer"
-     ],
-     "overlay": null,
-     "see": "Du schaust traurig auf deine eigenen Beine am Fluss.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der kleine Basilisk schafft das dank seines federleichten Körperbaus spielend.",
-     "image": "A lightweight lizard smiling proudly on a lily pad",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "federleichten Körperbaus"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "FEDERLEICHT"
-     },
-     "see": "Die federleichte Echse läuft spielend über das Wasser.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Über zwanzig Meter weit läuft er so über den Fluss.",
-     "image": "A lizard sprinting a long distance across the water surface",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "zwanzig Meter"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "20 METER"
-     },
-     "see": "Die Echse läuft über zwanzig Meter weit über den Fluss.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Erst wenn die Geschwindigkeit nachlässt, schwimmt er wie ein normales Reptil.",
-     "image": "A lizard swimming normally in the water like a fish",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "schwimmt er"
-     ],
-     "overlay": null,
-     "see": "Die Geschwindigkeit lässt nach und die Echse schwimmt wie ein normales Reptil.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch an Land wartet oft schon die nächste fiese Überraschung auf ihn.",
-     "image": "A hungry bird watching the lizard from a tree branch",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "shake",
-     "sfx": "tick",
-     "highlight": [
-      "nächste fiese Überraschung"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "GEFAHR"
-     },
-     "see": "Am Ufer lauert bereits ein Feind im Gebüsch auf die Echse.",
-     "time": "day",
-     "props": [
-      "busch"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb springt dieser Meister des Sprintens direkt wieder aufs Wasser.",
-     "image": "A lizard diving back onto the water and running again",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "pan_left",
-     "sfx": "whoosh",
-     "highlight": [
-      "wieder aufs Wasser"
-     ],
-     "overlay": null,
-     "see": "Die Echse springt direkt wieder auf das Wasser, um zu entkommen.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dieser kleine Echsenmann bricht einfach die Gesetze der Physik.",
-     "image": "A green lizard running across the river surface into the distance",
-     "who": [
-      "basilisk"
-     ],
-     "place": "river",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Gesetze der Physik"
-     ],
-     "overlay": null,
-     "see": "Du schaust völlig fassungslos und begeistert auf das Wasser.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "basilisk",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "A lush tropical riverbank with green trees and sunlight reflecting on the water",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "basilisk",
-   "fuß"
-  ],
-  "title": "Der Basilisk: Das Tier, das über Wasser rennt",
-  "created": 1798403289.7611415
- },
  "2026-12-28 18:00": {
   "category": "vergleich",
   "topic": "Club-DJ gegen Hochzeits-DJ: Wer verdient wirklich mehr?",
@@ -2889,5 +2304,706 @@
   ],
   "title": "Diese fünf nutzlosen Erfindungen kosten echtes Geld",
   "created": 1798489723.926648
+ },
+ "2026-12-29 18:00": {
+  "category": "motivation",
+  "topic": "Du bist nicht unmotiviert, du hast nur das Ziel aus den Augen verloren",
+  "trend": null,
+  "script": {
+   "title": "Du bist nicht faul. Das ist dein Problem.",
+   "description": "Du bist nicht faul, du hast nur das Ziel verloren.\nErlebe, wie du aus der ewigen Ablenkung ausbrichst und deinen Fokus zurückholst.\nWas lenkt dich am meisten ab?",
+   "hashtags": [
+    "#shorts",
+    "#motivation",
+    "#fokus",
+    "#mindset",
+    "#ziele",
+    "#fyp",
+    "#viral",
+    "#germany"
+   ],
+   "tags": [
+    "motivation",
+    "fokus",
+    "ziele erreichen",
+    "produktivität",
+    "disziplin",
+    "mindset",
+    "keine Lust",
+    "erfolg"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "phone"
+    ],
+    "weather": "",
+    "image": "Close-up of a young person looking determined at a desk with a glowing smartphone, high contrast, dramatic lighting, empty space in the upper third for text",
+    "text": "DU BIST NICHT FAUL"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "schwarz",
+     "gender": "m",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Du bist gar nicht faul, du bist nur komplett abgelenkt.",
+     "image": "Young man sitting at a messy desk looking at a smartphone",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "nicht faul",
+      "abgelenkt"
+     ],
+     "overlay": null,
+     "see": "Du sitzt am Schreibtisch im Schlafzimmer und schaust verwirrt auf das Handy.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und der letzte Grund sorgt dafür, dass du jeden Abend ewig wach liegst.",
+     "image": "Young man lying in bed scrolling on his phone in the dark",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "scrollst du"
+     ],
+     "overlay": null,
+     "see": "Du liegst nachts im Bett und starrst an die Decke.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Bis drei Uhr nachts brennst du für absolut gar nichts mehr.",
+     "image": "Close-up of smartphone glowing in a dark room",
+     "who": [],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "tick",
+     "highlight": [
+      "drei Uhr nachts"
+     ],
+     "overlay": {
+      "type": "phone",
+      "mode": "lock",
+      "value": "03:12",
+      "kicker": "WARNUNG",
+      "text": "Zeit verschwendet"
+     },
+     "see": "Du liegst im dunklen Bett und hältst das leuchtende Handy in der Hand.",
+     "time": "night",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "tired",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, du bist faul, doch der erste Schritt macht dir einfach Angst.",
+     "image": "Young man standing in front of a closed door looking hesitant",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Ausreden",
+      "Angst"
+     ],
+     "overlay": null,
+     "see": "Du stehst vor einem großen Berg aus Aufgaben und schaust ängstlich nach oben.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nicht morgen. Nicht nächste Woche. Dein Leben passiert genau jetzt.",
+     "image": "Young man standing up with a determined look",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "boom",
+     "highlight": [
+      "Genau jetzt"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "JETZT",
+      "color": "red"
+     },
+     "see": "Die Wanduhr tickt laut im Raum.",
+     "time": "day",
+     "props": [
+      "clock"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du hast einfach nur das große Ziel aus den Augen verloren.",
+     "image": "Young man looking out the window into the distance",
+     "who": [
+      "du"
+     ],
+     "place": "park",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Ziel",
+      "verloren"
+     ],
+     "overlay": null,
+     "see": "Du stehst im Park und schaust ratlos in den Himmel.",
+     "time": "day",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "backdrop": {
+      "sky": "day",
+      "ground": "road",
+      "elements": [
+       "city"
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein Kompass funktioniert nicht, wenn du den Norden gar nicht kennst.",
+     "image": "Compass lying on a wooden table next to a notebook",
+     "who": [],
+     "place": "office",
+     "camera": "insert",
+     "sfx": "ding",
+     "highlight": [
+      "Kompass"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "DER NORDEN"
+     },
+     "see": "Ein Kompass liegt auf einem Holztisch.",
+     "time": "day",
+     "props": [
+      "kompass"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Schreib dir auf, was du wirklich willst im Leben.",
+     "image": "Young man writing energetically in a notebook with a pen",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "wirklich willst"
+     ],
+     "overlay": null,
+     "see": "Du sitzt am Tisch und schreibst etwas auf einen Zettel.",
+     "time": "day",
+     "props": [
+      "post-it"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Teile dieses riesige Ziel in winzige kleine Schritte auf.",
+     "image": "Notebook showing a checklist with checkmarks",
+     "who": [],
+     "place": "office",
+     "camera": "insert",
+     "sfx": "pop",
+     "highlight": [
+      "winzige Schritte"
+     ],
+     "overlay": {
+      "type": "checklist",
+      "title": "SCHRITTE",
+      "items": [
+       [
+        "Planen",
+        true
+       ],
+       [
+        "Starten",
+        true
+       ],
+       [
+        "Dranbleiben",
+        false
+       ]
+      ]
+     },
+     "see": "Eine große Liste mit vielen Punkten wird abgehakt.",
+     "time": "day",
+     "props": [
+      "kalender"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jeder Profi hat mal ganz unten angefangen und trotzdem durchgezogen.",
+     "image": "Young man running outdoors on a path",
+     "who": [
+      "du"
+     ],
+     "place": "mountain",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "trees"
+      ]
+     },
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "durchgezogen"
+     ],
+     "overlay": null,
+     "see": "Du gehst entschlossen einen steilen Weg nach oben.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Vergiss die perfekte Motivation, denn Disziplin schlägt jedes Gefühl von Bequemlichkeit.",
+     "image": "Young man doing push-ups on the floor with intense focus",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Disziplin"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "DISZIPLIN",
+      "color": "purple"
+     },
+     "see": "Du schlägst entschlossen mit der Hand auf den Tisch.",
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Gehirn liebt die bequeme Sofortbelohnung ohne jede echte Anstrengung.",
+     "image": "Smartphone lying on a comfortable sofa",
+     "who": [],
+     "place": "livingroom",
+     "backdrop": {
+      "sky": "day",
+      "ground": "road",
+      "elements": []
+     },
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Sofortbelohnung"
+     ],
+     "overlay": null,
+     "see": "Du liegst gemütlich auf dem Sofa und entspannst.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du musst diesen automatischen Kreislauf aus Endlos-Scrollen endlich selber durchbrechen.",
+     "image": "Young man slamming his laptop lid shut with determination",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "durchbrechen"
+     ],
+     "overlay": null,
+     "see": "Du legst das Handy energisch zur Seite und atmest aus.",
+     "time": "day",
+     "props": [
+      "phone"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nimm dir fünf Minuten und fang einfach an zu arbeiten.",
+     "image": "Timer counting down on a digital clock",
+     "who": [],
+     "place": "office",
+     "camera": "insert",
+     "sfx": "tick",
+     "highlight": [
+      "fünf Minuten"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "MINUTEN",
+      "value": 5,
+      "unit": "START"
+     },
+     "see": "Eine Stoppuhr läuft los.",
+     "time": "day",
+     "props": [
+      "clock"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Anfang tut weh, aber das Momentum trägt dich danach weiter.",
+     "image": "Young man typing fast on a laptop with a focused expression",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Momentum"
+     ],
+     "overlay": null,
+     "see": "Du beginnst schnell und motiviert zu arbeiten.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Schau in den Spiegel und frag dich, wer du morgen sein willst.",
+     "image": "Young man looking straight into the camera with power",
+     "who": [
+      "du"
+     ],
+     "place": "bathroom",
+     "camera": "close",
+     "sfx": "ding",
+     "highlight": [
+      "morgen sein"
+     ],
+     "overlay": null,
+     "see": "Du stehst im Badezimmer vor dem Spiegel und schaust dich selbst an.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Kein Coach der Welt rettet dich vor deiner eigenen Bequemlichkeit.",
+     "image": "Young man shaking his head with a smile of realization",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "deiner Bequemlichkeit"
+     ],
+     "overlay": null,
+     "see": "Du schüttelst entschlossen den Kopf.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "angry",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du hast das Zeug dazu, aber du musst es endlich zeigen.",
+     "image": "Young man raising his fist in victory in his room",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "boom",
+     "highlight": [
+      "endlich zeigen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEWINNER",
+      "color": "green"
+     },
+     "see": "Du ballst die Faust und blickst zuversichtlich nach vorn.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Du bist nicht faul. Das ist dein Problem.",
+  "created": 1798547307.533319
  }
 }

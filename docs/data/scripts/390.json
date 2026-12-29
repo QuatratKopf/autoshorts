@@ -1,0 +1,383 @@
+{
+ "title": "Diese fünf nutzlosen Erfindungen kosten echtes Geld",
+ "scenes": [
+  {
+   "text": "Fünf völlig nutzlose Erfindungen, die wirklich echtes Geld kosten.",
+   "see": "Du steht im Wohnzimmer und zeigt auf fünf nutzlose Erfindungen.",
+   "place": "park",
+   "time": "day",
+   "weather": "rain",
+   "props": [
+    {
+     "type": "pile"
+    }
+   ],
+   "shot": "event",
+   "mood": "calm"
+  },
+  {
+   "text": "Und das Letzte davon raubt dir garantiert den letzten Nerv.",
+   "see": "Du schaut panisch und hält sich den Kopf.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Nummer eins ist die Gabel mit eingebautem Ventilatormotor.",
+   "see": "Eine Gabel mit eingebautem Ventilatormotor liegt groß im Bild.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "fork"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "NUMMER 1"
+   }
+  },
+  {
+   "text": "Damit fliegen dir die Spaghetti direkt ins Gesicht, aber warum genau das?",
+   "see": "Spaghetti fliegen Dir direkt ins Gesicht.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "fork"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Erfinder dachten wohl, heiße Nudeln brauchen Turbo-Kühlung.",
+   "see": "Du denkt nach und kratzt sich am Kopf vor heißen Nudeln.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "fork"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Zweitens kommt der Regenschirm für deine einzelne Taube.",
+   "see": "Ein winziger Regenschirm für eine Taube wird gezeigt.",
+   "place": "park",
+   "time": "day",
+   "shot": "event",
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Weil Tauben bekanntlich aus Zucker sind und schmelzen.",
+   "see": "Eine Taube steht im Regen mit einem Regenschirm.",
+   "place": "park",
+   "time": "day",
+   "weather": "rain",
+   "props": [
+    {
+     "type": "pile"
+    }
+   ],
+   "shot": "event",
+   "mood": "calm"
+  },
+  {
+   "text": "Mein Kater starrt das Ding an als wäre es ein Alien.",
+   "see": "Ein Kater starrt misstrauisch auf den Regenschirm.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier",
+     "pos": 760,
+     "speaks": false
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Drittens folgt die Butter in der praktischen Klebestift-Form.",
+   "see": "Butter in einer praktischen Klebestift-Form liegt bereit.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "speaks": true
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Genial, bis du versehentlich UHU schmierst, doch wie vermeidest du das?",
+   "see": "Du schmiert versehentlich Kleber statt Butter aufs Brot.",
+   "place": "kitchen",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Mein Gehirn hat kurz den Dienst quittiert bei diesem Anblick.",
+   "see": "Du fasst sich an den Kopf, das Gehirn streikt.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Viertens haben wir die Brille mit eingebautem Scheibenwischer.",
+   "see": "Eine Brille mit eingebautem Scheibenwischer wird gezeigt.",
+   "place": "street",
+   "time": "day",
+   "shot": "event",
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Perfekt für den Regentag, an dem du blind werden willst.",
+   "see": "Du läuft im Regen mit der Scheibenwischer-Brille herum.",
+   "place": "street",
+   "time": "day",
+   "weather": "rain",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Es rattert direkt vor deinen Augen wie ein Rasenmäher.",
+   "see": "Die Brille rattert direkt vor den Augen wie ein Rasenmäher.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "rasenmäher"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Fünftens kommt das Kissen mit eingebautem Wecker.",
+   "see": "Ein Kissen mit eingebautem Wecker liegt auf dem Bett.",
+   "place": "bedroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_wecker"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm"
+  },
+  {
+   "text": "Das Ding brüllt dir direkt ins Ohr statt sanft zu wecken.",
+   "see": "Das Kissen brüllt direkt ins Ohr und weckt unsanft.",
+   "place": "bedroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Mein Kontostand weint leise wegen dieser genialen Investition.",
+   "see": "Du weint leise vor dem sinkenden Kontostand.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sad",
+     "emotion": "sad",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Aber hey, man braucht schließlich Hobbys im Leben.",
+   "see": "Du zuckt mit den Schultern und lächelt tapfer.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "shot": "event",
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Deshalb habe ich mir fünf Erfindungen gekauft, die absolut null Sinn ergeben.",
+   "see": "Du präsentiert stolz alle fünf nutzlosen Erfindungen im Raum.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}
