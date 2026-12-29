@@ -1,5 +1,5 @@
 {
- "updated": 1798547337.729315,
+ "updated": 1798549255.283072,
  "enough": true,
  "counted": 119,
  "total": 121,
@@ -12,7 +12,7 @@
    "avg_views": 1588,
    "avg_likes": 79.0,
    "like_rate": 4.97,
-   "avg_score": 2810
+   "avg_score": 2811
   },
   {
    "slug": "liebe",
@@ -36,7 +36,7 @@
    "slug": "comedy",
    "name": "🤪 Comedy",
    "n": 14,
-   "avg_views": 1844,
+   "avg_views": 1845,
    "avg_likes": 41.2,
    "like_rate": 2.23,
    "avg_score": 2479
@@ -93,7 +93,7 @@
    "avg_views": 1321,
    "avg_likes": 33.3,
    "like_rate": 2.52,
-   "avg_score": 1842
+   "avg_score": 1843
   },
   {
    "slug": "nachricht",
@@ -146,8 +146,8 @@
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
   "klassikers",
+  "scheibe",
   "eines",
   "jede"
  ],
@@ -166,11 +166,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3710,
+   "views": 3708,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5220
+   "score": 5218
   },
   {
    "id": 168,
