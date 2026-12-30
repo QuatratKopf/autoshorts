@@ -1,5 +1,5 @@
 {
- "updated": 1798662483.2223396,
+ "updated": 1798664294.3421686,
  "enough": true,
  "counted": 123,
  "total": 124,
@@ -66,7 +66,7 @@
    "avg_views": 1566,
    "avg_likes": 27.2,
    "like_rate": 1.73,
-   "avg_score": 1978
+   "avg_score": 1979
   },
   {
    "slug": "storys",
@@ -101,7 +101,7 @@
    "n": 9,
    "avg_views": 1164,
    "avg_likes": 25.8,
-   "like_rate": 2.22,
+   "like_rate": 2.21,
    "avg_score": 1554
   },
   {
@@ -147,9 +147,9 @@
   "jeden",
   "nachricht",
   "scheibe",
-  "jede",
+  "eines",
   "klassikers",
-  "eines"
+  "jede"
  ],
  "top": [
   {
