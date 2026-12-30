@@ -1,7 +1,7 @@
 {
- "updated": 1798645892.5295434,
+ "updated": 1798647692.0181186,
  "enough": true,
- "counted": 122,
+ "counted": 123,
  "total": 124,
  "needed": 6,
  "categories": [
@@ -53,11 +53,11 @@
   {
    "slug": "whatif",
    "name": "🤯 What If",
-   "n": 23,
-   "avg_views": 1548,
-   "avg_likes": 37.7,
-   "like_rate": 2.43,
-   "avg_score": 2125
+   "n": 24,
+   "avg_views": 1552,
+   "avg_likes": 36.9,
+   "like_rate": 2.38,
+   "avg_score": 2118
   },
   {
    "slug": "vergleich",
@@ -90,7 +90,7 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 13,
-   "avg_views": 1323,
+   "avg_views": 1324,
    "avg_likes": 33.3,
    "like_rate": 2.52,
    "avg_score": 1845
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1600 Aufrufe, 4.86 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2197 zu 1680 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2195 zu 1680 Punkte).",
   "Wörter in starken Titeln: vier, faul, hast, angst, jeder, gestresst, dinge, gänsehaut."
  ],
  "words_good": [
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "jede",
-  "eines",
   "scheibe",
-  "klassikers"
+  "jede",
+  "klassikers",
+  "eines"
  ],
  "top": [
   {
