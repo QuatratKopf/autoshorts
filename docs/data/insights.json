@@ -1,18 +1,18 @@
 {
- "updated": 1798635076.9544976,
+ "updated": 1798636872.7105026,
  "enough": true,
- "counted": 121,
+ "counted": 122,
  "total": 124,
  "needed": 6,
  "categories": [
   {
    "slug": "motivation",
    "name": "🔥 Motivation",
-   "n": 14,
-   "avg_views": 1589,
-   "avg_likes": 79.1,
-   "like_rate": 4.98,
-   "avg_score": 2812
+   "n": 15,
+   "avg_views": 1600,
+   "avg_likes": 77.8,
+   "like_rate": 4.86,
+   "avg_score": 2802
   },
   {
    "slug": "liebe",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 12,
-   "avg_views": 1558,
-   "avg_likes": 27.1,
+   "avg_views": 1561,
+   "avg_likes": 27.2,
    "like_rate": 1.74,
-   "avg_score": 1970
+   "avg_score": 1974
   },
   {
    "slug": "storys",
@@ -99,10 +99,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 9,
-   "avg_views": 1157,
-   "avg_likes": 25.7,
+   "avg_views": 1160,
+   "avg_likes": 25.8,
    "like_rate": 2.22,
-   "avg_score": 1545
+   "avg_score": 1550
   },
   {
    "slug": "musik",
@@ -120,22 +120,22 @@
   "mysterien": 1.13,
   "tiere": 0.85,
   "whatif": 0.98,
-  "comedy": 1.15,
+  "comedy": 1.14,
   "vergleich": 0.91,
-  "motivation": 1.3,
+  "motivation": 1.29,
   "nachricht": 0.71
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1589 Aufrufe, 4.98 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1600 Aufrufe, 4.86 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2192 zu 1680 Punkte).",
-  "Wörter in starken Titeln: vier, hast, angst, faul, jeder, gestresst, dinge, gänsehaut."
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2197 zu 1680 Punkte).",
+  "Wörter in starken Titeln: vier, faul, hast, angst, jeder, gestresst, dinge, gänsehaut."
  ],
  "words_good": [
   "vier",
+  "faul",
   "hast",
   "angst",
-  "faul",
   "jeder",
   "gestresst",
   "dinge",
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
   "klassikers",
-  "eines",
-  "jede"
+  "scheibe",
+  "jede",
+  "eines"
  ],
  "top": [
   {
@@ -166,11 +166,11 @@
    "id": 314,
    "title": "Periode früher: Was Frauen wirklich benutzten",
    "category": "fakten",
-   "views": 3711,
+   "views": 3713,
    "likes": 96,
    "comments": 1,
    "shares": 1,
-   "score": 5221
+   "score": 5223
   },
   {
    "id": 168,
