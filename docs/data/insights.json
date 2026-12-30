@@ -1,5 +1,5 @@
 {
- "updated": 1798655297.4179323,
+ "updated": 1798657092.8832,
  "enough": true,
  "counted": 123,
  "total": 124,
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 12,
-   "avg_views": 1562,
+   "avg_views": 1566,
    "avg_likes": 27.2,
    "like_rate": 1.74,
-   "avg_score": 1975
+   "avg_score": 1978
   },
   {
    "slug": "storys",
@@ -99,10 +99,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 9,
-   "avg_views": 1160,
+   "avg_views": 1164,
    "avg_likes": 25.8,
    "like_rate": 2.22,
-   "avg_score": 1550
+   "avg_score": 1554
   },
   {
    "slug": "musik",
@@ -123,12 +123,12 @@
   "comedy": 1.14,
   "vergleich": 0.91,
   "motivation": 1.29,
-  "nachricht": 0.71
+  "nachricht": 0.72
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1603 Aufrufe, 4.86 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2195 zu 1680 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2196 zu 1680 Punkte).",
   "Wörter in starken Titeln: vier, faul, hast, angst, jeder, gestresst, dinge, gänsehaut."
  ],
  "words_good": [
@@ -146,9 +146,9 @@
   "remix",
   "jeden",
   "nachricht",
-  "jede",
   "scheibe",
   "klassikers",
+  "jede",
   "eines"
  ],
  "top": [
