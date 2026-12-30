@@ -15765,9 +15765,9 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2e5f71f334db275ff0f7ba",
   "error": null,
-  "yt_thumb_at": 1798565425.2360365,
-  "yt_thumb_tries": 6,
-  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
+  "yt_thumb_at": 1798638673.4003232,
+  "yt_thumb_tries": 7,
+  "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video.",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723215443606965543?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798636868.4329343,
+  "yt_thumb_at": 1798638675.5895436,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16411,9 +16411,9 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b33ec496bac66baea5a5be4",
   "error": null,
-  "yt_thumb_at": 1798565428.4619663,
-  "yt_thumb_tries": 1,
-  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
+  "yt_thumb_at": 1798638676.0811136,
+  "yt_thumb_tries": 2,
+  "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video.",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7724777662174055713?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
