@@ -1,5 +1,5 @@
 {
- "updated": 1798596013.4260938,
+ "updated": 1798597828.5121846,
  "enough": true,
  "counted": 121,
  "total": 123,
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 12,
-   "avg_views": 1554,
+   "avg_views": 1555,
    "avg_likes": 27.1,
    "like_rate": 1.74,
-   "avg_score": 1965
+   "avg_score": 1967
   },
   {
    "slug": "storys",
@@ -102,7 +102,7 @@
    "avg_views": 1153,
    "avg_likes": 25.7,
    "like_rate": 2.23,
-   "avg_score": 1541
+   "avg_score": 1542
   },
   {
    "slug": "musik",
@@ -146,9 +146,9 @@
   "remix",
   "jeden",
   "nachricht",
-  "jede",
   "eines",
   "klassikers",
+  "jede",
   "scheibe"
  ],
  "top": [
