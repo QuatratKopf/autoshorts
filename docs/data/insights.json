@@ -1,5 +1,5 @@
 {
- "updated": 1798644067.042115,
+ "updated": 1798645892.5295434,
  "enough": true,
  "counted": 122,
  "total": 124,
@@ -10,9 +10,9 @@
    "name": "🔥 Motivation",
    "n": 15,
    "avg_views": 1600,
-   "avg_likes": 77.8,
+   "avg_likes": 77.7,
    "like_rate": 4.86,
-   "avg_score": 2802
+   "avg_score": 2801
   },
   {
    "slug": "liebe",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 12,
-   "avg_views": 1561,
+   "avg_views": 1562,
    "avg_likes": 27.2,
    "like_rate": 1.74,
-   "avg_score": 1974
+   "avg_score": 1975
   },
   {
    "slug": "storys",
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
+  "jede",
   "eines",
-  "klassikers",
-  "jede"
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
