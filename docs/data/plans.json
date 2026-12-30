@@ -1,679 +1,4 @@
 {
- "2026-12-29 13:00": {
-  "category": "comedy",
-  "topic": "Die verrücktesten Erfindungen, die absolut gar keinen Sinn ergeben und trotzdem existieren",
-  "trend": null,
-  "script": {
-   "title": "Diese fünf nutzlosen Erfindungen kosten echtes Geld",
-   "description": "Kennst du Dinge, die absolut niemand braucht?\nIch habe mir die absurdesten Produkte im Internet angesehen und bin fast durchgedreht.\nWelche davon würdest du sofort kaufen?",
-   "hashtags": [
-    "#shorts",
-    "#comedy",
-    "#lustig",
-    "#alltag",
-    "#erfindungen",
-    "#viral",
-    "#fyp",
-    "#fail"
-   ],
-   "tags": [
-    "nutzlose erfindungen",
-    "absurde produkte",
-    "internet funde",
-    "geldverschwendung",
-    "alltagskrise",
-    "lustige geschichten",
-    "online shopping",
-    "fail"
-   ],
-   "thumbnail": {
-    "place": "livingroom",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "gabel"
-    ],
-    "weather": "",
-    "image": "Close-up of a person looking shocked at a weird useless plastic gadget in hand, bright colors, funny expression, empty space in upper third",
-    "text": "WER KAUFT DAS"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "grün",
-     "hat": "",
-     "hair": "short",
-     "gender": "w",
-     "hair_color": "braun",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Fünf völlig nutzlose Erfindungen, die wirklich echtes Geld kosten.",
-     "image": "English: person standing in living room holding a small weird plastic device with a confused face",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "null Sinn"
-     ],
-     "overlay": null,
-     "see": "Du steht im Wohnzimmer und zeigt auf fünf nutzlose Erfindungen.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und das Letzte davon raubt dir garantiert den letzten Nerv.",
-     "image": "English: person pointing at a box on the table with a worried look",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "deinen letzten Nerv"
-     ],
-     "overlay": null,
-     "see": "Du schaut panisch und hält sich den Kopf.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer eins ist die Gabel mit eingebautem Ventilatormotor.",
-     "image": "English: insert of a fork with a tiny fan attached to the handle",
-     "who": [],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Ventilatormotor"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NUMMER 1"
-     },
-     "see": "Eine Gabel mit eingebautem Ventilatormotor liegt groß im Bild.",
-     "time": "day",
-     "props": [
-      "fork"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Damit fliegen dir die Spaghetti direkt ins Gesicht, aber warum genau das?",
-     "image": "English: person sitting at table, spaghetti flying from fork straight into face",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "ins Gesicht"
-     ],
-     "overlay": null,
-     "see": "Spaghetti fliegen Dir direkt ins Gesicht.",
-     "time": "day",
-     "props": [
-      "fork"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Erfinder dachten wohl, heiße Nudeln brauchen Turbo-Kühlung.",
-     "image": "English: person looking up with a sarcastic smile, holding the broken fork",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Turbo-Kühlung"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "LOGIK 0%"
-     },
-     "see": "Du denkt nach und kratzt sich am Kopf vor heißen Nudeln.",
-     "time": "day",
-     "props": [
-      "fork"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zweitens kommt der Regenschirm für deine einzelne Taube.",
-     "image": "English: insert of a tiny miniature umbrella attached to a plastic bird",
-     "who": [],
-     "place": "park",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Taube"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NUMMER 2"
-     },
-     "see": "Ein winziger Regenschirm für eine Taube wird gezeigt.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Weil Tauben bekanntlich aus Zucker sind und schmelzen.",
-     "image": "English: person shaking head in disbelief while looking at the mini umbrella",
-     "who": [
-      "du"
-     ],
-     "place": "park",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "aus Zucker"
-     ],
-     "overlay": null,
-     "see": "Eine Taube steht im Regen mit einem Regenschirm.",
-     "time": "day",
-     "weather": "rain",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mein Kater starrt das Ding an als wäre es ein Alien.",
-     "image": "English: person pointing at the table where the mini umbrella stands",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "ein Alien"
-     ],
-     "overlay": null,
-     "see": "Ein Kater starrt misstrauisch auf den Regenschirm.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "shocked",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Drittens folgt die Butter in der praktischen Klebestift-Form.",
-     "image": "English: insert of a glue stick tube filled with yellow butter",
-     "who": [],
-     "place": "kitchen",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Klebestift-Form"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NUMMER 3"
-     },
-     "see": "Butter in einer praktischen Klebestift-Form liegt bereit.",
-     "time": "day",
-     "props": [
-      "butter"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Genial, bis du versehentlich UHU schmierst, doch wie vermeidest du das?",
-     "image": "English: person looking terrified holding a real glue stick over a slice of bread",
-     "who": [
-      "du"
-     ],
-     "place": "kitchen",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "UHU aufs Brot"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEFÄHRLICH",
-      "color": "red"
-     },
-     "see": "Du schmiert versehentlich Kleber statt Butter aufs Brot.",
-     "time": "day",
-     "props": [
-      "glue"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mein Gehirn hat kurz den Dienst quittiert bei diesem Anblick.",
-     "image": "English: person holding head with both hands, looking stressed",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Dienst quittiert"
-     ],
-     "overlay": null,
-     "see": "Du fasst sich an den Kopf, das Gehirn streikt.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Viertens haben wir die Brille mit eingebautem Scheibenwischer.",
-     "image": "English: insert of eyeglasses with tiny wipers on the lenses",
-     "who": [],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Scheibenwischer"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NUMMER 4"
-     },
-     "see": "Eine Brille mit eingebautem Scheibenwischer wird gezeigt.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Perfekt für den Regentag, an dem du blind werden willst.",
-     "image": "English: person wearing weird glasses, blinking rapidly",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "blind werden"
-     ],
-     "overlay": null,
-     "see": "Du läuft im Regen mit der Scheibenwischer-Brille herum.",
-     "time": "day",
-     "weather": "rain",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Es rattert direkt vor deinen Augen wie ein Rasenmäher.",
-     "image": "English: person leaning back with wide open eyes and scared expression",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "Rasenmäher"
-     ],
-     "overlay": null,
-     "see": "Die Brille rattert direkt vor den Augen wie ein Rasenmäher.",
-     "time": "day",
-     "props": [
-      "rasenmäher"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Fünftens kommt das Kissen mit eingebautem Wecker.",
-     "image": "English: insert of a pillow with a loud flashing clock face on it",
-     "who": [],
-     "place": "bedroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "eingebautem Wecker"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NUMMER 5"
-     },
-     "see": "Ein Kissen mit eingebautem Wecker liegt auf dem Bett.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das Ding brüllt dir direkt ins Ohr statt sanft zu wecken.",
-     "image": "English: person lying on couch, jumping up shocked with hands over ears",
-     "who": [
-      "du"
-     ],
-     "place": "bedroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "direkt ins Ohr"
-     ],
-     "overlay": null,
-     "see": "Das Kissen brüllt direkt ins Ohr und weckt unsanft.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Mein Kontostand weint leise wegen dieser genialen Investition.",
-     "image": "English: person looking down at empty wallet with sad face",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Kontostand weint"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "VERLUST",
-      "value": 49.99,
-      "unit": "EUR"
-     },
-     "see": "Du weint leise vor dem sinkenden Kontostand.",
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber hey, man braucht schließlich Hobbys im Leben.",
-     "image": "English: person shrugging shoulders with a sarcastic grin",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "braucht Hobbys"
-     ],
-     "overlay": null,
-     "see": "Du zuckt mit den Schultern und lächelt tapfer.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb habe ich mir fünf Erfindungen gekauft, die absolut null Sinn ergeben.",
-     "image": "English: person pointing at all the strange gadgets spread out on the coffee table",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_out",
-     "sfx": "ding",
-     "highlight": [
-      "null Sinn"
-     ],
-     "overlay": null,
-     "see": "Du präsentiert stolz alle fünf nutzlosen Erfindungen im Raum.",
-     "time": "day",
-     "props": [
-      "fork"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "English description of a cozy modern living room with a couch, table and a shelf.",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "brille"
-  ],
-  "title": "Diese fünf nutzlosen Erfindungen kosten echtes Geld",
-  "created": 1798489723.926648
- },
  "2026-12-29 18:00": {
   "category": "motivation",
   "topic": "Du bist nicht unmotiviert, du hast nur das Ziel aus den Augen verloren",
@@ -2868,5 +2193,713 @@
   ],
   "title": "Nächtlicher Wald: Warum kleine Geräusche so laut wirken",
   "created": 1798576078.4588106
+ },
+ "2026-12-30 18:00": {
+  "category": "fakten",
+  "topic": "5 geheime Tricks in deinen Lieblingsspielen, die Entwickler vor dir versteckt haben",
+  "trend": null,
+  "script": {
+   "title": "5 geheime Tricks in deinen Lieblingsspielen",
+   "description": "Kennst du diese versteckten Features in Games?\nHier siehst du fünf krasse Entwickler-Geheimnisse.\nZockst du lieber allein oder im Team?",
+   "hashtags": [
+    "#shorts",
+    "#gaming",
+    "#foryou",
+    "#eastereggs",
+    "#gamer",
+    "#viral",
+    "#gamingdeutschland",
+    "#geheimnis"
+   ],
+   "tags": [
+    "videospiele",
+    "gaming fakten",
+    "easter eggs",
+    "entwickler",
+    "zocken",
+    "geheime tricks",
+    "minecraft",
+    "gta",
+    "gaming tipps"
+   ],
+   "thumbnail": {
+    "place": "livingroom",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "konsole"
+    ],
+    "weather": "",
+    "image": "Close-up of a cartoon gamer looking shocked at a glowing screen with secret symbols floating around",
+    "text": "GEHEIME SPIEL-TRICKS"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "headphones",
+     "hair": "curly",
+     "gender": "w",
+     "hair_color": "braun",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Fünf geheime Spieltricks, die Entwickler vor dir versteckt haben.",
+     "image": "Gamer sitting at desk looking surprised at screen",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "geheime Spieltricks"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "TOP 5"
+     },
+     "see": "Fünf geheime Spieltricks, die Entwickler vor dir versteckt haben.",
+     "time": "day",
+     "props": [
+      "konsole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nummer eins: In vielen Retro-Spielen kommst du mit einer geheimen Tastenfolge sofort in den Entwickler-Modus.",
+     "image": "Close up of hands pressing buttons on a game controller",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Entwickler-Modus"
+     ],
+     "overlay": null,
+     "see": "Nummer eins: In vielen Retro-Spielen kommst du mit einer geheimen Tastenfolge sofort in den Entwickler-Modus.",
+     "time": "day",
+     "props": [
+      "konsole",
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Aber Achtung, manchmal löscht das versehentlich deinen gesamten Speicherstand.",
+     "image": "Gamer looking panicked at flashing monitor screen",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Speicherstand"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEFAHR",
+      "color": "red"
+     },
+     "see": "Aber Achtung, manchmal löscht das versehentlich deinen gesamten Speicherstand.",
+     "time": "day",
+     "props": [
+      "konsole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zweitens: Entwickler bauen oft sich selbst als unsichtbare Bosse in versteckte Level ein.",
+     "image": "Pixel art style character floating in a secret room",
+     "who": [],
+     "place": "serverroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "unsichtbare Bosse"
+     ],
+     "overlay": null,
+     "see": "Zweitens: Entwickler bauen oft sich selbst als unsichtbare Bosse in versteckte Level ein.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "mysterious",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du findest sie nur, wenn du dreißig Minuten gegen eine Wand läufst.",
+     "image": "Character walking straight into a stone wall continuously",
+     "who": [
+      "du"
+     ],
+     "place": "serverroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Wand"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "30 MINUTEN"
+     },
+     "see": "Du findest sie nur, wenn du dreißig Minuten gegen eine Wand läufst.",
+     "time": "day",
+     "props": [
+      "shelf"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "tired",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Drittens: Manche Open-World-Spiele haben ein echtes Wettersystem, das sich nach deinem echten Standort richtet.",
+     "image": "Rain animation falling over a virtual city map on screen",
+     "who": [],
+     "place": "worldmap",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Wettersystem"
+     ],
+     "overlay": null,
+     "see": "Drittens: Manche Open-World-Spiele haben ein echtes Wettersystem, das sich nach deinem echten Standort richtet.",
+     "time": "day",
+     "weather": "rain",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Regnet es draußen, fängt auch dein Avatar im Spiel an zu frieren.",
+     "image": "Gamer shivering while looking at cold character on screen",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "frieren"
+     ],
+     "overlay": {
+      "type": "thermo",
+      "value": 2
+     },
+     "see": "Regnet es draußen, fängt auch dein Avatar im Spiel an zu frieren.",
+     "time": "night",
+     "weather": "cold",
+     "props": [
+      "konsole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shiver",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Viertens: In Rennspielen verändert sich das Fahrverhalten, wenn du dreimal gegen dasselbe Schild fährst.",
+     "image": "A fast car crashing into a road sign on a digital track",
+     "who": [],
+     "place": "street",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Fahrverhalten"
+     ],
+     "overlay": null,
+     "see": "Viertens: In Rennspielen verändert sich das Fahrverhalten, wenn du dreimal gegen dasselbe Schild fährst.",
+     "time": "day",
+     "props": [
+      "car",
+      "hindernis"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "surprised",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das Auto zieht plötzlich nach links, weil die Physik-Engine den Schaden realistisch berechnet.",
+     "image": "Steering wheel shaking violently in gamer hands",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "realistisch"
+     ],
+     "overlay": null,
+     "see": "Das Auto zieht plötzlich nach links, weil die Physik-Engine den Schaden realistisch berechnet.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Fünftens und am besten: Gib in der Konsole den Namen des Studios ein.",
+     "image": "Typing fast on a glowing mechanical keyboard",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Konsole"
+     ],
+     "overlay": null,
+     "see": "Fünftens und am besten: Gib in der Konsole den Namen des Studios ein.",
+     "time": "day",
+     "props": [
+      "computer",
+      "konsole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dann startet ein verstecktes Minispiel aus den Neunzigern.",
+     "image": "Retro arcade game graphics popping up on the main monitor",
+     "who": [],
+     "place": "arcade",
+     "camera": "pan_right",
+     "sfx": "pop",
+     "highlight": [
+      "Minispiel"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "RETRO MODUS"
+     },
+     "see": "Dann startet ein verstecktes Minispiel aus den Neunzigern.",
+     "time": "day",
+     "props": [
+      "konsole"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das Beste daran ist, dass kein Spieler diesen Raum je ohne Anleitung gefunden hätte.",
+     "image": "Gamer smiling widely with hands on head in disbelief",
+     "who": [
+      "du"
+     ],
+     "place": "serverroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "ohne Anleitung"
+     ],
+     "overlay": null,
+     "see": "Das Beste daran ist, dass kein Spieler diesen Raum je ohne Anleitung gefunden hätte.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "mysterious",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Millionen Spieler zocken täglich, aber nur wenige kennen dieses Easter Egg.",
+     "image": "World map glowing with tiny player points lighting up",
+     "who": [],
+     "place": "worldmap",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Easter Egg"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "SPIELER",
+      "value": 4.5,
+      "unit": "MIO."
+     },
+     "see": "Millionen Spieler zocken täglich, aber nur wenige kennen dieses Easter Egg.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Die Entwickler haben geschworen, niemals alle Fundorte zu verraten.",
+     "image": "Developer cartoon character holding finger to lips with a grin",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Fundorte"
+     ],
+     "overlay": null,
+     "see": "Die Entwickler haben geschworen, niemals alle Fundorte zu verraten.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "serious",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb suchen Fans bis heute nach dem letzten versteckten Raum.",
+     "image": "Gamer searching through game files with magnifying glass icon",
+     "who": [
+      "du"
+     ],
+     "place": "serverroom",
+     "camera": "pan_left",
+     "sfx": "tick",
+     "highlight": [
+      "letzten versteckten Raum"
+     ],
+     "overlay": null,
+     "see": "Deshalb suchen Fans bis heute nach dem letzten versteckten Raum.",
+     "time": "night",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "curious",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Manchmal reicht ein einfacher Klick, um jahrelange Geheimnisse zu lüften.",
+     "image": "A single mouse click lighting up a dark secret door on screen",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Geheimnisse"
+     ],
+     "overlay": null,
+     "see": "Manchmal reicht ein einfacher Klick, um jahrelange Geheimnisse zu lüften.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und genau deshalb machen diese kleinen Details das Zocken so legendär.",
+     "image": "Trophy icon glowing brightly next to the computer monitor",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "kleinen Details"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "LEGENDÄR"
+     },
+     "see": "Und genau deshalb machen diese kleinen Details das Zocken so legendär.",
+     "time": "day",
+     "props": [
+      "konsole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Schade nur, dass die meisten Gamer viel zu schnell durch die Level rasen.",
+     "image": "Character running past glowing secret wall without noticing",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "zu schnell"
+     ],
+     "overlay": null,
+     "see": "Schade nur, dass die meisten Gamer viel zu schnell durch die Level rasen.",
+     "time": "day",
+     "props": [
+      "car"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "run",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Deshalb bleiben die meisten dieser fünf geheimen Spieltricks für immer ungelöst.",
+     "image": "Question mark floating over the glowing computer screen",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "fünf geheime Spieltricks"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "TOP 5"
+     },
+     "see": "Deshalb bleiben die meisten dieser fünf geheimen Spieltricks für immer ungelöst.",
+     "time": "night",
+     "props": [
+      "konsole"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "gamepad",
+   "boss"
+  ],
+  "title": "5 geheime Tricks in deinen Lieblingsspielen",
+  "created": 1798633445.6352084
  }
 }
