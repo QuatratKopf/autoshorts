@@ -16566,5 +16566,50 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch boss. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 395,
+  "category": "motivation",
+  "topic": "Talent ist eine Ausrede: Warum Disziplin am Ende immer gewinnt",
+  "status": "rendered",
+  "created": 1798661604.4634602,
+  "title": "Disziplin schlägt Talent: Warum du nicht faul bist Motivation",
+  "description": "Warum Disziplin Talent immer schlägt und wie du endlich deine Ausreden besiegst\nIn diesem Video lernst du die Wahrheit über Motivation und wie du sofort ins Handeln kommst.\nWas hält dich aktuell am meisten ab: Ablenkung am Handy oder Angst vor dem Start?",
+  "hashtags": [
+   "#shorts",
+   "#motivation",
+   "#disziplin",
+   "#mindset",
+   "#erfolg",
+   "#focus",
+   "#viral",
+   "#fyp"
+  ],
+  "tags": [
+   "motivation deutsch",
+   "disziplin aufbauen",
+   "fokus halten",
+   "talent oder disziplin",
+   "ausreden stoppen",
+   "prokrastination überwinden",
+   "mindset coach",
+   "erfolgreich werden"
+  ],
+  "thumb_text": "TALENT IST EINE AUSREDE",
+  "missing": [
+   "routine"
+  ],
+  "cover_ms": 75749,
+  "yt_duration": 60.1,
+  "duration": 75.6,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch routine. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]

@@ -1,680 +1,4 @@
 {
- "2026-12-29 21:00": {
-  "category": "whatif",
-  "topic": "Was passiert physikalisch, wenn du im fahrenden Zug exakt im richtigen Moment hochspringst?",
-  "trend": null,
-  "script": {
-   "title": "Was passiert, wenn du im fahrenden Zug hochspringst?",
-   "description": "Erfahre die überraschende physikalische Wahrheit über Trägheit und Geschwindigkeit.\nWürdest du dich trauen, im ICE nach oben zu springen?",
-   "hashtags": [
-    "#shorts",
-    "#physik",
-    "#experiment",
-    "#wissen",
-    "#zug",
-    "#foryou",
-    "#trending",
-    "#viral"
-   ],
-   "tags": [
-    "physik im zug",
-    "Trägheit",
-    "hochspringen",
-    "zug experiment",
-    "wissenschaft",
-    "was wäre wenn",
-    "ice fahrt",
-    "alltagsphysik"
-   ],
-   "thumbnail": {
-    "place": "transit",
-    "time": "day",
-    "actor": "du",
-    "action": "jump",
-    "emotion": "shocked",
-    "props": [],
-    "weather": "",
-    "image": "A cartoon passenger jumping inside a fast train carriage, motion blur outside the window, wide angle, vibrant colors",
-    "text": "IM ZUG SPRINGEN"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hair": "curly",
-     "hair_color": "braun",
-     "gender": "w",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Du springst im ICE mit dreihundert Kilometern pro Stunde nach oben.",
-     "image": "A passenger jumping inside a moving train",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dreihundert",
-      "hoch"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "300 KM/H"
-     },
-     "see": "Du springst im ICE-Abteil nach oben",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "shocked",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Fliegst du sofort mit voller Wucht gegen die hintere Wand?",
-     "image": "A passenger looking worried inside a train",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "Wucht",
-      "Wand"
-     ],
-     "overlay": null,
-     "see": "Du fliegst im Abteil nach hinten",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "fall",
-       "emotion": "scared",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die logische Antwort lautet nein, aber der Grund ist faszinierend.",
-     "image": "A train interior with motion blur outside",
-     "who": [],
-     "place": "transit",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "nein",
-      "faszinierend"
-     ],
-     "overlay": null,
-     "see": "Du denkst nach im Abteil",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Im ersten Moment bewegst du dich exakt so schnell wie der Zug.",
-     "image": "A passenger standing calmly in the aisle",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "schnell",
-      "Zug"
-     ],
-     "overlay": null,
-     "see": "Du stehst im fahrenden Zug",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das nennt die Physik Trägheit, weil dein Körper seine Geschwindigkeit beibehält.",
-     "image": "Graphic illustrating inertia inside a moving vehicle",
-     "who": [],
-     "place": "transit",
-     "camera": "graphic",
-     "sfx": "ding",
-     "highlight": [
-      "Trägheit",
-      "Geschwindigkeit"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "TRÄGHEIT"
-     },
-     "see": "Ein Tacho zeigt die Geschwindigkeit",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du rast also mit der gleichen enormen Energie durch den Raum.",
-     "image": "A passenger floating slightly above the floor",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "enormen",
-      "Energie"
-     ],
-     "overlay": null,
-     "see": "Du rast im Zug durch den Raum",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sobald du abhebst, verlierst du den Kontakt zum Boden.",
-     "image": "A passenger jumping off the train floor",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "shake",
-     "sfx": "pop",
-     "highlight": [
-      "abhebst",
-      "Boden"
-     ],
-     "overlay": null,
-     "see": "Du hebst im Gang ab",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Da bremst kein Asphalt und keine Luft von außen an dir.",
-     "image": "View through the train window of fast passing fields",
-     "who": [],
-     "place": "street",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "bremst",
-      "Luft"
-     ],
-     "overlay": null,
-     "see": "Der Zug fährt durch die Landschaft",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "fields"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Luft im Abteil bewegt sich schließlich mit genau demselben Tempo.",
-     "image": "Calm air inside the train carriage",
-     "who": [],
-     "place": "transit",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Luft",
-      "Tempo"
-     ],
-     "overlay": null,
-     "see": "Die Luft im Abteil strömt mit",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "float",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du landest exakt auf demselben Platz, doch warum trifft dich kein Fahrtwind?",
-     "image": "A passenger landing safely back on the floor",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "halben Sekunde",
-      "selben Platz"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "0,5 SEKUNDEN"
-     },
-     "see": "Du landest wieder sicher auf dem Platz",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aus Sicht der Physik hast du dich keinen Zentimeter nach hinten verschoben.",
-     "image": "A passenger smiling after a successful jump",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Zentimeter",
-      "vershoben"
-     ],
-     "overlay": null,
-     "see": "Du schaust aus dem Zugfenster",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber was passiert, wenn der Zug plötzlich stark abbremst?",
-     "image": "Red emergency light blinking inside the train",
-     "who": [],
-     "place": "transit",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "plötzlich",
-      "abbremst"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEFAHR",
-      "color": "red"
-     },
-     "see": "Der Zug bremst plötzlich stark ab",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jetzt kommt der entscheidende Moment für deinen kleinen Sprung.",
-     "image": "A passenger looking startled in mid-air",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "entscheidender Moment",
-      "Sprung"
-     ],
-     "overlay": null,
-     "see": "Du machst einen Sprung im Zug",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Während du in der Luft schwebst, bremst der Stahlkoloss darunter ab.",
-     "image": "Train wheels screeching on the tracks",
-     "who": [],
-     "place": "transit",
-     "camera": "pan_left",
-     "sfx": "boom",
-     "highlight": [
-      "schwebst",
-      "bremst"
-     ],
-     "overlay": null,
-     "see": "Der Zug bremst unter dir ab",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dein Körper fliegt durch die Trägheit mit der alten Geschwindigkeit weiter.",
-     "image": "A passenger flying forward through the cabin",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "Trägheit",
-      "weiter"
-     ],
-     "overlay": null,
-     "see": "Du schwebst durch die Trägheit weiter",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "float",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "to": "offright",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du knallst unweigerlich gegen die vordere Sitzlehne oder den Vordermann.",
-     "image": "A passenger bumping into a seat in front",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "zoom_in",
-     "sfx": "boom",
-     "highlight": [
-      "knallst",
-      "Sitzlehne"
-     ],
-     "overlay": null,
-     "see": "Du knallst gegen den Vordersitz",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "fall",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein winziger Sprung wird bei einer Notbremsung zur echten Gefahr.",
-     "image": "A warning sign flashing inside the train",
-     "who": [],
-     "place": "transit",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Notbremsung",
-      "Gefahr"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ECHTE GEFAHR"
-     },
-     "see": "Eine Notbremsung im Zug",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "panic",
-     "crowd": "panic",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Solange die Fahrt gleichmäßig läuft, merkst du absolut gar nichts davon.",
-     "image": "A passenger sitting relaxed drinking coffee",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "gleichmäßig",
-      "nichts"
-     ],
-     "overlay": null,
-     "see": "Die Fahrt verläuft ganz gleichmäßig",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb trinkst du deinen Kaffee im ICE völlig entspannt weiter.",
-     "image": "A cup of coffee spilling slightly as the train rolls smoothly",
-     "who": [
-      "du"
-     ],
-     "place": "transit",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Kaffee",
-      "entspannt"
-     ],
-     "overlay": null,
-     "see": "Du trinkst entspannt deinen Kaffee im ICE",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "hold": "cup",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "modern train interior with seats and large windows showing landscape passing by",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "sitzlehne"
-  ],
-  "title": "Was passiert, wenn du im fahrenden Zug hochspringst?",
-  "created": 1798565239.479637
- },
  "2026-12-30 13:00": {
   "category": "grusel",
   "topic": "Warum Geräusche im nächtlichen Wald viel lauter wirken, als sie sind",
@@ -2915,5 +2239,673 @@
   ],
   "title": "Disziplin schlägt Talent: Warum du nicht faul bist Motivation",
   "created": 1798651370.3278255
+ },
+ "2026-12-31 13:00": {
+  "category": "comedy",
+  "topic": "Verwechslungsgeschichten und unerwartete Haustür-Momente: Ich habe das falsche Paket geöffnet und plötzlich stand der Lieferdienst mit der gesamten Nachbarschaft Spalier",
+  "trend": null,
+  "script": {
+   "title": "Falsches Paket geöffnet und die Nachbarschaft dreht komplett durch",
+   "description": "Falsches Paket geöffnet\nund plötzlich feiert dich die\nganze Straße als Maskottchen.\nWas hättest du getan?",
+   "hashtags": [
+    "#shorts",
+    "#comedy",
+    "#paket",
+    "#eskalation",
+    "#alltag",
+    "#viral",
+    "#fyp"
+   ],
+   "tags": [
+    "paket",
+    "nachbarschaft",
+    "eskalation",
+    "verwechslung",
+    "comedy",
+    "alltag",
+    "lieferdienst",
+    "lustig"
+   ],
+   "thumbnail": {
+    "place": "hallway",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "box"
+    ],
+    "weather": "",
+    "image": "Close up of a man holding a huge mysterious box with confetti exploding, wide eyes, panicked expression, living room, bold simple composition",
+    "text": "DAS FALSCHE PAKET"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "braun",
+     "gender": "w",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Ich habe das falsche Paket geöffnet.",
+     "image": "A woman standing in a hallway holding a cardboard box",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Paket"
+     ],
+     "overlay": null,
+     "see": "Ich stehe im Flur und betrachte ein falsches Paket.",
+     "time": "day",
+     "props": [
+      "box"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Plötzlich stand die gesamte Nachbarschaft spalier.",
+     "image": "A large cardboard box sitting on the floor with a question mark above",
+     "who": [],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "zu groß"
+     ],
+     "overlay": null,
+     "see": "Draußen steht plötzlich die gesamte Nachbarschaft spalier.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Neugier besiegt eben jeden gesunden Menschenverstand.",
+     "image": "Woman looking eagerly at the taped box with sparkly eyes",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Neugier"
+     ],
+     "overlay": null,
+     "see": "Ich denke nach und greife nach dem Paket.",
+     "time": "day",
+     "props": [
+      "box"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Also habe ich mit einem Küchenmesser die dicke Klebebandsschicht aufgeschnitten.",
+     "image": "Woman cutting tape on a box with a knife",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Klebeband"
+     ],
+     "overlay": null,
+     "see": "Ich schneide mit einem Messer die dicke Klebebandsschicht auf.",
+     "time": "day",
+     "props": [
+      "box"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "knife"
+      }
+     ],
+     "shot": "close",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Darin war kein Buch, sondern ein Eichhörnchen Kostüm, doch wem gehört das?",
+     "image": "A giant fluffy squirrel mascot costume spilling out of an open cardboard box",
+     "who": [],
+     "place": "hallway",
+     "camera": "shocked",
+     "sfx": "boom",
+     "highlight": [
+      "Eichhörnchen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NUR PELZ"
+     },
+     "see": "Darin liegt ein Eichhörnchen Kostüm im offenen Karton.",
+     "time": "day",
+     "props": [
+      "box"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Natürlich musste ich diesen flauschigen Pelzanzug sofort anprobieren.",
+     "image": "Woman wearing a giant fluffy squirrel head, looking confused in a mirror",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Pelzanzug"
+     ],
+     "overlay": null,
+     "see": "Ich ziehe den flauschigen Pelzanzug an.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "dance",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Genau in diesem Moment klingelte es stürmisch an meiner Haustür.",
+     "image": "Doorbell ringing effect with bright light shining from outside",
+     "who": [],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "ding",
+     "highlight": [
+      "klingelte"
+     ],
+     "overlay": null,
+     "see": "Es klingelt stürmisch an meiner Haustür.",
+     "time": "day",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ich riss die Tür auf, immer noch gefangen in den riesigen Plüschpfoten.",
+     "image": "Woman opening the front door wearing massive squirrel paws",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Plüschpfoten"
+     ],
+     "overlay": null,
+     "see": "Ich risse die Haustür auf mit riesigen Plüschpfoten.",
+     "time": "day",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Draußen stand der Lieferdienst und dahinter die komplette Nachbarschaft im Kreis.",
+     "image": "Crowd of neighbors standing in a semicircle outside the apartment door",
+     "who": [],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Nachbarschaft"
+     ],
+     "overlay": null,
+     "see": "Draußen steht der Lieferdienst und die komplette Nachbarschaft im Kreis.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Alle hielten Wunderkerzen und Luftschlangen in den Händen.",
+     "image": "Neighbors holding burning sparklers and colorful streamers",
+     "who": [],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Wunderkerzen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "ÜBERRASCHUNG"
+     },
+     "see": "Alle halten Wunderkerzen und Luftschlangen in den Händen.",
+     "time": "day",
+     "props": [
+      "candle"
+     ],
+     "actors": [],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Postbote rief lauthals: Du bist unser neues Stadtmaskottchen!",
+     "image": "Delivery driver pointing excitedly at the person in the costume",
+     "who": [],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Maskottchen"
+     ],
+     "overlay": null,
+     "see": "Der Postbote ruft lauthals zu mir rüber.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "say": "ICH?!"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Konfetti regnete vom Himmel, obwohl es absolut keinen Grund gab.",
+     "image": "Confetti falling through the air over cheering people",
+     "who": [],
+     "place": "street",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Konfetti"
+     ],
+     "overlay": null,
+     "see": "Konfetti regnet vom Himmel herab.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Nachbar von gegenüber schwenkte eine riesige selbstgemachte Flagge mit meinem Gesicht.",
+     "image": "An elderly neighbor waving a huge flag featuring a funny face",
+     "who": [],
+     "place": "street",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Flagge"
+     ],
+     "overlay": null,
+     "see": "Der Nachbar schwenkt eine riesige Flagge mit meinem Gesicht.",
+     "time": "day",
+     "props": [
+      "sign"
+     ],
+     "actors": [
+      {
+       "id": "nachbar",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "right",
+       "speaks": false,
+       "hold": "sign"
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Niemand hörte auf meine verzweifelten Erklärungen wegen der dummen Verwechslung.",
+     "image": "Woman shaking her paws in panic while people keep cheering",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Verwechslung"
+     ],
+     "overlay": null,
+     "see": "Ich mache verzweifelte Erklärungsversuche.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true,
+       "say": "FALSCH!"
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "crowd": "watch",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Stattdessen hoben mich vier kräftige Männer sofort auf ihre Schultern.",
+     "image": "Four neighbors lifting the giant squirrel costume into the air",
+     "who": [],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Schultern"
+     ],
+     "overlay": null,
+     "see": "Vier kräftige Männer heben mich sofort auf ihre Schultern.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wir zogen in einem kilometerlangen Festzug durch den gesamten Stadtteil.",
+     "image": "A massive parade moving down a German suburban street",
+     "who": [],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Festzug"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "DREI KILOMETER"
+     },
+     "see": "Wir ziehen in einem Festzug durch den Stadtteil.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach drei Stunden und einer Rede vom Bürgermeister trug ich immer noch den Pelz.",
+     "image": "Woman in squirrel suit standing next to a smiling mayor at a podium",
+     "who": [
+      "du"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Bürgermeister"
+     ],
+     "overlay": null,
+     "see": "Ich stehe auf einer Bühne und trage immer noch den Pelz.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jetzt bin ich offiziell das Gesicht von unserem lokalen Energieversorger.",
+     "image": "A large billboard showing a cartoon squirrel holding a lightbulb",
+     "who": [],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Energieversorger"
+     ],
+     "overlay": null,
+     "see": "Ich prangt groß auf einem Werbeplakat als Maskottchen.",
+     "time": "day",
+     "props": [
+      "sign"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das echte Eichhörnchen wartet immer noch im Flur auf sein Paket.",
+     "image": "A real tiny squirrel sitting quietly inside a hallway next to a cardboard box",
+     "who": [],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Eichhörnchen"
+     ],
+     "overlay": null,
+     "see": "Ein echtes Eichhörnchen wartet im Flur auf sein Paket.",
+     "time": "day",
+     "props": [
+      "box"
+     ],
+     "actors": [
+      {
+       "id": "eichhoernchen",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "kostüm",
+   "konfetti",
+   "flagge"
+  ],
+  "title": "Falsches Paket geöffnet und die Nachbarschaft dreht komplett durch",
+  "created": 1798662213.5273566
  }
 }

@@ -1,0 +1,412 @@
+{
+ "title": "Disziplin schlägt Talent: Warum du nicht faul bist Motivation",
+ "scenes": [
+  {
+   "text": "Du bist nicht faul, du bist nur extrem abgelenkt.",
+   "see": "Ein junger Mann sitzt abgelenkt im Bett, vom Handy-Display angestrahlt",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "shocked",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Und deine Ausrede mit dem fehlenden Talent bremst dich völlig aus.",
+   "see": "Die Hauptfigur steht verärgert vor einem verschlossenen Tor",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "angry",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du liegst jede Nacht im dunklen Bett und scrollst ewig am Handy.",
+   "see": "Der Mann liegt spät nachts im Dunkeln und tippt hektisch auf dem Handy",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "_awake": true
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Es ist drei Uhr morgens, das Display glüht, deine Augen brennen.",
+   "see": "Glühendes Handy mit Uhrzeit drei Uhr morgens",
+   "place": "zimmer",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "emotion": "",
+     "emote": "none",
+     "pos": "center",
+     "speaks": false
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Der Wecker schrillt morgens, aber du drückst immer wieder genervt auf Schlummern.",
+   "see": "Mann haut genervt auf den Wecker",
+   "place": "zimmer",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_wecker"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du wartest vergeblich auf den einen perfekten Tag für deinen ersten Schritt.",
+   "see": "Mann schaut unschlüssig auf eine große Kalenderuhr",
+   "place": "schreibtisch",
+   "time": "day",
+   "props": [
+    {
+     "type": "kalender"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Aber dieser magische Moment existiert nicht und er kommt niemals von alleine.",
+   "see": "Sanduhr läuft ab, der Moment verstreicht",
+   "place": "schreibtisch",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "worried",
+     "pos": "center",
+     "speaks": true,
+     "emote": "none"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Perfektionismus ist in Wahrheit nämlich nur eine bequeme Ausrede für deine Angst.",
+   "see": "Mann zieht sich eine Maske vom Gesicht ab",
+   "place": "schreibtisch",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Du redest dir ein, dass alle anderen einfach viel mehr Talent haben.",
+   "see": "Mann beobachtet neidisch einen Sportler im Fitnessstudio",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "sad",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "sad",
+   "crowd": "walk"
+  },
+  {
+   "text": "Falsch. Talent ist am Anfang nämlich nur der kleine hübsche Startschuss.",
+   "see": "Startpistole knallt auf der Laufbahn",
+   "place": "park",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "pos": "center",
+     "emotion": "worried",
+     "emote": "none"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Disziplin ist der gigantische Motor, der dich am Ende ans Ziel bringt.",
+   "see": "Mann rennt kraftvoll den Berg hoch",
+   "place": "berg",
+   "time": "day",
+   "props": [
+    {
+     "type": "engine"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left",
+     "to": "right"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Harte Arbeit schlägt ein faules Genie immer und ohne jede einzelne Ausnahme.",
+   "see": "Grafik vergleicht harte Arbeit mit Faulheit",
+   "place": "schreibtisch",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offright",
+     "emotion": "",
+     "to": "center",
+     "emote": "none"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Hör sofort auf, auf die flüchtige Motivation von außen zu warten.",
+   "see": "Mann steht alleine im Regen und schaut auf den Weg",
+   "place": "street",
+   "time": "day",
+   "weather": "rain",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Motivation ist ein schlechter Freund, der bei den ersten Problemen sofort flieht.",
+   "see": "Schattenfigur verblasst im Wind",
+   "place": "street",
+   "time": "day",
+   "weather": "wind",
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "pos": "center",
+     "emotion": "scared",
+     "emote": "none"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Nur eine eiserne Routine trägt dich verlässlich durch die ganz dunklen Tage.",
+   "see": "Mann trainiert fokussiert am Schreibtisch bei Kerzenlicht",
+   "place": "schreibtisch",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Mach deine Aufgaben so lächerlich klein, dass ein Scheitern unmöglich wird.",
+   "see": "Notizbuch mit abgehakten kleinen Zielen",
+   "place": "schreibtisch",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "",
+     "pos": "center",
+     "speaks": true,
+     "emote": "none"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Nicht zwei Stunden hartes Workout, sondern fünf Liegestütze jeden einzelnen Tag.",
+   "see": "Mann macht saubere Liegestütze auf dem Zimmerboden",
+   "place": "zimmer",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Mach es nicht morgen. Nicht nächste Woche. Du fängst genau jetzt an.",
+   "see": "Mann springt entschlossen auf und läuft los",
+   "place": "zimmer",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "worried",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Speicher dir das Video für die extrem harten Tage, denn:",
+   "see": "Mann steht triumphierend oben auf dem Berg bei Sonnenaufgang",
+   "place": "berg",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "wave",
+     "emotion": "happy",
+     "emote": "none",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  }
+ ]
+}
