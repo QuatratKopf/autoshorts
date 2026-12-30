@@ -1,5 +1,5 @@
 {
- "updated": 1798657092.8832,
+ "updated": 1798658893.3282783,
  "enough": true,
  "counted": 123,
  "total": 124,
@@ -9,10 +9,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 15,
-   "avg_views": 1603,
+   "avg_views": 1604,
    "avg_likes": 77.9,
-   "like_rate": 4.86,
-   "avg_score": 2806
+   "like_rate": 4.85,
+   "avg_score": 2807
   },
   {
    "slug": "liebe",
@@ -65,7 +65,7 @@
    "n": 12,
    "avg_views": 1566,
    "avg_likes": 27.2,
-   "like_rate": 1.74,
+   "like_rate": 1.73,
    "avg_score": 1978
   },
   {
@@ -99,10 +99,10 @@
    "slug": "nachricht",
    "name": "📱 Unbekannte Nachricht",
    "n": 9,
-   "avg_views": 1164,
+   "avg_views": 1163,
    "avg_likes": 25.8,
    "like_rate": 2.22,
-   "avg_score": 1554
+   "avg_score": 1553
   },
   {
    "slug": "musik",
@@ -126,7 +126,7 @@
   "nachricht": 0.72
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1603 Aufrufe, 4.86 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1604 Aufrufe, 4.85 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2196 zu 1680 Punkte).",
   "Wörter in starken Titeln: vier, faul, hast, angst, jeder, gestresst, dinge, gänsehaut."
@@ -147,9 +147,9 @@
   "jeden",
   "nachricht",
   "scheibe",
-  "klassikers",
+  "eines",
   "jede",
-  "eines"
+  "klassikers"
  ],
  "top": [
   {
