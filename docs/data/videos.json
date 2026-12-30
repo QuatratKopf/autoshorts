@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798647690.4509816,
+  "yt_thumb_at": 1798649464.8913655,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16463,9 +16463,9 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b34170899fd720d0383c224",
   "error": null,
-  "yt_thumb_at": 1798576099.3069644,
-  "yt_thumb_tries": 1,
-  "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
+  "yt_thumb_at": 1798649465.2793021,
+  "yt_thumb_tries": 2,
+  "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video.",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7724824660780518689?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {

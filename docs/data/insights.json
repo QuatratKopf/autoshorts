@@ -1,5 +1,5 @@
 {
- "updated": 1798647692.0181186,
+ "updated": 1798649468.8242602,
  "enough": true,
  "counted": 123,
  "total": 124,
@@ -10,9 +10,9 @@
    "name": "🔥 Motivation",
    "n": 15,
    "avg_views": 1600,
-   "avg_likes": 77.7,
+   "avg_likes": 77.8,
    "like_rate": 4.86,
-   "avg_score": 2801
+   "avg_score": 2802
   },
   {
    "slug": "liebe",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 12,
-   "avg_views": 1562,
+   "avg_views": 1561,
    "avg_likes": 27.2,
    "like_rate": 1.74,
-   "avg_score": 1975
+   "avg_score": 1974
   },
   {
    "slug": "storys",
@@ -90,7 +90,7 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 13,
-   "avg_views": 1324,
+   "avg_views": 1323,
    "avg_likes": 33.3,
    "like_rate": 2.52,
    "avg_score": 1845
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
-  "jede",
   "klassikers",
-  "eines"
+  "scheibe",
+  "eines",
+  "jede"
  ],
  "top": [
   {
