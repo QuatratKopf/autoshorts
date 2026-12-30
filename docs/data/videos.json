@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798630276.4342651,
+  "yt_thumb_at": 1798633171.7135441,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16467,5 +16467,57 @@
   "yt_thumb_tries": 1,
   "yt_thumb": "Zernio HTTP 400: The thumbnail could not be set: YouTube thumbnail upload failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\":",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7724824660780518689?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 393,
+  "category": "grusel",
+  "topic": "Warum Geräusche im nächtlichen Wald viel lauter wirken, als sie sind",
+  "status": "published",
+  "created": 1798632097.0026636,
+  "title": "Warum nachts im Wald jedes Knacken wie Donner klingt",
+  "description": "Erlebe die unheimliche Wahrheit über deine Sinne im dunklen Wald.\nWie dein Gehirn im Dunkeln aus jedem leisen Geräusch eine tödliche Bedrohung macht.\nBist du nachts allein im Wald mutig oder rennst du sofort weg?",
+  "hashtags": [
+   "#shorts",
+   "#grusel",
+   "#wald",
+   "#psyche",
+   "#mysterium",
+   "#angst",
+   "#science",
+   "#fyp"
+  ],
+  "tags": [
+   "geräusche im wald",
+   "gruselgeschichte",
+   "psychologie",
+   "dunkelheit",
+   "angst",
+   "sinne",
+   "gehirn",
+   "natur",
+   "legende"
+  ],
+  "thumb_text": "ALLES WIRKT LAUTER",
+  "missing": null,
+  "cover_ms": 95377,
+  "yt_duration": 68.8,
+  "duration": 95.3,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b34f65b651550bdfc7e97c5",
+  "yt_status": "public",
+  "yt_id": "fn48fQmbyQo",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b34f65b651550bdfc7e97c5",
+  "error": null,
+  "yt_thumb_at": 1798633172.1045043,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video."
  }
 ]
