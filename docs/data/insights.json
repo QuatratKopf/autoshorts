@@ -1,5 +1,5 @@
 {
- "updated": 1798649468.8242602,
+ "updated": 1798651402.8796322,
  "enough": true,
  "counted": 123,
  "total": 124,
@@ -9,10 +9,10 @@
    "slug": "motivation",
    "name": "🔥 Motivation",
    "n": 15,
-   "avg_views": 1600,
-   "avg_likes": 77.8,
+   "avg_views": 1603,
+   "avg_likes": 77.9,
    "like_rate": 4.86,
-   "avg_score": 2802
+   "avg_score": 2806
   },
   {
    "slug": "liebe",
@@ -63,10 +63,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 12,
-   "avg_views": 1561,
+   "avg_views": 1562,
    "avg_likes": 27.2,
    "like_rate": 1.74,
-   "avg_score": 1974
+   "avg_score": 1975
   },
   {
    "slug": "storys",
@@ -90,7 +90,7 @@
    "slug": "tiere",
    "name": "🐾 Tierwelt",
    "n": 13,
-   "avg_views": 1323,
+   "avg_views": 1324,
    "avg_likes": 33.3,
    "like_rate": 2.52,
    "avg_score": 1845
@@ -126,7 +126,7 @@
   "nachricht": 0.71
  },
  "advice": [
-  "Stärkste Kategorie: 🔥 Motivation (Ø 1600 Aufrufe, 4.86 % Likes).",
+  "Stärkste Kategorie: 🔥 Motivation (Ø 1603 Aufrufe, 4.86 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
   "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2195 zu 1680 Punkte).",
   "Wörter in starken Titeln: vier, faul, hast, angst, jeder, gestresst, dinge, gänsehaut."
@@ -147,8 +147,8 @@
   "jeden",
   "nachricht",
   "klassikers",
-  "scheibe",
   "eines",
+  "scheibe",
   "jede"
  ],
  "top": [
@@ -156,11 +156,11 @@
    "id": 332,
    "title": "Du hast kein Zeitproblem – du hast ein Fokusproblem",
    "category": "motivation",
-   "views": 2782,
-   "likes": 267,
+   "views": 2785,
+   "likes": 268,
    "comments": 0,
    "shares": 4,
-   "score": 6947
+   "score": 6965
   },
   {
    "id": 314,

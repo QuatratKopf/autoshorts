@@ -1,0 +1,485 @@
+{
+ "title": "5 geheime Tricks in deinen Lieblingsspielen",
+ "scenes": [
+  {
+   "text": "Fünf geheime Spieltricks, die Entwickler vor dir versteckt haben.",
+   "see": "Fünf geheime Spieltricks, die Entwickler vor dir versteckt haben.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    },
+    {
+     "type": "hindernis"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "worried",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "TOP 5"
+   }
+  },
+  {
+   "text": "Nummer eins: In vielen Retro-Spielen kommst du mit einer geheimen Tastenfolge sofort in den Entwickler-Modus.",
+   "see": "Nummer eins: In vielen Retro-Spielen kommst du mit einer geheimen Tastenfolge sofort in den Entwickler-Modus.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "konsole"
+    },
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Aber Achtung, manchmal löscht das versehentlich deinen gesamten Speicherstand.",
+   "see": "Aber Achtung, manchmal löscht das versehentlich deinen gesamten Speicherstand.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "konsole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Zweitens: Entwickler bauen oft sich selbst als unsichtbare Bosse in versteckte Level ein.",
+   "see": "Zweitens: Entwickler bauen oft sich selbst als unsichtbare Bosse in versteckte Level ein.",
+   "place": "serverroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "center"
+    }
+   ],
+   "mood": "mysterious"
+  },
+  {
+   "text": "Du findest sie nur, wenn du dreißig Minuten gegen eine Wand läufst.",
+   "see": "Du findest sie nur, wenn du dreißig Minuten gegen eine Wand läufst.",
+   "place": "serverroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "shelf"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "30 MINUTEN"
+   }
+  },
+  {
+   "text": "Drittens: Manche Open-World-Spiele haben ein echtes Wettersystem, das sich nach deinem echten Standort richtet.",
+   "see": "Drittens: Manche Open-World-Spiele haben ein echtes Wettersystem, das sich nach deinem echten Standort richtet.",
+   "place": "serverroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Regnet es draußen, fängt auch dein Avatar im Spiel an zu frieren.",
+   "see": "Regnet es draußen, fängt auch dein Avatar im Spiel an zu frieren.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "konsole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shiver",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Viertens: In Rennspielen verändert sich das Fahrverhalten, wenn du dreimal gegen dasselbe Schild fährst.",
+   "see": "Viertens: In Rennspielen verändert sich das Fahrverhalten, wenn du dreimal gegen dasselbe Schild fährst.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    },
+    {
+     "type": "hindernis"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "worried",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Das Auto zieht plötzlich nach links, weil die Physik-Engine den Schaden realistisch berechnet.",
+   "see": "Das Auto zieht plötzlich nach links, weil die Physik-Engine den Schaden realistisch berechnet.",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "shot": "event",
+   "mood": "calm"
+  },
+  {
+   "text": "Fünftens und am besten: Gib in der Konsole den Namen des Studios ein.",
+   "see": "Fünftens und am besten: Gib in der Konsole den Namen des Studios ein.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "konsole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm"
+  },
+  {
+   "text": "Dann startet ein verstecktes Minispiel aus den Neunzigern.",
+   "see": "Dann startet ein verstecktes Minispiel aus den Neunzigern.",
+   "place": "arcade",
+   "time": "day",
+   "props": [
+    {
+     "type": "konsole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "happy"
+    }
+   ],
+   "shot": "event",
+   "mood": "happy"
+  },
+  {
+   "text": "Das Beste daran ist, dass kein Spieler diesen Raum je ohne Anleitung gefunden hätte.",
+   "see": "Das Beste daran ist, dass kein Spieler diesen Raum je ohne Anleitung gefunden hätte.",
+   "place": "serverroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "mysterious"
+  },
+  {
+   "text": "Millionen Spieler zocken täglich, aber nur wenige kennen dieses Easter Egg.",
+   "see": "Millionen Spieler zocken täglich, aber nur wenige kennen dieses Easter Egg.",
+   "place": "serverroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "pos": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Die Entwickler haben geschworen, niemals alle Fundorte zu verraten.",
+   "see": "Die Entwickler haben geschworen, niemals alle Fundorte zu verraten.",
+   "place": "office",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Deshalb suchen Fans bis heute nach dem letzten versteckten Raum.",
+   "see": "Deshalb suchen Fans bis heute nach dem letzten versteckten Raum.",
+   "place": "serverroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Manchmal reicht ein einfacher Klick, um jahrelange Geheimnisse zu lüften.",
+   "see": "Manchmal reicht ein einfacher Klick, um jahrelange Geheimnisse zu lüften.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Und genau deshalb machen diese kleinen Details das Zocken so legendär.",
+   "see": "Und genau deshalb machen diese kleinen Details das Zocken so legendär.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "heart",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "happy",
+   "overlay": {
+    "type": "tag",
+    "text": "LEGENDÄR"
+   }
+  },
+  {
+   "text": "Schade nur, dass die meisten Gamer viel zu schnell durch die Level rasen.",
+   "see": "Schade nur, dass die meisten Gamer viel zu schnell durch die Level rasen.",
+   "place": "park",
+   "time": "day",
+   "props": [
+    {
+     "type": "car"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Deshalb bleiben die meisten dieser fünf geheimen Spieltricks für immer ungelöst.",
+   "see": "Deshalb bleiben die meisten dieser fünf geheimen Spieltricks für immer ungelöst.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "konsole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "TOP 5"
+   }
+  }
+ ]
+}
