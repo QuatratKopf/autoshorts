@@ -1,5 +1,5 @@
 {
- "updated": 1798709540.8019228,
+ "updated": 1798711327.681701,
  "enough": true,
  "counted": 124,
  "total": 124,
@@ -10,9 +10,9 @@
    "name": "🔥 Motivation",
    "n": 15,
    "avg_views": 1605,
-   "avg_likes": 77.9,
+   "avg_likes": 78.0,
    "like_rate": 4.86,
-   "avg_score": 2808
+   "avg_score": 2809
   },
   {
    "slug": "fakten",
@@ -54,10 +54,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 24,
-   "avg_views": 1556,
+   "avg_views": 1555,
    "avg_likes": 37.0,
    "like_rate": 2.38,
-   "avg_score": 2123
+   "avg_score": 2122
   },
   {
    "slug": "vergleich",
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "jede",
   "eines",
-  "scheibe",
-  "klassikers"
+  "klassikers",
+  "jede",
+  "scheibe"
  ],
  "top": [
   {
