@@ -1,0 +1,549 @@
+{
+ "title": "Elektriker gegen Solar-Installateur: Wer verdient mehr?",
+ "scenes": [
+  {
+   "text": "Elektriker oder Solar-Installateur: Wer verdient wirklich mehr?",
+   "see": "Elektriker und Solar-Installateur stehen nebeneinander im Duell",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "solarpanel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "elektriker",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "versus",
+    "kicker": "DUELL",
+    "left": "ELEKTRIKER",
+    "right": "SOLAR",
+    "dark": false
+   }
+  },
+  {
+   "text": "Runde eins. Der Elektriker verlangt pro Einsatz rund achtzig Euro.",
+   "see": "Der Elektriker arbeitet in einem Keller an einer Schalttafel",
+   "place": "basement",
+   "time": "day",
+   "props": [
+    {
+     "type": "toolbox"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "elektriker",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "round",
+    "kicker": "RUNDE 1",
+    "text": "EINSATZ",
+    "dark": false
+   }
+  },
+  {
+   "text": "Nach Abzug von Steuer und Material bleiben knapp fünfzig Euro hängen.",
+   "see": "Eine Kasse und Geld liegen auf dem Tisch als Einnahmen",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "shot": "insert",
+   "mood": "tense",
+   "crowd": "worried",
+   "overlay": {
+    "type": "card",
+    "text": "50 EURO GEWINN"
+   }
+  },
+  {
+   "text": "Der Solarteur baut ganze Dächer um und nimmt pro Auftrag locker vierhundert Euro.",
+   "see": "Der Solarteur baut Solarpaneele auf einem Hausdach auf",
+   "place": "village",
+   "backdrop": {
+    "sky": "day",
+    "ground": "roof",
+    "elements": [
+     "houses"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "solarpanel"
+    },
+    {
+     "type": "lib_dach"
+    }
+   ],
+   "actors": [
+    {
+     "id": "solar",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "money",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "400 EURO PRO AUFTRAG"
+   }
+  },
+  {
+   "text": "Nach Abzügen für Module und Helfer bleiben ihm stolze zweihundert Euro.",
+   "see": "Geldscheine werden auf dem Dach gezählt",
+   "place": "village",
+   "backdrop": {
+    "sky": "day",
+    "ground": "roof",
+    "elements": [
+     "houses"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "solar",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "number",
+    "value": "200",
+    "label": "EURO",
+    "dark": false
+   }
+  },
+  {
+   "text": "Zwischenstand nach Runde eins. Der Solarteur führt klar.",
+   "see": "Zwischenstand zeigt den Solarteur in Führung",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "score",
+    "kicker": "ZWISCHENSTAND",
+    "value": "1:2",
+    "left": "ELEKTRIKER",
+    "right": "SOLAR",
+    "dark": false
+   }
+  },
+  {
+   "text": "Runde zwei. Der Elektriker schafft vier Einsätze am Tag.",
+   "see": "Der Elektriker eilt von einem Einsatz zum nächsten",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "toolbox"
+    }
+   ],
+   "actors": [
+    {
+     "id": "elektriker",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "crowd": "walk",
+   "graphic": {
+    "type": "round",
+    "kicker": "RUNDE 2",
+    "text": "KUNDEN",
+    "dark": false
+   }
+  },
+  {
+   "text": "Das sind bei zwanzig Arbeitstagen rund viertausend Euro Umsatz im Monat.",
+   "see": "Ein Umsatz-Zähler steigt nach oben",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "mood": "calm",
+   "crowd": "walk",
+   "overlay": {
+    "type": "counter",
+    "label": "MONAT",
+    "value": 4000,
+    "unit": "EURO"
+   }
+  },
+  {
+   "text": "Der Solarteur schafft wegen schwerer Module nur einen großen Auftrag am Tag.",
+   "see": "Der Solarteur trägt ein schweres Solarmodul über das Dach",
+   "place": "village",
+   "backdrop": {
+    "sky": "day",
+    "ground": "roof",
+    "elements": [
+     "houses"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "solarpanel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "solar",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Bei fünfzehn Arbeitstagen im Monat landet er bei rund viertausend Euro Gewinn.",
+   "see": "Eine Anzeige zeigt den monatlichen Gewinn des Solarteurs",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "money"
+    }
+   ],
+   "mood": "calm",
+   "crowd": "walk",
+   "overlay": {
+    "type": "counter",
+    "label": "GEWINN",
+    "value": 4000,
+    "unit": "EURO"
+   }
+  },
+  {
+   "text": "Gleichstand im Monat. Aber jetzt kommt der entscheidende Haken.",
+   "see": "Beide Handwerker stehen im direkten Vergleich nebeneinander",
+   "place": "street",
+   "time": "day",
+   "actors": [
+    {
+     "id": "elektriker",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "solar",
+     "speaks": false,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "number",
+    "kicker": "ELEKTRIKER",
+    "value": "4000 €",
+    "label": ""
+   }
+  },
+  {
+   "text": "Der Elektriker schuftet dafür wöchentlich volle fünfzig Stunden in Kellern.",
+   "see": "Der Elektriker schuftet erschöpft im dunklen Keller",
+   "place": "basement",
+   "time": "night",
+   "props": [
+    {
+     "type": "toolbox"
+    }
+   ],
+   "actors": [
+    {
+     "id": "elektriker",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "sad",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad",
+   "overlay": {
+    "type": "card",
+    "text": "50 STUNDEN WOCHE"
+   }
+  },
+  {
+   "text": "Der Solarteur arbeitet nur dreißig Stunden und hat den Rest der Woche frei.",
+   "see": "Der Solarteur hat Feierabend und entspannt in der Sonne",
+   "place": "park",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "trees"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "solarpanel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "solar",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "card",
+    "text": "30 STUNDEN WOCHE"
+   }
+  },
+  {
+   "text": "Wer pro Stunde rechnet, gewinnt hier klar durch die Sonnenseite.",
+   "see": "Eine Sonnenuhr und Rechenzeichen schweben im Bild",
+   "place": "office",
+   "time": "day",
+   "mood": "happy",
+   "crowd": "cheer"
+  },
+  {
+   "text": "Der Solarteur holt sich den Sieg im Handumdrehen.",
+   "see": "Der Solarteur holt sich die Siegermedaille ab",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "solarpanel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "solar",
+     "speaks": true,
+     "action": "jump",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "crowd": "cheer"
+  },
+  {
+   "text": "Der Elektriker bleibt trotz harter Arbeit auf dem zweiten Platz.",
+   "see": "Der Elektriker steht auf dem zweiten Platz des Treppchens",
+   "place": "office",
+   "time": "day",
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Am Ende zählt eben nicht nur der Umsatz, sondern jede Arbeitsstunde.",
+   "see": "Eine Uhr und ein Arbeitskalender zeigen die Stunden",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "solarpanel"
+    }
+   ],
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Beide retten unsere Energiezukunft, aber auf völlig andere Art.",
+   "see": "Moderne Windräder und Solarpaneele stehen in der Landschaft",
+   "place": "fields",
+   "backdrop": {
+    "sky": "day",
+    "ground": "grass",
+    "elements": [
+     "windturbines"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "solarpanel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "elektriker",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "solar",
+     "speaks": false,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Elektriker gegen Solar-Installateur. Wer kassiert am Ende des Monats eigentlich mehr?",
+   "see": "Elektriker und Solarteur stehen gemeinsam vor einer großen Fragegrafik",
+   "place": "street",
+   "time": "day",
+   "props": [
+    {
+     "type": "solarpanel"
+    }
+   ],
+   "actors": [
+    {
+     "id": "elektriker",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "solar",
+     "speaks": false,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "question",
+    "text": "WER MEHR?",
+    "dark": false
+   }
+  }
+ ]
+}

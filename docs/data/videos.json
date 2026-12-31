@@ -16655,5 +16655,53 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch konfetti. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 397,
+  "category": "vergleich",
+  "topic": "Elektriker gegen Solar-Installateur: Wer verdient wirklich mehr?",
+  "status": "published",
+  "created": 1798736546.635276,
+  "title": "Elektriker gegen Solar-Installateur: Wer verdient mehr?",
+  "description": "Elektriker oder Solarteure: Wer holt den dickeren Scheck?\nWir rechnen die wahren Einnahmen und Arbeitszeiten durch.\nZu wem würdest du gehen?",
+  "hashtags": [
+   "#shorts",
+   "#elektriker",
+   "#solar",
+   "#handwerk",
+   "#geld",
+   "#vergleich",
+   "#fyp",
+   "#viral"
+  ],
+  "tags": [
+   "elektriker gehalt",
+   "solar installateur",
+   "handwerker verdienst",
+   "solar oder elektro",
+   "wer verdient mehr",
+   "handwerk lohn",
+   "photovoltaik",
+   "elektroinstallation"
+  ],
+  "thumb_text": "WER VERDIENT MEHR",
+  "missing": null,
+  "cover_ms": 72279,
+  "yt_duration": 55.0,
+  "duration": 72.2,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b368c47ee8caea977c910fd",
+  "yt_status": "Zernio: published",
+  "yt_id": "9c-bJkaEKVw",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b368c47ee8caea977c910fd",
+  "error": null
  }
 ]

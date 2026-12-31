@@ -1,712 +1,4 @@
 {
- "2026-12-30 18:00": {
-  "category": "fakten",
-  "topic": "5 geheime Tricks in deinen Lieblingsspielen, die Entwickler vor dir versteckt haben",
-  "trend": null,
-  "script": {
-   "title": "5 geheime Tricks in deinen Lieblingsspielen",
-   "description": "Kennst du diese versteckten Features in Games?\nHier siehst du fünf krasse Entwickler-Geheimnisse.\nZockst du lieber allein oder im Team?",
-   "hashtags": [
-    "#shorts",
-    "#gaming",
-    "#foryou",
-    "#eastereggs",
-    "#gamer",
-    "#viral",
-    "#gamingdeutschland",
-    "#geheimnis"
-   ],
-   "tags": [
-    "videospiele",
-    "gaming fakten",
-    "easter eggs",
-    "entwickler",
-    "zocken",
-    "geheime tricks",
-    "minecraft",
-    "gta",
-    "gaming tipps"
-   ],
-   "thumbnail": {
-    "place": "livingroom",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "konsole"
-    ],
-    "weather": "",
-    "image": "Close-up of a cartoon gamer looking shocked at a glowing screen with secret symbols floating around",
-    "text": "GEHEIME SPIEL-TRICKS"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "headphones",
-     "hair": "curly",
-     "gender": "w",
-     "hair_color": "braun",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Fünf geheime Spieltricks, die Entwickler vor dir versteckt haben.",
-     "image": "Gamer sitting at desk looking surprised at screen",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "geheime Spieltricks"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "TOP 5"
-     },
-     "see": "Fünf geheime Spieltricks, die Entwickler vor dir versteckt haben.",
-     "time": "day",
-     "props": [
-      "konsole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nummer eins: In vielen Retro-Spielen kommst du mit einer geheimen Tastenfolge sofort in den Entwickler-Modus.",
-     "image": "Close up of hands pressing buttons on a game controller",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Entwickler-Modus"
-     ],
-     "overlay": null,
-     "see": "Nummer eins: In vielen Retro-Spielen kommst du mit einer geheimen Tastenfolge sofort in den Entwickler-Modus.",
-     "time": "day",
-     "props": [
-      "konsole",
-      "tv"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Aber Achtung, manchmal löscht das versehentlich deinen gesamten Speicherstand.",
-     "image": "Gamer looking panicked at flashing monitor screen",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Speicherstand"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEFAHR",
-      "color": "red"
-     },
-     "see": "Aber Achtung, manchmal löscht das versehentlich deinen gesamten Speicherstand.",
-     "time": "day",
-     "props": [
-      "konsole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zweitens: Entwickler bauen oft sich selbst als unsichtbare Bosse in versteckte Level ein.",
-     "image": "Pixel art style character floating in a secret room",
-     "who": [],
-     "place": "serverroom",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "unsichtbare Bosse"
-     ],
-     "overlay": null,
-     "see": "Zweitens: Entwickler bauen oft sich selbst als unsichtbare Bosse in versteckte Level ein.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "mysterious",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du findest sie nur, wenn du dreißig Minuten gegen eine Wand läufst.",
-     "image": "Character walking straight into a stone wall continuously",
-     "who": [
-      "du"
-     ],
-     "place": "serverroom",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "Wand"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "30 MINUTEN"
-     },
-     "see": "Du findest sie nur, wenn du dreißig Minuten gegen eine Wand läufst.",
-     "time": "day",
-     "props": [
-      "shelf"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "tired",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Drittens: Manche Open-World-Spiele haben ein echtes Wettersystem, das sich nach deinem echten Standort richtet.",
-     "image": "Rain animation falling over a virtual city map on screen",
-     "who": [],
-     "place": "worldmap",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Wettersystem"
-     ],
-     "overlay": null,
-     "see": "Drittens: Manche Open-World-Spiele haben ein echtes Wettersystem, das sich nach deinem echten Standort richtet.",
-     "time": "day",
-     "weather": "rain",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Regnet es draußen, fängt auch dein Avatar im Spiel an zu frieren.",
-     "image": "Gamer shivering while looking at cold character on screen",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "frieren"
-     ],
-     "overlay": {
-      "type": "thermo",
-      "value": 2
-     },
-     "see": "Regnet es draußen, fängt auch dein Avatar im Spiel an zu frieren.",
-     "time": "night",
-     "weather": "cold",
-     "props": [
-      "konsole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shiver",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Viertens: In Rennspielen verändert sich das Fahrverhalten, wenn du dreimal gegen dasselbe Schild fährst.",
-     "image": "A fast car crashing into a road sign on a digital track",
-     "who": [],
-     "place": "street",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Fahrverhalten"
-     ],
-     "overlay": null,
-     "see": "Viertens: In Rennspielen verändert sich das Fahrverhalten, wenn du dreimal gegen dasselbe Schild fährst.",
-     "time": "day",
-     "props": [
-      "car",
-      "hindernis"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "surprised",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das Auto zieht plötzlich nach links, weil die Physik-Engine den Schaden realistisch berechnet.",
-     "image": "Steering wheel shaking violently in gamer hands",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "realistisch"
-     ],
-     "overlay": null,
-     "see": "Das Auto zieht plötzlich nach links, weil die Physik-Engine den Schaden realistisch berechnet.",
-     "time": "day",
-     "props": [
-      "car"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Fünftens und am besten: Gib in der Konsole den Namen des Studios ein.",
-     "image": "Typing fast on a glowing mechanical keyboard",
-     "who": [
-      "du"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Konsole"
-     ],
-     "overlay": null,
-     "see": "Fünftens und am besten: Gib in der Konsole den Namen des Studios ein.",
-     "time": "day",
-     "props": [
-      "computer",
-      "konsole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dann startet ein verstecktes Minispiel aus den Neunzigern.",
-     "image": "Retro arcade game graphics popping up on the main monitor",
-     "who": [],
-     "place": "arcade",
-     "camera": "pan_right",
-     "sfx": "pop",
-     "highlight": [
-      "Minispiel"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "RETRO MODUS"
-     },
-     "see": "Dann startet ein verstecktes Minispiel aus den Neunzigern.",
-     "time": "day",
-     "props": [
-      "konsole"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das Beste daran ist, dass kein Spieler diesen Raum je ohne Anleitung gefunden hätte.",
-     "image": "Gamer smiling widely with hands on head in disbelief",
-     "who": [
-      "du"
-     ],
-     "place": "serverroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "ohne Anleitung"
-     ],
-     "overlay": null,
-     "see": "Das Beste daran ist, dass kein Spieler diesen Raum je ohne Anleitung gefunden hätte.",
-     "time": "night",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "mysterious",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Millionen Spieler zocken täglich, aber nur wenige kennen dieses Easter Egg.",
-     "image": "World map glowing with tiny player points lighting up",
-     "who": [],
-     "place": "worldmap",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Easter Egg"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "SPIELER",
-      "value": 4.5,
-      "unit": "MIO."
-     },
-     "see": "Millionen Spieler zocken täglich, aber nur wenige kennen dieses Easter Egg.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die Entwickler haben geschworen, niemals alle Fundorte zu verraten.",
-     "image": "Developer cartoon character holding finger to lips with a grin",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Fundorte"
-     ],
-     "overlay": null,
-     "see": "Die Entwickler haben geschworen, niemals alle Fundorte zu verraten.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "serious",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb suchen Fans bis heute nach dem letzten versteckten Raum.",
-     "image": "Gamer searching through game files with magnifying glass icon",
-     "who": [
-      "du"
-     ],
-     "place": "serverroom",
-     "camera": "pan_left",
-     "sfx": "tick",
-     "highlight": [
-      "letzten versteckten Raum"
-     ],
-     "overlay": null,
-     "see": "Deshalb suchen Fans bis heute nach dem letzten versteckten Raum.",
-     "time": "night",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "curious",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Manchmal reicht ein einfacher Klick, um jahrelange Geheimnisse zu lüften.",
-     "image": "A single mouse click lighting up a dark secret door on screen",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Geheimnisse"
-     ],
-     "overlay": null,
-     "see": "Manchmal reicht ein einfacher Klick, um jahrelange Geheimnisse zu lüften.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Und genau deshalb machen diese kleinen Details das Zocken so legendär.",
-     "image": "Trophy icon glowing brightly next to the computer monitor",
-     "who": [],
-     "place": "livingroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "kleinen Details"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "LEGENDÄR"
-     },
-     "see": "Und genau deshalb machen diese kleinen Details das Zocken so legendär.",
-     "time": "day",
-     "props": [
-      "konsole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "heart",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Schade nur, dass die meisten Gamer viel zu schnell durch die Level rasen.",
-     "image": "Character running past glowing secret wall without noticing",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "zu schnell"
-     ],
-     "overlay": null,
-     "see": "Schade nur, dass die meisten Gamer viel zu schnell durch die Level rasen.",
-     "time": "day",
-     "props": [
-      "car"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Deshalb bleiben die meisten dieser fünf geheimen Spieltricks für immer ungelöst.",
-     "image": "Question mark floating over the glowing computer screen",
-     "who": [
-      "du"
-     ],
-     "place": "livingroom",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "fünf geheime Spieltricks"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "TOP 5"
-     },
-     "see": "Deshalb bleiben die meisten dieser fünf geheimen Spieltricks für immer ungelöst.",
-     "time": "night",
-     "props": [
-      "konsole"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A cozy gamer room with neon lights, a desk, a large monitor, and a shelf with console games.",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "gamepad",
-   "boss"
-  ],
-  "title": "5 geheime Tricks in deinen Lieblingsspielen",
-  "created": 1798633445.6352084
- },
  "2026-12-30 21:00": {
   "category": "motivation",
   "topic": "Talent ist eine Ausrede: Warum Disziplin am Ende immer gewinnt",
@@ -2872,5 +2164,835 @@
   "needs": [],
   "title": "Elektriker gegen Solar-Installateur: Wer verdient mehr?",
   "created": 1798719226.4550211
+ },
+ "2026-12-31 21:00": {
+  "category": "tiere",
+  "topic": "Der Hornkröten-Trick: Das Tier, das bei Gefahr Blut aus seinen Augen schießt, um Raubtiere zu verscheuchen – und warum der Geschmack Hunde und Kojoten zum Brechen bringt",
+  "trend": null,
+  "script": {
+   "title": "Hornkröte schießt Blut aus Augen: Der ekelhafteste Trick der Natur",
+   "description": "Dieses Tier schießt Blut aus seinen Augen!\nErfahre wie die Hornkröte Fressfeinde mit Ekel-Blut in die Flucht schlägt.\nWürdest du dich vor Ekel übergeben?",
+   "hashtags": [
+    "#shorts",
+    "#tierfakten",
+    "#wissen",
+    "#lernenauf-tiktok",
+    "#nature",
+    "#viral",
+    "#fyp"
+   ],
+   "tags": [
+    "hornkröte",
+    "tiere",
+    "tierfakten",
+    "blut",
+    "biologie",
+    "natur",
+    "abwehr",
+    "ekel"
+   ],
+   "thumbnail": {
+    "place": "desert",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "auge"
+    ],
+    "weather": "",
+    "image": "Close-up of a horned lizard firing a stream of bright red blood directly from its eye at the camera, extreme shocked expression, comic style, high contrast, dramatic light, copy space at top",
+    "text": "BLUT AUS DEN AUGEN!"
+   },
+   "wishes": [
+    "hornkröte",
+    "gehirn"
+   ],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "orange",
+     "hat": "",
+     "hair": "short",
+     "hair_color": "braun",
+     "gender": "m",
+     "skin": "hell"
+    },
+    "kroete": {
+     "kind": "lizard",
+     "speaks": true
+    },
+    "kojote": {
+     "kind": "dog"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Eine Hornkröte in der Wüste schießt Blut aus ihren Augen.",
+     "text": "Diese Echse schießt bei Gefahr echtes Blut aus ihren Augen.",
+     "image": "A wild coyote pouncing towards a small horned lizard in the desert, lizard looking alert",
+     "who": [
+      "kroete",
+      "kojote"
+     ],
+     "place": "desert",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Blut",
+      "Augen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "BLUT-SCHUSS"
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "cactus"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "auge"
+     ],
+     "actors": [
+      {
+       "id": "kroete",
+       "action": "shocked",
+       "emotion": "scared",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Kojote steht in der Wüste und erbricht sich heftig im Sand.",
+     "text": "Der Geschmack ist so widerlich, dass Kojoten sich sofort heftig übergeben müssen.",
+     "image": "Coyote looking sick and turning back to run away in fear",
+     "who": [
+      "kojote"
+     ],
+     "place": "desert",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "übergeben"
+     ],
+     "overlay": null,
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "cactus"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "sandpile"
+     ],
+     "actors": [
+      {
+       "id": "kojote",
+       "action": "shake",
+       "emotion": "scared",
+       "pos": "center"
+      }
+     ],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine kleine Hornkröte sitzt friedlich auf einem Stein in der Wüste.",
+     "text": "Die Hornkröte sieht aus wie eine friedliche kleine Echse in der Wüste.",
+     "image": "Close-up of the small horned lizard sitting calmly on the desert sand",
+     "who": [
+      "kroete"
+     ],
+     "place": "desert",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Hornkröte"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "HORNKRÖTE"
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "rocks"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "rock"
+     ],
+     "actors": [
+      {
+       "id": "kroete",
+       "action": "idle",
+       "emotion": "happy",
+       "pos": "center"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein hungriger Kojote nähert sich im Sand der Wüste.",
+     "text": "Aber wenn ein Kojote kommt, schlägt ihr Gehirn blitzschnell Alarm.",
+     "image": "Coyote creeping up from behind with sneaky body language",
+     "who": [
+      "kojote",
+      "kroete"
+     ],
+     "place": "desert",
+     "camera": "pan_left",
+     "sfx": "whoosh",
+     "highlight": [
+      "Kojote",
+      "Alarm"
+     ],
+     "overlay": null,
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "dunes"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "kojote",
+       "action": "walk",
+       "emotion": "angry",
+       "pos": "offleft",
+       "to": "center"
+      }
+     ],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hornkröte staut den Blutfluss in ihrem Kopf an.",
+     "text": "Sie staut bewusst den Blutfluss in ihrem Kopf extrem stark an.",
+     "image": "Graphic illustration of pressure rising rapidly inside lizard head",
+     "who": [],
+     "place": "desert",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Blutfluss"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "BLUTDRUCK IM KOPF",
+      "value": 200,
+      "unit": "HOHER DRUCK"
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "rocks"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "kroete",
+       "action": "freeze",
+       "emotion": "tense",
+       "pos": "center"
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Winzige Adern direkt an den Augenlidern der Kröte platzen.",
+     "text": "Dadurch platzen winzige Adern direkt an ihren eigenen Augenlidern.",
+     "image": "Detailed graphic of tiny blood vessels bursting near the eyelid",
+     "who": [],
+     "place": "desert",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Adern"
+     ],
+     "overlay": null,
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "rocks"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "auge"
+     ],
+     "actors": [
+      {
+       "id": "kroete",
+       "action": "shocked",
+       "emotion": "tense",
+       "pos": "center"
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein gezielter Blutstrahl schießt aus den Augen der Kröte los.",
+     "text": "Ein gezielter Blutstrahl schießt los, aber wie weit kann diese flüssige Waffe fliegen?",
+     "image": "Action shot of lizard shooting a bright red jet of fluid far forward",
+     "who": [
+      "kroete"
+     ],
+     "place": "desert",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "eineinhalb Meter"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "1,5 METER REICHWEITE"
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "cactus"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Messlinie zeigt die enorme Distanz des Blutstrahls in der Wüste.",
+     "text": "Umgelegt auf einen Menschen wäre das eine Distanz von über zwanzig Metern.",
+     "image": "Size comparison illustration between human distance and lizard range",
+     "who": [
+      "du"
+     ],
+     "place": "desert",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "fünf Metern"
+     ],
+     "overlay": {
+      "type": "compare",
+      "left": "ECHSE",
+      "right": "MENSCH",
+      "value": "1,5 m",
+      "sub": "25 m"
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "dunes"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Blutstrahl trifft den Kojoten mitten in das offene Maul.",
+     "text": "Der Strahl trifft das Raubtier mitten in das offene Maul.",
+     "image": "Coyote being hit directly in the face and snout by the red fluid",
+     "who": [
+      "kojote"
+     ],
+     "place": "desert",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Maul"
+     ],
+     "overlay": null,
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "cactus"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "kojote",
+       "action": "shocked",
+       "emotion": "scared",
+       "pos": "center"
+      }
+     ],
+     "shot": "event",
+     "mood": "shockary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Du schaust verwundert in die Wüste und denkst nach.",
+     "text": "Du denkst, das Blut brennt wie Säure? Falsch gedacht.",
+     "image": "Coyote pulling an exaggerated disgusted face with eyes wide open",
+     "who": [
+      "kojote"
+     ],
+     "place": "desert",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Säure",
+      "Falsch"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "KEINE SÄURE",
+      "color": "red"
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "rocks"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Zahlreiche Ameisen krabbeln als Abwehrstoff-Quelle durch den Sand.",
+     "text": "Es enthält schrecklich bitter schmeckende Abwehrstoffe aus gefressenen Ameisen.",
+     "image": "Graphic icons of ants showing chemical bitter compounds transferred to lizard blood",
+     "who": [],
+     "place": "desert",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "bitter",
+      "Ameisen"
+     ],
+     "overlay": {
+      "type": "checklist",
+      "title": "BLUT-ZUTATEN",
+      "items": [
+       [
+        "Ameisen-Toxine",
+        true
+       ],
+       [
+        "Bitterstoffe",
+        true
+       ]
+      ]
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "dry"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "insekt"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Kojote zeigt extreme Übelkeit und verzieht das Gesicht.",
+     "text": "Der furchtbare Geschmack löst beim Kojoten sofort extreme Übelkeit aus.",
+     "image": "Coyote shaking head frantically, trying to spit out the terrible tasting fluid",
+     "who": [
+      "kojote"
+     ],
+     "place": "desert",
+     "camera": "shake",
+     "sfx": "whoosh",
+     "highlight": [
+      "Geschmack",
+      "Übelkeit"
+     ],
+     "overlay": null,
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "cactus"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "kojote",
+       "action": "tremble",
+       "emotion": "scared",
+       "pos": "center"
+      }
+     ],
+     "shot": "event",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Kojote schüttelt sich und bricht im Sand der Wüste hemmungslos ein.",
+     "text": "Er muss sich schütteln und sofort heftig im Sand erbrechen.",
+     "image": "Coyote crouching down on the sand feeling utterly sick and throwing up",
+     "who": [
+      "kojote"
+     ],
+     "place": "desert",
+     "camera": "still",
+     "sfx": "boom",
+     "highlight": [
+      "erbrechen"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "EKEL-ATTACKE",
+      "color": "orange"
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "dunes"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "sandpile"
+     ],
+     "actors": [
+      {
+       "id": "kojote",
+       "action": "shake",
+       "emotion": "scared",
+       "pos": "center"
+      }
+     ],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Balken zeigt den massiven Blutverlust der Hornkröte.",
+     "text": "Die Kröte verliert dabei bis zu ein Viertel ihres gesamten Blutes.",
+     "image": "Infographic showing lizard blood reservoir dropping significantly",
+     "who": [
+      "kroete"
+     ],
+     "place": "desert",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "ein Viertel"
+     ],
+     "overlay": {
+      "type": "bar",
+      "label": "BLUTVERLUST",
+      "value": 25
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "rocks"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hornkröte sitzt im Sand und bildet neues Blut nach.",
+     "text": "Dank ihres Stoffwechsels bildet sie es nach, doch hilft das gegen jeden Feind?",
+     "image": "Lizard relaxing under bright sun, glowing with energy returning",
+     "who": [
+      "kroete"
+     ],
+     "place": "desert",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Stoffwechsel"
+     ],
+     "overlay": null,
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "cactus"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "kroete",
+       "action": "idle",
+       "emotion": "calm",
+       "pos": "center"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Raubvogel fliegt am Himmel und ignoriert die Kröte völlig.",
+     "text": "Gegen Vögel nutzt sie den Trick übrigens überhaupt nicht, weil sie ihn ignorieren.",
+     "image": "A large predatory bird flying overhead while lizard just hides flat",
+     "who": [
+      "kroete"
+     ],
+     "place": "desert",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Vögel"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "NUR GEGEN HUNDE & KOJOTEN"
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "mountains",
+       "trees"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "event",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hornkröte lauert im Sand auf Hunde und Kojoten.",
+     "text": "Sie spart die blutige Munition nur für Hunde und Kojoten auf.",
+     "image": "Lizard looking directly forward with a sly comic facial expression",
+     "who": [
+      "kroete"
+     ],
+     "place": "desert",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "Munition"
+     ],
+     "overlay": null,
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "rocks"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "kroete",
+       "action": "idle",
+       "emotion": "tense",
+       "pos": "center"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Kojote rennt flüchtend davon und merkt sich den Ekelgeschmack.",
+     "text": "Der Kojote merkt sich den Geschmack fürs ganze Leben und flieht.",
+     "image": "Coyote running away far into the horizon in complete terror",
+     "who": [
+      "kojote"
+     ],
+     "place": "desert",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "flieht"
+     ],
+     "overlay": null,
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "dunes"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "kojote",
+       "action": "run",
+       "emotion": "scared",
+       "pos": "center",
+       "to": "offright"
+      }
+     ],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Die Hornkröte schießt zur Verteidigung echtes Blut aus ihren Augen.",
+     "text": "Denn dieses Tier schießt echtes Blut aus seinen eigenen Augen, um nicht gefressen zu werden.",
+     "image": "Lizard standing tall and triumphant on top of a desert rock",
+     "who": [
+      "kroete"
+     ],
+     "place": "desert",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Blut",
+      "Augen"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "PERFEKTE SCHLEIFE"
+     },
+     "backdrop": {
+      "sky": "day",
+      "ground": "sand",
+      "elements": [
+       "cactus"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "auge"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "hornkröte",
+   "kröte",
+   "kojote",
+   "ameise",
+   "bluttropfen"
+  ],
+  "title": "Hornkröte schießt Blut aus Augen: Der ekelhafteste Trick der Natur",
+  "created": 1798737108.8052123
  }
 }
