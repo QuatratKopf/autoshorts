@@ -1,5 +1,5 @@
 {
- "updated": 1798750025.6483448,
+ "updated": 1798751853.7210329,
  "enough": true,
  "counted": 124,
  "total": 125,
@@ -84,7 +84,7 @@
    "avg_views": 1365,
    "avg_likes": 36.1,
    "like_rate": 2.65,
-   "avg_score": 1927
+   "avg_score": 1928
   },
   {
    "slug": "tiere",
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
-  "klassikers",
   "eines",
-  "jede"
+  "jede",
+  "klassikers",
+  "scheibe"
  ],
  "top": [
   {
