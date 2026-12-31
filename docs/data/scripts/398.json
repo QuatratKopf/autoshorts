@@ -1,0 +1,590 @@
+{
+ "title": "Hornkröte schießt Blut aus Augen: Der ekelhafteste Trick der Natur",
+ "scenes": [
+  {
+   "text": "Diese Echse schießt bei Gefahr echtes Blut aus ihren Augen.",
+   "see": "Eine Hornkröte in der Wüste schießt Blut aus ihren Augen.",
+   "place": "desert",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_basilisk"
+    }
+   ],
+   "actors": [
+    {
+     "id": "kroete",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "overlay": {
+    "type": "card",
+    "text": "BLUT-SCHUSS"
+   }
+  },
+  {
+   "text": "Der Geschmack ist so widerlich, dass Kojoten sich sofort heftig übergeben müssen.",
+   "see": "Ein Kojote steht in der Wüste und erbricht sich heftig im Sand.",
+   "place": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "kojote",
+     "speaks": false,
+     "action": "shake",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "scary"
+  },
+  {
+   "text": "Die Hornkröte sieht aus wie eine friedliche kleine Echse in der Wüste.",
+   "see": "Eine kleine Hornkröte sitzt friedlich auf einem Stein in der Wüste.",
+   "place": "desert",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_basilisk"
+    }
+   ],
+   "actors": [
+    {
+     "id": "kroete",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "HORNKRÖTE"
+   }
+  },
+  {
+   "text": "Aber wenn ein Kojote kommt, schlägt ihr Gehirn blitzschnell Alarm.",
+   "see": "Ein hungriger Kojote nähert sich im Sand der Wüste.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "dunes"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "kojote",
+     "speaks": false,
+     "action": "idle",
+     "emotion": "angry",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 250
+    },
+    {
+     "id": "_hirn",
+     "kind": "brain",
+     "hero": false,
+     "small": true,
+     "pos": 800,
+     "action": "talk",
+     "emotion": "",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "left",
+     "speaks": false
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Sie staut bewusst den Blutfluss in ihrem Kopf extrem stark an.",
+   "see": "Die Hornkröte staut den Blutfluss in ihrem Kopf an.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "rocks"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "kroete",
+     "speaks": false,
+     "action": "freeze",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense"
+  },
+  {
+   "text": "Dadurch platzen winzige Adern direkt an ihren eigenen Augenlidern.",
+   "see": "Winzige Adern direkt an den Augenlidern der Kröte platzen.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "rocks"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "kroete",
+     "speaks": false,
+     "action": "shocked",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Ein gezielter Blutstrahl schießt los, aber wie weit kann diese flüssige Waffe fliegen?",
+   "see": "Ein gezielter Blutstrahl schießt aus den Augen der Kröte los.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "cactus"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "kroete",
+     "action": "look_around",
+     "emotion": "worried",
+     "pos": "left",
+     "emote": "?"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Umgelegt auf einen Menschen wäre das eine Distanz von über zwanzig Metern.",
+   "see": "Eine Messlinie zeigt die enorme Distanz des Blutstrahls in der Wüste.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "rocks"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "kroete",
+     "action": "think",
+     "emotion": "",
+     "pos": "center",
+     "emote": ""
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Der Strahl trifft das Raubtier mitten in das offene Maul.",
+   "see": "Der Blutstrahl trifft den Kojoten mitten in das offene Maul.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "cactus"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "kojote",
+     "speaks": false,
+     "action": "shocked",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "shockary"
+  },
+  {
+   "text": "Du denkst, das Blut brennt wie Säure? Falsch gedacht.",
+   "see": "Du schaust verwundert in die Wüste und denkst nach.",
+   "place": "desert",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Es enthält schrecklich bitter schmeckende Abwehrstoffe aus gefressenen Ameisen.",
+   "see": "Zahlreiche Ameisen krabbeln als Abwehrstoff-Quelle durch den Sand.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "dry"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "insekt"
+    },
+    {
+     "type": "lib_ameise"
+    }
+   ],
+   "actors": [
+    {
+     "id": "kroete",
+     "action": "shocked",
+     "emotion": "scared",
+     "pos": "left",
+     "emote": "!"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "checklist",
+    "title": "BLUT-ZUTATEN",
+    "items": [
+     [
+      "Ameisen-Toxine",
+      true
+     ],
+     [
+      "Bitterstoffe",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Der furchtbare Geschmack löst beim Kojoten sofort extreme Übelkeit aus.",
+   "see": "Der Kojote zeigt extreme Übelkeit und verzieht das Gesicht.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "cactus"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "kojote",
+     "speaks": false,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "scary"
+  },
+  {
+   "text": "Er muss sich schütteln und sofort heftig im Sand erbrechen.",
+   "see": "Der Kojote schüttelt sich und bricht im Sand der Wüste hemmungslos ein.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "dunes"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "sandpile"
+    }
+   ],
+   "actors": [
+    {
+     "id": "kojote",
+     "speaks": false,
+     "action": "shake",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Die Kröte verliert dabei bis zu ein Viertel ihres gesamten Blutes.",
+   "see": "Ein Balken zeigt den massiven Blutverlust der Hornkröte.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "rocks"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_hornkroete"
+    }
+   ],
+   "actors": [
+    {
+     "id": "kroete",
+     "action": "look_around",
+     "emotion": "worried",
+     "pos": "left",
+     "emote": "?"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Dank ihres Stoffwechsels bildet sie es nach, doch hilft das gegen jeden Feind?",
+   "see": "Die Hornkröte sitzt im Sand und bildet neues Blut nach.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "cactus"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "kroete",
+     "speaks": false,
+     "action": "walk",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Gegen Vögel nutzt sie den Trick übrigens überhaupt nicht, weil sie ihn ignorieren.",
+   "see": "Ein Raubvogel fliegt am Himmel und ignoriert die Kröte völlig.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "mountains",
+     "trees"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "kroete",
+     "action": "look_around",
+     "emotion": "",
+     "pos": "center",
+     "emote": "?"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "NUR GEGEN HUNDE & KOJOTEN"
+   }
+  },
+  {
+   "text": "Sie spart die blutige Munition nur für Hunde und Kojoten auf.",
+   "see": "Die Hornkröte lauert im Sand auf Hunde und Kojoten.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "rocks"
+    ]
+   },
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_auge"
+    }
+   ],
+   "actors": [
+    {
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier0",
+     "pos": 200,
+     "hero": false,
+     "speaks": false
+    },
+    {
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier1",
+     "pos": 540,
+     "hero": false,
+     "speaks": false
+    },
+    {
+     "kind": "dog",
+     "action": "idle",
+     "emotion": "worried",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier2",
+     "pos": 880,
+     "hero": false,
+     "speaks": false
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Der Kojote merkt sich den Geschmack fürs ganze Leben und flieht.",
+   "see": "Der Kojote rennt flüchtend davon und merkt sich den Ekelgeschmack.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "dunes"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "kojote",
+     "speaks": false,
+     "action": "run",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center",
+     "to": "offright"
+    }
+   ],
+   "shot": "event",
+   "mood": "panic"
+  },
+  {
+   "text": "Denn dieses Tier schießt echtes Blut aus seinen eigenen Augen, um nicht gefressen zu werden.",
+   "see": "Die Hornkröte schießt zur Verteidigung echtes Blut aus ihren Augen.",
+   "place": "desert",
+   "backdrop": {
+    "sky": "day",
+    "ground": "sand",
+    "elements": [
+     "cactus"
+    ]
+   },
+   "time": "day",
+   "actors": [
+    {
+     "id": "kroete",
+     "action": "look_around",
+     "emotion": "worried",
+     "pos": "left",
+     "emote": "?"
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}

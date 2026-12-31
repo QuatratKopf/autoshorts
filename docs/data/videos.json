@@ -16707,5 +16707,50 @@
   "yt_thumb_tries": 3,
   "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video.",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7725516543412473121?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 398,
+  "category": "tiere",
+  "topic": "Der Hornkröten-Trick: Das Tier, das bei Gefahr Blut aus seinen Augen schießt, um Raubtiere zu verscheuchen – und warum der Geschmack Hunde und Kojoten zum Brechen bringt",
+  "status": "rendered",
+  "created": 1798747567.4352112,
+  "title": "Hornkröte schießt Blut aus Augen: Der ekelhafteste Trick der Natur",
+  "description": "Dieses Tier schießt Blut aus seinen Augen!\nErfahre wie die Hornkröte Fressfeinde mit Ekel-Blut in die Flucht schlägt.\nWürdest du dich vor Ekel übergeben?",
+  "hashtags": [
+   "#shorts",
+   "#tierfakten",
+   "#wissen",
+   "#lernenauf-tiktok",
+   "#nature",
+   "#viral",
+   "#fyp"
+  ],
+  "tags": [
+   "hornkröte",
+   "tiere",
+   "tierfakten",
+   "blut",
+   "biologie",
+   "natur",
+   "abwehr",
+   "ekel"
+  ],
+  "thumb_text": "BLUT AUS DEN AUGEN!",
+  "missing": [
+   "kojote",
+   "bluttropfen"
+  ],
+  "cover_ms": 74169,
+  "yt_duration": 61.6,
+  "duration": 74.1,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch kojote, bluttropfen. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]
