@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798735638.635197,
+  "yt_thumb_at": 1798737429.0648086,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16698,10 +16698,13 @@
   "look": "cartoon",
   "mp4": true,
   "zernio_id": "6b368c47ee8caea977c910fd",
-  "yt_status": "Zernio: published",
+  "yt_status": "public",
   "yt_id": "9c-bJkaEKVw",
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b368c47ee8caea977c910fd",
-  "error": null
+  "error": null,
+  "yt_thumb_at": 1798737429.5094168,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video."
  }
 ]
