@@ -1,822 +1,4 @@
 {
- "2026-12-30 13:00": {
-  "category": "grusel",
-  "topic": "Warum Geräusche im nächtlichen Wald viel lauter wirken, als sie sind",
-  "trend": null,
-  "script": {
-   "title": "Nächtlicher Wald: Warum kleine Geräusche so laut wirken",
-   "description": "Klingen Knacken und Rascheln im dunklen Wald für dich auch extrem laut?\nDein Gehirn schaltet nachts auf Höchstspannung und dreht die Lautstärke hoch.\nSchaltest du im Wald die Taschenlampe an oder rennst du lieber?",
-   "hashtags": [
-    "#shorts",
-    "#grusel",
-    "#wissenschaft",
-    "#gehirn",
-    "#wald",
-    "#fyp",
-    "#viral",
-    "#wissen"
-   ],
-   "tags": [
-    "geräusche im wald",
-    "nächtlicher wald",
-    "warum klingen geräusche laut",
-    "gruselgeschichten",
-    "gehirn angst",
-    "sinne im dunkeln",
-    "angst im wald",
-    "wald nachts"
-   ],
-   "thumbnail": {
-    "image": "Close-up of a person looking wide-eyed and terrified in a dark mist-filled forest at night, holding a weak flashlight aimed sideways, mysterious shadows lurking behind trees, sharp contrast and scary atmosphere",
-    "text": "WARUM SO LAUT?"
-   },
-   "wishes": [
-    "ast",
-    "eule"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "grün",
-     "hat": "beanie",
-     "hair": "kurz",
-     "hair_color": "dunkelbraun",
-     "gender": "m",
-     "skin": "hell"
-    },
-    "gehirn": {
-     "kind": "brain"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Du stehst nachts ängstlich im dunklen Wald und hörst ein Knacken.",
-     "text": "Ein einziges Knacken im dunklen Wald lässt dein Herz sofort rasen.",
-     "image": "Person standing in a misty dark forest at night looking terrified as a twig snaps nearby",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "night",
-     "weather": "dark",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Knacken",
-      "rasen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "3:00 UHR NACHTS"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "flashlight"
-      }
-     ],
-     "crowd": "",
-     "mood": "scary",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du starrst panisch in die Dunkelheit, weil dir die Stille Angst macht.",
-     "text": "Und das lauteste Geräusch entsteht ausgerechnet bei absoluter Stille.",
-     "image": "Person listening intently in total darkness with flashlight pointing down",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "night",
-     "weather": "dark",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "lauteste",
-      "Stille"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true,
-       "hold": "flashlight"
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik zur Empfindlichkeit der Ohren in der Nacht.",
-     "text": "In der Nacht steigert dein Gehirn nämlich die akustische Empfindlichkeit.",
-     "image": "Graphic of human brain amplifying sound wave signals in the dark",
-     "who": [],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "verdoppelt",
-      "Empfindlichkeit"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "STEIGERT"
-     },
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "number",
-      "kicker": "GEHIRN ANPASSUNG",
-      "value": "200 %",
-      "label": "HOCHGEDREHT"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Felsen und abgefallenes Laub am Boden.",
-     "text": "Tagsüber verschlucken Umgebungslärm und Wind jedes kleine Rascheln am Boden.",
-     "image": "Daytime forest floor with fallen leaves, gentle sunlight filtering through trees",
-     "who": [],
-     "place": "forest",
-     "backdrop": {
-      "sky": "day",
-      "ground": "soil",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "day",
-     "weather": "",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "verschlucken",
-      "Rascheln"
-     ],
-     "overlay": null,
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "event",
-     "props": [
-      "tree",
-      "rock"
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Schautafel über das Absinken der Hintergrundgeräusche nachts.",
-     "text": "Nachts sinkt der Pegel der Nebengeräusche um etwa zwanzig Dezibel.",
-     "image": "Graphic displaying a decibel drop graph from 50 dB day to 30 dB night",
-     "who": [],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "tick",
-     "highlight": [
-      "zwanzig",
-      "Dezibel"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "-20 DEZIBEL"
-     },
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "graphic",
-     "graphic": {
-      "type": "compare",
-      "left": "TAG",
-      "right": "NACHT",
-      "value": "50 dB",
-      "sub": "30 dB"
-     },
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Das Hirn-Symbol regelt gierig an einem Regler.",
-     "text": "Ohne Sehkraft dreht deine innere Alarmanlage das Gehör auf Maximum.",
-     "image": "Brain character turning up a massive volume knob to maximum in high tension",
-     "who": [
-      "gehirn"
-     ],
-     "place": "bedroom",
-     "time": "night",
-     "weather": "",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Alarmanlage",
-      "Maximum"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "gehirn",
-       "action": "think",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schreckst im Wald zusammen.",
-     "text": "Ein fallender Tannenzapfen klingt dann plötzlich wie ein schwerer Schritt.",
-     "image": "A small pinecone hitting leaves on the ground while person jumps in fright",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "night",
-     "weather": "dark",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Tannenzapfen",
-      "Schritt"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "flashlight"
-      }
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Grafik über Adrenalin im Blutkreislauf.",
-     "text": "Zusätzlich schüttet die Nebenniere beim Schreck sofort etwas Adrenalin aus.",
-     "image": "Anatomical chart showing adrenaline rushing through blood vessels to the heart",
-     "who": [],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Nebenniere",
-      "Adrenalin"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "shiver",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "close",
-     "props": [
-      "adrenaline"
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du greifst dir erschrocken an die Brust und atmest schnell.",
-     "text": "Deine Pupillen weiten sich und die Herzfrequenz steigt spürbar an.",
-     "image": "Close-up of a person with dilated pupils holding hand over gasping chest",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "night",
-     "weather": "dark",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "Pupillen",
-      "Herzfrequenz"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "PULS STEIGT"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "pant",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "close",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Gänsehaut-Diagramm als Nahaufnahme der Haut.",
-     "text": "Auf deiner Haut bildet sich sofort eine spürbare Gänsehaut.",
-     "image": "Diagram of skin hair follicles tightening to produce goosebumps",
-     "who": [],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Haut",
-      "Gänsehaut"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "shiver",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "close",
-     "props": [
-      "goosebumps"
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Rehook: Du fragst dich besorgt, woher das Geräusch kommt.",
-     "text": "Bleibt die Frage, welches Tier eigentlich diesen Lärm verursacht.",
-     "image": "Person peering nervously around a big tree trunk into shadowy woods",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "night",
-     "weather": "dark",
-     "camera": "pan_left",
-     "sfx": "whoosh",
-     "highlight": [
-      "Tier",
-      "Lärm"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "cower",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true,
-       "hold": "flashlight"
-      }
-     ],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Finte: Vermutung von Bär oder Wolf.",
-     "text": "Du denkst natürlich sofort an einen großen Wolf oder Raubtiere.",
-     "image": "Shadowy outline of a huge wild beast glowing in the dark background",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "night",
-     "weather": "dark",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Wolf",
-      "Raubtiere"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "freeze",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true,
-       "hold": "flashlight"
-      }
-     ],
-     "crowd": "",
-     "mood": "scary",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Finte-Auflösung: Eine kleine Waldmaus im Laub.",
-     "text": "Falsch: Meistens ist es nur eine winzige Waldmaus.",
-     "image": "Close-up of a tiny brown field mouse hopping in dry leaves",
-     "who": [],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "night",
-     "weather": "",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "Falsch",
-      "Waldmaus"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "WALDMAUS",
-      "color": "green"
-     },
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "insert",
-     "props": [
-      "maus"
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine kleine Maus im Laub bewegt Blätter.",
-     "text": "Eine kleine Maus wiegt nur etwa zwanzig Gramm im Laub.",
-     "image": "Tiny mouse next to leaves, scale graphic highlighting small weight",
-     "who": [],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zwanzig",
-      "Gramm"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "20 GRAMM"
-     },
-     "actors": [],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "insert",
-     "props": [
-      "maus"
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Maus raschelt und Blätter fliegen hoch.",
-     "text": "Aber weil sie raschelt, wirkt der Ton im Gehirn gigantisch.",
-     "image": "Leaves flying around tiny mouse while soundwaves amplify digitally",
-     "who": [],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest"
-      ]
-     },
-     "time": "night",
-     "weather": "",
-     "camera": "still",
-     "sfx": "whoosh",
-     "highlight": [
-      "raschelt",
-      "gigantisch"
-     ],
-     "overlay": null,
-     "actors": [],
-     "crowd": "",
-     "mood": "tense",
-     "shot": "event",
-     "props": [
-      "maus"
-     ],
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schaust ungläubig auf den Boden auf die Maus.",
-     "text": "Dein Kopf schützt dich damit seit Jahrtausenden vor Gefahren.",
-     "image": "Person looking down at ground surprised with flashlight lit",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "night",
-     "weather": "dark",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "schützt",
-      "Gefahren"
-     ],
-     "overlay": {
-      "type": "note",
-      "title": "URINSTINKT",
-      "text": "Überleben sichern"
-     },
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "happy",
-       "emote": "idea",
-       "pos": "center",
-       "speaks": true,
-       "hold": "flashlight"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du atmest erleichtert auf.",
-     "text": "Du bist also vollkommen sicher und kannst beruhigt weitergehen.",
-     "image": "Person wiping sweat off forehead feeling relieved in the woods",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "night",
-     "weather": "dark",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "sicher",
-      "weitergehen"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "sweat",
-       "pos": "center",
-       "speaks": true,
-       "hold": "flashlight"
-      }
-     ],
-     "crowd": "",
-     "mood": "calm",
-     "shot": "wide",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein riesiger Schatten taucht plötzlich direkt hinter dir auf.",
-     "text": "Bis der Schatten direkt hinter dir einen dicken Ast zertritt.",
-     "image": "Giant mysterious monster shadow appearing right behind the unsuspecting person snapping a huge branch",
-     "who": [
-      "du"
-     ],
-     "place": "forest",
-     "backdrop": {
-      "sky": "night",
-      "ground": "soil",
-      "elements": [
-       "forest",
-       "trees"
-      ]
-     },
-     "time": "night",
-     "weather": "dark",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Schatten",
-      "zertritt"
-     ],
-     "overlay": null,
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true,
-       "hold": "flashlight"
-      }
-     ],
-     "crowd": "",
-     "mood": "panic",
-     "shot": "wide",
-     "status": "SCHATTEN: DIREKT HINTER DIR",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "ast",
-   "eule",
-   "tannenzapfen",
-   "wolf"
-  ],
-  "title": "Nächtlicher Wald: Warum kleine Geräusche so laut wirken",
-  "created": 1798576078.4588106
- },
  "2026-12-30 18:00": {
   "category": "fakten",
   "topic": "5 geheime Tricks in deinen Lieblingsspielen, die Entwickler vor dir versteckt haben",
@@ -2907,5 +2089,788 @@
   ],
   "title": "Falsches Paket geöffnet und die Nachbarschaft dreht komplett durch",
   "created": 1798662213.5273566
+ },
+ "2026-12-31 18:00": {
+  "category": "vergleich",
+  "topic": "Elektriker gegen Solar-Installateur: Wer verdient wirklich mehr?",
+  "trend": null,
+  "script": {
+   "title": "Elektriker gegen Solar-Installateur: Wer verdient mehr?",
+   "description": "Elektriker oder Solarteure: Wer holt den dickeren Scheck?\nWir rechnen die wahren Einnahmen und Arbeitszeiten durch.\nZu wem würdest du gehen?",
+   "hashtags": [
+    "#shorts",
+    "#elektriker",
+    "#solar",
+    "#handwerk",
+    "#geld",
+    "#vergleich",
+    "#fyp",
+    "#viral"
+   ],
+   "tags": [
+    "elektriker gehalt",
+    "solar installateur",
+    "handwerker verdienst",
+    "solar oder elektro",
+    "wer verdient mehr",
+    "handwerk lohn",
+    "photovoltaik",
+    "elektroinstallation"
+   ],
+   "thumbnail": {
+    "place": "roof",
+    "time": "day",
+    "actor": "solarteur",
+    "action": "point",
+    "emotion": "happy",
+    "props": [
+     "solarpanel"
+    ],
+    "weather": "",
+    "image": "Close-up of a worker holding a solar panel next to an electrical cable, surprised expression, bright contrast",
+    "text": "WER VERDIENT MEHR"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "elektriker": {
+     "shirt": "blau",
+     "hair": "",
+     "hair_color": "braun",
+     "gender": "m",
+     "skin": "mittel"
+    },
+    "solar": {
+     "shirt": "gelb",
+     "hair": "bob",
+     "hair_color": "blond",
+     "gender": "w",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Elektriker oder Solar-Installateur: Wer verdient wirklich mehr?",
+     "image": "Electrician and solar installer standing side by side looking at each other, street background",
+     "who": [
+      "elektriker"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Elektriker",
+      "Solar-Installateur"
+     ],
+     "overlay": {
+      "type": "versus",
+      "left": "ELEKTRIKER",
+      "right": "SOLAR",
+      "kicker": "DUELL"
+     },
+     "see": "Elektriker und Solar-Installateur stehen nebeneinander im Duell",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "elektriker",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Runde eins. Der Elektriker verlangt pro Einsatz rund achtzig Euro.",
+     "image": "Electrician holding a toolbox and smiling in the workshop",
+     "who": [
+      "elektriker"
+     ],
+     "place": "basement",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "achzig Euro"
+     ],
+     "overlay": {
+      "type": "round",
+      "kicker": "RUNDE 1",
+      "text": "EINSATZ"
+     },
+     "see": "Der Elektriker arbeitet in einem Keller an einer Schalttafel",
+     "time": "day",
+     "props": [
+      "toolbox"
+     ],
+     "actors": [
+      {
+       "id": "elektriker",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach Abzug von Steuer und Material bleiben knapp fünfzig Euro hängen.",
+     "image": "Electrician counting money at a table",
+     "who": [
+      "elektriker"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "fünfzig Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "50 EURO GEWINN"
+     },
+     "see": "Eine Kasse und Geld liegen auf dem Tisch als Einnahmen",
+     "time": "day",
+     "props": [
+      "money",
+      "kasse"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Solarteur baut ganze Dächer um und nimmt pro Auftrag locker vierhundert Euro.",
+     "image": "Solar installer on a rooftop holding a solar panel proudly",
+     "who": [
+      "solar"
+     ],
+     "place": "village",
+     "camera": "zoom_out",
+     "sfx": "pop",
+     "highlight": [
+      "vierhundert Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "400 EURO PRO AUFTRAG"
+     },
+     "see": "Der Solarteur baut Solarpaneele auf einem Hausdach auf",
+     "backdrop": {
+      "sky": "day",
+      "ground": "roof",
+      "elements": [
+       "houses"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "solarpanel"
+     ],
+     "actors": [
+      {
+       "id": "solar",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nach Abzügen für Module und Helfer bleiben ihm stolze zweihundert Euro.",
+     "image": "Solar installer looking at a blueprint on the roof",
+     "who": [
+      "solar"
+     ],
+     "place": "village",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zweihundert Euro"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "200 EURO GEWINN"
+     },
+     "see": "Geldscheine werden auf dem Dach gezählt",
+     "backdrop": {
+      "sky": "day",
+      "ground": "roof",
+      "elements": [
+       "houses"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "money"
+     ],
+     "actors": [
+      {
+       "id": "solar",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Zwischenstand nach Runde eins. Der Solarteur führt klar.",
+     "image": "Scoreboard showing the current points on a wall",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Zwischenstand"
+     ],
+     "overlay": {
+      "type": "score",
+      "left": "ELEKTRIKER",
+      "right": "SOLAR",
+      "value": "1:2",
+      "kicker": "ZWISCHENSTAND"
+     },
+     "see": "Zwischenstand zeigt den Solarteur in Führung",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Runde zwei. Der Elektriker schafft vier Einsätze am Tag.",
+     "image": "Electrician driving a van through the city",
+     "who": [
+      "elektriker"
+     ],
+     "place": "street",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "vier Einsätze"
+     ],
+     "overlay": {
+      "type": "round",
+      "kicker": "RUNDE 2",
+      "text": "KUNDEN"
+     },
+     "see": "Der Elektriker eilt von einem Einsatz zum nächsten",
+     "time": "day",
+     "props": [
+      "toolbox"
+     ],
+     "actors": [
+      {
+       "id": "elektriker",
+       "action": "walk",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "crowd": "walk",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das sind bei zwanzig Arbeitstagen rund viertausend Euro Umsatz im Monat.",
+     "image": "Electrician looking at a cash register with money",
+     "who": [
+      "elektriker"
+     ],
+     "place": "office",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "viertausend Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "MONAT",
+      "value": 4000,
+      "unit": "EURO"
+     },
+     "see": "Ein Umsatz-Zähler steigt nach oben",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Solarteur schafft wegen schwerer Module nur einen großen Auftrag am Tag.",
+     "image": "Solar installer carrying a heavy solar panel with effort",
+     "who": [
+      "solar"
+     ],
+     "place": "village",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "einen großen Auftrag"
+     ],
+     "overlay": null,
+     "see": "Der Solarteur trägt ein schweres Solarmodul über das Dach",
+     "backdrop": {
+      "sky": "day",
+      "ground": "roof",
+      "elements": [
+       "houses"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "solarpanel"
+     ],
+     "actors": [
+      {
+       "id": "solar",
+       "action": "walk",
+       "emotion": "",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Bei fünfzehn Arbeitstagen im Monat landet er bei rund viertausend Euro Gewinn.",
+     "image": "Solar installer smiling next to a shiny sports car",
+     "who": [
+      "solar"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "viertausend Euro"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "GEWINN",
+      "value": 4000,
+      "unit": "EURO"
+     },
+     "see": "Eine Anzeige zeigt den monatlichen Gewinn des Solarteurs",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Gleichstand im Monat. Aber jetzt kommt der entscheidende Haken.",
+     "image": "Electrician and solar installer looking at a large scale tipping over",
+     "who": [
+      "elektriker",
+      "solar"
+     ],
+     "place": "street",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "der entscheidende Haken"
+     ],
+     "overlay": {
+      "type": "compare",
+      "left": "ELEKTRIKER",
+      "right": "SOLAR",
+      "value": "4000 €",
+      "sub": "4000 €"
+     },
+     "see": "Beide Handwerker stehen im direkten Vergleich nebeneinander",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "elektriker",
+       "action": "talk",
+       "emotion": "",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "solar",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Elektriker schuftet dafür wöchentlich volle fünfzig Stunden in Kellern.",
+     "image": "Electrician working in a dark basement with a flashlight",
+     "who": [
+      "elektriker"
+     ],
+     "place": "basement",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "fünfzig Stunden"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "50 STUNDEN WOCHE"
+     },
+     "see": "Der Elektriker schuftet erschöpft im dunklen Keller",
+     "time": "night",
+     "weather": "cold",
+     "props": [
+      "toolbox"
+     ],
+     "actors": [
+      {
+       "id": "elektriker",
+       "action": "talk",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Solarteur arbeitet nur dreißig Stunden und hat den Rest der Woche frei.",
+     "image": "Solar installer relaxing on a sun lounger on the roof",
+     "who": [
+      "solar"
+     ],
+     "place": "park",
+     "camera": "zoom_in",
+     "sfx": "pop",
+     "highlight": [
+      "dreißig Stunden"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "30 STUNDEN WOCHE"
+     },
+     "see": "Der Solarteur hat Feierabend und entspannt in der Sonne",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "trees"
+      ]
+     },
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "solar",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Wer pro Stunde rechnet, gewinnt hier klar durch die Sonnenseite.",
+     "image": "Solar installer pointing up at the sun with a grin",
+     "who": [
+      "solar"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Sonnenseite"
+     ],
+     "overlay": null,
+     "see": "Eine Sonnenuhr und Rechenzeichen schweben im Bild",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Solarteur holt sich den Sieg im Handumdrehen.",
+     "image": "Solar installer holding a golden trophy on the roof",
+     "who": [
+      "solar"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Sieg"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEWINNER",
+      "color": "green"
+     },
+     "see": "Der Solarteur holt sich die Siegermedaille ab",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "solar",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "crowd": "cheer",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Der Elektriker bleibt trotz harter Arbeit auf dem zweiten Platz.",
+     "image": "Electrician shrugging shoulders in the workshop",
+     "who": [
+      "elektriker"
+     ],
+     "place": "street",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zweiten Platz"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "PLATZ 2",
+      "color": "orange"
+     },
+     "see": "Der Elektriker steht auf dem zweiten Platz des Treppchens",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "elektriker",
+       "action": "talk",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Am Ende zählt eben nicht nur der Umsatz, sondern jede Arbeitsstunde.",
+     "image": "Electrician and solar installer shaking hands in front of both workplaces",
+     "who": [
+      "elektriker",
+      "solar"
+     ],
+     "place": "office",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Arbeitsstunde"
+     ],
+     "overlay": null,
+     "see": "Eine Uhr und ein Arbeitskalender zeigen die Stunden",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "; ",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Beide retten unsere Energiezukunft, aber auf völlig andere Art.",
+     "image": "Electrician looking at a solar panel while holding a cable",
+     "who": [
+      "elektriker"
+     ],
+     "place": "fields",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Energiezukunft"
+     ],
+     "overlay": null,
+     "see": "Moderne Windräder und Solarpaneele stehen in der Landschaft",
+     "backdrop": {
+      "sky": "day",
+      "ground": "grass",
+      "elements": [
+       "windturbines"
+      ]
+     },
+     "time": "day",
+     "props": [
+      "solarpanel"
+     ],
+     "actors": [
+      {
+       "id": "elektriker",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "solar",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Elektriker gegen Solar-Installateur. Wer kassiert am Ende des Monats eigentlich mehr?",
+     "image": "Solar installer looking directly at the camera with a bright smile",
+     "who": [
+      "solar"
+     ],
+     "place": "street",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "wer verdient mehr"
+     ],
+     "overlay": {
+      "type": "question",
+      "text": "WER MEHR?"
+     },
+     "see": "Elektriker und Solarteur stehen gemeinsam vor einer großen Fragegrafik",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "elektriker",
+       "action": "talk",
+       "emotion": "",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      },
+      {
+       "id": "solar",
+       "action": "talk",
+       "emotion": "",
+       "emote": "",
+       "pos": "right",
+       "speaks": false
+      }
+     ],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Elektriker gegen Solar-Installateur: Wer verdient mehr?",
+  "created": 1798719226.4550211
  }
 }

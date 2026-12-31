@@ -1,5 +1,5 @@
 {
- "updated": 1798716731.9268162,
+ "updated": 1798719246.559448,
  "enough": true,
  "counted": 124,
  "total": 124,
@@ -12,7 +12,7 @@
    "avg_views": 1605,
    "avg_likes": 78.0,
    "like_rate": 4.86,
-   "avg_score": 2809
+   "avg_score": 2810
   },
   {
    "slug": "fakten",
@@ -54,10 +54,10 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 24,
-   "avg_views": 1556,
+   "avg_views": 1555,
    "avg_likes": 37.0,
    "like_rate": 2.38,
-   "avg_score": 2123
+   "avg_score": 2122
   },
   {
    "slug": "vergleich",
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "klassikers",
-  "jede",
   "eines",
-  "scheibe"
+  "scheibe",
+  "klassikers",
+  "jede"
  ],
  "top": [
   {
