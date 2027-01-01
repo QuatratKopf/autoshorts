@@ -1,5 +1,5 @@
 {
- "updated": 1798802351.3992295,
+ "updated": 1798804163.0442605,
  "enough": true,
  "counted": 124,
  "total": 125,
@@ -81,7 +81,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 9,
-   "avg_views": 1369,
+   "avg_views": 1368,
    "avg_likes": 36.2,
    "like_rate": 2.65,
    "avg_score": 1933
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1605 Aufrufe, 4.86 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2197 zu 1680 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2196 zu 1680 Punkte).",
   "Wörter in starken Titeln: vier, faul, hast, angst, jeder, gestresst, dinge, gänsehaut."
  ],
  "words_good": [
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
-  "jede",
   "eines",
-  "klassikers"
+  "klassikers",
+  "scheibe",
+  "jede"
  ],
  "top": [
   {
