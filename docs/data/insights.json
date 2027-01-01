@@ -1,5 +1,5 @@
 {
- "updated": 1798771689.6768608,
+ "updated": 1798773493.5831108,
  "enough": true,
  "counted": 124,
  "total": 125,
@@ -39,7 +39,7 @@
    "avg_views": 1847,
    "avg_likes": 41.2,
    "like_rate": 2.23,
-   "avg_score": 2481
+   "avg_score": 2482
   },
   {
    "slug": "mysterien",
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
-  "jede",
   "klassikers",
-  "eines"
+  "scheibe",
+  "eines",
+  "jede"
  ],
  "top": [
   {
@@ -176,11 +176,11 @@
    "id": 168,
    "title": "Warum du ausgerechnet auf Beerdigungen lachen musst",
    "category": "comedy",
-   "views": 3973,
+   "views": 3974,
    "likes": 54,
    "comments": 1,
    "shares": 0,
-   "score": 4813
+   "score": 4814
   },
   {
    "id": 339,
