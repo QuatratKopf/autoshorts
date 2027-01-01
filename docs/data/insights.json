@@ -1,5 +1,5 @@
 {
- "updated": 1798806048.4947395,
+ "updated": 1798807935.2028723,
  "enough": true,
  "counted": 124,
  "total": 126,
@@ -57,7 +57,7 @@
    "avg_views": 1557,
    "avg_likes": 37.0,
    "like_rate": 2.38,
-   "avg_score": 2124
+   "avg_score": 2125
   },
   {
    "slug": "vergleich",
@@ -81,10 +81,10 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 9,
-   "avg_views": 1368,
+   "avg_views": 1371,
    "avg_likes": 36.2,
-   "like_rate": 2.65,
-   "avg_score": 1933
+   "like_rate": 2.64,
+   "avg_score": 1935
   },
   {
    "slug": "tiere",
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1605 Aufrufe, 4.86 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2196 zu 1680 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2197 zu 1680 Punkte).",
   "Wörter in starken Titeln: vier, faul, hast, angst, jeder, gestresst, dinge, gänsehaut."
  ],
  "words_good": [
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
+  "jede",
   "scheibe",
-  "klassikers",
   "eines",
-  "jede"
+  "klassikers"
  ],
  "top": [
   {
