@@ -1,7 +1,7 @@
 {
- "updated": 1798807935.2028723,
+ "updated": 1798809741.4825077,
  "enough": true,
- "counted": 124,
+ "counted": 125,
  "total": 126,
  "needed": 6,
  "categories": [
@@ -60,15 +60,6 @@
    "avg_score": 2125
   },
   {
-   "slug": "vergleich",
-   "name": "💰 Wer verdient mehr?",
-   "n": 12,
-   "avg_views": 1567,
-   "avg_likes": 27.2,
-   "like_rate": 1.73,
-   "avg_score": 1980
-  },
-  {
    "slug": "storys",
    "name": "🔥 Spannende Storys",
    "n": 3,
@@ -84,7 +75,16 @@
    "avg_views": 1371,
    "avg_likes": 36.2,
    "like_rate": 2.64,
-   "avg_score": 1935
+   "avg_score": 1936
+  },
+  {
+   "slug": "vergleich",
+   "name": "💰 Wer verdient mehr?",
+   "n": 13,
+   "avg_views": 1521,
+   "avg_likes": 27.1,
+   "like_rate": 1.78,
+   "avg_score": 1932
   },
   {
    "slug": "tiere",
@@ -120,15 +120,15 @@
   "mysterien": 1.13,
   "tiere": 0.85,
   "whatif": 0.98,
-  "comedy": 1.14,
-  "vergleich": 0.91,
-  "motivation": 1.29,
+  "comedy": 1.15,
+  "vergleich": 0.89,
+  "motivation": 1.3,
   "nachricht": 0.72
  },
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1605 Aufrufe, 4.86 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2197 zu 1680 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2190 zu 1680 Punkte).",
   "Wörter in starken Titeln: vier, faul, hast, angst, jeder, gestresst, dinge, gänsehaut."
  ],
  "words_good": [
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "jede",
-  "scheibe",
   "eines",
-  "klassikers"
+  "klassikers",
+  "jede",
+  "scheibe"
  ],
  "top": [
   {
