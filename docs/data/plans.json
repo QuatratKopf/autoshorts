@@ -1,787 +1,4 @@
 {
- "2026-12-31 18:00": {
-  "category": "vergleich",
-  "topic": "Elektriker gegen Solar-Installateur: Wer verdient wirklich mehr?",
-  "trend": null,
-  "script": {
-   "title": "Elektriker gegen Solar-Installateur: Wer verdient mehr?",
-   "description": "Elektriker oder Solarteure: Wer holt den dickeren Scheck?\nWir rechnen die wahren Einnahmen und Arbeitszeiten durch.\nZu wem würdest du gehen?",
-   "hashtags": [
-    "#shorts",
-    "#elektriker",
-    "#solar",
-    "#handwerk",
-    "#geld",
-    "#vergleich",
-    "#fyp",
-    "#viral"
-   ],
-   "tags": [
-    "elektriker gehalt",
-    "solar installateur",
-    "handwerker verdienst",
-    "solar oder elektro",
-    "wer verdient mehr",
-    "handwerk lohn",
-    "photovoltaik",
-    "elektroinstallation"
-   ],
-   "thumbnail": {
-    "place": "roof",
-    "time": "day",
-    "actor": "solarteur",
-    "action": "point",
-    "emotion": "happy",
-    "props": [
-     "solarpanel"
-    ],
-    "weather": "",
-    "image": "Close-up of a worker holding a solar panel next to an electrical cable, surprised expression, bright contrast",
-    "text": "WER VERDIENT MEHR"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "elektriker": {
-     "shirt": "blau",
-     "hair": "",
-     "hair_color": "braun",
-     "gender": "m",
-     "skin": "mittel"
-    },
-    "solar": {
-     "shirt": "gelb",
-     "hair": "bob",
-     "hair_color": "blond",
-     "gender": "w",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Elektriker oder Solar-Installateur: Wer verdient wirklich mehr?",
-     "image": "Electrician and solar installer standing side by side looking at each other, street background",
-     "who": [
-      "elektriker"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Elektriker",
-      "Solar-Installateur"
-     ],
-     "overlay": {
-      "type": "versus",
-      "left": "ELEKTRIKER",
-      "right": "SOLAR",
-      "kicker": "DUELL"
-     },
-     "see": "Elektriker und Solar-Installateur stehen nebeneinander im Duell",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "elektriker",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Runde eins. Der Elektriker verlangt pro Einsatz rund achtzig Euro.",
-     "image": "Electrician holding a toolbox and smiling in the workshop",
-     "who": [
-      "elektriker"
-     ],
-     "place": "basement",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "achzig Euro"
-     ],
-     "overlay": {
-      "type": "round",
-      "kicker": "RUNDE 1",
-      "text": "EINSATZ"
-     },
-     "see": "Der Elektriker arbeitet in einem Keller an einer Schalttafel",
-     "time": "day",
-     "props": [
-      "toolbox"
-     ],
-     "actors": [
-      {
-       "id": "elektriker",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach Abzug von Steuer und Material bleiben knapp fünfzig Euro hängen.",
-     "image": "Electrician counting money at a table",
-     "who": [
-      "elektriker"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "fünfzig Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "50 EURO GEWINN"
-     },
-     "see": "Eine Kasse und Geld liegen auf dem Tisch als Einnahmen",
-     "time": "day",
-     "props": [
-      "money",
-      "kasse"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Solarteur baut ganze Dächer um und nimmt pro Auftrag locker vierhundert Euro.",
-     "image": "Solar installer on a rooftop holding a solar panel proudly",
-     "who": [
-      "solar"
-     ],
-     "place": "village",
-     "camera": "zoom_out",
-     "sfx": "pop",
-     "highlight": [
-      "vierhundert Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "400 EURO PRO AUFTRAG"
-     },
-     "see": "Der Solarteur baut Solarpaneele auf einem Hausdach auf",
-     "backdrop": {
-      "sky": "day",
-      "ground": "roof",
-      "elements": [
-       "houses"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "solarpanel"
-     ],
-     "actors": [
-      {
-       "id": "solar",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach Abzügen für Module und Helfer bleiben ihm stolze zweihundert Euro.",
-     "image": "Solar installer looking at a blueprint on the roof",
-     "who": [
-      "solar"
-     ],
-     "place": "village",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zweihundert Euro"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "200 EURO GEWINN"
-     },
-     "see": "Geldscheine werden auf dem Dach gezählt",
-     "backdrop": {
-      "sky": "day",
-      "ground": "roof",
-      "elements": [
-       "houses"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "money"
-     ],
-     "actors": [
-      {
-       "id": "solar",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Zwischenstand nach Runde eins. Der Solarteur führt klar.",
-     "image": "Scoreboard showing the current points on a wall",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Zwischenstand"
-     ],
-     "overlay": {
-      "type": "score",
-      "left": "ELEKTRIKER",
-      "right": "SOLAR",
-      "value": "1:2",
-      "kicker": "ZWISCHENSTAND"
-     },
-     "see": "Zwischenstand zeigt den Solarteur in Führung",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Runde zwei. Der Elektriker schafft vier Einsätze am Tag.",
-     "image": "Electrician driving a van through the city",
-     "who": [
-      "elektriker"
-     ],
-     "place": "street",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "vier Einsätze"
-     ],
-     "overlay": {
-      "type": "round",
-      "kicker": "RUNDE 2",
-      "text": "KUNDEN"
-     },
-     "see": "Der Elektriker eilt von einem Einsatz zum nächsten",
-     "time": "day",
-     "props": [
-      "toolbox"
-     ],
-     "actors": [
-      {
-       "id": "elektriker",
-       "action": "walk",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "crowd": "walk",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das sind bei zwanzig Arbeitstagen rund viertausend Euro Umsatz im Monat.",
-     "image": "Electrician looking at a cash register with money",
-     "who": [
-      "elektriker"
-     ],
-     "place": "office",
-     "camera": "zoom_in",
-     "sfx": "tick",
-     "highlight": [
-      "viertausend Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "MONAT",
-      "value": 4000,
-      "unit": "EURO"
-     },
-     "see": "Ein Umsatz-Zähler steigt nach oben",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Solarteur schafft wegen schwerer Module nur einen großen Auftrag am Tag.",
-     "image": "Solar installer carrying a heavy solar panel with effort",
-     "who": [
-      "solar"
-     ],
-     "place": "village",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "einen großen Auftrag"
-     ],
-     "overlay": null,
-     "see": "Der Solarteur trägt ein schweres Solarmodul über das Dach",
-     "backdrop": {
-      "sky": "day",
-      "ground": "roof",
-      "elements": [
-       "houses"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "solarpanel"
-     ],
-     "actors": [
-      {
-       "id": "solar",
-       "action": "walk",
-       "emotion": "",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bei fünfzehn Arbeitstagen im Monat landet er bei rund viertausend Euro Gewinn.",
-     "image": "Solar installer smiling next to a shiny sports car",
-     "who": [
-      "solar"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "viertausend Euro"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "GEWINN",
-      "value": 4000,
-      "unit": "EURO"
-     },
-     "see": "Eine Anzeige zeigt den monatlichen Gewinn des Solarteurs",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Gleichstand im Monat. Aber jetzt kommt der entscheidende Haken.",
-     "image": "Electrician and solar installer looking at a large scale tipping over",
-     "who": [
-      "elektriker",
-      "solar"
-     ],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "der entscheidende Haken"
-     ],
-     "overlay": {
-      "type": "compare",
-      "left": "ELEKTRIKER",
-      "right": "SOLAR",
-      "value": "4000 €",
-      "sub": "4000 €"
-     },
-     "see": "Beide Handwerker stehen im direkten Vergleich nebeneinander",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "elektriker",
-       "action": "talk",
-       "emotion": "",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "solar",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Elektriker schuftet dafür wöchentlich volle fünfzig Stunden in Kellern.",
-     "image": "Electrician working in a dark basement with a flashlight",
-     "who": [
-      "elektriker"
-     ],
-     "place": "basement",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "fünfzig Stunden"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "50 STUNDEN WOCHE"
-     },
-     "see": "Der Elektriker schuftet erschöpft im dunklen Keller",
-     "time": "night",
-     "weather": "cold",
-     "props": [
-      "toolbox"
-     ],
-     "actors": [
-      {
-       "id": "elektriker",
-       "action": "talk",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Solarteur arbeitet nur dreißig Stunden und hat den Rest der Woche frei.",
-     "image": "Solar installer relaxing on a sun lounger on the roof",
-     "who": [
-      "solar"
-     ],
-     "place": "park",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "dreißig Stunden"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "30 STUNDEN WOCHE"
-     },
-     "see": "Der Solarteur hat Feierabend und entspannt in der Sonne",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "trees"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "solar",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wer pro Stunde rechnet, gewinnt hier klar durch die Sonnenseite.",
-     "image": "Solar installer pointing up at the sun with a grin",
-     "who": [
-      "solar"
-     ],
-     "place": "office",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Sonnenseite"
-     ],
-     "overlay": null,
-     "see": "Eine Sonnenuhr und Rechenzeichen schweben im Bild",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Solarteur holt sich den Sieg im Handumdrehen.",
-     "image": "Solar installer holding a golden trophy on the roof",
-     "who": [
-      "solar"
-     ],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Sieg"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEWINNER",
-      "color": "green"
-     },
-     "see": "Der Solarteur holt sich die Siegermedaille ab",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "solar",
-       "action": "jump",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Elektriker bleibt trotz harter Arbeit auf dem zweiten Platz.",
-     "image": "Electrician shrugging shoulders in the workshop",
-     "who": [
-      "elektriker"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "zweiten Platz"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "PLATZ 2",
-      "color": "orange"
-     },
-     "see": "Der Elektriker steht auf dem zweiten Platz des Treppchens",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "elektriker",
-       "action": "talk",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Am Ende zählt eben nicht nur der Umsatz, sondern jede Arbeitsstunde.",
-     "image": "Electrician and solar installer shaking hands in front of both workplaces",
-     "who": [
-      "elektriker",
-      "solar"
-     ],
-     "place": "office",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Arbeitsstunde"
-     ],
-     "overlay": null,
-     "see": "Eine Uhr und ein Arbeitskalender zeigen die Stunden",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Beide retten unsere Energiezukunft, aber auf völlig andere Art.",
-     "image": "Electrician looking at a solar panel while holding a cable",
-     "who": [
-      "elektriker"
-     ],
-     "place": "fields",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Energiezukunft"
-     ],
-     "overlay": null,
-     "see": "Moderne Windräder und Solarpaneele stehen in der Landschaft",
-     "backdrop": {
-      "sky": "day",
-      "ground": "grass",
-      "elements": [
-       "windturbines"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "solarpanel"
-     ],
-     "actors": [
-      {
-       "id": "elektriker",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "solar",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Elektriker gegen Solar-Installateur. Wer kassiert am Ende des Monats eigentlich mehr?",
-     "image": "Solar installer looking directly at the camera with a bright smile",
-     "who": [
-      "solar"
-     ],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "wer verdient mehr"
-     ],
-     "overlay": {
-      "type": "question",
-      "text": "WER MEHR?"
-     },
-     "see": "Elektriker und Solarteur stehen gemeinsam vor einer großen Fragegrafik",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "elektriker",
-       "action": "talk",
-       "emotion": "",
-       "emote": "?",
-       "pos": "left",
-       "speaks": true
-      },
-      {
-       "id": "solar",
-       "action": "talk",
-       "emotion": "",
-       "emote": "",
-       "pos": "right",
-       "speaks": false
-      }
-     ],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [],
-  "title": "Elektriker gegen Solar-Installateur: Wer verdient mehr?",
-  "created": 1798719226.4550211
- },
  "2026-12-31 21:00": {
   "category": "tiere",
   "topic": "Der Hornkröten-Trick: Das Tier, das bei Gefahr Blut aus seinen Augen schießt, um Raubtiere zu verscheuchen – und warum der Geschmack Hunde und Kojoten zum Brechen bringt",
@@ -2975,5 +2192,752 @@
   ],
   "title": "Das geheimnisvolle Voynich-Manuskript",
   "created": 1798806025.9671834
+ },
+ "2027-01-01 21:00": {
+  "category": "grusel",
+  "topic": "Typische Denkfehler, wenn man nachts allein zu Hause ein komisches Geräusch hört",
+  "trend": null,
+  "script": {
+   "title": "Nachts allein zu Hause? Typische Denkfehler beim Geräusch",
+   "description": "Erlebe nachts das perfekte Kopfkino.\nTypische Denkfehler bei seltsamen Geräuschen.\nFinde heraus, was dich wirklich erschreckt.",
+   "hashtags": [
+    "#shorts",
+    "#grusel",
+    "#creepy",
+    "#paranormal",
+    "#FYP",
+    "#viral",
+    "#deutsch",
+    "#angst"
+   ],
+   "tags": [
+    "geräusche nachts",
+    "allein zu hause",
+    "gruselgeschichte",
+    "denkfehler",
+    "kopfkino",
+    "Einbruchangst",
+    "schatten",
+    "knacken",
+    "psychologie",
+    "angst im dunkeln"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "scared",
+    "props": [
+     "flashlight"
+    ],
+    "weather": "dark",
+    "image": "Close-up of a scared young woman in a dark bedroom staring wide-eyed at the open door, dramatic side lighting, high contrast, empty space in upper third",
+    "text": "WAS WAR DAS?"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "long",
+     "glasses": false,
+     "skin": "hell",
+     "gender": "w",
+     "hair_color": "schwarz"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Nachts allein zu Hause ein Geräusch? Totaler Fehlalarm.",
+     "image": "Young woman lying wide awake in bed in a dark room, staring toward the doorway with a tense expression",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "knackt",
+      "flur"
+     ],
+     "status": "",
+     "overlay": {
+      "type": "tag",
+      "text": "3:14 UHR"
+     },
+     "see": "Eine Frau sitzt nachts erschrocken im Bett im dunklen Schlafzimmer.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Und der letzte Denkfehler bringt dich fast um den Verstand.",
+     "image": "Close-up of the woman sitting up quickly in bed, eyes wide with sudden panic, hands gripping the blanket",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Einbrecher"
+     ],
+     "status": "",
+     "overlay": null,
+     "see": "Die Hauptfigur hält sich verzweifelt die Hände an den Kopf im Bett.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Das Gehirn malt sofort die grausamsten Szenarien an die Wand.",
+     "image": "The woman staring into the dark doorway, shadows looking like a tall figure",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Szenarien"
+     ],
+     "status": "",
+     "overlay": null,
+     "see": "Das menschliche Gehirn als Figur schlägt panisch Alarm im dunklen Raum.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "gehirn",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Jeder Schatten wird plötzlich zu einer schleichenden Gestalt.",
+     "image": "A dark coat hanging on a door frame looking menacing in the dim light",
+     "who": [],
+     "place": "hallway",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Schatten",
+      "Gestalt"
+     ],
+     "status": "",
+     "overlay": {
+      "type": "tag",
+      "text": "OPTISCHE TÄUSCHUNG"
+     },
+     "see": "Ein unheimlicher Schatten an der Wand im Flur.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Du hältst den Atem an und lauschst angestrengt in die Stille.",
+     "image": "Close-up of the woman pressing her hand to her mouth, breathing shallowly, intense fear",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Atem",
+      "Stille"
+     ],
+     "status": "",
+     "overlay": null,
+     "see": "Die Figur erstarrt im Bett und lauscht angespannt.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Dein Herz hämmert so laut, dass du es in den Ohren hörst.",
+     "image": "The woman sitting upright, clutching her chest with both hands, sweat on her forehead",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "boom",
+     "highlight": [
+      "Herz",
+      "Ohren"
+     ],
+     "status": "",
+     "overlay": {
+      "type": "pulse",
+      "value": "140",
+      "label": "SCHLÄGE / MIN"
+     },
+     "see": "Eine Grafik zeigt ein pulsierendes Herz und einen rasenden Puls.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "panic",
+     "graphic": {
+      "type": "pulse",
+      "value": "160",
+      "label": "PULS HERZSCHLAG"
+     },
+     "weather": "dark",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Und dann hörst du ein langsames, schleifendes Geräusch auf dem Boden.",
+     "image": "Dark hallway floor with a faint shadow stretching across the wooden planks",
+     "who": [],
+     "place": "bedroom",
+     "camera": "pan_right",
+     "sfx": "tick",
+     "highlight": [
+      "schleifendes Geräusch"
+     ],
+     "status": "",
+     "overlay": null,
+     "see": "Blick auf den dunklen Dielenboden im Schlafzimmer, wo etwas langschleift.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Jetzt ist klar, dass sich das Monster nähert.",
+     "image": "The woman pulling the blanket up to her chin, trembling violently in terror",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Monster"
+     ],
+     "status": "",
+     "overlay": {
+      "type": "stamp",
+      "text": "GEFAHR",
+      "color": "red"
+     },
+     "see": "Ein schemenhaftes Monster taucht im Türrahmen auf.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "left",
+       "speaks": false
+      },
+      {
+       "id": "monster",
+       "action": "walk",
+       "emotion": "angry",
+       "emote": "",
+       "pos": "offright",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Du denkst an all die Horrorfilme, die du je gesehen hast.",
+     "image": "Flashback-style dark silhouette creeping past the open doorframe",
+     "who": [],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Horrorfilme"
+     ],
+     "status": "",
+     "overlay": null,
+     "see": "Ein Fernseher im abgedunkelten Zimmer zeigt eine unheimliche Gestalt.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "tv"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Jeder Muskel im Körper spannt sich bis zum Zerreißen an.",
+     "image": "Close-up of the woman's tense hands gripping the bedsheets tightly",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Muskel"
+     ],
+     "status": "",
+     "overlay": null,
+     "see": "Schautafel über Muskelanspannung im Körper bei Angst.",
+     "time": "night",
+     "props": [
+      "goosebumps"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "weather": "dark",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Du willst schreien, aber kein Laut kommt über deine Lippen.",
+     "image": "The woman opening her mouth in a silent scream, eyes wide with panic",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "schreien"
+     ],
+     "status": "",
+     "overlay": null,
+     "see": "Nahaufnahme der Figur, die vor Angst den Mund öffnet, aber stumm bleibt.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Plötzlich macht es klick und ein greller Strahl trifft dein Gesicht.",
+     "image": "Bright beam of a flashlight hitting the woman's face from the doorway",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Strahl",
+      "Gesicht"
+     ],
+     "status": "",
+     "overlay": null,
+     "see": "Ein greller Lichtstrahl einer Taschenlampe trifft die Figur im Gesicht.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "flashlight"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "blink",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Du kneifst die Augen zu und wartest auf das unvermeidliche Ende.",
+     "image": "The woman squeezing her eyes shut tight, bracing herself for impact",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Ende"
+     ],
+     "status": "",
+     "overlay": null,
+     "see": "Die Figur zieht die Bettdecke über den Kopf und verzieht das Gesicht.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Doch dann hörst du ein leises, bekanntes Miauen am Bett.",
+     "image": "A cute cat sitting on the floor next to the bed, looking up innocently with glowing eyes",
+     "who": [],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "ding",
+     "highlight": [
+      "Miauen",
+      "Bett"
+     ],
+     "status": "",
+     "overlay": null,
+     "see": "Eine süße Hauskatze sitzt neben dem Bett und schaut hoch.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "heart",
+       "pos": "center",
+       "speaks": true,
+       "say": "Miau!"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "weather": "dark",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Es war nur die Hauskatze, die mal wieder einen Stuhl verschoben hat.",
+     "image": "The woman opening one eye, looking down at the cat in absolute disbelief and relief",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Hauskatze"
+     ],
+     "status": "",
+     "overlay": {
+      "type": "tag",
+      "text": "ENTWARNUNG"
+     },
+     "see": "Die Katze reibt sich an einem Stuhl, der leicht verschoben auf den Dielen steht.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "katze",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "weather": "dark",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Der Puls sinkt schlagartig wieder in den Normalbereich.",
+     "image": "The woman collapsing backward onto her pillow, exhaling a massive sigh of relief",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Puls"
+     ],
+     "status": "",
+     "overlay": {
+      "type": "bar",
+      "label": "PULS",
+      "value": 60
+     },
+     "see": "Der Puls beruhigt sich und fällt auf der Anzeige wieder ab.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "graphic": {
+      "type": "pulse",
+      "value": "70",
+      "label": "NORMALBEREICH"
+     },
+     "weather": "dark",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Du atmest tief durch und versuchst wieder einzuschlafen.",
+     "image": "The cat jumping onto the bed and curling up near the woman's feet",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "einzuschlafen"
+     ],
+     "status": "",
+     "overlay": null,
+     "see": "Die Figur atmet erleichtert aus und legt sich wieder hin.",
+     "time": "night",
+     "weather": "dark",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Bis genau fünf Minuten später ein neuer Laut im Flur entsteht.",
+     "image": "The woman's eyes snapping wide open again in the dark room",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "fünf Minuten",
+      "neuer Laut"
+     ],
+     "status": "",
+     "overlay": {
+      "type": "tag",
+      "text": "3:20 UHR"
+     },
+     "see": "Ein dunkler Flur mit geöffneter Tür, im Hintergrund knarrt es erneut.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "left",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    },
+    {
+     "text": "Du liegst nachts im Bett und plötzlich knackt es leise im Flur.",
+     "image": "The woman staring directly into the dark doorway again with a paranoid expression",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Bett",
+      "knackt"
+     ],
+     "status": "",
+     "overlay": null,
+     "see": "Die Hauptfigur liegt mit weit aufgerissenen Augen im Bett und horcht in den Flur.",
+     "time": "night",
+     "weather": "dark",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "pupils",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Nachts allein zu Hause? Typische Denkfehler beim Geräusch",
+  "created": 1798824173.632757
  }
 }

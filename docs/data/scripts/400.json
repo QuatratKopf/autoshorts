@@ -1,0 +1,490 @@
+{
+ "title": "Das geheimnisvolle Voynich-Manuskript",
+ "scenes": [
+  {
+   "text": "Das geheimnisvolle Voynich-Manuskript treibt die klügsten Köpfe bis heute in den Wahnsinn.",
+   "see": "Du stehst im alten Arbeitszimmer und betrachtest ein rätselhaftes altes Buch.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "papyrus"
+    },
+    {
+     "type": "lib_manuskript"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Es trägt den Namen Voynich-Manuskript und wurde vor über fünfhundert Jahren geschrieben.",
+   "see": "Ein altes mittelalterliches Buch liegt auf einem Holztisch.",
+   "place": "oldtown",
+   "time": "night",
+   "props": [
+    {
+     "type": "lib_manuskript"
+    }
+   ],
+   "shot": "insert",
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "ÜBER 500 JAHRE"
+   }
+  },
+  {
+   "text": "Auf zweihundertvierzig Seiten siehst du seltsame Pflanzen, nackte Frauen und rätselhafte Diagramme.",
+   "see": "Du blätterst durch Seiten voller seltsamer Zeichnungen und Pflanzen.",
+   "place": "oldtown",
+   "time": "night",
+   "props": [
+    {
+     "type": "papyrus"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "counter",
+    "label": "SEITEN",
+    "value": 240,
+    "unit": ""
+   }
+  },
+  {
+   "text": "Du denkst an eine einfache Geheimschrift, doch kein einziger Buchstabe ergibt einen Sinn.",
+   "see": "Du versuchst, die fremden Buchstaben zu lesen, aber nichts ergibt einen Sinn.",
+   "place": "oldtown",
+   "time": "night",
+   "props": [
+    {
+     "type": "papyrus"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Jahrelang versuchten Top-Kryptografen, den Code zu knacken.",
+   "see": "Kryptografen sitzen im Labor und studieren mathematische Codes.",
+   "place": "lab",
+   "time": "night",
+   "props": [
+    {
+     "type": "papyrus"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Selbst die Codeknacker des Zweiten Weltkriegs bissen sich an diesen Zeilen die Zähne aus.",
+   "see": "Historische Codeknacker betrachten rätselhafte Dokumente.",
+   "place": "office",
+   "time": "night",
+   "props": [
+    {
+     "type": "papyrus"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Gibt es überhaupt eine echte Sprache hinter diesen geheimnisvollen Zeichen?",
+   "see": "Ein großes Fragezeichen leuchtet über dem mysteriösen Manuskript.",
+   "place": "oldtown",
+   "time": "night",
+   "props": [
+    {
+     "type": "lib_manuskript"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "worried",
+     "pos": "left",
+     "emote": "?"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Einige Forscher glauben, es handelt sich um eine verloren gegangene osteuropäische Sprache.",
+   "see": "Forscher diskutieren über eine mögliche verlorene Sprache.",
+   "place": "classroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "lehrbuch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offleft",
+     "to": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Andere behaupten steif und fest, das gesamte Buch sei ein genialer Fake aus dem Mittelalter.",
+   "see": "Andere Forscher vermuten einen genialen mittelalterlichen Schwindel.",
+   "place": "oldtown",
+   "time": "night",
+   "props": [
+    {
+     "type": "lib_lehrbuch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "tense",
+   "overlay": {
+    "type": "stamp",
+    "text": "FAKE",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Ein raffinierter Schwindel, um reiche Herrscher um ihr Geld zu bringen.",
+   "see": "Reiche Herrscher betrachten betrügerisch gezeichnete Schriften im Kerzenschein.",
+   "place": "throneroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "candle"
+    },
+    {
+     "type": "papyrus"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Dafür spricht, dass einige Pflanzen in den Zeichnungen in der Realität gar nicht existieren.",
+   "see": "Eine gezeichnete Fantasiepflanze ist in Großaufnahme zu sehen.",
+   "place": "oldtown",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "scared",
+     "pos": "center",
+     "speaks": true
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "card",
+    "text": "KEINE NATUR"
+   }
+  },
+  {
+   "text": "Moderne künstliche Intelligenzen wurden auf das Manuskript losgelassen.",
+   "see": "Moderne Serverrechner analysieren das alte Manuskript.",
+   "place": "serverroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "computer"
+    },
+    {
+     "type": "lib_manuskript"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense"
+  },
+  {
+   "text": "Sie fanden wiederkehrende Muster, die stark an echte menschliche Sprachen erinnern.",
+   "see": "Auf einem Monitor erscheinen wiederkehrende sprachliche Muster.",
+   "place": "serverroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "monitor"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Doch das bedeutet nicht automatisch, dass wir den Inhalt auch verstehen.",
+   "see": "Du schüttelst ratlos den Kopf vor dem leuchtenden Bildschirm.",
+   "place": "serverroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "monitor"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Es könnte sich ebenso um eine hochentwickelte, verschlüsselte Geheimschrift handeln.",
+   "see": "Geheime Symbole schweben in Form einer hochkomplexen Verschlüsselung im Raum.",
+   "place": "lab",
+   "time": "night",
+   "props": [
+    {
+     "type": "markers"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "event",
+   "mood": "tense",
+   "overlay": {
+    "type": "tag",
+    "text": "GEHEIMHALTUNG"
+   }
+  },
+  {
+   "text": "Oder um das Tagebuch eines genialen Exzentrikers, der seine Gedanken für sich behalten wollte.",
+   "see": "Ein einsamer Exzentriker schreibt geheimnisvolle Gedanken in ein Notizbuch.",
+   "place": "oldtown",
+   "time": "night",
+   "props": [
+    {
+     "type": "papyrus"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Bis heute hat niemand das Rätsel dieses einzigartigen Buches endgültig gelöst.",
+   "see": "Das Voynich-Manuskript liegt verschlossen unter einer Vitrine.",
+   "place": "royalmuseum",
+   "time": "night",
+   "props": [
+    {
+     "type": "lib_lehrbuch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "point",
+     "emotion": "worried",
+     "pos": "left",
+     "speaks": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Jede Entschlüsselung entpuppt sich am Ende als falsche Fährte.",
+   "see": "Ein Entschlüsselungsversuch scheitert und verpufft als falsche Fährte.",
+   "place": "lab",
+   "time": "night",
+   "props": [
+    {
+     "type": "papyrus"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sad",
+     "emotion": "sad",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "text": "Dieses mittelalterliche Buch treibt die klügsten Köpfe der Welt bis heute in den Wahnsinn.",
+   "see": "Du greifst dir fassungslos an den Kopf angesichts des ewigen Rätsels.",
+   "place": "oldtown",
+   "time": "night",
+   "props": [
+    {
+     "type": "papyrus"
+    },
+    {
+     "type": "lib_lehrbuch"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  }
+ ]
+}

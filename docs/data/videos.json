@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798822382.8091385,
+  "yt_thumb_at": 1798824196.8107078,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16806,5 +16806,47 @@
   "yt_thumb_tries": 3,
   "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video.",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7725811782010375457?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 400,
+  "category": "mysterien",
+  "topic": "Das ungelöste Rätsel des Voynich-Manuskripts: Das geheimnisvollste Buch der Welt, das bis heute niemand lesen kann",
+  "status": "rendered",
+  "created": 1798823311.371127,
+  "title": "Das geheimnisvolle Voynich-Manuskript",
+  "description": "Kannst du dieses Buch lesen?\nEin mittelalterliches Manuskript voller geheimnisvoller Zeichnungen und einer unbekannten Schrift treibt Forscher seit Jahrhunderten in den Wahnsinn.\nHandelt es sich um einen cleveren Betrug oder um eine echte, vergessene Sprache?",
+  "hashtags": [
+   "#shorts",
+   "#fyp",
+   "#mysterium",
+   "#geschichte",
+   "#rätsel",
+   "#voynich",
+   "#viral"
+  ],
+  "tags": [
+   "Voynich-Manuskript",
+   "mysterium",
+   "ungelöstes rätsel",
+   "geschichte",
+   "geheime schrift",
+   "mittelalter"
+  ],
+  "thumb_text": "NIEMAND KANN ES LESEN",
+  "missing": [
+   "code"
+  ],
+  "cover_ms": 88138,
+  "yt_duration": 63.6,
+  "duration": 88.0,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "error": "Nicht hochgeladen: Der Engine fehlt noch code. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
  }
 ]
