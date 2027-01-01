@@ -16848,5 +16848,55 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch code. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 401,
+  "category": "grusel",
+  "topic": "Typische Denkfehler, wenn man nachts allein zu Hause ein komisches Geräusch hört",
+  "status": "published",
+  "created": 1798834189.8834512,
+  "title": "Nachts allein zu Hause? Typische Denkfehler beim Geräusch",
+  "description": "Erlebe nachts das perfekte Kopfkino.\nTypische Denkfehler bei seltsamen Geräuschen.\nFinde heraus, was dich wirklich erschreckt.",
+  "hashtags": [
+   "#shorts",
+   "#grusel",
+   "#creepy",
+   "#paranormal",
+   "#FYP",
+   "#viral",
+   "#deutsch",
+   "#angst"
+  ],
+  "tags": [
+   "geräusche nachts",
+   "allein zu hause",
+   "gruselgeschichte",
+   "denkfehler",
+   "kopfkino",
+   "Einbruchangst",
+   "schatten",
+   "knacken",
+   "psychologie",
+   "angst im dunkeln"
+  ],
+  "thumb_text": "WAS WAR DAS?",
+  "missing": null,
+  "cover_ms": 70049,
+  "yt_duration": 51.1,
+  "duration": 69.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b3809b0d9fe9fbb6e6545fa",
+  "yt_status": "Zernio: published",
+  "yt_id": "eDZuhLGcEY4",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b3809b0d9fe9fbb6e6545fa",
+  "error": null
  }
 ]

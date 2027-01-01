@@ -1,0 +1,473 @@
+{
+ "title": "Nachts allein zu Hause? Typische Denkfehler beim Geräusch",
+ "scenes": [
+  {
+   "text": "Nachts allein zu Hause ein Geräusch? Totaler Fehlalarm.",
+   "see": "Eine Frau sitzt nachts erschrocken im Bett im dunklen Schlafzimmer.",
+   "place": "bedroom",
+   "time": "night",
+   "weather": "dark",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Und der letzte Denkfehler bringt dich fast um den Verstand.",
+   "see": "Die Hauptfigur hält sich verzweifelt die Hände an den Kopf im Bett.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "tremble",
+     "emotion": "scared",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Das Gehirn malt sofort die grausamsten Szenarien an die Wand.",
+   "see": "Das menschliche Gehirn als Figur schlägt panisch Alarm im dunklen Raum.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "sleep",
+     "emotion": "",
+     "emote": "",
+     "pos": "left",
+     "to": "left",
+     "speaks": false
+    },
+    {
+     "id": "gehirn",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 830,
+     "to": 830
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Jeder Schatten wird plötzlich zu einer schleichenden Gestalt.",
+   "see": "Ein unheimlicher Schatten an der Wand im Flur.",
+   "place": "hallway",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "right"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Du hältst den Atem an und lauschst angestrengt in die Stille.",
+   "see": "Die Figur erstarrt im Bett und lauscht angespannt.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close"
+  },
+  {
+   "text": "Dein Herz hämmert so laut, dass du es in den Ohren hörst.",
+   "see": "Eine Grafik zeigt ein pulsierendes Herz und einen rasenden Puls.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "lib_herz"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "pos": "center",
+     "emotion": "scared",
+     "emote": ""
+    }
+   ],
+   "shot": "insert",
+   "mood": "tense"
+  },
+  {
+   "text": "Und dann hörst du ein langsames, schleifendes Geräusch auf dem Boden.",
+   "see": "Blick auf den dunklen Dielenboden im Schlafzimmer, wo etwas langschleift.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Jetzt ist klar, dass sich das Monster nähert.",
+   "see": "Ein schemenhaftes Monster taucht im Türrahmen auf.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": false,
+     "action": "cower",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    },
+    {
+     "id": "monster",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "offright",
+     "to": "right"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Du denkst an all die Horrorfilme, die du je gesehen hast.",
+   "see": "Ein Fernseher im abgedunkelten Zimmer zeigt eine unheimliche Gestalt.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "scared",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Jeder Muskel im Körper spannt sich bis zum Zerreißen an.",
+   "see": "Schautafel über Muskelanspannung im Körper bei Angst.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "emotion": "worried",
+     "pos": "center",
+     "speaks": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du willst schreien, aber kein Laut kommt über deine Lippen.",
+   "see": "Nahaufnahme der Figur, die vor Angst den Mund öffnet, aber stumm bleibt.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "panic"
+  },
+  {
+   "text": "Plötzlich macht es klick und ein greller Strahl trifft dein Gesicht.",
+   "see": "Ein greller Lichtstrahl einer Taschenlampe trifft die Figur im Gesicht.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "flashlight"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "blink",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Du kneifst die Augen zu und wartest auf das unvermeidliche Ende.",
+   "see": "Die Figur zieht die Bettdecke über den Kopf und verzieht das Gesicht.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "cower",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Doch dann hörst du ein leises, bekanntes Miauen am Bett.",
+   "see": "Eine süße Hauskatze sitzt neben dem Bett und schaut hoch.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "scared",
+     "emote": "heart",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "Miau!",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  },
+  {
+   "text": "Es war nur die Hauskatze, die mal wieder einen Stuhl verschoben hat.",
+   "see": "Die Katze reibt sich an einem Stuhl, der leicht verschoben auf den Dielen steht.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "lib_stuhl"
+    }
+   ],
+   "actors": [
+    {
+     "id": "katze",
+     "speaks": true,
+     "action": "idle",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": 300
+    },
+    {
+     "kind": "cat",
+     "action": "idle",
+     "emotion": "scared",
+     "emote": "",
+     "say": "",
+     "hold": "",
+     "facing": "",
+     "id": "_tier",
+     "pos": 760,
+     "hero": true,
+     "speaks": false
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Der Puls sinkt schlagartig wieder in den Normalbereich.",
+   "see": "Der Puls beruhigt sich und fällt auf der Anzeige wieder ab.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "lib_herz"
+    }
+   ],
+   "actors": [
+    {
+     "id": "katze",
+     "action": "idle",
+     "pos": "center",
+     "emotion": "scared",
+     "emote": ""
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Du atmest tief durch und versuchst wieder einzuschlafen.",
+   "see": "Die Figur atmet erleichtert aus und legt sich wieder hin.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "sleep",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary"
+  },
+  {
+   "text": "Bis genau fünf Minuten später ein neuer Laut im Flur entsteht.",
+   "see": "Ein dunkler Flur mit geöffneter Tür, im Hintergrund knarrt es erneut.",
+   "place": "hallway",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "left"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 5,
+    "unit": "MINUTEN"
+   }
+  },
+  {
+   "text": "Du liegst nachts im Bett und plötzlich knackt es leise im Flur.",
+   "see": "Die Hauptfigur liegt mit weit aufgerissenen Augen im Bett und horcht in den Flur.",
+   "place": "hallway",
+   "time": "night",
+   "weather": "dark",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "pupils",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "scary"
+  }
+ ]
+}

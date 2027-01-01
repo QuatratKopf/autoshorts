@@ -1,834 +1,4 @@
 {
- "2026-12-31 21:00": {
-  "category": "tiere",
-  "topic": "Der Hornkröten-Trick: Das Tier, das bei Gefahr Blut aus seinen Augen schießt, um Raubtiere zu verscheuchen – und warum der Geschmack Hunde und Kojoten zum Brechen bringt",
-  "trend": null,
-  "script": {
-   "title": "Hornkröte schießt Blut aus Augen: Der ekelhafteste Trick der Natur",
-   "description": "Dieses Tier schießt Blut aus seinen Augen!\nErfahre wie die Hornkröte Fressfeinde mit Ekel-Blut in die Flucht schlägt.\nWürdest du dich vor Ekel übergeben?",
-   "hashtags": [
-    "#shorts",
-    "#tierfakten",
-    "#wissen",
-    "#lernenauf-tiktok",
-    "#nature",
-    "#viral",
-    "#fyp"
-   ],
-   "tags": [
-    "hornkröte",
-    "tiere",
-    "tierfakten",
-    "blut",
-    "biologie",
-    "natur",
-    "abwehr",
-    "ekel"
-   ],
-   "thumbnail": {
-    "place": "desert",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "auge"
-    ],
-    "weather": "",
-    "image": "Close-up of a horned lizard firing a stream of bright red blood directly from its eye at the camera, extreme shocked expression, comic style, high contrast, dramatic light, copy space at top",
-    "text": "BLUT AUS DEN AUGEN!"
-   },
-   "wishes": [
-    "hornkröte",
-    "gehirn"
-   ],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "orange",
-     "hat": "",
-     "hair": "short",
-     "hair_color": "braun",
-     "gender": "m",
-     "skin": "hell"
-    },
-    "kroete": {
-     "kind": "lizard",
-     "speaks": true
-    },
-    "kojote": {
-     "kind": "dog"
-    }
-   },
-   "scenes": [
-    {
-     "see": "Eine Hornkröte in der Wüste schießt Blut aus ihren Augen.",
-     "text": "Diese Echse schießt bei Gefahr echtes Blut aus ihren Augen.",
-     "image": "A wild coyote pouncing towards a small horned lizard in the desert, lizard looking alert",
-     "who": [
-      "kroete",
-      "kojote"
-     ],
-     "place": "desert",
-     "camera": "zoom_in",
-     "sfx": "whoosh",
-     "highlight": [
-      "Blut",
-      "Augen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "BLUT-SCHUSS"
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "cactus"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "auge"
-     ],
-     "actors": [
-      {
-       "id": "kroete",
-       "action": "shocked",
-       "emotion": "scared",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Kojote steht in der Wüste und erbricht sich heftig im Sand.",
-     "text": "Der Geschmack ist so widerlich, dass Kojoten sich sofort heftig übergeben müssen.",
-     "image": "Coyote looking sick and turning back to run away in fear",
-     "who": [
-      "kojote"
-     ],
-     "place": "desert",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "übergeben"
-     ],
-     "overlay": null,
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "cactus"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "sandpile"
-     ],
-     "actors": [
-      {
-       "id": "kojote",
-       "action": "shake",
-       "emotion": "scared",
-       "pos": "center"
-      }
-     ],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine kleine Hornkröte sitzt friedlich auf einem Stein in der Wüste.",
-     "text": "Die Hornkröte sieht aus wie eine friedliche kleine Echse in der Wüste.",
-     "image": "Close-up of the small horned lizard sitting calmly on the desert sand",
-     "who": [
-      "kroete"
-     ],
-     "place": "desert",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Hornkröte"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "HORNKRÖTE"
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "rocks"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "rock"
-     ],
-     "actors": [
-      {
-       "id": "kroete",
-       "action": "idle",
-       "emotion": "happy",
-       "pos": "center"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein hungriger Kojote nähert sich im Sand der Wüste.",
-     "text": "Aber wenn ein Kojote kommt, schlägt ihr Gehirn blitzschnell Alarm.",
-     "image": "Coyote creeping up from behind with sneaky body language",
-     "who": [
-      "kojote",
-      "kroete"
-     ],
-     "place": "desert",
-     "camera": "pan_left",
-     "sfx": "whoosh",
-     "highlight": [
-      "Kojote",
-      "Alarm"
-     ],
-     "overlay": null,
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "dunes"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "kojote",
-       "action": "walk",
-       "emotion": "angry",
-       "pos": "offleft",
-       "to": "center"
-      }
-     ],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "; ",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hornkröte staut den Blutfluss in ihrem Kopf an.",
-     "text": "Sie staut bewusst den Blutfluss in ihrem Kopf extrem stark an.",
-     "image": "Graphic illustration of pressure rising rapidly inside lizard head",
-     "who": [],
-     "place": "desert",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Blutfluss"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "BLUTDRUCK IM KOPF",
-      "value": 200,
-      "unit": "HOHER DRUCK"
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "rocks"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "kroete",
-       "action": "freeze",
-       "emotion": "tense",
-       "pos": "center"
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Winzige Adern direkt an den Augenlidern der Kröte platzen.",
-     "text": "Dadurch platzen winzige Adern direkt an ihren eigenen Augenlidern.",
-     "image": "Detailed graphic of tiny blood vessels bursting near the eyelid",
-     "who": [],
-     "place": "desert",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Adern"
-     ],
-     "overlay": null,
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "rocks"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "auge"
-     ],
-     "actors": [
-      {
-       "id": "kroete",
-       "action": "shocked",
-       "emotion": "tense",
-       "pos": "center"
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein gezielter Blutstrahl schießt aus den Augen der Kröte los.",
-     "text": "Ein gezielter Blutstrahl schießt los, aber wie weit kann diese flüssige Waffe fliegen?",
-     "image": "Action shot of lizard shooting a bright red jet of fluid far forward",
-     "who": [
-      "kroete"
-     ],
-     "place": "desert",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "eineinhalb Meter"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "1,5 METER REICHWEITE"
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "cactus"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Eine Messlinie zeigt die enorme Distanz des Blutstrahls in der Wüste.",
-     "text": "Umgelegt auf einen Menschen wäre das eine Distanz von über zwanzig Metern.",
-     "image": "Size comparison illustration between human distance and lizard range",
-     "who": [
-      "du"
-     ],
-     "place": "desert",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "fünf Metern"
-     ],
-     "overlay": {
-      "type": "compare",
-      "left": "ECHSE",
-      "right": "MENSCH",
-      "value": "1,5 m",
-      "sub": "25 m"
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "dunes"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Blutstrahl trifft den Kojoten mitten in das offene Maul.",
-     "text": "Der Strahl trifft das Raubtier mitten in das offene Maul.",
-     "image": "Coyote being hit directly in the face and snout by the red fluid",
-     "who": [
-      "kojote"
-     ],
-     "place": "desert",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Maul"
-     ],
-     "overlay": null,
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "cactus"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "kojote",
-       "action": "shocked",
-       "emotion": "scared",
-       "pos": "center"
-      }
-     ],
-     "shot": "event",
-     "mood": "shockary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Du schaust verwundert in die Wüste und denkst nach.",
-     "text": "Du denkst, das Blut brennt wie Säure? Falsch gedacht.",
-     "image": "Coyote pulling an exaggerated disgusted face with eyes wide open",
-     "who": [
-      "kojote"
-     ],
-     "place": "desert",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "Säure",
-      "Falsch"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "KEINE SÄURE",
-      "color": "red"
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "rocks"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Zahlreiche Ameisen krabbeln als Abwehrstoff-Quelle durch den Sand.",
-     "text": "Es enthält schrecklich bitter schmeckende Abwehrstoffe aus gefressenen Ameisen.",
-     "image": "Graphic icons of ants showing chemical bitter compounds transferred to lizard blood",
-     "who": [],
-     "place": "desert",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "bitter",
-      "Ameisen"
-     ],
-     "overlay": {
-      "type": "checklist",
-      "title": "BLUT-ZUTATEN",
-      "items": [
-       [
-        "Ameisen-Toxine",
-        true
-       ],
-       [
-        "Bitterstoffe",
-        true
-       ]
-      ]
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "dry"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "insekt"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Kojote zeigt extreme Übelkeit und verzieht das Gesicht.",
-     "text": "Der furchtbare Geschmack löst beim Kojoten sofort extreme Übelkeit aus.",
-     "image": "Coyote shaking head frantically, trying to spit out the terrible tasting fluid",
-     "who": [
-      "kojote"
-     ],
-     "place": "desert",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "Geschmack",
-      "Übelkeit"
-     ],
-     "overlay": null,
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "cactus"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "kojote",
-       "action": "tremble",
-       "emotion": "scared",
-       "pos": "center"
-      }
-     ],
-     "shot": "event",
-     "mood": "scary",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Kojote schüttelt sich und bricht im Sand der Wüste hemmungslos ein.",
-     "text": "Er muss sich schütteln und sofort heftig im Sand erbrechen.",
-     "image": "Coyote crouching down on the sand feeling utterly sick and throwing up",
-     "who": [
-      "kojote"
-     ],
-     "place": "desert",
-     "camera": "still",
-     "sfx": "boom",
-     "highlight": [
-      "erbrechen"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "EKEL-ATTACKE",
-      "color": "orange"
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "dunes"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "sandpile"
-     ],
-     "actors": [
-      {
-       "id": "kojote",
-       "action": "shake",
-       "emotion": "scared",
-       "pos": "center"
-      }
-     ],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Balken zeigt den massiven Blutverlust der Hornkröte.",
-     "text": "Die Kröte verliert dabei bis zu ein Viertel ihres gesamten Blutes.",
-     "image": "Infographic showing lizard blood reservoir dropping significantly",
-     "who": [
-      "kroete"
-     ],
-     "place": "desert",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "ein Viertel"
-     ],
-     "overlay": {
-      "type": "bar",
-      "label": "BLUTVERLUST",
-      "value": 25
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "rocks"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hornkröte sitzt im Sand und bildet neues Blut nach.",
-     "text": "Dank ihres Stoffwechsels bildet sie es nach, doch hilft das gegen jeden Feind?",
-     "image": "Lizard relaxing under bright sun, glowing with energy returning",
-     "who": [
-      "kroete"
-     ],
-     "place": "desert",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Stoffwechsel"
-     ],
-     "overlay": null,
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "cactus"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "kroete",
-       "action": "idle",
-       "emotion": "calm",
-       "pos": "center"
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Ein Raubvogel fliegt am Himmel und ignoriert die Kröte völlig.",
-     "text": "Gegen Vögel nutzt sie den Trick übrigens überhaupt nicht, weil sie ihn ignorieren.",
-     "image": "A large predatory bird flying overhead while lizard just hides flat",
-     "who": [
-      "kroete"
-     ],
-     "place": "desert",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Vögel"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NUR GEGEN HUNDE & KOJOTEN"
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "mountains",
-       "trees"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hornkröte lauert im Sand auf Hunde und Kojoten.",
-     "text": "Sie spart die blutige Munition nur für Hunde und Kojoten auf.",
-     "image": "Lizard looking directly forward with a sly comic facial expression",
-     "who": [
-      "kroete"
-     ],
-     "place": "desert",
-     "camera": "still",
-     "sfx": "pop",
-     "highlight": [
-      "Munition"
-     ],
-     "overlay": null,
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "rocks"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "kroete",
-       "action": "idle",
-       "emotion": "tense",
-       "pos": "center"
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Der Kojote rennt flüchtend davon und merkt sich den Ekelgeschmack.",
-     "text": "Der Kojote merkt sich den Geschmack fürs ganze Leben und flieht.",
-     "image": "Coyote running away far into the horizon in complete terror",
-     "who": [
-      "kojote"
-     ],
-     "place": "desert",
-     "camera": "zoom_out",
-     "sfx": "whoosh",
-     "highlight": [
-      "flieht"
-     ],
-     "overlay": null,
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "dunes"
-      ]
-     },
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "kojote",
-       "action": "run",
-       "emotion": "scared",
-       "pos": "center",
-       "to": "offright"
-      }
-     ],
-     "shot": "event",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "see": "Die Hornkröte schießt zur Verteidigung echtes Blut aus ihren Augen.",
-     "text": "Denn dieses Tier schießt echtes Blut aus seinen eigenen Augen, um nicht gefressen zu werden.",
-     "image": "Lizard standing tall and triumphant on top of a desert rock",
-     "who": [
-      "kroete"
-     ],
-     "place": "desert",
-     "camera": "still",
-     "sfx": "ding",
-     "highlight": [
-      "Blut",
-      "Augen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "PERFEKTE SCHLEIFE"
-     },
-     "backdrop": {
-      "sky": "day",
-      "ground": "sand",
-      "elements": [
-       "cactus"
-      ]
-     },
-     "time": "day",
-     "props": [
-      "auge"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "hornkröte",
-   "kröte",
-   "kojote",
-   "ameise",
-   "bluttropfen"
-  ],
-  "title": "Hornkröte schießt Blut aus Augen: Der ekelhafteste Trick der Natur",
-  "created": 1798737108.8052123
- },
  "2027-01-01 13:00": {
   "category": "whatif",
   "topic": "Was wäre, wenn Skilifte weltweit für immer ausfallen?",
@@ -2939,5 +2109,693 @@
   "needs": [],
   "title": "Nachts allein zu Hause? Typische Denkfehler beim Geräusch",
   "created": 1798824173.632757
+ },
+ "2027-01-02 13:00": {
+  "category": "fakten",
+  "topic": "Bizarre Strategien der Videospielgeschichte: Wie Speedrunner mit bizarren Glitches die Logik von Klassikern komplett sprengten",
+  "trend": null,
+  "script": {
+   "title": "Speedrun Glitches: Wie Spieler Game-Logik sprengen",
+   "description": "Speedrunner nutzen bizarrste Glitches, um Spiele in Rekordzeit zu sprengen!\nVom Rückwärts-Sprung in Super Mario 64 bis zu Pixel-Fehlern.\nWelcher Glitch hat dich in einem Videospiel bisher am meisten überrascht?",
+   "hashtags": [
+    "#shorts",
+    "#gaming",
+    "#speedrun",
+    "#mario",
+    "#videospiele",
+    "#glitch",
+    "#zocken"
+   ],
+   "tags": [
+    "speedrun",
+    "glitch",
+    "mario 64",
+    "super mario",
+    "gaming fakten",
+    "videospiele",
+    "rekord",
+    "gameplay"
+   ],
+   "thumbnail": {
+    "image": "Close-up of a gamer with wide open eyes staring at a glowing screen, endless staircases glitching into floating pixels in the background, neon style, dramatic lighting",
+    "text": "LOGIK KOMPLETT ZERSTÖRT",
+    "place": "bedroom",
+    "time": "night",
+    "actor": "held",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "gamepad"
+    ],
+    "weather": ""
+   },
+   "wishes": [
+    "treppe"
+   ],
+   "toon": true,
+   "cast": {
+    "held": {
+     "shirt": "rot",
+     "hat": "cap",
+     "hair": "",
+     "glasses": false,
+     "skin": "weiß",
+     "gender": "m"
+    }
+   },
+   "scenes": [
+    {
+     "see": "Ein Gamer sitzt gebannt vor dem Monitor im abgedunkelten Zimmer.",
+     "text": "Drei verrückte Speedrun-Glitches, die die Logik von Klassikern sprengten.",
+     "image": "Gamer sitting in gaming chair holding a controller in front of a glowing monitor",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "Speedrun Glitches"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "TOP 3 GLITCHES"
+     },
+     "actors": [
+      {
+       "id": "held",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "gamepad"
+      }
+     ],
+     "props": [
+      "gamepad",
+      "computer"
+     ],
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Nahaufnahme des Gamers, der grinsend ein Versprechen abgibt.",
+     "text": "Und Trick Nummer drei sparte Spielern unglaubliche zwanzig Stunden ein.",
+     "image": "Close-up of gamer winking and smiling confidently",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "zwanzig Stunden"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "held",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "mood": "calm",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Spielbildschirm zeigt den berühmten Rückwärts-Sprung an einer endlosen Treppe.",
+     "text": "Erstens, der legendäre Rückwärts-Weitsprung in Super Mario 64 auf dem Nintendo 64.",
+     "image": "Graphic view of a pixel retro video game showing an endless staircase",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Super Mario 64"
+     ],
+     "overlay": null,
+     "actors": [],
+     "props": [
+      "treppe",
+      "konsole"
+     ],
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "game",
+      "sub": "room"
+     },
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer drückt wahnsinnig schnell die Tasten auf dem Controller.",
+     "text": "Normalerweise begrenzt das Spiel deine Geschwindigkeit nach vorne streng, aber nicht nach hinten.",
+     "image": "Gamer rapidly mashing buttons on controller with sweat drop",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "shake",
+     "sfx": "tick",
+     "highlight": [
+      "nach hinten"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "KEIN TEMPOLIMIT",
+      "color": "green"
+     },
+     "actors": [
+      {
+       "id": "held",
+       "action": "shake",
+       "emotion": "shocked",
+       "emote": "sweat",
+       "pos": "center",
+       "speaks": true,
+       "hold": "gamepad"
+      }
+     ],
+     "props": [
+      "gamepad"
+     ],
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine animierte Speed-Anzeige schnellt in ungeahnte Höhen.",
+     "text": "Durch exaktes Timing sammelt Mario im Rückwärtssprung unendlich viel Tempo an.",
+     "image": "A speedometer gauge winding up to maximum red zone",
+     "who": [],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "whoosh",
+     "highlight": [
+      "unendlich viel Tempo"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "TEMPO",
+      "value": 999,
+      "unit": "KM/H",
+      "sub": "MAXIMALER SPEED"
+     },
+     "actors": [],
+     "props": [
+      "speedometer"
+     ],
+     "mood": "tense",
+     "shot": "insert",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer schießt auf seinem Stuhl nach hinten und verschwindet im Schatten.",
+     "text": "Er wird so schnell, dass er einfach durch verschlossene Türen hindurch teleportiert.",
+     "image": "Gamer blown backward in chair from extreme wind force",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "durch verschlossene Türen"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "held",
+       "action": "fall",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "door"
+     ],
+     "mood": "panic",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik-Einblendung zeigt die drastische Verkürzung der Spielzeit.",
+     "text": "Statt siebzig Sternen brauchen Profis damit null Sterne für den Endgegner.",
+     "image": "Comparing 70 stars needed down to 0 stars",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "null Sterne"
+     ],
+     "overlay": {
+      "type": "compare",
+      "left": "NORMAL",
+      "right": "GLITCH",
+      "value": "70 Sterne",
+      "sub": "0 Sterne"
+     },
+     "actors": [],
+     "props": [],
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "compare",
+      "left": "NORMAL",
+      "right": "GLITCH",
+      "value": "70 Sterne",
+      "sub": "0 Sterne"
+     },
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer hebt neugierig den Zeigefinger für die nächste Frage.",
+     "text": "Aber wie hebelt man die Logik in einem Spiel ohne Physikfehler aus?",
+     "image": "Gamer pointing finger up with lightbulb emote over head",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "pan_up",
+     "sfx": "none",
+     "highlight": [
+      "ohne Physikfehler"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "held",
+       "action": "think",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafischer Blick auf ein klassisches Abenteuer-Spiel auf einer Kassette.",
+     "text": "Nummer zwei, die Speicher-Überlastung im Klassiker The Legend of Zelda.",
+     "image": "Retro game console screen with top down zelda-style graphics",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "The Legend of Zelda"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "ZELDA SPEICHER-BUG"
+     },
+     "actors": [],
+     "props": [
+      "konsole"
+     ],
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "game",
+      "sub": "world"
+     },
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer hält fasziniert ein Modul in der Hand.",
+     "text": "Du denkst, man muss alle Tempel nacheinander durchspielen, um zu gewinnen.",
+     "image": "Gamer holding up a game cartridge looking at it closely",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "alle Tempel"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "held",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "gamepad"
+      }
+     ],
+     "props": [
+      "gamepad"
+     ],
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Eine Stempel-Einblendung korrigiert den Gedanken mit einer Finte.",
+     "text": "Falsch, durch gezieltes Inventar-Müll-Erzeugen schreibst du den Arbeitsspeicher des Spiels um.",
+     "image": "Red stamp effect on screen showing WRONG",
+     "who": [],
+     "place": "zimmer",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Arbeitsspeicher"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "FALSCH",
+      "color": "red"
+     },
+     "actors": [],
+     "props": [],
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer deutet verblüfft auf wirre Zahlenkolonnen auf dem Monitor.",
+     "text": "Der Speicher verwechselt Gegenstände im Beutel plötzlich mit der Koordinate des Abspanns.",
+     "image": "Gamer pointing at chaotic code lines on screen with wide eyes",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Koordinate des Abspanns"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "CODE-INJECTION",
+      "text": "Items werden zu Spiel-Code"
+     },
+     "actors": [
+      {
+       "id": "held",
+       "action": "point",
+       "emotion": "shocked",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [
+      "computer"
+     ],
+     "mood": "tense",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Ein Uhren-Zähler läuft im Eiltempo von vielen Stunden auf wenige Minuten runter.",
+     "text": "Ein Schritt durch die richtige Tür teleportiert dich direkt in den Siegbildschirm.",
+     "image": "Timer visual stopping at 3 minutes and 20 seconds",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "Siegbildschirm"
+     ],
+     "overlay": {
+      "type": "timer",
+      "value": "00:03:20",
+      "kicker": "WELTREKORD-ZEIT"
+     },
+     "actors": [],
+     "props": [],
+     "mood": "happy",
+     "shot": "graphic",
+     "graphic": {
+      "type": "timer",
+      "value": "00:03:20",
+      "kicker": "WELTREKORD-ZEIT"
+     },
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer beugt sich gespannt nach vorne zum Mikrofon.",
+     "text": "Doch was passiert, wenn Spieler ganze Welten einfach per Pixel-Sprung überspringen?",
+     "image": "Gamer leaning forward into camera with mysterious grin",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Pixel-Sprung"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "held",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "mood": "calm",
+     "shot": "close",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Grafik zeigt das berüchtigte Minus-Level aus Super Mario Bros.",
+     "text": "Drittens, das Ausbrechen aus den Grenzen der Karte in Super Mario Bros.",
+     "image": "Retro game scene showing Mario passing through solid brick wall",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "whoosh",
+     "highlight": [
+      "Super Mario Bros"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "WAND-GLITCH"
+     },
+     "actors": [],
+     "props": [],
+     "mood": "calm",
+     "shot": "graphic",
+     "graphic": {
+      "type": "game",
+      "sub": "minus"
+     },
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer macht eine Hechtsprung-Bewegung mit den Händen.",
+     "text": "Durch exaktes Hocken im Röhren-Eingang schiebt die Kollisions-Abfrage deine Figur durch die Wand.",
+     "image": "Gamer demonstrating squeeze movement with hands",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "durch die Wand"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "held",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "props": [],
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Nahaufnahme eines Kalenders, der im Zeitraffer abgehakt wird.",
+     "text": "Das spart wertvolle Zeit und führt dich sofort zum legendären Minus-Level.",
+     "image": "Calendar graphic ticking down 20 hours saved",
+     "who": [],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "zwanzig Stunden"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "MINUS-WELT",
+      "value": 20,
+      "unit": "REKORD",
+      "sub": "DIREKT"
+     },
+     "actors": [],
+     "props": [
+      "kalender"
+     ],
+     "mood": "happy",
+     "shot": "insert",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer schüttelt lachend den Kopf über den absurd einfachen Trick.",
+     "text": "Das war spielerisch natürlich absolut suboptimal, aber extrem effektiv für Weltrekorde.",
+     "image": "Gamer laughing and shaking head while holding controller relaxed",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "still",
+     "sfx": "pop",
+     "highlight": [
+      "absolut suboptimal"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "REKORD-ZEIT",
+      "color": "purple"
+     },
+     "actors": [
+      {
+       "id": "held",
+       "action": "laugh",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "gamepad"
+      }
+     ],
+     "props": [
+      "gamepad"
+     ],
+     "mood": "happy",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "see": "Der Gamer schaut wieder gebannt auf den Schirm für die perfekte Schleife.",
+     "text": "Und genau deshalb faszinieren uns diese verrückten Abkürzungen bis heute.",
+     "image": "Gamer focused back on monitor, loop transitions into scene one",
+     "who": [
+      "held"
+     ],
+     "place": "zimmer",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "verrückten Abkürzungen"
+     ],
+     "overlay": null,
+     "actors": [
+      {
+       "id": "held",
+       "action": "sit",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "gamepad"
+      }
+     ],
+     "props": [
+      "gamepad",
+      "computer"
+     ],
+     "mood": "calm",
+     "shot": "wide",
+     "who_desc": "",
+     "place_desc": "A cozy dark gamer bedroom with RGB light strips, desk with monitors, game console, gaming chair, and posters on the wall",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "schwert",
+   "röhre"
+  ],
+  "title": "Speedrun Glitches: Wie Spieler Game-Logik sprengen",
+  "created": 1798834803.4473746
  }
 }
