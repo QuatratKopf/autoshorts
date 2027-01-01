@@ -1,672 +1,4 @@
 {
- "2026-12-31 13:00": {
-  "category": "comedy",
-  "topic": "Verwechslungsgeschichten und unerwartete Haustür-Momente: Ich habe das falsche Paket geöffnet und plötzlich stand der Lieferdienst mit der gesamten Nachbarschaft Spalier",
-  "trend": null,
-  "script": {
-   "title": "Falsches Paket geöffnet und die Nachbarschaft dreht komplett durch",
-   "description": "Falsches Paket geöffnet\nund plötzlich feiert dich die\nganze Straße als Maskottchen.\nWas hättest du getan?",
-   "hashtags": [
-    "#shorts",
-    "#comedy",
-    "#paket",
-    "#eskalation",
-    "#alltag",
-    "#viral",
-    "#fyp"
-   ],
-   "tags": [
-    "paket",
-    "nachbarschaft",
-    "eskalation",
-    "verwechslung",
-    "comedy",
-    "alltag",
-    "lieferdienst",
-    "lustig"
-   ],
-   "thumbnail": {
-    "place": "hallway",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "box"
-    ],
-    "weather": "",
-    "image": "Close up of a man holding a huge mysterious box with confetti exploding, wide eyes, panicked expression, living room, bold simple composition",
-    "text": "DAS FALSCHE PAKET"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "curly",
-     "hair_color": "braun",
-     "gender": "w",
-     "skin": "mittel"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Ich habe das falsche Paket geöffnet.",
-     "image": "A woman standing in a hallway holding a cardboard box",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Paket"
-     ],
-     "overlay": null,
-     "see": "Ich stehe im Flur und betrachte ein falsches Paket.",
-     "time": "day",
-     "props": [
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Plötzlich stand die gesamte Nachbarschaft spalier.",
-     "image": "A large cardboard box sitting on the floor with a question mark above",
-     "who": [],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "pop",
-     "highlight": [
-      "zu groß"
-     ],
-     "overlay": null,
-     "see": "Draußen steht plötzlich die gesamte Nachbarschaft spalier.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "left",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Neugier besiegt eben jeden gesunden Menschenverstand.",
-     "image": "Woman looking eagerly at the taped box with sparkly eyes",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Neugier"
-     ],
-     "overlay": null,
-     "see": "Ich denke nach und greife nach dem Paket.",
-     "time": "day",
-     "props": [
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Also habe ich mit einem Küchenmesser die dicke Klebebandsschicht aufgeschnitten.",
-     "image": "Woman cutting tape on a box with a knife",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Klebeband"
-     ],
-     "overlay": null,
-     "see": "Ich schneide mit einem Messer die dicke Klebebandsschicht auf.",
-     "time": "day",
-     "props": [
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "hold": "knife"
-      }
-     ],
-     "shot": "close",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Darin war kein Buch, sondern ein Eichhörnchen Kostüm, doch wem gehört das?",
-     "image": "A giant fluffy squirrel mascot costume spilling out of an open cardboard box",
-     "who": [],
-     "place": "hallway",
-     "camera": "shocked",
-     "sfx": "boom",
-     "highlight": [
-      "Eichhörnchen"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "NUR PELZ"
-     },
-     "see": "Darin liegt ein Eichhörnchen Kostüm im offenen Karton.",
-     "time": "day",
-     "props": [
-      "box"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Natürlich musste ich diesen flauschigen Pelzanzug sofort anprobieren.",
-     "image": "Woman wearing a giant fluffy squirrel head, looking confused in a mirror",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Pelzanzug"
-     ],
-     "overlay": null,
-     "see": "Ich ziehe den flauschigen Pelzanzug an.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "dance",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Genau in diesem Moment klingelte es stürmisch an meiner Haustür.",
-     "image": "Doorbell ringing effect with bright light shining from outside",
-     "who": [],
-     "place": "hallway",
-     "camera": "shake",
-     "sfx": "ding",
-     "highlight": [
-      "klingelte"
-     ],
-     "overlay": null,
-     "see": "Es klingelt stürmisch an meiner Haustür.",
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "scared",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ich riss die Tür auf, immer noch gefangen in den riesigen Plüschpfoten.",
-     "image": "Woman opening the front door wearing massive squirrel paws",
-     "who": [
-      "du"
-     ],
-     "place": "hallway",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Plüschpfoten"
-     ],
-     "overlay": null,
-     "see": "Ich risse die Haustür auf mit riesigen Plüschpfoten.",
-     "time": "day",
-     "props": [
-      "door"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Draußen stand der Lieferdienst und dahinter die komplette Nachbarschaft im Kreis.",
-     "image": "Crowd of neighbors standing in a semicircle outside the apartment door",
-     "who": [],
-     "place": "street",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Nachbarschaft"
-     ],
-     "overlay": null,
-     "see": "Draußen steht der Lieferdienst und die komplette Nachbarschaft im Kreis.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Alle hielten Wunderkerzen und Luftschlangen in den Händen.",
-     "image": "Neighbors holding burning sparklers and colorful streamers",
-     "who": [],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Wunderkerzen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "ÜBERRASCHUNG"
-     },
-     "see": "Alle halten Wunderkerzen und Luftschlangen in den Händen.",
-     "time": "day",
-     "props": [
-      "candle"
-     ],
-     "actors": [],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Postbote rief lauthals: Du bist unser neues Stadtmaskottchen!",
-     "image": "Delivery driver pointing excitedly at the person in the costume",
-     "who": [],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Maskottchen"
-     ],
-     "overlay": null,
-     "see": "Der Postbote ruft lauthals zu mir rüber.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true,
-       "say": "ICH?!"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Konfetti regnete vom Himmel, obwohl es absolut keinen Grund gab.",
-     "image": "Confetti falling through the air over cheering people",
-     "who": [],
-     "place": "street",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Konfetti"
-     ],
-     "overlay": null,
-     "see": "Konfetti regnet vom Himmel herab.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Der Nachbar von gegenüber schwenkte eine riesige selbstgemachte Flagge mit meinem Gesicht.",
-     "image": "An elderly neighbor waving a huge flag featuring a funny face",
-     "who": [],
-     "place": "street",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Flagge"
-     ],
-     "overlay": null,
-     "see": "Der Nachbar schwenkt eine riesige Flagge mit meinem Gesicht.",
-     "time": "day",
-     "props": [
-      "sign"
-     ],
-     "actors": [
-      {
-       "id": "nachbar",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "right",
-       "speaks": false,
-       "hold": "sign"
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Niemand hörte auf meine verzweifelten Erklärungen wegen der dummen Verwechslung.",
-     "image": "Woman shaking her paws in panic while people keep cheering",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Verwechslung"
-     ],
-     "overlay": null,
-     "see": "Ich mache verzweifelte Erklärungsversuche.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true,
-       "say": "FALSCH!"
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "crowd": "watch",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Stattdessen hoben mich vier kräftige Männer sofort auf ihre Schultern.",
-     "image": "Four neighbors lifting the giant squirrel costume into the air",
-     "who": [],
-     "place": "street",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Schultern"
-     ],
-     "overlay": null,
-     "see": "Vier kräftige Männer heben mich sofort auf ihre Schultern.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "jump",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wir zogen in einem kilometerlangen Festzug durch den gesamten Stadtteil.",
-     "image": "A massive parade moving down a German suburban street",
-     "who": [],
-     "place": "street",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Festzug"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "DREI KILOMETER"
-     },
-     "see": "Wir ziehen in einem Festzug durch den Stadtteil.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach drei Stunden und einer Rede vom Bürgermeister trug ich immer noch den Pelz.",
-     "image": "Woman in squirrel suit standing next to a smiling mayor at a podium",
-     "who": [
-      "du"
-     ],
-     "place": "street",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Bürgermeister"
-     ],
-     "overlay": null,
-     "see": "Ich stehe auf einer Bühne und trage immer noch den Pelz.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "idle",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jetzt bin ich offiziell das Gesicht von unserem lokalen Energieversorger.",
-     "image": "A large billboard showing a cartoon squirrel holding a lightbulb",
-     "who": [],
-     "place": "street",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Energieversorger"
-     ],
-     "overlay": null,
-     "see": "Ich prangt groß auf einem Werbeplakat als Maskottchen.",
-     "time": "day",
-     "props": [
-      "sign"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "wave",
-       "emotion": "happy",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "crowd": "cheer",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Das echte Eichhörnchen wartet immer noch im Flur auf sein Paket.",
-     "image": "A real tiny squirrel sitting quietly inside a hallway next to a cardboard box",
-     "who": [],
-     "place": "hallway",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Eichhörnchen"
-     ],
-     "overlay": null,
-     "see": "Ein echtes Eichhörnchen wartet im Flur auf sein Paket.",
-     "time": "day",
-     "props": [
-      "box"
-     ],
-     "actors": [
-      {
-       "id": "eichhoernchen",
-       "action": "idle",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": false
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "A bright apartment hallway with a closed front door and a small wooden shelf",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "kostüm",
-   "konfetti",
-   "flagge"
-  ],
-  "title": "Falsches Paket geöffnet und die Nachbarschaft dreht komplett durch",
-  "created": 1798662213.5273566
- },
  "2026-12-31 18:00": {
   "category": "vergleich",
   "topic": "Elektriker gegen Solar-Installateur: Wer verdient wirklich mehr?",
@@ -2945,5 +2277,703 @@
   ],
   "title": "Was wäre, wenn alle Skilifte für immer ausfallen?",
   "created": 1798748061.0562403
+ },
+ "2027-01-01 18:00": {
+  "category": "mysterien",
+  "topic": "Das ungelöste Rätsel des Voynich-Manuskripts: Das geheimnisvollste Buch der Welt, das bis heute niemand lesen kann",
+  "trend": null,
+  "script": {
+   "title": "Das geheimnisvolle Voynich-Manuskript",
+   "description": "Kannst du dieses Buch lesen?\nEin mittelalterliches Manuskript voller geheimnisvoller Zeichnungen und einer unbekannten Schrift treibt Forscher seit Jahrhunderten in den Wahnsinn.\nHandelt es sich um einen cleveren Betrug oder um eine echte, vergessene Sprache?",
+   "hashtags": [
+    "#shorts",
+    "#fyp",
+    "#mysterium",
+    "#geschichte",
+    "#rätsel",
+    "#voynich",
+    "#viral"
+   ],
+   "tags": [
+    "Voynich-Manuskript",
+    "mysterium",
+    "ungelöstes rätsel",
+    "geschichte",
+    "geheime schrift",
+    "mittelalter"
+   ],
+   "thumbnail": {
+    "place": "oldtown",
+    "time": "day",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "papyrus"
+    ],
+    "weather": "",
+    "image": "An ancient mysterious book opened on a wooden table, glowing strange symbols, close-up, dramatic lighting",
+    "text": "NIEMAND KANN ES LESEN"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "blau",
+     "hat": "",
+     "hair": "short",
+     "hair_color": "braun",
+     "gender": "m",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Das geheimnisvolle Voynich-Manuskript treibt die klügsten Köpfe bis heute in den Wahnsinn.",
+     "image": "A person looking at an old book in a library with a confused expression",
+     "who": [
+      "du"
+     ],
+     "place": "library",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "mittelalterliche Buch",
+      "Wahnsinn"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "DAS VOYNICH-MANUSKRIPT"
+     },
+     "see": "Du stehst im alten Arbeitszimmer und betrachtest ein rätselhaftes altes Buch.",
+     "time": "day",
+     "props": [
+      "papyrus"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es trägt den Namen Voynich-Manuskript und wurde vor über fünfhundert Jahren geschrieben.",
+     "image": "An old manuscript page with strange handwriting and botanical drawings",
+     "who": [],
+     "place": "oldtown",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Voynich-Manuskript",
+      "fünfhundert Jahren"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "ÜBER 500 JAHRE"
+     },
+     "see": "Ein altes mittelalterliches Buch liegt auf einem Holztisch.",
+     "time": "day",
+     "props": [
+      "papyrus"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Auf zweihundertvierzig Seiten siehst du seltsame Pflanzen, nackte Frauen und rätselhafte Diagramme.",
+     "image": "A close-up of strange botanical illustrations in a historic book",
+     "who": [],
+     "place": "oldtown",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "zweihundertvierzig Seiten",
+      "Pflanzen"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "SEITEN",
+      "value": 240,
+      "unit": ""
+     },
+     "see": "Du blätterst durch Seiten voller seltsamer Zeichnungen und Pflanzen.",
+     "time": "day",
+     "props": [
+      "papyrus"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst an eine einfache Geheimschrift, doch kein einziger Buchstabe ergibt einen Sinn.",
+     "image": "A person staring closely at incomprehensible handwritten text with a magnifying glass",
+     "who": [
+      "du"
+     ],
+     "place": "oldtown",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "absolut Verrückte",
+      "kein einziger Buchstabe"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "UNBEKANNTE SCHRIFT"
+     },
+     "see": "Du versuchst, die fremden Buchstaben zu lesen, aber nichts ergibt einen Sinn.",
+     "time": "day",
+     "props": [
+      "papyrus"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jahrelang versuchten Top-Kryptografen, den Code zu knacken.",
+     "image": "A person surrounded by papers and calculating formulas at a desk",
+     "who": [],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Top-Kryptografen",
+      "Code zu knacken"
+     ],
+     "overlay": null,
+     "see": "Kryptografen sitzen im Labor und studieren mathematische Codes.",
+     "time": "day",
+     "props": [
+      "papyrus"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Selbst die Codeknacker des Zweiten Weltkriegs bissen sich an diesen Zeilen die Zähne aus.",
+     "image": "An old military style desk with a large red stamp over papers",
+     "who": [],
+     "place": "office",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Zweiten Weltkriegs",
+      "Zähne aus"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "GEHEIM",
+      "color": "red"
+     },
+     "see": "Historische Codeknacker betrachten rätselhafte Dokumente.",
+     "time": "day",
+     "props": [
+      "papyrus"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Gibt es überhaupt eine echte Sprache hinter diesen geheimnisvollen Zeichen?",
+     "image": "A person scratching their head in front of open books",
+     "who": [
+      "du"
+     ],
+     "place": "oldtown",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "echte Sprache",
+      "geheimnisvollen Zeichen"
+     ],
+     "overlay": null,
+     "see": "Ein großes Fragezeichen leuchtet über dem mysteriösen Manuskript.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Einige Forscher glauben, es handelt sich um eine verloren gegangene osteuropäische Sprache.",
+     "image": "A map of Europe highlighted with an old glowing marker",
+     "who": [],
+     "place": "classroom",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "osteuropäische Sprache"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "THEORIE EINS"
+     },
+     "see": "Forscher diskutieren über eine mögliche verlorene Sprache.",
+     "time": "day",
+     "props": [
+      "lehrbuch"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Andere behaupten steif und fest, das gesamte Buch sei ein genialer Fake aus dem Mittelalter.",
+     "image": "A person holding a quill pen and smiling mischievously",
+     "who": [],
+     "place": "oldtown",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "genialer Fake",
+      "Mittelalter"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "BETRUG",
+      "color": "orange"
+     },
+     "see": "Andere Forscher vermuten einen genialen mittelalterlichen Schwindel.",
+     "time": "day",
+     "props": [
+      "papyrus"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "talk",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Ein raffinierter Schwindel, um reiche Herrscher um ihr Geld zu bringen.",
+     "image": "A bag of gold coins sitting on top of an old document",
+     "who": [],
+     "place": "throneroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "raffinierter Schwindel",
+      "Geld"
+     ],
+     "overlay": null,
+     "see": "Reiche Herrscher betrachten betrügerisch gezeichnete Schriften im Kerzenschein.",
+     "time": "day",
+     "props": [
+      "candle",
+      "papyrus"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dafür spricht, dass einige Pflanzen in den Zeichnungen in der Realität gar nicht existieren.",
+     "image": "A strange imaginary flower glowing with unusual colors",
+     "who": [],
+     "place": "oldtown",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Pflanzen",
+      "Realität gar nicht existieren"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "KEINE NATUR"
+     },
+     "see": "Eine gezeichnete Fantasiepflanze ist in Großaufnahme zu sehen.",
+     "time": "day",
+     "props": [
+      "papyrus"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Moderne künstliche Intelligenzen wurden auf das Manuskript losgelassen.",
+     "image": "A futuristic computer screen scanning old manuscript pages with glowing lines",
+     "who": [],
+     "place": "serverroom",
+     "camera": "pan_left",
+     "sfx": "tick",
+     "highlight": [
+      "künstliche Intelligenzen",
+      "losgelassen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "KI-ANALYSE"
+     },
+     "see": "Moderne Serverrechner analysieren das alte Manuskript.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie fanden wiederkehrende Muster, die stark an echte menschliche Sprachen erinnern.",
+     "image": "A chart showing rising data patterns and text structures",
+     "who": [],
+     "place": "serverroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "wiederkehrende Muster",
+      "menschliche Sprachen"
+     ],
+     "overlay": null,
+     "see": "Auf einem Monitor erscheinen wiederkehrende sprachliche Muster.",
+     "time": "day",
+     "props": [
+      "monitor"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Doch das bedeutet nicht automatisch, dass wir den Inhalt auch verstehen.",
+     "image": "A person looking at a complex digital grid with a confused face",
+     "who": [
+      "du"
+     ],
+     "place": "serverroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Inhalt auch verstehen"
+     ],
+     "overlay": null,
+     "see": "Du schüttelst ratlos den Kopf vor dem leuchtenden Bildschirm.",
+     "time": "day",
+     "props": [
+      "monitor"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es könnte sich ebenso um eine hochentwickelte, verschlüsselte Geheimschrift handeln.",
+     "image": "A lock snapping shut over an ancient manuscript page",
+     "who": [],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "hochentwickelte",
+      "Geheimschrift"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "GEHEIMHALTUNG"
+     },
+     "see": "Geheime Symbole schweben in Form einer hochkomplexen Verschlüsselung im Raum.",
+     "time": "day",
+     "props": [
+      "markers"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Oder um das Tagebuch eines genialen Exzentrikers, der seine Gedanken für sich behalten wollte.",
+     "image": "A shadowy figure writing quickly by candlelight",
+     "who": [],
+     "place": "oldtown",
+     "camera": "pan_right",
+     "sfx": "none",
+     "highlight": [
+      "Tagebuch",
+      "Gedanken"
+     ],
+     "overlay": null,
+     "see": "Ein einsamer Exzentriker schreibt geheimnisvolle Gedanken in ein Notizbuch.",
+     "time": "day",
+     "props": [
+      "papyrus"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "calm",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Bis heute hat niemand das Rätsel dieses einzigartigen Buches endgültig gelöst.",
+     "image": "An open ancient book resting on a dark wooden podium",
+     "who": [],
+     "place": "royalmuseum",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "niemand das Rätsel",
+      "endgültig gelöst"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "UNGELÖST",
+      "color": "purple"
+     },
+     "see": "Das Voynich-Manuskript liegt verschlossen unter einer Vitrine.",
+     "time": "day",
+     "props": [
+      "papyrus"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "tense",
+     "weather": "",
+     "crowd": "",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jede Entschlüsselung entpuppt sich am Ende als falsche Fährte.",
+     "image": "A glowing red cross over a decoded text document",
+     "who": [],
+     "place": "lab",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "falsche Fährte"
+     ],
+     "overlay": null,
+     "see": "Ein Entschlüsselungsversuch scheitert und verpufft als falsche Fährte.",
+     "time": "day",
+     "props": [
+      "papyrus"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sad",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "sad",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dieses mittelalterliche Buch treibt die klügsten Köpfe der Welt bis heute in den Wahnsinn.",
+     "image": "A person looking at the mysterious open book again with amazement",
+     "who": [
+      "du"
+     ],
+     "place": "oldtown",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Mittelalterliches Buch",
+      "Wahnsinn"
+     ],
+     "overlay": null,
+     "see": "Du greifst dir fassungslos an den Kopf angesichts des ewigen Rätsels.",
+     "time": "day",
+     "props": [
+      "papyrus"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "manuskript",
+   "code"
+  ],
+  "title": "Das geheimnisvolle Voynich-Manuskript",
+  "created": 1798806025.9671834
  }
 }

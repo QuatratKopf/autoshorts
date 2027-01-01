@@ -1,0 +1,411 @@
+{
+ "title": "Was wäre, wenn alle Skilifte für immer ausfallen?",
+ "scenes": [
+  {
+   "text": "Alle Skilifte weltweit fallen für immer aus.",
+   "see": "Alle Skilifte weltweit stehen still in verschneiten Bergen.",
+   "place": "worldmap",
+   "time": "day",
+   "mood": "tense"
+  },
+  {
+   "text": "Hunderte Urlauber stehen fassungslos vor den geschlossenen Stahlseilen.",
+   "see": "Urlauber stehen fassungslos vor einer geschlossenen Seilbahnstation.",
+   "place": "station",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "crowd": "worried"
+  },
+  {
+   "text": "Statt entspannter Abfahrten heißt es jetzt eisiger Fußmarsch nach oben.",
+   "see": "Eine Person geht zu Fuß im tiefen Schnee den Berg hinauf.",
+   "place": "mountain",
+   "time": "day",
+   "weather": "snow",
+   "props": [
+    {
+     "type": "lib_skilift"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shiver",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "tag",
+    "text": "DER WEG"
+   }
+  },
+  {
+   "text": "Bereits nach dreihundert Metern steigen Puls und Erschöpfung extrem an.",
+   "see": "Die Hauptfigur atmet schwer im Schnee nach wenigen Metern.",
+   "place": "mountain",
+   "time": "day",
+   "weather": "cold",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "pant",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense",
+   "overlay": {
+    "type": "counter",
+    "label": "HÖHENMETER",
+    "value": 300,
+    "unit": "METER"
+   }
+  },
+  {
+   "text": "Du denkst, Skischuhe helfen beim Aufstieg? Falsch, sie sind absolut ungeeignet dafür.",
+   "see": "Ein schwerer Skischuh liegt im Schnee.",
+   "place": "mountain",
+   "time": "day",
+   "weather": "snow",
+   "props": [
+    {
+     "type": "box"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "think",
+     "pos": "center",
+     "hold": "box",
+     "emotion": ""
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Nach nur zwei Stunden geben die Ersten auf, aber wie retten Hotels ihre Umsätze?",
+   "see": "Ein Hotelbesitzer blickt besorgt aus dem Fenster auf leere Hänge.",
+   "place": "hotel",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "look_around",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "sad",
+   "overlay": {
+    "type": "counter",
+    "label": "",
+    "value": 2,
+    "unit": "STUNDEN"
+   }
+  },
+  {
+   "text": "Hotels und Skiverleihe melden binnen weniger Tage dramatische Umsatzeinbrüche.",
+   "see": "Eine sinkende Aktienkurve zeigt dramatische Einbrüche.",
+   "place": "office",
+   "time": "day",
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chart",
+    "kicker": "UMSATZ",
+    "label": "",
+    "dark": true
+   }
+  },
+  {
+   "text": "Milliardeninvestitionen in moderne Seilbahnen sind plötzlich völlig wertlos geworden.",
+   "see": "Moderne Seilbahnen stehen ungenutzt und verlassen in der Landschaft.",
+   "place": "mountain",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_skilift"
+    }
+   ],
+   "shot": "event",
+   "mood": "sad"
+  },
+  {
+   "text": "Ganze Alpentäler, die vom Tourismus leben, steuern direkt auf die Pleite zu.",
+   "see": "Ein leerer Ferienort in den Alpen liegt im Nebel.",
+   "place": "village",
+   "time": "day",
+   "weather": "storm",
+   "props": [
+    {
+     "type": "lib_skilift"
+    }
+   ],
+   "shot": "event",
+   "mood": "sad",
+   "overlay": {
+    "type": "stamp",
+    "text": "PLEITE",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Gleichzeitig erleben alternative Sportarten wie Skitouren einen gigantischen Boom.",
+   "see": "Skitourengeher steigen motiviert im Pulverschnee auf.",
+   "place": "mountain",
+   "time": "day",
+   "weather": "snow",
+   "props": [
+    {
+     "type": "lib_tourenski"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "walk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Wer ohne Lifte auf den Gipfel will, braucht extrem viel Ausdauer.",
+   "see": "Eine erschöpfte Person stützt sich im Tiefschnee ab.",
+   "place": "mountain",
+   "time": "day",
+   "weather": "cold",
+   "props": [
+    {
+     "type": "lib_skilift"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "pant",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Moderne Skigebiete müssen ihr Konzept komplett auf den Kopf stellen.",
+   "see": "Skigebietsmanager planen neue Tourenkonzepte am Tisch.",
+   "place": "office",
+   "time": "day",
+   "props": [
+    {
+     "type": "table"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Schneeschuhe und Tourenski werden zu den meistverkauften Artikeln im Handel.",
+   "see": "Schneeschuhe hängen ordentlich im Sportgeschäft im Regal.",
+   "place": "supermarket",
+   "time": "day",
+   "props": [
+    {
+     "type": "shelf"
+    },
+    {
+     "type": "lib_tourenski"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "speaks": true
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "checklist",
+    "title": "TOP SELLER",
+    "items": [
+     [
+      "Tourenski",
+      true
+     ],
+     [
+      "Schneeschuhe",
+      true
+     ],
+     [
+      "Liftticket",
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Die traditionelle Piste verliert an Bedeutung für den Massentourismus.",
+   "see": "Eine präparierte Piste liegt völlig menschenleer und ungenutzt da.",
+   "place": "mountain",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "look_around",
+     "emotion": "",
+     "pos": "center",
+     "emote": "?"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Natur pur ersetzt den lauten Trubel an den großen Liftstationen.",
+   "see": "Unberührte Schneelandschaft glitzert in der Wintersonne.",
+   "place": "mountain",
+   "time": "day",
+   "props": [
+    {
+     "type": "lib_skilift"
+    }
+   ],
+   "shot": "event",
+   "mood": "love"
+  },
+  {
+   "text": "Skifahren wird wieder zu dem, was es vor hundert Jahren war.",
+   "see": "Historische Skier stehen im Schnee vor einer Holzhütte.",
+   "place": "village",
+   "time": "day",
+   "shot": "event",
+   "mood": "calm",
+   "crowd": "walk"
+  },
+  {
+   "text": "Ein anstrengender Aufstieg für nur wenige Minuten rasante Abfahrt.",
+   "see": "Ein Tourengeher fährt eine steile Rinne im Pulverschnee hinab.",
+   "place": "mountain",
+   "time": "day",
+   "weather": "snow",
+   "props": [
+    {
+     "type": "lib_skilift"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "run",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Genau deshalb bleiben die Berge plötzlich herrlich leer.",
+   "see": "Weite, menschenleere Berggipfel ragen in den blauen Himmel.",
+   "place": "mountain",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "think",
+     "emotion": "",
+     "pos": "center",
+     "emote": ""
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Wer den Berg bezwingen will, muss ihn sich von ganz unten erarbeiten.",
+   "see": "Ein Skitourengeher blickt vom Tal aus auf den riesigen Gipfel.",
+   "place": "mountain",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}

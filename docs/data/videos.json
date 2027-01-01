@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798804161.4606297,
+  "yt_thumb_at": 1798806044.9777827,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16752,5 +16752,58 @@
   "look": "cartoon",
   "mp4": true,
   "error": "Nicht hochgeladen: Der Engine fehlt noch kojote, bluttropfen. Nach dem Ausbau neu erstellen oder trotzdem von Hand hochladen."
+ },
+ {
+  "id": 399,
+  "category": "whatif",
+  "topic": "Was wäre, wenn Skilifte weltweit für immer ausfallen?",
+  "status": "published",
+  "created": 1798805067.3623466,
+  "trend": {
+   "title": "skilift",
+   "source": "Google Trends"
+  },
+  "title": "Was wäre, wenn alle Skilifte für immer ausfallen?",
+  "description": "Was passiert ohne Skilift im Winterurlaub?\nUrlauber müssen stundenlang zu Fuß den Berg hochklettern.\nWärst du bereit für den Weg?",
+  "hashtags": [
+   "#shorts",
+   "#skilift",
+   "#winter",
+   "#zillertal",
+   "#tirol",
+   "#whatif",
+   "#viral"
+  ],
+  "tags": [
+   "Skilift",
+   "Skifahren",
+   "Zillertal",
+   "Tirol",
+   "Winterurlaub",
+   "Wandern",
+   "Was wäre, wenn"
+  ],
+  "thumb_text": "KEIN LIFT MEHR",
+  "missing": null,
+  "cover_ms": 73669,
+  "yt_duration": 53.6,
+  "duration": 73.6,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b3798d3344347da24b5047a",
+  "yt_status": "public",
+  "yt_id": "tMRc6QovFro",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b3798d3344347da24b5047a",
+  "error": null,
+  "yt_thumb_at": 1798806045.2905438,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video."
  }
 ]
