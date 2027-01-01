@@ -1,5 +1,5 @@
 {
- "updated": 1798773493.5831108,
+ "updated": 1798775291.4524186,
  "enough": true,
  "counted": 124,
  "total": 125,
@@ -81,7 +81,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 9,
-   "avg_views": 1365,
+   "avg_views": 1366,
    "avg_likes": 36.1,
    "like_rate": 2.64,
    "avg_score": 1928
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "klassikers",
   "scheibe",
-  "eines",
-  "jede"
+  "jede",
+  "klassikers",
+  "eines"
  ],
  "top": [
   {
