@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798844165.491397,
+  "yt_thumb_at": 1798845975.8951504,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16900,6 +16900,7 @@
   "error": null,
   "yt_thumb_at": 1798838718.309131,
   "yt_thumb_tries": 3,
-  "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video."
+  "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video.",
+  "tt_url": "https://www.tiktok.com/@wissens..wert/video/7725935938798456097?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  }
 ]
