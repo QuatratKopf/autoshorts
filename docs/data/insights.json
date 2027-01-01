@@ -1,5 +1,5 @@
 {
- "updated": 1798835111.739968,
+ "updated": 1798836920.0047307,
  "enough": true,
  "counted": 125,
  "total": 127,
@@ -54,7 +54,7 @@
    "slug": "whatif",
    "name": "🤯 What If",
    "n": 24,
-   "avg_views": 1557,
+   "avg_views": 1558,
    "avg_likes": 37.0,
    "like_rate": 2.38,
    "avg_score": 2125
@@ -81,10 +81,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 13,
-   "avg_views": 1523,
-   "avg_likes": 27.2,
+   "avg_views": 1525,
+   "avg_likes": 27.1,
    "like_rate": 1.78,
-   "avg_score": 1935
+   "avg_score": 1936
   },
   {
    "slug": "tiere",
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "klassikers",
-  "eines",
   "jede",
-  "scheibe"
+  "scheibe",
+  "eines",
+  "klassikers"
  ],
  "top": [
   {
