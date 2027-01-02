@@ -1,5 +1,5 @@
 {
- "updated": 1798913836.00815,
+ "updated": 1798915629.9885898,
  "enough": true,
  "counted": 127,
  "total": 129,
@@ -63,7 +63,7 @@
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 10,
-   "avg_views": 1404,
+   "avg_views": 1405,
    "avg_likes": 36.1,
    "like_rate": 2.57,
    "avg_score": 1976
@@ -81,10 +81,10 @@
    "slug": "vergleich",
    "name": "💰 Wer verdient mehr?",
    "n": 13,
-   "avg_views": 1528,
+   "avg_views": 1529,
    "avg_likes": 27.2,
    "like_rate": 1.78,
-   "avg_score": 1940
+   "avg_score": 1941
   },
   {
    "slug": "tiere",
@@ -145,10 +145,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
   "eines",
-  "klassikers",
-  "jede"
+  "jede",
+  "scheibe",
+  "klassikers"
  ],
  "top": [
   {
