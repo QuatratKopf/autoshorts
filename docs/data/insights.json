@@ -1,5 +1,5 @@
 {
- "updated": 1798851361.9629269,
+ "updated": 1798853230.8032894,
  "enough": true,
  "counted": 125,
  "total": 127,
@@ -69,21 +69,21 @@
    "avg_score": 1953
   },
   {
+   "slug": "vergleich",
+   "name": "💰 Wer verdient mehr?",
+   "n": 13,
+   "avg_views": 1526,
+   "avg_likes": 27.2,
+   "like_rate": 1.78,
+   "avg_score": 1938
+  },
+  {
    "slug": "grusel",
    "name": "👻 Grusel",
    "n": 9,
    "avg_views": 1373,
    "avg_likes": 36.2,
    "like_rate": 2.64,
-   "avg_score": 1937
-  },
-  {
-   "slug": "vergleich",
-   "name": "💰 Wer verdient mehr?",
-   "n": 13,
-   "avg_views": 1526,
-   "avg_likes": 27.1,
-   "like_rate": 1.77,
    "avg_score": 1937
   },
   {
@@ -128,7 +128,7 @@
  "advice": [
   "Stärkste Kategorie: 🔥 Motivation (Ø 1605 Aufrufe, 4.86 % Likes).",
   "Schwächste Kategorie: 🎵 Musik-Kugel (Ø 1236 Aufrufe) – kommt seltener dran.",
-  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2190 zu 1680 Punkte).",
+  "zeitlose Themen laufen deutlich besser als Trend-Themen (Ø 2191 zu 1680 Punkte).",
   "Wörter in starken Titeln: vier, faul, hast, angst, jeder, gestresst, dinge, gänsehaut."
  ],
  "words_good": [
@@ -146,10 +146,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "scheibe",
   "eines",
   "klassikers",
-  "jede"
+  "jede",
+  "scheibe"
  ],
  "top": [
   {
