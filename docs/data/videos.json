@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798889420.995376,
+  "yt_thumb_at": 1798892074.7358866,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16902,5 +16902,55 @@
   "yt_thumb_tries": 3,
   "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video.",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7725935938798456097?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 402,
+  "category": "fakten",
+  "topic": "Bizarre Strategien der Videospielgeschichte: Wie Speedrunner mit bizarren Glitches die Logik von Klassikern komplett sprengten",
+  "status": "published",
+  "created": 1798891296.5842676,
+  "title": "Speedrun Glitches: Wie Spieler Game-Logik sprengen",
+  "description": "Speedrunner nutzen bizarrste Glitches, um Spiele in Rekordzeit zu sprengen!\nVom Rückwärts-Sprung in Super Mario 64 bis zu Pixel-Fehlern.\nWelcher Glitch hat dich in einem Videospiel bisher am meisten überrascht?",
+  "hashtags": [
+   "#shorts",
+   "#gaming",
+   "#speedrun",
+   "#mario",
+   "#videospiele",
+   "#glitch",
+   "#zocken"
+  ],
+  "tags": [
+   "speedrun",
+   "glitch",
+   "mario 64",
+   "super mario",
+   "gaming fakten",
+   "videospiele",
+   "rekord",
+   "gameplay"
+  ],
+  "thumb_text": "LOGIK KOMPLETT ZERSTÖRT",
+  "missing": null,
+  "cover_ms": 85529,
+  "yt_duration": 68.3,
+  "duration": 85.4,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "cartoon",
+  "mp4": true,
+  "zernio_id": "6b38e8fddc43e990e6d78b55",
+  "yt_status": "public",
+  "yt_id": "-u5ZzrPP52M",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b38e8fddc43e990e6d78b55",
+  "error": null,
+  "yt_thumb_at": 1798892074.9243534,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video."
  }
 ]

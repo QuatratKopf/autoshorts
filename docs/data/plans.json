@@ -1,670 +1,4 @@
 {
- "2027-01-01 13:00": {
-  "category": "whatif",
-  "topic": "Was wäre, wenn Skilifte weltweit für immer ausfallen?",
-  "trend": {
-   "title": "skilift",
-   "source": "Google Trends",
-   "news": [
-    {
-     "title": "Lift-Chaos im Zillertal: Hunderte Skifahrer müssen zu Fuß auf den Berg",
-     "url": "https://www.bild.de/news/ausland/lift-chaos-im-zillertal-hunderte-skifahrer-muessen-zu-fuss-auf-den-berg-6b362d8f5a25007e0a37282d",
-     "source": "BILD"
-    },
-    {
-     "title": "Lift defekt: Unfreiwilliger Wandertag in Tiroler Skigebiet ging viral",
-     "url": "https://www.tt.com/artikel/30950228/lift-defekt-unfreiwilliger-wandertag-in-tiroler-skigebiet-ging-viral",
-     "source": "Tiroler Tageszeitung"
-    },
-    {
-     "title": "Lift fällt aus! Tausende Skifahrer müssen zu Fuß die Piste hochgehen",
-     "url": "https://www.oe24.at/a/lift-faellt-aus-tausende-skifahrer-muessen-zu-fuss-die-piste-hochgehen-900145730",
-     "source": "oe24"
-    }
-   ],
-   "summary": ""
-  },
-  "script": {
-   "title": "Was wäre, wenn alle Skilifte für immer ausfallen?",
-   "description": "Was passiert ohne Skilift im Winterurlaub?\nUrlauber müssen stundenlang zu Fuß den Berg hochklettern.\nWärst du bereit für den Weg?",
-   "hashtags": [
-    "#shorts",
-    "#skilift",
-    "#winter",
-    "#zillertal",
-    "#tirol",
-    "#whatif",
-    "#viral"
-   ],
-   "tags": [
-    "Skilift",
-    "Skifahren",
-    "Zillertal",
-    "Tirol",
-    "Winterurlaub",
-    "Wandern",
-    "Was wäre, wenn"
-   ],
-   "thumbnail": {
-    "place": "mountain",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "rock"
-    ],
-    "weather": "snow",
-    "image": "A close-up of a shocked skier in winter gear looking up a huge snowy mountain, dramatic lighting",
-    "text": "KEIN LIFT MEHR"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "rot",
-     "hat": "beanie",
-     "hair": "curly",
-     "hair_color": "braun",
-     "gender": "w",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Alle Skilifte weltweit fallen für immer aus.",
-     "image": "A static ski lift with empty chairs hanging motionless over a snowy slope",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Skilifte"
-     ],
-     "overlay": null,
-     "see": "Alle Skilifte weltweit stehen still in verschneiten Bergen.",
-     "time": "day",
-     "weather": "snow",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "snow-covered mountain slope with ski resort buildings and chairlift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Hunderte Urlauber stehen fassungslos vor den geschlossenen Stahlseilen.",
-     "image": "Crowd of tourists standing in front of a closed ski lift station",
-     "who": [
-      "du"
-     ],
-     "place": "station",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Zillertal"
-     ],
-     "overlay": null,
-     "see": "Urlauber stehen fassungslos vor einer geschlossenen Seilbahnstation.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "crowd": "worried",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Statt entspannter Abfahrten heißt es jetzt eisiger Fußmarsch nach oben.",
-     "image": "Tourists walking up a steep snowy slope carrying heavy skis",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Fußmarsch"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DER WEG"
-     },
-     "see": "Eine Person geht zu Fuß im tiefen Schnee den Berg hinauf.",
-     "time": "day",
-     "weather": "snow",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "tired",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "snow-covered mountain slope with ski resort buildings and chairlift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bereits nach dreihundert Metern steigen Puls und Erschöpfung extrem an.",
-     "image": "Skier panting heavily, leaning on ski poles in the snow",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "dreihundert Metern"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "HÖHENMETER",
-      "value": 300,
-      "unit": "METER"
-     },
-     "see": "Die Hauptfigur atmet schwer im Schnee nach wenigen Metern.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "pant",
-       "emotion": "tired",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "close",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "snow-covered mountain slope with ski resort buildings and chairlift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst, Skischuhe helfen beim Aufstieg? Falsch, sie sind absolut ungeeignet dafür.",
-     "image": "Close-up of stiff ski boots sinking deeply into white snow",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "camera": "close",
-     "sfx": "none",
-     "highlight": [
-      "Skischuhe"
-     ],
-     "overlay": null,
-     "see": "Ein schwerer Skischuh liegt im Schnee.",
-     "time": "day",
-     "weather": "snow",
-     "props": [
-      "box"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "snow-covered mountain slope with ski resort buildings and chairlift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Nach nur zwei Stunden geben die Ersten auf, aber wie retten Hotels ihre Umsätze?",
-     "image": "Disappointed skiers turning back down the mountain path",
-     "who": [
-      "du"
-     ],
-     "place": "hotel",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "zwei Stunden"
-     ],
-     "overlay": {
-      "type": "days",
-      "text": "STUNDE 2",
-      "value": 2,
-      "sub": "10"
-     },
-     "see": "Ein Hotelbesitzer blickt besorgt aus dem Fenster auf leere Hänge.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Hotels und Skiverleihe melden binnen weniger Tage dramatische Umsatzeinbrüche.",
-     "image": "Empty hotel lobby with a bored receptionist behind the counter",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Umsatzeinbrüche"
-     ],
-     "overlay": {
-      "type": "chart",
-      "kicker": "UMSATZ",
-      "value": "80%",
-      "label": "MINUS"
-     },
-     "see": "Eine sinkende Aktienkurve zeigt dramatische Einbrüche.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "panic",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Milliardeninvestitionen in moderne Seilbahnen sind plötzlich völlig wertlos geworden.",
-     "image": "Large modern cable car station covered in quiet snow",
-     "who": [],
-     "place": "mountain",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Milliardeninvestitionen"
-     ],
-     "overlay": null,
-     "see": "Moderne Seilbahnen stehen ungenutzt und verlassen in der Landschaft.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "snow-covered mountain slope with ski resort buildings and chairlift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ganze Alpentäler, die vom Tourismus leben, steuern direkt auf die Pleite zu.",
-     "image": "Quiet alpine village with closed shops and restaurants",
-     "who": [],
-     "place": "village",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Pleite"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "PLEITE",
-      "color": "red"
-     },
-     "see": "Ein leerer Ferienort in den Alpen liegt im Nebel.",
-     "time": "day",
-     "weather": "storm",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Gleichzeitig erleben alternative Sportarten wie Skitouren einen gigantischen Boom.",
-     "image": "Group of ski tourers walking uphill with special climbing skins",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Skitouren"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "NEUER TREND"
-     },
-     "see": "Skitourengeher steigen motiviert im Pulverschnee auf.",
-     "time": "day",
-     "weather": "snow",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "walk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "snow-covered mountain slope with ski resort buildings and chairlift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wer ohne Lifte auf den Gipfel will, braucht extrem viel Ausdauer.",
-     "image": "Skier looking up at a very high snowy peak in the distance",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "Ausdauer"
-     ],
-     "overlay": null,
-     "see": "Eine erschöpfte Person stützt sich im Tiefschnee ab.",
-     "time": "day",
-     "weather": "cold",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "pant",
-       "emotion": "tired",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "snow-covered mountain slope with ski resort buildings and chairlift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Moderne Skigebiete müssen ihr Konzept komplett auf den Kopf stellen.",
-     "image": "Ski resort manager looking at blueprints and empty slopes",
-     "who": [],
-     "place": "office",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Konzept"
-     ],
-     "overlay": null,
-     "see": "Skigebietsmanager planen neue Tourenkonzepte am Tisch.",
-     "time": "day",
-     "props": [
-      "table"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Schneeschuhe und Tourenski werden zu den meistverkauften Artikeln im Handel.",
-     "image": "Shop display filled with touring skis and snowshoes",
-     "who": [],
-     "place": "supermarket",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "Tourenski"
-     ],
-     "overlay": {
-      "type": "checklist",
-      "title": "TOP SELLER",
-      "items": [
-       [
-        "Tourenski",
-        true
-       ],
-       [
-        "Schneeschuhe",
-        true
-       ],
-       [
-        "Liftticket",
-        false
-       ]
-      ]
-     },
-     "see": "Schneeschuhe hängen ordentlich im Sportgeschäft im Regal.",
-     "time": "day",
-     "props": [
-      "shelf"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Die traditionelle Piste verliert an Bedeutung für den Massentourismus.",
-     "image": "Overgrown ski slope with small bushes peeking through the snow",
-     "who": [],
-     "place": "mountain",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Massentourismus"
-     ],
-     "overlay": null,
-     "see": "Eine präparierte Piste liegt völlig menschenleer und ungenutzt da.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "snow-covered mountain slope with ski resort buildings and chairlift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Natur pur ersetzt den lauten Trubel an den großen Liftstationen.",
-     "image": "Peaceful snowy forest with a lone skier gliding through",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Natur pur"
-     ],
-     "overlay": null,
-     "see": "Unberührte Schneelandschaft glitzert in der Wintersonne.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "love",
-     "who_desc": "",
-     "place_desc": "snow-covered mountain slope with ski resort buildings and chairlift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Skifahren wird wieder zu dem, was es vor hundert Jahren war.",
-     "image": "Vintage black and white style depiction of early skiers climbing a hill",
-     "who": [],
-     "place": "village",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "hundert Jahren"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "RÜCKBLICK"
-     },
-     "see": "Historische Skier stehen im Schnee vor einer Holzhütte.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein anstrengender Aufstieg für nur wenige Minuten rasante Abfahrt.",
-     "image": "Skier speeding down a pristine powdery snow slope",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "camera": "shake",
-     "sfx": "whoosh",
-     "highlight": [
-      "Abfahrt"
-     ],
-     "overlay": null,
-     "see": "Ein Tourengeher fährt eine steile Rinne im Pulverschnee hinab.",
-     "time": "day",
-     "weather": "snow",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "run",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "happy",
-     "who_desc": "",
-     "place_desc": "snow-covered mountain slope with ski resort buildings and chairlift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Genau deshalb bleiben die Berge plötzlich herrlich leer.",
-     "image": "Vast empty mountain range covered in deep white snow under blue sky",
-     "who": [],
-     "place": "mountain",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "herrlich leer"
-     ],
-     "overlay": null,
-     "see": "Weite, menschenleere Berggipfel ragen in den blauen Himmel.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "event",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "snow-covered mountain slope with ski resort buildings and chairlift",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Wer den Berg bezwingen will, muss ihn sich von ganz unten erarbeiten.",
-     "image": "Skier starting the long hike up the mountain slope from the valley",
-     "who": [
-      "du"
-     ],
-     "place": "mountain",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "ganz unten"
-     ],
-     "overlay": null,
-     "see": "Ein Skitourengeher blickt vom Tal aus auf den riesigen Gipfel.",
-     "time": "day",
-     "props": [],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "snow-covered mountain slope with ski resort buildings and chairlift",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "skilift",
-   "tourenski"
-  ],
-  "title": "Was wäre, wenn alle Skilifte für immer ausfallen?",
-  "created": 1798748061.0562403
- },
  "2027-01-01 18:00": {
   "category": "mysterien",
   "topic": "Das ungelöste Rätsel des Voynich-Manuskripts: Das geheimnisvollste Buch der Welt, das bis heute niemand lesen kann",
@@ -2797,5 +2131,757 @@
   ],
   "title": "Speedrun Glitches: Wie Spieler Game-Logik sprengen",
   "created": 1798834803.4473746
+ },
+ "2027-01-02 18:00": {
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Spiegel in der Wohnung mit schwarzer Folie zu bekleben – bis am letzten Tag aus dem Spiegel im Flur jemand heraustritt, der genauso aussieht wie du, aber deine Handynummer benutzt.",
+  "trend": null,
+  "script": {
+   "title": "Unbekannte Nachricht schickt Countdown und Spiegel-Befehl",
+   "description": "Dein Handy vibriert nachts mit einer seltsamen Warnung\nDu musst alle Spiegel bekleben, bis etwas heraussteigt\nWürdest du die Nachricht einfach ignorieren?",
+   "hashtags": [
+    "#shorts",
+    "#mystl",
+    "#countdown",
+    "#spiegel",
+    "#creepypasta",
+    "#foryou",
+    "#viral"
+   ],
+   "tags": [
+    "unbekannte nummer",
+    "countdown",
+    "spiegel",
+    "mystery",
+    "grusel",
+    "handy",
+    "nachricht",
+    "thriller",
+    "zukunft"
+   ],
+   "thumbnail": {
+    "place": "hallway",
+    "time": "night",
+    "actor": "du",
+    "action": "shocked",
+    "emotion": "shocked",
+    "props": [
+     "glass"
+    ],
+    "weather": "",
+    "image": "Close-up of a dark bedroom with a glowing smartphone showing a countdown, terrified young person staring at a mirror covered in black foil, high contrast, dramatic lighting, empty space in upper third",
+    "text": "ÖFFNE NIEMALS DEN SPIEGEL"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hat": "",
+     "hair": "short",
+     "hair_color": "schwarz",
+     "gender": "m",
+     "skin": "hell"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Eine fremde Nummer schickt dir einen tödlichen Countdown.",
+     "image": "Close-up of a smartphone on a nightstand vibrating in the dark bedroom",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "ding",
+     "highlight": [
+      "Drei Uhr zwölf",
+      "Unbekannte Nummer"
+     ],
+     "hud": "3:12 UHR",
+     "status": "",
+     "overlay": null,
+     "see": "Eine fremde Nummer schickt eine tödliche Nachricht auf das Handy im dunklen Zimmer.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and a large wall mirror, gloomy atmosphere"
+    },
+    {
+     "text": "In sieben Tagen beginnt es. Vertrau niemandem. Öffne nicht die Tür.",
+     "image": "A dark smartphone screen displaying an ominous text message in a pitch black room",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "sieben Tagen",
+      "Öffne nicht"
+     ],
+     "hud": "3:12 UHR",
+     "status": "TAGE: 7",
+     "overlay": {
+      "type": "message",
+      "kicker": "UNBEKANNT",
+      "lines": [
+       "In sieben Tagen",
+       "beginnt es.",
+       "Vertrau niemandem.",
+       "!Öffne niemals die Tür."
+      ]
+     },
+     "see": "Ein Countdown läuft auf dem Display ab und zeigt die Warnung im dunklen Raum.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "message",
+      "kicker": "UNBEKANNT",
+      "lines": [
+       "In sieben Tagen",
+       "beginnt es.",
+       "Vertrau niemandem.",
+       "!Öffne nicht die Tür."
+      ]
+     },
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and a large wall mirror, gloomy atmosphere"
+    },
+    {
+     "text": "Du hältst es für einen dummen Scherz und löschst die Nachricht sofort wieder.",
+     "image": "A young man sitting up in bed, looking annoyed at his glowing phone screen",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "Scherz",
+      "löschst"
+     ],
+     "hud": "3:12 UHR",
+     "status": "TAGE: 7",
+     "overlay": null,
+     "see": "Du hältst das Handy in der Hand und löschst die Nachricht sofort wieder.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and a large wall mirror, gloomy atmosphere"
+    },
+    {
+     "text": "Doch dann kommt der Beweis. Der Absender kennt jedes Detail aus deinem Leben.",
+     "image": "A text message bubble appearing on a glowing phone screen in the dark",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Beweis",
+      "jedes Detail"
+     ],
+     "hud": "3:12 UHR",
+     "status": "TAGE: 7",
+     "overlay": null,
+     "see": "Das Handy vibriert erneut mit einer neuen Nachricht voller Details aus deinem Leben.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
+     "image": "Open fridge glowing in a dark kitchen, showing half a pizza box and an umbrella inside",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "halbe Pizza",
+      "kaputter Regenschirm"
+     ],
+     "hud": "3:12 UHR",
+     "status": "TAGE: 7",
+     "overlay": {
+      "type": "checklist",
+      "title": "GEPRÜFT",
+      "items": [
+       [
+        "Halbe Pizza",
+        true
+       ],
+       [
+        "Kaputter Regenschirm",
+        true
+       ]
+      ]
+     },
+     "see": "Eine Liste zeigt die Beweise: eine halbe Pizza und ein kaputter Regenschirm.",
+     "time": "day",
+     "props": [
+      "pizza",
+      "umbrella"
+     ],
+     "actors": [],
+     "shot": "insert",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Du gehst zum Kühlschrank, öffnest die Tür und traust deinen Augen kaum.",
+     "image": "Man staring in disbelief at the open fridge contents in the dark kitchen",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Kühlschrank",
+      "traust deinen Augen"
+     ],
+     "hud": "3:12 UHR",
+     "status": "TAGE: 7",
+     "overlay": null,
+     "see": "Du gehst zum Kühlschrank, öffnest die Tür und schaust fassungslos hinein.",
+     "time": "day",
+     "props": [
+      "fridge",
+      "pizza",
+      "umbrella"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Alles stimmt exakt. Es ist kein dummer Scherz von deinen Freunden.",
+     "image": "Man holding his head in panic in the dark kitchen, staring at the phone",
+     "who": [
+      "du"
+     ],
+     "place": "kitchen",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "Alles stimmt",
+      "kein Scherz"
+     ],
+     "hud": "3:12 UHR",
+     "status": "TAGE: 7",
+     "overlay": null,
+     "see": "Du stehst nachdenklich in der Küche und realisierst, dass es kein Scherz ist.",
+     "time": "day",
+     "props": [
+      "fridge"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Am nächsten Tag flattert eine neue Anweisung auf dein Handy.",
+     "image": "Phone screen showing a new notification alert in the bright living room",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_right",
+     "sfx": "ding",
+     "highlight": [
+      "neue Anweisung",
+      "Handy"
+     ],
+     "hud": "TAG 2",
+     "status": "TAGE: 6",
+     "overlay": {
+      "type": "chapter",
+      "value": "6",
+      "text": "TAGE ÜBRIG"
+     },
+     "see": "Eine neue Kapitelkarte erscheint auf dem Bildschirm mit dem nächsten Befehl.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "chapter",
+      "value": "6",
+      "text": "NEUE ANWEISUNG"
+     },
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Klebe alle Spiegel in deiner Wohnung sofort mit schwarzer Folie ab.",
+     "image": "Man unrolling a dark black plastic film in front of a large living room mirror",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Spiegel",
+      "schwarzer Folie"
+     ],
+     "hud": "TAG 2",
+     "status": "TAGE: 6",
+     "overlay": {
+      "type": "note",
+      "title": "BEFEHL #1",
+      "text": "Alle Spiegel abkleben"
+     },
+     "see": "Ein Warnhinweis auf dem Handy fordert dich auf, alle Spiegel abzukleben.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "message",
+      "kicker": "BEFEHL",
+      "lines": [
+       "Klebe alle Spiegel",
+       "in deiner Wohnung",
+       "sofort mit schwarzer",
+       "Folie ab."
+      ]
+     },
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Du zögerst kurz, greifst dann aber zur Rolle und tust genau das.",
+     "image": "Man taping black foil carefully over the glass surface of a wall mirror",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "zögerst",
+      "tust genau das"
+     ],
+     "hud": "TAG 2",
+     "status": "TAGE: 6",
+     "overlay": null,
+     "see": "Du nimmst eine Rolle schwarze Folie und beklebst den Spiegel im Flur.",
+     "time": "day",
+     "props": [
+      "alufolie"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "narrow apartment hallway with doors and a big standing mirror"
+    },
+    {
+     "text": "Jeden Tag sinkt der Zähler weiter. Welche Horror-Befehle folgen als Nächstes auf deinem Handy?",
+     "image": "Digital countdown clock on the phone dropping rapidly in the dark room",
+     "who": [],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "tick",
+     "highlight": [
+      "sinkt der Zähler",
+      "neue Befehle"
+     ],
+     "hud": "TAG 5",
+     "status": "TAGE: 3",
+     "overlay": {
+      "type": "timer",
+      "value": "72:00:00",
+      "kicker": "RESTZEIT"
+     },
+     "see": "Ein digitaler Timer auf dem Display zählt die verbleibenden Stunden unerbittlich herunter.",
+     "time": "night",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "timer",
+      "value": "48:00:00",
+      "kicker": "RESTZEIT"
+     },
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Verstecke dein Geld, kauf Vorräte und sprich mit niemandem darüber.",
+     "image": "Cardboard boxes and canned food piled up in the corner of a small hallway",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "Vorräte",
+      "niemandem darüber"
+     ],
+     "hud": "TAG 5",
+     "status": "TAGE: 3",
+     "overlay": {
+      "type": "calendar",
+      "kicker": "FRIST",
+      "value": "3",
+      "label": "TAGE"
+     },
+     "see": "Eine Kalendergrafik zeigt die verbleibenden Tage und den wachsenden Druck.",
+     "time": "day",
+     "props": [],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "tense",
+     "graphic": {
+      "type": "calendar",
+      "kicker": "NOCH",
+      "value": "2",
+      "label": "TAGE"
+     },
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Im Fernsehen läuft plötzlich eine seltsame Eilmeldung über Stromausfälle.",
+     "image": "Old television screen flickering with news graphics and static noise in a dark room",
+     "who": [],
+     "place": "livingroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Eilmeldung",
+      "Stromausfälle"
+     ],
+     "hud": "TAG 6",
+     "status": "TAGE: 1",
+     "overlay": {
+      "type": "news",
+      "kicker": "EILMELDUNG",
+      "text": "SELTSAME PHÄNOMENE",
+      "sub": "In ganz Deutschland"
+     },
+     "see": "Im Fernsehen läuft eine seltsame Eilmeldung über mysteriöse Stromausfälle.",
+     "time": "night",
+     "props": [
+      "tv"
+     ],
+     "actors": [],
+     "shot": "graphic",
+     "mood": "scary",
+     "graphic": {
+      "type": "news",
+      "kicker": "EILMELDUNG",
+      "text": "SCHwere AUSFÄLLE",
+      "sub": "Ursache unklar"
+     },
+     "who_desc": "",
+     "place_desc": ""
+    },
+    {
+     "text": "Dein Nachbar klopft an die Tür und fragt besorgt nach dir.",
+     "image": "Worried neighbor standing in the hallway looking through a slightly opened apartment door",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Nachbar",
+      "klopft"
+     ],
+     "hud": "TAG 6",
+     "status": "TAGE: 1",
+     "overlay": null,
+     "see": "Dein Nachbar klopft laut an die Wohnungstür und fragt besorgt nach dir.",
+     "time": "night",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "scary",
+     "who_desc": "",
+     "place_desc": "narrow apartment hallway with doors and a big standing mirror"
+    },
+    {
+     "text": "Du erinnerst dich an die Warnung und schlägst die Tür hart zu.",
+     "image": "Man slamming the heavy apartment door shut in a rush of panic",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "Warnung",
+      "Tür hart zu"
+     ],
+     "hud": "TAG 6",
+     "status": "TAGE: 1",
+     "overlay": null,
+     "see": "Du erinnerst dich an die Warnung und schlägst die Wohnungstür hart zu.",
+     "time": "night",
+     "props": [
+      "door"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "narrow apartment hallway with doors and a big standing mirror"
+    },
+    {
+     "text": "Der letzte Tag bricht an. Die schwarze Folie am Flurspiegel wölbt sich.",
+     "image": "Dark plastic foil on the hallway mirror stretching outwards as if pushed from behind",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_in",
+     "sfx": "tick",
+     "highlight": [
+      "letzte Tag",
+      "wölbt sich"
+     ],
+     "hud": "TAG 7",
+     "status": "TAGE: 0",
+     "overlay": {
+      "type": "chapter",
+      "value": "0",
+      "text": "LETZTER TAG"
+     },
+     "see": "Der letzte Tag bricht an. Die schwarze Folie am Flurspiegel wölbt sich nach vorn.",
+     "time": "day",
+     "props": [
+      "alufolie"
+     ],
+     "actors": [],
+     "shot": "event",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "narrow apartment hallway with doors and a big standing mirror"
+    },
+    {
+     "text": "Ein leises Klopfen kommt von der Rückseite des Glases.",
+     "image": "Close-up of a handprint pressing against the black foil from inside the mirror",
+     "who": [],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Klopfen",
+      "Rückseite"
+     ],
+     "hud": "TAG 7",
+     "status": "TAGE: 0",
+     "overlay": null,
+     "see": "Ein leises, unheimliches Klopfen kommt direkt von der Rückseite des Glases.",
+     "time": "day",
+     "props": [
+      "alufolie"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "freeze",
+       "emotion": "scared",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "narrow apartment hallway with doors and a big standing mirror"
+    },
+    {
+     "text": "Plötzlich reißt die Folie auf und jemand tritt langsam heraus.",
+     "image": "Black plastic foil tearing apart as a shadowy figure steps out into the hallway",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "zoom_out",
+     "sfx": "boom",
+     "highlight": [
+      "reißt die Folie",
+      "tritt heraus"
+     ],
+     "hud": "TAG 7",
+     "status": "TAGE: 0",
+     "overlay": null,
+     "see": "Plötzlich reißt die schwarze Folie auf und eine Gestalt tritt langsam heraus.",
+     "time": "day",
+     "props": [
+      "alufolie"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "narrow apartment hallway with doors and a big standing mirror"
+    },
+    {
+     "text": "Es sieht genauso aus wie du und greift nach deinem Handy.",
+     "image": "Two identical figures facing each other in the dim hallway, one holding a glowing phone",
+     "who": [
+      "du"
+     ],
+     "place": "hallway",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "genauso aus",
+      "deinem Handy"
+     ],
+     "hud": "TAG 7",
+     "status": "TAGE: 0",
+     "overlay": {
+      "type": "phone",
+      "mode": "lock",
+      "value": "03:12",
+      "kicker": "UNBEKANNT",
+      "text": "Du hast die Tür geöffnet."
+     },
+     "see": "Die Gestalt sieht genau aus wie du und greift sofort nach deinem Handy.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "shocked",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "panic",
+     "who_desc": "",
+     "place_desc": "narrow apartment hallway with doors and a big standing mirror"
+    }
+   ],
+   "hud": "3:12 UHR",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [],
+  "title": "Unbekannte Nachricht schickt Countdown und Spiegel-Befehl",
+  "created": 1798892059.953825
  }
 }

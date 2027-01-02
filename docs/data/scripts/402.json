@@ -1,0 +1,448 @@
+{
+ "title": "Speedrun Glitches: Wie Spieler Game-Logik sprengen",
+ "scenes": [
+  {
+   "text": "Drei verrückte Speedrun-Glitches, die die Logik von Klassikern sprengten.",
+   "see": "Ein Gamer sitzt gebannt vor dem Monitor im abgedunkelten Zimmer.",
+   "place": "zimmer",
+   "props": [
+    {
+     "type": "gamepad"
+    },
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "held",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "!",
+     "kind": "",
+     "hold": "gamepad",
+     "facing": "left",
+     "say": "",
+     "pos": 800
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "card",
+    "text": "TOP 3 GLITCHES"
+   }
+  },
+  {
+   "text": "Und Trick Nummer drei sparte Spielern unglaubliche zwanzig Stunden ein.",
+   "see": "Eine Nahaufnahme des Gamers, der grinsend ein Versprechen abgibt.",
+   "place": "zimmer",
+   "actors": [
+    {
+     "id": "held",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "number",
+    "value": "20",
+    "label": "STUNDEN",
+    "dark": false
+   }
+  },
+  {
+   "text": "Erstens, der legendäre Rückwärts-Weitsprung in Super Mario 64 auf dem Nintendo 64.",
+   "see": "Ein Spielbildschirm zeigt den berühmten Rückwärts-Sprung an einer endlosen Treppe.",
+   "place": "zimmer",
+   "props": [
+    {
+     "type": "konsole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "held",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "game",
+    "sub": "room",
+    "dark": false
+   }
+  },
+  {
+   "text": "Normalerweise begrenzt das Spiel deine Geschwindigkeit nach vorne streng, aber nicht nach hinten.",
+   "see": "Der Gamer drückt wahnsinnig schnell die Tasten auf dem Controller.",
+   "place": "zimmer",
+   "props": [
+    {
+     "type": "gamepad"
+    }
+   ],
+   "actors": [
+    {
+     "id": "held",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "shocked",
+     "emote": "sweat",
+     "kind": "",
+     "hold": "gamepad",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Durch exaktes Timing sammelt Mario im Rückwärtssprung unendlich viel Tempo an.",
+   "see": "Eine animierte Speed-Anzeige schnellt in ungeahnte Höhen.",
+   "place": "zimmer",
+   "actors": [
+    {
+     "id": "held",
+     "action": "talk",
+     "emotion": "worried",
+     "pos": "center",
+     "speaks": true
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Er wird so schnell, dass er einfach durch verschlossene Türen hindurch teleportiert.",
+   "see": "Der Gamer schießt auf seinem Stuhl nach hinten und verschwindet im Schatten.",
+   "place": "zimmer",
+   "props": [
+    {
+     "type": "door_locked",
+     "x": 906
+    }
+   ],
+   "actors": [
+    {
+     "id": "held",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": 330
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Statt siebzig Sternen brauchen Profis damit null Sterne für den Endgegner.",
+   "see": "Grafik-Einblendung zeigt die drastische Verkürzung der Spielzeit.",
+   "place": "zimmer",
+   "actors": [
+    {
+     "id": "held",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "compare",
+    "value": "70 Sterne",
+    "sub": "0 Sterne",
+    "left": "NORMAL",
+    "right": "GLITCH",
+    "dark": false
+   }
+  },
+  {
+   "text": "Aber wie hebelt man die Logik in einem Spiel ohne Physikfehler aus?",
+   "see": "Der Gamer hebt neugierig den Zeigefinger für die nächste Frage.",
+   "place": "zimmer",
+   "actors": [
+    {
+     "id": "held",
+     "speaks": true,
+     "action": "think",
+     "emotion": "happy",
+     "emote": "idea",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Nummer zwei, die Speicher-Überlastung im Klassiker The Legend of Zelda.",
+   "see": "Grafischer Blick auf ein klassisches Abenteuer-Spiel auf einer Kassette.",
+   "place": "zimmer",
+   "props": [
+    {
+     "type": "konsole"
+    }
+   ],
+   "actors": [
+    {
+     "id": "held",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "game",
+    "sub": "world",
+    "dark": false
+   }
+  },
+  {
+   "text": "Du denkst, man muss alle Tempel nacheinander durchspielen, um zu gewinnen.",
+   "see": "Der Gamer hält fasziniert ein Modul in der Hand.",
+   "place": "zimmer",
+   "actors": [
+    {
+     "id": "held",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "gamepad",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Falsch, durch gezieltes Inventar-Müll-Erzeugen schreibst du den Arbeitsspeicher des Spiels um.",
+   "see": "Eine Stempel-Einblendung korrigiert den Gedanken mit einer Finte.",
+   "place": "landfill",
+   "props": [
+    {
+     "type": "trash"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "stamp",
+    "text": "FALSCH",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Der Speicher verwechselt Gegenstände im Beutel plötzlich mit der Koordinate des Abspanns.",
+   "see": "Der Gamer deutet verblüfft auf wirre Zahlenkolonnen auf dem Monitor.",
+   "place": "zimmer",
+   "props": [
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "held",
+     "speaks": true,
+     "action": "point",
+     "emotion": "shocked",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Ein Schritt durch die richtige Tür teleportiert dich direkt in den Siegbildschirm.",
+   "see": "Ein Uhren-Zähler läuft im Eiltempo von vielen Stunden auf wenige Minuten runter.",
+   "place": "zimmer",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "held",
+     "action": "look_around",
+     "pos": "center",
+     "emotion": "happy",
+     "emote": ""
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Doch was passiert, wenn Spieler ganze Welten einfach per Pixel-Sprung überspringen?",
+   "see": "Der Gamer beugt sich gespannt nach vorne zum Mikrofon.",
+   "place": "zimmer",
+   "actors": [
+    {
+     "id": "held",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "calm"
+  },
+  {
+   "text": "Drittens, das Ausbrechen aus den Grenzen der Karte in Super Mario Bros.",
+   "see": "Grafik zeigt das berüchtigte Minus-Level aus Super Mario Bros.",
+   "place": "zimmer",
+   "actors": [
+    {
+     "id": "held",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": ""
+    }
+   ],
+   "shot": "graphic",
+   "mood": "calm",
+   "graphic": {
+    "type": "game",
+    "sub": "minus",
+    "dark": false
+   }
+  },
+  {
+   "text": "Durch exaktes Hocken im Röhren-Eingang schiebt die Kollisions-Abfrage deine Figur durch die Wand.",
+   "see": "Der Gamer macht eine Hechtsprung-Bewegung mit den Händen.",
+   "place": "zimmer",
+   "props": [
+    {
+     "type": "lib_roehre"
+    }
+   ],
+   "actors": [
+    {
+     "id": "held",
+     "speaks": true,
+     "action": "talk",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "insert",
+   "mood": "calm"
+  },
+  {
+   "text": "Das spart wertvolle Zeit und führt dich sofort zum legendären Minus-Level.",
+   "see": "Nahaufnahme eines Kalenders, der im Zeitraffer abgehakt wird.",
+   "place": "zimmer",
+   "actors": [
+    {
+     "id": "held",
+     "action": "talk",
+     "emotion": "happy",
+     "pos": "center",
+     "speaks": true
+    }
+   ],
+   "mood": "happy"
+  },
+  {
+   "text": "Das war spielerisch natürlich absolut suboptimal, aber extrem effektiv für Weltrekorde.",
+   "see": "Der Gamer schüttelt lachend den Kopf über den absurd einfachen Trick.",
+   "place": "zimmer",
+   "props": [
+    {
+     "type": "gamepad"
+    }
+   ],
+   "actors": [
+    {
+     "id": "held",
+     "speaks": true,
+     "action": "laugh",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "gamepad",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "happy",
+   "overlay": {
+    "type": "stamp",
+    "text": "REKORD-ZEIT",
+    "color": "purple"
+   }
+  },
+  {
+   "text": "Und genau deshalb faszinieren uns diese verrückten Abkürzungen bis heute.",
+   "see": "Der Gamer schaut wieder gebannt auf den Schirm für die perfekte Schleife.",
+   "place": "zimmer",
+   "props": [
+    {
+     "type": "gamepad"
+    },
+    {
+     "type": "computer"
+    }
+   ],
+   "actors": [
+    {
+     "id": "held",
+     "speaks": true,
+     "action": "sit",
+     "emotion": "happy",
+     "emote": "",
+     "kind": "",
+     "hold": "gamepad",
+     "facing": "left",
+     "say": "",
+     "pos": 800
+    }
+   ],
+   "mood": "calm"
+  }
+ ]
+}
