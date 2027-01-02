@@ -15918,7 +15918,7 @@
   "tt_status": "Zernio: published",
   "tt_publish_id": "zernio:6b2fb01ae0f75f8ba31d3699",
   "error": null,
-  "yt_thumb_at": 1798908440.8511539,
+  "yt_thumb_at": 1798910165.180899,
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7723585607259196705?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
  },
  {
@@ -16953,5 +16953,56 @@
   "yt_thumb_tries": 3,
   "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video.",
   "tt_url": "https://www.tiktok.com/@wissens..wert/video/7726181374163504417?utm_campaign=tt4d_open_api&utm_source=7608030276714774544"
+ },
+ {
+  "id": 403,
+  "category": "nachricht",
+  "topic": "Eine unbekannte Nummer schickt dir einen Countdown und befiehlt dir, alle Spiegel in der Wohnung mit schwarzer Folie zu bekleben – bis am letzten Tag aus dem Spiegel im Flur jemand heraustritt, der genauso aussieht wie du, aber deine Handynummer benutzt.",
+  "status": "published",
+  "created": 1798909351.5322394,
+  "title": "Unbekannte Nachricht schickt Countdown und Spiegel-Befehl",
+  "description": "Dein Handy vibriert nachts mit einer seltsamen Warnung\nDu musst alle Spiegel bekleben, bis etwas heraussteigt\nWürdest du die Nachricht einfach ignorieren?",
+  "hashtags": [
+   "#shorts",
+   "#mystl",
+   "#countdown",
+   "#spiegel",
+   "#creepypasta",
+   "#foryou",
+   "#viral"
+  ],
+  "tags": [
+   "unbekannte nummer",
+   "countdown",
+   "spiegel",
+   "mystery",
+   "grusel",
+   "handy",
+   "nachricht",
+   "thriller",
+   "zukunft"
+  ],
+  "thumb_text": "ÖFFNE NIEMALS DEN SPIEGEL",
+  "missing": null,
+  "cover_ms": 79997,
+  "yt_duration": 55.1,
+  "duration": 79.9,
+  "providers": {
+   "text": "gemini",
+   "voice": "gemini",
+   "images": "toon"
+  },
+  "thumb": true,
+  "look": "noir",
+  "mp4": true,
+  "zernio_id": "6b393004442041e6c0e6b1e2",
+  "yt_status": "public",
+  "yt_id": "4twOs4quxtE",
+  "tt_status": "Zernio: published",
+  "tt_publish_id": "zernio:6b393004442041e6c0e6b1e2",
+  "error": null,
+  "yt_thumb_at": 1798910165.5153136,
+  "yt_thumb_tries": 1,
+  "yt_thumb": "Zernio HTTP 400: Custom thumbnail not set: YouTube only lets verified channels use custom thumbnails. Verify the channel at youtube.com/verify, then set the thumbnail again. Nothing else was changed on the video."
  }
 ]

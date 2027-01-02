@@ -1,0 +1,542 @@
+{
+ "title": "Unbekannte Nachricht schickt Countdown und Spiegel-Befehl",
+ "scenes": [
+  {
+   "text": "Eine fremde Nummer schickt dir einen tödlichen Countdown.",
+   "see": "Eine fremde Nummer schickt eine tödliche Nachricht auf das Handy im dunklen Zimmer.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "fridge"
+    },
+    {
+     "type": "pizza"
+    },
+    {
+     "type": "umbrella"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "scary",
+   "overlay": {
+    "type": "stamp",
+    "text": "TÖDLICH",
+    "color": "red"
+   }
+  },
+  {
+   "text": "In sieben Tagen beginnt es. Vertrau niemandem. Öffne nicht die Tür.",
+   "see": "Ein Countdown läuft auf dem Display ab und zeigt die Warnung im dunklen Raum.",
+   "place": "bedroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "message",
+    "kicker": "UNBEKANNT",
+    "dark": false,
+    "lines": [
+     "In sieben Tagen",
+     "beginnt es.",
+     "Vertrau niemandem.",
+     "!Öffne nicht die Tür."
+    ]
+   },
+   "status": "TAGE: 7"
+  },
+  {
+   "text": "Du hältst es für einen dummen Scherz und löschst die Nachricht sofort wieder.",
+   "see": "Du hältst das Handy in der Hand und löschst die Nachricht sofort wieder.",
+   "place": "bedroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shake",
+     "emotion": "",
+     "emote": "",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "calm"
+  },
+  {
+   "text": "Doch dann kommt der Beweis. Der Absender kennt jedes Detail aus deinem Leben.",
+   "see": "Das Handy vibriert erneut mit einer neuen Nachricht voller Details aus deinem Leben.",
+   "place": "livingroom",
+   "time": "night",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "In deinem Kühlschrank liegen eine halbe Pizza und ein kaputter Regenschirm.",
+   "see": "Eine Liste zeigt die Beweise: eine halbe Pizza und ein kaputter Regenschirm.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "fridge_open_schirm",
+     "pos": "right"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "talk",
+     "speaks": true,
+     "pos": 330,
+     "to": "",
+     "facing": "right"
+    }
+   ],
+   "mood": "calm",
+   "overlay": {
+    "type": "checklist",
+    "title": "GEPRÜFT",
+    "items": [
+     [
+      "Halbe Pizza",
+      true
+     ],
+     [
+      "Kaputter Regenschirm",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Du gehst zum Kühlschrank, öffnest die Tür und traust deinen Augen kaum.",
+   "see": "Du gehst zum Kühlschrank, öffnest die Tür und schaust fassungslos hinein.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "fridge_open_schirm",
+     "pos": "right"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "right",
+     "say": "",
+     "pos": "left",
+     "to": ""
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Alles stimmt exakt. Es ist kein dummer Scherz von deinen Freunden.",
+   "see": "Du stehst nachdenklich in der Küche und realisierst, dass es kein Scherz ist.",
+   "place": "kitchen",
+   "time": "day",
+   "props": [
+    {
+     "type": "fridge"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "think",
+     "emotion": "worried",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "text": "Am nächsten Tag flattert eine neue Anweisung auf dein Handy.",
+   "see": "Eine neue Kapitelkarte erscheint auf dem Bildschirm mit dem nächsten Befehl.",
+   "place": "livingroom",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "worried"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "6",
+    "text": "NEUE ANWEISUNG",
+    "dark": false
+   },
+   "hud": "TAG 2"
+  },
+  {
+   "text": "Klebe alle Spiegel in deiner Wohnung sofort mit schwarzer Folie ab.",
+   "see": "Ein Warnhinweis auf dem Handy fordert dich auf, alle Spiegel abzukleben.",
+   "place": "livingroom",
+   "time": "day",
+   "props": [
+    {
+     "type": "mirror",
+     "pos": "right"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "pos": "left",
+     "to": "",
+     "emotion": "worried",
+     "facing": "right"
+    }
+   ],
+   "mood": "tense",
+   "overlay": {
+    "type": "note",
+    "title": "BEFEHL #1",
+    "text": "Alle Spiegel abkleben"
+   },
+   "hud": "TAG 2"
+  },
+  {
+   "text": "Du zögerst kurz, greifst dann aber zur Rolle und tust genau das.",
+   "see": "Du nimmst eine Rolle schwarze Folie und beklebst den Spiegel im Flur.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "alufolie"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "point",
+     "emotion": "worried",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "hud": "TAG 2"
+  },
+  {
+   "text": "Jeden Tag sinkt der Zähler weiter. Welche Horror-Befehle folgen als Nächstes auf deinem Handy?",
+   "see": "Ein digitaler Timer auf dem Display zählt die verbleibenden Stunden unerbittlich herunter.",
+   "place": "hallway",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "action": "think",
+     "pos": "center",
+     "emotion": "worried",
+     "emote": "?",
+     "hold": "phone"
+    }
+   ],
+   "mood": "tense",
+   "hud": "TAG 5"
+  },
+  {
+   "text": "Verstecke dein Geld, kauf Vorräte und sprich mit niemandem darüber.",
+   "see": "Eine Kalendergrafik zeigt die verbleibenden Tage und den wachsenden Druck.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "cans"
+    },
+    {
+     "type": "money"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "pos": "center",
+     "emotion": "worried",
+     "emote": ""
+    }
+   ],
+   "shot": "insert",
+   "mood": "tense",
+   "hud": "TAG 5"
+  },
+  {
+   "text": "Im Fernsehen läuft plötzlich eine seltsame Eilmeldung über Stromausfälle.",
+   "see": "Im Fernsehen läuft eine seltsame Eilmeldung über mysteriöse Stromausfälle.",
+   "place": "livingroom",
+   "time": "night",
+   "props": [
+    {
+     "type": "tv"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "walk",
+     "pos": "offleft",
+     "to": "center",
+     "emotion": "scared"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "scary",
+   "graphic": {
+    "type": "news",
+    "kicker": "EILMELDUNG",
+    "sub": "Ursache unklar",
+    "text": "SCHwere AUSFÄLLE",
+    "dark": false,
+    "tv": true
+   },
+   "hud": "TAG 6",
+   "status": "TAGE: 1"
+  },
+  {
+   "text": "Dein Nachbar klopft an die Tür und fragt besorgt nach dir.",
+   "see": "Dein Nachbar klopft laut an die Wohnungstür und fragt besorgt nach dir.",
+   "place": "hallway",
+   "time": "night",
+   "props": [
+    {
+     "type": "door",
+     "x": 800
+    }
+   ],
+   "actors": [
+    {
+     "id": "_nachbar1",
+     "look": {
+      "hair": "short",
+      "hair_color": "grau",
+      "shirt": "grün",
+      "gender": "m"
+     },
+     "action": "point",
+     "emotion": "worried",
+     "emote": "!",
+     "say": "",
+     "hold": "",
+     "pos": 470,
+     "facing": "right",
+     "speaks": false
+    }
+   ],
+   "mood": "scary",
+   "hud": "TAG 6"
+  },
+  {
+   "text": "Du erinnerst dich an die Warnung und schlägst die Tür hart zu.",
+   "see": "Du erinnerst dich an die Warnung und schlägst die Wohnungstür hart zu.",
+   "place": "hallway",
+   "time": "night",
+   "props": [
+    {
+     "type": "door"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "scared",
+     "emote": "",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "hud": "TAG 6"
+  },
+  {
+   "text": "Der letzte Tag bricht an. Die schwarze Folie am Flurspiegel wölbt sich.",
+   "see": "Der letzte Tag bricht an. Die schwarze Folie am Flurspiegel wölbt sich nach vorn.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "mirror",
+     "pos": "right"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "action": "idle",
+     "pos": "left",
+     "to": "",
+     "emotion": "worried",
+     "facing": "right"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "chapter",
+    "value": "0",
+    "text": "LETZTER TAG",
+    "dark": false
+   },
+   "hud": "TAG 1"
+  },
+  {
+   "text": "Ein leises Klopfen kommt von der Rückseite des Glases.",
+   "see": "Ein leises, unheimliches Klopfen kommt direkt von der Rückseite des Glases.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "alufolie"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "freeze",
+     "emotion": "scared",
+     "emote": "?",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "close",
+   "mood": "tense",
+   "hud": "TAG 7"
+  },
+  {
+   "text": "Plötzlich reißt die Folie auf und jemand tritt langsam heraus.",
+   "see": "Plötzlich reißt die schwarze Folie auf und eine Gestalt tritt langsam heraus.",
+   "place": "hallway",
+   "time": "day",
+   "props": [
+    {
+     "type": "alufolie"
+    }
+   ],
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "mood": "tense",
+   "hud": "TAG 7"
+  },
+  {
+   "text": "Es sieht genauso aus wie du und greift nach deinem Handy.",
+   "see": "Die Gestalt sieht genau aus wie du und greift sofort nach deinem Handy.",
+   "place": "hallway",
+   "time": "day",
+   "actors": [
+    {
+     "id": "du",
+     "speaks": true,
+     "action": "shocked",
+     "emotion": "shocked",
+     "emote": "!",
+     "kind": "",
+     "hold": "phone",
+     "facing": "",
+     "say": "",
+     "pos": "center"
+    }
+   ],
+   "shot": "graphic",
+   "mood": "tense",
+   "graphic": {
+    "type": "phone",
+    "kicker": "UNBEKANNT",
+    "value": "03:12",
+    "text": "Du hast die Tür geöffnet.",
+    "dark": false,
+    "mode": "lock"
+   },
+   "hud": "TAG 7"
+  }
+ ]
+}

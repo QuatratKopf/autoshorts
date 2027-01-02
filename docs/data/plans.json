@@ -1,702 +1,4 @@
 {
- "2027-01-01 18:00": {
-  "category": "mysterien",
-  "topic": "Das ungelöste Rätsel des Voynich-Manuskripts: Das geheimnisvollste Buch der Welt, das bis heute niemand lesen kann",
-  "trend": null,
-  "script": {
-   "title": "Das geheimnisvolle Voynich-Manuskript",
-   "description": "Kannst du dieses Buch lesen?\nEin mittelalterliches Manuskript voller geheimnisvoller Zeichnungen und einer unbekannten Schrift treibt Forscher seit Jahrhunderten in den Wahnsinn.\nHandelt es sich um einen cleveren Betrug oder um eine echte, vergessene Sprache?",
-   "hashtags": [
-    "#shorts",
-    "#fyp",
-    "#mysterium",
-    "#geschichte",
-    "#rätsel",
-    "#voynich",
-    "#viral"
-   ],
-   "tags": [
-    "Voynich-Manuskript",
-    "mysterium",
-    "ungelöstes rätsel",
-    "geschichte",
-    "geheime schrift",
-    "mittelalter"
-   ],
-   "thumbnail": {
-    "place": "oldtown",
-    "time": "day",
-    "actor": "du",
-    "action": "shocked",
-    "emotion": "shocked",
-    "props": [
-     "papyrus"
-    ],
-    "weather": "",
-    "image": "An ancient mysterious book opened on a wooden table, glowing strange symbols, close-up, dramatic lighting",
-    "text": "NIEMAND KANN ES LESEN"
-   },
-   "wishes": [],
-   "toon": true,
-   "cast": {
-    "du": {
-     "shirt": "blau",
-     "hat": "",
-     "hair": "short",
-     "hair_color": "braun",
-     "gender": "m",
-     "skin": "hell"
-    }
-   },
-   "scenes": [
-    {
-     "text": "Das geheimnisvolle Voynich-Manuskript treibt die klügsten Köpfe bis heute in den Wahnsinn.",
-     "image": "A person looking at an old book in a library with a confused expression",
-     "who": [
-      "du"
-     ],
-     "place": "library",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "mittelalterliche Buch",
-      "Wahnsinn"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "DAS VOYNICH-MANUSKRIPT"
-     },
-     "see": "Du stehst im alten Arbeitszimmer und betrachtest ein rätselhaftes altes Buch.",
-     "time": "day",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Es trägt den Namen Voynich-Manuskript und wurde vor über fünfhundert Jahren geschrieben.",
-     "image": "An old manuscript page with strange handwriting and botanical drawings",
-     "who": [],
-     "place": "oldtown",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Voynich-Manuskript",
-      "fünfhundert Jahren"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "ÜBER 500 JAHRE"
-     },
-     "see": "Ein altes mittelalterliches Buch liegt auf einem Holztisch.",
-     "time": "day",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Auf zweihundertvierzig Seiten siehst du seltsame Pflanzen, nackte Frauen und rätselhafte Diagramme.",
-     "image": "A close-up of strange botanical illustrations in a historic book",
-     "who": [],
-     "place": "oldtown",
-     "camera": "pan_left",
-     "sfx": "none",
-     "highlight": [
-      "zweihundertvierzig Seiten",
-      "Pflanzen"
-     ],
-     "overlay": {
-      "type": "counter",
-      "label": "SEITEN",
-      "value": 240,
-      "unit": ""
-     },
-     "see": "Du blätterst durch Seiten voller seltsamer Zeichnungen und Pflanzen.",
-     "time": "day",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "point",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Du denkst an eine einfache Geheimschrift, doch kein einziger Buchstabe ergibt einen Sinn.",
-     "image": "A person staring closely at incomprehensible handwritten text with a magnifying glass",
-     "who": [
-      "du"
-     ],
-     "place": "oldtown",
-     "camera": "zoom_in",
-     "sfx": "ding",
-     "highlight": [
-      "absolut Verrückte",
-      "kein einziger Buchstabe"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "UNBEKANNTE SCHRIFT"
-     },
-     "see": "Du versuchst, die fremden Buchstaben zu lesen, aber nichts ergibt einen Sinn.",
-     "time": "day",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jahrelang versuchten Top-Kryptografen, den Code zu knacken.",
-     "image": "A person surrounded by papers and calculating formulas at a desk",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Top-Kryptografen",
-      "Code zu knacken"
-     ],
-     "overlay": null,
-     "see": "Kryptografen sitzen im Labor und studieren mathematische Codes.",
-     "time": "day",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Selbst die Codeknacker des Zweiten Weltkriegs bissen sich an diesen Zeilen die Zähne aus.",
-     "image": "An old military style desk with a large red stamp over papers",
-     "who": [],
-     "place": "office",
-     "camera": "shake",
-     "sfx": "boom",
-     "highlight": [
-      "Zweiten Weltkriegs",
-      "Zähne aus"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "GEHEIM",
-      "color": "red"
-     },
-     "see": "Historische Codeknacker betrachten rätselhafte Dokumente.",
-     "time": "day",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Gibt es überhaupt eine echte Sprache hinter diesen geheimnisvollen Zeichen?",
-     "image": "A person scratching their head in front of open books",
-     "who": [
-      "du"
-     ],
-     "place": "oldtown",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "echte Sprache",
-      "geheimnisvollen Zeichen"
-     ],
-     "overlay": null,
-     "see": "Ein großes Fragezeichen leuchtet über dem mysteriösen Manuskript.",
-     "time": "day",
-     "props": [],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "tense",
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Einige Forscher glauben, es handelt sich um eine verloren gegangene osteuropäische Sprache.",
-     "image": "A map of Europe highlighted with an old glowing marker",
-     "who": [],
-     "place": "classroom",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "osteuropäische Sprache"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "THEORIE EINS"
-     },
-     "see": "Forscher diskutieren über eine mögliche verlorene Sprache.",
-     "time": "day",
-     "props": [
-      "lehrbuch"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "happy",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Andere behaupten steif und fest, das gesamte Buch sei ein genialer Fake aus dem Mittelalter.",
-     "image": "A person holding a quill pen and smiling mischievously",
-     "who": [],
-     "place": "oldtown",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "genialer Fake",
-      "Mittelalter"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "BETRUG",
-      "color": "orange"
-     },
-     "see": "Andere Forscher vermuten einen genialen mittelalterlichen Schwindel.",
-     "time": "day",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "talk",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Ein raffinierter Schwindel, um reiche Herrscher um ihr Geld zu bringen.",
-     "image": "A bag of gold coins sitting on top of an old document",
-     "who": [],
-     "place": "throneroom",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "raffinierter Schwindel",
-      "Geld"
-     ],
-     "overlay": null,
-     "see": "Reiche Herrscher betrachten betrügerisch gezeichnete Schriften im Kerzenschein.",
-     "time": "day",
-     "props": [
-      "candle",
-      "papyrus"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "look_around",
-       "emotion": "worried",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dafür spricht, dass einige Pflanzen in den Zeichnungen in der Realität gar nicht existieren.",
-     "image": "A strange imaginary flower glowing with unusual colors",
-     "who": [],
-     "place": "oldtown",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "Pflanzen",
-      "Realität gar nicht existieren"
-     ],
-     "overlay": {
-      "type": "card",
-      "text": "KEINE NATUR"
-     },
-     "see": "Eine gezeichnete Fantasiepflanze ist in Großaufnahme zu sehen.",
-     "time": "day",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Moderne künstliche Intelligenzen wurden auf das Manuskript losgelassen.",
-     "image": "A futuristic computer screen scanning old manuscript pages with glowing lines",
-     "who": [],
-     "place": "serverroom",
-     "camera": "pan_left",
-     "sfx": "tick",
-     "highlight": [
-      "künstliche Intelligenzen",
-      "losgelassen"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "KI-ANALYSE"
-     },
-     "see": "Moderne Serverrechner analysieren das alte Manuskript.",
-     "time": "day",
-     "props": [
-      "computer"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Sie fanden wiederkehrende Muster, die stark an echte menschliche Sprachen erinnern.",
-     "image": "A chart showing rising data patterns and text structures",
-     "who": [],
-     "place": "serverroom",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "wiederkehrende Muster",
-      "menschliche Sprachen"
-     ],
-     "overlay": null,
-     "see": "Auf einem Monitor erscheinen wiederkehrende sprachliche Muster.",
-     "time": "day",
-     "props": [
-      "monitor"
-     ],
-     "actors": [],
-     "shot": "graphic",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Doch das bedeutet nicht automatisch, dass wir den Inhalt auch verstehen.",
-     "image": "A person looking at a complex digital grid with a confused face",
-     "who": [
-      "du"
-     ],
-     "place": "serverroom",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Inhalt auch verstehen"
-     ],
-     "overlay": null,
-     "see": "Du schüttelst ratlos den Kopf vor dem leuchtenden Bildschirm.",
-     "time": "day",
-     "props": [
-      "monitor"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shake",
-       "emotion": "worried",
-       "emote": "?",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Es könnte sich ebenso um eine hochentwickelte, verschlüsselte Geheimschrift handeln.",
-     "image": "A lock snapping shut over an ancient manuscript page",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "hochentwickelte",
-      "Geheimschrift"
-     ],
-     "overlay": {
-      "type": "tag",
-      "text": "GEHEIMHALTUNG"
-     },
-     "see": "Geheime Symbole schweben in Form einer hochkomplexen Verschlüsselung im Raum.",
-     "time": "day",
-     "props": [
-      "markers"
-     ],
-     "actors": [],
-     "shot": "event",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Oder um das Tagebuch eines genialen Exzentrikers, der seine Gedanken für sich behalten wollte.",
-     "image": "A shadowy figure writing quickly by candlelight",
-     "who": [],
-     "place": "oldtown",
-     "camera": "pan_right",
-     "sfx": "none",
-     "highlight": [
-      "Tagebuch",
-      "Gedanken"
-     ],
-     "overlay": null,
-     "see": "Ein einsamer Exzentriker schreibt geheimnisvolle Gedanken in ein Notizbuch.",
-     "time": "day",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "think",
-       "emotion": "calm",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "calm",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Bis heute hat niemand das Rätsel dieses einzigartigen Buches endgültig gelöst.",
-     "image": "An open ancient book resting on a dark wooden podium",
-     "who": [],
-     "place": "royalmuseum",
-     "camera": "zoom_in",
-     "sfx": "none",
-     "highlight": [
-      "niemand das Rätsel",
-      "endgültig gelöst"
-     ],
-     "overlay": {
-      "type": "stamp",
-      "text": "UNGELÖST",
-      "color": "purple"
-     },
-     "see": "Das Voynich-Manuskript liegt verschlossen unter einer Vitrine.",
-     "time": "day",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [],
-     "shot": "insert",
-     "mood": "tense",
-     "weather": "",
-     "crowd": "",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Jede Entschlüsselung entpuppt sich am Ende als falsche Fährte.",
-     "image": "A glowing red cross over a decoded text document",
-     "who": [],
-     "place": "lab",
-     "camera": "still",
-     "sfx": "none",
-     "highlight": [
-      "falsche Fährte"
-     ],
-     "overlay": null,
-     "see": "Ein Entschlüsselungsversuch scheitert und verpufft als falsche Fährte.",
-     "time": "day",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "sad",
-       "emotion": "sad",
-       "emote": "",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "sad",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    },
-    {
-     "text": "Dieses mittelalterliche Buch treibt die klügsten Köpfe der Welt bis heute in den Wahnsinn.",
-     "image": "A person looking at the mysterious open book again with amazement",
-     "who": [
-      "du"
-     ],
-     "place": "oldtown",
-     "camera": "zoom_out",
-     "sfx": "none",
-     "highlight": [
-      "Mittelalterliches Buch",
-      "Wahnsinn"
-     ],
-     "overlay": null,
-     "see": "Du greifst dir fassungslos an den Kopf angesichts des ewigen Rätsels.",
-     "time": "day",
-     "props": [
-      "papyrus"
-     ],
-     "actors": [
-      {
-       "id": "du",
-       "action": "shocked",
-       "emotion": "shocked",
-       "emote": "!",
-       "pos": "center",
-       "speaks": true
-      }
-     ],
-     "shot": "wide",
-     "mood": "tense",
-     "who_desc": "",
-     "place_desc": "",
-     "hud": "",
-     "status": ""
-    }
-   ],
-   "hud": "",
-   "countdown": null
-  },
-  "provider": "gemini",
-  "remake": false,
-  "needs": [
-   "manuskript",
-   "code"
-  ],
-  "title": "Das geheimnisvolle Voynich-Manuskript",
-  "created": 1798806025.9671834
- },
  "2027-01-01 21:00": {
   "category": "grusel",
   "topic": "Typische Denkfehler, wenn man nachts allein zu Hause ein komisches Geräusch hört",
@@ -2883,5 +2185,721 @@
   "needs": [],
   "title": "Unbekannte Nachricht schickt Countdown und Spiegel-Befehl",
   "created": 1798892059.953825
+ },
+ "2027-01-02 21:00": {
+  "category": "motivation",
+  "topic": "Du bist nicht überarbeitet, du bist nur unentschlossen",
+  "trend": null,
+  "script": {
+   "title": "Du bist nicht überarbeitet, du bist unentschlossen",
+   "description": "Hier siehst du, warum du stattdessen nur im Kreis läufst.\nBist du bereit für die harte Wahrheit?",
+   "hashtags": [
+    "#shorts",
+    "#motivation",
+    "#foryou",
+    "#mindset",
+    "#erfolg",
+    "#viral",
+    "#foryoupage",
+    "#ziele"
+   ],
+   "tags": [
+    "motivation",
+    "mindset",
+    "fokus",
+    "produktivität",
+    "erfolg",
+    "ziele erreichen",
+    "aufschieben",
+    "leben verändern"
+   ],
+   "thumbnail": {
+    "place": "bedroom",
+    "time": "night",
+    "actor": "du",
+    "action": "think",
+    "emotion": "worried",
+    "props": [
+     "clock"
+    ],
+    "weather": "",
+    "image": "Close-up of a young person looking stressed at a glowing smartphone in a dark room, high contrast, dramatic lighting",
+    "text": "UNENTSCHLOSSEN ODER MÜDE"
+   },
+   "wishes": [],
+   "toon": true,
+   "cast": {
+    "du": {
+     "shirt": "schwarz",
+     "hat": "",
+     "hair": "curly",
+     "hair_color": "schwarz",
+     "gender": "m",
+     "skin": "mittel"
+    }
+   },
+   "scenes": [
+    {
+     "text": "Du bist gar nicht überarbeitet, sondern nur unentschlossen.",
+     "image": "A young man sitting on the edge of his bed in the dark, staring blankly at his phone",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "unentschlossen"
+     ],
+     "overlay": null,
+     "see": "Du sitzt im Schlafzimmer und denkst nach.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and a glowing screen",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Und genau das raubt dir jede Nacht den Schlaf.",
+     "image": "A young man looking at his laptop screen with dozens of open tabs in a dim room",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "pan_left",
+     "sfx": "tick",
+     "highlight": [
+      "Entscheidung"
+     ],
+     "overlay": null,
+     "see": "Du liegst nachts im Bett und kannst nicht schlafen.",
+     "time": "night",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sleep",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and a glowing screen",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du denkst, dir fehlt einfach die Zeit, aber stimmt das wirklich?",
+     "image": "A young man checking the time on his smartphone with a stressed facial expression",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "Zeit fehlt"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "NULL ZEIT"
+     },
+     "see": "Du schaust auf dein Handy im dunklen Zimmer.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and a glowing screen",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Denn bis drei Uhr nachts Reels zu schauen kostet keine Zeit, oder?",
+     "image": "A young man lying in bed scrolling rapidly through his phone, blue light on his face",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "zoom_out",
+     "sfx": "none",
+     "highlight": [
+      "drei Uhr"
+     ],
+     "overlay": null,
+     "see": "Das Handy leuchtet hell im nächtlichen Zimmer.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shocked",
+       "emotion": "scared",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and a glowing screen",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Das ist keine Erschöpfung. Das ist pure Angst vor dem Start.",
+     "image": "A young man standing in front of a closed door, hesitating to open it",
+     "who": [
+      "du"
+     ],
+     "place": "bedroom",
+     "camera": "shake",
+     "sfx": "boom",
+     "highlight": [
+      "pure Angst"
+     ],
+     "overlay": {
+      "type": "stamp",
+      "text": "ANGST",
+      "color": "red"
+     },
+     "see": "Du starrst besorgt auf den Bildschirm.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "cower",
+       "emotion": "scared",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "close",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and a glowing screen",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du wartest auf den perfekten Moment, der niemals kommt.",
+     "image": "A calendar hanging on a stark wall with all dates crossed out except today",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "niemals kommt"
+     ],
+     "overlay": null,
+     "see": "Du wartest ungeduldig im Zimmer.",
+     "time": "day",
+     "props": [
+      "clock"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Jede Sekunde des Zögerns frisst deine Energie auf.",
+     "image": "A battery icon on a screen draining rapidly from green to empty red",
+     "who": [],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Energie"
+     ],
+     "overlay": {
+      "type": "bar",
+      "label": "ENERGIE",
+      "value": 10
+     },
+     "see": "Du fühlst dich erschöpft und zögerst.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "tremble",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "tense",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Erfolgreiche Menschen machen nicht alles perfekt.",
+     "image": "A young man working quickly at a desk, papers scattered around, focused look",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "pan_right",
+     "sfx": "ding",
+     "highlight": [
+      "nicht perfekt"
+     ],
+     "overlay": null,
+     "see": "Eine erfolgreiche Person arbeitet einfach los.",
+     "time": "day",
+     "props": [
+      "computer"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sie fangen einfach an, während du noch nachdenkst.",
+     "image": "A young man lacing up running shoes by the front door, ready to leave",
+     "who": [
+      "du"
+     ],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "fangen einfach an"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "START"
+     },
+     "see": "Du denkst noch immer nach, während andere handeln.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "?",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es gibt keinen Schalter für Motivation.",
+     "image": "A light switch on a dark wall being flipped, but nothing happens",
+     "who": [],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "keinen Schalter"
+     ],
+     "overlay": null,
+     "see": "Du suchst vergeblich nach Motivation.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "look_around",
+       "emotion": "sad",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Es gibt nur den ersten harten Schritt nach vorn.",
+     "image": "A young man stepping out of the front door into the bright morning light",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_out",
+     "sfx": "whoosh",
+     "highlight": [
+      "ersten Schritt"
+     ],
+     "overlay": null,
+     "see": "Du machst den ersten Schritt nach vorn.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "walk",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "left",
+       "to": "right",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Schreib dir nicht vor, was du alles morgen schaffen willst.",
+     "image": "A notepad on a wooden desk with a long uncompleted to-do list",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "nicht morgen"
+     ],
+     "overlay": {
+      "type": "note",
+      "title": "REGEL #1",
+      "text": "Nicht morgen."
+     },
+     "see": "Du machst dir Gedanken über all die Aufgaben von morgen.",
+     "time": "day",
+     "props": [
+      "table"
+     ],
+     "actors": [
+      {
+       "id": "du",
+       "action": "think",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Mach genau eine Sache in den nächsten fünf Minuten.",
+     "image": "A digital timer on a smartphone screen counting down from five minutes",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "tick",
+     "highlight": [
+      "fünf Minuten"
+     ],
+     "overlay": {
+      "type": "counter",
+      "label": "MINUTEN",
+      "value": 5
+     },
+     "see": "Du konzentrierst dich auf eine einzige Sache.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Räum diesen einen Stuhl auf.",
+     "image": "A cluttered chair in the corner of a room loaded with clothes and bags",
+     "who": [],
+     "place": "livingroom",
+     "camera": "pan_left",
+     "sfx": "none",
+     "highlight": [
+      "einen Stuhl"
+     ],
+     "overlay": null,
+     "see": "Du räumst den Stuhl auf.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "shake",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Schreib diese eine wichtige Nachricht.",
+     "image": "A pair of hands typing a clear message on a clean smartphone screen",
+     "who": [],
+     "place": "office",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "wichtige Nachricht"
+     ],
+     "overlay": null,
+     "see": "Du schreibst eine wichtige Nachricht auf dem Handy.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "idle",
+       "emotion": "happy",
+       "emote": "",
+       "pos": "center",
+       "speaks": true,
+       "hold": "phone"
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Sobald du dich bewegst, verschwindet die Angst wie von selbst.",
+     "image": "A young man walking briskly down a sunlit street, looking confident",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "verschwindet die Angst"
+     ],
+     "overlay": null,
+     "see": "Du bewegst dich und die Angst weicht.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "jump",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Dein Gehirn liebt die Trägheit und hasst Veränderung.",
+     "image": "An abstract graphic of a brain pulsing in a dark, quiet space",
+     "who": [],
+     "place": "bedroom",
+     "camera": "still",
+     "sfx": "none",
+     "highlight": [
+      "liebt die Trägheit"
+     ],
+     "overlay": {
+      "type": "card",
+      "text": "GEHIRN-TRÄGHEIT"
+     },
+     "see": "Dein Gehirn liebt die Bequemlichkeit.",
+     "time": "night",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "sit",
+       "emotion": "worried",
+       "emote": "",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "calm",
+     "who_desc": "",
+     "place_desc": "dark bedroom with a bed and a glowing screen",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Du musst diesen inneren Widerstand einfach überlisten.",
+     "image": "A young man taking a deep breath and opening a heavy book on his desk",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "still",
+     "sfx": "ding",
+     "highlight": [
+      "überlisten"
+     ],
+     "overlay": null,
+     "see": "Du überlistest deinen inneren Widerstand.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "point",
+       "emotion": "happy",
+       "emote": "idea",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    },
+    {
+     "text": "Nicht morgen. Nicht nächste Woche. Du bist nicht überarbeitet.",
+     "image": "A young man looking straight into the camera with a determined, focused smile",
+     "who": [
+      "du"
+     ],
+     "place": "livingroom",
+     "camera": "zoom_in",
+     "sfx": "none",
+     "highlight": [
+      "Nicht morgen"
+     ],
+     "overlay": {
+      "type": "tag",
+      "text": "JETZT STARTEN"
+     },
+     "see": "Du stehst entschlossen im Raum und bist bereit.",
+     "time": "day",
+     "props": [],
+     "actors": [
+      {
+       "id": "du",
+       "action": "wave",
+       "emotion": "happy",
+       "emote": "!",
+       "pos": "center",
+       "speaks": true
+      }
+     ],
+     "shot": "wide",
+     "mood": "happy",
+     "who_desc": "",
+     "place_desc": "",
+     "hud": "",
+     "status": ""
+    }
+   ],
+   "hud": "",
+   "countdown": null
+  },
+  "provider": "gemini",
+  "remake": false,
+  "needs": [
+   "schritt"
+  ],
+  "title": "Du bist nicht überarbeitet, du bist unentschlossen",
+  "created": 1798910140.4597442
  }
 }
