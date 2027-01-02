@@ -1,7 +1,7 @@
 {
- "updated": 1798904824.7353172,
+ "updated": 1798906637.5528555,
  "enough": true,
- "counted": 126,
+ "counted": 127,
  "total": 128,
  "needed": 6,
  "categories": [
@@ -60,6 +60,15 @@
    "avg_score": 2168
   },
   {
+   "slug": "grusel",
+   "name": "👻 Grusel",
+   "n": 10,
+   "avg_views": 1404,
+   "avg_likes": 36.1,
+   "like_rate": 2.57,
+   "avg_score": 1976
+  },
+  {
    "slug": "storys",
    "name": "🔥 Spannende Storys",
    "n": 3,
@@ -76,15 +85,6 @@
    "avg_likes": 27.2,
    "like_rate": 1.78,
    "avg_score": 1940
-  },
-  {
-   "slug": "grusel",
-   "name": "👻 Grusel",
-   "n": 9,
-   "avg_views": 1373,
-   "avg_likes": 36.2,
-   "like_rate": 2.64,
-   "avg_score": 1938
   },
   {
    "slug": "tiere",
@@ -116,7 +116,7 @@
  ],
  "weights": {
   "fakten": 1.16,
-  "grusel": 0.89,
+  "grusel": 0.91,
   "mysterien": 1.13,
   "tiere": 0.85,
   "whatif": 1.0,
@@ -145,10 +145,10 @@
   "remix",
   "jeden",
   "nachricht",
-  "eines",
   "klassikers",
-  "scheibe",
-  "jede"
+  "jede",
+  "eines",
+  "scheibe"
  ],
  "top": [
   {
